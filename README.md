@@ -1,6 +1,6 @@
 # TLog / UNIVERSAL_LOG — archive scientifique
 
-Projet de recherche de **TagPrint / Zackary Drasse-Ménard (FindPrint)**. État de référence : **V2.5.4, campagne F25-S37, décembre 2026**.
+Projet de recherche de **TagPrint / Zackary Drasse-Ménard (FindPrint)**. État de référence : **V2.5.4, campagne F25-S38, décembre 2026**.
 
 ## Outil universel
 - [Monolithe Python autonome V2.5.4](TLog_V2_5_4_Pipeline_Universel.py) : C1–C4, 29 champs, voies F1/F2, diagnostics, axes orientés. Il n'embarque pas les campagnes.
@@ -34,3 +34,11 @@ Les droits de redistribution des sources et jeux de données restent ceux de leu
 
 ## Maintenance
 Après chaque campagne validée, actualiser le monolithe seulement si un changement est validé, ajouter les preuves et protocoles, conserver les versions précédentes, et vérifier les empreintes avant et après publication. Les projets de recherche distincts de FindPrint demeurent dans leurs propres dépôts.
+
+## Actualisation S38 — Atlas des invariances
+
+- [Rapport cumulatif S38](TLog_Recherche_Notes_Cumulatives_S38.md) : 313 références, 304 textes uniques.
+- [Archive publique S38](Campagne_S38_atlas_public.zip) : 89 éléments, code, protocoles, données synthétiques et résultats sélectionnés. [Audit de sélection](AUDIT_PUBLICATION_S38.json).
+- [Manifeste original S38](MANIFEST_ARCHIVE_ORIGINALE_S38.sha256) : 7 735 empreintes, archive privée exhaustive SHA-256 : 60af979b6a75a090167992d3a26dbf4884999299e8095a6d4725771155c8a19e.
+
+480 batteries et 960 orientations référencées. La forte invariance à un gain uniforme ne protège pas contre un changement de calibration dans une fenêtre. Les contradictions ne prouvent pas la causalité, aucune classe ou règle nouvelle adoptée. Le monolithe V2.5.4 est inchangé.

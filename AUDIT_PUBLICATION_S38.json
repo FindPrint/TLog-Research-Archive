@@ -1,0 +1,20 @@
+{
+  "campaign": "S38",
+  "private_original_sha256": "60af979b6a75a090167992d3a26dbf4884999299e8095a6d4725771155c8a19e",
+  "original_entries": 7736,
+  "selected_entries": 89,
+  "excluded": {
+    "S38/native/logs_atlas_initial.txt": "sensitive marker",
+    "S38/native/logs_sensitivity_initial.txt": "sensitive marker",
+    "S38/real/results/X.npy": "real per-observation data, not public",
+    "S38/real/results/atlas.json": "real per-observation data, not public",
+    "S38/real/results/axes.json": "real per-observation data, not public",
+    "S38/real/results/groups.json": "real per-observation data, not public",
+    "S38/real/results/native.json": "real per-observation data, not public",
+    "S38/real/results/panels.json": "real per-observation data, not public",
+    "S38/real/results/rows.json": "real per-observation data, not public"
+  },
+  "public_bundle_sha256": "c583d18453b84583cacc046792129c2e0e2c578f051fab91850e9ff093f52960",
+  "source_real": "UCI Gas sensor array under flow modulation, DOI 10.24432/C5BG7G, CC BY 4.0 indicated by depositor. No raw third-party series shared; code and aggregate transformations included.",
+  "scope": "S38 selection; previous public files and history preserved. Original private S38 reconstructible with kit."
+}
