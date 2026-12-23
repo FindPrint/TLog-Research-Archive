@@ -1,2 +1,36 @@
-# TLog-Research-Archive
-TLog / UNIVERSAL_LOG — archive scientifique reproductible, monolithe autonome, protocoles, expériences et résultats, avec traçabilité SHA-256.
+# TLog / UNIVERSAL_LOG — archive scientifique
+
+Projet de recherche de **TagPrint / Zackary Drasse-Ménard (FindPrint)**. État de référence : **V2.5.4, campagne F25-S37, décembre 2026**.
+
+## Outil universel
+- [Monolithe Python autonome V2.5.4](TLog_V2_5_4_Pipeline_Universel.py) : C1–C4, 29 champs, voies F1/F2, diagnostics, axes orientés. Il n'embarque pas les campagnes.
+- [Texte théorique original](TLog_Theorie_Originale.txt) et [texte V2.4](TLog_Theorie_V24.txt). Ne pas confondre classes de la théorie et hypothèses de mécanisme expérimental.
+- SHA-256 monolithe : `631850f0cb1fb7dc9686b13415a3ae63ba1b11ae8d11d889e30fdf44dcb0ab67`.
+- Pour examiner l'outil : `python TLog_V2_5_4_Pipeline_Universel.py --verify`, `--doctor`, `--selftest-all`. Le cœur dépend de NumPy/SciPy; les extensions historiques peuvent nécessiter d'autres dépendances. Les tests logiciels 49/49 natifs et 11/11 rapides ont été rejoués en S37. Cela ne valide pas une théorie universelle.
+
+## Historique des recherches
+Le [rapport Markdown cumulatif](TLog_Recherche_Notes_Cumulatives_S37.md) contient 301 références documentaires et 292 textes uniques jusqu'à S37. Le projet conserve les résultats positifs **et négatifs**, les limites, critères gelés et contrôles de reproductibilité. Les résultats sont exploratoires, non revus par les pairs. Aucune nouvelle classe physique, thérapie ou supériorité universelle n'est démontrée.
+
+Les six archives ci-dessous regroupent 2 258 entrées sélectionnées dans le dossier S37 et ses anciens historiques encapsulés S23. Chaque archive comporte son manifeste SHA-256. Les fichiers publiés sont les octets originaux des éléments sélectionnés, et non un nouveau résultat scientifique.
+
+| Période | Archive publique |
+|---|---|
+| F25 S01–S08 et éléments précédents | [Historique F25 S01–S08](Historique_F25_S01-S08_audit.zip) |
+| F25 S09–S16 | [Historique F25 S09–S16](Historique_F25_S09-S16_audit.zip) |
+| F25 S17–S23 | [Historique F25 S17–S23](Historique_F25_S17-S23_audit.zip) |
+| S23–S28 | [Campagnes S23–S28](Campagnes_S23-S28_audit.zip) |
+| S29–S33 | [Campagnes S29–S33](Campagnes_S29-S33_audit.zip) |
+| S34–S37 | [Campagnes S34–S37](Campagnes_S34-S37_audit.zip) |
+
+## Intégrité et périmètre
+```sh
+python verify_publication.py
+```
+[Manifeste de publication](MANIFEST_PUBLICATION.sha256) ; [audit de sélection](AUDIT_PUBLICATION.json) ; [inventaire des éléments S23](INVENTAIRE_HISTORIQUE_S23.json) ; [manifest original S37](MANIFEST_ARCHIVE_ORIGINALE_S37.sha256).
+
+Ce dépôt public est une collection sélectionnée, distincte de la sauvegarde privée exhaustive du projet. L'archive cumulative originale S37 contient 7 636 entrées (7 635 empreintes + manifeste), 446 130 151 octets, SHA-256 `714e586d12eec70432f95ff6c25a7dede37fabcb71eb5ad5b0b3bbc365f67507`. Elle est conservée et reconstructible à l'octet par la chaîne de sauvegarde privée. Les données brutes tierces, les documents externes copiés et des résultats non audités pour redistribution ne sont pas inclus ici. Les programmes et protocoles sélectionnés peuvent donc demander de récupérer les sources originales chez leurs producteurs ou de reconstruire les entrées non publiées avant exécution. Le manifeste original est un inventaire, pas une affirmation que tous ses fichiers sont dans le dépôt. Les résultats ne sont pas modifiés pour transformer un échec en réussite.
+
+Les droits de redistribution des sources et jeux de données restent ceux de leurs détenteurs. Aucune licence logicielle générale nouvelle n'est attribuée sans décision de l'auteur. Les références et conditions des producteurs de données sont à respecter.
+
+## Maintenance
+Après chaque campagne validée, actualiser le monolithe seulement si un changement est validé, ajouter les preuves et protocoles, conserver les versions précédentes, et vérifier les empreintes avant et après publication. Les projets de recherche distincts de FindPrint demeurent dans leurs propres dépôts.

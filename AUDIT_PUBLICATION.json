@@ -1,0 +1,53 @@
+{
+  "original_archive_sha256": "714e586d12eec70432f95ff6c25a7dede37fabcb71eb5ad5b0b3bbc365f67507",
+  "original_archive_entries": 7636,
+  "historic_payload_index": 3738,
+  "candidate_scanned": 3984,
+  "selected": 2258,
+  "excluded_candidates": {
+    "opaque_embedded_source": 42,
+    "unreviewed_result": 1659,
+    "third_party_document": 6,
+    "flagged_or_unrestored": 16,
+    "potential_observations": 3
+  },
+  "bundles": [
+    {
+      "file": "Campagnes_S23-S28_audit.zip",
+      "entries": 277,
+      "bytes": 2428652,
+      "sha256": "e129bf40cf751fdbea5a0bd32aecca446c6582acd517866c6e7f4e494269d6b3"
+    },
+    {
+      "file": "Campagnes_S29-S33_audit.zip",
+      "entries": 360,
+      "bytes": 2629787,
+      "sha256": "1f0cf6f785ec8d06e554669b57a83a4f9d768bf2bdaf270bf68069c3088884ca"
+    },
+    {
+      "file": "Campagnes_S34-S37_audit.zip",
+      "entries": 337,
+      "bytes": 6875999,
+      "sha256": "53a6d4a89d2feb2c06a630d8cac60f786c89813d926f2cab50890ab50ba00625"
+    },
+    {
+      "file": "Historique_F25_S01-S08_audit.zip",
+      "entries": 389,
+      "bytes": 3490359,
+      "sha256": "a7c8460d47f853fb76efa8b3006eec9718e6decc3ddc18afd6c96d6034ed9599"
+    },
+    {
+      "file": "Historique_F25_S09-S16_audit.zip",
+      "entries": 437,
+      "bytes": 1284884,
+      "sha256": "45b5b2a21f6def49efb0977ff7a2456f582859f8c78a719d0f99212cf417621c"
+    },
+    {
+      "file": "Historique_F25_S17-S23_audit.zip",
+      "entries": 458,
+      "bytes": 1233532,
+      "sha256": "54f03e40926b4ed86bb0a5777ef64923dd749367e33fadedb11df8ac0ed2d9a4"
+    }
+  ],
+  "scope": "Public subset, not the original cumulative backup. No raw third-party observations or executable opaque archives included. Source and metadata references retained where selected. Original intact in private Library recovery chain."
+}
