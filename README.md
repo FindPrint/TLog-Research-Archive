@@ -1,6 +1,6 @@
 # TLog / UNIVERSAL_LOG — archive scientifique
 
-Projet de recherche de **TagPrint / Zackary Drasse-Ménard (FindPrint)**. État de référence : **V2.5.4, campagne F25-S38, décembre 2026**.
+Projet de recherche de **TagPrint / Zackary Drasse-Ménard (FindPrint)**. État de référence : **V2.5.4, campagne F25-S39, décembre 2026**.
 
 ## Outil universel
 - [Monolithe Python autonome V2.5.4](TLog_V2_5_4_Pipeline_Universel.py) : C1–C4, 29 champs, voies F1/F2, diagnostics, axes orientés. Il n'embarque pas les campagnes.
@@ -42,3 +42,19 @@ Après chaque campagne validée, actualiser le monolithe seulement si un changem
 - [Manifeste original S38](MANIFEST_ARCHIVE_ORIGINALE_S38.sha256) : 7 735 empreintes, archive privée exhaustive SHA-256 : 60af979b6a75a090167992d3a26dbf4884999299e8095a6d4725771155c8a19e.
 
 480 batteries et 960 orientations référencées. La forte invariance à un gain uniforme ne protège pas contre un changement de calibration dans une fenêtre. Les contradictions ne prouvent pas la causalité, aucune classe ou règle nouvelle adoptée. Le monolithe V2.5.4 est inchangé.
+
+## Actualisation S39 — Géométrie des contradictions autour des seuils
+
+- [Rapport cumulatif public S39](TLog_Recherche_Notes_Cumulatives_S39_Public.md).
+- [Archive publique S39](Campagne_S39_ruptures_public.zip) : 55 fichiers sélectionnés. [Audit](AUDIT_PUBLICATION_S39.json) et [manifeste de sélection](MANIFEST_SELECTION_S39.sha256).
+
+504 batteries natives, contrôles de ruptures affines et signatures normalisées, aucun gain universel ni nouvelle règle adopté. Les mesures brutes et la normalisation segmentaire demeurent distinctes. Le dossier privé complet est conservé séparément. Monolithe V2.5.4 inchangé.
+
+
+## Complément S39 — Blackbox (candidat Voie 3, publication autorisée)
+
+- [Monolithe Blackbox original](Tlog_Blackbox_original.py), séparé du monolithe universel V2.5.4. SHA-256 : `3cca2d52173c244017ac0bb65870425620dcff3f282f838f641bd24d8e69ccb1`.
+- [Audit indépendant intégral](AUDIT_VOIE3_FR.md) ; [scripts, résultats synthétiques et comparaison appariée](Campagne_S39_Voie3_audit.zip).
+- Prototype non validé : 13 tests natifs sur 13 réussis, mais défaut de déballage du plongement univarié, fuite temporelle, alertes stationnaires, et limites des nuls et de la stabilité numérique. Aucun changement ni fusion dans V2.5.4.
+- Les mentions historiques de conservation privée dans les pièces de preuve reflètent leur état lors de l'audit. Leur publication a ensuite été explicitement autorisée par l'auteur le 23 décembre 2026. L'original et les preuves sont conservés à l'octet.
+- La publication n'est pas une approbation scientifique, ni une licence logicielle nouvelle. L'archive privée exhaustive et les données tierces hors périmètre restent distinctes.

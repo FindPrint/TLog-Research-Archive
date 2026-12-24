@@ -1,0 +1,22 @@
+{
+  "campaign": "S39",
+  "private_archive_sha256": "6f76bad2aa6ae1c562c3eba9ee918ab38f05ed2b71383be1c5a5c44fe9bf899a",
+  "selected_entries": 55,
+  "excluded_other_research_material": 22,
+  "excluded_publication_review": {
+    "S39/real/ablations.json": "real granular data not public",
+    "S39/real/axes.json": "real granular data not public",
+    "S39/real/profiles.json": "real granular data not public"
+  },
+  "public_bundle_sha256": "ab338bd99455a7d3379df8c6d6926bd7fc5d292d9546d35ce0601a0dfdd9c265",
+  "source_real": "UCI Gas sensor array under low-concentration gases, DOI 10.24432/C5CK6F by Tian/Zhao/Deng, CC BY 4.0. No raw third-party series shared.",
+  "scope": "S39 experiments plus separately authorized original Blackbox and independent audit (synthetic evidence). Private original cumulative archive kept separately; no raw third-party data.",
+  "blackbox_authorized_publication": {
+    "date": "2026-12-23",
+    "original_sha256": "3cca2d52173c244017ac0bb65870425620dcff3f282f838f641bd24d8e69ccb1",
+    "audit_sha256": "a04b29540c416ffaab98b86c2f35dbfba27573cf6d47d91bc7a8ec85b2392ae8",
+    "bundle_sha256": "12395f152e90901ab7bfe257d59ab40e758657a19bb9bbb78949aed8b08e1af3",
+    "bundle_entries": 16,
+    "status": "Research prototype; not operationally validated. V2.5.4 unchanged."
+  }
+}
