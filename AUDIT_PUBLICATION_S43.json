@@ -1,0 +1,285 @@
+{
+  "campaign": "S43",
+  "selected_entries": 988,
+  "excluded_entries": 66,
+  "excluded": [
+    [
+      "S43/numerics/adapter_check.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/numerics/candidate_replay.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/numerics/candidate_replay_initial.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/numerics/cloud.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/numerics/extreme_candidate.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/numerics/fast_resume.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/numerics/fast_resume2.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/numerics/fast_resume3.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/numerics/fast_run.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/numerics/mt.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/numerics/near_tie_witness.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/numerics/series.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/ablation_cal.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/ablation_held.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/algebra.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/analyze_cal.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/analyze_held.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/analyze_held_repaired.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/atlas.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/cal.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/conditional.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/dependence_cal.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/dependence_held.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/fit.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/held.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/parity.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/replay.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/replay_analysis.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S43/c4/report.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/status_cal.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/c4/status_held.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/map/analysis.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S43/map/run.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S43/blackbox/native_selftest.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S43/real/REPRODUCTION_FR.md",
+      "local runtime path in artifact"
+    ],
+    [
+      "S43/real/SOURCE_CHECK_DEV_PRIVATE.json",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/SOURCE_CHECK_HELD_PRIVATE.json",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/audit_ancres.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/audit_resultats.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/audit_split.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/audit_split_initial.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/dev.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/evaluate.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/f1_parity.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/fetch_dev.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/fetch_held.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/fit.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/held.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/parity.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/private/DEV.json",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/private/HELD.json",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/private/MODELS.pkl",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/private/PREDICTIONS.json",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/private/pilot_axis_external.json",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/replay_dev.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/replay_held.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/real/tautologies.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/extra/blackbox_selftest.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/extra/blackbox_selftest_exit.txt",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/extra/blackbox_witness.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/extra/blackbox_witness_initial.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/extra/card_replay.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/extra/pregate_probe.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/extra/pregate_stress.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/extra/summarize.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S43/extra/universal_witness.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ]
+  ],
+  "bundles": {
+    "Campagne_S43_C4_public.zip": {
+      "entries": 825,
+      "sha256": "37cd6bb9bc18f1fe902de5401add4acfbc08665976a8e56cd48de5a425ee4962",
+      "bytes": 22347525
+    },
+    "Campagne_S43_Audits_public.zip": {
+      "entries": 163,
+      "sha256": "04040aae9d2ae2bc31f723b55b715fa0560e1870c2a9d777f7379fef05ffbb50",
+      "bytes": 2800918
+    }
+  },
+  "scope": "Audited research selection; private full archive and new source attachment excluded.",
+  "parent_public_commit": "b6acdaa767ae07b324b0b70ec23e35792f4ac933"
+}

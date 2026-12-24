@@ -1,6 +1,6 @@
 # TLog / UNIVERSAL_LOG — archive scientifique
 
-Projet de recherche de **TagPrint / Zackary Drasse-Ménard (FindPrint)**. État de référence : **V2.5.4, campagne F25-S42, décembre 2026**.
+Projet de recherche de **TagPrint / Zackary Drasse-Ménard (FindPrint)**. État de référence : **V2.5.4, campagne F25-S43, décembre 2026**.
 
 ## Outil universel
 - [Monolithe Python autonome V2.5.4](TLog_V2_5_4_Pipeline_Universel.py) : C1–C4, 29 champs, voies F1/F2, diagnostics, axes orientés. Il n'embarque pas les campagnes.
@@ -78,3 +78,9 @@ Après chaque campagne validée, actualiser le monolithe seulement si un changem
 - [Rapport S42](README_S42.md), [rapport cumulatif public](TLog_Recherche_Notes_Cumulatives_S42_Public.md), [audit de sélection](AUDIT_PUBLICATION_S42.json).
 - [Campagne_S42_Calibration_public.zip](Campagne_S42_Calibration_public.zip), [Campagne_S42_Contradictions_public.zip](Campagne_S42_Contradictions_public.zip).
 - Les trois outils restent gelés. Les recherches et les résultats négatifs sont séparés; les données individuelles du banc réel ne sont pas redistribuées.
+
+
+## Actualisation S43 — Audit des 29 estimateurs, C4 et non-tautologie
+- [Rapport S43](README_S43.md), [cumul public](TLog_Recherche_Notes_Cumulatives_S43_Public.md), [audit sélection](AUDIT_PUBLICATION_S43.json).
+- [Campagne_S43_C4_public.zip](Campagne_S43_C4_public.zip), [Campagne_S43_Audits_public.zip](Campagne_S43_Audits_public.zip).
+- [V2.5.5 candidate](TLog_V2_5_5_Candidate_Pipeline_Universel.py) : correctifs numériques ciblés; V2.5.4 demeure disponible. Le nouveau Blackbox original fourni reste séparé, non adopté. Les mesures individuelles ne sont pas redistribuées.
