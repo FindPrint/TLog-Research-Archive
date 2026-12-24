@@ -1,0 +1,596 @@
+{
+  "scope": "Byte-level match across archive top-level logical entries and the published root and nested public ZIP members; not a measure of information missing or access rights. Nested historical payload and aggregated/redacted variants may contain additional equivalent information.",
+  "private_entries": 14482,
+  "exact_normalized_name_and_hash": 4271,
+  "private_entries_with_hash_match_anywhere": 4461,
+  "private_unique_hash_count": 14097,
+  "private_unique_hashes_matched": 4146,
+  "public_zip_count": 30,
+  "public_zip_entries_including_manifest": 5575,
+  "by_campaign": [
+    {
+      "prefix": "S23/",
+      "total_entries": 3,
+      "matched_hash_anywhere": 0,
+      "unmatched_hash_entries": 3,
+      "unmatched_uncompressed_bytes": 483190,
+      "unmatched_extensions": {
+        ".csv": 2,
+        ".py": 1
+      }
+    },
+    {
+      "prefix": "S24/",
+      "total_entries": 63,
+      "matched_hash_anywhere": 31,
+      "unmatched_hash_entries": 32,
+      "unmatched_uncompressed_bytes": 7842271,
+      "unmatched_extensions": {
+        ".png": 14,
+        ".json": 7,
+        ".csv": 6,
+        ".log": 3,
+        ".txt": 1,
+        ".py": 1
+      }
+    },
+    {
+      "prefix": "S25/",
+      "total_entries": 231,
+      "matched_hash_anywhere": 70,
+      "unmatched_hash_entries": 161,
+      "unmatched_uncompressed_bytes": 16726994,
+      "unmatched_extensions": {
+        ".json": 129,
+        ".log": 25,
+        "": 3,
+        ".txt": 2,
+        ".npz": 2
+      }
+    },
+    {
+      "prefix": "S26/",
+      "total_entries": 204,
+      "matched_hash_anywhere": 72,
+      "unmatched_hash_entries": 132,
+      "unmatched_uncompressed_bytes": 21350605,
+      "unmatched_extensions": {
+        ".json": 91,
+        ".log": 33,
+        "": 4,
+        ".txt": 2,
+        ".npz": 2
+      }
+    },
+    {
+      "prefix": "S27/",
+      "total_entries": 546,
+      "matched_hash_anywhere": 71,
+      "unmatched_hash_entries": 475,
+      "unmatched_uncompressed_bytes": 72106238,
+      "unmatched_extensions": {
+        ".json": 430,
+        ".log": 31,
+        ".txt": 4,
+        ".npz": 4,
+        "": 3,
+        ".pkl": 1,
+        ".tsv": 1,
+        ".gz": 1
+      }
+    },
+    {
+      "prefix": "S28/",
+      "total_entries": 503,
+      "matched_hash_anywhere": 75,
+      "unmatched_hash_entries": 428,
+      "unmatched_uncompressed_bytes": 26422168,
+      "unmatched_extensions": {
+        ".json": 342,
+        ".log": 37,
+        ".csv": 31,
+        ".txt": 5,
+        ".m": 4,
+        "": 3,
+        ".npz": 2,
+        ".pkl": 2,
+        ".npy": 2
+      }
+    },
+    {
+      "prefix": "S29/",
+      "total_entries": 724,
+      "matched_hash_anywhere": 57,
+      "unmatched_hash_entries": 667,
+      "unmatched_uncompressed_bytes": 18581050,
+      "unmatched_extensions": {
+        ".json": 628,
+        ".log": 24,
+        ".npy": 4,
+        "": 3,
+        ".npz": 3,
+        ".txt": 3,
+        ".csv": 1,
+        ".pkl": 1
+      }
+    },
+    {
+      "prefix": "S30/",
+      "total_entries": 686,
+      "matched_hash_anywhere": 87,
+      "unmatched_hash_entries": 599,
+      "unmatched_uncompressed_bytes": 20882572,
+      "unmatched_extensions": {
+        ".json": 547,
+        ".log": 28,
+        ".txt": 8,
+        ".npy": 6,
+        "": 4,
+        ".npz": 3,
+        ".csv": 2,
+        ".pkl": 1
+      }
+    },
+    {
+      "prefix": "S31/",
+      "total_entries": 837,
+      "matched_hash_anywhere": 64,
+      "unmatched_hash_entries": 773,
+      "unmatched_uncompressed_bytes": 9693642,
+      "unmatched_extensions": {
+        ".json": 747,
+        ".log": 13,
+        ".txt": 4,
+        ".npy": 3,
+        "": 2,
+        ".csv": 2,
+        ".npz": 2
+      }
+    },
+    {
+      "prefix": "S32/",
+      "total_entries": 1352,
+      "matched_hash_anywhere": 110,
+      "unmatched_hash_entries": 1242,
+      "unmatched_uncompressed_bytes": 39071323,
+      "unmatched_extensions": {
+        ".json": 1194,
+        ".log": 25,
+        ".txt": 16,
+        ".npz": 4,
+        "": 3
+      }
+    },
+    {
+      "prefix": "S33/",
+      "total_entries": 328,
+      "matched_hash_anywhere": 66,
+      "unmatched_hash_entries": 262,
+      "unmatched_uncompressed_bytes": 79075300,
+      "unmatched_extensions": {
+        ".json": 234,
+        ".log": 11,
+        ".txt": 6,
+        ".npz": 6,
+        ".npy": 2,
+        ".docx": 2,
+        "": 1
+      }
+    },
+    {
+      "prefix": "S34/",
+      "total_entries": 538,
+      "matched_hash_anywhere": 87,
+      "unmatched_hash_entries": 451,
+      "unmatched_uncompressed_bytes": 82918775,
+      "unmatched_extensions": {
+        ".json": 420,
+        ".log": 13,
+        ".txt": 9,
+        ".npz": 5,
+        ".npy": 2,
+        ".csv": 1,
+        "": 1
+      }
+    },
+    {
+      "prefix": "S35/",
+      "total_entries": 631,
+      "matched_hash_anywhere": 88,
+      "unmatched_hash_entries": 543,
+      "unmatched_uncompressed_bytes": 41928293,
+      "unmatched_extensions": {
+        ".json": 514,
+        ".txt": 10,
+        ".log": 10,
+        ".npz": 6,
+        ".npy": 2,
+        "": 1
+      }
+    },
+    {
+      "prefix": "S36/",
+      "total_entries": 474,
+      "matched_hash_anywhere": 69,
+      "unmatched_hash_entries": 405,
+      "unmatched_uncompressed_bytes": 41369147,
+      "unmatched_extensions": {
+        ".json": 387,
+        ".txt": 6,
+        ".log": 6,
+        ".npz": 3,
+        ".npy": 2,
+        "": 1
+      }
+    },
+    {
+      "prefix": "S37/",
+      "total_entries": 487,
+      "matched_hash_anywhere": 85,
+      "unmatched_hash_entries": 402,
+      "unmatched_uncompressed_bytes": 53788458,
+      "unmatched_extensions": {
+        ".json": 382,
+        ".txt": 8,
+        ".log": 6,
+        ".npz": 3,
+        ".npy": 2,
+        "": 1
+      }
+    },
+    {
+      "prefix": "S38/",
+      "total_entries": 98,
+      "matched_hash_anywhere": 89,
+      "unmatched_hash_entries": 9,
+      "unmatched_uncompressed_bytes": 5491664,
+      "unmatched_extensions": {
+        ".json": 6,
+        ".txt": 2,
+        ".npy": 1
+      }
+    },
+    {
+      "prefix": "S39/",
+      "total_entries": 80,
+      "matched_hash_anywhere": 71,
+      "unmatched_hash_entries": 9,
+      "unmatched_uncompressed_bytes": 14694733,
+      "unmatched_extensions": {
+        ".json": 5,
+        ".py": 3,
+        ".md": 1
+      }
+    },
+    {
+      "prefix": "S40/",
+      "total_entries": 213,
+      "matched_hash_anywhere": 191,
+      "unmatched_hash_entries": 22,
+      "unmatched_uncompressed_bytes": 14176892,
+      "unmatched_extensions": {
+        ".json": 10,
+        ".py": 4,
+        ".sha256": 3,
+        ".txt": 3,
+        ".md": 2
+      }
+    },
+    {
+      "prefix": "S41/",
+      "total_entries": 243,
+      "matched_hash_anywhere": 201,
+      "unmatched_hash_entries": 42,
+      "unmatched_uncompressed_bytes": 12288831,
+      "unmatched_extensions": {
+        ".log": 23,
+        ".json": 12,
+        ".sha256": 5,
+        ".joblib": 1,
+        ".md": 1
+      }
+    },
+    {
+      "prefix": "S42/",
+      "total_entries": 294,
+      "matched_hash_anywhere": 233,
+      "unmatched_hash_entries": 61,
+      "unmatched_uncompressed_bytes": 14461922,
+      "unmatched_extensions": {
+        ".log": 38,
+        ".json": 13,
+        ".sha256": 6,
+        ".md": 3,
+        ".joblib": 1
+      }
+    },
+    {
+      "prefix": "S43/",
+      "total_entries": 1081,
+      "matched_hash_anywhere": 1015,
+      "unmatched_hash_entries": 66,
+      "unmatched_uncompressed_bytes": 52326096,
+      "unmatched_extensions": {
+        ".log": 36,
+        ".json": 15,
+        ".sha256": 9,
+        ".csv": 3,
+        ".md": 2,
+        ".pkl": 1
+      }
+    },
+    {
+      "prefix": "S44/",
+      "total_entries": 1065,
+      "matched_hash_anywhere": 989,
+      "unmatched_hash_entries": 76,
+      "unmatched_uncompressed_bytes": 31769280,
+      "unmatched_extensions": {
+        ".log": 48,
+        ".json": 13,
+        ".sha256": 7,
+        ".md": 4,
+        ".joblib": 2,
+        ".txt": 1,
+        ".pkl": 1
+      }
+    },
+    {
+      "prefix": "S45/",
+      "total_entries": 3751,
+      "matched_hash_anywhere": 598,
+      "unmatched_hash_entries": 3153,
+      "unmatched_uncompressed_bytes": 31234029,
+      "unmatched_extensions": {
+        ".json": 3086,
+        ".log": 45,
+        ".md": 7,
+        ".sha256": 6,
+        ".txt": 3,
+        ".py": 3,
+        ".joblib": 2,
+        ".pkl": 1
+      }
+    }
+  ],
+  "S45_by_branch": [
+    {
+      "prefix": "S45/universal/",
+      "total_entries": 37,
+      "matched_hash_anywhere": 27,
+      "unmatched_hash_entries": 10,
+      "unmatched_uncompressed_bytes": 14618,
+      "unmatched_extensions": {
+        ".log": 8,
+        ".sha256": 1,
+        ".md": 1
+      }
+    },
+    {
+      "prefix": "S45/blackbox/",
+      "total_entries": 125,
+      "matched_hash_anywhere": 115,
+      "unmatched_hash_entries": 10,
+      "unmatched_uncompressed_bytes": 13372,
+      "unmatched_extensions": {
+        ".log": 9,
+        ".sha256": 1
+      }
+    },
+    {
+      "prefix": "S45/review/",
+      "total_entries": 33,
+      "matched_hash_anywhere": 28,
+      "unmatched_hash_entries": 5,
+      "unmatched_uncompressed_bytes": 3074,
+      "unmatched_extensions": {
+        ".log": 4,
+        ".sha256": 1
+      }
+    },
+    {
+      "prefix": "S45/conditional/",
+      "total_entries": 308,
+      "matched_hash_anywhere": 299,
+      "unmatched_hash_entries": 9,
+      "unmatched_uncompressed_bytes": 9891898,
+      "unmatched_extensions": {
+        ".log": 7,
+        ".sha256": 1,
+        ".pkl": 1
+      }
+    },
+    {
+      "prefix": "S45/relations/",
+      "total_entries": 2925,
+      "matched_hash_anywhere": 43,
+      "unmatched_hash_entries": 2882,
+      "unmatched_uncompressed_bytes": 9699399,
+      "unmatched_extensions": {
+        ".json": 2880,
+        ".sha256": 1,
+        ".log": 1
+      }
+    },
+    {
+      "prefix": "S45/real/",
+      "total_entries": 280,
+      "matched_hash_anywhere": 49,
+      "unmatched_hash_entries": 231,
+      "unmatched_uncompressed_bytes": 8601422,
+      "unmatched_extensions": {
+        ".json": 205,
+        ".log": 12,
+        ".md": 5,
+        ".txt": 3,
+        ".py": 3,
+        ".joblib": 2,
+        ".sha256": 1
+      }
+    },
+    {
+      "prefix": "S45/root/",
+      "total_entries": 43,
+      "matched_hash_anywhere": 37,
+      "unmatched_hash_entries": 6,
+      "unmatched_uncompressed_bytes": 3010246,
+      "unmatched_extensions": {
+        ".log": 4,
+        ".md": 1,
+        ".json": 1
+      }
+    }
+  ],
+  "public_bundles": [
+    {
+      "file": "Campagne_S38_atlas_public.zip",
+      "entries": 90,
+      "compressed_bytes": 3507273
+    },
+    {
+      "file": "Campagne_S39_Voie3_audit.zip",
+      "entries": 17,
+      "compressed_bytes": 67730
+    },
+    {
+      "file": "Campagne_S39_ruptures_public.zip",
+      "entries": 56,
+      "compressed_bytes": 1303091
+    },
+    {
+      "file": "Campagne_S40_Voie3_public.zip",
+      "entries": 192,
+      "compressed_bytes": 6262667
+    },
+    {
+      "file": "Campagne_S41_Calibration_public.zip",
+      "entries": 20,
+      "compressed_bytes": 17784418
+    },
+    {
+      "file": "Campagne_S41_Contradictions_public.zip",
+      "entries": 167,
+      "compressed_bytes": 8219783
+    },
+    {
+      "file": "Campagne_S42_Calibration_public.zip",
+      "entries": 32,
+      "compressed_bytes": 3054885
+    },
+    {
+      "file": "Campagne_S42_Contradictions_public.zip",
+      "entries": 187,
+      "compressed_bytes": 4704992
+    },
+    {
+      "file": "Campagne_S43_Audits_public.zip",
+      "entries": 164,
+      "compressed_bytes": 2800918
+    },
+    {
+      "file": "Campagne_S43_C4_public.zip",
+      "entries": 826,
+      "compressed_bytes": 22347525
+    },
+    {
+      "file": "Campagne_S44_Audit_public.zip",
+      "entries": 44,
+      "compressed_bytes": 1418968
+    },
+    {
+      "file": "Campagne_S44_Blackbox_public.zip",
+      "entries": 27,
+      "compressed_bytes": 202347
+    },
+    {
+      "file": "Campagne_S44_Ising_public.zip",
+      "entries": 83,
+      "compressed_bytes": 7572674
+    },
+    {
+      "file": "Campagne_S44_Reel_public.zip",
+      "entries": 29,
+      "compressed_bytes": 49355
+    },
+    {
+      "file": "Campagne_S44_Reponses_public.zip",
+      "entries": 745,
+      "compressed_bytes": 19813706
+    },
+    {
+      "file": "Campagne_S44_Synthese_public.zip",
+      "entries": 26,
+      "compressed_bytes": 80804
+    },
+    {
+      "file": "Campagne_S44_Universel_public.zip",
+      "entries": 26,
+      "compressed_bytes": 148717
+    },
+    {
+      "file": "Campagne_S45_Audit_public.zip",
+      "entries": 22,
+      "compressed_bytes": 244619
+    },
+    {
+      "file": "Campagne_S45_Blackbox_public.zip",
+      "entries": 111,
+      "compressed_bytes": 2354794
+    },
+    {
+      "file": "Campagne_S45_Conditionnel_public.zip",
+      "entries": 297,
+      "compressed_bytes": 22717972
+    },
+    {
+      "file": "Campagne_S45_Reel_public.zip",
+      "entries": 46,
+      "compressed_bytes": 84510
+    },
+    {
+      "file": "Campagne_S45_Relations_public.zip",
+      "entries": 44,
+      "compressed_bytes": 6069451
+    },
+    {
+      "file": "Campagne_S45_Synthese_public.zip",
+      "entries": 38,
+      "compressed_bytes": 111954
+    },
+    {
+      "file": "Campagne_S45_Universel_public.zip",
+      "entries": 22,
+      "compressed_bytes": 79918
+    },
+    {
+      "file": "Campagnes_S23-S28_audit.zip",
+      "entries": 278,
+      "compressed_bytes": 2428652
+    },
+    {
+      "file": "Campagnes_S29-S33_audit.zip",
+      "entries": 361,
+      "compressed_bytes": 2629787
+    },
+    {
+      "file": "Campagnes_S34-S37_audit.zip",
+      "entries": 338,
+      "compressed_bytes": 6875999
+    },
+    {
+      "file": "Historique_F25_S01-S08_audit.zip",
+      "entries": 390,
+      "compressed_bytes": 3490359
+    },
+    {
+      "file": "Historique_F25_S09-S16_audit.zip",
+      "entries": 438,
+      "compressed_bytes": 1284884
+    },
+    {
+      "file": "Historique_F25_S17-S23_audit.zip",
+      "entries": 459,
+      "compressed_bytes": 1233532
+    }
+  ]
+}

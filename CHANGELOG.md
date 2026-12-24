@@ -1,0 +1,19 @@
+# Journal des jalons / Milestones
+
+Ce journal documentaire n'est pas une publication de nouvelle version des moteurs, ni une réanalyse des données. Les historiques détaillés et conditions d'expérience restent la référence.
+
+| Jalon | Documentation primaire |
+|---|---|
+| S45-PUBLIC | Refonte de navigation, index machine-lisible et distinction des niveaux de preuve ; aucune modification des moteurs |
+| S45 | [Information conditionnelle, relations, gardes numériques](README_S45.md) ; Universel V2.6.1 et Blackbox V7.1 candidates |
+| S44 | [Géométrie des réponses et consolidation](README_S44.md) ; Universel V2.6 et Blackbox V7 candidates |
+| S43 | [Audit des 29 champs et C4](README_S43.md) ; Universel V2.5.5 candidate et originales supplémentaires |
+| S42 | [Qualification des contradictions](README_S42.md) |
+| S41 | [Calibration, faux positifs, identifiabilité](README_S41.md) |
+| S40 | [Audit Voie 3 corrigée](README_S40.md) ; Blackbox R2 |
+| S39 | [Audit Blackbox original](AUDIT_VOIE3_FR.md), [notes cumulatives](TLog_Recherche_Notes_Cumulatives_S39_Public.md) |
+| S38 | [Atlas des invariances](TLog_Recherche_Notes_Cumulatives_S38.md) |
+| S01–S37 | [Historique et archives d'audit](experiments/README.md) ; [notes S37](TLog_Recherche_Notes_Cumulatives_S37.md) |
+| F01–F13 | [Synthèse historique dans les notes cumulatives S45](TLog_Recherche_Notes_Cumulatives_S45_Public.md) ; disponibilité des fichiers de campagne d'origine non établie |
+
+Les [instructions historiques avant refonte](docs/historique/README.md) sont conservées textuellement.

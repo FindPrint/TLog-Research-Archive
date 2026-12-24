@@ -1,0 +1,39 @@
+# Reproduction / Reproducibility
+
+## Les niveaux de preuve
+
+| Niveau | Question | Procédure |
+|---|---|---|
+| Intégrité | Les octets correspondent-ils aux fichiers publiés ? | Manifestes, CRC, hashes |
+| Logiciel | L'outil respecte-t-il les contrats testés ? | CLI, tests, vérifications ciblées |
+| Rejeu numérique | Les mêmes entrées et paramètres rendent-ils les sorties attendues ? | Scripts de campagne et environnement correspondant |
+| Réplication scientifique | Le résultat tient-il sur de nouvelles familles, participants ou instruments ? | Protocole scellé, estimation et validation indépendante |
+
+Ne pas assimiler un niveau au suivant.
+
+## Démarrage reproductible
+
+Voir [les deux démarrages rapides](../README.md) ([English](../README.en.md)) et [les versions exactes](MONOLITHES.md).
+
+Le nouveau point d'entrée standard-library est `reproduce/reproduce.py`. Il fournit une vérification de la publication et une préparation locale dans un répertoire distinct :
+
+```sh
+python reproduce/reproduce.py verify
+python reproduce/reproduce.py prepare --work-dir /tmp/tlog-s45-work
+python reproduce/reproduce.py smoke --work-dir /tmp/tlog-s45-work
+```
+
+Le [guide technique du rejeu](../reproduce/README.md), les [dépendances cibles](../reproduce/requirements.txt) et [versions observées](../reproduce/requirements-observed.txt) décrivent les commandes et leur périmètre. Le test rapide comprend trois rejeux ciblés (C4 mathématique, relations analytiques, et 192 panneaux Blackbox archivés), les tests rapides Universel et Blackbox et un banc synthétique rapide neuf ; il ne couvre pas toute la réserve scientifique. Les versions de dépendances ne constituent pas à elles seules une garantie de reproductibilité bit à bit sur toutes les plateformes.
+
+Les vérifications historiques restent disponibles dans [verify_publication.py](../verify_publication.py). Elles ne sont pas interchangeables avec un rejeu des expériences ni avec une acquisition des données humaines. Pour les changements de manifestes, consulter les audits de publication et le [journal](../CHANGELOG.md).
+
+## Rejouer une campagne
+
+1. Sélectionner la campagne dans [l'index](../experiments/README.md), ou dans son [CSV](../experiments/INDEX.csv).
+2. Vérifier les octets de l'archive publique, extraire dans un dossier de travail séparé et consulter le rapport, le protocole et la recette de reproduction à l'intérieur.
+3. Installer l'environnement requis par le banc (versions Python, bibliothèques, dépendances ou compilateur, paramètres, graines). Documenter les différences de machine et de plateforme.
+4. Si des entrées sont absentes de la sélection publique, les reconstruire à partir du générateur original ou récupérer la version requise auprès des producteurs selon leurs conditions. Ne pas exécuter les fichiers externes non inspectés.
+5. Rejouer d'abord les contrôles ciblés documentés, puis les expériences complètes. Ne pas substituer un calcul réduit au banc complet sans le signaler.
+6. Comparer les fichiers attendus et les métriques ; distinguer parité exacte et écart tolérable. Conserver les échecs ainsi que le nombre d'unités indépendantes, le budget, et les écarts d'environnement.
+
+La publication est une sélection et non la sauvegarde privée exhaustive. Certaines recettes historiques utilisent des fichiers ou dossiers qui ne sont pas publics. Une procédure ne doit pas être déclarée autonome tant que les entrées, dépendances, références et sorties nécessaires ne sont pas disponibles et vérifiées. Ne pas qualifier de « non reproductible » un banc indisponible avant d'établir la cause; préciser l'obstacle et le niveau effectivement vérifié. Le rejeu des expériences réelles dépend de l'acquisition autorisée des données originales et n'est pas implicitement exécuté par une commande de test logiciel.

@@ -1,0 +1,112 @@
+{
+  "source_archive": "TLog_Recherche_Cumulative_S45.zip",
+  "source_archive_sha256": "3e1dd51f7fce2372775fecd75250263e7c9bd5a0b9ac2d44ec43643f29437d8c",
+  "public_base_commit": "662cdcced6a635bccededb4d3aa6573d87df2c5d",
+  "scope": "core",
+  "admitted_extensions": [
+    ".json",
+    ".csv",
+    ".npz",
+    ".npy",
+    ".gz",
+    ".tsv"
+  ],
+  "branch_counts": {
+    "S27/contradictions": {
+      "total_result_entries": 22,
+      "candidate_unmatched": 21,
+      "eligible": 21,
+      "already_public": 1
+    },
+    "S32/guard": {
+      "total_result_entries": 407,
+      "candidate_unmatched": 406,
+      "eligible": 406,
+      "already_public": 1
+    },
+    "S32/bounded": {
+      "total_result_entries": 401,
+      "already_public": 3,
+      "candidate_unmatched": 398,
+      "eligible": 398
+    },
+    "S34/native": {
+      "total_result_entries": 19,
+      "candidate_unmatched": 14,
+      "eligible": 14,
+      "already_public": 5
+    },
+    "S37/native": {
+      "total_result_entries": 25,
+      "candidate_unmatched": 19,
+      "eligible": 19,
+      "already_public": 6
+    },
+    "S33/stress": {
+      "total_result_entries": 9,
+      "already_public": 3,
+      "candidate_unmatched": 6,
+      "eligible": 6
+    },
+    "S31/relational": {
+      "total_result_entries": 107,
+      "candidate_unmatched": 105,
+      "eligible": 105,
+      "already_public": 2
+    },
+    "S45/relations": {
+      "total_result_entries": 2895,
+      "already_public": 15,
+      "candidate_unmatched": 2880,
+      "eligible": 2880
+    }
+  },
+  "excluded_flags": {},
+  "bundles": [
+    {
+      "file": "Evidence_synthetique_core_01.zip",
+      "sha256": "bbcd93513255852d41f297495c04225fb23e42449ed2d358fc7cb0e3ae7ad127",
+      "count": 820,
+      "bytes": 19104864,
+      "original_uncompressed_bytes": 72985227,
+      "groups": {
+        "S27/contradictions": 21,
+        "S32/guard": 406,
+        "S32/bounded": 393
+      }
+    },
+    {
+      "file": "Evidence_synthetique_core_02.zip",
+      "sha256": "32c7b924fb759d3fcc5b81d80aedb5f9d0a5274f8c5dd7ec27511d81aee312d1",
+      "count": 42,
+      "bytes": 17767169,
+      "original_uncompressed_bytes": 93298867,
+      "groups": {
+        "S32/bounded": 5,
+        "S34/native": 14,
+        "S37/native": 19,
+        "S33/stress": 4
+      }
+    },
+    {
+      "file": "Evidence_synthetique_core_03.zip",
+      "sha256": "bb71d2933a90c56ea1cfbba02946914286b9861e5aa1b491f3170ffb918334aa",
+      "count": 2987,
+      "bytes": 9637288,
+      "original_uncompressed_bytes": 18527120,
+      "groups": {
+        "S33/stress": 2,
+        "S31/relational": 105,
+        "S45/relations": 2880
+      }
+    }
+  ],
+  "integrity": {
+    "sha256_against_source_manifest": true,
+    "crc": true,
+    "unique_paths": true,
+    "no_absolute_paths_or_traversal": true,
+    "max_zip_bytes": 22000000
+  },
+  "not_verified": "Other branches, other file extensions, and restricted inputs are outside this selection. No claim of full private-archive publication."
+}

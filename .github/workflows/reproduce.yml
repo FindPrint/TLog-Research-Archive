@@ -1,0 +1,29 @@
+name: Public reproducibility (fast)
+on:
+  workflow_dispatch:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+      PYTHONHASHSEED: '0'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -O tests/test_reproduce.py
+      - run: python reproduce/reproduce.py verify
+      - run: python -m pip install --require-hashes -r reproduce/requirements-linux-x86_64-cp312.sha256.txt
+      - run: python -m pip check
+      # No acquisition of participant data, external data sets, or long banks.
+      - run: python reproduce/reproduce.py smoke --work-dir "${RUNNER_TEMP}/tlog-s45-smoke"

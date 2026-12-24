@@ -1,0 +1,26 @@
+# Monolithes autonomes / Standalone tools
+
+Ces fichiers restent à la racine, sans déplacement ni substitution. Ils forment deux lignées, pas onze outils validés indépendamment en production. Maintenir les outils distincts des expériences et garder les textes théoriques inchangés par défaut.
+
+| Fichier | Lignée | Statut |
+|---|---|---|
+| [Universel V2.6.1](../TLog_V2_6_1_Candidate_Pipeline_Universel.py) | Universel, F1/F2 | Dernière candidate technique S45 ; invariance ciblée, limites géométriques ouvertes |
+| [Blackbox V7.1](../Tlog_Blackbox_V7_1_Candidate.py) | Voie 3 | Dernière candidate technique S45 ; rangs conservateurs, choix du nul et puissance non validés |
+| [Universel V2.6](../TLog_V2_6_Candidate_Pipeline_Universel.py) | Universel | Parent S44 |
+| [Blackbox V7](../Tlog_Blackbox_V7_Candidate.py) | Voie 3 | Parent S44, certains moteurs historiques non portés |
+| [Universel V2.5.5](../TLog_V2_5_5_Candidate_Pipeline_Universel.py) | Universel | Candidate de sécurité numérique S43 |
+| [Universel V2.5.4](../TLog_V2_5_4_Pipeline_Universel.py) | Universel | Référence historique gelée |
+| [Universel V2.5.4 agnostique](../Tlog%20V2%205%204%20Pipeline%20Universel.py.txt) | Universel | Source originale distincte fournie |
+| [Blackbox V6.1](../Tlog%20Blackbox%20%286%29.py.txt) | Voie 3 | Source originale distincte fournie |
+| [Blackbox V6.0](../Tlog%20Blackbox%20%285%29.py) | Voie 3 | Source originale distincte fournie |
+| [Blackbox R2](../Tlog_Blackbox_S40_R2.py) | Voie 3 | Prototype corrigé S40 |
+| [Blackbox V3 originale](../Tlog_Blackbox_original.py) | Voie 3 | Première source auditée S39 |
+
+Les extensions historiques peuvent avoir des dépendances supplémentaires. Les fichiers `.py.txt` sont conservés tels que publiés ; ne pas changer leur nom ou leur extension dans l'historique. Les documents de théorie sont [l'original](../TLog_Theorie_Originale.txt) et [V2.4](../TLog_Theorie_V24.txt).
+
+## Identifiants des candidates S45
+
+- V2.6.1 SHA-256 : `7357aebb361c8d5f1c2c0c31ac6ee44e0fdfb3b137f1cdb3dac2be8680b29e92`.
+- V7.1 SHA-256 : `942aa3a1cd36bc2860f5a9dcb48c8a1cbc8e457fd184acd50555f734cfac03f4`.
+
+Selon [le rapport S45](../README_S45.md), les tests logiciels et certains tests métamorphiques ciblés progressent. Les quasi-simplexes donnent encore des dimensions artificiellement gigantesques pour Levina–Bickel ; une garde fondée sur l'étendue globale peut écarter des voisinages utiles dans un nuage hétérogène. La calibration Blackbox ne garantit pas l'échangeabilité des substituts ni une détection des vraies ruptures. Ces limites sont distinctes de la reproductibilité du code.

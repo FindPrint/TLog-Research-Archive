@@ -1,0 +1,62 @@
+# Disponibilité des données et reproductibilité (S45-PUBLIC)
+
+**Accéder aux données d'origine n'est pas la même chose que redistribuer nos copies.** Ce dépôt décrit les sources, versions, empreintes, scripts de récupération, résultats agrégés et protocoles publics. L'accès à une source tierce peut être gratuit sans autoriser tous les traitements ou toutes les redistributions. Les données mesurées sur des personnes, les prédictions individuelles, les fichiers horodatés et les clés de rapprochement ne sont pas ajoutés par cette refonte. Cela n'interdit pas un rejeu individuel par un auditeur qui obtient les données auprès des dépositaires en respectant leurs conditions.
+
+## 1. Registre des sources
+- [SOURCES.csv](data/SOURCES.csv) : table à filtrer.
+- [SOURCES.json](data/SOURCES.json) : mêmes champs lisibles par machine.
+- [ATTRIBUTIONS.md](ATTRIBUTIONS.md) : auteurs, versions et crédits.
+- [LICENSE_SCOPE.md](LICENSE_SCOPE.md) : périmètre MIT des contributions originales dont l'auteur dispose des droits; aucune licence MIT n'est attribuée aux données de tiers.
+
+Le registre couvre les sources identifiées dans les métadonnées accessibles des bancs réels S25–S45 (S25–S27 : bancs synthétiques/techniques identifiés, aucune nouvelle source réelle recensée), et plusieurs sources plus anciennes S19–S23. S33 à S42 réutilisent certaines sources; une répétition sur la même source ne constitue pas nécessairement une réplication indépendante. Les campagnes historiques F01–S22 ne sont pas des inventaires exhaustifs de provenance. Les références non vérifiées sont explicitement indiquées. Les informations de licence ont été vérifiées sur la page officielle lorsque possible, ou sont marquées comme provenant du protocole archivé / non vérifiées. Elles peuvent évoluer, notamment si une source propose plusieurs versions. Consultez la licence et la version applicable avant téléchargement.
+
+### Catégories
+- **TIERS_REFERENCE** : source tierce référencée; pas de nouvelle copie brute dans cette refonte. Les données non humaines peuvent être candidates à une diffusion ultérieure après inventaire des termes, de la provenance et de la taille.
+- **HUMAIN_NON_REPUBLIE** : fichiers individuels humains ou dérivés au niveau individuel non ajoutés au dépôt; accéder à la source autorisée et reproduire en privé.
+- **MIROIR_HARMONISE_PUBLIC** : copie transformée, explicitement distinguée de l'original et épinglée par révision. Ne pas assimiler les deux.
+- **NON VERIFIEE** : aucun avis sur les droits de redistribution; un lien public ne suffit pas.
+
+Les agrégats publics déjà publiés et les archives historiques sont conservés. Leur présence n'est pas une garantie de confidentialité absolue; l'audit de métadonnées ne constitue pas une certification d'anonymisation.
+
+## 2. Téléchargement explicite, intégrité et stockage privé
+
+```bash
+python data/fetch_source.py --list
+# Ex. source environnementale : lire les conditions de la page source avant validation
+python data/fetch_source.py air_quality --output-dir /chemin/prive/tlog-sources --accept-source-terms
+```
+
+Ce script ne télécharge que les fichiers ayant une URL et une empreinte SHA-256 exacte dans le registre; pas de sélection de données humaines par identifiant ni de publication automatique. Chaque fichier est téléchargé dans un fichier temporaire et comparé à l'empreinte; un échec est explicite, aucune substitution silencieuse. Le chemin de sortie doit être extérieur au dépôt. Le script n'extrait pas les archives. L'empreinte garantit l'identité à la version archivée, pas l'origine ou la validité scientifique de la donnée. L'interface ne collecte pas les fichiers multipartites ni les flux dynamiques; consulter les scripts et protocoles indiqués dans le registre.
+
+Pour un rejeu complet, extraire l'archive publique pertinente dans un dossier de travail isolé et lire son protocole et les dépendances. Lorsque les scripts historiques utilisent des sorties en `/tmp` ou `.private`, les exécuter uniquement dans une copie de travail privée et inspecter au préalable les chemins, entrées et conditions de la source. Ne jamais remplacer les artefacts gelés du dépôt.
+
+## 3. S43–S45 : source exacte et réserve privée
+
+| Campagne | Source utilisée | Source primaire | Intégrité et réserve |
+|---|---|---|---|
+| S43 | HF `josefheidler/har_gait_adults_2023-lendt`, révision `e22b4040d0dfd7d7694a3054f96d4d54cfdb57dd` | Zenodo Lendt v1.0.0, DOI 10.5281/zenodo.17629131 | Empreintes LFS de la copie harmonisée, et MD5 de la source primaire annoncé, pas d'équivalence binaire. L'accès direct Zenodo a retourné 403 lors de la campagne. |
+| S44 | HF `aicognition/mrsd-exo-ankle`, révision `28cd14a6e123c8eb8bfb47c5ef01ba29e55bd402` | Camargo, Mendeley v2 (trois parties), voir registre | Empreintes LFS de la version transformée. Documentation et protocole de la source réelle. |
+| S45 | PhysioNet Katmah 1.0.0, puis Tai Chi 1.0.2 | Les mêmes sources officielles | Contrôle à partir des SHA256SUMS publiés par le producteur : 222 et 164 acquisitions vérifiées lors de S45; aucune copie individuelle ajoutée à la refonte. |
+
+La copie harmonisée S43 utilise une sélection à 20 Hz et un côté dominant inféré; S44 est une préparation dérivée en formats organisés. Le jeu S45 Katmah sert à l'apprentissage initial et à la réserve gelée. Tai Chi est un transfert externe sur un contexte de mesure distinct. L'existence d'une référence de source n'autorise pas à modifier les partitions de réserve après examen des résultats.
+
+Références de rejeu (les archives sont historiques, ne pas les modifier) :
+- `Campagne_S43_Audits_public.zip`, dossier `S43/real` : `python fetch.py --split DEV --data /chemin/prive/s43`, puis HELD uniquement conformément au protocole; `SOURCE_FR.md` et `SOURCE_CHECK_PUBLIC.json`. 
+- `Campagne_S44_Reel_public.zip`, dossier `S44/real` : `python fetch.py DEV`, puis `HELD` conformément au scellement indiqué dans le protocole. La source et ses droits figurent dans le registre.
+- `Campagne_S45_Reel_public.zip`, dossier `S45/real` : `PUBLIC_RECONSTITUTION_FR.md`, `SOURCES_FR.md`, `PUBLIC_REDACTION_MAP.json`, `prepare_public_replay.py`, `replay_public.json` constituent le contrat de redaction et de préparation du rejeu. `fetch.py DEV` / `HELD`, `fetch_parallel.py HELD` selon le protocole gelé. Préserver les sceaux du modèle entre développement et réserve.
+
+**Redaction S45** : l'original et ses empreintes restent conservés dans l'archive privée. Les scripts publics et documents concernés sont transformés explicitement d'après la carte de redaction; la comparaison littérale d'une clé individuelle a été remplacée par une comparaison d'empreinte SHA-256. Une empreinte déterministe n'est pas une anonymisation; ne pas essayer d'en reconstruire l'identifiant, ne pas publier de table de correspondance ou signal individuel. Les contrôles déclarés par le kit public portent sur la reconstruction et l'intégrité de la copie publique (13/13 lors du contrôle antérieur), **pas** sur un rejeu complet des bancs humains depuis un clone frais. La refonte n'affirme pas un tel rejeu.
+
+## 4. Ce qui n'est pas public, et pourquoi
+
+- Données originales ou dérivées au niveau individuel, identifiants pseudonymisés, métadonnées de suivi, horodatages, cartes privées de sélection et de correspondance : minimisation de la diffusion et respect des conditions des déposants.
+- Archive privée cumulative exacte : conservation séparée pour audit autorisé. Elle n'est pas identique aux archives publiques sélectionnées.
+- Données tierces volumineuses : évitons de les recopier sans besoin; un registre et des liens avec empreintes permettent de repartir des sources.
+- Source ou licence non qualifiée : rester en mode référence tant que le périmètre de diffusion n'a pas été établi.
+- Les données synthétiques propres au projet peuvent être publiées avec leur générateur, seeds et protocole si elles ne contiennent pas de traces du réel. L'outil et les campagnes restent séparés.
+
+La transparence scientifique implique la disponibilité du protocole, du code, de la provenance, des résultats négatifs et des limitations, pas la publication automatique d'informations personnelles. L'objectif suit l'esprit des principes FAIR ([Wilkinson et al., 2016](https://doi.org/10.1038/sdata.2016.18)); une ressource peut être accessible sous conditions plutôt qu'en accès sans restriction.
+
+## 5. Contrôle de cette refonte
+
+Le 24 décembre 2026, les 22 références de chemins de scripts/protocoles existants ont été vérifiées dans les archives publiques de référence. Le téléchargement d'essai UCI Air Quality (environ 1,5 Mo) a réussi avec l'utilitaire ci-dessus et correspond à l'empreinte attendue `d4a64013fb385288a8a48d9d193ca7079b2e1bbddf6f8d458feb8c08ab2b8a2a`. Les autres téléchargements massifs ne sont pas relancés par ce contrôle. L'entrée RepoIMU est une référence à un banc dérivé, et non un nouveau dataset indépendant; le nombre de lignes du registre n'est ni un nombre de cohortes indépendantes ni un nombre de validations réussies.
