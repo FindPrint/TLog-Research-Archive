@@ -37,3 +37,7 @@ Les vérifications historiques restent disponibles dans [verify_publication.py](
 6. Comparer les fichiers attendus et les métriques ; distinguer parité exacte et écart tolérable. Conserver les échecs ainsi que le nombre d'unités indépendantes, le budget, et les écarts d'environnement.
 
 La publication est une sélection et non la sauvegarde privée exhaustive. Certaines recettes historiques utilisent des fichiers ou dossiers qui ne sont pas publics. Une procédure ne doit pas être déclarée autonome tant que les entrées, dépendances, références et sorties nécessaires ne sont pas disponibles et vérifiées. Ne pas qualifier de « non reproductible » un banc indisponible avant d'établir la cause; préciser l'obstacle et le niveau effectivement vérifié. Le rejeu des expériences réelles dépend de l'acquisition autorisée des données originales et n'est pas implicitement exécuté par une commande de test logiciel.
+
+## S46 / V3.0
+
+Reproduire les contrats logiciels avec `python TLog_V3_0_Universel.py --verify`, `--selftest-unified`, `--selftest-all`. Le bootstrap S45 demeure figé, distinct des campagnes S46. Les nouvelles preuves S46 contiennent leurs scripts et protocoles; les résultats privés et données individuelles tierces ne sont pas dans la sélection. Les bibliothèques supplémentaires de la compatibilité historique sont facultatives et listées par `--doctor`.

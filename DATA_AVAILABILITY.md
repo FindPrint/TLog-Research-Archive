@@ -60,3 +60,7 @@ La transparence scientifique implique la disponibilité du protocole, du code, d
 ## 5. Contrôle de cette refonte
 
 Le 24 décembre 2026, les 22 références de chemins de scripts/protocoles existants ont été vérifiées dans les archives publiques de référence. Le téléchargement d'essai UCI Air Quality (environ 1,5 Mo) a réussi avec l'utilitaire ci-dessus et correspond à l'empreinte attendue `d4a64013fb385288a8a48d9d193ca7079b2e1bbddf6f8d458feb8c08ab2b8a2a`. Les autres téléchargements massifs ne sont pas relancés par ce contrôle. L'entrée RepoIMU est une référence à un banc dérivé, et non un nouveau dataset indépendant; le nombre de lignes du registre n'est ni un nombre de cohortes indépendantes ni un nombre de validations réussies.
+
+## S46 — source réelle nouvelle
+
+Sokas et al., [PhysioNet 1.0.0 (DOI 10.13026/mp8k-7p27)](https://doi.org/10.13026/mp8k-7p27), source CC BY-NC-SA 4.0. Les résultats agrégés et les scripts de reconstruction originaux sont dans [la campagne S46 réelle](Campagne_S46_Reel_public.zip). Les sources brutes, identifiants/valeurs individuelles et modèles sérialisés sont exclus; protocoles, partitions reproductibles et vérification des empreintes sont documentés.

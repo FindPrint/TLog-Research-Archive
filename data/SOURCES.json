@@ -438,5 +438,25 @@
     "notes": "Transfert externe depuis modèles gelés Katmah. EMG brut et footswitch 1500 Hz, environnement distinct. Les droits sur base et les contenus/individus ne se confondent pas.",
     "direct_download_url": "",
     "sha256": ""
+  },
+  {
+    "id": "sokas_frailty",
+    "campaigns": "S46",
+    "title": "Wearable-based signals during physical exercises from patients with frailty after open-heart surgery",
+    "attribution": "Sokas et al. (2022), PhysioNet",
+    "primary_url": "https://physionet.org/content/wearable-exercise-frailty/1.0.0/",
+    "doi": "10.13026/mp8k-7p27",
+    "used_source": "PhysioNet 1.0.0, 6MWT accelerometer and clinical distance reference",
+    "version": "1.0.0",
+    "license": "CC BY-NC-SA 4.0 (source), original scripts MIT",
+    "license_evidence": "See S46 source audit; official page, license caveat documented",
+    "access": "PUBLIC_SOURCE_ORIGIN",
+    "redistribution_category": "HUMAIN_NON_REPUBLIE",
+    "checksums": "201/201 producer file SHA verified; reconstruct via S46 scripts; no individual data redistributed",
+    "public_archive": "Campagne_S46_Reel_public.zip",
+    "reproduction_reference": "S46/real/REPRODUCTION_FR.md",
+    "notes": "Independent cohort, gait distance/360 seconds not stride cadence; 33 DEV,34 HELD. No clinical validation.",
+    "direct_download_url": "",
+    "sha256": ""
   }
 ]

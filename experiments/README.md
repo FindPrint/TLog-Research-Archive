@@ -97,3 +97,7 @@ Les anciennes sélections regroupent des pièces d'audit, parfois sans toutes le
 - **Synthèse** : `S45/root/README_S45.md`.
 
 Voir le [guide de reproduction](../docs/REPRODUCTION.md). Les données réelles originales, les résultats par participant, les modèles sérialisés et les journaux peuvent suivre des règles d'accès différentes ; les licences et les exclusions ne doivent pas être confondues. Toute nouvelle publication de résultats individuels doit respecter leur régime de droits et la confidentialité des personnes.
+
+## S46 — outil unifié, contexte, géométrie et nuls
+
+[Rapport S46](../README_S46.md), [guide](../GUIDE_V3_FR.md), [audit de sélection](../AUDIT_PUBLICATION_S46.json). Les archives de campagne conservent le code, les protocoles, les résultats synthétiques et agrégés autorisés. Le code courant V3.0 est hors archive. Aucune donnée individuelle de la source tierce PhysioNet n’est redistribuée.

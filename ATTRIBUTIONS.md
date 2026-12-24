@@ -26,3 +26,7 @@ Les versions et attributions ci-dessous complètent le [registre](data/SOURCES.j
 - **S45 — Tai Chi, Physiological Complexity, and Healthy Aging – Gait** : Wayne, Gow, Hausdorff, Peng, Lipsitz, Ahn, Novak & Manor (2021). [Source](https://physionet.org/content/taichidb/1.0.2/). Version utilisée : `1.0.2`. Licence déclarée/état : ODC Attribution 1.0. Référence : 10.13026/gq9q-rr81. [Source utilisée](https://physionet.org/files/taichidb/1.0.2/).
 
 Pour les contenus sous CC BY 4.0, conserver les attributions, la référence, la [licence](https://creativecommons.org/licenses/by/4.0/) et les modifications documentées. Pour CC BY-NC 4.0, voir [licence](https://creativecommons.org/licenses/by-nc/4.0/) et conditions de la source. Pour ODC Attribution, consulter [licence](https://opendatacommons.org/licenses/by/1-0/). Ne pas interpréter ces indications comme un avis juridique.
+
+## S46 — Sokas et al. (2022)
+
+[Wearable-based signals during physical exercises from patients with frailty after open-heart surgery](https://doi.org/10.13026/mp8k-7p27), PhysioNet 1.0.0, licence source CC BY-NC-SA 4.0. Le contenu original de TLog reste MIT, sans requalification des droits tiers. Voir la provenance et les limites dans [S46 réel](Campagne_S46_Reel_public.zip).

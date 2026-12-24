@@ -1,0 +1,80 @@
+{
+  "source": "S46 complete private research, reviewed public subset",
+  "scope": "synthetic/code/aggregate only; source clinical records, per participant results and serialized models excluded. Original user multi-axis source included only if author approves explicit selection.",
+  "monolith_sha256": "c8f2169e5b5c3f1e3625e4b251e9def2dc8ec82387f9ee764641f2fc4716b9df",
+  "bundles": [
+    {
+      "file": "Campagne_S46_Architecture_public.zip",
+      "bytes": 636710,
+      "sha256": "fcc382b51a80d749d12fd557bab76a11d5c220142282d4a48c543798a0d8cefd",
+      "members": 34,
+      "proofs": 33
+    },
+    {
+      "file": "Campagne_S46_MultiAxes_public.zip",
+      "bytes": 315343,
+      "sha256": "d6148f14dd36295f1c497a95e4c538155852b205ac623ae19b2a83e2ebeb517b",
+      "members": 34,
+      "proofs": 33
+    },
+    {
+      "file": "Campagne_S46_Loupe_public.zip",
+      "bytes": 2920672,
+      "sha256": "30a2a36591e4068840b8f8b5b3247999cd70b7f668cd1420e034fc4f6e4018b4",
+      "members": 68,
+      "proofs": 67
+    },
+    {
+      "file": "Campagne_S46_Geometrie_public.zip",
+      "bytes": 973289,
+      "sha256": "f3458b6870fc5f32c32deb0c865b83d3d4905559a218bfe6cd22dc9542d7c1be",
+      "members": 65,
+      "proofs": 64
+    },
+    {
+      "file": "Campagne_S46_Periodique_public.zip",
+      "bytes": 7363570,
+      "sha256": "98cddcedd408cb23c3e32e3d4e06cf68352be808e2d48851a93496bbe07ca851",
+      "members": 1011,
+      "proofs": 1010
+    },
+    {
+      "file": "Campagne_S46_Reel_public.zip",
+      "bytes": 53821,
+      "sha256": "998e2cc6641cba4a071b31a35d88d052b05a91257dd2829daead584cc3946b98",
+      "members": 24,
+      "proofs": 23
+    },
+    {
+      "file": "Campagne_S46_Audit_public.zip",
+      "bytes": 17882,
+      "sha256": "e6023b056fad8c03f84c85ade35bb40590ef6432cd1d643e30fe3b7d6fb99f29",
+      "members": 14,
+      "proofs": 13
+    },
+    {
+      "file": "Campagne_S46_Synthese_public.zip",
+      "bytes": 390915,
+      "sha256": "cb08128e54d1daf45fc37a9430d3f1484f0dc8831bbb5eaf663ea3aad4c1dbfb",
+      "members": 31,
+      "proofs": 30
+    },
+    {
+      "file": "Campagne_S46_Ising_Classique_public.zip",
+      "bytes": 1880872,
+      "sha256": "15057d361d554da89715ad3db330d1328ab03147b27ed6ca1ca679cc3fd27075",
+      "members": 10,
+      "proofs": 9
+    },
+    {
+      "file": "Campagne_S46_Ising_Quantique_public.zip",
+      "bytes": 3526275,
+      "sha256": "f04e3bbc7d2ae62efc338bb4e30a5e9a4d90fcaff81f655a41cd7fd3cb5f8c05",
+      "members": 7,
+      "proofs": 6
+    }
+  ],
+  "total_members": 1298,
+  "total_proofs": 1288,
+  "public_markdown_sha256": "2e10e12c44eea0b80418fada774abdbae38ffb596c2c326fc90b4aa6b9fdccca"
+}

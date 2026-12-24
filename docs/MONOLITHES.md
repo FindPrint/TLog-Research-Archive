@@ -1,6 +1,10 @@
+# Outil courant unifié V3.0 candidate — S46
+
+[Monolithe Python universel](../TLog_V3_0_Universel.py), SHA-256 `c8f2169e5b5c3f1e3625e4b251e9def2dc8ec82387f9ee764641f2fc4716b9df`. [Guide](../GUIDE_V3_FR.md), [rapport](../README_S46.md). Les onze anciens codes ci-dessous sont archivés comme références historiques et non onze outils opérationnels.
+
 # Monolithes autonomes / Standalone tools
 
-Ces fichiers restent à la racine, sans déplacement ni substitution. Ils forment deux lignées, pas onze outils validés indépendamment en production. Maintenir les outils distincts des expériences et garder les textes théoriques inchangés par défaut.
+Ces fichiers restent à la racine, sans déplacement ni substitution. Ils forment deux lignées historiques réunies dans la V3.0, pas onze outils opérationnels validés. Maintenir la distribution V3.0 distincte des expériences et garder les textes théoriques inchangés par défaut.
 
 | Fichier | Lignée | Statut |
 |---|---|---|

@@ -1,3 +1,7 @@
+# S46 — 24 décembre 2026
+
+V3.0 candidate unique (F1/F2/F3, multi-axes, loupe), deux réparations PCA, qualification d’entrées/sorties, résultats positifs et négatifs indépendants. Aucune adoption d’une loi universelle. Les onze sources antérieures et la théorie ne changent pas.
+
 # Journal des jalons / Milestones
 
 Ce journal documentaire n'est pas une publication de nouvelle version des moteurs, ni une réanalyse des données. Les historiques détaillés et conditions d'expérience restent la référence.

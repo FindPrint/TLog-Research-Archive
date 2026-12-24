@@ -1,22 +1,24 @@
+> **Current standalone tool (S46): [TLog V3.0 candidate](TLog_V3_0_Universel.py)**. The former V2.6.1 and Blackbox V7.1 remain archived references. The only active distribution is a readable single Python file; experiments and results remain separate. [S46 report (French)](README_S46.md) · [User guide](GUIDE_V3_FR.md).
+
 # TLog / UNIVERSAL_LOG — research on dynamic information
 
 [Français](README.md) · [Experiment index](experiments/README.md) · [Tool versions](docs/MONOLITHES.md) · [Changelog](CHANGELOG.md) · [Tool catalog](tools/README.md) · [Citation](CITATION.cff) · [Historical snapshots](docs/RELEASES.md) · [Data availability](DATA_AVAILABILITY.md) · [Sources and attribution](ATTRIBUTIONS.md)
 
-Research project by TagPrint / FindPrint. Scientific status: **F25-S45 (24 December 2026)**. This documentation refactor does not constitute a new scientific experiment and does not change the theory, code or experimental results.
+Research project by TagPrint / FindPrint. Scientific status: **F25-S46 (24 December 2026)**. S46 integrates F1/F2/F3 and exploratory diagnostics in a single new candidate; all prior sources and original theory are preserved.
 
 ## Start here
 
 | Purpose | File |
 |---|---|
 | Historical universal-tool reference | [V2.5.4 (.py)](TLog_V2_5_4_Pipeline_Universel.py) |
-| Latest standalone technical candidate | [Universal V2.6.1 (.py)](TLog_V2_6_1_Candidate_Pipeline_Universel.py) |
-| Latest exploratory third-way candidate | [Blackbox V7.1 (.py)](Tlog_Blackbox_V7_1_Candidate.py) |
+| **Current standalone tool** | [Unified V3.0 candidate (.py)](TLog_V3_0_Universel.py) · [Guide](GUIDE_V3_FR.md) |
+| Historical parent candidates | [Universal V2.6.1](TLog_V2_6_1_Candidate_Pipeline_Universel.py) · [Blackbox V7.1](Tlog_Blackbox_V7_1_Candidate.py) |
 | Theory | [Original](TLog_Theorie_Originale.txt) · [V2.4](TLog_Theorie_V24.txt) |
-| Latest scientific report (French) | [S45](README_S45.md) |
-| Cumulative notes (French) | [Public S45 notes](TLog_Recherche_Notes_Cumulatives_S45_Public.md) |
+| Latest scientific report (French) | [S46](README_S46.md) |
+| Cumulative notes (French) | [Public S46 notes](TLog_Recherche_Notes_Cumulatives_S46_Public.md) |
 | Protocols, data, results and code | [Experiment index](experiments/README.md) · [CSV](experiments/INDEX.csv) |
 
-Each standalone tool is one Python file, not a dependency-free program. Scientific experiments and replay scripts are kept separate from the tools. Historical versions remain in place.
+The current standalone tool is a single Python file requiring NumPy and SciPy, not a dependency-free program. Scientific experiments and replay scripts are kept separate from the tools. Historical versions remain in place.
 
 ## Quick start
 
@@ -24,15 +26,17 @@ From the repository root, using Python 3.11 or the original environment specifie
 
 ```sh
 python -m pip install numpy scipy
-python TLog_V2_6_1_Candidate_Pipeline_Universel.py --verify
-python TLog_V2_6_1_Candidate_Pipeline_Universel.py --doctor
-python TLog_V2_6_1_Candidate_Pipeline_Universel.py --selftest-fast
-python Tlog_Blackbox_V7_1_Candidate.py --selftest
+python TLog_V3_0_Universel.py --verify
+python TLog_V3_0_Universel.py --doctor
+python TLog_V3_0_Universel.py --selftest-unified
+python TLog_V3_0_Universel.py --help-all
 ```
 
 This checks software contracts, not scientific validity. This minimal installation does not provide all of the packages and exact versions used by historical experiments. See the [reproduction guide](docs/REPRODUCTION.md).
 
 ## Scientific scope and current evidence
+
+S46 corrects targeted numerical issues in the two PCA definitions and protects input paths. Contextual associations may be created or removed by conditioning. No general adoption of higher-order contradictions, oscillatory nulls or C4 predictive value is established. The independent inertial experiment uses average walking speed, not cadence. See [S46 report](README_S46.md).
 
 Historical formula: `T_log(n,d) = (d−4) ln(n)`. Four theoretical classes: saturation (C1), criticality (C2), divergence (C3), null/reference (C4). The 29 fields, F1/F2 paths, and exploratory Blackbox examine disagreements among observations and estimators against controls and null models.
 

@@ -27,3 +27,5 @@ jobs:
       - run: python -m pip check
       # No acquisition of participant data, external data sets, or long banks.
       - run: python reproduce/reproduce.py smoke --work-dir "${RUNNER_TEMP}/tlog-s45-smoke"
+      - run: python TLog_V3_0_Universel.py --verify
+      - run: python TLog_V3_0_Universel.py --selftest-unified --output "${RUNNER_TEMP}/tlog-v3-tests.json"

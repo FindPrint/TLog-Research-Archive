@@ -2,21 +2,21 @@
 
 [English](README.en.md) · [Index des expériences](experiments/README.md) · [Versions](docs/MONOLITHES.md) · [Historique](CHANGELOG.md) · [Catalogue des fichiers](tools/README.md) · [Comment citer](CITATION.cff) · [Instantanés historiques](docs/RELEASES.md) · [Données et accès](DATA_AVAILABILITY.md) · [Sources et licences](ATTRIBUTIONS.md)
 
-Projet de recherche de TagPrint / FindPrint. État scientifique : **F25-S45 (24 décembre 2026)**. Cette refonte documentaire ne constitue pas une nouvelle campagne scientifique et ne modifie aucune théorie, aucun monolithe ni aucun résultat d'expérience.
+Projet de recherche de TagPrint / FindPrint. État scientifique : **F25-S46 (24 décembre 2026)**. S46 réunit les voies F1/F2/F3 et les nouveaux diagnostics dans une candidate V3.0 unique. Les anciennes sources et la théorie originale demeurent intègres.
 
 ## Commencer ici
 
 | Besoin | Fichier |
 |---|---|
 | Outil universel de référence historique | [V2.5.4 (.py)](TLog_V2_5_4_Pipeline_Universel.py) |
-| Dernière candidate technique autonome | [Universel V2.6.1 (.py)](TLog_V2_6_1_Candidate_Pipeline_Universel.py) |
-| Dernière candidate de la troisième voie | [Blackbox V7.1 (.py)](Tlog_Blackbox_V7_1_Candidate.py) |
+| **Outil courant unique** | [TLog V3.0 candidate (.py)](TLog_V3_0_Universel.py) · [Guide](GUIDE_V3_FR.md) |
+| Parents historiques S45 | [Universel V2.6.1](TLog_V2_6_1_Candidate_Pipeline_Universel.py) · [Blackbox V7.1](Tlog_Blackbox_V7_1_Candidate.py) |
 | Théorie | [Originale](TLog_Theorie_Originale.txt) · [V2.4](TLog_Theorie_V24.txt) |
-| Dernier rapport scientifique | [S45](README_S45.md) |
-| Notes cumulatives | [Corpus public S45](TLog_Recherche_Notes_Cumulatives_S45_Public.md) |
+| Dernier rapport scientifique | [S46](README_S46.md) |
+| Notes cumulatives | [Corpus public S46](TLog_Recherche_Notes_Cumulatives_S46_Public.md) |
 | Campagnes, protocoles, données et codes | [Index des expériences](experiments/README.md) · [CSV](experiments/INDEX.csv) |
 
-Les deux outils autonomes sont livrés séparément. Chaque moteur tient dans un seul fichier Python, mais nécessite ses bibliothèques Python installées. Les campagnes scientifiques, leurs résultats et leurs scripts de rejeu sont distincts de ces moteurs. Les versions historiques restent disponibles à leur emplacement d'origine.
+V3.0 est l'unique outil courant, en un seul fichier Python lisible avec NumPy/SciPy installés. Les versions parentes sont des références historiques; les modes F1/F2/F3 gardent des conventions distinctes quand leurs grandeurs ne sont pas équivalentes. Les campagnes scientifiques, leurs résultats et leurs scripts de rejeu sont distincts de ces moteurs. Les versions historiques restent disponibles à leur emplacement d'origine.
 
 ## Démarrage rapide
 
@@ -24,10 +24,10 @@ Depuis la racine d'un clone du dépôt, avec Python 3.11 ou l'environnement hist
 
 ```sh
 python -m pip install numpy scipy
-python TLog_V2_6_1_Candidate_Pipeline_Universel.py --verify
-python TLog_V2_6_1_Candidate_Pipeline_Universel.py --doctor
-python TLog_V2_6_1_Candidate_Pipeline_Universel.py --selftest-fast
-python Tlog_Blackbox_V7_1_Candidate.py --selftest
+python TLog_V3_0_Universel.py --verify
+python TLog_V3_0_Universel.py --doctor
+python TLog_V3_0_Universel.py --selftest-unified
+python TLog_V3_0_Universel.py --help-all
 ```
 
 Ces commandes vérifient des contrats logiciels, pas la validité physique de TLog. Les dépendances et versions nécessaires au rejeu des campagnes ne sont pas toutes couvertes par cette installation minimale ; voir [la procédure de reproduction](docs/REPRODUCTION.md) et les environnements propres aux bancs.
@@ -39,6 +39,8 @@ La formule historique est `T_log(n,d) = (d−4) ln(n)`, avec n > 1 pour les inte
 La formule, le seuil 4 et la relation entre classes et régimes physiques restent à valider par domaine. À n fixe, la formule n'ajoute pas d'information indépendante de d. Une dimension de courbe, une dimension de nuage, une mesure spectrale et une complexité dynamique ne sont pas automatiquement commensurables. Un rejet de nul n'est pas une preuve de changement physique, ni une preuve de causalité.
 
 **Bilan S45 :** 0/4 critères principaux confirmés sur l'information conditionnelle de C4, pas de gain robuste de transfert sur les sources EMG, gains relationnels locaux sans validation générale de l'ordre latent. Aucune classe C5/C6 ni nouvelle phase d'Ising démontrée. Les corrections numériques des deux candidates sont réelles sur les bancs testés, mais certaines géométries et certains nuls restent insuffisamment qualifiés. Tous ces résultats, y compris les échecs, sont conservés. [Lire les résultats, limites et suite proposée](README_S45.md).
+
+**Bilan S46 :** deux réparations PCA numériques qualifiées, absence de validation du gain conditionnel de C4 en inertiel indépendant, dépendances artificielles par conditionnement et limites du nul oscillatoire. Nouvelle cartographie multi-axes exploratoire, aucune adoption scientifique générale. [Rapport S46](README_S46.md).
 
 ## Accès aux preuves et reproduction
 
