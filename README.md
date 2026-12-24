@@ -84,3 +84,12 @@ Après chaque campagne validée, actualiser le monolithe seulement si un changem
 - [Rapport S43](README_S43.md), [cumul public](TLog_Recherche_Notes_Cumulatives_S43_Public.md), [audit sélection](AUDIT_PUBLICATION_S43.json).
 - [Campagne_S43_C4_public.zip](Campagne_S43_C4_public.zip), [Campagne_S43_Audits_public.zip](Campagne_S43_Audits_public.zip).
 - [V2.5.5 candidate](TLog_V2_5_5_Candidate_Pipeline_Universel.py) : correctifs numériques ciblés; V2.5.4 demeure disponible. Le nouveau Blackbox original fourni reste séparé, non adopté. Les mesures individuelles ne sont pas redistribuées.
+
+
+## Complément S43 — trois sources originales (publication explicitement autorisée le 24 décembre 2026)
+
+- [Blackbox V6.0-calibrated-matrix](Tlog%20Blackbox%20%285%29.py) : `083d7e329cb5dac6f09e6be0151a9f608e7d814f2eb861023cf3522ff3ae9203`.
+- [Blackbox V6.1-agnostic-pregate](Tlog%20Blackbox%20%286%29.py.txt) : `08a5b59b295fd615ec616beb605e19cd91681d045b0ae94fcdf71add86da3cb7`.
+- [Universel V2.5.4 agnostique (07B modifiée)](Tlog%20V2%205%204%20Pipeline%20Universel.py.txt) : `faa7a0012c7c1accfbc22ada979888ac1f7d43a514abacc064c7a4a21cc46f52`.
+
+Fichiers transmis par l’auteur et conservés à l’octet près, avec noms d’origine distincts (les fichiers .py.txt peuvent être enregistrés localement comme .py). L'audit S43 a été gelé avant cette autorisation ; ses mentions initiales de conservation privée décrivent le périmètre historique de la première publication et non le statut présent des trois sources. Leur présence ne constitue ni une adoption opérationnelle, ni une validation scientifique, ni une licence nouvelle. V2.5.4 de référence, V2.5.5 candidate et Blackbox R2 restent séparés. Les données individuelles et les autres sources tierces exclues restent privées.
