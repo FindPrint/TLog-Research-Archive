@@ -1,6 +1,6 @@
 # TLog / UNIVERSAL_LOG — archive scientifique
 
-Projet de recherche de **TagPrint / Zackary Drasse-Ménard (FindPrint)**. État de référence : **V2.5.4, campagne F25-S39, décembre 2026**.
+Projet de recherche de **TagPrint / Zackary Drasse-Ménard (FindPrint)**. État de référence : **V2.5.4, campagne F25-S40, décembre 2026**.
 
 ## Outil universel
 - [Monolithe Python autonome V2.5.4](TLog_V2_5_4_Pipeline_Universel.py) : C1–C4, 29 champs, voies F1/F2, diagnostics, axes orientés. Il n'embarque pas les campagnes.
@@ -58,3 +58,10 @@ Après chaque campagne validée, actualiser le monolithe seulement si un changem
 - Prototype non validé : 13 tests natifs sur 13 réussis, mais défaut de déballage du plongement univarié, fuite temporelle, alertes stationnaires, et limites des nuls et de la stabilité numérique. Aucun changement ni fusion dans V2.5.4.
 - Les mentions historiques de conservation privée dans les pièces de preuve reflètent leur état lors de l'audit. Leur publication a ensuite été explicitement autorisée par l'auteur le 23 décembre 2026. L'original et les preuves sont conservés à l'octet.
 - La publication n'est pas une approbation scientifique, ni une licence logicielle nouvelle. L'archive privée exhaustive et les données tierces hors périmètre restent distinctes.
+
+
+## Actualisation S40 — Blackbox candidate Voie 3 corrigée
+
+- [Blackbox R2, v3.1.1](Tlog_Blackbox_S40_R2.py), monolithe de recherche indépendant. SHA-256 `852b271394b57191249e70166bbdaed1e9ea328d55e16ab5b4d462a3bb6a9bb1`.
+- [Rapport S40](README_S40.md), [rapport cumulatif public](TLog_Recherche_Notes_Cumulatives_S40_Public.md), [archive des preuves sélectionnées](Campagne_S40_Voie3_public.zip), [audit de sélection](AUDIT_PUBLICATION_S40.json).
+- V2.5.4 et Blackbox original intacts. R1 défectueuse conservée dans les preuves, R2 corrigée et réévaluée sans ajustement de seuils. Causalité logicielle améliorée ; pas de validation opérationnelle ni de classe physique nouvelle. L’archive publique est une sélection contrôlée, distincte de l’archive privée exhaustive ; elle contient son propre manifeste. Les manifestes internes complets et données dérivées non redistribuées ne sont pas nécessairement inclus ; pour rejouer les résultats réels, récupérer le jeu de données d’origine selon le protocole.

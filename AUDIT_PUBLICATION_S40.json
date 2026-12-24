@@ -1,0 +1,58 @@
+{
+  "campaign": "S40",
+  "selected_entries": 191,
+  "excluded_entries": 12,
+  "excluded": [
+    [
+      "S40/blackbox/dev_report_r2.txt",
+      "runtime path in log; documented in public report"
+    ],
+    [
+      "S40/blackbox/historical_stderr.txt",
+      "runtime path in log; documented in public report"
+    ],
+    [
+      "S40/real/RAPPORT_FR.md",
+      "real per-window records or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S40/real/metrics.json",
+      "real per-window records or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S40/real/prefix_candidate.json",
+      "real per-window records or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S40/real/candidate_DEV.json",
+      "real per-window records or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S40/real/prefix_original.json",
+      "real per-window records or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S40/real/original_DEV.json",
+      "real per-window records or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S40/real/original_HELD.json",
+      "real per-window records or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S40/real/candidate_HELD.json",
+      "real per-window records or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S40/real/native_DEV.json",
+      "real per-window records or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S40/real/native_HELD.json",
+      "real per-window records or non-whitelisted evidence kept separate"
+    ]
+  ],
+  "bundle_sha256": "c1d6344896ecdbb1071023ba2a5eadaa32d8cc203d6399785263e8c0658b6f2f",
+  "scope": "Original candidate plus correction history and audited S40 selected evidence; real participant-level data and private cumulative archive not published.",
+  "parent_public_commit": "fe9f4a69e7fee4944734093d8062a3503e6e8d49"
+}
