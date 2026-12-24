@@ -1,0 +1,19 @@
+# Instantanés historiques et releases / Historical snapshots and releases
+
+Les commits originaux constituent des identifiants de version immuables. L'historique public ci-dessous est extrait du journal Git exact avant refonte. Les anciens instantanés ne sont pas réécrits ; aucune référence ne prétend être un DOI ou une review scientifique. [CSV machine-readable](RELEASE_HISTORY.csv). Les tags et releases GitHub sont des commodités d'accès supplémentaires, pas des validations.
+
+| État historique | Commit immuable |
+|---|---|
+| S45 — information conditionnelle et sécurité numérique | [662cdcced6](https://github.com/FindPrint/TLog-Research-Archive/commit/662cdcced6a635bccededb4d3aa6573d87df2c5d) |
+| S44 — géométrie des réponses et deux monolithes candidats | [2a984184a0](https://github.com/FindPrint/TLog-Research-Archive/commit/2a984184a049af80d98e9220a7a2a04a63060f44) |
+| S43 : publication des trois sources originales | [2240ec9043](https://github.com/FindPrint/TLog-Research-Archive/commit/2240ec9043177c6c812fcbba8ea4fd664e695d90) |
+| S43 : audit des 29 estimateurs, C4 et falsification | [ae75da7c08](https://github.com/FindPrint/TLog-Research-Archive/commit/ae75da7c0819741078e1b6dda4cdf7cac02ebdc9) |
+| S42 : qualification des contradictions et audit numérique | [b6acdaa767](https://github.com/FindPrint/TLog-Research-Archive/commit/b6acdaa767ae07b324b0b70ec23e35792f4ac933) |
+| S41 : qualifier les contradictions et la résolution des tests | [dd4b059373](https://github.com/FindPrint/TLog-Research-Archive/commit/dd4b0593737f59d13995a47af47da8adafbddf6b) |
+| S40 : Blackbox R2, causalité et falsification de la Voie 3 | [88ecac8796](https://github.com/FindPrint/TLog-Research-Archive/commit/88ecac87962ec6fa3400105e6a12e0f9ba08bc7c) |
+| S39 : contradictions et audit public Blackbox (Voie 3 candidate) | [fe9f4a69e7](https://github.com/FindPrint/TLog-Research-Archive/commit/fe9f4a69e7fee4944734093d8062a3503e6e8d49) |
+| S38 : atlas des invariances et sensibilités | [0706f16a06](https://github.com/FindPrint/TLog-Research-Archive/commit/0706f16a0684c86b6dbe7e6930e368413096ea37) |
+| Publier le socle TLog V2.5.4 et le dossier audité S01–S37 | [40845ff7ad](https://github.com/FindPrint/TLog-Research-Archive/commit/40845ff7ad76e8c47a300683ae4f0de2ce42fd4c) |
+| Initial commit | [f2e0e40ae3](https://github.com/FindPrint/TLog-Research-Archive/commit/f2e0e40ae3db70fc4f63df9f47ecc81085a71886) |
+
+Pour les nouveaux travaux, citer la version de l’outil, le commit exact, la campagne et son rapport, voir [CITATION.cff](../CITATION.cff). Pour les données tierces, citer la version/DOI du producteur en plus de TLog. Les releases éventuelles sont des instantanés versionnés de l’archive publique, jamais la sauvegarde privée ni une validation de théorie. Aucun DOI n’est attribué ici sans dépôt d’un objet dans un service d’archivage.

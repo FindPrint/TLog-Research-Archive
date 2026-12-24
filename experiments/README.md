@@ -1,0 +1,99 @@
+# Index des expériences / Experiment index
+
+Ce catalogue indexe les **fichiers effectivement accessibles dans la sélection publique**, et non tous les fichiers de la recherche privée. Les membres ZIP ci-dessous ne constituent pas des liens GitHub autonomes : ouvrir l'archive, puis chercher le chemin intérieur. Les rapports cumulés documentent d'autres résultats et trajectoires que la sélection physique. Les autres dépôts P/PDAC, Collatz, V8 etc. ne sont pas déclarés présents dans cette archive.
+
+[CSV machine-lisible](INDEX.csv) : 58 entrées, treize campagnes antérieures F01–F13 documentées dans les notes (pas de paquet individuel vérifié) et F25-S01 à F25-S45. Le champ `public_bundles` liste les ZIP à la racine, le champ `report_members` les chemins effectivement recensés à l'intérieur (séparés par `;`, le préfixe `archive::` identifie le conteneur). `source_reference` renvoie à une synthèse publique. `outcome_not_reverified` signifie que le résultat individuel n'a pas été contrôlé dans cette refonte ; jamais que l'expérience a réussi ou échoué. `not_full_replay_in_public_refactor` indique que l'index ne certifie pas un rejeu intégral.
+
+## Historique antérieur
+
+| Période | Preuves accessibles et limites |
+|---|---|
+| F01–F09 | [Notes cumulatives S45](../TLog_Recherche_Notes_Cumulatives_S45_Public.md) : échec des règles universelles C2/C4, dépendance observationnelle ; disponibilité complète des campagnes d'origine et rejeu individuel non établis ici |
+| F10–F13 | [Notes cumulatives S45](../TLog_Recherche_Notes_Cumulatives_S45_Public.md) : observation de second ordre et limites d'identifiabilité ; mêmes limites d'accès |
+| F25-S01–S08 | [Historique F25 S01–S08](../Historique_F25_S01-S08_audit.zip) |
+| F25-S09–S16 | [Historique F25 S09–S16](../Historique_F25_S09-S16_audit.zip) |
+| F25-S17–S23 | [Historique F25 S17–S23](../Historique_F25_S17-S23_audit.zip) |
+| S23–S28 | [Campagnes S23–S28](../Campagnes_S23-S28_audit.zip) ; S23 est également documentée dans l'historique précédent |
+| S29–S33 | [Campagnes S29–S33](../Campagnes_S29-S33_audit.zip) |
+| S34–S37 | [Campagnes S34–S37](../Campagnes_S34-S37_audit.zip) |
+
+Les anciennes sélections regroupent des pièces d'audit, parfois sans toutes les entrées ou dépendances originales. [Inventaire S23](../INVENTAIRE_HISTORIQUE_S23.json) ; [notes S37](../TLog_Recherche_Notes_Cumulatives_S37.md).
+
+## Campagnes récentes
+
+### S38
+
+[TLog_Recherche_Notes_Cumulatives_S38.md](../TLog_Recherche_Notes_Cumulatives_S38.md) — Réponses dépendantes des instruments; pas d’adoption.
+
+- [Campagne_S38_atlas_public.zip](../Campagne_S38_atlas_public.zip) (90 entrées ZIP, manifeste(s) compris).
+
+### S39
+
+[TLog_Recherche_Notes_Cumulatives_S39_Public.md](../TLog_Recherche_Notes_Cumulatives_S39_Public.md) — Effacement des ruptures affines par normalisation séparée; limites du Blackbox.
+
+- [Campagne_S39_Voie3_audit.zip](../Campagne_S39_Voie3_audit.zip) (17 entrées ZIP, manifeste(s) compris).
+- [Campagne_S39_ruptures_public.zip](../Campagne_S39_ruptures_public.zip) (56 entrées ZIP, manifeste(s) compris).
+
+### S40
+
+[README_S40.md](../README_S40.md) — Correction temporelle de R2; pas de gain robuste.
+
+- [Campagne_S40_Voie3_public.zip](../Campagne_S40_Voie3_public.zip) (192 entrées ZIP, manifeste(s) compris).
+
+### S41
+
+[README_S41.md](../README_S41.md) — Contrôles de faux positifs insuffisants; pas d’adoption.
+
+- [Campagne_S41_Calibration_public.zip](../Campagne_S41_Calibration_public.zip) (20 entrées ZIP, manifeste(s) compris).
+- [Campagne_S41_Contradictions_public.zip](../Campagne_S41_Contradictions_public.zip) (167 entrées ZIP, manifeste(s) compris).
+
+### S42
+
+[README_S42.md](../README_S42.md) — Défaut Levina–Bickel reproduit; critères comparatifs non confirmés.
+
+- [Campagne_S42_Calibration_public.zip](../Campagne_S42_Calibration_public.zip) (32 entrées ZIP, manifeste(s) compris).
+- [Campagne_S42_Contradictions_public.zip](../Campagne_S42_Contradictions_public.zip) (187 entrées ZIP, manifeste(s) compris).
+
+### S43
+
+[README_S43.md](../README_S43.md) — Redondances exactes; piste C4 brute non confirmée.
+
+- [Campagne_S43_Audits_public.zip](../Campagne_S43_Audits_public.zip) (164 entrées ZIP, manifeste(s) compris).
+- [Campagne_S43_C4_public.zip](../Campagne_S43_C4_public.zip) (826 entrées ZIP, manifeste(s) compris).
+
+### S44
+
+[README_S44.md](../README_S44.md) — Gains locaux des 29 champs; transfert non confirmé, C4 directionnelle.
+
+- [Campagne_S44_Audit_public.zip](../Campagne_S44_Audit_public.zip) (44 entrées ZIP, manifeste(s) compris).
+- [Campagne_S44_Blackbox_public.zip](../Campagne_S44_Blackbox_public.zip) (27 entrées ZIP, manifeste(s) compris).
+- [Campagne_S44_Ising_public.zip](../Campagne_S44_Ising_public.zip) (83 entrées ZIP, manifeste(s) compris).
+- [Campagne_S44_Reel_public.zip](../Campagne_S44_Reel_public.zip) (29 entrées ZIP, manifeste(s) compris).
+- [Campagne_S44_Reponses_public.zip](../Campagne_S44_Reponses_public.zip) (745 entrées ZIP, manifeste(s) compris).
+- [Campagne_S44_Synthese_public.zip](../Campagne_S44_Synthese_public.zip) (26 entrées ZIP, manifeste(s) compris).
+- [Campagne_S44_Universel_public.zip](../Campagne_S44_Universel_public.zip) (26 entrées ZIP, manifeste(s) compris).
+
+### S45
+
+[README_S45.md](../README_S45.md) — 0/4 critères C4; relations locales; pas de nouvelle classe, transfert EMG non confirmé.
+
+- [Campagne_S45_Audit_public.zip](../Campagne_S45_Audit_public.zip) (22 entrées ZIP, manifeste(s) compris).
+- [Campagne_S45_Blackbox_public.zip](../Campagne_S45_Blackbox_public.zip) (111 entrées ZIP, manifeste(s) compris).
+- [Campagne_S45_Conditionnel_public.zip](../Campagne_S45_Conditionnel_public.zip) (297 entrées ZIP, manifeste(s) compris).
+- [Campagne_S45_Reel_public.zip](../Campagne_S45_Reel_public.zip) (46 entrées ZIP, manifeste(s) compris).
+- [Campagne_S45_Relations_public.zip](../Campagne_S45_Relations_public.zip) (44 entrées ZIP, manifeste(s) compris).
+- [Campagne_S45_Synthese_public.zip](../Campagne_S45_Synthese_public.zip) (38 entrées ZIP, manifeste(s) compris).
+- [Campagne_S45_Universel_public.zip](../Campagne_S45_Universel_public.zip) (22 entrées ZIP, manifeste(s) compris).
+
+
+## S45 : chemins d'entrée à l'intérieur des archives
+
+- **Universel** : `S45/universal/RAPPORT_S45_UNIVERSEL_FR.md`.
+- **Blackbox** : `S45/blackbox/README.md`, `S45/blackbox/RAPPORT_S45_BLACKBOX_V7_1.md`.
+- **Conditionnel C4** : `S45/conditional/README_REPRODUCTION.md`, `S45/conditional/RAPPORT_S45_CONDITIONNEL_FR.md`.
+- **Relations** : `S45/relations/README_REPRODUCTION.md`, `S45/relations/RAPPORT_S45_RELATIONS_FR.md`.
+- **Réel** : `S45/real/RAPPORT_S45_REEL_FR.md`.
+- **Audit indépendant** : `S45/review/README_REPRODUCTION.md`, `S45/review/RAPPORT_S45_AUDIT_INDEPENDANT_FR.md`.
+- **Synthèse** : `S45/root/README_S45.md`.
+
+Voir le [guide de reproduction](../docs/REPRODUCTION.md). Les données réelles originales, les résultats par participant, les modèles sérialisés et les journaux peuvent suivre des règles d'accès différentes ; les licences et les exclusions ne doivent pas être confondues. Toute nouvelle publication de résultats individuels doit respecter leur régime de droits et la confidentialité des personnes.

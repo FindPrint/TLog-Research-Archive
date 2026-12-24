@@ -1,0 +1,162 @@
+{
+  "source_archive": "TLog_Recherche_Cumulative_S45.zip",
+  "source_archive_sha256": "3e1dd51f7fce2372775fecd75250263e7c9bd5a0b9ac2d44ec43643f29437d8c",
+  "public_base_commit": "662cdcced6a635bccededb4d3aa6573d87df2c5d",
+  "scope": "extra",
+  "admitted_extensions": [
+    ".json",
+    ".csv",
+    ".npz",
+    ".npy",
+    ".gz",
+    ".tsv"
+  ],
+  "branch_counts": {
+    "S25/contradictions": {
+      "total_result_entries": 18,
+      "candidate_unmatched": 15,
+      "eligible": 15,
+      "already_public": 3
+    },
+    "S26/loupe": {
+      "total_result_entries": 20,
+      "candidate_unmatched": 19,
+      "eligible": 19,
+      "already_public": 1
+    },
+    "S28/replication": {
+      "total_result_entries": 13,
+      "candidate_unmatched": 12,
+      "eligible": 12,
+      "already_public": 1
+    },
+    "S29/relations": {
+      "total_result_entries": 7,
+      "already_public": 2,
+      "candidate_unmatched": 5,
+      "eligible": 5
+    },
+    "S30/relational_choice": {
+      "total_result_entries": 11,
+      "already_public": 2,
+      "candidate_unmatched": 9,
+      "eligible": 9
+    },
+    "S33/native": {
+      "total_result_entries": 19,
+      "candidate_unmatched": 15,
+      "eligible": 15,
+      "already_public": 4
+    },
+    "S34/stress": {
+      "total_result_entries": 9,
+      "already_public": 5,
+      "candidate_unmatched": 4,
+      "eligible": 4
+    },
+    "S35/native": {
+      "total_result_entries": 30,
+      "candidate_unmatched": 25,
+      "eligible": 25,
+      "already_public": 5
+    },
+    "S35/stress": {
+      "total_result_entries": 6,
+      "already_public": 3,
+      "candidate_unmatched": 3,
+      "eligible": 3
+    },
+    "S36/native": {
+      "total_result_entries": 26,
+      "candidate_unmatched": 21,
+      "eligible": 21,
+      "already_public": 5
+    },
+    "S38/native": {
+      "total_result_entries": 16,
+      "already_public": 16
+    },
+    "S39/native": {
+      "total_result_entries": 12,
+      "already_public": 12
+    },
+    "S40/native": {
+      "total_result_entries": 47,
+      "already_public": 47
+    },
+    "S41/calibration": {
+      "total_result_entries": 12,
+      "already_public": 12
+    },
+    "S41/causal": {
+      "total_result_entries": 11,
+      "already_public": 11
+    },
+    "S42/atlas": {
+      "total_result_entries": 28,
+      "already_public": 28
+    },
+    "S43/c4": {
+      "total_result_entries": 794,
+      "already_public": 794
+    },
+    "S44/responses": {
+      "total_result_entries": 727,
+      "already_public": 727
+    },
+    "S45/conditional": {
+      "total_result_entries": 259,
+      "already_public": 259
+    }
+  },
+  "excluded_flags": {},
+  "bundles": [
+    {
+      "file": "Evidence_synthetique_extra_01.zip",
+      "sha256": "8ddb575f6f13d6b3f0ee06579f20a188b2270b7f7af9d021c71c935f9e77270d",
+      "count": 76,
+      "bytes": 15457168,
+      "original_uncompressed_bytes": 74649276,
+      "groups": {
+        "S25/contradictions": 15,
+        "S26/loupe": 19,
+        "S28/replication": 12,
+        "S29/relations": 5,
+        "S30/relational_choice": 9,
+        "S33/native": 15,
+        "S34/stress": 1
+      }
+    },
+    {
+      "file": "Evidence_synthetique_extra_02.zip",
+      "sha256": "8c2335c5024ff42941d5cae68b5ce2b58f97ad9a0b1e44ddf65abb92d51bcd6c",
+      "count": 22,
+      "bytes": 18985159,
+      "original_uncompressed_bytes": 28349548,
+      "groups": {
+        "S34/stress": 3,
+        "S35/native": 19
+      }
+    },
+    {
+      "file": "Evidence_synthetique_extra_03.zip",
+      "sha256": "8267f49d8714bc4d3b1b9974cabe9539835b46dac0034511e682e9e02fdb9582",
+      "count": 30,
+      "bytes": 8735146,
+      "original_uncompressed_bytes": 46008617,
+      "groups": {
+        "S35/native": 6,
+        "S35/stress": 3,
+        "S36/native": 21
+      }
+    }
+  ],
+  "integrity": {
+    "sha256_against_source_manifest": true,
+    "crc": true,
+    "unique_paths": true,
+    "no_absolute_paths_or_traversal": true,
+    "max_zip_bytes": 22000000
+  },
+  "not_verified": "Other branches, other file extensions, and restricted inputs are outside this selection. No claim of full private-archive publication."
+}
