@@ -1,0 +1,226 @@
+{
+  "campaign": "S41",
+  "selected_entries": 185,
+  "excluded_entries": 51,
+  "excluded": [
+    [
+      "S41/atlas/report_numbers.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/native.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/replay_analysis.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/fallback_analysis.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/full_analysis.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/fallback_flux.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/full_regimes.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/axes_original.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/parity.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/candidate.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/f2.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/fallback_dedup.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/priority_f2_resume.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/priority_f2.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/priority_native.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/full_dedup.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/full_flux.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/priority_axes_original.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/priority_axes_R2.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/replay_samples.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/held_reference.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/atlas/original.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/causal/run.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/ising/replay_axes.log",
+      "runtime log; documented in report"
+    ],
+    [
+      "S41/ising/replay.log",
+      "local runtime path; results remain in private archive"
+    ],
+    [
+      "S41/ising/optimized.log",
+      "local runtime path; results remain in private archive"
+    ],
+    [
+      "S41/ising/parity.log",
+      "local runtime path; results remain in private archive"
+    ],
+    [
+      "S41/ising/run.log",
+      "local runtime path; results remain in private archive"
+    ],
+    [
+      "S41/real/reduced/replay_eval/private_predictions.json",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/reduced/private_models.joblib",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/replay_dev.log",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/replay_held.log",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/reduced/private_partition.json",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/reduced/replay_HELD.json",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/reduced/private_HELD.json",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/fallback_dev.log",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/adapter.log",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/reduced/private_F2_DEV.json",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/reduced/replay_eval/RESULTATS_AGREGES.json",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/reduced/private_F2_HELD.json",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/reduced/partial_private_F2_HELD.json",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/reduced/partial_private_HELD.json",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/reduced/replay_DEV.json",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/reduced/partial_private_DEV.json",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/reduced/model_seal.json",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/reduced/private_predictions.json",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/dev.log",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/source_crc.log",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/reduced/private_DEV.json",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/reduced/partial_private_F2_DEV.json",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ],
+    [
+      "S41/real/reduced/RESULTATS_AGREGES.json",
+      "real per-record data or non-whitelisted evidence kept separate"
+    ]
+  ],
+  "bundle_sha256": "c4046d5529cac6c58d208c9e8b591f00baec5815cc5ebe76f2239e465aef177b",
+  "bundles": {
+    "Campagne_S41_Contradictions_public.zip": {
+      "entries": 166,
+      "sha256": "c4046d5529cac6c58d208c9e8b591f00baec5815cc5ebe76f2239e465aef177b",
+      "bytes": 8219783
+    },
+    "Campagne_S41_Calibration_public.zip": {
+      "entries": 19,
+      "sha256": "8fea8f7d9ca80f42e48d35a56df0bde3eb0996916c5bed5bbd549f5da569c034",
+      "bytes": 17784418
+    }
+  },
+  "scope": "Audited selected evidence; real individual derived records and private cumulative archive not published.",
+  "parent_public_commit": "88ecac87962ec6fa3400105e6a12e0f9ba08bc7c"
+}

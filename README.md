@@ -1,6 +1,6 @@
 # TLog / UNIVERSAL_LOG — archive scientifique
 
-Projet de recherche de **TagPrint / Zackary Drasse-Ménard (FindPrint)**. État de référence : **V2.5.4, campagne F25-S40, décembre 2026**.
+Projet de recherche de **TagPrint / Zackary Drasse-Ménard (FindPrint)**. État de référence : **V2.5.4, campagne F25-S41, décembre 2026**.
 
 ## Outil universel
 - [Monolithe Python autonome V2.5.4](TLog_V2_5_4_Pipeline_Universel.py) : C1–C4, 29 champs, voies F1/F2, diagnostics, axes orientés. Il n'embarque pas les campagnes.
@@ -65,3 +65,9 @@ Après chaque campagne validée, actualiser le monolithe seulement si un changem
 - [Blackbox R2, v3.1.1](Tlog_Blackbox_S40_R2.py), monolithe de recherche indépendant. SHA-256 `852b271394b57191249e70166bbdaed1e9ea328d55e16ab5b4d462a3bb6a9bb1`.
 - [Rapport S40](README_S40.md), [rapport cumulatif public](TLog_Recherche_Notes_Cumulatives_S40_Public.md), [archive des preuves sélectionnées](Campagne_S40_Voie3_public.zip), [audit de sélection](AUDIT_PUBLICATION_S40.json).
 - V2.5.4 et Blackbox original intacts. R1 défectueuse conservée dans les preuves, R2 corrigée et réévaluée sans ajustement de seuils. Causalité logicielle améliorée ; pas de validation opérationnelle ni de classe physique nouvelle. L’archive publique est une sélection contrôlée, distincte de l’archive privée exhaustive ; elle contient son propre manifeste. Les manifestes internes complets et données dérivées non redistribuées ne sont pas nécessairement inclus ; pour rejouer les résultats réels, récupérer le jeu de données d’origine selon le protocole.
+
+
+## Actualisation S41 — Qualifier les contradictions
+
+- [Rapport S41](README_S41.md), [rapport cumulatif public](TLog_Recherche_Notes_Cumulatives_S41_Public.md), [preuves atlas, causalité, Ising et réel](Campagne_S41_Contradictions_public.zip), [preuves calibration rétrospective](Campagne_S41_Calibration_public.zip), [audit de sélection](AUDIT_PUBLICATION_S41.json).
+- Outil universel V2.5.4 et Blackbox original/R2 intacts. Les nouvelles calibrations restent expérimentales. Les données individuelles de la campagne réelle restent distinctes ; consulter le protocole pour récupération de la source.
