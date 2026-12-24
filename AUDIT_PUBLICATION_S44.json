@@ -1,0 +1,370 @@
+{
+  "campaign": "S44",
+  "selected_entries": 973,
+  "excluded_entries": 81,
+  "excluded": [
+    [
+      "S44/universal/TLog_V2_6_Candidate_Pipeline_Universel.py",
+      "candidate separately selected as standalone"
+    ],
+    [
+      "S44/universal/agnostic.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/universal/all_tests.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/universal/cli.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/universal/cli_time.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/universal/technical_reserve.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/blackbox/Tlog_Blackbox_V7_Candidate.py",
+      "candidate separately selected as standalone"
+    ],
+    [
+      "S44/blackbox/bench.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/blackbox/bench_initial_aborted.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/blackbox/contracts.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/blackbox/replay.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/blackbox/selftest.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/responses/CAL.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/FIT.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/HELD_base.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/HELD_candidate.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/HELD_candidate_resume.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/V7_CAL.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/V7_FIT.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/V7_HELD.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/V7_analyze.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/V7_freeze.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/V7_replay.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/analyze_base.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/analyze_candidate.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/candidate_CAL.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/candidate_FIT.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/candidate_parity.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/candidate_resume.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/freeze_base.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/freeze_candidate.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/parity.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/replay_base.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/replay_candidate.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/responses/typed_replay.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/ising/frozen_models_base.joblib",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/ising/frozen_models_candidate.joblib",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/ising/held_replay.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/real/AUTORISATION_REPRISE.txt",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/README_REPRO_FR.md",
+      "local runtime path in artifact"
+    ],
+    [
+      "S44/real/SOURCE_README.md",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/compute_dev.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/compute_held.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/download_dev.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/download_held.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/download_held_reprise.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/evaluate.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/figshare.json",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/fit.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/hf_info.json",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/parity.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/parity_function.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/private/DEV.json",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/private/DEV_download.json",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/private/DEV_supplement.json",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/private/EVALUATION_FIRST.sha256",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/private/HELD.json",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/private/HELD_TRANSFER_PARTIAL_HASHES.json",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/private/HELD_download.json",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/private/HELD_supplement.json",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/private/MODELS.pkl",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/private/PREDICTIONS.json",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/replay_dev.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/replay_evaluation.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/replay_evaluation_check.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/replay_held.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/supplement_dev.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/real/supplement_held.log",
+      "individual third-party measurements or non-whitelisted evidence"
+    ],
+    [
+      "S44/review/REPRODUCTION.md",
+      "local runtime path in artifact"
+    ],
+    [
+      "S44/review/U255.json",
+      "local runtime path in artifact"
+    ],
+    [
+      "S44/review/U260cli.json",
+      "local runtime path in artifact"
+    ],
+    [
+      "S44/review/probe_v7_typed.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/review/run_bb60.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/review/run_bb61.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/review/run_r2.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/review/run_u255.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/review/run_u260.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/review/run_u260cli.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/review/run_u260replay.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/review/run_v7.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ],
+    [
+      "S44/review/run_v7replay.log",
+      "runtime logs/cache or serialized model, retained privately"
+    ]
+  ],
+  "bundles": {
+    "Campagne_S44_Universel_public.zip": {
+      "entries": 25,
+      "sha256": "737420c2090c752ec072b608d848ebd190c64f4b89cee979e210e535330026cd",
+      "bytes": 148717
+    },
+    "Campagne_S44_Blackbox_public.zip": {
+      "entries": 26,
+      "sha256": "d3c4fc272840579e822e0f6689784f7b7fb88657f1b781a33975a2eb9f0c7819",
+      "bytes": 202347
+    },
+    "Campagne_S44_Reponses_public.zip": {
+      "entries": 744,
+      "sha256": "1ca6a23611b9512bd0ba8393b81ee8eb5fe9a027031ff3b73473d5072ed1ee3d",
+      "bytes": 19813706
+    },
+    "Campagne_S44_Ising_public.zip": {
+      "entries": 82,
+      "sha256": "bc15d9f3b1b8d0096b94b36946abab661bbb6b15a14f72536c708825450d04a7",
+      "bytes": 7572674
+    },
+    "Campagne_S44_Reel_public.zip": {
+      "entries": 28,
+      "sha256": "30699f818e8f8098612951f28332244e0934dff828fbfd7edc068649623aaa0a",
+      "bytes": 49355
+    },
+    "Campagne_S44_Audit_public.zip": {
+      "entries": 43,
+      "sha256": "3dd9367b327e353f4f32b1f8ca026daf3454ba603ac4864887e959a25c67ffd2",
+      "bytes": 1418968
+    },
+    "Campagne_S44_Synthese_public.zip": {
+      "entries": 25,
+      "sha256": "97810917e8ddd607f23c1cd6604456643d3fc1c02145cae36d9b0f2e7878beb0",
+      "bytes": 80804
+    }
+  },
+  "scope": "Audited public research selection; private full archive and individual third-party measures excluded.",
+  "parent_public_commit": "2240ec9043177c6c812fcbba8ea4fd664e695d90"
+}
