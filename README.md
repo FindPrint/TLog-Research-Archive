@@ -1,6 +1,6 @@
 # TLog / UNIVERSAL_LOG — archive scientifique
 
-Projet de recherche de **TagPrint / Zackary Drasse-Ménard (FindPrint)**. État de référence : **V2.5.4, campagne F25-S44, décembre 2026**.
+Projet de recherche de **TagPrint / Zackary Drasse-Ménard (FindPrint)**. État de référence : **V2.5.4, campagne F25-S45, décembre 2026**.
 
 ## Outil universel
 - [Monolithe Python autonome V2.5.4](TLog_V2_5_4_Pipeline_Universel.py) : C1–C4, 29 champs, voies F1/F2, diagnostics, axes orientés. Il n'embarque pas les campagnes.
@@ -99,3 +99,9 @@ Fichiers transmis par l’auteur et conservés à l’octet près, avec noms d�
 - [Rapport S44](README_S44.md), [cumul public](TLog_Recherche_Notes_Cumulatives_S44_Public.md), [audit sélection](AUDIT_PUBLICATION_S44.json).
 - [Campagne_S44_Universel_public.zip](Campagne_S44_Universel_public.zip), [Campagne_S44_Blackbox_public.zip](Campagne_S44_Blackbox_public.zip), [Campagne_S44_Reponses_public.zip](Campagne_S44_Reponses_public.zip), [Campagne_S44_Ising_public.zip](Campagne_S44_Ising_public.zip), [Campagne_S44_Reel_public.zip](Campagne_S44_Reel_public.zip), [Campagne_S44_Audit_public.zip](Campagne_S44_Audit_public.zip), [Campagne_S44_Synthese_public.zip](Campagne_S44_Synthese_public.zip).
 - [Universel V2.6 candidate](TLog_V2_6_Candidate_Pipeline_Universel.py) et [Blackbox V7 candidate](Tlog_Blackbox_V7_Candidate.py), séparés. Toutes les références originales restent accessibles. Les mesures individuelles ne sont pas redistribuées.
+
+
+## Actualisation S45 — Information conditionnelle, relations et gardes numériques
+- [Rapport S45](README_S45.md), [cumul public](TLog_Recherche_Notes_Cumulatives_S45_Public.md), [audit sélection](AUDIT_PUBLICATION_S45.json).
+- [Campagne_S45_Universel_public.zip](Campagne_S45_Universel_public.zip), [Campagne_S45_Blackbox_public.zip](Campagne_S45_Blackbox_public.zip), [Campagne_S45_Conditionnel_public.zip](Campagne_S45_Conditionnel_public.zip), [Campagne_S45_Relations_public.zip](Campagne_S45_Relations_public.zip), [Campagne_S45_Reel_public.zip](Campagne_S45_Reel_public.zip), [Campagne_S45_Audit_public.zip](Campagne_S45_Audit_public.zip), [Campagne_S45_Synthese_public.zip](Campagne_S45_Synthese_public.zip).
+- [Universel V2.6.1 candidate](TLog_V2_6_1_Candidate_Pipeline_Universel.py) et [Blackbox V7.1 candidate](Tlog_Blackbox_V7_1_Candidate.py), séparés. Toutes les références originales restent accessibles. Les mesures individuelles ne sont pas redistribuées.
