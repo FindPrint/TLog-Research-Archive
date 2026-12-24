@@ -1,0 +1,297 @@
+{
+  "campaign": "S42",
+  "selected_entries": 217,
+  "excluded_entries": 69,
+  "excluded": [
+    [
+      "S42/calibration/REPRODUIRE.md",
+      "local runtime path in artifact"
+    ],
+    [
+      "S42/calibration/fit.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/calibration/held.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/calibration/replay.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/atlas/F2.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/atlas/analysis.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/atlas/analysis_replay.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/atlas/axis.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/atlas/blackbox_axis_replay.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/atlas/contract_audit.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/atlas/mock_test.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/atlas/native.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/atlas/native_replay.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/atlas/original.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/atlas/original_axis.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/atlas/r2.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/atlas/r2_axis.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/ising/ablation_audit.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/ising/ablation_initial.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/ising/ablation_log_initial2.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/ising/analysis.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/ising/diagnostic_extrapolation.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/ising/levina_guard_witness.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/ising/levina_tie_witness.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/ising/loupe.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/ising/parity.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/ising/physics_checks.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/ising/replay.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/ising/replay_loupe.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/ising/run.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/ising/witness.log",
+      "runtime logs or cache"
+    ],
+    [
+      "S42/real/REPRODUCTION_FR.md",
+      "local runtime path in artifact"
+    ],
+    [
+      "S42/real/SOURCE_EXTRA_PRIVATE.json",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/SOURCE_PRIVATE.json",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/adapter.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/annotation_boundary.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/cal.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/dev.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/evaluate.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/fetch.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/fetch_extra.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/finalize.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/fit.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/fit_reduced.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/gel_check.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/held.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/native_parity.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/pilot.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/pilot_reduced.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/private/CAL.json",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/private/CAL_PRIVATE.json",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/private/DEV.json",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/private/HELD.json",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/private/MODEL_SEAL.json",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/private/partition_private.json",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/private/predictions_private.json",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/private/private_models.joblib",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/private/replay_CAL_audit.json",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/private/replay_pool_CAL.json",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/private/replay_pool_DEV.json",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/private/replay_pool_HELD.json",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/replay_audit_cal.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/replay_cal.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/replay_eval.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/replay_fit.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/replay_pool_cal.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/replay_pool_dev.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/replay_pool_held.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ],
+    [
+      "S42/real/source_verify.log",
+      "third-party individual data or private/non-whitelisted evidence"
+    ]
+  ],
+  "bundles": {
+    "Campagne_S42_Calibration_public.zip": {
+      "entries": 31,
+      "sha256": "6b8b989b84c99b5166e8ecb23e4b7dbe9ba461e5d6d81cfe6ec61cf2afbb204c",
+      "bytes": 3054885
+    },
+    "Campagne_S42_Contradictions_public.zip": {
+      "entries": 186,
+      "sha256": "7f2e482a92aa7b229c888b6fb63b7478dd17345c0b5462ab95ea1e6935a10334",
+      "bytes": 4704992
+    }
+  },
+  "scope": "Audited selected evidence; per-record experimental data and private cumulative archive excluded.",
+  "parent_public_commit": "dd4b0593737f59d13995a47af47da8adafbddf6b"
+}

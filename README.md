@@ -1,6 +1,6 @@
 # TLog / UNIVERSAL_LOG — archive scientifique
 
-Projet de recherche de **TagPrint / Zackary Drasse-Ménard (FindPrint)**. État de référence : **V2.5.4, campagne F25-S41, décembre 2026**.
+Projet de recherche de **TagPrint / Zackary Drasse-Ménard (FindPrint)**. État de référence : **V2.5.4, campagne F25-S42, décembre 2026**.
 
 ## Outil universel
 - [Monolithe Python autonome V2.5.4](TLog_V2_5_4_Pipeline_Universel.py) : C1–C4, 29 champs, voies F1/F2, diagnostics, axes orientés. Il n'embarque pas les campagnes.
@@ -71,3 +71,10 @@ Après chaque campagne validée, actualiser le monolithe seulement si un changem
 
 - [Rapport S41](README_S41.md), [rapport cumulatif public](TLog_Recherche_Notes_Cumulatives_S41_Public.md), [preuves atlas, causalité, Ising et réel](Campagne_S41_Contradictions_public.zip), [preuves calibration rétrospective](Campagne_S41_Calibration_public.zip), [audit de sélection](AUDIT_PUBLICATION_S41.json).
 - Outil universel V2.5.4 et Blackbox original/R2 intacts. Les nouvelles calibrations restent expérimentales. Les données individuelles de la campagne réelle restent distinctes ; consulter le protocole pour récupération de la source.
+
+
+## Actualisation S42 — Qualification de l’information contradictoire
+
+- [Rapport S42](README_S42.md), [rapport cumulatif public](TLog_Recherche_Notes_Cumulatives_S42_Public.md), [audit de sélection](AUDIT_PUBLICATION_S42.json).
+- [Campagne_S42_Calibration_public.zip](Campagne_S42_Calibration_public.zip), [Campagne_S42_Contradictions_public.zip](Campagne_S42_Contradictions_public.zip).
+- Les trois outils restent gelés. Les recherches et les résultats négatifs sont séparés; les données individuelles du banc réel ne sont pas redistribuées.
