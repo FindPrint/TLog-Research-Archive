@@ -21,3 +21,5 @@ Pour les nouveaux travaux, citer la version de l’outil, le commit exact, la ca
 Instantané S46 fusionné : [9711284856](https://github.com/FindPrint/TLog-Research-Archive/commit/9711284856a10031567d4b0b6889026fe7cc0396). CI post-fusion historique S45 en échec sur helpers.json, rejeu local exact; preuve conservée.
 
 Instantané S47 fusionné : [2f0c46ea3f](https://github.com/FindPrint/TLog-Research-Archive/commit/2f0c46ea3f6bdaf801793199313b1bb552498243), CI principale réussie [run 51802430619](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/51802430619). S48 ne modifie pas le monolithe.
+
+Instantané S48 fusionné : [95b3cb483f](https://github.com/FindPrint/TLog-Research-Archive/commit/95b3cb483fedef5fc203aab43a8ffb3b03989b87), CI principale [51820303750](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/51820303750) réussie. S49 conserve le même outil V3.0.1.

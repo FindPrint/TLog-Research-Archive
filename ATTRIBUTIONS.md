@@ -36,3 +36,5 @@ S47 — SIMUL Dataset : simpleLoc, https://simpleloc.github.io/SIMUL-dataset/, s
 S48 — Tai Chi, Wayne et al., PhysioNet 1.0.2, DOI 10.13026/gq9q-rr81, ODC Attribution 1.0; réemploi S45. Occupancy Detection, Candanedo (2016), DOI 10.24432/C5X01N, CC BY 4.0. NEWBEE : Losing et Hasenjäger (2022), DOI 10.6084/m9.figshare.c.5758997.v1, accès bloqué, non utilisé. Exclusions de contenus bruts et portée des droits documentées.
 
 S48 complément SEMG 1.0.1, Di Nardo, Morbidoni & Fioretti (2024), PhysioNet, DOI 10.13026/grdj-qx06, ODC Attribution 1.0. Les segments individuels sont exclus du public; voir provenance et attribution dans le rapport.
+
+S49 — HARTH, UCI 779, DOI 10.24432/C5NC90 ; article 10.3390/s21237853 ; CC BY 4.0. Voir la référence complète et accès source dans le rapport réel. Droit source distinct de la licence MIT sur le contenu original.

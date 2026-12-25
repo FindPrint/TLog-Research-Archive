@@ -19,3 +19,5 @@ Historical files and checksums are not changed just to insert a license header. 
 S47 : licence MIT uniquement pour les contributions originales du projet. Le code expérimental et les jeux synthétiques propres sont séparés des données de tiers. SIMUL reste CC BY-SA 4.0; les conditions des séries TCPD demeurent propres aux producteurs. Aucun modèle entraîné sur des personnes ni signal brut individuel n'est ajouté au public.
 
 S48 : MIT uniquement sur contributions originales. ODC-By 1.0 Tai Chi et CC BY 4.0 Occupancy conservent leurs licences ; aucun signal humain individuel ou modèle sérialisé entraîné sur personnes n’est republié.
+
+S49 : licence MIT pour les seuls éléments originaux ; HARTH CC BY 4.0, données humaines brutes, dérivés individuels et modèles privés exclus de la sélection publique.

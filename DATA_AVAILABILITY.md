@@ -70,3 +70,5 @@ S47 : 25 fichiers publics SIMUL (dont manifeste), agrégats et scripts seulement
 S48 — [PhysioNet Tai Chi v1.0.2](https://doi.org/10.13026/gq9q-rr81), ODC-By 1.0 : réemploi de S45, 20/20 réservés déjà présents; agrégats et scripts seulement. NEWBEE inaccessible HTTP 403, aucun téléchargement massif. [UCI Occupancy](https://doi.org/10.24432/C5X01N), CC BY 4.0 : source originale exclue du public, résultats dérivés agrégés, référence de présence distincte d’une vérité de rupture. Rapports S48 dans les ZIP.
 
 S48 complément SEMG : téléchargement par plages HTTP 206, en-têtes SHA officiels et plages locales vérifiées ; pas de prétention de vérification SHA des fichiers .dat complets. Agrégats et scripts publiables seulement.
+
+S49 — [HARTH UCI 779](https://doi.org/10.24432/C5NC90), CC BY 4.0. Les données individuelles et le fichier source original ne sont pas republiés ; seuls résultats agrégés, code et provenance. Banc synthétique contextuel : NPZ original reconstruisible à l’identique depuis quatre fragments publics, avec manifeste et script.

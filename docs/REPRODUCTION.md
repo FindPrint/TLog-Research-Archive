@@ -45,3 +45,5 @@ Reproduire les contrats logiciels avec `python TLog_V3_0_Universel.py --verify`,
 S47 : voir [Guide V3.0.1](../GUIDE_V3_0_1_FR.md), [rapport](../README_S47.md) et protocoles internes aux ZIPs. Pour reproduire les campagnes S47 dans une arborescence extraite, créer parent46/ à côté de S47/ et copier V3.0 original (SHA c8f2169...b9df) en parent46/TLog_V3_0_Universel.py. La CI historique reste exacte ; un job indépendant qualifie l'outil actif. Les données humaines doivent être reacquises en privé auprès du producteur.
 
 S48 : consulter [rapport](../README_S48.md), les guides internes et les manifestes publics. Le contrôle strict historique S45 est inchangé. L’audit S48 compare également les flottants continus sous tolérance diagnostique distincte ; ne pas l’utiliser pour remplacer la vérification octet par octet.
+
+S49 : [rapport](../README_S49.md), protocoles et scripts dans les archives S49. Le NPZ synthétique HELD est transporté en quatre parties ; extraire les archives dans le même répertoire, vérifier parts.sha256 et reconstituer avec RECONSTRUIRE.py. Les contrôles stricts existants n’ont pas changé.

@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [Index des expériences](experiments/README.md) · [Versions](docs/MONOLITHES.md) · [Historique](CHANGELOG.md) · [Catalogue des fichiers](tools/README.md) · [Comment citer](CITATION.cff) · [Instantanés historiques](docs/RELEASES.md) · [Données et accès](DATA_AVAILABILITY.md) · [Sources et licences](ATTRIBUTIONS.md)
 
-Projet de recherche de TagPrint / FindPrint. État scientifique : **F25-S48 (25 décembre 2026)**. S47 maintient une candidate unique V3.0.1 issue de V3.0 S46, et ajoute une qualification numérique de Levina–Bickel. Les anciennes sources et la théorie originale demeurent intègres.
+Projet de recherche de TagPrint / FindPrint. État scientifique : **F25-S49 (25 décembre 2026)**. S47 maintient une candidate unique V3.0.1 issue de V3.0 S46, et ajoute une qualification numérique de Levina–Bickel. Les anciennes sources et la théorie originale demeurent intègres.
 
 ## Commencer ici
 
@@ -12,8 +12,8 @@ Projet de recherche de TagPrint / FindPrint. État scientifique : **F25-S48 (25 
 | **Outil courant unique** | [TLog V3.0.1 candidate (.py)](TLog_V3_0_1_Universel.py) · [Guide](GUIDE_V3_0_1_FR.md) |
 | Parents historiques S45 | [Universel V2.6.1](TLog_V2_6_1_Candidate_Pipeline_Universel.py) · [Blackbox V7.1](Tlog_Blackbox_V7_1_Candidate.py) |
 | Théorie | [Originale](TLog_Theorie_Originale.txt) · [V2.4](TLog_Theorie_V24.txt) |
-| Dernier rapport scientifique | [S48](README_S48.md) |
-| Notes cumulatives | [Corpus public S48](TLog_Recherche_Notes_Cumulatives_S48_Public.md) |
+| Dernier rapport scientifique | [S49](README_S49.md) |
+| Notes cumulatives | [Corpus public S49](TLog_Recherche_Notes_Cumulatives_S49_Public.md) |
 | Campagnes, protocoles, données et codes | [Index des expériences](experiments/README.md) · [CSV](experiments/INDEX.csv) |
 
 V3.0.1 est l'unique outil courant, en un seul fichier Python lisible avec NumPy/SciPy installés. Les versions parentes sont des références historiques; les modes F1/F2/F3 gardent des conventions distinctes quand leurs grandeurs ne sont pas équivalentes. Les campagnes scientifiques, leurs résultats et leurs scripts de rejeu sont distincts de ces moteurs. Les versions historiques restent disponibles à leur emplacement d'origine.
@@ -62,3 +62,5 @@ Pour citer, indiquer le projet, l'auteur/collectif tel qu'indiqué dans le dép�
 Les anciens liens, les monolithes et les archives conservent leur nom. Le [README historique, audit et inventaire avant cette refonte](docs/historique/README.md) sont archivés ; les originaux sont aussi accessibles dans le [commit S45 avant refonte](https://github.com/FindPrint/TLog-Research-Archive/tree/662cdcced6a635bccededb4d3aa6573d87df2c5d). Voir [CHANGELOG](CHANGELOG.md) pour les jalons, et [les versions des outils](docs/MONOLITHES.md).
 
 **S48 :** le monolithe V3.0.1 reste inchangé. [Rapport S48](README_S48.md) : association contextuelle confirmée sur banc IID construit, pas de causalité universelle ; C4 et ruptures multiples non adoptées, audit de portabilité S45 sans assouplissement des tests stricts.
+
+**S49 :** V3.0.1 reste inchangée. [Rapport S49](README_S49.md) : contradictions conditionnelles temporelles sous hypothèses qualifiées, carte d’identifiabilité et contrôle externe distinct. Les limites des nuls continus et les résultats négatifs sont conservés.
