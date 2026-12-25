@@ -558,5 +558,25 @@
     "notes": "Source absent of historical register/master; reference footswitch operational, not absolute cadence.",
     "direct_download_url": "",
     "sha256": ""
+  },
+  {
+    "id": "harth",
+    "campaigns": "S49",
+    "title": "Human Activity Recognition Trondheim (HARTH)",
+    "attribution": "Aleksej Logacjov, Atle Kongsvold, Kerstin Bach, Hilde Bremseth Bårdstu, Paul Jarle Mork (2021)",
+    "primary_url": "https://archive.ics.uci.edu/dataset/779/harth",
+    "doi": "10.24432/C5NC90",
+    "used_source": "UCI 779",
+    "version": "779",
+    "license": "CC BY 4.0",
+    "license_evidence": "source UCI",
+    "access": "PUBLIC_SOURCE_ORIGIN",
+    "redistribution_category": "HUMAIN_NON_REPUBLIE",
+    "checksums": "Archive officielle SHA-256 calculé localement",
+    "public_archive": "Campagne_S49_Reel_public.zip",
+    "reproduction_reference": "S49/real/protocol.json",
+    "notes": "Fraction opérationnelle des activités annotées vidéo; ni cadence ni diagnostic. Article 10.3390/s21237853.",
+    "direct_download_url": "https://archive.ics.uci.edu/static/public/779/harth.zip",
+    "sha256": "2ab54d6b11467ddbe998dfb60355f9f1ae181b0af7a89e7c78bb7af2cf16b64a"
   }
 ]
