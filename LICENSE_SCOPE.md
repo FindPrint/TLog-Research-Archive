@@ -17,3 +17,5 @@ Third-party datasets, human recordings, papers, libraries, components and other 
 Historical files and checksums are not changed just to insert a license header. The choice licenses the author's original rights in the current publication; third-party notices remain intact. Preserve the copyright notice and permission notice in copies or substantial portions as MIT requires.
 
 S47 : licence MIT uniquement pour les contributions originales du projet. Le code expérimental et les jeux synthétiques propres sont séparés des données de tiers. SIMUL reste CC BY-SA 4.0; les conditions des séries TCPD demeurent propres aux producteurs. Aucun modèle entraîné sur des personnes ni signal brut individuel n'est ajouté au public.
+
+S48 : MIT uniquement sur contributions originales. ODC-By 1.0 Tai Chi et CC BY 4.0 Occupancy conservent leurs licences ; aucun signal humain individuel ou modèle sérialisé entraîné sur personnes n’est republié.

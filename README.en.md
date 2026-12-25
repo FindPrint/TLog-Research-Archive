@@ -4,7 +4,7 @@
 
 [Français](README.md) · [Experiment index](experiments/README.md) · [Tool versions](docs/MONOLITHES.md) · [Changelog](CHANGELOG.md) · [Tool catalog](tools/README.md) · [Citation](CITATION.cff) · [Historical snapshots](docs/RELEASES.md) · [Data availability](DATA_AVAILABILITY.md) · [Sources and attribution](ATTRIBUTIONS.md)
 
-Research project by TagPrint / FindPrint. Scientific status: **F25-S47 (24 December 2026)**. S47 adds a qualified Levina–Bickel model-conflict guard to the single integrated V3 candidate; all prior sources and original theory are preserved.
+Research project by TagPrint / FindPrint. Scientific status: **F25-S48 (25 December 2026)**. S47 adds a qualified Levina–Bickel model-conflict guard to the single integrated V3 candidate; all prior sources and original theory are preserved.
 
 ## Start here
 
@@ -14,8 +14,8 @@ Research project by TagPrint / FindPrint. Scientific status: **F25-S47 (24 Decem
 | **Current standalone tool** | [Unified V3.0.1 candidate (.py)](TLog_V3_0_1_Universel.py) · [Guide](GUIDE_V3_0_1_FR.md) |
 | Historical parent candidates | [Universal V2.6.1](TLog_V2_6_1_Candidate_Pipeline_Universel.py) · [Blackbox V7.1](Tlog_Blackbox_V7_1_Candidate.py) |
 | Theory | [Original](TLog_Theorie_Originale.txt) · [V2.4](TLog_Theorie_V24.txt) |
-| Latest scientific report (French) | [S47](README_S47.md) |
-| Cumulative notes (French) | [Public S47 notes](TLog_Recherche_Notes_Cumulatives_S47_Public.md) |
+| Latest scientific report (French) | [S48](README_S48.md) |
+| Cumulative notes (French) | [Public S48 notes](TLog_Recherche_Notes_Cumulatives_S48_Public.md) |
 | Protocols, data, results and code | [Experiment index](experiments/README.md) · [CSV](experiments/INDEX.csv) |
 
 The current standalone tool is a single Python file requiring NumPy and SciPy, not a dependency-free program. Scientific experiments and replay scripts are kept separate from the tools. Historical versions remain in place.
@@ -53,3 +53,5 @@ The public repository is a curated research archive rather than the complete pri
 Results are exploratory, not peer-reviewed; no universal law, new physical phase, clinical diagnosis or therapy has been demonstrated. See the [supplemental synthetic evidence](evidence/README.md), [interpretation rules](docs/INTERPRETATION.md), [experiment index](experiments/README.md), and [reproduction guide](docs/REPRODUCTION.md).
 
 For citation, use the repository URL, tool version, campaign, specific commit, and report; see [CITATION.cff](CITATION.cff). No project DOI is established here. Official historical documentation remains available in the [historical README and audit](docs/historique/README.md) and [immutable S45 commit](https://github.com/FindPrint/TLog-Research-Archive/tree/662cdcced6a635bccededb4d3aa6573d87df2c5d).
+
+**S48:** V3.0.1 is unchanged. [Research report (French)](README_S48.md). Context-conditioned associations pass a constructed IID benchmark, not a causal or universal-regime test. C4 and multiple-change segmentation are not adopted. Strict historical CI remains intact; numerical portability is separately documented.

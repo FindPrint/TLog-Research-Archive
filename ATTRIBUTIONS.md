@@ -32,3 +32,7 @@ Pour les contenus sous CC BY 4.0, conserver les attributions, la référence, la
 [Wearable-based signals during physical exercises from patients with frailty after open-heart surgery](https://doi.org/10.13026/mp8k-7p27), PhysioNet 1.0.0, licence source CC BY-NC-SA 4.0. Le contenu original de TLog reste MIT, sans requalification des droits tiers. Voir la provenance et les limites dans [S46 réel](Campagne_S46_Reel_public.zip).
 
 S47 — SIMUL Dataset : simpleLoc, https://simpleloc.github.io/SIMUL-dataset/, source CC BY-SA 4.0. TCPD/TCPDBench : van den Burg et Williams, arXiv:2003.06222, https://github.com/alan-turing-institute/TCPD et https://github.com/alan-turing-institute/TCPDBench. Le contenu tiers n'est pas MIT; aucun signal brut ni annotation vérité individuelle n'est ajouté.
+
+S48 — Tai Chi, Wayne et al., PhysioNet 1.0.2, DOI 10.13026/gq9q-rr81, ODC Attribution 1.0; réemploi S45. Occupancy Detection, Candanedo (2016), DOI 10.24432/C5X01N, CC BY 4.0. NEWBEE : Losing et Hasenjäger (2022), DOI 10.6084/m9.figshare.c.5758997.v1, accès bloqué, non utilisé. Exclusions de contenus bruts et portée des droits documentées.
+
+S48 complément SEMG 1.0.1, Di Nardo, Morbidoni & Fioretti (2024), PhysioNet, DOI 10.13026/grdj-qx06, ODC Attribution 1.0. Les segments individuels sont exclus du public; voir provenance et attribution dans le rapport.
