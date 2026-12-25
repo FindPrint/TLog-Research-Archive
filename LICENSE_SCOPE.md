@@ -21,3 +21,5 @@ S47 : licence MIT uniquement pour les contributions originales du projet. Le cod
 S48 : MIT uniquement sur contributions originales. ODC-By 1.0 Tai Chi et CC BY 4.0 Occupancy conservent leurs licences ; aucun signal humain individuel ou modèle sérialisé entraîné sur personnes n’est republié.
 
 S49 : licence MIT pour les seuls éléments originaux ; HARTH CC BY 4.0, données humaines brutes, dérivés individuels et modèles privés exclus de la sélection publique.
+
+S50 : expériences et code originaux MIT ; source OLST tierce CC BY 4.0, données et sorties individuelles non republiées. La note externe de réanalyse remise par l’auteur n’est pas incluse dans cette sélection publique.

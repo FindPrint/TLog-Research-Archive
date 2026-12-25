@@ -23,3 +23,5 @@ Instantané S46 fusionné : [9711284856](https://github.com/FindPrint/TLog-Resea
 Instantané S47 fusionné : [2f0c46ea3f](https://github.com/FindPrint/TLog-Research-Archive/commit/2f0c46ea3f6bdaf801793199313b1bb552498243), CI principale réussie [run 51802430619](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/51802430619). S48 ne modifie pas le monolithe.
 
 Instantané S48 fusionné : [95b3cb483f](https://github.com/FindPrint/TLog-Research-Archive/commit/95b3cb483fedef5fc203aab43a8ffb3b03989b87), CI principale [51820303750](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/51820303750) réussie. S49 conserve le même outil V3.0.1.
+
+Instantané S49 fusionné : [4c788c81d8](https://github.com/FindPrint/TLog-Research-Archive/commit/4c788c81d8a5a0e801b5a8c640fc417244e7a906), CI principale [51825650603](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/51825650603) réussie. S50 conserve la même référence V3.0.1.

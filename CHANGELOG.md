@@ -1,3 +1,7 @@
+# S50 — 25 décembre 2026
+
+[Campagne S50](README_S50.md) : falsification des contrastes, qualification de C4, abstention et ruptures. Aucun changement du monolithe V3.0.1.
+
 # S49 — 25 décembre 2026
 
 [Campagne S49](README_S49.md) : contradictions dynamiques, qualification de l’information et validation externe. Aucune modification opérationnelle du monolithe V3.0.1.
