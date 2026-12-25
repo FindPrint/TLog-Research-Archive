@@ -47,3 +47,5 @@ S47 : voir [Guide V3.0.1](../GUIDE_V3_0_1_FR.md), [rapport](../README_S47.md) et
 S48 : consulter [rapport](../README_S48.md), les guides internes et les manifestes publics. Le contrôle strict historique S45 est inchangé. L’audit S48 compare également les flottants continus sous tolérance diagnostique distincte ; ne pas l’utiliser pour remplacer la vérification octet par octet.
 
 S49 : [rapport](../README_S49.md), protocoles et scripts dans les archives S49. Le NPZ synthétique HELD est transporté en quatre parties ; extraire les archives dans le même répertoire, vérifier parts.sha256 et reconstituer avec RECONSTRUIRE.py. Les contrôles stricts existants n’ont pas changé.
+
+S50 : [rapport](../README_S50.md) et sept archives de preuves, expériences distinctes du monolithe. Rejeux ciblés ou complets comme indiqués dans chaque rapport. Aucun changement des contrôles historiques stricts.
