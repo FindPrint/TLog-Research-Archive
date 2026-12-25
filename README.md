@@ -2,21 +2,21 @@
 
 [English](README.en.md) · [Index des expériences](experiments/README.md) · [Versions](docs/MONOLITHES.md) · [Historique](CHANGELOG.md) · [Catalogue des fichiers](tools/README.md) · [Comment citer](CITATION.cff) · [Instantanés historiques](docs/RELEASES.md) · [Données et accès](DATA_AVAILABILITY.md) · [Sources et licences](ATTRIBUTIONS.md)
 
-Projet de recherche de TagPrint / FindPrint. État scientifique : **F25-S50 (25 décembre 2026)**. S47 maintient une candidate unique V3.0.1 issue de V3.0 S46, et ajoute une qualification numérique de Levina–Bickel. Les anciennes sources et la théorie originale demeurent intègres.
+Projet de recherche de TagPrint / FindPrint. État scientifique : **F25-S51 (25 décembre 2026)**. S51 propose V3.1.0, une extension de métadonnées de la référence V3.0.1 issue de S47 (garde Levina–Bickel). Les anciennes sources et la théorie originale demeurent intègres.
 
 ## Commencer ici
 
 | Besoin | Fichier |
 |---|---|
 | Outil universel de référence historique | [V2.5.4 (.py)](TLog_V2_5_4_Pipeline_Universel.py) |
-| **Outil courant unique** | [TLog V3.0.1 candidate (.py)](TLog_V3_0_1_Universel.py) · [Guide](GUIDE_V3_0_1_FR.md) |
+| **Outil courant unique** | [TLog V3.1.0 candidate métrologique (.py)](TLog_V3_1_0_Universel_Candidate.py) · [Guide](GUIDE_V3_1_0_FR.md) |
 | Parents historiques S45 | [Universel V2.6.1](TLog_V2_6_1_Candidate_Pipeline_Universel.py) · [Blackbox V7.1](Tlog_Blackbox_V7_1_Candidate.py) |
 | Théorie | [Originale](TLog_Theorie_Originale.txt) · [V2.4](TLog_Theorie_V24.txt) |
-| Dernier rapport scientifique | [S50](README_S50.md) |
-| Notes cumulatives | [Corpus public S50](TLog_Recherche_Notes_Cumulatives_S50_Public.md) |
+| Dernier rapport scientifique | [S51](README_S51.md) |
+| Notes cumulatives | [Corpus public S51](TLog_Recherche_Notes_Cumulatives_S51_Public.md) |
 | Campagnes, protocoles, données et codes | [Index des expériences](experiments/README.md) · [CSV](experiments/INDEX.csv) |
 
-V3.0.1 est l'unique outil courant, en un seul fichier Python lisible avec NumPy/SciPy installés. Les versions parentes sont des références historiques; les modes F1/F2/F3 gardent des conventions distinctes quand leurs grandeurs ne sont pas équivalentes. Les campagnes scientifiques, leurs résultats et leurs scripts de rejeu sont distincts de ces moteurs. Les versions historiques restent disponibles à leur emplacement d'origine.
+V3.1.0 est l'unique outil courant candidat, V3.0.1 restant son parent historique, en un seul fichier Python lisible avec NumPy/SciPy installés. Les versions parentes sont des références historiques; les modes F1/F2/F3 gardent des conventions distinctes quand leurs grandeurs ne sont pas équivalentes. Les campagnes scientifiques, leurs résultats et leurs scripts de rejeu sont distincts de ces moteurs. Les versions historiques restent disponibles à leur emplacement d'origine.
 
 ## Démarrage rapide
 
@@ -24,10 +24,10 @@ Depuis la racine d'un clone du dépôt, avec Python 3.11 ou l'environnement hist
 
 ```sh
 python -m pip install numpy scipy
-python TLog_V3_0_1_Universel.py --verify
-python TLog_V3_0_1_Universel.py --doctor
-python TLog_V3_0_1_Universel.py --selftest-unified
-python TLog_V3_0_1_Universel.py --help-all
+python TLog_V3_1_0_Universel_Candidate.py --verify
+python TLog_V3_1_0_Universel_Candidate.py --doctor
+python TLog_V3_1_0_Universel_Candidate.py --selftest-unified
+python TLog_V3_1_0_Universel_Candidate.py --help-all
 ```
 
 Ces commandes vérifient des contrats logiciels, pas la validité physique de TLog. Les dépendances et versions nécessaires au rejeu des campagnes ne sont pas toutes couvertes par cette installation minimale ; voir [la procédure de reproduction](docs/REPRODUCTION.md) et les environnements propres aux bancs.
@@ -66,3 +66,6 @@ Les anciens liens, les monolithes et les archives conservent leur nom. Le [READM
 **S49 :** V3.0.1 reste inchangée. [Rapport S49](README_S49.md) : contradictions conditionnelles temporelles sous hypothèses qualifiées, carte d’identifiabilité et contrôle externe distinct. Les limites des nuls continus et les résultats négatifs sont conservés.
 
 **S50 :** [rapport scientifique](README_S50.md). V3.0.1 reste inchangée. Réanalyse HARTH exploratoire distincte des nouveaux bancs réservés ; séparation des transformations déterministes, de la qualification et de la mesure complémentaire. Les échecs et limites sont conservés.
+
+
+**S51 :** correction de métadonnées InformationD1, 101/101 tests logiciels, aucune validation spécifique de T_log ni nouveau détecteur physique. Trois lots de preuves publiques et [rapport S51](README_S51.md).
