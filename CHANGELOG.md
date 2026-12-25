@@ -1,3 +1,7 @@
+# S49 — 25 décembre 2026
+
+[Campagne S49](README_S49.md) : contradictions dynamiques, qualification de l’information et validation externe. Aucune modification opérationnelle du monolithe V3.0.1.
+
 # S48 — 25 décembre 2026
 
 [Campagne S48](README_S48.md) : C4, loupe, contextes, mesures réelles, ruptures, Ising, portabilité. V3.0.1 reste intact, aucun changement de version du moteur.
