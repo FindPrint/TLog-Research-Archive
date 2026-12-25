@@ -1,5 +1,30 @@
 {
-  "selected": 262,
+  "revision": "S51-R1 public recovery",
+  "original_public_members": 262,
+  "original_public_members_exactly_recovered": 261,
+  "lost_original": {
+    "name": "S51/B_invariances/private/native_axes.json",
+    "sha256": "d4238dfcfa27ca199d98607f21870f56c5ed2892338af531327991233be600bd"
+  },
+  "new_public_members": [
+    {
+      "name": "S51/B_invariances/private/native_axes_recovered.json",
+      "sha256": "97cc7d1654a513df805852d7dd4d08e98fab551d7bcb56b3a99ee4a42b970c61"
+    },
+    {
+      "name": "S51/B_invariances/RECOVERY_B.md",
+      "sha256": "826888fb0277aeb73e63c28f9d4f09edaf279fc931127256acb4ac686ca8df4f"
+    },
+    {
+      "name": "S51/root/RECOVERY_S51_FR.md",
+      "sha256": "cb56c485590c59b8f45abafb26020be29f18f26a301449762cfacc7ebb9a7808"
+    },
+    {
+      "name": "S51/root/PUBLIC_SELECTION_S51_ORIGINALE.json",
+      "sha256": "37244f4bc82bdff9236120501745b244eb80d94e22191a594799ce788772dd9d"
+    }
+  ],
+  "selected": 265,
   "excluded": 64,
   "public_members": [
     {
@@ -247,6 +272,10 @@
       "sha256": "eb127fb0fdeedadc64ffffba6a50878d5c9fb8c4fa92ce91909c21e88157d343"
     },
     {
+      "name": "S51/B_invariances/RECOVERY_B.md",
+      "sha256": "826888fb0277aeb73e63c28f9d4f09edaf279fc931127256acb4ac686ca8df4f"
+    },
+    {
       "name": "S51/B_invariances/axes_native.py",
       "sha256": "6b59cd4e04de874a8fa752ce1cc60d09c3c360e30082a767c73d315702ce7cfc"
     },
@@ -275,8 +304,8 @@
       "sha256": "de529308166137a6b217317d69b1bdf37831e96655cb333012bc8aeb56168642"
     },
     {
-      "name": "S51/B_invariances/private/native_axes.json",
-      "sha256": "d4238dfcfa27ca199d98607f21870f56c5ed2892338af531327991233be600bd"
+      "name": "S51/B_invariances/private/native_axes_recovered.json",
+      "sha256": "97cc7d1654a513df805852d7dd4d08e98fab551d7bcb56b3a99ee4a42b970c61"
     },
     {
       "name": "S51/B_invariances/private/predictions.json",
@@ -907,6 +936,10 @@
       "sha256": "bbb810379a03d03dfb3f42b6166e5ecf34bd78396aeb69dfe534216b39c498ec"
     },
     {
+      "name": "S51/root/PUBLIC_SELECTION_S51_ORIGINALE.json",
+      "sha256": "37244f4bc82bdff9236120501745b244eb80d94e22191a594799ce788772dd9d"
+    },
+    {
       "name": "S51/root/RAPPORT_CANDIDAT_V31_META_FR.md",
       "sha256": "90c50925859ac4dcd0a111d1a11e6ad01079917566455736a2871aea08f21aaa"
     },
@@ -917,6 +950,10 @@
     {
       "name": "S51/root/README_S51.md",
       "sha256": "fc2859fa5a207db1fce7fba22867bd3af5430e3a599bcc711c58c4f745214494"
+    },
+    {
+      "name": "S51/root/RECOVERY_S51_FR.md",
+      "sha256": "cb56c485590c59b8f45abafb26020be29f18f26a301449762cfacc7ebb9a7808"
     },
     {
       "name": "S51/root/archive_s51.py",
@@ -1051,6 +1088,7 @@
       "sha256": "ea35d0f40a18c1cced2b814cb4341e981ce04be43d1197d105640f34d2437a6d"
     }
   ],
+  "original_selection_sha256": "37244f4bc82bdff9236120501745b244eb80d94e22191a594799ce788772dd9d",
   "excluded_scope_counts": {
     "absolute workspace location or internal file token": 1,
     "log/private model or private index": 54,

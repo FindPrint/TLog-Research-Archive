@@ -1,3 +1,7 @@
+# S51-R1 — 25 décembre 2026, reprise des preuves
+
+261/262 pièces originales récupérées à l’octet près. La télémétrie des scans natifs est régénérée séparément ; résultats scientifiques inchangés. Voir [rapport S51](README_S51.md).
+
 # S51 — 25 décembre 2026
 
 [Campagne S51](README_S51.md) : métrologie, invariances, abstention, falsification multi-budgets, Ising, BUT PPG. V3.1.0 candidate de métadonnées D1 uniquement; 101 tests logiciels; aucune adoption scientifique générale.
