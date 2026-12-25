@@ -38,3 +38,5 @@ S48 — Tai Chi, Wayne et al., PhysioNet 1.0.2, DOI 10.13026/gq9q-rr81, ODC Attr
 S48 complément SEMG 1.0.1, Di Nardo, Morbidoni & Fioretti (2024), PhysioNet, DOI 10.13026/grdj-qx06, ODC Attribution 1.0. Les segments individuels sont exclus du public; voir provenance et attribution dans le rapport.
 
 S49 — HARTH, UCI 779, DOI 10.24432/C5NC90 ; article 10.3390/s21237853 ; CC BY 4.0. Voir la référence complète et accès source dans le rapport réel. Droit source distinct de la licence MIT sur le contenu original.
+
+S50 — Copeland, Linton, Zhang, Lugaro, Mori & Anthony (2026), OLST multimodal, PhysioNet v1.0, DOI 10.13026/46hn-6b25, CC BY 4.0. Les données humaines restent à la source officielle ; voir rapport F. Référence HARTH déjà attribuée en S49. Licence MIT uniquement sur le contenu original.
