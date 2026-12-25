@@ -1,4 +1,7 @@
-# Outil courant unifié V3.0.1 candidate — S47
+# Outil courant unique V3.1.0 candidate métrologique — S51
+
+[Monolithe autonome](../TLog_V3_1_0_Universel_Candidate.py), SHA-256 `d147db35c3ae44609d1c4682f2b4e6dade9c9ac4eb30ce4386dd6f1b9473369f`. 101/101 tests logiciels, métadonnées D1 seulement. [Guide](../GUIDE_V3_1_0_FR.md) · [rapport S51](../README_S51.md). V3.0.1 reste son parent historique.
+# Parent historique unifié V3.0.1 candidate — S47
 
 [Monolithe autonome](../TLog_V3_0_1_Universel.py), SHA-256 `b7b772cbad8f68dec6f6cea23a675117759b92fedacded211bfd1636ae209e2c`. Une candidature technique; garde LB, 95/95 contrôles intégrés. [Guide](../GUIDE_V3_0_1_FR.md) · [rapport](../README_S47.md). Les douze anciens fichiers sont historiques, non des outils concurrents. La segmentation multiple n'est pas adoptée.
 

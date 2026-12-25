@@ -2,7 +2,7 @@
 
 Ce catalogue indexe les **fichiers effectivement accessibles dans la sélection publique**, et non tous les fichiers de la recherche privée. Les membres ZIP ci-dessous ne constituent pas des liens GitHub autonomes : ouvrir l'archive, puis chercher le chemin intérieur. Les rapports cumulés documentent d'autres résultats et trajectoires que la sélection physique. Les autres dépôts P/PDAC, Collatz, V8 etc. ne sont pas déclarés présents dans cette archive.
 
-[CSV machine-lisible](INDEX.csv) : 63 entrées, treize campagnes antérieures F01–F13 documentées dans les notes (pas de paquet individuel vérifié) et F25-S01 à F25-S50. Le champ `public_bundles` liste les ZIP à la racine, le champ `report_members` les chemins effectivement recensés à l'intérieur (séparés par `;`, le préfixe `archive::` identifie le conteneur). `source_reference` renvoie à une synthèse publique. `outcome_not_reverified` signifie que le résultat individuel n'a pas été contrôlé dans cette refonte ; jamais que l'expérience a réussi ou échoué. `not_full_replay_in_public_refactor` indique que l'index ne certifie pas un rejeu intégral.
+[CSV machine-lisible](INDEX.csv) : 64 entrées, treize campagnes antérieures F01–F13 documentées dans les notes (pas de paquet individuel vérifié) et F25-S01 à F25-S51. Le champ `public_bundles` liste les ZIP à la racine, le champ `report_members` les chemins effectivement recensés à l'intérieur (séparés par `;`, le préfixe `archive::` identifie le conteneur). `source_reference` renvoie à une synthèse publique. `outcome_not_reverified` signifie que le résultat individuel n'a pas été contrôlé dans cette refonte ; jamais que l'expérience a réussi ou échoué. `not_full_replay_in_public_refactor` indique que l'index ne certifie pas un rejeu intégral.
 
 ## Historique antérieur
 
@@ -158,3 +158,6 @@ Voir le [guide de reproduction](../docs/REPRODUCTION.md). Les données réelles 
 - [Campagne_S50_Reel_public.zip](../Campagne_S50_Reel_public.zip) (23 fichiers manifestés + manifeste).
 - [Campagne_S50_Ruptures_public.zip](../Campagne_S50_Ruptures_public.zip) (22 fichiers manifestés + manifeste).
 - [Campagne_S50_Synthese_public.zip](../Campagne_S50_Synthese_public.zip) (65 fichiers manifestés + manifeste).
+
+## S51
+[Rapport](../README_S51.md) ; 262 membres de preuves et scripts éligibles dans trois lots ZIP, dont les observations synthétiques individuelles. Aucun modèle physique universel adopté. Données humaines : agrégats, source et reconstruction privée uniquement.
