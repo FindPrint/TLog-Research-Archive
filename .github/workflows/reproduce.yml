@@ -25,7 +25,44 @@ jobs:
       - run: python reproduce/reproduce.py verify
       - run: python -m pip install --require-hashes -r reproduce/requirements-linux-x86_64-cp312.sha256.txt
       - run: python -m pip check
-      # No acquisition of participant data, external data sets, or long banks.
-      - run: python reproduce/reproduce.py smoke --work-dir "${RUNNER_TEMP}/tlog-s45-smoke"
+      - name: Record numerical runtime
+        run: |
+          mkdir -p "${RUNNER_TEMP}/tlog-s45-diagnostic"
+          python -VV > "${RUNNER_TEMP}/tlog-s45-diagnostic/python.txt"
+          python -m pip freeze > "${RUNNER_TEMP}/tlog-s45-diagnostic/packages.txt"
+          python -c "import numpy, scipy; numpy.show_config(); numpy.show_runtime(); scipy.show_config()" > "${RUNNER_TEMP}/tlog-s45-diagnostic/numerical_runtime.txt"
+          lscpu > "${RUNNER_TEMP}/tlog-s45-diagnostic/cpu.txt"
+      - name: Exact S45 history replay
+        run: python reproduce/reproduce.py smoke --work-dir "${RUNNER_TEMP}/tlog-s45-smoke"
+      - name: Collect diagnostic evidence on failures (synthetic data only)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: S45-exact-replay-diagnostic-${{ github.run_attempt }}
+          if-no-files-found: warn
+          retention-days: 14
+          path: |
+            ${{ runner.temp }}/tlog-s45-diagnostic/
+            ${{ runner.temp }}/tlog-s45-smoke/smoke_new/helpers.json
+            ${{ runner.temp }}/tlog-s45-smoke/smoke_new/ranks.json
+            ${{ runner.temp }}/tlog-s45-smoke/smoke_new/white_00.json
+  verify-current-monolith:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+      PYTHONHASHSEED: '0'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --require-hashes -r reproduce/requirements-linux-x86_64-cp312.sha256.txt
+      - run: python -m pip check
       - run: python TLog_V3_0_Universel.py --verify
-      - run: python TLog_V3_0_Universel.py --selftest-unified --output "${RUNNER_TEMP}/tlog-v3-tests.json"
+      - run: python TLog_V3_0_1_Universel.py --verify
+      - run: python TLog_V3_0_1_Universel.py --selftest-unified --output "${RUNNER_TEMP}/tlog-v301-tests.json"
