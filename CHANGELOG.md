@@ -1,3 +1,7 @@
+# S47 — 24 décembre 2026
+
+V3.0.1 candidate unique : qualification du conflit de voisinage LB, tests intégrés et audit indépendant passés; campagnes de segmentation, contexte, C4, géométrie, Ising et nuls séparées. Aucune adoption scientifique générale. Le contrôle CI historique S45 reste strict; collecte diagnostic proposée. [Rapport](README_S47.md).
+
 # S46 — 24 décembre 2026
 
 V3.0 candidate unique (F1/F2/F3, multi-axes, loupe), deux réparations PCA, qualification d’entrées/sorties, résultats positifs et négatifs indépendants. Aucune adoption d’une loi universelle. Les onze sources antérieures et la théorie ne changent pas.

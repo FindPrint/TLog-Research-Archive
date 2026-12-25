@@ -64,3 +64,5 @@ Le 24 décembre 2026, les 22 références de chemins de scripts/protocoles exist
 ## S46 — source réelle nouvelle
 
 Sokas et al., [PhysioNet 1.0.0 (DOI 10.13026/mp8k-7p27)](https://doi.org/10.13026/mp8k-7p27), source CC BY-NC-SA 4.0. Les résultats agrégés et les scripts de reconstruction originaux sont dans [la campagne S46 réelle](Campagne_S46_Reel_public.zip). Les sources brutes, identifiants/valeurs individuelles et modèles sérialisés sont exclus; protocoles, partitions reproductibles et vérification des empreintes sont documentés.
+
+S47 : 25 fichiers publics SIMUL (dont manifeste), agrégats et scripts seulement. Les 64 fichiers source et mesures individuelles, prédictions et modèles ne sont pas republiés. TCPD : 22 séries évaluées via tags officiels, aucune série brute ni annotations de vérité redistribuées. Voir registre des sources et rapports.

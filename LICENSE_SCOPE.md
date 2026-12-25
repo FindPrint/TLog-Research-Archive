@@ -15,3 +15,5 @@ On December 24, 2026, the project rights holder FindPrint / TagPrint selected MI
 Third-party datasets, human recordings, papers, libraries, components and other works retain their original terms. This license does not override third-party rights, privacy, consent or redistribution restrictions; uncertain provenance is not silently relicensed. See [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) and [ATTRIBUTIONS.md](ATTRIBUTIONS.md). A license is not scientific validation or a guarantee of clinical safety.
 
 Historical files and checksums are not changed just to insert a license header. The choice licenses the author's original rights in the current publication; third-party notices remain intact. Preserve the copyright notice and permission notice in copies or substantial portions as MIT requires.
+
+S47 : licence MIT uniquement pour les contributions originales du projet. Le code expérimental et les jeux synthétiques propres sont séparés des données de tiers. SIMUL reste CC BY-SA 4.0; les conditions des séries TCPD demeurent propres aux producteurs. Aucun modèle entraîné sur des personnes ni signal brut individuel n'est ajouté au public.
