@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [Index des expériences](experiments/README.md) · [Versions](docs/MONOLITHES.md) · [Historique](CHANGELOG.md) · [Catalogue des fichiers](tools/README.md) · [Comment citer](CITATION.cff) · [Instantanés historiques](docs/RELEASES.md) · [Données et accès](DATA_AVAILABILITY.md) · [Sources et licences](ATTRIBUTIONS.md)
 
-Projet de recherche de TagPrint / FindPrint. État scientifique : **F25-S51 (25 décembre 2026)**. S51 propose V3.1.0, une extension de métadonnées de la référence V3.0.1 issue de S47 (garde Levina–Bickel). Les anciennes sources et la théorie originale demeurent intègres.
+Projet de recherche de TagPrint / FindPrint. État scientifique : **F25-S52 (25 décembre 2026)**. S51 propose V3.1.0, une extension de métadonnées de la référence V3.0.1 issue de S47 (garde Levina–Bickel). Les anciennes sources et la théorie originale demeurent intègres.
 
 ## Commencer ici
 
@@ -12,8 +12,8 @@ Projet de recherche de TagPrint / FindPrint. État scientifique : **F25-S51 (25 
 | **Outil courant unique** | [TLog V3.1.0 candidate métrologique (.py)](TLog_V3_1_0_Universel_Candidate.py) · [Guide](GUIDE_V3_1_0_FR.md) |
 | Parents historiques S45 | [Universel V2.6.1](TLog_V2_6_1_Candidate_Pipeline_Universel.py) · [Blackbox V7.1](Tlog_Blackbox_V7_1_Candidate.py) |
 | Théorie | [Originale](TLog_Theorie_Originale.txt) · [V2.4](TLog_Theorie_V24.txt) |
-| Dernier rapport scientifique | [S51](README_S51.md) |
-| Notes cumulatives | [Corpus public S51](TLog_Recherche_Notes_Cumulatives_S51_Public.md) |
+| Dernier rapport scientifique | [S52](README_S52.md) |
+| Notes cumulatives | [Corpus public S52](TLog_Recherche_Notes_Cumulatives_S52_Public.md) |
 | Campagnes, protocoles, données et codes | [Index des expériences](experiments/README.md) · [CSV](experiments/INDEX.csv) |
 
 V3.1.0 est l'unique outil courant candidat, V3.0.1 restant son parent historique, en un seul fichier Python lisible avec NumPy/SciPy installés. Les versions parentes sont des références historiques; les modes F1/F2/F3 gardent des conventions distinctes quand leurs grandeurs ne sont pas équivalentes. Les campagnes scientifiques, leurs résultats et leurs scripts de rejeu sont distincts de ces moteurs. Les versions historiques restent disponibles à leur emplacement d'origine.
@@ -69,3 +69,5 @@ Les anciens liens, les monolithes et les archives conservent leur nom. Le [READM
 
 
 **S51 :** correction de métadonnées InformationD1, 101/101 tests logiciels, aucune validation spécifique de T_log ni nouveau détecteur physique. Trois lots de preuves publiques et [rapport S51](README_S51.md).
+
+**S52 :** [rapport scientifique](README_S52.md) : qualification individuelle distincte de la couverture conjointe, géométrie des contrastes et contrôle de pondération, acquisition par coût, Ising audité indépendamment, contextes et ruptures, mesures réelles. Aucune adoption scientifique générale ; la référence du gap quantique est invalidée sur trois configurations et l’échec reste conservé. Monolithes inchangés.

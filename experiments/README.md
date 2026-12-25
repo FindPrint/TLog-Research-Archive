@@ -161,3 +161,31 @@ Voir le [guide de reproduction](../docs/REPRODUCTION.md). Les données réelles 
 
 ## S51
 [Rapport](../README_S51.md) ; 265 membres de preuves et scripts (révision S51-R1, 261 originaux exacts et quatre fichiers de reprise) éligibles dans trois lots ZIP, dont les observations synthétiques individuelles. Aucun modèle physique universel adopté. Données humaines : agrégats, source et reconstruction privée uniquement.
+
+## S52 — qualification, géométrie, acquisition et falsification
+
+[Rapport S52](../README_S52.md) ; [inventaire par membre](../AUDIT_PUBLICATION_S52.json). Lots scellés aux étapes de sauvegarde et résultats finaux ; plusieurs contiennent des preuves recouvrantes, ne pas les compter comme observations indépendantes.
+
+- [S52_A_AUDIT_REPORT.zip](../S52_A_AUDIT_REPORT.zip) — 6 fichiers (manifestes inclus).
+- [S52_A_DEV_FREEZE.zip](../S52_A_DEV_FREEZE.zip) — 11 fichiers (manifestes inclus).
+- [S52_A_HELD_EVIDENCE.zip](../S52_A_HELD_EVIDENCE.zip) — 6 fichiers (manifestes inclus).
+- [S52_B_DEV_FREEZE.zip](../S52_B_DEV_FREEZE.zip) — 8 fichiers (manifestes inclus).
+- [S52_B_EXPERIENCES.zip](../S52_B_EXPERIENCES.zip) — 24 fichiers (manifestes inclus).
+- [S52_B_HELD_RAW_CHECKPOINT.zip](../S52_B_HELD_RAW_CHECKPOINT.zip) — 13 fichiers (manifestes inclus).
+- [S52_B_RESULTS_PRE_REPLAY.zip](../S52_B_RESULTS_PRE_REPLAY.zip) — 19 fichiers (manifestes inclus).
+- [S52_C_Experiences.zip](../S52_C_Experiences.zip) — 26 fichiers (manifestes inclus).
+- [S52_C_checkpoint_DEV_sans_pickle.zip](../S52_C_checkpoint_DEV_sans_pickle.zip) — 17 fichiers (manifestes inclus).
+- [S52_D_DEV_FREEZE.zip](../S52_D_DEV_FREEZE.zip) — 65 fichiers (manifestes inclus).
+- [S52_D_HELD_RAW_CHECKPOINT.zip](../S52_D_HELD_RAW_CHECKPOINT.zip) — 117 fichiers (manifestes inclus).
+- [S52_D_HELD_RESULTS.zip](../S52_D_HELD_RESULTS.zip) — 13 fichiers (manifestes inclus).
+- [S52_E_DEV_FREEZE.zip](../S52_E_DEV_FREEZE.zip) — 19 fichiers (manifestes inclus).
+- [S52_E_FULL.zip](../S52_E_FULL.zip) — 35 fichiers (manifestes inclus).
+- [S52_E_HELD_CONTEXT_CHECKPOINT.zip](../S52_E_HELD_CONTEXT_CHECKPOINT.zip) — 4 fichiers (manifestes inclus).
+- [S52_E_HELD_TEMPORAL_CHECKPOINT.zip](../S52_E_HELD_TEMPORAL_CHECKPOINT.zip) — 5 fichiers (manifestes inclus).
+- [S52_E_PARTIAL_DEV_CHECKPOINT.zip](../S52_E_PARTIAL_DEV_CHECKPOINT.zip) — 12 fichiers (manifestes inclus).
+- [S52_E_POSTHOC_CONTEXT.zip](../S52_E_POSTHOC_CONTEXT.zip) — 3 fichiers (manifestes inclus).
+- [S52_E_POSTHOC_THRESHOLD.zip](../S52_E_POSTHOC_THRESHOLD.zip) — 3 fichiers (manifestes inclus).
+- [S52_F_PUBLIC.zip](../S52_F_PUBLIC.zip) — 18 fichiers (manifestes inclus).
+- [S52_ROOT_AUDIT.zip](../S52_ROOT_AUDIT.zip) — 8 fichiers (manifestes inclus).
+
+Aucun nouveau détecteur adopté. Résultats humains agrégés uniquement. Voir les rapports pour les échecs du gap et de portabilité.

@@ -64,3 +64,9 @@ S48 : [rapport](../README_S48.md), protocoles dans les archives S48. Audit d’u
 S49 : rapports et protocoles séparés dans les archives S49, résultats négatifs et preuves de transport. Pas de nouvelle version ni modification du rejeu historique strict.
 
 S50 : les archives S50 contiennent scripts, protocoles, manifestes, et limitations détaillées. Aucune modification du rejeu strict historique.
+
+## S52 — lots scellés et manifestes de preuve
+
+Les ZIP de sauvegarde ont été figés et relus avant ouverture des réserves correspondantes. On ne les réécrit pas pour imposer le format des anciens ZIP. `AUDIT_PUBLICATION_S52.json` contient une entrée explicite pour chacun des lots S52, sa taille, son SHA-256 et chaque membre (y compris le manifeste original). Ce fichier est lui-même couvert par le manifeste principal. Le vérificateur teste couverture exacte, sûreté des noms, absence de liens, SHA et CRC pour ces ZIP, et conserve les règles strictes des archives historiques. `python -O tests/test_reproduce.py` contrôle également les cas détachés malformés.
+
+Les bancs utilisent le moteur V3.1.0 inchangé et leurs propres protocoles, versions de paquets et commandes de rejeu dans les ZIP. Le pipeline S45 strict n'est pas modifié. Les preuves humaines dérivées privées ne sont pas requises pour contrôler les archives publiques, et ne doivent pas être republiées. S52-F documente l'ordre de somme et `PYTHONHASHSEED=0` pour les nouveaux agrégats reproductibles, en conservant l'échec initial.

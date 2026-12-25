@@ -1,3 +1,7 @@
+# S52 — 25 décembre 2026
+
+[Campagne S52](README_S52.md) : qualification métrologique, géométrie des contradictions, mesure complémentaire, Ising et audit physique indépendant, contextes/ruptures, validation réelle. Aucun changement de V3.1.0 ni de V3.0.1 ; résultats négatifs, incident de rejeu flottant et défaut de référence du gap conservés. Les lots de sauvegarde scellés ont un inventaire détaché explicite, vérifié sans affaiblir les anciennes règles.
+
 # S51-R1 — 25 décembre 2026, reprise des preuves
 
 261/262 pièces originales récupérées à l’octet près. La télémétrie des scans natifs est régénérée séparément ; résultats scientifiques inchangés. Voir [rapport S51](README_S51.md).

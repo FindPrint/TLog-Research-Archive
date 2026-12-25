@@ -618,5 +618,25 @@
     "notes": "Source non réutilisée selon index consultés; désaccord référence QRS/CSV documenté; non clinique.",
     "direct_download_url": "https://physionet.org/files/butppg/2.0.0/",
     "sha256": ""
+  },
+  {
+    "id": "gaitpdb",
+    "campaigns": "S52",
+    "title": "Gait in Parkinson’s Disease",
+    "attribution": "Hausdorff (2008); PhysioNet",
+    "primary_url": "https://physionet.org/content/gaitpdb/1.0.0/",
+    "doi": "10.13026/C24H3N",
+    "used_source": "PhysioNet",
+    "version": "1.0.0",
+    "license": "ODC Attribution 1.0",
+    "license_evidence": "Page officielle, licence et manifeste éditeur vérifiés dans S52-F",
+    "access": "PUBLIC_SOURCE_ORIGIN",
+    "redistribution_category": "HUMAIN_NON_REPUBLIE",
+    "checksums": "101/101 fichiers source comparés au manifeste éditeur; aucun signal humain dans les archives",
+    "public_archive": "S52_F_PUBLIC.zip",
+    "reproduction_reference": "public/REPRODUIRE.md",
+    "notes": "Référence force du pied droit, prédicteurs pied gauche; études et identifiants disjoints, recouvrement individuel inconnu; aucun diagnostic clinique.",
+    "direct_download_url": "https://physionet.org/files/gaitpdb/1.0.0/",
+    "sha256": ""
   }
 ]

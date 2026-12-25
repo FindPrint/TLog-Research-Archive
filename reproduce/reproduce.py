@@ -96,7 +96,7 @@ def local_file(root, name):
     check(p.is_file(), f"Missing file: {p}")
     return p
 
-def zip_rows(path):
+def zip_rows(path, detached=None):
     with zipfile.ZipFile(path) as z:
         members = z.infolist()
         names = [i.filename for i in members]
@@ -106,9 +106,21 @@ def zip_rows(path):
             check(not i.is_dir() and stat.S_IFMT(mode) in (0, stat.S_IFREG)
                   and not (i.flag_bits & 1) and i.orig_filename == i.filename,
                   f"Non-regular, encrypted or invalid zip member: {path.name}/{i.filename}")
-        check(ZIP_MANIFEST in names, f"Manifest missing: {path.name}")
-        rows = parse_manifest(z.read(ZIP_MANIFEST))
-        check(set(rows) == set(names) - {ZIP_MANIFEST}, f"Archive coverage: {path.name}")
+        if detached is None:
+            check(ZIP_MANIFEST in names, f"Manifest missing: {path.name}")
+            rows = parse_manifest(z.read(ZIP_MANIFEST))
+            check(set(rows) == set(names) - {ZIP_MANIFEST}, f"Archive coverage: {path.name}")
+        else:
+            # S52 checkpoint ZIPs are sealed prior to later results: never rewrite
+            # their original bytes to add a new internal manifest. Instead the
+            # separately SHA-pinned inventory names every member, including the
+            # original manifest when present. Historical verification is unchanged.
+            rows = parse_manifest("".join(f"{h}  {n}\n" for n,h in detached.items()).encode("utf-8"))
+            check(set(rows) == set(names), f"Detached archive coverage: {path.name}")
+            if ZIP_MANIFEST in names:
+                embedded = parse_manifest(z.read(ZIP_MANIFEST))
+                check(set(embedded) == set(names)-{ZIP_MANIFEST}, f"Embedded archive coverage: {path.name}")
+                check(all(rows[n] == h for n,h in embedded.items()), f"Embedded/detached mismatch: {path.name}")
         for name, expected in rows.items():
             with z.open(name) as f:
                 actual = hashlib.file_digest(f, "sha256").hexdigest()
@@ -130,11 +142,24 @@ def verify(root):
             actual.add(rel.as_posix())
     check(actual == set(rows), f"Inventory differs: missing={sorted(set(rows)-actual)}, unlisted={sorted(actual-set(rows))}")
     archives = {}
+    index = "AUDIT_PUBLICATION_S52.json"
+    detached = {}
+    if index in rows:
+        index_path = local_file(root,index)
+        check(sha(index_path) == rows[index], "Detached S52 index SHA mismatch")
+        record = json.loads(index_path.read_text(encoding="utf-8"))
+        check(record.get("format") == "TLOG_S52_DETACHED_V1", "Invalid S52 inventory format")
+        for item in record["bundles"]:
+            name=item["name"]
+            check(re.fullmatch(r"S52_[A-Za-z0-9_]+\.zip", name) and name in rows and name not in detached, f"Invalid S52 bundle: {name}")
+            check(item["sha256"] == rows[name] and item["bytes"] == local_file(root,name).stat().st_size, f"S52 bundle metadata mismatch: {name}")
+            detached[name] = item["member_sha256"]
+        check(set(detached) == {n for n in rows if re.fullmatch(r"S52_[A-Za-z0-9_]+\.zip",n)}, "S52 detached inventory incomplete")
     for name, expected in rows.items():
         path = local_file(root, name)
         check(sha(path) == expected, f"SHA-256 mismatch: {name}")
         if path.suffix == ".zip":
-            archives[name] = zip_rows(path)
+            archives[name] = zip_rows(path,detached=detached.get(name))
     print(f"PASS: {len(rows)} public files, {sum(map(len, archives.values()))} archive entries, SHA-256 and CRC")
     return rows, archives
 
