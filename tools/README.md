@@ -1,8 +1,8 @@
-> Outil courant S46 : [TLog V3.0](../TLog_V3_0_Universel.py). Tous les autres outils sont des sources historiques. [Guide](../GUIDE_V3_FR.md).
+> Outil courant S47 : [TLog V3.0.1](../TLog_V3_0_1_Universel.py). Tous les autres outils sont des sources historiques. [Guide](../GUIDE_V3_0_1_FR.md).
 
 # Outils autonomes / Standalone instruments
 
-There is **one current standalone candidate** for the two historical measurement families. The eleven archived source versions remain unmodified; experiments remain outside the single current tool. Le registre [TOOLS.csv](TOOLS.csv) donne le nom original exact, l'empreinte SHA-256, la taille et le statut scientifique de chaque fichier.
+There is **one current standalone candidate** for the two historical measurement families. The twelve archived source versions remain unmodified; experiments remain outside the single current tool. Le registre [TOOLS.csv](TOOLS.csv) donne le nom original exact, l'empreinte SHA-256, la taille et le statut scientifique de chaque fichier.
 
 | Famille / Family | Version candidate la plus récente / Latest candidate | Vérification / Verification |
 |---|---|---|
