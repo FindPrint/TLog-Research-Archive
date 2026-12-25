@@ -160,4 +160,4 @@ Voir le [guide de reproduction](../docs/REPRODUCTION.md). Les données réelles 
 - [Campagne_S50_Synthese_public.zip](../Campagne_S50_Synthese_public.zip) (65 fichiers manifestés + manifeste).
 
 ## S51
-[Rapport](../README_S51.md) ; 262 membres de preuves et scripts éligibles dans trois lots ZIP, dont les observations synthétiques individuelles. Aucun modèle physique universel adopté. Données humaines : agrégats, source et reconstruction privée uniquement.
+[Rapport](../README_S51.md) ; 265 membres de preuves et scripts (révision S51-R1, 261 originaux exacts et quatre fichiers de reprise) éligibles dans trois lots ZIP, dont les observations synthétiques individuelles. Aucun modèle physique universel adopté. Données humaines : agrégats, source et reconstruction privée uniquement.
