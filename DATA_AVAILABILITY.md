@@ -66,3 +66,7 @@ Le 24 décembre 2026, les 22 références de chemins de scripts/protocoles exist
 Sokas et al., [PhysioNet 1.0.0 (DOI 10.13026/mp8k-7p27)](https://doi.org/10.13026/mp8k-7p27), source CC BY-NC-SA 4.0. Les résultats agrégés et les scripts de reconstruction originaux sont dans [la campagne S46 réelle](Campagne_S46_Reel_public.zip). Les sources brutes, identifiants/valeurs individuelles et modèles sérialisés sont exclus; protocoles, partitions reproductibles et vérification des empreintes sont documentés.
 
 S47 : 25 fichiers publics SIMUL (dont manifeste), agrégats et scripts seulement. Les 64 fichiers source et mesures individuelles, prédictions et modèles ne sont pas republiés. TCPD : 22 séries évaluées via tags officiels, aucune série brute ni annotations de vérité redistribuées. Voir registre des sources et rapports.
+
+S48 — [PhysioNet Tai Chi v1.0.2](https://doi.org/10.13026/gq9q-rr81), ODC-By 1.0 : réemploi de S45, 20/20 réservés déjà présents; agrégats et scripts seulement. NEWBEE inaccessible HTTP 403, aucun téléchargement massif. [UCI Occupancy](https://doi.org/10.24432/C5X01N), CC BY 4.0 : source originale exclue du public, résultats dérivés agrégés, référence de présence distincte d’une vérité de rupture. Rapports S48 dans les ZIP.
+
+S48 complément SEMG : téléchargement par plages HTTP 206, en-têtes SHA officiels et plages locales vérifiées ; pas de prétention de vérification SHA des fichiers .dat complets. Agrégats et scripts publiables seulement.
