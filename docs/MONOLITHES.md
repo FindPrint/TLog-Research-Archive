@@ -1,4 +1,8 @@
-# Outil courant unifié V3.0 candidate — S46
+# Outil courant unifié V3.0.1 candidate — S47
+
+[Monolithe autonome](../TLog_V3_0_1_Universel.py), SHA-256 `b7b772cbad8f68dec6f6cea23a675117759b92fedacded211bfd1636ae209e2c`. Une candidature technique; garde LB, 95/95 contrôles intégrés. [Guide](../GUIDE_V3_0_1_FR.md) · [rapport](../README_S47.md). Les douze anciens fichiers sont historiques, non des outils concurrents. La segmentation multiple n'est pas adoptée.
+
+# Référence unifiée historique V3.0 candidate — S46
 
 [Monolithe Python universel](../TLog_V3_0_Universel.py), SHA-256 `c8f2169e5b5c3f1e3625e4b251e9def2dc8ec82387f9ee764641f2fc4716b9df`. [Guide](../GUIDE_V3_FR.md), [rapport](../README_S46.md). Les onze anciens codes ci-dessous sont archivés comme références historiques et non onze outils opérationnels.
 

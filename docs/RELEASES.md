@@ -17,3 +17,5 @@ Les commits originaux constituent des identifiants de version immuables. L'histo
 | Initial commit | [f2e0e40ae3](https://github.com/FindPrint/TLog-Research-Archive/commit/f2e0e40ae3db70fc4f63df9f47ecc81085a71886) |
 
 Pour les nouveaux travaux, citer la version de l’outil, le commit exact, la campagne et son rapport, voir [CITATION.cff](../CITATION.cff). Pour les données tierces, citer la version/DOI du producteur en plus de TLog. Les releases éventuelles sont des instantanés versionnés de l’archive publique, jamais la sauvegarde privée ni une validation de théorie. Aucun DOI n’est attribué ici sans dépôt d’un objet dans un service d’archivage.
+
+Instantané S46 fusionné : [9711284856](https://github.com/FindPrint/TLog-Research-Archive/commit/9711284856a10031567d4b0b6889026fe7cc0396). CI post-fusion historique S45 en échec sur helpers.json, rejeu local exact; preuve conservée.
