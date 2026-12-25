@@ -30,3 +30,5 @@ Pour les contenus sous CC BY 4.0, conserver les attributions, la référence, la
 ## S46 — Sokas et al. (2022)
 
 [Wearable-based signals during physical exercises from patients with frailty after open-heart surgery](https://doi.org/10.13026/mp8k-7p27), PhysioNet 1.0.0, licence source CC BY-NC-SA 4.0. Le contenu original de TLog reste MIT, sans requalification des droits tiers. Voir la provenance et les limites dans [S46 réel](Campagne_S46_Reel_public.zip).
+
+S47 — SIMUL Dataset : simpleLoc, https://simpleloc.github.io/SIMUL-dataset/, source CC BY-SA 4.0. TCPD/TCPDBench : van den Burg et Williams, arXiv:2003.06222, https://github.com/alan-turing-institute/TCPD et https://github.com/alan-turing-institute/TCPDBench. Le contenu tiers n'est pas MIT; aucun signal brut ni annotation vérité individuelle n'est ajouté.

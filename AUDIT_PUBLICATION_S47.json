@@ -1,0 +1,95 @@
+{
+  "parent_commit": "9711284856a10031567d4b0b6889026fe7cc0396",
+  "parent_public_archive_sha256": "b4850a7f970b49ac88abafefbe437eead3bd9e6a8f941d9c53acc7b690be47dd",
+  "active_monolith_sha256": "b7b772cbad8f68dec6f6cea23a675117759b92fedacded211bfd1636ae209e2c",
+  "bundles": [
+    {
+      "file": "Campagne_S47_Geometrie_public.zip",
+      "member_count": 42,
+      "sha256": "ba990b531113f130824ed6bada204fcd8912d264de98737f5e5960c67d8d825d",
+      "bytes": 1468233
+    },
+    {
+      "file": "Campagne_S47_Contextes_public.zip",
+      "member_count": 28,
+      "sha256": "d13a0f59492e1d31abb5e66803cbd7f67c223c6b8eaf17913ff9cfee8380d93a",
+      "bytes": 3423397
+    },
+    {
+      "file": "Campagne_S47_Periodique_public.zip",
+      "member_count": 4594,
+      "sha256": "9b47cc4db2b5a8d6c7bf696f02adb6687060bc6658d38f9e2eb6047ff5cc3385",
+      "bytes": 14118489
+    },
+    {
+      "file": "Campagne_S47_Reel_public.zip",
+      "member_count": 25,
+      "sha256": "bc78d7751acac8a7b464587a07500f78abc9bc559be0c772141428ff5210f89f",
+      "bytes": 50661
+    },
+    {
+      "file": "Campagne_S47_Segmentation_public.zip",
+      "member_count": 47,
+      "sha256": "13e5b10ef1bf5319bd1ba9056da0852f71202620800049c3a780a7cc68c9d51e",
+      "bytes": 182301
+    },
+    {
+      "file": "Campagne_S47_Maintenance_CI_public.zip",
+      "member_count": 9,
+      "sha256": "4ede0720cadd7123263543b386fef7e174ff100772ccb6bddc1848f887dc16e2",
+      "bytes": 9459
+    },
+    {
+      "file": "Campagne_S47_Ising_public.zip",
+      "member_count": 74,
+      "sha256": "c865c6217c8e11d299ae2d7ec135b8802b856149f5e8efad30db8699e0ecaeef",
+      "bytes": 1738271
+    },
+    {
+      "file": "Campagne_S47_Loupe_Partie_01_public.zip",
+      "member_count": 80,
+      "sha256": "240e006fe62518a26582959b7819a69fb760eab28db8ee4419c930ab258f2de7",
+      "bytes": 18217617
+    },
+    {
+      "file": "Campagne_S47_Loupe_Partie_02_public.zip",
+      "member_count": 82,
+      "sha256": "1bf30b540310f8a9f2f1defce12c09e0f1232d1f0fabe91fe624a067c8fec3df",
+      "bytes": 18218067
+    },
+    {
+      "file": "Campagne_S47_Synthese_public.zip",
+      "member_count": 8,
+      "sha256": "86a360663f8de070181f881d2bbff8166e9957893a04890ded6c145e9af0f769",
+      "bytes": 19826
+    }
+  ],
+  "scope": "Public original code, synthetic proofs, public aggregate real and third-party provenance only; no private participant rows, labels, predictions, raw datasets or private model artifacts. Staging only pending user approval.",
+  "transport_adjustment": {
+    "reason": "Limite de transfert web GitHub de 25 MB par fichier. Deux archives ZIP autonomes, aucun changement des résultats, des sources ou de la sélection scientifique.",
+    "original_bundle": {
+      "file": "Campagne_S47_Loupe_public.zip",
+      "member_count": 162,
+      "sha256": "dfb5ce1be53fea1bf2f9008acc8faa10163cd764e946b37570b88ce2c1fd1196",
+      "bytes": 36434472
+    },
+    "original_inner_manifest_sha256": "f8b3142479682a9c0a63d0f2c95194eda6786d856ef565fe8238f2ca8b41b8f1",
+    "new_bundles": [
+      {
+        "file": "Campagne_S47_Loupe_Partie_01_public.zip",
+        "member_count": 80,
+        "sha256": "240e006fe62518a26582959b7819a69fb760eab28db8ee4419c930ab258f2de7",
+        "bytes": 18217617
+      },
+      {
+        "file": "Campagne_S47_Loupe_Partie_02_public.zip",
+        "member_count": 82,
+        "sha256": "1bf30b540310f8a9f2f1defce12c09e0f1232d1f0fabe91fe624a067c8fec3df",
+        "bytes": 18218067
+      }
+    ],
+    "unique_members_preserved": 162,
+    "members_sha256_identical": true,
+    "reassemble_note": "Extraire les deux archives dans le même dossier de travail. Les manifestes internes de chaque ZIP doivent être vérifiés séparément; aucun membre scientifique ne se chevauche. L’archive originale intégrale reste sauvegardée."
+  }
+}

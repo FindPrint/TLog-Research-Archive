@@ -16,3 +16,5 @@ Chaque campagne nouvelle ajoute des preuves, et n'écrase ni les monolithes pré
 5. Créer une PR. Vérifier le commit et la sélection depuis un clone neuf avant fusion. Ne pas réécrire les commits publiés. Citer l'empreinte du commit et la version exacte lors d'une release. Pour les nouvelles preuves historiques, conserver les chemins/empreintes des sources d'origine.
 
 Les fichiers générés et non suivis par Git sont ignorés par le générateur, mais un fichier sensible mis par erreur dans l'index peut être inclus : le contrôle de périmètre reste obligatoire. Aucun script de maintenance ne publie automatiquement le contenu ni ne transmet des données.
+
+S47 : ne publier que la sélection contrôlée, conserver V3.0.0 intacte et la nouvelle V3.0.1 unique candidate active; les segmentations restent expérimentales. L'échec de CI historique après fusion S46 est documenté et le contrôle exact ne doit pas être relâché.

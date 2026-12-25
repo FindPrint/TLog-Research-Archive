@@ -2,7 +2,7 @@
 
 Ce catalogue indexe les **fichiers effectivement accessibles dans la sélection publique**, et non tous les fichiers de la recherche privée. Les membres ZIP ci-dessous ne constituent pas des liens GitHub autonomes : ouvrir l'archive, puis chercher le chemin intérieur. Les rapports cumulés documentent d'autres résultats et trajectoires que la sélection physique. Les autres dépôts P/PDAC, Collatz, V8 etc. ne sont pas déclarés présents dans cette archive.
 
-[CSV machine-lisible](INDEX.csv) : 58 entrées, treize campagnes antérieures F01–F13 documentées dans les notes (pas de paquet individuel vérifié) et F25-S01 à F25-S45. Le champ `public_bundles` liste les ZIP à la racine, le champ `report_members` les chemins effectivement recensés à l'intérieur (séparés par `;`, le préfixe `archive::` identifie le conteneur). `source_reference` renvoie à une synthèse publique. `outcome_not_reverified` signifie que le résultat individuel n'a pas été contrôlé dans cette refonte ; jamais que l'expérience a réussi ou échoué. `not_full_replay_in_public_refactor` indique que l'index ne certifie pas un rejeu intégral.
+[CSV machine-lisible](INDEX.csv) : 60 entrées, treize campagnes antérieures F01–F13 documentées dans les notes (pas de paquet individuel vérifié) et F25-S01 à F25-S47. Le champ `public_bundles` liste les ZIP à la racine, le champ `report_members` les chemins effectivement recensés à l'intérieur (séparés par `;`, le préfixe `archive::` identifie le conteneur). `source_reference` renvoie à une synthèse publique. `outcome_not_reverified` signifie que le résultat individuel n'a pas été contrôlé dans cette refonte ; jamais que l'expérience a réussi ou échoué. `not_full_replay_in_public_refactor` indique que l'index ne certifie pas un rejeu intégral.
 
 ## Historique antérieur
 
@@ -101,3 +101,19 @@ Voir le [guide de reproduction](../docs/REPRODUCTION.md). Les données réelles 
 ## S46 — outil unifié, contexte, géométrie et nuls
 
 [Rapport S46](../README_S46.md), [guide](../GUIDE_V3_FR.md), [audit de sélection](../AUDIT_PUBLICATION_S46.json). Les archives de campagne conservent le code, les protocoles, les résultats synthétiques et agrégés autorisés. Le code courant V3.0 est hors archive. Aucune donnée individuelle de la source tierce PhysioNet n’est redistribuée.
+
+### S47
+
+[Rapport](../README_S47.md) · [Notes publiques S47](../TLog_Recherche_Notes_Cumulatives_S47_Public.md)
+
+- [Campagne_S47_Geometrie_public.zip](../Campagne_S47_Geometrie_public.zip) (42 fichiers + manifeste vérifiés).
+- [Campagne_S47_Contextes_public.zip](../Campagne_S47_Contextes_public.zip) (28 fichiers + manifeste vérifiés).
+- [Campagne_S47_Periodique_public.zip](../Campagne_S47_Periodique_public.zip) (4594 fichiers + manifeste vérifiés).
+- [Campagne_S47_Reel_public.zip](../Campagne_S47_Reel_public.zip) (25 fichiers + manifeste vérifiés).
+- [Campagne_S47_Segmentation_public.zip](../Campagne_S47_Segmentation_public.zip) (47 fichiers + manifeste vérifiés).
+- [Campagne_S47_Maintenance_CI_public.zip](../Campagne_S47_Maintenance_CI_public.zip) (9 fichiers + manifeste vérifiés).
+- [Campagne_S47_Ising_public.zip](../Campagne_S47_Ising_public.zip) (74 fichiers + manifeste vérifiés).
+- [Campagne_S47_Loupe_Partie_01_public.zip](../Campagne_S47_Loupe_Partie_01_public.zip) (80 fichiers + manifeste vérifiés).
+- [Campagne_S47_Loupe_Partie_02_public.zip](../Campagne_S47_Loupe_Partie_02_public.zip) (82 fichiers + manifeste vérifiés).
+  Les deux ZIP constituent une partition exhaustive des 162 fichiers Loupe, sans changement de contenu. Les empreintes de l’archive d’origine et la preuve de partition sont dans AUDIT_PUBLICATION_S47.json.
+- [Campagne_S47_Synthese_public.zip](../Campagne_S47_Synthese_public.zip) (8 fichiers + manifeste vérifiés).
