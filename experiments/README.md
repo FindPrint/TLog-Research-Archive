@@ -2,7 +2,7 @@
 
 Ce catalogue indexe les **fichiers effectivement accessibles dans la sélection publique**, et non tous les fichiers de la recherche privée. Les membres ZIP ci-dessous ne constituent pas des liens GitHub autonomes : ouvrir l'archive, puis chercher le chemin intérieur. Les rapports cumulés documentent d'autres résultats et trajectoires que la sélection physique. Les autres dépôts P/PDAC, Collatz, V8 etc. ne sont pas déclarés présents dans cette archive.
 
-[CSV machine-lisible](INDEX.csv) : 60 entrées, treize campagnes antérieures F01–F13 documentées dans les notes (pas de paquet individuel vérifié) et F25-S01 à F25-S47. Le champ `public_bundles` liste les ZIP à la racine, le champ `report_members` les chemins effectivement recensés à l'intérieur (séparés par `;`, le préfixe `archive::` identifie le conteneur). `source_reference` renvoie à une synthèse publique. `outcome_not_reverified` signifie que le résultat individuel n'a pas été contrôlé dans cette refonte ; jamais que l'expérience a réussi ou échoué. `not_full_replay_in_public_refactor` indique que l'index ne certifie pas un rejeu intégral.
+[CSV machine-lisible](INDEX.csv) : 61 entrées, treize campagnes antérieures F01–F13 documentées dans les notes (pas de paquet individuel vérifié) et F25-S01 à F25-S48. Le champ `public_bundles` liste les ZIP à la racine, le champ `report_members` les chemins effectivement recensés à l'intérieur (séparés par `;`, le préfixe `archive::` identifie le conteneur). `source_reference` renvoie à une synthèse publique. `outcome_not_reverified` signifie que le résultat individuel n'a pas été contrôlé dans cette refonte ; jamais que l'expérience a réussi ou échoué. `not_full_replay_in_public_refactor` indique que l'index ne certifie pas un rejeu intégral.
 
 ## Historique antérieur
 
@@ -117,3 +117,18 @@ Voir le [guide de reproduction](../docs/REPRODUCTION.md). Les données réelles 
 - [Campagne_S47_Loupe_Partie_02_public.zip](../Campagne_S47_Loupe_Partie_02_public.zip) (82 fichiers + manifeste vérifiés).
   Les deux ZIP constituent une partition exhaustive des 162 fichiers Loupe, sans changement de contenu. Les empreintes de l’archive d’origine et la preuve de partition sont dans AUDIT_PUBLICATION_S47.json.
 - [Campagne_S47_Synthese_public.zip](../Campagne_S47_Synthese_public.zip) (8 fichiers + manifeste vérifiés).
+
+### S48
+
+[Rapport S48](../README_S48.md) — sept volets, V3.0.1 inchangée.
+
+- [Campagne_S48_C4_public.zip](../Campagne_S48_C4_public.zip) (31 fichiers manifestés + manifeste).
+- [Campagne_S48_Contextes_public.zip](../Campagne_S48_Contextes_public.zip) (27 fichiers manifestés + manifeste).
+- [Campagne_S48_Ising_public.zip](../Campagne_S48_Ising_public.zip) (32 fichiers manifestés + manifeste).
+- [Campagne_S48_Loupe_Partie_01_public.zip](../Campagne_S48_Loupe_Partie_01_public.zip) (11 fichiers manifestés + manifeste).
+- [Campagne_S48_Loupe_Partie_02_public.zip](../Campagne_S48_Loupe_Partie_02_public.zip) (32 fichiers manifestés + manifeste).
+- [Campagne_S48_Portabilite_public.zip](../Campagne_S48_Portabilite_public.zip) (22 fichiers manifestés + manifeste).
+- [Campagne_S48_Reel_public.zip](../Campagne_S48_Reel_public.zip) (22 fichiers manifestés + manifeste).
+- [Campagne_S48_Reel_independant_public.zip](../Campagne_S48_Reel_independant_public.zip) (21 fichiers manifestés + manifeste).
+- [Campagne_S48_Ruptures_public.zip](../Campagne_S48_Ruptures_public.zip) (21 fichiers manifestés + manifeste).
+- [Campagne_S48_Synthese_public.zip](../Campagne_S48_Synthese_public.zip) (10 fichiers manifestés + manifeste).
