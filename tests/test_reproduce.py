@@ -41,6 +41,18 @@ class VerificationTests(unittest.TestCase):
             with self.assertRaises(zipfile.BadZipFile):
                 r.zip_rows(p)
 
+    def test_detached_exact_checkpoint(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"S52_checkpoint.zip"
+            payload={"evidence/a.json":b'{"ok":true}',"ORIGINAL.sha256":b'sealed original'}
+            with zipfile.ZipFile(p,"w") as z:
+                for n,b in payload.items(): z.writestr(n,b)
+            rows={n:hashlib.sha256(b).hexdigest() for n,b in payload.items()}
+            self.assertEqual(r.zip_rows(p,detached=rows),rows)
+            with self.assertRaises(r.VerificationError): r.zip_rows(p)
+            with self.assertRaises(r.VerificationError): r.zip_rows(p,detached={"evidence/a.json":rows["evidence/a.json"]})
+            with self.assertRaises(r.VerificationError): r.zip_rows(p,detached=dict(rows,**{"ORIGINAL.sha256":"0"*64}))
+
     def test_malicious_archives(self):
         for case in ("escape","duplicate","casefold","symlink","unlisted","hash","file-directory"):
             with self.subTest(case=case), tempfile.TemporaryDirectory() as d:
