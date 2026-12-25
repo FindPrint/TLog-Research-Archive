@@ -43,3 +43,6 @@ S50 — Copeland, Linton, Zhang, Lugaro, Mori & Anthony (2026), OLST multimodal,
 
 ## S51 — BUT PPG
 Nemcova et coll. (2024), *Brno University of Technology Smartphone PPG Database* v2.0.0, PhysioNet, [DOI 10.13026/tn53-8153](https://doi.org/10.13026/tn53-8153), CC BY 4.0. Les agrégats ne sont pas une redistribution des données individuelles ; consulter la source et la licence avant reproduction.
+
+## S52 — Gait in Parkinson’s Disease
+Hausdorff (2008), *Gait in Parkinson’s Disease*, PhysioNet 1.0.0, [DOI 10.13026/C24H3N](https://doi.org/10.13026/C24H3N), ODC Attribution 1.0. Les agrégats proviennent de cette source ; aucun signal ni résultat individuel republié.

@@ -77,3 +77,6 @@ S50 — HARTH S49 réanalysé (pas une nouvelle source) ; [OLST, PhysioNet 1.0](
 
 ## S51 — source et preuve
 BUT PPG v2.0.0, DOI 10.13026/tn53-8153, CC BY 4.0 : agrégats uniquement. Le code permet la reconstruction à partir de la source publique avec contrôles CRC/empreintes; aucune mesure ni référence individuelle republiée. Les trajectoires synthétiques S51, qualifications et résultats sont dans les trois lots publics. Voir [S51](README_S51.md).
+
+## S52 — sources et sauvegardes séparées
+[Gait in Parkinson’s Disease](https://doi.org/10.13026/C24H3N), PhysioNet 1.0.0 ODC Attribution 1.0 : agrégats publics, source accessible selon sa licence, 101 empreintes éditeur vérifiées. Les preuves au niveau groupe ne sont pas publiées. Les études/id sont disjoints mais la source ne démontre pas l’absence de participants partagés. Les autres bancs S52 sont synthétiques. Les lots scellés successifs et leur inventaire détaché sont archivés ; les preuves privées ne sont pas intégrées au dépôt public.
