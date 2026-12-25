@@ -60,3 +60,5 @@ Run `python reproduce/reproduce.py verify` (Python 3.11+, standard library), the
 S47 : `reproduce.py verify` vérifie l'ensemble des fichiers publics, tandis que `prepare` et `smoke` sont volontairement limités au banc historique S45 documenté. Les bancs S47 sont dans les archives `Campagne_S47_*` et possèdent leurs propres protocoles/scripts. Ne pas assimiler le rejeu du smoke aux tests de toutes les campagnes. Voir README_S47.md.
 
 S48 : [rapport](../README_S48.md), protocoles dans les archives S48. Audit d’un écart strict du runner GitHub sous dispatch Haswell ; comparateur complémentaire diagnostique uniquement, aucun changement du smoke historique.
+
+S49 : rapports et protocoles séparés dans les archives S49, résultats négatifs et preuves de transport. Pas de nouvelle version ni modification du rejeu historique strict.
