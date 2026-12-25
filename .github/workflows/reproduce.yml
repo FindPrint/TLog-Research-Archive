@@ -66,3 +66,5 @@ jobs:
       - run: python TLog_V3_0_Universel.py --verify
       - run: python TLog_V3_0_1_Universel.py --verify
       - run: python TLog_V3_0_1_Universel.py --selftest-unified --output "${RUNNER_TEMP}/tlog-v301-tests.json"
+      - run: python TLog_V3_1_0_Universel_Candidate.py --verify
+      - run: python TLog_V3_1_0_Universel_Candidate.py --selftest-unified --output "${RUNNER_TEMP}/tlog-v31-tests.json"

@@ -1,8 +1,8 @@
-> Outil courant S47 : [TLog V3.0.1](../TLog_V3_0_1_Universel.py). Tous les autres outils sont des sources historiques. [Guide](../GUIDE_V3_0_1_FR.md).
+> Outil courant candidat S51 : [TLog V3.1.0](../TLog_V3_1_0_Universel_Candidate.py). Parent V3.0.1 et autres sources historiques conservés. [Guide](../GUIDE_V3_1_0_FR.md).
 
 # Outils autonomes / Standalone instruments
 
-There is **one current standalone candidate** for the two historical measurement families. The twelve archived source versions remain unmodified; experiments remain outside the single current tool. Le registre [TOOLS.csv](TOOLS.csv) donne le nom original exact, l'empreinte SHA-256, la taille et le statut scientifique de chaque fichier.
+There is **one current standalone candidate** for the two historical measurement families. The thirteen archived source versions remain unmodified; experiments remain outside the single current tool. Le registre [TOOLS.csv](TOOLS.csv) donne le nom original exact, l'empreinte SHA-256, la taille et le statut scientifique de chaque fichier.
 
 | Famille / Family | Version candidate la plus récente / Latest candidate | Vérification / Verification |
 |---|---|---|
@@ -20,9 +20,9 @@ Les deux textes théoriques sont gardés à l'octet près : [original](../TLog_T
 Depuis la racine du clone, avec un environnement Python compatible documenté dans le dossier `reproduce/` :
 
 ```sh
-python TLog_V2_6_1_Candidate_Pipeline_Universel.py --verify
-python TLog_V2_6_1_Candidate_Pipeline_Universel.py --selftest-fast
-python Tlog_Blackbox_V7_1_Candidate.py --selftest
+python TLog_V3_1_0_Universel_Candidate.py --verify
+python TLog_V3_1_0_Universel_Candidate.py --selftest-all
+
 ```
 
 These commands test software contracts, not performance on fresh subjects or a universal physical theory. Les tests complets avec `--selftest-all` de l'Universel demandent davantage de calcul. Les originaux au format .py.txt peuvent être enregistrés localement avec extension .py, en conservant exactement les octets et l'empreinte documentée.

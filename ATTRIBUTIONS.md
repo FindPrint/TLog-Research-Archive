@@ -40,3 +40,6 @@ S48 complément SEMG 1.0.1, Di Nardo, Morbidoni & Fioretti (2024), PhysioNet, DO
 S49 — HARTH, UCI 779, DOI 10.24432/C5NC90 ; article 10.3390/s21237853 ; CC BY 4.0. Voir la référence complète et accès source dans le rapport réel. Droit source distinct de la licence MIT sur le contenu original.
 
 S50 — Copeland, Linton, Zhang, Lugaro, Mori & Anthony (2026), OLST multimodal, PhysioNet v1.0, DOI 10.13026/46hn-6b25, CC BY 4.0. Les données humaines restent à la source officielle ; voir rapport F. Référence HARTH déjà attribuée en S49. Licence MIT uniquement sur le contenu original.
+
+## S51 — BUT PPG
+Nemcova et coll. (2024), *Brno University of Technology Smartphone PPG Database* v2.0.0, PhysioNet, [DOI 10.13026/tn53-8153](https://doi.org/10.13026/tn53-8153), CC BY 4.0. Les agrégats ne sont pas une redistribution des données individuelles ; consulter la source et la licence avant reproduction.

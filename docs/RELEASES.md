@@ -25,3 +25,5 @@ Instantané S47 fusionné : [2f0c46ea3f](https://github.com/FindPrint/TLog-Resea
 Instantané S48 fusionné : [95b3cb483f](https://github.com/FindPrint/TLog-Research-Archive/commit/95b3cb483fedef5fc203aab43a8ffb3b03989b87), CI principale [51820303750](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/51820303750) réussie. S49 conserve le même outil V3.0.1.
 
 Instantané S49 fusionné : [4c788c81d8](https://github.com/FindPrint/TLog-Research-Archive/commit/4c788c81d8a5a0e801b5a8c640fc417244e7a906), CI principale [51825650603](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/51825650603) réussie. S50 conserve la même référence V3.0.1.
+
+Instantané S50 fusionné : [26095b1919](https://github.com/FindPrint/TLog-Research-Archive/commit/26095b191914f289d85ab7b5f1250c90faa2d7cf), CI principale [51835272476](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/51835272476) réussie; échec initial exact S45 conservé. S51 candidate métrologie D1, [rapport](../README_S51.md).

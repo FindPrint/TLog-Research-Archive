@@ -74,3 +74,6 @@ S48 complément SEMG : téléchargement par plages HTTP 206, en-têtes SHA offic
 S49 — [HARTH UCI 779](https://doi.org/10.24432/C5NC90), CC BY 4.0. Les données individuelles et le fichier source original ne sont pas republiés ; seuls résultats agrégés, code et provenance. Banc synthétique contextuel : NPZ original reconstruisible à l’identique depuis quatre fragments publics, avec manifeste et script.
 
 S50 — HARTH S49 réanalysé (pas une nouvelle source) ; [OLST, PhysioNet 1.0](https://doi.org/10.13026/46hn-6b25), CC BY 4.0. Aucun signal humain ni résultat individuel ni modèle sérialisé dans la sélection publique. Sources et conditions d’accès indiquées dans les rapports. Les bancs synthétiques sont fournis avec graines et code.
+
+## S51 — source et preuve
+BUT PPG v2.0.0, DOI 10.13026/tn53-8153, CC BY 4.0 : agrégats uniquement. Le code permet la reconstruction à partir de la source publique avec contrôles CRC/empreintes; aucune mesure ni référence individuelle republiée. Les trajectoires synthétiques S51, qualifications et résultats sont dans les trois lots publics. Voir [S51](README_S51.md).

@@ -1,0 +1,39 @@
+{
+  "campaign": "S51",
+  "candidate_sha256": "d147db35c3ae44609d1c4682f2b4e6dade9c9ac4eb30ce4386dd6f1b9473369f",
+  "parent_sha256": "b7b772cbad8f68dec6f6cea23a675117759b92fedacded211bfd1636ae209e2c",
+  "bundles": [
+    {
+      "name": "S51_Public_Delta_01.zip",
+      "sha256": "eecee6e7961ff83b0fd70b2f5ce7311e006f39547c02bb13231aae585f9ad900",
+      "bytes": 6071021,
+      "members": 148
+    },
+    {
+      "name": "S51_Public_Delta_02.zip",
+      "sha256": "6fabbc1f4157f7f3a4b622023e9aa02433f3f0b258fc10c876bf22532849da25",
+      "bytes": 11818177,
+      "members": 89
+    },
+    {
+      "name": "S51_Public_Delta_03.zip",
+      "sha256": "4588518453f96d537c76969a95ce3bfcef37fb12b506100ed8993ada5bff7e33",
+      "bytes": 535887,
+      "members": 28
+    }
+  ],
+  "public_member_count": 265,
+  "scientific_adoption": false,
+  "technical_metadata_candidate": true,
+  "proof_scope": "synthetic individual and aggregate proofs, public real-source aggregates and reproducible scripts; participant-level, serialized models and private logs excluded",
+  "revision": "S51-R1",
+  "recovery": {
+    "old_public_members": 262,
+    "recovered_exactly": 261,
+    "lost_original_file": "S51/B_invariances/private/native_axes.json",
+    "lost_original_sha256": "d4238dfcfa27ca199d98607f21870f56c5ed2892338af531327991233be600bd",
+    "replacement": "S51/B_invariances/private/native_axes_recovered.json",
+    "replacement_sha256": "97cc7d1654a513df805852d7dd4d08e98fab551d7bcb56b3a99ee4a42b970c61",
+    "scope": "20 runtime telemetry values not reproducible, all scientific aggregates preserved; old public selection inside shard 01; no historical tests changed"
+  }
+}

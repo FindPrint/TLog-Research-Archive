@@ -1,21 +1,21 @@
-> **Current standalone tool (S47): [TLog V3.0.1 candidate](TLog_V3_0_1_Universel.py)**. The former V2.6.1 and Blackbox V7.1 remain archived references. The only active distribution is a readable single Python file; experiments and results remain separate. [S47 report (French)](README_S47.md) · [User guide](GUIDE_V3_0_1_FR.md).
+> **Current standalone tool (S51): [TLog V3.1.0 metadata candidate](TLog_V3_1_0_Universel_Candidate.py)**. The former V2.6.1 and Blackbox V7.1 remain archived references. The only active distribution is a readable single Python file; experiments and results remain separate. [S51 report (French)](README_S51.md) · [User guide](GUIDE_V3_1_0_FR.md).
 
 # TLog / UNIVERSAL_LOG — research on dynamic information
 
 [Français](README.md) · [Experiment index](experiments/README.md) · [Tool versions](docs/MONOLITHES.md) · [Changelog](CHANGELOG.md) · [Tool catalog](tools/README.md) · [Citation](CITATION.cff) · [Historical snapshots](docs/RELEASES.md) · [Data availability](DATA_AVAILABILITY.md) · [Sources and attribution](ATTRIBUTIONS.md)
 
-Research project by TagPrint / FindPrint. Scientific status: **F25-S50 (25 December 2026)**. S47 adds a qualified Levina–Bickel model-conflict guard to the single integrated V3 candidate; all prior sources and original theory are preserved.
+Research project by TagPrint / FindPrint. Scientific status: **F25-S51 (25 December 2026)**. S51 adds only native InformationD1 support metadata to the single integrated V3 candidate, retaining the S47 Levina–Bickel guard; all prior sources and original theory are preserved.
 
 ## Start here
 
 | Purpose | File |
 |---|---|
 | Historical universal-tool reference | [V2.5.4 (.py)](TLog_V2_5_4_Pipeline_Universel.py) |
-| **Current standalone tool** | [Unified V3.0.1 candidate (.py)](TLog_V3_0_1_Universel.py) · [Guide](GUIDE_V3_0_1_FR.md) |
+| **Current standalone tool** | [Unified V3.1.0 metadata candidate (.py)](TLog_V3_1_0_Universel_Candidate.py) · [Guide](GUIDE_V3_1_0_FR.md) |
 | Historical parent candidates | [Universal V2.6.1](TLog_V2_6_1_Candidate_Pipeline_Universel.py) · [Blackbox V7.1](Tlog_Blackbox_V7_1_Candidate.py) |
 | Theory | [Original](TLog_Theorie_Originale.txt) · [V2.4](TLog_Theorie_V24.txt) |
-| Latest scientific report (French) | [S50](README_S50.md) |
-| Cumulative notes (French) | [Public S50 notes](TLog_Recherche_Notes_Cumulatives_S50_Public.md) |
+| Latest scientific report (French) | [S51](README_S51.md) |
+| Cumulative notes (French) | [Public S51 notes](TLog_Recherche_Notes_Cumulatives_S51_Public.md) |
 | Protocols, data, results and code | [Experiment index](experiments/README.md) · [CSV](experiments/INDEX.csv) |
 
 The current standalone tool is a single Python file requiring NumPy and SciPy, not a dependency-free program. Scientific experiments and replay scripts are kept separate from the tools. Historical versions remain in place.
@@ -26,10 +26,10 @@ From the repository root, using Python 3.11 or the original environment specifie
 
 ```sh
 python -m pip install numpy scipy
-python TLog_V3_0_1_Universel.py --verify
-python TLog_V3_0_1_Universel.py --doctor
-python TLog_V3_0_1_Universel.py --selftest-unified
-python TLog_V3_0_1_Universel.py --help-all
+python TLog_V3_1_0_Universel_Candidate.py --verify
+python TLog_V3_1_0_Universel_Candidate.py --doctor
+python TLog_V3_1_0_Universel_Candidate.py --selftest-unified
+python TLog_V3_1_0_Universel_Candidate.py --help-all
 ```
 
 This checks software contracts, not scientific validity. This minimal installation does not provide all of the packages and exact versions used by historical experiments. See the [reproduction guide](docs/REPRODUCTION.md).
@@ -59,3 +59,6 @@ For citation, use the repository URL, tool version, campaign, specific commit, a
 **S49:** V3.0.1 unchanged. [Research report (French)](README_S49.md): dynamic contextual associations, identifiability and qualified external tests. No universal null or physical-regime validation.
 
 **S50:** [research report (French)](README_S50.md). V3.0.1 unchanged. Exploratory HARTH reanalysis separated from independent validation; representation, reliability and complementary measurement tested separately.
+
+
+**S51:** native InformationD1 support metadata only; 101/101 software checks, no universal T_log detector or new physical regime validated. [Report (French)](README_S51.md).
