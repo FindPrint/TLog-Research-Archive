@@ -1,26 +1,26 @@
-**Outil moderne unique (candidate logicielle) : [V3.2.3](TLog_V3_2_3_Universel_Candidate.py).** [Guide](GUIDE_V3_2_3_FR.md) · [Archive historique indépendante V3.2.1](S60_H_Transport_Public.zip). Les corrections S61 sont techniques; aucune adoption de détecteur physique.
+**Outil moderne unique (candidate logicielle) : [V3.2.4](TLog_V3_2_4_Universel_Candidate.py).** [Guide](GUIDE_V3_2_4_FR.md) · [Archive historique indépendante V3.2.1](S60_H_Transport_Public.zip). Les corrections S62 sont techniques; aucune adoption de détecteur physique.
 
 # TLog / UNIVERSAL_LOG — recherche sur l'information dynamique
 
 [English](README.en.md) · [Index des expériences](experiments/README.md) · [Versions](docs/MONOLITHES.md) · [Historique](CHANGELOG.md) · [Catalogue des fichiers](tools/README.md) · [Comment citer](CITATION.cff) · [Instantanés historiques](docs/RELEASES.md) · [Données et accès](DATA_AVAILABILITY.md) · [Sources et licences](ATTRIBUTIONS.md)
 
-Projet de recherche de TagPrint / FindPrint. État scientifique : **F25-S61 (26 décembre 2026)**. S61 propose V3.2.3, correctifs numériques et contrat prospectif de V3.2.2 désormais historique ; V3.1.0 demeure gelée. Les anciennes sources et la théorie originale demeurent intègres.
+Projet de recherche de TagPrint / FindPrint. État scientifique : **F25-S62 (26 décembre 2026)**. S62 propose V3.2.4, correction du support Theiler F3 D2 et qualification métrologique optionnelle; V3.2.3 est conservée. V3.1.0 demeure gelée. Les anciennes sources et la théorie originale demeurent intègres.
 
 ## Commencer ici
 
 | Besoin | Fichier |
 |---|---|
 | Outil universel de référence historique | [V2.5.4 (.py)](TLog_V2_5_4_Pipeline_Universel.py) |
-| **Nouvelle candidate logicielle autonome** | [TLog V3.2.3-S61 (.py)](TLog_V3_2_3_Universel_Candidate.py) · [Guide](GUIDE_V3_2_3_FR.md) |
+| **Nouvelle candidate logicielle autonome** | [TLog V3.2.4-S62 (.py)](TLog_V3_2_4_Universel_Candidate.py) · [Guide](GUIDE_V3_2_4_FR.md) |
 | Référence gelée des campagnes | [V3.1.0](TLog_V3_1_0_Universel_Candidate.py) |
 | Parents historiques S45 | [Universel V2.6.1](TLog_V2_6_1_Candidate_Pipeline_Universel.py) · [Blackbox V7.1](Tlog_Blackbox_V7_1_Candidate.py) |
 | Théorie | [Originale](TLog_Theorie_Originale.txt) · [V2.4](TLog_Theorie_V24.txt) |
-| Dernier rapport scientifique | [S61](README_S61.md) |
+| Dernier rapport scientifique | [S62](README_S62.md) |
 | Audit V4.4.2 | [Rapport](README_AUDIT_V442_FR.md) · [Archive](Audit_V4_4_2_Public.zip) |
-| Notes cumulatives | [Corpus public S61](TLog_Recherche_Notes_Cumulatives_S61_Public.md) |
+| Notes cumulatives | [Corpus public S62](TLog_Recherche_Notes_Cumulatives_S62_Public.md) |
 | Campagnes, protocoles, données et codes | [Index des expériences](experiments/README.md) · [CSV](experiments/INDEX.csv) |
 
-V3.2.3-S61 est la candidate logicielle autonome moderne ; V3.1.0 est la référence gelée des campagnes, V3.0.1 restant son parent historique, en un seul fichier Python lisible avec NumPy/SciPy installés. Les versions parentes sont des références historiques; les modes F1/F2/F3 gardent des conventions distinctes quand leurs grandeurs ne sont pas équivalentes. Les campagnes scientifiques, leurs résultats et leurs scripts de rejeu sont distincts de ces moteurs. Les versions historiques restent disponibles à leur emplacement d'origine.
+V3.2.4-S62 est la candidate logicielle autonome moderne ; V3.1.0 est la référence gelée des campagnes, V3.0.1 restant son parent historique, en un seul fichier Python lisible avec NumPy/SciPy installés. Les versions parentes sont des références historiques; les modes F1/F2/F3 gardent des conventions distinctes quand leurs grandeurs ne sont pas équivalentes. Les campagnes scientifiques, leurs résultats et leurs scripts de rejeu sont distincts de ces moteurs. Les versions historiques restent disponibles à leur emplacement d'origine.
 
 ## Démarrage rapide
 
@@ -28,10 +28,10 @@ Depuis la racine d'un clone du dépôt, avec Python 3.11 ou l'environnement hist
 
 ```sh
 python -m pip install numpy scipy
-python TLog_V3_2_3_Universel_Candidate.py --verify
-python TLog_V3_2_3_Universel_Candidate.py --doctor
-python TLog_V3_2_3_Universel_Candidate.py --selftest-unified
-python TLog_V3_2_3_Universel_Candidate.py --help-all
+python TLog_V3_2_4_Universel_Candidate.py --verify
+python TLog_V3_2_4_Universel_Candidate.py --doctor
+python TLog_V3_2_4_Universel_Candidate.py --selftest-unified
+python TLog_V3_2_4_Universel_Candidate.py --help-all
 ```
 
 Ces commandes vérifient des contrats logiciels, pas la validité physique de TLog. Les dépendances et versions nécessaires au rejeu des campagnes ne sont pas toutes couvertes par cette installation minimale ; voir [la procédure de reproduction](docs/REPRODUCTION.md) et les environnements propres aux bancs.
@@ -93,3 +93,5 @@ Les anciens liens, les monolithes et les archives conservent leur nom. Le [READM
 **S60 :** [rapport](README_S60.md). Refonte logicielle V3.2.2 indépendante, résultats scientifiques et corrections candidates isolés; aucune adoption physique.
 
 **S61 :** [rapport](README_S61.md). Séparation numérique stable, contrat prospectif explicite, audits et tests indépendants; aucune adoption physique.
+
+**S62 :** [rapport](README_S62.md). Correction du support D2 F3; séparation qualifiée opt-in, 158/158 autotests, études indépendantes. Aucune adoption physique.

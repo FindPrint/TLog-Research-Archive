@@ -101,3 +101,5 @@ HAPT [UCI 341](https://doi.org/10.24432/C54G7M) (CC BY 4.0) figure déjà dans S
 **S60 :** données synthétiques, Ising simulé et logiciels uniquement. Versions et preuves distinctes, incident/reprise documenté, aucun participant humain ni donnée individuelle. [Rapport](README_S60.md).
 
 **S61 :** données synthétiques, contrôles analytiques, Ising simulé et logiciels uniquement. Protocoles, traces, résultats, limitations et reprises conservés. [Rapport](README_S61.md).
+
+**S62 :** données synthétiques, géométries Ising exactes et tests logiciels. Aucun fichier humain, aucun checkpoint privé. Protocoles, traces, résultats, limites et rejeux préservés. [Rapport](README_S62.md).
