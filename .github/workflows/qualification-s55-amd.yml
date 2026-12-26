@@ -1,0 +1,58 @@
+# S55-F: une exécution sur branche dédiée, précondition AMD; le contrôle historique reste strict.
+# Ne remplace pas reproduce.yml. Aucune répétition/repli automatique.
+name: Qualification S55 explicite sur AMD
+on:
+  push:
+    branches: [s55-amd-qualification]
+    paths: [".github/workflows/qualification-s55-amd.yml"]
+permissions:
+  contents: read
+jobs:
+  amd-portable-exact:
+    # Ce label désigne une architecture x64, PAS un constructeur garanti.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: qualification_tools
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.16"
+      - name: Enregistrer et exiger le constructeur AMD déclaré par le noyau
+        run: |
+          python qualification_tools/S54/E/qualification_s54.py --probe-only --require-vendor AuthenticAMD --profile portable_haswell_avx2 --out "${RUNNER_TEMP}/s54-cpu-gate"
+      - uses: actions/checkout@v4
+        with:
+          ref: "07ee04b6a97afd4953f87569779d0f38a0f89a5f"
+          path: frozen_s52
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: "82615c6d7d1165506d5f6ad35ae3c7d84caaeba8"
+          path: frozen_s53
+          persist-credentials: false
+          sparse-checkout: S53_F_Portabilite_Experiences_Complet.zip
+          sparse-checkout-cone-mode: false
+      - run: python -m pip install --require-hashes -r frozen_s52/reproduce/requirements-linux-x86_64-cp312.sha256.txt
+      - run: python -m pip check
+      - name: Six comparaisons exactes sans repli et témoins historiques intacts
+        run: |
+          python qualification_tools/S54/E/qualification_s54.py --require-vendor AuthenticAMD --profile portable_haswell_avx2 --repo frozen_s52 --s53-archive frozen_s53/S53_F_Portabilite_Experiences_Complet.zip --out "${RUNNER_TEMP}/s54-amd"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: S54-qualification-amd-${{ github.run_attempt }}
+          if-no-files-found: warn
+          retention-days: 14
+          path: |
+            ${{ runner.temp }}/s54-cpu-gate/*.json
+            ${{ runner.temp }}/s54-amd/*.json
+            ${{ runner.temp }}/s54-amd/engine.log
+            ${{ runner.temp }}/s54-amd/replay/*.json
+            ${{ runner.temp }}/s54-amd/replay/run.log
+            ${{ runner.temp }}/s54-amd/replay/work/smoke_new/*.json
+            ${{ runner.temp }}/s54-amd/replay/work/S45/root/c4_exact.json
+            ${{ runner.temp }}/s54-amd/replay/work/S45/relations/analytic_contract.json
+            ${{ runner.temp }}/s54-amd/replay/work/S45/blackbox/saved_panels_replay.json
