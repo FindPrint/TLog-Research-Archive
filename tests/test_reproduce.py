@@ -1,5 +1,6 @@
 """Adversarial unit tests for the non-assert verifier. Run under normal and -O modes."""
 import hashlib
+import json
 from pathlib import Path
 import stat
 import sys
@@ -52,6 +53,25 @@ class VerificationTests(unittest.TestCase):
             with self.assertRaises(r.VerificationError): r.zip_rows(p)
             with self.assertRaises(r.VerificationError): r.zip_rows(p,detached={"evidence/a.json":rows["evidence/a.json"]})
             with self.assertRaises(r.VerificationError): r.zip_rows(p,detached=dict(rows,**{"ORIGINAL.sha256":"0"*64}))
+
+    def test_s53_detached_inventory_scope(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d); name="S53_example.zip"; path=root/name
+            with zipfile.ZipFile(path,"w") as z: z.writestr("payload.txt","x")
+            h=hashlib.sha256(path.read_bytes()).hexdigest()
+            rows={name:h}
+            with self.assertRaises(r.VerificationError): r.s53_inventory(root,rows)
+            index=root/"AUDIT_PUBLICATION_S53.json"
+            memberrows={"payload.txt":hashlib.sha256(b"x").hexdigest()}
+            record={"format":"TLOG_S53_DETACHED_V1","bundles":[{"name":name,"sha256":h,"bytes":path.stat().st_size,"member_sha256":memberrows}]}
+            index.write_text(json.dumps(record))
+            rows[index.name]=hashlib.sha256(index.read_bytes()).hexdigest()
+            self.assertEqual(r.s53_inventory(root,rows),{name:memberrows})
+            with self.assertRaises(r.VerificationError):r.s53_inventory(root,rows|{"S53_unlisted.zip":h})
+            record["bundles"][0]["name"]="S52_example.zip"
+            index.write_text(json.dumps(record))
+            rows[index.name]=hashlib.sha256(index.read_bytes()).hexdigest()
+            with self.assertRaises(r.VerificationError):r.s53_inventory(root,rows)
 
     def test_malicious_archives(self):
         for case in ("escape","duplicate","casefold","symlink","unlisted","hash","file-directory"):
