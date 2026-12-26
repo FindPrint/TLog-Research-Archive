@@ -1,10 +1,10 @@
-> **Current standalone software candidate (S55): [TLog V3.2.0-S55A](TLog_V3_2_0_Universel_Candidate_S55A.py)**. The former V2.6.1 and Blackbox V7.1 remain archived references. The only active distribution is a readable single Python file; experiments and results remain separate. [S55-R1 report (French)](README_S55.md) · [User guide](GUIDE_V3_2_0_FR.md).
+> **Current standalone software candidate (S55): [TLog V3.2.0-S55A](TLog_V3_2_0_Universel_Candidate_S55A.py)**. The former V2.6.1 and Blackbox V7.1 remain archived references. The only active distribution is a readable single Python file; experiments and results remain separate. [S56 report (French)](README_S56.md) · [User guide](GUIDE_V3_2_0_FR.md).
 
 # TLog / UNIVERSAL_LOG — research on dynamic information
 
 [Français](README.md) · [Experiment index](experiments/README.md) · [Tool versions](docs/MONOLITHES.md) · [Changelog](CHANGELOG.md) · [Tool catalog](tools/README.md) · [Citation](CITATION.cff) · [Historical snapshots](docs/RELEASES.md) · [Data availability](DATA_AVAILABILITY.md) · [Sources and attribution](ATTRIBUTIONS.md)
 
-Research project by TagPrint / FindPrint. Scientific status: **F25-S55-R1 (26 December 2026)**. S55 adds two qualified exploratory routes based on the frozen V3.1.0 candidate, retaining all prior sources and theory. No physics detector is validated.
+Research project by TagPrint / FindPrint. Scientific status: **F25-S56 (26 December 2026)**. S55 adds two qualified exploratory routes based on the frozen V3.1.0 candidate, retaining all prior sources and theory. No physics detector is validated.
 
 ## Start here
 
@@ -15,8 +15,8 @@ Research project by TagPrint / FindPrint. Scientific status: **F25-S55-R1 (26 De
 | Frozen research reference | [V3.1.0](TLog_V3_1_0_Universel_Candidate.py) |
 | Historical parent candidates | [Universal V2.6.1](TLog_V2_6_1_Candidate_Pipeline_Universel.py) · [Blackbox V7.1](Tlog_Blackbox_V7_1_Candidate.py) |
 | Theory | [Original](TLog_Theorie_Originale.txt) · [V2.4](TLog_Theorie_V24.txt) |
-| Latest scientific report (French) | [S55-R1](README_S55.md) |
-| Cumulative notes (French) | [Public S55 notes](TLog_Recherche_Notes_Cumulatives_S55_Public.md) |
+| Latest scientific report (French) | [S56](README_S56.md) |
+| Cumulative notes (French) | [Public S56 notes](TLog_Recherche_Notes_Cumulatives_S56_Public.md) |
 | Protocols, data, results and code | [Experiment index](experiments/README.md) · [CSV](experiments/INDEX.csv) |
 
 The current standalone tool is a single Python file requiring NumPy and SciPy, not a dependency-free program. Scientific experiments and replay scripts are kept separate from the tools. Historical versions remain in place.
@@ -71,3 +71,5 @@ For citation, use the repository URL, tool version, campaign, specific commit, a
 **S54:** [Scientific report (French)](README_S54.md). Prospective C4 specificity failed; local WISDM improvement and exploratory MaxLyapunov F3 witness. No universal admission. AMD still not qualified; historical workflow retained.
 
 **S55-R1:** exact standalone candidate and AMD evidence, research artifacts reconstructed and audited after a cloud reset. [French scientific report](README_S55.md). No physical detector adopted. HAPT had already been used historically; MotionSense supports a local scale-dependent proxy, not universal chaos.
+
+**S56:** [French report](README_S56.md). V3.2.0 remains the standalone candidate, V3.1.0 is frozen. Fresh 107/107 software tests. Local neighbor growth can disagree with a known tangent exponent; no universal physical detector is adopted. Complementary measurement, reserved tests and failures are documented separately.

@@ -61,3 +61,7 @@ Ce journal documentaire n'est pas une publication de nouvelle version des moteur
 | F01–F13 | [Synthèse historique dans les notes cumulatives S45](TLog_Recherche_Notes_Cumulatives_S45_Public.md) ; disponibilité des fichiers de campagne d'origine non établie |
 
 Les [instructions historiques avant refonte](docs/historique/README.md) sont conservées textuellement.
+
+# S56 — 26 décembre 2026, métrologie multiscalaire
+
+V3.2.0 candidate et V3.1.0 référence préservées à l’octet près; 107/107 nouveaux tests complets de V3.2.0. Qualification de croissance locale, falsification instrument/latent, acquisition complémentaire, étude indépendante HAR70+, Ising classique/quantique et témoin analytique. Pas de nouveau détecteur adopté ni de nouvelle classe. [Rapport](README_S56.md).
