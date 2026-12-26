@@ -77,3 +77,7 @@ A 0/4, B 0/4, C 2/12 (acquisition complémentaire fixe seulement), D 0/8. Pas de
 # S59 — 26 décembre 2026, fondation conditionnelle et dimensions
 
 Le lien canonique conditionnel et les contrôles géométriques sont documentés; les limites de la référence 4 dans les données observées, les tests physiques et les résultats négatifs sont conservés. Pas de nouvelle version du monolithe. [Rapport](README_S59.md).
+
+# S60 — 26 décembre 2026, refonte technique et audit scientifique
+
+V3.2.2 (725797 octets) : legacy archivé, déminification et stdout JSON strict. 132/132 tests actifs et parité 135/135 ; audit indépendant. Couplage physique, Theiler, support temporel, Cohen-d et comparateurs ciblés testés séparément; aucune adoption physique. [Rapport](README_S60.md).
