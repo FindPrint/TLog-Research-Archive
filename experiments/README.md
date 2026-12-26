@@ -2,7 +2,7 @@
 
 Ce catalogue indexe les **fichiers effectivement accessibles dans la sélection publique**, et non tous les fichiers de la recherche privée. Les membres ZIP ci-dessous ne constituent pas des liens GitHub autonomes : ouvrir l'archive, puis chercher le chemin intérieur. Les rapports cumulés documentent d'autres résultats et trajectoires que la sélection physique. Les autres dépôts P/PDAC, Collatz, V8 etc. ne sont pas déclarés présents dans cette archive.
 
-[CSV machine-lisible](INDEX.csv) : 64 entrées, treize campagnes antérieures F01–F13 documentées dans les notes (pas de paquet individuel vérifié) et F25-S01 à F25-S51. Le champ `public_bundles` liste les ZIP à la racine, le champ `report_members` les chemins effectivement recensés à l'intérieur (séparés par `;`, le préfixe `archive::` identifie le conteneur). `source_reference` renvoie à une synthèse publique. `outcome_not_reverified` signifie que le résultat individuel n'a pas été contrôlé dans cette refonte ; jamais que l'expérience a réussi ou échoué. `not_full_replay_in_public_refactor` indique que l'index ne certifie pas un rejeu intégral.
+[CSV machine-lisible](INDEX.csv) : 66 entrées, treize campagnes antérieures F01–F13 documentées dans les notes (pas de paquet individuel vérifié) et F25-S01 à F25-S53. Le champ `public_bundles` liste les ZIP à la racine, le champ `report_members` les chemins effectivement recensés à l'intérieur (séparés par `;`, le préfixe `archive::` identifie le conteneur). `source_reference` renvoie à une synthèse publique. `outcome_not_reverified` signifie que le résultat individuel n'a pas été contrôlé dans cette refonte ; jamais que l'expérience a réussi ou échoué. `not_full_replay_in_public_refactor` indique que l'index ne certifie pas un rejeu intégral.
 
 ## Historique antérieur
 
@@ -189,3 +189,25 @@ Voir le [guide de reproduction](../docs/REPRODUCTION.md). Les données réelles 
 - [S52_ROOT_AUDIT.zip](../S52_ROOT_AUDIT.zip) — 8 fichiers (manifestes inclus).
 
 Aucun nouveau détecteur adopté. Résultats humains agrégés uniquement. Voir les rapports pour les échecs du gap et de portabilité.
+
+### S53
+
+[Rapport S53](../README_S53.md) · [Inventaire](../AUDIT_PUBLICATION_S53.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S53_Public.md).
+- [S53_A_D1_PANEL_CHECKPOINT.zip](../S53_A_D1_PANEL_CHECKPOINT.zip) : 9 membres, 29557 octets.
+- [S53_A_DEV_FREEZE.zip](../S53_A_DEV_FREEZE.zip) : 31 membres, 3831872 octets.
+- [S53_A_DEV_RAW_CHECKPOINT.zip](../S53_A_DEV_RAW_CHECKPOINT.zip) : 12 membres, 3330278 octets.
+- [S53_A_EVALUATION_CHECKPOINT.zip](../S53_A_EVALUATION_CHECKPOINT.zip) : 11 membres, 3295180 octets.
+- [S53_A_HELD_RAW_CHECKPOINT.zip](../S53_A_HELD_RAW_CHECKPOINT.zip) : 126 membres, 13285988 octets.
+- [S53_A_NULS_HELD.zip](../S53_A_NULS_HELD.zip) : 9 membres, 245161 octets.
+- [S53_A_POSTHOC.zip](../S53_A_POSTHOC.zip) : 18 membres, 2392913 octets.
+- [S53_A_REPLAY_REPORT.zip](../S53_A_REPLAY_REPORT.zip) : 78 membres, 13839342 octets.
+- [S53_B_Experiences.zip](../S53_B_Experiences.zip) : 68 membres, 12000572 octets.
+- [S53_C_Experiences_Complet.zip](../S53_C_Experiences_Complet.zip) : 26 membres, 2872762 octets.
+- [S53_D_AUDIT_REPORT.zip](../S53_D_AUDIT_REPORT.zip) : 22 membres, 100975 octets.
+- [S53_D_DEV_FREEZE.zip](../S53_D_DEV_FREEZE.zip) : 21 membres, 16845067 octets.
+- [S53_D_HELD_ACQUISITION.zip](../S53_D_HELD_ACQUISITION.zip) : 24 membres, 7107352 octets.
+- [S53_D_HELD_CONTEXT.zip](../S53_D_HELD_CONTEXT.zip) : 4 membres, 22881806 octets.
+- [S53_D_NATIVE_REPLAY.zip](../S53_D_NATIVE_REPLAY.zip) : 18 membres, 407782 octets.
+- [S53_E_Experiences_Complet.zip](../S53_E_Experiences_Complet.zip) : 54 membres, 19937831 octets.
+- [S53_F_Portabilite_Experiences_Complet.zip](../S53_F_Portabilite_Experiences_Complet.zip) : 73 membres, 762155 octets.
+- [S53_ROOT_AUDIT.zip](../S53_ROOT_AUDIT.zip) : 28 membres, 73332 octets.
