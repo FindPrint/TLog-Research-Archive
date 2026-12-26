@@ -1,0 +1,176 @@
+{
+  "format": "TLOG_S59_PUBLIC_V1",
+  "frozen_monolith_sha256": "db90cdfc0da8e4d132cb40b00271ddf22e85cd9f530232c7c840bae57f7355f3",
+  "new_physical_detector_adopted": false,
+  "original_theory_unchanged": true,
+  "parent_exact_tree_release_head": "2459b934694f185a9f818b8303c89060db8c9afc",
+  "parent_main": "7c58a80c5eb30878cc681f2a09e013dfc9d36947",
+  "private_checkpoints_not_in_public_projection": true,
+  "results": {
+    "A": "geometry and rotation gates pass; threshold 4 fails",
+    "B": "0/2 dynamics gates",
+    "C": "4D chi log055 vs L² improves 79.77%; overall scaling gate false; 0/4 prediction",
+    "D": "native 5/5, F3 4/5 metrology; 0/12 predictive",
+    "E": "8/54, exact conditional law but no universal adoption",
+    "F": "396 analytic rows, 4586 assertions, 5/72 estimated sign changes under actual sample count doubling/halving"
+  },
+  "scope_without_audit_manifest": {
+    "CHANGELOG.md": {
+      "bytes": 5967,
+      "sha256": "512636807688dc368da1547f42ce5fd55866df29d593ff187acf09c241099912"
+    },
+    "DATA_AVAILABILITY.md": {
+      "bytes": 15515,
+      "sha256": "f4bc486c4c68a7f78eb5f748b4ec17300fb4a257e8e5c0cf177c5a7c04b3cce5"
+    },
+    "README.en.md": {
+      "bytes": 8801,
+      "sha256": "748c2ef4e6628ead54644cfd7860266b65d6f233d70454ff0fe103c5a89eecbb"
+    },
+    "README.md": {
+      "bytes": 11017,
+      "sha256": "99ae476279ff8d2bc5419e66af00f59c41329f65a11eaa02699ab0d65d453c19"
+    },
+    "README_S59.md": {
+      "bytes": 12604,
+      "sha256": "385f2d182d90e24c8800c2797ed0b02f0bf93167cae29f6746434bad417765fc"
+    },
+    "S59_A_Transport_Public.zip": {
+      "bytes": 8098327,
+      "sha256": "0ac449e8934e7666ea5fbd0ccc5ebae0e3d65107d3c9ad66e9df37551e383dd3"
+    },
+    "S59_B_Transport_Public.zip": {
+      "bytes": 478915,
+      "sha256": "446d9cb6ac97ba15c9695592e7d6133de7c99abcb7d55a8f04dba7c0c8a03630"
+    },
+    "S59_C_Transport_Public.zip": {
+      "bytes": 870436,
+      "sha256": "dde7145e3ac0107ddd4f89b86905aa658e75fc6c40394d0a290fc798e073ccdb"
+    },
+    "S59_D_Transport_Public.zip": {
+      "bytes": 15701844,
+      "sha256": "35e39fe9632438c725a73b5de9ed36095d85333d551d4f3e9c2235f9f6d3e373"
+    },
+    "S59_E_Transport_Public.zip": {
+      "bytes": 4353495,
+      "sha256": "1c68390ba43371abd3c728cb069f30094bf2a3f33c4825ba4cebcb8bad523624"
+    },
+    "S59_ROOT_Transport_Public.zip": {
+      "bytes": 1062846,
+      "sha256": "f43d74f78ca5b81c64664411cdf25d1f29cb0c93f60a92d6e30e02e93464f4c5"
+    },
+    "TLog_Recherche_Notes_Cumulatives_S59_Public.md": {
+      "bytes": 4437498,
+      "sha256": "59e5985196f2b1dfce408b354b94b3581d75bee01bd82dadbce545ffc59e7606"
+    },
+    "experiments/INDEX.csv": {
+      "bytes": 41540,
+      "sha256": "7c4c675c745d611c17024303d8bc525721dd29127ae802ffbd2c7d5394c25112"
+    },
+    "experiments/README.md": {
+      "bytes": 23907,
+      "sha256": "0dca9fe6e612ef3bf113b8b6a24c41c9e747f5342d7fe1e37457b45fab69b9f2"
+    }
+  },
+  "synthetic_only": true,
+  "transport_audit": {
+    "A": {
+      "inner": {
+        "entries": 44,
+        "manifest_verified": 43,
+        "reports": [
+          "A/REPORT.md"
+        ],
+        "source_members": [
+          "input/TLog_V3_2_1_Universel_Candidate.py"
+        ]
+      },
+      "inner_bytes": 8097967,
+      "inner_name": "S59_A_Geometry_Public.zip",
+      "inner_sha256": "6ad3e63abde92accb5377c3ae5b13c13ad17f928ae8e9c0db9759e4117d74dc3",
+      "transport_bytes": 8098327,
+      "transport_name": "S59_A_Transport_Public.zip",
+      "transport_sha256": "0ac449e8934e7666ea5fbd0ccc5ebae0e3d65107d3c9ad66e9df37551e383dd3"
+    },
+    "B": {
+      "inner": {
+        "entries": 33,
+        "manifest_verified": 32,
+        "reports": [
+          "public/REPORT_S59_B_FR.md"
+        ],
+        "source_members": []
+      },
+      "inner_bytes": 478522,
+      "inner_name": "S59_B_Dimension_Dynamique_Public.zip",
+      "inner_sha256": "b2fb2ad01bd258081aa9376702ba2bc680d93f01a59d58b7acc6b8b6ccdbe384",
+      "transport_bytes": 478915,
+      "transport_name": "S59_B_Transport_Public.zip",
+      "transport_sha256": "446d9cb6ac97ba15c9695592e7d6133de7c99abcb7d55a8f04dba7c0c8a03630"
+    },
+    "C": {
+      "inner": {
+        "entries": 99,
+        "manifest_verified": 98,
+        "reports": [
+          "s59/C/REPORT.md"
+        ],
+        "source_members": [
+          "s59/input/TLog_V3_2_1_Universel_Candidate.py"
+        ]
+      },
+      "inner_bytes": 870076,
+      "inner_name": "S59_C_Ising_4D_Public.zip",
+      "inner_sha256": "8105c6a96e333b230493f80fe41a1d47b0553494897aa87ca3f35f8d06350d5a",
+      "transport_bytes": 870436,
+      "transport_name": "S59_C_Transport_Public.zip",
+      "transport_sha256": "dde7145e3ac0107ddd4f89b86905aa658e75fc6c40394d0a290fc798e073ccdb"
+    },
+    "D": {
+      "inner": {
+        "entries": 65,
+        "manifest_verified": 64,
+        "reports": [
+          "D/REPORT.md"
+        ],
+        "source_members": [
+          "input/TLog_V3_2_1_Universel_Candidate.py"
+        ]
+      },
+      "inner_bytes": 15701475,
+      "inner_name": "S59_D_Temporal_Metrology.zip",
+      "inner_sha256": "d3f9b2182e3055f48a4ce26a94c45c2eb690300f8b50c565f4b8609c0deac708",
+      "transport_bytes": 15701844,
+      "transport_name": "S59_D_Transport_Public.zip",
+      "transport_sha256": "35e39fe9632438c725a73b5de9ed36095d85333d551d4f3e9c2235f9f6d3e373"
+    },
+    "E": {
+      "inner": {
+        "entries": 60,
+        "manifest_verified": 59,
+        "reports": [],
+        "source_members": []
+      },
+      "inner_bytes": 4353123,
+      "inner_name": "S59_E_Fondation_Theorique.zip",
+      "inner_sha256": "e0fbe7994b73c567df404dffe656875916300fe52fac27aff0a93e049014acd8",
+      "transport_bytes": 4353495,
+      "transport_name": "S59_E_Transport_Public.zip",
+      "transport_sha256": "1c68390ba43371abd3c728cb069f30094bf2a3f33c4825ba4cebcb8bad523624"
+    },
+    "ROOT": {
+      "inner": {
+        "entries": 14,
+        "manifest_verified": 13,
+        "reports": [],
+        "source_members": []
+      },
+      "inner_bytes": 1062465,
+      "inner_name": "S59_ROOT_Research_Provenance.zip",
+      "inner_sha256": "732ca8e670b3514082a76a7ef070c5fb779a3b5a70eb2d5ae3472f7aea57fdd4",
+      "transport_bytes": 1062846,
+      "transport_name": "S59_ROOT_Transport_Public.zip",
+      "transport_sha256": "f43d74f78ca5b81c64664411cdf25d1f29cb0c93f60a92d6e30e02e93464f4c5"
+    }
+  }
+}
