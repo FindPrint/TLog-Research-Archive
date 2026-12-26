@@ -1,4 +1,8 @@
-# Outil courant unique V3.1.0 candidate métrologique — S51
+# Nouvelle candidate logicielle V3.2.0-S55A
+
+[Outil autonome](../TLog_V3_2_0_Universel_Candidate_S55A.py), SHA-256 eb8ed3c75e3b2fece07d8496664777f43e527691641a96f63d765aed28b97bbf. Récupération exacte de la candidate, rapport [guide](../GUIDE_V3_2_0_FR.md) et [audit de restauration R1](../README_S55.md). Aucune validation de détecteur physique. V3.1.0 est la référence gelée des campagnes, V4.4.2 source exploratoire distincte dans son [archive exacte](../Audit_V4_4_2_Public.zip).
+
+# Référence gelée V3.1.0 candidate métrologique — S51
 
 [Monolithe autonome](../TLog_V3_1_0_Universel_Candidate.py), SHA-256 `d147db35c3ae44609d1c4682f2b4e6dade9c9ac4eb30ce4386dd6f1b9473369f`. 101/101 tests logiciels, métadonnées D1 seulement. [Guide](../GUIDE_V3_1_0_FR.md) · [rapport S51](../README_S51.md). V3.0.1 reste son parent historique.
 # Parent historique unifié V3.0.1 candidate — S47
