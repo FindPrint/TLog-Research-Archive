@@ -68,3 +68,8 @@ jobs:
       - run: python TLog_V3_0_1_Universel.py --selftest-unified --output "${RUNNER_TEMP}/tlog-v301-tests.json"
       - run: python TLog_V3_1_0_Universel_Candidate.py --verify
       - run: python TLog_V3_1_0_Universel_Candidate.py --selftest-unified --output "${RUNNER_TEMP}/tlog-v31-tests.json"
+      - name: V3.2.2 manifest and strict JSON software contract
+        run: |
+          python TLog_V3_2_2_Universel_Candidate.py --verify > "${RUNNER_TEMP}/v322-verify.json"
+          python TLog_V3_2_2_Universel_Candidate.py --selftest-unified > "${RUNNER_TEMP}/v322-unified.json"
+          python -c 'import json, os, pathlib; p=pathlib.Path(os.environ["RUNNER_TEMP"]); json.loads((p/"v322-verify.json").read_text()); r=json.loads((p/"v322-unified.json").read_text()); assert r["all_passed"] is True'
