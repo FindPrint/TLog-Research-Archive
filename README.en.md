@@ -15,8 +15,8 @@ Research project by TagPrint / FindPrint. Scientific status: **F25-S62 (26 Decem
 | Frozen research reference | [V3.1.0](TLog_V3_1_0_Universel_Candidate.py) |
 | Historical parent candidates | [Universal V2.6.1](TLog_V2_6_1_Candidate_Pipeline_Universel.py) · [Blackbox V7.1](Tlog_Blackbox_V7_1_Candidate.py) |
 | Theory | [Original](TLog_Theorie_Originale.txt) · [V2.4](TLog_Theorie_V24.txt) |
-| Latest scientific report (French) | [S62](README_S62.md) |
-| Cumulative notes (French) | [Public S62 notes](TLog_Recherche_Notes_Cumulatives_S62_Public.md) |
+| Latest scientific report (French) | [S63-P pilot](README_S63_PILOT.md) |
+| Cumulative notes (French) | [Public S63-P notes](TLog_Recherche_Notes_Cumulatives_S63_Pilot_Public.md) |
 | Protocols, data, results and code | [Experiment index](experiments/README.md) · [CSV](experiments/INDEX.csv) |
 
 The current standalone tool is a single Python file requiring NumPy and SciPy, not a dependency-free program. Scientific experiments and replay scripts are kept separate from the tools. Historical versions remain in place.
@@ -85,3 +85,6 @@ For citation, use the repository URL, tool version, campaign, specific commit, a
 **S61:** [report (French)](README_S61.md). Stable numerical separation, explicit prospective contract, independent audit and scientific tests; no physical detector adopted.
 
 **S62:** [report (French)](README_S62.md). F3 D2 original-slot correction, opt-in qualified separation, 158/158 self-tests; independent studies, no physics adoption.
+
+
+**S63-P:** [multi-horizon exploratory pilot (French)](README_S63_PILOT.md); candidate V3.2.4 unchanged; no scientific adoption.
