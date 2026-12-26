@@ -2,7 +2,7 @@
 
 Ce catalogue indexe les **fichiers effectivement accessibles dans la sélection publique**, et non tous les fichiers de la recherche privée. Les membres ZIP ci-dessous ne constituent pas des liens GitHub autonomes : ouvrir l'archive, puis chercher le chemin intérieur. Les rapports cumulés documentent d'autres résultats et trajectoires que la sélection physique. Les autres dépôts P/PDAC, Collatz, V8 etc. ne sont pas déclarés présents dans cette archive.
 
-[CSV machine-lisible](INDEX.csv) : 66 entrées, treize campagnes antérieures F01–F13 documentées dans les notes (pas de paquet individuel vérifié) et F25-S01 à F25-S53. Le champ `public_bundles` liste les ZIP à la racine, le champ `report_members` les chemins effectivement recensés à l'intérieur (séparés par `;`, le préfixe `archive::` identifie le conteneur). `source_reference` renvoie à une synthèse publique. `outcome_not_reverified` signifie que le résultat individuel n'a pas été contrôlé dans cette refonte ; jamais que l'expérience a réussi ou échoué. `not_full_replay_in_public_refactor` indique que l'index ne certifie pas un rejeu intégral.
+[CSV machine-lisible](INDEX.csv) : 69 entrées, treize campagnes antérieures F01–F13 documentées dans les notes (pas de paquet individuel vérifié) et F25-S01 à F25-S56. Le champ `public_bundles` liste les ZIP à la racine, le champ `report_members` les chemins effectivement recensés à l'intérieur (séparés par `;`, le préfixe `archive::` identifie le conteneur). `source_reference` renvoie à une synthèse publique. `outcome_not_reverified` signifie que le résultat individuel n'a pas été contrôlé dans cette refonte ; jamais que l'expérience a réussi ou échoué. `not_full_replay_in_public_refactor` indique que l'index ne certifie pas un rejeu intégral.
 
 ## Historique antérieur
 
@@ -246,3 +246,7 @@ Aucun nouveau détecteur adopté. Résultats humains agrégés uniquement. Voir 
 - [S55_D_Transport_Public.zip](../S55_D_Transport_Public.zip)
 - [S55_E_Transport_Public.zip](../S55_E_Transport_Public.zip)
 - [S55_F_Portabilite_Public.zip](../S55_F_Portabilite_Public.zip)
+
+## S56 — réponse multiscalaire et qualification
+
+[Rapport](../README_S56.md) · [Audit](../AUDIT_PUBLICATION_S56.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S56_Public.md). Les preuves et scripts sont distincts de V3.2.0 candidate. Aucun nouveau monolithe, ni adoption scientifique générale. Archives : [S56_A_Transport_Public.zip](../S56_A_Transport_Public.zip) · [S56_B_Transport_Public.zip](../S56_B_Transport_Public.zip) · [S56_C_Transport_Public.zip](../S56_C_Transport_Public.zip) · [S56_D_Transport_Public.zip](../S56_D_Transport_Public.zip) · [S56_E_Transport_Public.zip](../S56_E_Transport_Public.zip) · [S56_F_Transport_Public.zip](../S56_F_Transport_Public.zip) · [S56_ROOT_Transport_Public.zip](../S56_ROOT_Transport_Public.zip). Pour ouvrir une archive de transport, extraire l’archive originale contenue dans le ZIP; si plusieurs parties existent, consulter REASSEMBLY.json et reconstruire le ZIP original sans changer ses octets. Les données humaines brutes et les sorties individuelles ne figurent pas dans la sélection publique.

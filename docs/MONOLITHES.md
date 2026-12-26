@@ -39,3 +39,5 @@ Les extensions historiques peuvent avoir des dépendances supplémentaires. Les 
 - V7.1 SHA-256 : `942aa3a1cd36bc2860f5a9dcb48c8a1cbc8e457fd184acd50555f734cfac03f4`.
 
 Selon [le rapport S45](../README_S45.md), les tests logiciels et certains tests métamorphiques ciblés progressent. Les quasi-simplexes donnent encore des dimensions artificiellement gigantesques pour Levina–Bickel ; une garde fondée sur l'étendue globale peut écarter des voisinages utiles dans un nuage hétérogène. La calibration Blackbox ne garantit pas l'échangeabilité des substituts ni une détection des vraies ruptures. Ces limites sont distinctes de la reproductibilité du code.
+
+**S56 — confirmation logicielle :** les 107 tests de V3.2.0-S55A ont été réexécutés intégralement et réussis; le contrat de l’API directe MaxLyapunov a un prototype externe qualifié, distinct de l’outil. Aucune nouvelle version ni adoption physique. V3.1.0 et V3.2.0 gardent leurs empreintes. Voir [rapport S56](../README_S56.md).
