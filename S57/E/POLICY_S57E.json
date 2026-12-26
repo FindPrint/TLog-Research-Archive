@@ -1,0 +1,57 @@
+{
+  "version": "S57-E-portability-1",
+  "development_evidence": "S53 frozen Intel historical/portable references and old AMD artifact. S56 recurrence previously observed, not blind. Frozen before any S57 local replay results read.",
+  "scope": "exact certification of explicit tested Linux x86_64 profile plus strictly bounded cross-profile diagnostic; no acceptance of an unrecognized profile on tolerances alone",
+  "required_python": "3.12.16",
+  "required_numpy": "2.3.5",
+  "required_scipy": "1.17.0",
+  "required_blas": "OpenBLAS 0.3.30, single thread, effective architecture and effective SIMD verified",
+  "profile_matrix": [
+    {"vendor": "AuthenticAMD", "profile": "portable_haswell_avx2"},
+    {"vendor": "GenuineIntel", "profile": "portable_haswell_avx2"},
+    {"vendor": "GenuineIntel", "profile": "historical_skylakex"}
+  ],
+  "no_fallback": true,
+  "historical_exact": true,
+  "exact_profile_sha_required": true,
+  "cross_profile_numeric_policy": {
+    "type_shape_all_keys_exact": true,
+    "numeric_rule": "Only named continuous floats on explicit paths. Absolute bound, no relative floor, finite, preserve zero and sign. Exact type, null masks, ints, categorical labels, counters, availability/status, rank probabilities, decisions, reject/robust flags, qualifications, all unlisted paths. Exact file SHA separately required for each named profile; diagnostics never sufficient for acceptance.",
+    "helpers_rows_values": ["old","old_base","new","new_base"],
+    "helpers_field_abs": {
+      "_multifractal_mdfa": {"0": 2e-13, "1": 1e-13},
+      "_hurst_rs_raw": 1e-15,
+      "_box_counting_fd": 1e-15
+    },
+    "white_all_rows_lanes": ["adaptive","iaaft","permutation"],
+    "white_fields_abs": {
+      "card:128:TwoNN": 5e-15,
+      "card:80:TwoNN": 5e-15,
+      "card:48:TwoNN": 5e-15,
+      "card:48:Higuchi": 4e-15,
+      "card:80:Higuchi": 4e-15,
+      "field:BoxCounting": 2e-15,
+      "field:HurstRS_Raw": 1e-15,
+      "field:MultifractalDeltaAlpha": 5e-15,
+      "field:SingularityFmax": 7e-15,
+      "field:PCAIntrinsic95": 1e-14,
+      "field:CorrelationD2": 2e-14,
+      "field:InformationD1": 2e-14,
+      "field:DFA_Dim": 2e-15,
+      "field:GraphDimension": 7e-15,
+      "field:Hurst": 2e-15,
+      "field:TwoNN": 1e-14,
+      "field:VisibilityGraph": 2e-15,
+      "field:MaxLyapunov": 1e-16,
+      "field:SpectralBeta": 1e-15,
+      "field:SpectralDimensionBruteInfo": 2e-15,
+      "scan:dynamic": 4e-16,
+      "scan:anchor_shear": 5e-15
+    },
+    "white_gate_continuous_abs": {"n_eff": 4e-14, "rho1": 5e-17, "tau_int": 6e-16},
+    "ranks_json_byte_exact": true
+  },
+  "diagnostic_thresholds": "No floating tolerance for other files or any status, decision, rank, p-value or integer. Any unlisted discrepancy is FAIL diagnostic. Exact profile mismatch blocks qualification even when all known numeric limits pass.",
+  "proof_rule": "Record genuine guest vendor, model, capabilities, effective runtime, source SHA and results. No CPU emulation or overriding vendor identity. Wrong vendor BLOCKED_* means no test, not failure of monolith and not passed.",
+  "workflow_gate": "Dedicated branch opt-in only, fixed branch names and YAML path; never modifies or replaces reproduce.yml. Public synthetic selected evidence only; no full frozen checkout or logs containing identities uploaded."
+}
