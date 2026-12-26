@@ -1,7 +1,7 @@
 [
   {
     "id": "hapt",
-    "campaigns": "S19–S23",
+    "campaigns": "S19–S23; S55-B",
     "title": "Smartphone-Based Recognition of Human Activities and Postural Transitions",
     "attribution": "Reyes-Ortiz, Anguita, Oneto & Parra (2015)",
     "primary_url": "https://archive.ics.uci.edu/dataset/341/smartphone+based+recognition+of+human+activities+and+postural+transitions",
@@ -13,11 +13,11 @@
     "access": "PUBLIC_SOURCE_ORIGIN",
     "redistribution_category": "HUMAIN_NON_REPUBLIE",
     "checksums": "Voir protocoles historiques",
-    "public_archive": "Historique_F25_S17-S23_audit.zip",
-    "reproduction_reference": "S23_payloads/resultat_s23_repoimu_protocol.json",
-    "notes": "Source répétée, pas une réplication indépendante; voir exclusions documentées.",
-    "direct_download_url": "",
-    "sha256": ""
+    "public_archive": "Historique_F25_S17-S23_audit.zip; S55_B_Transport_Public.zip",
+    "reproduction_reference": "S23_payloads/resultat_s23_repoimu_protocol.json; S55_B_Transport_Public.zip",
+    "notes": "Source répétée, pas une réplication indépendante; voir exclusions documentées. S55-B distincte de WISDM mais HAPT non inédit au niveau du projet; erratum S55-B2. Voir README_S55.md.",
+    "direct_download_url": "https://archive.ics.uci.edu/static/public/341/smartphone+based+recognition+of+human+activities+and+postural+transitions.zip",
+    "sha256": "4ac4ae064227c07045a99551876b54d204837e995e298b6488559e209b3deb09"
   },
   {
     "id": "repoimu",
@@ -658,5 +658,25 @@
     "notes": "51 persons; held groups split by person. Assigned activity, not biometric identity or independent physical phase reference. Only code/aggregate and source metadata publicly proposed, no individual records.",
     "direct_download_url": "https://archive.ics.uci.edu/static/public/507/wisdm+smartphone+and+smartwatch+activity+and+biometrics+dataset.zip",
     "sha256": "6e0147f181d8f5275918db65eeb9dc842a0185d37cb6b2f30cbf74ee6e205469"
+  },
+  {
+    "id": "motionsense",
+    "campaigns": "S55-B2",
+    "title": "MotionSense smartphone activity data",
+    "attribution": "Malekzadeh et collaborateurs, dépôt auteur motion-sense",
+    "primary_url": "https://github.com/mmalekzadeh/motion-sense/blob/261cb0d60611a049ab38127738e42cc510ed50f4/README.md",
+    "doi": "10.1145/3195258.3195260",
+    "used_source": "Author pinned GitHub archive B_Accelerometer_data.zip",
+    "version": "261cb0d60611a049ab38127738e42cc510ed50f4",
+    "license": "MIT repository software; measurement-specific rights not verified",
+    "license_evidence": "Public author repository; do not assume data redistribution license",
+    "access": "PUBLIC_SOURCE_ORIGIN",
+    "redistribution_category": "HUMAIN_NON_REPUBLIE",
+    "checksums": "SHA-256 and Git blob hash verified; official archive CRC checked",
+    "public_archive": "S55_B2_Transport_Public.zip",
+    "reproduction_reference": "S55_B2_MotionSense_Public_R1.zip",
+    "notes": "24 persons; 12DEV/12HELD; no source marker in prior public registry and 16419 textual entries across 144 ZIP. Not proof of absence from all private work. No raw/individual/demographic data redistributed.",
+    "direct_download_url": "https://raw.githubusercontent.com/mmalekzadeh/motion-sense/261cb0d60611a049ab38127738e42cc510ed50f4/data/B_Accelerometer_data.zip",
+    "sha256": "0bf7446dd2e6aca6f7a6ea55012c7e3d7a43887c34c6d05d480473f3216ee07b"
   }
 ]

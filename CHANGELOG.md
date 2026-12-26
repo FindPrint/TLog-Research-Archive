@@ -1,3 +1,7 @@
+# S55-R1 — 26 décembre 2026
+
+[Campagne S55 et restauration documentée](README_S55.md) ; [audit V4.4.2](README_AUDIT_V442_FR.md). Candidate V3.2.0-S55A récupérée exactement, 107/107 tests historiques de S55 et 65/65 contrôles indépendants d’origine ; voir les preuves R1 et leurs différences. Deux routes exploratoires, aucune adoption physique.
+
 # S54 — 26 décembre 2026
 
 [Campagne S54](README_S54.md) : falsification spécifique de C4, contextes/acquisition et WISDM, Ising et portabilité. V3.1.0 et théorie inchangées ; aucune adoption générale. Tests historiques non assouplis.

@@ -234,3 +234,15 @@ Aucun nouveau détecteur adopté. Résultats humains agrégés uniquement. Voir 
 - [S54_ROOT_AUDIT.zip](../S54_ROOT_AUDIT.zip) : 9 pièces manifestées, 13873 octets.
 - [S54_ROOT_A_READBACK.zip](../S54_ROOT_A_READBACK.zip) : 2 pièces manifestées, 1847 octets.
 - [S54_ROOT_D_READBACK.zip](../S54_ROOT_D_READBACK.zip) : 4 pièces manifestées, 3481 octets.
+
+## S55-R1 — qualification et information à échelles multiples
+
+[Rapport de restauration et résultats](../README_S55.md), [guide V3.2.0](../GUIDE_V3_2_0_FR.md), [audit V4.4.2](../README_AUDIT_V442_FR.md). Les enveloppes de transport conservent les archives reconstruites avec leurs manifestes; les fichiers d’origine comparables dont les empreintes ont été vérifiées sont indiqués, les journaux R1 sont identifiés séparément. L’archive AMD est retrouvée exactement. Les archives ne contiennent pas les preuves individuelles de HAPT/MotionSense. Lire [inventaire de publication](../AUDIT_PUBLICATION_S55.json).
+
+- [S55_A_Logiciel_Public.zip](../S55_A_Logiciel_Public.zip)
+- [S55_B_Transport_Public.zip](../S55_B_Transport_Public.zip)
+- [S55_B2_Transport_Public.zip](../S55_B2_Transport_Public.zip)
+- [S55_C_Transport_Public.zip](../S55_C_Transport_Public.zip)
+- [S55_D_Transport_Public.zip](../S55_D_Transport_Public.zip)
+- [S55_E_Transport_Public.zip](../S55_E_Transport_Public.zip)
+- [S55_F_Portabilite_Public.zip](../S55_F_Portabilite_Public.zip)
