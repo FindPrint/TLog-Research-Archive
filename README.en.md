@@ -1,22 +1,22 @@
-> **Current standalone software candidate (S60): [TLog V3.2.2](TLog_V3_2_2_Universel_Candidate.py)**. The original V3.2.1 is preserved as a historical reference; its legacy engine is no longer embedded. Experiments remain separate. [S60 report (French)](README_S60.md) · [User guide (French)](GUIDE_V3_2_2_FR.md).
+> **Current standalone software candidate (S61): [TLog V3.2.3](TLog_V3_2_3_Universel_Candidate.py)**. The original V3.2.1 is preserved as a historical reference; its legacy engine is no longer embedded. Experiments remain separate. [S61 report (French)](README_S61.md) · [User guide (French)](GUIDE_V3_2_3_FR.md).
 
 # TLog / UNIVERSAL_LOG — research on dynamic information
 
 [Français](README.md) · [Experiment index](experiments/README.md) · [Tool versions](docs/MONOLITHES.md) · [Changelog](CHANGELOG.md) · [Tool catalog](tools/README.md) · [Citation](CITATION.cff) · [Historical snapshots](docs/RELEASES.md) · [Data availability](DATA_AVAILABILITY.md) · [Sources and attribution](ATTRIBUTIONS.md)
 
-Research project by TagPrint / FindPrint. Scientific status: **F25-S60 (26 December 2026)**. S60 adds a source-readable modern refactor based on preserved V3.2.1; prior sources and theory remain exact. No physics detector is validated.
+Research project by TagPrint / FindPrint. Scientific status: **F25-S61 (26 December 2026)**. S61 adds a stable numerical separation and explicit prospective contract based on frozen V3.2.2; all prior sources and theory remain exact. No physics detector is validated.
 
 ## Start here
 
 | Purpose | File |
 |---|---|
 | Historical universal-tool reference | [V2.5.4 (.py)](TLog_V2_5_4_Pipeline_Universel.py) |
-| **Current standalone software candidate** | [V3.2.2-S60 (.py)](TLog_V3_2_2_Universel_Candidate.py) · [Guide](GUIDE_V3_2_2_FR.md) |
+| **Current standalone software candidate** | [V3.2.3-S61 (.py)](TLog_V3_2_3_Universel_Candidate.py) · [Guide](GUIDE_V3_2_3_FR.md) |
 | Frozen research reference | [V3.1.0](TLog_V3_1_0_Universel_Candidate.py) |
 | Historical parent candidates | [Universal V2.6.1](TLog_V2_6_1_Candidate_Pipeline_Universel.py) · [Blackbox V7.1](Tlog_Blackbox_V7_1_Candidate.py) |
 | Theory | [Original](TLog_Theorie_Originale.txt) · [V2.4](TLog_Theorie_V24.txt) |
-| Latest scientific report (French) | [S60](README_S60.md) |
-| Cumulative notes (French) | [Public S60 notes](TLog_Recherche_Notes_Cumulatives_S60_Public.md) |
+| Latest scientific report (French) | [S61](README_S61.md) |
+| Cumulative notes (French) | [Public S61 notes](TLog_Recherche_Notes_Cumulatives_S61_Public.md) |
 | Protocols, data, results and code | [Experiment index](experiments/README.md) · [CSV](experiments/INDEX.csv) |
 
 The current standalone tool is a single Python file requiring NumPy and SciPy, not a dependency-free program. Scientific experiments and replay scripts are kept separate from the tools. Historical versions remain in place.
@@ -27,10 +27,10 @@ From the repository root, using Python 3.11 or the original environment specifie
 
 ```sh
 python -m pip install numpy scipy
-python TLog_V3_2_2_Universel_Candidate.py --verify
-python TLog_V3_2_2_Universel_Candidate.py --doctor
-python TLog_V3_2_2_Universel_Candidate.py --selftest-unified
-python TLog_V3_2_2_Universel_Candidate.py --help-all
+python TLog_V3_2_3_Universel_Candidate.py --verify
+python TLog_V3_2_3_Universel_Candidate.py --doctor
+python TLog_V3_2_3_Universel_Candidate.py --selftest-unified
+python TLog_V3_2_3_Universel_Candidate.py --help-all
 ```
 
 This checks software contracts, not scientific validity. This minimal installation does not provide all of the packages and exact versions used by historical experiments. See the [reproduction guide](docs/REPRODUCTION.md).
@@ -81,3 +81,5 @@ For citation, use the repository URL, tool version, campaign, specific commit, a
 **S59:** [report (French)](README_S59.md). Conditional canonical link to the quartic coupling, fractal dimension metrology, and limits of the reference 4; no new physical regime. V3.2.1 and theory remain frozen.
 
 **S60:** [report (French)](README_S60.md). Modern V3.2.2 software refactor, scientific banks and isolated numerical candidates; no physical detector adopted.
+
+**S61:** [report (French)](README_S61.md). Stable numerical separation, explicit prospective contract, independent audit and scientific tests; no physical detector adopted.
