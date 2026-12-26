@@ -1,3 +1,7 @@
+# S53 — 25–26 décembre 2026
+
+[Campagne S53](README_S53.md) : résultats négatifs et améliorations locales, aucune modification des monolithes, diagnostic numérique du rejeu historique S45, profil candidat séparé.
+
 # S52 — 25 décembre 2026
 
 [Campagne S52](README_S52.md) : qualification métrologique, géométrie des contradictions, mesure complémentaire, Ising et audit physique indépendant, contextes/ruptures, validation réelle. Aucun changement de V3.1.0 ni de V3.0.1 ; résultats négatifs, incident de rejeu flottant et défaut de référence du gap conservés. Les lots de sauvegarde scellés ont un inventaire détaché explicite, vérifié sans affaiblir les anciennes règles.

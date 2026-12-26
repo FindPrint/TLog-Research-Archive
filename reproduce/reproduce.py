@@ -128,6 +128,28 @@ def zip_rows(path, detached=None):
             check(actual == expected, f"Archive hash mismatch: {path.name}/{name}")
         return rows
 
+def s53_inventory(root, rows):
+    """Exact detached manifests for original S53 checkpoint and final ZIPs only."""
+    index = "AUDIT_PUBLICATION_S53.json"
+    names = {n for n in rows if re.fullmatch(r"S53_[A-Za-z0-9_]+\.zip", n)}
+    if not names:
+        check(index not in rows, "S53 inventory exists without S53 bundles")
+        return {}
+    check(index in rows, "Missing S53 detached inventory")
+    path = local_file(root, index)
+    check(sha(path) == rows[index], "S53 detached inventory SHA mismatch")
+    record = json.loads(path.read_text(encoding="utf-8"))
+    check(record.get("format") == "TLOG_S53_DETACHED_V1", "Invalid S53 inventory format")
+    detached = {}
+    for item in record["bundles"]:
+        name = item["name"]
+        check(name in names and name not in detached, f"Invalid S53 bundle: {name}")
+        check(item["sha256"] == rows[name] and item["bytes"] == local_file(root, name).stat().st_size,
+              f"S53 bundle metadata mismatch: {name}")
+        detached[name] = item["member_sha256"]
+    check(set(detached) == names, "S53 detached inventory incomplete")
+    return detached
+
 def verify(root):
     rows = parse_manifest(local_file(root, MANIFEST).read_bytes())
     baseline = (Path(__file__).parent / "historical_paths.txt").read_text(encoding="utf-8").splitlines()
@@ -155,6 +177,8 @@ def verify(root):
             check(item["sha256"] == rows[name] and item["bytes"] == local_file(root,name).stat().st_size, f"S52 bundle metadata mismatch: {name}")
             detached[name] = item["member_sha256"]
         check(set(detached) == {n for n in rows if re.fullmatch(r"S52_[A-Za-z0-9_]+\.zip",n)}, "S52 detached inventory incomplete")
+    # S53 adds a separately sealed inventory without altering any S52/historical expectations.
+    detached.update(s53_inventory(root, rows))
     for name, expected in rows.items():
         path = local_file(root, name)
         check(sha(path) == expected, f"SHA-256 mismatch: {name}")

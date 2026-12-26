@@ -1,10 +1,10 @@
-> **Current standalone tool (S51): [TLog V3.1.0 metadata candidate](TLog_V3_1_0_Universel_Candidate.py)**. The former V2.6.1 and Blackbox V7.1 remain archived references. The only active distribution is a readable single Python file; experiments and results remain separate. [S52 report (French)](README_S52.md) · [User guide](GUIDE_V3_1_0_FR.md).
+> **Current standalone tool (S51): [TLog V3.1.0 metadata candidate](TLog_V3_1_0_Universel_Candidate.py)**. The former V2.6.1 and Blackbox V7.1 remain archived references. The only active distribution is a readable single Python file; experiments and results remain separate. [S53 report (French)](README_S53.md) · [User guide](GUIDE_V3_1_0_FR.md).
 
 # TLog / UNIVERSAL_LOG — research on dynamic information
 
 [Français](README.md) · [Experiment index](experiments/README.md) · [Tool versions](docs/MONOLITHES.md) · [Changelog](CHANGELOG.md) · [Tool catalog](tools/README.md) · [Citation](CITATION.cff) · [Historical snapshots](docs/RELEASES.md) · [Data availability](DATA_AVAILABILITY.md) · [Sources and attribution](ATTRIBUTIONS.md)
 
-Research project by TagPrint / FindPrint. Scientific status: **F25-S52 (25 December 2026)**. S51 adds only native InformationD1 support metadata to the single integrated V3 candidate, retaining the S47 Levina–Bickel guard; all prior sources and original theory are preserved.
+Research project by TagPrint / FindPrint. Scientific status: **F25-S53 (25–26 December 2026)**. S51 adds only native InformationD1 support metadata to the single integrated V3 candidate, retaining the S47 Levina–Bickel guard; all prior sources and original theory are preserved.
 
 ## Start here
 
@@ -64,3 +64,5 @@ For citation, use the repository URL, tool version, campaign, specific commit, a
 **S51:** native InformationD1 support metadata only; 101/101 software checks, no universal T_log detector or new physical regime validated. [Report (French)](README_S51.md).
 
 **S52:** [research report (French)](README_S52.md). Measurement qualification and contrast geometry, equal-cost acquisition, independently audited Ising, context and multiple changes, and a new real-data study. No general scientific adoption; three quantum gap references fail independent audit and the failure is retained. Monoliths unchanged.
+
+**S53:** [research report (French)](README_S53.md). Metrology, log-factor falsification, independently certified Ising reference, acquisition, context, multiple changes and portability. No general adoption. Strict S45 workflow unchanged.
