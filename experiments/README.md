@@ -266,3 +266,7 @@ Aucun nouveau détecteur adopté. Résultats humains agrégés uniquement. Voir 
 ## S60 — refonte et couplage physique
 
 [Rapport](../README_S60.md) · [Audit](../AUDIT_PUBLICATION_S60.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S60_Public.md). Une candidate logicielle et archive historique distinctes; expériences : [S60_T_Transport_Public.zip](../S60_T_Transport_Public.zip) · [S60_V_Transport_Public.zip](../S60_V_Transport_Public.zip) · [S60_P_Transport_Public.zip](../S60_P_Transport_Public.zip) · [S60_M_Transport_Public.zip](../S60_M_Transport_Public.zip) · [S60_N_Transport_Public.zip](../S60_N_Transport_Public.zip) · [S60_H_Transport_Public.zip](../S60_H_Transport_Public.zip) · [S60_ROOT_Transport_Public.zip](../S60_ROOT_Transport_Public.zip). Extraire le ZIP de transport puis le ZIP original.
+
+## S61 — sécurité numérique et échelle physique
+
+[Rapport](../README_S61.md) · [Audit](../AUDIT_PUBLICATION_S61.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S61_Public.md). Candidate logicielle séparée ; archives : [S61_A_Transport_Public.zip](../S61_A_Transport_Public.zip) · [S61_B_Transport_Public.zip](../S61_B_Transport_Public.zip) · [S61_C_Transport_Public.zip](../S61_C_Transport_Public.zip) · [S61_D_Transport_Public.zip](../S61_D_Transport_Public.zip) · [S61_V_Transport_Public.zip](../S61_V_Transport_Public.zip) · [S61_ROOT_Transport_Public.zip](../S61_ROOT_Transport_Public.zip). Extraire le ZIP de transport puis le ZIP original.
