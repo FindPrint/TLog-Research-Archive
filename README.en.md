@@ -1,22 +1,22 @@
-> **Current standalone software candidate (S55): [TLog V3.2.0-S55A](TLog_V3_2_0_Universel_Candidate_S55A.py)**. The former V2.6.1 and Blackbox V7.1 remain archived references. The only active distribution is a readable single Python file; experiments and results remain separate. [S56 report (French)](README_S56.md) · [User guide](GUIDE_V3_2_0_FR.md).
+> **Current standalone software candidate (S57): [TLog V3.2.1-S57](TLog_V3_2_1_Universel_Candidate.py)**. The former V2.6.1 and Blackbox V7.1 remain archived references. The only active distribution is a readable single Python file; experiments and results remain separate. [S57 report (French)](README_S57.md) · [User guide](GUIDE_V3_2_1_FR.md).
 
 # TLog / UNIVERSAL_LOG — research on dynamic information
 
 [Français](README.md) · [Experiment index](experiments/README.md) · [Tool versions](docs/MONOLITHES.md) · [Changelog](CHANGELOG.md) · [Tool catalog](tools/README.md) · [Citation](CITATION.cff) · [Historical snapshots](docs/RELEASES.md) · [Data availability](DATA_AVAILABILITY.md) · [Sources and attribution](ATTRIBUTIONS.md)
 
-Research project by TagPrint / FindPrint. Scientific status: **F25-S56 (26 December 2026)**. S55 adds two qualified exploratory routes based on the frozen V3.1.0 candidate, retaining all prior sources and theory. No physics detector is validated.
+Research project by TagPrint / FindPrint. Scientific status: **F25-S57 (26 December 2026)**. S57 adds explicit observation support qualification based on the preserved V3.2.0-S55A parent, retaining all prior sources and theory. No physics detector is validated.
 
 ## Start here
 
 | Purpose | File |
 |---|---|
 | Historical universal-tool reference | [V2.5.4 (.py)](TLog_V2_5_4_Pipeline_Universel.py) |
-| **Current standalone software candidate** | [V3.2.0-S55A (.py)](TLog_V3_2_0_Universel_Candidate_S55A.py) · [Guide](GUIDE_V3_2_0_FR.md) |
+| **Current standalone software candidate** | [V3.2.1-S57 (.py)](TLog_V3_2_1_Universel_Candidate.py) · [Guide](GUIDE_V3_2_1_FR.md) |
 | Frozen research reference | [V3.1.0](TLog_V3_1_0_Universel_Candidate.py) |
 | Historical parent candidates | [Universal V2.6.1](TLog_V2_6_1_Candidate_Pipeline_Universel.py) · [Blackbox V7.1](Tlog_Blackbox_V7_1_Candidate.py) |
 | Theory | [Original](TLog_Theorie_Originale.txt) · [V2.4](TLog_Theorie_V24.txt) |
-| Latest scientific report (French) | [S56](README_S56.md) |
-| Cumulative notes (French) | [Public S56 notes](TLog_Recherche_Notes_Cumulatives_S56_Public.md) |
+| Latest scientific report (French) | [S57](README_S57.md) |
+| Cumulative notes (French) | [Public S57 notes](TLog_Recherche_Notes_Cumulatives_S57_Public.md) |
 | Protocols, data, results and code | [Experiment index](experiments/README.md) · [CSV](experiments/INDEX.csv) |
 
 The current standalone tool is a single Python file requiring NumPy and SciPy, not a dependency-free program. Scientific experiments and replay scripts are kept separate from the tools. Historical versions remain in place.
@@ -27,10 +27,10 @@ From the repository root, using Python 3.11 or the original environment specifie
 
 ```sh
 python -m pip install numpy scipy
-python TLog_V3_2_0_Universel_Candidate_S55A.py --verify
-python TLog_V3_2_0_Universel_Candidate_S55A.py --doctor
-python TLog_V3_2_0_Universel_Candidate_S55A.py --selftest-unified
-python TLog_V3_2_0_Universel_Candidate_S55A.py --help-all
+python TLog_V3_2_1_Universel_Candidate.py --verify
+python TLog_V3_2_1_Universel_Candidate.py --doctor
+python TLog_V3_2_1_Universel_Candidate.py --selftest-unified
+python TLog_V3_2_1_Universel_Candidate.py --help-all
 ```
 
 This checks software contracts, not scientific validity. This minimal installation does not provide all of the packages and exact versions used by historical experiments. See the [reproduction guide](docs/REPRODUCTION.md).
@@ -72,4 +72,6 @@ For citation, use the repository URL, tool version, campaign, specific commit, a
 
 **S55-R1:** exact standalone candidate and AMD evidence, research artifacts reconstructed and audited after a cloud reset. [French scientific report](README_S55.md). No physical detector adopted. HAPT had already been used historically; MotionSense supports a local scale-dependent proxy, not universal chaos.
 
-**S56:** [French report](README_S56.md). V3.2.0 remains the standalone candidate, V3.1.0 is frozen. Fresh 107/107 software tests. Local neighbor growth can disagree with a known tangent exponent; no universal physical detector is adopted. Complementary measurement, reserved tests and failures are documented separately.
+**S56:** [French report](README_S56.md). V3.2.0 was the standalone candidate, V3.1.0 is frozen. Fresh 107/107 software tests. Local neighbor growth can disagree with a known tangent exponent; no universal physical detector is adopted. Complementary measurement, reserved tests and failures are documented separately.
+
+**S57:** [report (French)](README_S57.md), 134/134 software tests, 5,220/5,220 exact regression fields. V3.2.1 is the standalone software candidate; V3.2.0 is its historical parent and V3.1.0 the frozen research reference. No new physics detector is adopted. See the report for portability limits.
