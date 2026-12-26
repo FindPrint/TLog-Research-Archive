@@ -1,4 +1,6 @@
-> Nouvelle candidate logicielle [V3.2.0-S55A](../TLog_V3_2_0_Universel_Candidate_S55A.py) ; [guide](../GUIDE_V3_2_0_FR.md). Les expériences restent séparées ; V3.1.0 est gelée pour reproduction. Aucun détecteur physique adopté.
+> **Candidate courante : [V3.2.1](../TLog_V3_2_1_Universel_Candidate.py)** · [Guide](../GUIDE_V3_2_1_FR.md). V3.2.0 est conservée comme parent historique. Les résultats de portabilité sont documentés dans le rapport S57.
+
+> Parent historique [V3.2.0-S55A](../TLog_V3_2_0_Universel_Candidate_S55A.py) ; [guide](../GUIDE_V3_2_0_FR.md). Les expériences restent séparées ; V3.1.0 est gelée pour reproduction. Aucun détecteur physique adopté.
 
 > Référence gelée des campagnes S51–S55 : [TLog V3.1.0](../TLog_V3_1_0_Universel_Candidate.py). Parent V3.0.1 et autres sources historiques conservés. [Guide](../GUIDE_V3_1_0_FR.md).
 
@@ -22,8 +24,8 @@ Les deux textes théoriques sont gardés à l'octet près : [original](../TLog_T
 Depuis la racine du clone, avec un environnement Python compatible documenté dans le dossier `reproduce/` :
 
 ```sh
-python TLog_V3_2_0_Universel_Candidate_S55A.py --verify
-python TLog_V3_2_0_Universel_Candidate_S55A.py --selftest-all
+python TLog_V3_2_1_Universel_Candidate.py --verify
+python TLog_V3_2_1_Universel_Candidate.py --selftest-all
 
 ```
 
