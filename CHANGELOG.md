@@ -1,3 +1,7 @@
+# S54 — 26 décembre 2026
+
+[Campagne S54](README_S54.md) : falsification spécifique de C4, contextes/acquisition et WISDM, Ising et portabilité. V3.1.0 et théorie inchangées ; aucune adoption générale. Tests historiques non assouplis.
+
 # S53 — 25–26 décembre 2026
 
 [Campagne S53](README_S53.md) : résultats négatifs et améliorations locales, aucune modification des monolithes, diagnostic numérique du rejeu historique S45, profil candidat séparé.
