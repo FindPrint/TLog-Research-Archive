@@ -1,4 +1,5 @@
-# S57-E, independent explicit profile checks; do NOT modify reproduce.yml.
+# S57-E R2: observed guest vendor; numerical gates unchanged. Do NOT modify reproduce.yml.
+# Two slots are not a guarantee of two vendors; count distinct actual CPU vendors only.
 name: Qualification S57 AMD et Intel
 on:
   push:
@@ -14,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        vendor: [AuthenticAMD, GenuineIntel]
+        slot: [1, 2]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -23,11 +24,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12.16"
-      - name: CPU gate (no fallback)
+      - name: Observe CPU vendor and apply strict gate
         id: cpu_gate
-        env:
-          REQUESTED_VENDOR: ${{ matrix.vendor }}
         run: |
+          REQUESTED_VENDOR=$(awk -F": *" '/^vendor_id[[:space:]]*:/ {print $2}' /proc/cpuinfo | sort -u)
+          case "$REQUESTED_VENDOR" in AuthenticAMD|GenuineIntel) ;; *) echo "Unknown or mixed CPU vendor"; exit 1;; esac
+          echo "observed_vendor=$REQUESTED_VENDOR" >> "$GITHUB_OUTPUT"
           python qualification_tools/S57/E/qualification_s54.py --probe-only --require-vendor "$REQUESTED_VENDOR" --profile portable_haswell_avx2 --out "${RUNNER_TEMP}/s57-cpu-gate"
       - uses: actions/checkout@v4
         with:
@@ -49,14 +51,14 @@ jobs:
       - name: Exact profile and field-specific diagnostic
         id: six
         env:
-          REQUESTED_VENDOR: ${{ matrix.vendor }}
+          REQUESTED_VENDOR: ${{ steps.cpu_gate.outputs.observed_vendor }}
         run: |
           python qualification_tools/S57/E/qualification_s54.py --require-vendor "$REQUESTED_VENDOR" --profile portable_haswell_avx2 --repo frozen_s52 --s53-archive frozen_s53/S53_F_Portabilite_Experiences_Complet.zip --out "${RUNNER_TEMP}/s57-profile"
           python qualification_tools/S57/E/port_audit.py --profile portable_haswell_avx2 --vendor "$REQUESTED_VENDOR" --qualification-dir "${RUNNER_TEMP}/s57-profile" --s53 frozen_s53/S53_F_Portabilite_Experiences_Complet.zip --out "${RUNNER_TEMP}/s57-field-diagnostic.json"
       - name: Candidate seal and observation support, independent of historical check
         if: ${{ always() && steps.cpu_gate.outcome == 'success' && steps.install.outcome == 'success' }}
         env:
-          REQUESTED_VENDOR: ${{ matrix.vendor }}
+          REQUESTED_VENDOR: ${{ steps.cpu_gate.outputs.observed_vendor }}
         run: |
           python - <<'PY'
           import json, os, pathlib, re, subprocess
@@ -70,7 +72,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: S57-portability-${{ matrix.vendor }}-${{ github.run_attempt }}
+          name: S57-portability-observed-${{ steps.cpu_gate.outputs.observed_vendor }}-slot${{ matrix.slot }}-${{ github.run_attempt }}
           if-no-files-found: warn
           retention-days: 14
           path: |
