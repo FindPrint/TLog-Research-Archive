@@ -81,3 +81,7 @@ Le lien canonique conditionnel et les contrôles géométriques sont documentés
 # S60 — 26 décembre 2026, refonte technique et audit scientifique
 
 V3.2.2 (725797 octets) : legacy archivé, déminification et stdout JSON strict. 132/132 tests actifs et parité 135/135 ; audit indépendant. Couplage physique, Theiler, support temporel, Cohen-d et comparateurs ciblés testés séparément; aucune adoption physique. [Rapport](README_S60.md).
+
+# S61 — 26 décembre 2026, sécurité numérique et contrat prospectif
+
+V3.2.3 : moments centraux fusionnables, fenêtre Theiler optionnelle et cutoff explicite, 144/144 tests actifs, audit indépendant. Les représentations intra-niveau et le couplage physique sont étudiés séparément. [Rapport](README_S61.md).
