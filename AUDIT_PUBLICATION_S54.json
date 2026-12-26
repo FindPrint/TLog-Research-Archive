@@ -1,0 +1,123 @@
+{
+  "format": "TLOG_S54_EMBEDDED_V1",
+  "parent_commit": "82615c6d7d1165506d5f6ad35ae3c7d84caaeba8",
+  "bundles": [
+    {
+      "name": "S54_A_Original_Public.zip",
+      "sha256": "c77534181a874f285eae505124c21a029e20ced032e9efbc3c0d02c60031f05f",
+      "bytes": 13641791,
+      "verified_payload_members": 61
+    },
+    {
+      "name": "S54_A_Replay_Public.zip",
+      "sha256": "96df049ecde29e8db89cb531a9a9febadb8bd447372108a4d56dbca81523924a",
+      "bytes": 13091546,
+      "verified_payload_members": 20
+    },
+    {
+      "name": "S54_B_DEV_RAW_01_public.zip",
+      "sha256": "e06c832aaada2783928b8aa7c0d4824486afa83775a035d2233117d1d54dc81d",
+      "bytes": 3524541,
+      "verified_payload_members": 1
+    },
+    {
+      "name": "S54_B_DEV_RAW_02_public.zip",
+      "sha256": "e35596c1618b5bb48fd6e377504a45ba7f594bb0f6900b9ddd68392ffcdf4d96",
+      "bytes": 3177716,
+      "verified_payload_members": 1
+    },
+    {
+      "name": "S54_B_DEV_Results_public.zip",
+      "sha256": "291c1d598e3ede503ab473811ae654c1beef2ce2c90847000c3bc286aaa9fd68",
+      "bytes": 4796336,
+      "verified_payload_members": 69
+    },
+    {
+      "name": "S54_B_HELD_Atlas_public.zip",
+      "sha256": "054ff1e1079eb791f300bcf7c5f711780bf2a8335fb558ec7d68a19e79697ee1",
+      "bytes": 6083057,
+      "verified_payload_members": 1
+    },
+    {
+      "name": "S54_B_HELD_Context_public.zip",
+      "sha256": "22f888e3446602397a4882fa5aa1a39caf9984cbf2144cdb9d5c0b04619e4122",
+      "bytes": 857077,
+      "verified_payload_members": 3
+    },
+    {
+      "name": "S54_B_HELD_RAW_01_public.zip",
+      "sha256": "ebd22a8472c639d42cb1448ba9ddd3a8b4e4146a46db50215d83e5e122d96611",
+      "bytes": 3574174,
+      "verified_payload_members": 1
+    },
+    {
+      "name": "S54_B_HELD_RAW_02_public.zip",
+      "sha256": "707969937af431898c25a0b7bb7c6891d67701eaaecdfde489eb708fa4804a9f",
+      "bytes": 3609456,
+      "verified_payload_members": 1
+    },
+    {
+      "name": "S54_B_HELD_RAW_03_public.zip",
+      "sha256": "b8df707a87296173eef9f4d75f43aa82aab39913d24691fb52a29f4a47897e67",
+      "bytes": 3598986,
+      "verified_payload_members": 1
+    },
+    {
+      "name": "S54_B_HELD_RAW_04_public.zip",
+      "sha256": "af225b32f2086742949dbeac80929febae5ce8ac5571555cbb308735c189931f",
+      "bytes": 2128686,
+      "verified_payload_members": 1
+    },
+    {
+      "name": "S54_B_HELD_Results_public.zip",
+      "sha256": "7ac68f3bc1d6c5d1f301efde7428c50fa370136ff4fbef31698a9f0739e5dc3c",
+      "bytes": 8952903,
+      "verified_payload_members": 70
+    },
+    {
+      "name": "S54_B_Protocol_Audit_public.zip",
+      "sha256": "fff3f20fbd93e326e65d267aef414d46b12b2c8853dead47e2e12cc6bb9e7ce6",
+      "bytes": 57499,
+      "verified_payload_members": 30
+    },
+    {
+      "name": "S54_C_WISDM_PUBLIC.zip",
+      "sha256": "f81a3f2bebf3ea450f2a74705039bc27fe1c47e85d2769cde204c1424e7dd263",
+      "bytes": 156244,
+      "verified_payload_members": 56
+    },
+    {
+      "name": "S54_D_Ising_Experiences_Complet.zip",
+      "sha256": "2912c323575f358d38a2e16bdaf4461501714848c23bba1f8d9824ffbd4cd4ba",
+      "bytes": 17225081,
+      "verified_payload_members": 135
+    },
+    {
+      "name": "S54_E_Portabilite_Experiences_Complet.zip",
+      "sha256": "67bbbffb0e95a9d2b9924de46e1571504e59506058190a6b4d6029cdfb6aacd4",
+      "bytes": 364177,
+      "verified_payload_members": 82
+    },
+    {
+      "name": "S54_ROOT_AUDIT.zip",
+      "sha256": "13a36a5dc3b82094dc981f909ee3df687523ee17077fa44fa44fd8e992972e06",
+      "bytes": 13873,
+      "verified_payload_members": 9
+    },
+    {
+      "name": "S54_ROOT_A_READBACK.zip",
+      "sha256": "d2fdd92ce94f2067930ad21c959a8698e4e338e4c71d24abbb62d2fd052b6e11",
+      "bytes": 1847,
+      "verified_payload_members": 2
+    },
+    {
+      "name": "S54_ROOT_D_READBACK.zip",
+      "sha256": "516e5b762ad69272c298aa8e311033e6cf67629d7ef2360cbea4b17d297467b9",
+      "bytes": 3481,
+      "verified_payload_members": 4
+    }
+  ],
+  "monolith_unchanged": true,
+  "scope": "Synthetic and software evidence; WISDM aggregates and code only. No raw participant files, individual predictions or serialized models. Manual AMD workflow is archived in ZIP, not installed.",
+  "note": "Existing public verifier checks embedded manifests; no modifications to historical CI."
+}

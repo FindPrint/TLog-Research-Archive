@@ -83,3 +83,6 @@ BUT PPG v2.0.0, DOI 10.13026/tn53-8153, CC BY 4.0 : agrégats uniquement. Le cod
 
 ## S53 — épreuves synthétiques et portabilité
 Les nouveaux bancs utilisent des simulations et références exactes, sans données humaines. Les trois diagnostics historiques GitHub S45 sont scellés; les journaux publics sont expurgés des chemins locaux. Inventaire détaché par archive et membre. Sauvegarde privée distincte.
+
+## S54 — source indépendante et limites de redistribution
+[WISDM UCI 507](https://doi.org/10.24432/C5HK59), CC BY 4.0. Les fichiers source demeurent à l'origine, avec empreinte de l'archive et recette de reconstruction documentées. Le banc porte sur l'activité assignée par protocole, sans identification de personnes. Pour prévenir la réidentification à partir de séries biométriques, la sélection publique contient uniquement le code, les agrégats et la provenance ; aucune série de participant, aucun score individuel ni modèle sérialisé. Les autres volets S54 sont synthétiques ou logiciels ; aucune mesure humaine n'y est incluse. 

@@ -46,3 +46,6 @@ Nemcova et coll. (2024), *Brno University of Technology Smartphone PPG Database*
 
 ## S52 — Gait in Parkinson’s Disease
 Hausdorff (2008), *Gait in Parkinson’s Disease*, PhysioNet 1.0.0, [DOI 10.13026/C24H3N](https://doi.org/10.13026/C24H3N), ODC Attribution 1.0. Les agrégats proviennent de cette source ; aucun signal ni résultat individuel republié.
+
+## S54 — WISDM
+Weiss, G. (2019), *WISDM Smartphone and Smartwatch Activity and Biometrics Dataset*, UCI Machine Learning Repository, [DOI 10.24432/C5HK59](https://doi.org/10.24432/C5HK59), CC BY 4.0 selon la page officielle. La source contient des mesures de 51 personnes et des étiquettes d'activité assignées. Les analyses ne visent ni l'identification biométrique ni un diagnostic. Les données de participants et leurs prédictions individuelles ne figurent pas dans le dépôt public ; le code, les agrégats, les empreintes et les instructions de reconstruction demeurent accessibles.

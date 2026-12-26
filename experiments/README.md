@@ -211,3 +211,26 @@ Aucun nouveau détecteur adopté. Résultats humains agrégés uniquement. Voir 
 - [S53_E_Experiences_Complet.zip](../S53_E_Experiences_Complet.zip) : 54 membres, 19937831 octets.
 - [S53_F_Portabilite_Experiences_Complet.zip](../S53_F_Portabilite_Experiences_Complet.zip) : 73 membres, 762155 octets.
 - [S53_ROOT_AUDIT.zip](../S53_ROOT_AUDIT.zip) : 28 membres, 73332 octets.
+
+## S54 — qualification et falsification
+
+[Rapport S54](../README_S54.md) · [Inventaire](../AUDIT_PUBLICATION_S54.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S54_Public.md).
+- [S54_A_Original_Public.zip](../S54_A_Original_Public.zip) : 61 pièces manifestées, 13641791 octets.
+- [S54_A_Replay_Public.zip](../S54_A_Replay_Public.zip) : 20 pièces manifestées, 13091546 octets.
+- [S54_B_DEV_RAW_01_public.zip](../S54_B_DEV_RAW_01_public.zip) : 1 pièces manifestées, 3524541 octets.
+- [S54_B_DEV_RAW_02_public.zip](../S54_B_DEV_RAW_02_public.zip) : 1 pièces manifestées, 3177716 octets.
+- [S54_B_DEV_Results_public.zip](../S54_B_DEV_Results_public.zip) : 69 pièces manifestées, 4796336 octets.
+- [S54_B_HELD_Atlas_public.zip](../S54_B_HELD_Atlas_public.zip) : 1 pièces manifestées, 6083057 octets.
+- [S54_B_HELD_Context_public.zip](../S54_B_HELD_Context_public.zip) : 3 pièces manifestées, 857077 octets.
+- [S54_B_HELD_RAW_01_public.zip](../S54_B_HELD_RAW_01_public.zip) : 1 pièces manifestées, 3574174 octets.
+- [S54_B_HELD_RAW_02_public.zip](../S54_B_HELD_RAW_02_public.zip) : 1 pièces manifestées, 3609456 octets.
+- [S54_B_HELD_RAW_03_public.zip](../S54_B_HELD_RAW_03_public.zip) : 1 pièces manifestées, 3598986 octets.
+- [S54_B_HELD_RAW_04_public.zip](../S54_B_HELD_RAW_04_public.zip) : 1 pièces manifestées, 2128686 octets.
+- [S54_B_HELD_Results_public.zip](../S54_B_HELD_Results_public.zip) : 70 pièces manifestées, 8952903 octets.
+- [S54_B_Protocol_Audit_public.zip](../S54_B_Protocol_Audit_public.zip) : 30 pièces manifestées, 57499 octets.
+- [S54_C_WISDM_PUBLIC.zip](../S54_C_WISDM_PUBLIC.zip) : 56 pièces manifestées, 156244 octets.
+- [S54_D_Ising_Experiences_Complet.zip](../S54_D_Ising_Experiences_Complet.zip) : 135 pièces manifestées, 17225081 octets.
+- [S54_E_Portabilite_Experiences_Complet.zip](../S54_E_Portabilite_Experiences_Complet.zip) : 82 pièces manifestées, 364177 octets.
+- [S54_ROOT_AUDIT.zip](../S54_ROOT_AUDIT.zip) : 9 pièces manifestées, 13873 octets.
+- [S54_ROOT_A_READBACK.zip](../S54_ROOT_A_READBACK.zip) : 2 pièces manifestées, 1847 octets.
+- [S54_ROOT_D_READBACK.zip](../S54_ROOT_D_READBACK.zip) : 4 pièces manifestées, 3481 octets.
