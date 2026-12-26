@@ -52,3 +52,5 @@ Weiss, G. (2019), *WISDM Smartphone and Smartwatch Activity and Biometrics Datas
 
 ## S55-R1 — HAPT et MotionSense
 Reyes-Ortiz, Anguita, Oneto & Parra (2015), Smartphone-Based Recognition of Human Activities and Postural Transitions, UCI 341, [DOI 10.24432/C54G7M](https://doi.org/10.24432/C54G7M), CC BY 4.0, déjà utilisé en S19–S23. MotionSense, Malekzadeh et collaborateurs, [article](https://doi.org/10.1145/3195258.3195260), [dépôt auteur](https://github.com/mmalekzadeh/motion-sense) commit 261cb0d60611a049ab38127738e42cc510ed50f4. MIT logiciel, droits des mesures non présumés transférés. Aucun signal individuel republié.
+
+- **S56-B — HAR70+ :** Aleksej Logacjov et Astrid Ustad (2023), NTNU / UCI. [Source UCI 780](https://archive.ics.uci.edu/dataset/780/har70), DOI [10.24432/C5CW3D](https://doi.org/10.24432/C5CW3D), licence CC BY 4.0. Le dépôt TLog ne redistribue ni les données individuelles ni les prédictions/indicateurs individuels; consulter la source originale et les conditions applicables.

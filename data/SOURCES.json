@@ -678,5 +678,25 @@
     "notes": "24 persons; 12DEV/12HELD; no source marker in prior public registry and 16419 textual entries across 144 ZIP. Not proof of absence from all private work. No raw/individual/demographic data redistributed.",
     "direct_download_url": "https://raw.githubusercontent.com/mmalekzadeh/motion-sense/261cb0d60611a049ab38127738e42cc510ed50f4/data/B_Accelerometer_data.zip",
     "sha256": "0bf7446dd2e6aca6f7a6ea55012c7e3d7a43887c34c6d05d480473f3216ee07b"
+  },
+  {
+    "id": "har70plus",
+    "campaigns": "S56-B",
+    "title": "Human Activity Recognition 70+ (HAR70+)",
+    "attribution": "Aleksej Logacjov & Astrid Ustad (2023), NTNU / UCI",
+    "primary_url": "https://archive.ics.uci.edu/dataset/780/har70",
+    "doi": "10.24432/C5CW3D",
+    "used_source": "UCI 780 official archive",
+    "version": "UCI 780 (2023)",
+    "license": "CC BY 4.0",
+    "license_evidence": "UCI dataset page checked 2026-12-26",
+    "access": "PUBLIC_SOURCE_ORIGIN",
+    "redistribution_category": "HUMAIN_NON_REPUBLIE",
+    "checksums": "SHA-256 exact; source CRC verified; public historical lexical audit 166 ZIP, 16820 texts, 4 large texts omitted, zero hits; not proof of all-private absence",
+    "public_archive": "S56_B_Transport_Public.zip",
+    "reproduction_reference": "Public HAR70+ protocol, scripts and aggregate report inside pinned inner archive",
+    "notes": "18 participants; 6 DEV/12 HELD. Walking vs standing differs from S55 activity tasks; same research team as HARTH, not same study; no participant-level inference disseminated. Rounded milliseconds continuity amendment and all failures retained.",
+    "direct_download_url": "https://archive.ics.uci.edu/static/public/780/har70.zip",
+    "sha256": "5db89b85c1a4f494f51fcc6661eb2ad41dd7efbc4799c776e794c56fb439e5c3"
   }
 ]
