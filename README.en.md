@@ -4,7 +4,7 @@
 
 [Français](README.md) · [Experiment index](experiments/README.md) · [Tool versions](docs/MONOLITHES.md) · [Changelog](CHANGELOG.md) · [Tool catalog](tools/README.md) · [Citation](CITATION.cff) · [Historical snapshots](docs/RELEASES.md) · [Data availability](DATA_AVAILABILITY.md) · [Sources and attribution](ATTRIBUTIONS.md)
 
-Research project by TagPrint / FindPrint. Scientific status: **F25-S57 (26 December 2026)**. S57 adds explicit observation support qualification based on the preserved V3.2.0-S55A parent, retaining all prior sources and theory. No physics detector is validated.
+Research project by TagPrint / FindPrint. Scientific status: **F25-S58 (26 December 2026)**. S57 adds explicit observation support qualification based on the preserved V3.2.0-S55A parent, retaining all prior sources and theory. No physics detector is validated.
 
 ## Start here
 
@@ -15,8 +15,8 @@ Research project by TagPrint / FindPrint. Scientific status: **F25-S57 (26 Decem
 | Frozen research reference | [V3.1.0](TLog_V3_1_0_Universel_Candidate.py) |
 | Historical parent candidates | [Universal V2.6.1](TLog_V2_6_1_Candidate_Pipeline_Universel.py) · [Blackbox V7.1](Tlog_Blackbox_V7_1_Candidate.py) |
 | Theory | [Original](TLog_Theorie_Originale.txt) · [V2.4](TLog_Theorie_V24.txt) |
-| Latest scientific report (French) | [S57](README_S57.md) |
-| Cumulative notes (French) | [Public S57 notes](TLog_Recherche_Notes_Cumulatives_S57_Public.md) |
+| Latest scientific report (French) | [S58](README_S58.md) |
+| Cumulative notes (French) | [Public S58 notes](TLog_Recherche_Notes_Cumulatives_S58_Public.md) |
 | Protocols, data, results and code | [Experiment index](experiments/README.md) · [CSV](experiments/INDEX.csv) |
 
 The current standalone tool is a single Python file requiring NumPy and SciPy, not a dependency-free program. Scientific experiments and replay scripts are kept separate from the tools. Historical versions remain in place.
@@ -75,3 +75,5 @@ For citation, use the repository URL, tool version, campaign, specific commit, a
 **S56:** [French report](README_S56.md). V3.2.0 was the standalone candidate, V3.1.0 is frozen. Fresh 107/107 software tests. Local neighbor growth can disagree with a known tangent exponent; no universal physical detector is adopted. Complementary measurement, reserved tests and failures are documented separately.
 
 **S57:** [report (French)](README_S57.md), 134/134 software tests, 5,220/5,220 exact regression fields. V3.2.1 is the standalone software candidate; V3.2.0 is its historical parent and V3.1.0 the frozen research reference. No new physics detector is adopted. See the report for portability limits.
+
+**S58:** [report (French)](README_S58.md). Fixed complementary acquisition improved simple baselines at equal acquisition cost; no specific TLog advantage or new regime was confirmed. Incident and negative results are preserved. V3.2.1 and theory remain frozen.
