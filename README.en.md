@@ -1,21 +1,22 @@
-> **Current standalone tool (S51): [TLog V3.1.0 metadata candidate](TLog_V3_1_0_Universel_Candidate.py)**. The former V2.6.1 and Blackbox V7.1 remain archived references. The only active distribution is a readable single Python file; experiments and results remain separate. [S54 report (French)](README_S54.md) · [User guide](GUIDE_V3_1_0_FR.md).
+> **Current standalone software candidate (S55): [TLog V3.2.0-S55A](TLog_V3_2_0_Universel_Candidate_S55A.py)**. The former V2.6.1 and Blackbox V7.1 remain archived references. The only active distribution is a readable single Python file; experiments and results remain separate. [S55-R1 report (French)](README_S55.md) · [User guide](GUIDE_V3_2_0_FR.md).
 
 # TLog / UNIVERSAL_LOG — research on dynamic information
 
 [Français](README.md) · [Experiment index](experiments/README.md) · [Tool versions](docs/MONOLITHES.md) · [Changelog](CHANGELOG.md) · [Tool catalog](tools/README.md) · [Citation](CITATION.cff) · [Historical snapshots](docs/RELEASES.md) · [Data availability](DATA_AVAILABILITY.md) · [Sources and attribution](ATTRIBUTIONS.md)
 
-Research project by TagPrint / FindPrint. Scientific status: **F25-S54 (26 December 2026)**. S51 adds only native InformationD1 support metadata to the single integrated V3 candidate, retaining the S47 Levina–Bickel guard; all prior sources and original theory are preserved.
+Research project by TagPrint / FindPrint. Scientific status: **F25-S55-R1 (26 December 2026)**. S55 adds two qualified exploratory routes based on the frozen V3.1.0 candidate, retaining all prior sources and theory. No physics detector is validated.
 
 ## Start here
 
 | Purpose | File |
 |---|---|
 | Historical universal-tool reference | [V2.5.4 (.py)](TLog_V2_5_4_Pipeline_Universel.py) |
-| **Current standalone tool** | [Unified V3.1.0 metadata candidate (.py)](TLog_V3_1_0_Universel_Candidate.py) · [Guide](GUIDE_V3_1_0_FR.md) |
+| **Current standalone software candidate** | [V3.2.0-S55A (.py)](TLog_V3_2_0_Universel_Candidate_S55A.py) · [Guide](GUIDE_V3_2_0_FR.md) |
+| Frozen research reference | [V3.1.0](TLog_V3_1_0_Universel_Candidate.py) |
 | Historical parent candidates | [Universal V2.6.1](TLog_V2_6_1_Candidate_Pipeline_Universel.py) · [Blackbox V7.1](Tlog_Blackbox_V7_1_Candidate.py) |
 | Theory | [Original](TLog_Theorie_Originale.txt) · [V2.4](TLog_Theorie_V24.txt) |
-| Latest scientific report (French) | [S54](README_S54.md) |
-| Cumulative notes (French) | [Public S54 notes](TLog_Recherche_Notes_Cumulatives_S54_Public.md) |
+| Latest scientific report (French) | [S55-R1](README_S55.md) |
+| Cumulative notes (French) | [Public S55 notes](TLog_Recherche_Notes_Cumulatives_S55_Public.md) |
 | Protocols, data, results and code | [Experiment index](experiments/README.md) · [CSV](experiments/INDEX.csv) |
 
 The current standalone tool is a single Python file requiring NumPy and SciPy, not a dependency-free program. Scientific experiments and replay scripts are kept separate from the tools. Historical versions remain in place.
@@ -26,10 +27,10 @@ From the repository root, using Python 3.11 or the original environment specifie
 
 ```sh
 python -m pip install numpy scipy
-python TLog_V3_1_0_Universel_Candidate.py --verify
-python TLog_V3_1_0_Universel_Candidate.py --doctor
-python TLog_V3_1_0_Universel_Candidate.py --selftest-unified
-python TLog_V3_1_0_Universel_Candidate.py --help-all
+python TLog_V3_2_0_Universel_Candidate_S55A.py --verify
+python TLog_V3_2_0_Universel_Candidate_S55A.py --doctor
+python TLog_V3_2_0_Universel_Candidate_S55A.py --selftest-unified
+python TLog_V3_2_0_Universel_Candidate_S55A.py --help-all
 ```
 
 This checks software contracts, not scientific validity. This minimal installation does not provide all of the packages and exact versions used by historical experiments. See the [reproduction guide](docs/REPRODUCTION.md).
@@ -68,3 +69,5 @@ For citation, use the repository URL, tool version, campaign, specific commit, a
 **S53:** [research report (French)](README_S53.md). Metrology, log-factor falsification, independently certified Ising reference, acquisition, context, multiple changes and portability. No general adoption. Strict S45 workflow unchanged.
 
 **S54:** [Scientific report (French)](README_S54.md). Prospective C4 specificity failed; local WISDM improvement and exploratory MaxLyapunov F3 witness. No universal admission. AMD still not qualified; historical workflow retained.
+
+**S55-R1:** exact standalone candidate and AMD evidence, research artifacts reconstructed and audited after a cloud reset. [French scientific report](README_S55.md). No physical detector adopted. HAPT had already been used historically; MotionSense supports a local scale-dependent proxy, not universal chaos.

@@ -49,3 +49,6 @@ Hausdorff (2008), *Gait in Parkinson’s Disease*, PhysioNet 1.0.0, [DOI 10.1302
 
 ## S54 — WISDM
 Weiss, G. (2019), *WISDM Smartphone and Smartwatch Activity and Biometrics Dataset*, UCI Machine Learning Repository, [DOI 10.24432/C5HK59](https://doi.org/10.24432/C5HK59), CC BY 4.0 selon la page officielle. La source contient des mesures de 51 personnes et des étiquettes d'activité assignées. Les analyses ne visent ni l'identification biométrique ni un diagnostic. Les données de participants et leurs prédictions individuelles ne figurent pas dans le dépôt public ; le code, les agrégats, les empreintes et les instructions de reconstruction demeurent accessibles.
+
+## S55-R1 — HAPT et MotionSense
+Reyes-Ortiz, Anguita, Oneto & Parra (2015), Smartphone-Based Recognition of Human Activities and Postural Transitions, UCI 341, [DOI 10.24432/C54G7M](https://doi.org/10.24432/C54G7M), CC BY 4.0, déjà utilisé en S19–S23. MotionSense, Malekzadeh et collaborateurs, [article](https://doi.org/10.1145/3195258.3195260), [dépôt auteur](https://github.com/mmalekzadeh/motion-sense) commit 261cb0d60611a049ab38127738e42cc510ed50f4. MIT logiciel, droits des mesures non présumés transférés. Aucun signal individuel republié.

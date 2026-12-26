@@ -1,0 +1,69 @@
+{
+  "format": "S55_PUBLICATION_RECOVERY_R1_V1",
+  "parent_public_S54": "90e45bd3b74649842509571bc870d135a5379005",
+  "audit_public_commit": "48fd1b6a3e75ba5cab9834b97c019073edd471c2",
+  "original_scope_sha256": "71971d4a2c2574ec88a6d88821bde4d7339932cdae8a15f830a21e0e93192231",
+  "original_cumulative_public_sha256": "82eab09d8bab3c35d9dee6c5f35696be55c50ba6961b9870ab671ab1c9371cb0",
+  "scope": "Same 25 approved public paths, two private-derived ZIPs separately; R1 reconstruction with declared differences. No raw human participant data in public.",
+  "candidate_sha256": "eb8ed3c75e3b2fece07d8496664777f43e527691641a96f63d765aed28b97bbf",
+  "amd_qualification": "Run 51962214088 6/6 exact, artifact 17917940637 original, S55-F archive exact",
+  "historical_S45_workflow_unchanged": true,
+  "modules": [
+    {
+      "name": "S55_A_Logiciel_Public.zip",
+      "bytes": 391984,
+      "sha256": "9edad10c568c8184399eafc9cec96f5de0ebf22bc0490edb5f29f7a9da82de5d",
+      "historical_envelope_sha256": "69cf3b8bdddafab3586d764d31344ad0c7ac42a4127aa2ec047b569c942d7b08",
+      "reconstruction": "R1 projection publique: source candidate, protocole, record 65/65 et rejeu 65/65 exact, deux chemins locaux expurgés, suite historique 107/107 séparée des interruptions R1."
+    },
+    {
+      "name": "S55_B2_Transport_Public.zip",
+      "bytes": 17827,
+      "sha256": "7d433832dd96629db290237e0a0f02858cba12e33620e5807c9c80f69ff9ff22",
+      "historical_envelope_sha256": "db5295cff6005a2f7e8323ae245adb7b24d10cbcd6170b3c8b46caf40b5ca012",
+      "reconstruction": "3/3 preuves scientifiques exactes, ZIP privé exact, nouvel emballage public."
+    },
+    {
+      "name": "S55_B_Transport_Public.zip",
+      "sha256": "e9afbcf8ac957001b14706200b64915455ee9097e4b3780a96966a8846ef995c",
+      "bytes": 66749,
+      "inner_sha256": "c6f351e7769524dbf2a6f3b2bcc0e95d0bcdbd19f57d96c0004b5ca78dd4b728",
+      "inner_entries": 11,
+      "historical_inner_sha256": "96eec0882279d0da6879badb72c956b18b212b0f4f5c50224734aa7596224a25",
+      "reconstruction": "5/5 fichiers scientifiques retrouvés exactement, 1288 Brier recomputés; nouveaux journaux et sources de reconstruction distincts, aucune donnée individuelle."
+    },
+    {
+      "name": "S55_C_Transport_Public.zip",
+      "sha256": "9bcd222375b08b498631115d262503829467a495f772bfe1507992fbe05b3962",
+      "bytes": 373994,
+      "inner_sha256": "30cc4be2dc49bed4ebf9366bd93ac07bc1c378c0016a0d6a0f734f425e25a7ca",
+      "inner_entries": 25,
+      "historical_inner_sha256": "6b753d4e1bae031ef59bbb9c8c700e91584c54ff869d1042e6be747fa34fcfb5",
+      "reconstruction": "9/9 principaux JSON exacts et protocole exact, 3392 groupes, nouveau audit R1 46638 assertions; originales 57578 historiques."
+    },
+    {
+      "name": "S55_D_Transport_Public.zip",
+      "bytes": 404392,
+      "sha256": "14a4465e3edfd4ef213efdf94fe80ab32e5cbd6e1b25155ce05ebfc34a147019",
+      "historical_envelope_sha256": "b872f13ac86389aa37f25bf47111c0439122651b091595328c5dba3ab62cb44a",
+      "reconstruction": "5/5 hashes retenus exacts, 7374 nouveaux contrôles; archive et délais distincts."
+    },
+    {
+      "name": "S55_E_Transport_Public.zip",
+      "sha256": "0c292666c350f2150a14b836845084bd5b5814d50712f87c99964011c8eb9f1c",
+      "bytes": 5584834,
+      "inner_sha256": "3bbe6f2d7fe9087e4eefda3b2e7e9c697de60f3c71ef21d3d372897c268b661e",
+      "inner_entries": 210,
+      "historical_inner_sha256": "bca2aa000bd61e1621eb0669f519f38ce70d65d072ead27de5561dc3533f6e68",
+      "reconstruction": "9/9 empreintes historiques connues conformes, 112 groupes intégralement reparcourus, audit indépendant, 66/66 second calcul partiel exact; ancien rejeu complet 119/119 historique et non prétendu effectuée à nouveau."
+    },
+    {
+      "name": "S55_F_Portabilite_Public.zip",
+      "bytes": 130601,
+      "sha256": "5a6cb1fc27d5c833d8ec2393e577708740acaeb144331c31406884cdc8ecde47",
+      "historical_envelope_sha256": "5a6cb1fc27d5c833d8ec2393e577708740acaeb144331c31406884cdc8ecde47",
+      "reconstruction": "Archive d’origine identique à l’octet près, artefacts AMD originaux intacts."
+    }
+  ],
+  "adoption": "software candidate, not scientific or physical general validation"
+}
