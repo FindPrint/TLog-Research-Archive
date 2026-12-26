@@ -73,3 +73,7 @@ Qualification de 29 champs, distinction native/F3, support exact multi-flux, pal
 # S58 — 26 décembre 2026, qualification et information observable
 
 A 0/4, B 0/4, C 2/12 (acquisition complémentaire fixe seulement), D 0/8. Pas de nouveau détecteur ni nouvelle version. Reprise du cloud auditée. [Rapport](README_S58.md).
+
+# S59 — 26 décembre 2026, fondation conditionnelle et dimensions
+
+Le lien canonique conditionnel et les contrôles géométriques sont documentés; les limites de la référence 4 dans les données observées, les tests physiques et les résultats négatifs sont conservés. Pas de nouvelle version du monolithe. [Rapport](README_S59.md).

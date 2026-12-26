@@ -95,3 +95,5 @@ HAPT [UCI 341](https://doi.org/10.24432/C54G7M) (CC BY 4.0) figure déjà dans S
 **S57 :** preuves logicielles et données synthétiques uniquement ; aucun nouveau participant, aucune donnée humaine brute ou dérivée individuelle. Scripts, configurations et résultats sont séparés du monolithe. [Rapport](README_S57.md).
 
 **S58 :** uniquement données synthétiques, contrôles appariés et Ising simulé. Aucun participant ni donnée humaine. Les archives de transport contiennent les ZIP originaux avec protocoles, scripts et preuves ; les résultats négatifs et l’incident sont conservés. [Rapport](README_S58.md).
+
+**S59 :** uniquement données synthétiques, contrôles analytiques et Ising classique simulé, avec protocoles, scripts, traces et graines ; aucune donnée humaine. Les archives de transport contiennent les ZIP originaux. [Rapport](README_S59.md).

@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [Index des expériences](experiments/README.md) · [Versions](docs/MONOLITHES.md) · [Historique](CHANGELOG.md) · [Catalogue des fichiers](tools/README.md) · [Comment citer](CITATION.cff) · [Instantanés historiques](docs/RELEASES.md) · [Données et accès](DATA_AVAILABILITY.md) · [Sources et licences](ATTRIBUTIONS.md)
 
-Projet de recherche de TagPrint / FindPrint. État scientifique : **F25-S58 (26 décembre 2026)**. S57 propose V3.2.1-S57, candidate logicielle dérivée de V3.2.0-S55A ; V3.1.0 demeure gelée. Les anciennes sources et la théorie originale demeurent intègres.
+Projet de recherche de TagPrint / FindPrint. État scientifique : **F25-S59 (26 décembre 2026)**. S57 propose V3.2.1-S57, candidate logicielle dérivée de V3.2.0-S55A ; V3.1.0 demeure gelée. Les anciennes sources et la théorie originale demeurent intègres.
 
 ## Commencer ici
 
@@ -13,9 +13,9 @@ Projet de recherche de TagPrint / FindPrint. État scientifique : **F25-S58 (26 
 | Référence gelée des campagnes | [V3.1.0](TLog_V3_1_0_Universel_Candidate.py) |
 | Parents historiques S45 | [Universel V2.6.1](TLog_V2_6_1_Candidate_Pipeline_Universel.py) · [Blackbox V7.1](Tlog_Blackbox_V7_1_Candidate.py) |
 | Théorie | [Originale](TLog_Theorie_Originale.txt) · [V2.4](TLog_Theorie_V24.txt) |
-| Dernier rapport scientifique | [S58](README_S58.md) |
+| Dernier rapport scientifique | [S59](README_S59.md) |
 | Audit V4.4.2 | [Rapport](README_AUDIT_V442_FR.md) · [Archive](Audit_V4_4_2_Public.zip) |
-| Notes cumulatives | [Corpus public S58](TLog_Recherche_Notes_Cumulatives_S58_Public.md) |
+| Notes cumulatives | [Corpus public S59](TLog_Recherche_Notes_Cumulatives_S59_Public.md) |
 | Campagnes, protocoles, données et codes | [Index des expériences](experiments/README.md) · [CSV](experiments/INDEX.csv) |
 
 V3.2.1-S57 est la candidate logicielle autonome ; V3.1.0 est la référence gelée des campagnes, V3.0.1 restant son parent historique, en un seul fichier Python lisible avec NumPy/SciPy installés. Les versions parentes sont des références historiques; les modes F1/F2/F3 gardent des conventions distinctes quand leurs grandeurs ne sont pas équivalentes. Les campagnes scientifiques, leurs résultats et leurs scripts de rejeu sont distincts de ces moteurs. Les versions historiques restent disponibles à leur emplacement d'origine.
@@ -85,3 +85,5 @@ Les anciens liens, les monolithes et les archives conservent leur nom. Le [READM
 **S57 :** [rapport](README_S57.md), 134/134 tests logiciels, 5 220/5 220 champs de régression identiques ; V3.2.1 candidate autonome, V3.2.0 parent historique et V3.1.0 référence gelée. Aucun détecteur physique adopté. Les preuves de portabilité et leurs limites figurent dans le rapport.
 
 **S58 :** [rapport](README_S58.md). L’acquisition complémentaire fixe améliore les comparateurs simples à coût égal ; aucun gain spécifique de TLog ni nouveau régime, les résultats négatifs et l’incident/reprise sont conservés. V3.2.1 et la théorie restent gelées.
+
+**S59 :** [rapport](README_S59.md). Lien canonique conditionnel au couplage quartique, métrologie des dimensions fractales et limites de la référence 4; aucun nouveau régime physique. V3.2.1 et la théorie restent gelées.
