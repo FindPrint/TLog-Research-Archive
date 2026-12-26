@@ -270,3 +270,7 @@ Aucun nouveau détecteur adopté. Résultats humains agrégés uniquement. Voir 
 ## S61 — sécurité numérique et échelle physique
 
 [Rapport](../README_S61.md) · [Audit](../AUDIT_PUBLICATION_S61.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S61_Public.md). Candidate logicielle séparée ; archives : [S61_A_Transport_Public.zip](../S61_A_Transport_Public.zip) · [S61_B_Transport_Public.zip](../S61_B_Transport_Public.zip) · [S61_C_Transport_Public.zip](../S61_C_Transport_Public.zip) · [S61_D_Transport_Public.zip](../S61_D_Transport_Public.zip) · [S61_V_Transport_Public.zip](../S61_V_Transport_Public.zip) · [S61_ROOT_Transport_Public.zip](../S61_ROOT_Transport_Public.zip). Extraire le ZIP de transport puis le ZIP original.
+
+## S62 — métrologie, voisinage temporel et identifiabilité
+
+[Rapport](../README_S62.md) · [Audit](../AUDIT_PUBLICATION_S62.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S62_Public.md). Candidate séparée; archives : [S62_A_Transport_Public.zip](../S62_A_Transport_Public.zip) · [S62_B_Transport_Public.zip](../S62_B_Transport_Public.zip) · [S62_C_Transport_Public.zip](../S62_C_Transport_Public.zip) · [S62_D_Transport_Public.zip](../S62_D_Transport_Public.zip) · [S62_V_Transport_Public.zip](../S62_V_Transport_Public.zip) · [S62_ROOT_Transport_Public.zip](../S62_ROOT_Transport_Public.zip). Extraire le ZIP de transport puis le ZIP original. Le transport ROOT contient aussi le constructeur de publication.

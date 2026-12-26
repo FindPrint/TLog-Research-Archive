@@ -85,3 +85,7 @@ V3.2.2 (725797 octets) : legacy archivé, déminification et stdout JSON strict.
 # S61 — 26 décembre 2026, sécurité numérique et contrat prospectif
 
 V3.2.3 : moments centraux fusionnables, fenêtre Theiler optionnelle et cutoff explicite, 144/144 tests actifs, audit indépendant. Les représentations intra-niveau et le couplage physique sont étudiés séparément. [Rapport](README_S61.md).
+
+# S62 — 26 décembre 2026
+
+V3.2.4 : correction Theiler F3 D2 en slots originaux et séparation métrologique opt-in. 158/158 tests logiciels; ni nouveau détecteur ni changement de théorie. [Rapport](README_S62.md).
