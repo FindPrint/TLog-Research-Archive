@@ -1,0 +1,364 @@
+{
+  "format": "TLOG_S57_PUBLIC_V1",
+  "new_physical_detector_adopted": false,
+  "original_theory_unchanged": true,
+  "parent_commit": "003aa90c9e2eed3cb8468d46dd743c6e185c6d6a",
+  "private_proofs_published": false,
+  "public_transport": {
+    "A": {
+      "inner": {
+        "manifests": [
+          {
+            "covers_all": true,
+            "manifest": "MANIFEST.sha256",
+            "n": 75
+          }
+        ],
+        "members": 76,
+        "reports": [
+          "README_REPLAY.md",
+          "REPORT.md"
+        ]
+      },
+      "original_bytes": 2484161,
+      "original_name": "S57_A_Qualification_Transport_Public.zip",
+      "original_sha256": "ffd2bf6efe69b26f8c2b5ce80089411b011dc5904da764e2b0f86743b1054887",
+      "outer": [
+        {
+          "bytes": 2484566,
+          "name": "S57_A_Transport_Public.zip",
+          "sha256": "df5f16ddff1bc6bde0a78927834982272aea20141ad0ab461e1b723a3aba06fe"
+        }
+      ]
+    },
+    "B": {
+      "inner": {
+        "manifests": [
+          {
+            "covers_all": true,
+            "manifest": "MANIFEST.sha256",
+            "n": 45
+          }
+        ],
+        "members": 46,
+        "reports": [
+          "RAPPORT_S57_B_FR.md"
+        ]
+      },
+      "original_bytes": 93027,
+      "original_name": "S57_B_Audit_Independant_Public.zip",
+      "original_sha256": "405ab904f810ec2cffddef0ad855d03f64cebd282fc1fbeddb3b53748227a684",
+      "outer": [
+        {
+          "bytes": 93414,
+          "name": "S57_B_Transport_Public.zip",
+          "sha256": "019a211add770e155a63690991eb96c3061a59e4b8c30fab1bce73507c4072b4"
+        }
+      ]
+    },
+    "D": {
+      "inner": {
+        "manifests": [
+          {
+            "covers_all": true,
+            "manifest": "S57_D/MANIFEST.sha256",
+            "n": 17
+          }
+        ],
+        "members": 18,
+        "reports": [
+          "S57_D/REPORT.md"
+        ]
+      },
+      "original_bytes": 24577,
+      "original_name": "S57_D_MultiFlux_Support.zip",
+      "original_sha256": "65f873b74736662b40e4c999352882d98b5e4496a1136c2abbf348e192f97342",
+      "outer": [
+        {
+          "bytes": 24943,
+          "name": "S57_D_Transport_Public.zip",
+          "sha256": "ba95e75cd5a5a031a66fe44b4bc01cb11d11e9df545896fd8b193c2ea1094884"
+        }
+      ]
+    },
+    "E": {
+      "inner": {
+        "manifests": [
+          {
+            "covers_all": false,
+            "manifest": "sources/S55_F_Portabilite_Public/MANIFEST_PUBLIC.sha256",
+            "n": 11
+          },
+          {
+            "covers_all": false,
+            "manifest": "sources/S56_Postmerge_S45_Diagnostic_Backup/MANIFEST.sha256",
+            "n": 4
+          },
+          {
+            "covers_all": true,
+            "manifest": "MANIFEST_S57E.sha256",
+            "n": 185
+          }
+        ],
+        "members": 186,
+        "reports": [
+          "README_S57E_FR.md",
+          "sources/S55_F_Portabilite_Public/README_S55F.md",
+          "sources/S56_Postmerge_S45_Diagnostic_Backup/README_POSTMERGE_S56_FR.md"
+        ]
+      },
+      "original_bytes": 1363239,
+      "original_name": "S57_E_Portabilite_Qualification.zip",
+      "original_sha256": "d9a342b1c395c7585bee622fc3d5c05f7bf4c5df169f2887dd7a70b7a4904004",
+      "outer": [
+        {
+          "bytes": 1363629,
+          "name": "S57_E_Transport_Public.zip",
+          "sha256": "08150c0910b4216df9d2527a4dd7fc5289c9c105c0358594ca9a3cbc7ba6cac7"
+        }
+      ]
+    },
+    "R": {
+      "inner": {
+        "manifests": [
+          {
+            "covers_all": true,
+            "manifest": "MANIFEST.sha256",
+            "n": 30
+          }
+        ],
+        "members": 31,
+        "reports": [
+          "REPORT_S57R_FR.md"
+        ]
+      },
+      "original_bytes": 163606,
+      "original_name": "S57_R_Raw_Parity_Public.zip",
+      "original_sha256": "31a895d3405aa3d0ce4f611f82bdd01f7ff35dc5f71e01545508407c0545b5e6",
+      "outer": [
+        {
+          "bytes": 163972,
+          "name": "S57_R_Transport_Public.zip",
+          "sha256": "bf8ae4cab5b3ab73254d38e8a81ea59c79d131a88111d11987a821dbff9905d8"
+        }
+      ]
+    },
+    "ROOT": {
+      "inner": {
+        "manifests": [
+          {
+            "covers_all": true,
+            "manifest": "MANIFEST.sha256",
+            "n": 14
+          }
+        ],
+        "members": 15,
+        "reports": [
+          "README_S57.md"
+        ]
+      },
+      "original_bytes": 300802,
+      "original_name": "S57_ROOT_Audit_Public.zip",
+      "original_sha256": "3e990f8cf44db733dbaa3d0a23e7ab19361864588ddc52b49a828410580cc435",
+      "outer": [
+        {
+          "bytes": 301162,
+          "name": "S57_ROOT_Transport_Public.zip",
+          "sha256": "fde55bfe12803c1b25375219d5c1c7ea4baeb8622101707027d8f466875022ca"
+        }
+      ]
+    }
+  },
+  "remote_status": {
+    "amd_candidate_qualified": true,
+    "attempts": [
+      1,
+      2
+    ],
+    "branch_commit": "83fbc6c71df943c8a95d6eb5db92a7bb6b5ecdba",
+    "local_intel_candidate_qualified": true,
+    "remote_engine_executed": true,
+    "results": [
+      {
+        "artifact_id": 17925124271,
+        "engine_executed": false,
+        "observed_model": [
+          "Intel(R) Xeon(R) 6975P-C"
+        ],
+        "observed_vendors": [
+          "GenuineIntel"
+        ],
+        "required_vendor": "AuthenticAMD",
+        "sha256": "50c415a00d00b8ae605ac071568be392a6979d9f6956cf8c55ec46578e9da4e9",
+        "status": "BLOCKED_CPU"
+      },
+      {
+        "artifact_id": 17925648454,
+        "engine_executed": false,
+        "observed_model": [
+          "AMD EPYC 9V74 80-Core Processor"
+        ],
+        "observed_vendors": [
+          "AuthenticAMD"
+        ],
+        "required_vendor": "GenuineIntel",
+        "sha256": "6dc2dc3b009bc89a3983cf6a16abab078c01079af8877da4906008f96e1d64aa",
+        "status": "BLOCKED_CPU"
+      },
+      {
+        "artifact_id": 17925892836,
+        "engine_executed": false,
+        "observed_model": [
+          "AMD EPYC 9V74 80-Core Processor"
+        ],
+        "observed_vendors": [
+          "AuthenticAMD"
+        ],
+        "required_vendor": "GenuineIntel",
+        "sha256": "3a6e47e216e6cd7ac0e864ab46db559f770cd9e7fc0b924158d4508e7a49deac",
+        "status": "BLOCKED_CPU"
+      },
+      {
+        "artifact_id": 17926090241,
+        "engine_executed": false,
+        "observed_model": [
+          "Intel(R) Xeon(R) 6975P-C"
+        ],
+        "observed_vendors": [
+          "GenuineIntel"
+        ],
+        "required_vendor": "AuthenticAMD",
+        "sha256": "da8bb207369a28b5fdc829068afed1dc897f1a543fadccbb43b7f878f75104a8",
+        "status": "BLOCKED_CPU"
+      }
+    ],
+    "revised_run": {
+      "commit": "9c59151f2e62302f5047451ad2c5a7a20787dfe2",
+      "conclusion": "success",
+      "id": 51985422970,
+      "report_fr": "Après deux tentatives bloquées avant calcul par l’attribution inversée des fournisseurs, le workflow corrigé (commit 9c59151f2e62302f5047451ad2c5a7a20787dfe2, [run 51985422970](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/51985422970)) a réussi sur deux machines distinctes : AMD EPYC 9V45 et Intel Xeon 6975P-C, identités rapportées par les invités Linux, non attestations cryptographiques du matériel. Pour chaque processeur : 6/6 empreintes du profil portable Haswell/AVX2 exactes, 134/134 tests logiciels du même R2, 19 sections scellées et théorie intacte. Les cinq sorties JSON sélectionnées (deux batteries, multi-flux et deux cas décimaux) sont identiques octet pour octet entre les deux invités. Cela ne prouve pas une identité numérique universelle sur toutes les plateformes. Le profil portable diffère de deux des six anciens octets de référence stricte ; ne pas le confondre avec la référence historique. Les quatre preuves des deux tentatives sans calcul restent intégralement conservées. Le contrôle compagnon strict [run 51985422986](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/51985422986) échoue au contrôle verify ; le job du monolithe courant réussit. La cause précise de cet échec distinct n’a pas été confirmée. Ne pas présenter cet échec comme résolu.",
+      "results": [
+        {
+          "artifact_id": 17926113265,
+          "candidate_sha": "db90cdfc0da8e4d132cb40b00271ddf22e85cd9f530232c7c840bae57f7355f3",
+          "engine_exit": 0,
+          "exact_historical_count": 4,
+          "field_diagnostic_qualified": true,
+          "model": [
+            "Intel(R) Xeon(R) 6975P-C"
+          ],
+          "profile": "portable_haswell_avx2",
+          "sections": 19,
+          "sha256": "fb372f75ea785e2efe4870218a24de16d81225b2f3d63606aee8f4ba498ae504",
+          "six_exact": true,
+          "software_passed": 134,
+          "vendor": "GenuineIntel"
+        },
+        {
+          "artifact_id": 17926492910,
+          "candidate_sha": "db90cdfc0da8e4d132cb40b00271ddf22e85cd9f530232c7c840bae57f7355f3",
+          "engine_exit": 0,
+          "exact_historical_count": 4,
+          "field_diagnostic_qualified": true,
+          "model": [
+            "AMD EPYC 9V45 96-Core Processor"
+          ],
+          "profile": "portable_haswell_avx2",
+          "sections": 19,
+          "sha256": "74cd1a9743ab4505ab33ea801b9b3163de2e48f1aeacd671b48bb5c442d7fd79",
+          "six_exact": true,
+          "software_passed": 134,
+          "vendor": "AuthenticAMD"
+        }
+      ],
+      "selected_cross_vendor_byte_exact": {
+        "battery_f3.json": true,
+        "battery_native.json": true,
+        "decimal_distinct.json": true,
+        "decimal_equal.json": true,
+        "multiflux.json": true
+      },
+      "strict_companion_conclusion": "failure (verify step; current monolith job successful)",
+      "strict_companion_run": 51985422986
+    },
+    "run": 51983134233
+  },
+  "scope_without_audit_manifest": {
+    "CHANGELOG.md": {
+      "bytes": 5379,
+      "sha256": "e229d7049bd2ea9624ce1dd2baf8e6aa3c2d0aeabc4b28b2d88828fd325ba987"
+    },
+    "DATA_AVAILABILITY.md": {
+      "bytes": 14964,
+      "sha256": "905fa49f7e753394daf51ada11771c20b7ba6c7323b996639cf58cd6afe194e5"
+    },
+    "GUIDE_V3_2_1_FR.md": {
+      "bytes": 6629,
+      "sha256": "21c29c147de703e38c61d232a233d0455c6532c60a1cace3b763696116c365d7"
+    },
+    "README.en.md": {
+      "bytes": 8325,
+      "sha256": "3b68f9dfa7586ce39ed8321fe7d2f09fa2ec613a7a810f98b2836802ddf6d784"
+    },
+    "README.md": {
+      "bytes": 10507,
+      "sha256": "b76c5b7bc362a0c87bb16f3f2ea89206bee53bdea7bebd5b1eaecd50460efad4"
+    },
+    "README_S57.md": {
+      "bytes": 8794,
+      "sha256": "a5828736fe481acf362c2a7825e084ba6822c17c5750d494cd2dbb8f9500a301"
+    },
+    "S57_A_Transport_Public.zip": {
+      "bytes": 2484566,
+      "sha256": "df5f16ddff1bc6bde0a78927834982272aea20141ad0ab461e1b723a3aba06fe"
+    },
+    "S57_B_Transport_Public.zip": {
+      "bytes": 93414,
+      "sha256": "019a211add770e155a63690991eb96c3061a59e4b8c30fab1bce73507c4072b4"
+    },
+    "S57_D_Transport_Public.zip": {
+      "bytes": 24943,
+      "sha256": "ba95e75cd5a5a031a66fe44b4bc01cb11d11e9df545896fd8b193c2ea1094884"
+    },
+    "S57_E_Transport_Public.zip": {
+      "bytes": 1363629,
+      "sha256": "08150c0910b4216df9d2527a4dd7fc5289c9c105c0358594ca9a3cbc7ba6cac7"
+    },
+    "S57_ROOT_Transport_Public.zip": {
+      "bytes": 301162,
+      "sha256": "fde55bfe12803c1b25375219d5c1c7ea4baeb8622101707027d8f466875022ca"
+    },
+    "S57_R_Transport_Public.zip": {
+      "bytes": 163972,
+      "sha256": "bf8ae4cab5b3ab73254d38e8a81ea59c79d131a88111d11987a821dbff9905d8"
+    },
+    "TLog_Recherche_Notes_Cumulatives_S57_Public.md": {
+      "bytes": 4277065,
+      "sha256": "53004b35bfb3705f6c0dce10baa9a359d6dab6d7e656b89cdf212006a68fe099"
+    },
+    "TLog_V3_2_1_Universel_Candidate.py": {
+      "bytes": 1311010,
+      "sha256": "db90cdfc0da8e4d132cb40b00271ddf22e85cd9f530232c7c840bae57f7355f3"
+    },
+    "docs/MONOLITHES.md": {
+      "bytes": 5069,
+      "sha256": "bd2e875aa1e51e86db10e382a878bbbaaf016994f6c4785d7f50b5ffaea402fd"
+    },
+    "experiments/INDEX.csv": {
+      "bytes": 40556,
+      "sha256": "4db521a6ef939de8d80d7b3e4cd683bd5a9183252064d6bd15aa1abbede635de"
+    },
+    "experiments/README.md": {
+      "bytes": 22342,
+      "sha256": "b8170027b6c994c6eaf773732ae598079b056132ccb9c2984eb5bef4db149a18"
+    },
+    "tools/README.md": {
+      "bytes": 3338,
+      "sha256": "0a780c805ed9d7aa80a28c71f8e049036b5c308853a6d13a77f31605a10f22a9"
+    },
+    "tools/TOOLS.csv": {
+      "bytes": 2941,
+      "sha256": "831bc5394acf46f9a6cf8c2481c3360b1aacdf70e72609c373dc424531577e48"
+    }
+  }
+}

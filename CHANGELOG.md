@@ -65,3 +65,7 @@ Les [instructions historiques avant refonte](docs/historique/README.md) sont con
 # S56 — 26 décembre 2026, métrologie multiscalaire
 
 V3.2.0 candidate et V3.1.0 référence préservées à l’octet près; 107/107 nouveaux tests complets de V3.2.0. Qualification de croissance locale, falsification instrument/latent, acquisition complémentaire, étude indépendante HAR70+, Ising classique/quantique et témoin analytique. Pas de nouveau détecteur adopté ni de nouvelle classe. [Rapport](README_S56.md).
+
+# S57 — 26 décembre 2026, V3.2.1 candidate
+
+Qualification de 29 champs, distinction native/F3, support exact multi-flux, paliers numériques et garde de support. 134/134 tests et 5 220/5 220 champs bruts exacts. Pas de modification des textes théoriques ni de validation physique générale. [Rapport](README_S57.md).
