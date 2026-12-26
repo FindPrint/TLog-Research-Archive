@@ -274,3 +274,7 @@ Aucun nouveau détecteur adopté. Résultats humains agrégés uniquement. Voir 
 ## S62 — métrologie, voisinage temporel et identifiabilité
 
 [Rapport](../README_S62.md) · [Audit](../AUDIT_PUBLICATION_S62.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S62_Public.md). Candidate séparée; archives : [S62_A_Transport_Public.zip](../S62_A_Transport_Public.zip) · [S62_B_Transport_Public.zip](../S62_B_Transport_Public.zip) · [S62_C_Transport_Public.zip](../S62_C_Transport_Public.zip) · [S62_D_Transport_Public.zip](../S62_D_Transport_Public.zip) · [S62_V_Transport_Public.zip](../S62_V_Transport_Public.zip) · [S62_ROOT_Transport_Public.zip](../S62_ROOT_Transport_Public.zip). Extraire le ZIP de transport puis le ZIP original. Le transport ROOT contient aussi le constructeur de publication.
+
+## S63-P — pilote court/moyen/long
+
+[Rapport](../README_S63_PILOT.md) · [Archive](../S63_Pilot_Transport_Public.zip) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S63_Pilot_Public.md) · [Audit](../AUDIT_PUBLICATION_S63_PILOT.json). Version V3.2.4 inchangée, étude exploratoire, pas de nouveau détecteur.

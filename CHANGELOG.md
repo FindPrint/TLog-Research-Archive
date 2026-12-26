@@ -89,3 +89,7 @@ V3.2.3 : moments centraux fusionnables, fenêtre Theiler optionnelle et cutoff e
 # S62 — 26 décembre 2026
 
 V3.2.4 : correction Theiler F3 D2 en slots originaux et séparation métrologique opt-in. 158/158 tests logiciels; ni nouveau détecteur ni changement de théorie. [Rapport](README_S62.md).
+
+## S63-P — 26 décembre 2026
+
+Pilote exploratoire court/moyen/long et deux orientations de mesure, 180 groupes, 1080 batteries, 132 modèles, aucune modification de V3.2.4. [Rapport](README_S63_PILOT.md).
