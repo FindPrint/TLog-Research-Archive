@@ -254,3 +254,7 @@ Aucun nouveau détecteur adopté. Résultats humains agrégés uniquement. Voir 
 ## S57 — qualification des contrats de mesure
 
 [Rapport](../README_S57.md) · [Audit](../AUDIT_PUBLICATION_S57.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S57_Public.md). Preuves logicielles et synthétiques séparées du monolithe. Archives : [S57_A_Transport_Public.zip](../S57_A_Transport_Public.zip) · [S57_B_Transport_Public.zip](../S57_B_Transport_Public.zip) · [S57_D_Transport_Public.zip](../S57_D_Transport_Public.zip) · [S57_E_Transport_Public.zip](../S57_E_Transport_Public.zip) · [S57_ROOT_Transport_Public.zip](../S57_ROOT_Transport_Public.zip) · [S57_R_Transport_Public.zip](../S57_R_Transport_Public.zip). Chaque ZIP de transport contient un ZIP original vérifié. Les conditions, refus et résultats négatifs sont conservés.
+
+## S58 — information observable
+
+[Rapport](../README_S58.md) · [Audit](../AUDIT_PUBLICATION_S58.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S58_Public.md). V3.2.1 gelée ; outils et recherches séparés. Archives : [S58_A_Transport_Public.zip](../S58_A_Transport_Public.zip) · [S58_B_Transport_Public.zip](../S58_B_Transport_Public.zip) · [S58_C_Transport_Public.zip](../S58_C_Transport_Public.zip) · [S58_D_Transport_Public.zip](../S58_D_Transport_Public.zip) · [S58_ROOT_Transport_Public.zip](../S58_ROOT_Transport_Public.zip). Extraire le ZIP de transport puis le ZIP original. Les modèles joblib ne doivent être chargés que si authentifiés et de confiance ; les scripts DEV permettent leur régénération.

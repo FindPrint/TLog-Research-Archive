@@ -93,3 +93,5 @@ HAPT [UCI 341](https://doi.org/10.24432/C54G7M) (CC BY 4.0) figure déjà dans S
 **S56 :** source HAR70+ UCI 780 (CC BY 4.0) référencée avec empreinte et script de reproduction; agrégats, code, protocole et contrôles publics uniquement. La sélection publique ne contient pas de signaux humains bruts, horodatages individuels, caractéristiques individuelles ni prédictions individuelles; preuves dérivées séparées dans la sauvegarde privée autorisée. Les autres volets S56 sont synthétiques/logiciels. Aucune inférence clinique ni biométrique. Voir [rapport S56](README_S56.md) et [registre](data/SOURCES.csv).
 
 **S57 :** preuves logicielles et données synthétiques uniquement ; aucun nouveau participant, aucune donnée humaine brute ou dérivée individuelle. Scripts, configurations et résultats sont séparés du monolithe. [Rapport](README_S57.md).
+
+**S58 :** uniquement données synthétiques, contrôles appariés et Ising simulé. Aucun participant ni donnée humaine. Les archives de transport contiennent les ZIP originaux avec protocoles, scripts et preuves ; les résultats négatifs et l’incident sont conservés. [Rapport](README_S58.md).

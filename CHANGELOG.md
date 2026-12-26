@@ -69,3 +69,7 @@ V3.2.0 candidate et V3.1.0 référence préservées à l’octet près; 107/107 
 # S57 — 26 décembre 2026, V3.2.1 candidate
 
 Qualification de 29 champs, distinction native/F3, support exact multi-flux, paliers numériques et garde de support. 134/134 tests et 5 220/5 220 champs bruts exacts. Pas de modification des textes théoriques ni de validation physique générale. [Rapport](README_S57.md).
+
+# S58 — 26 décembre 2026, qualification et information observable
+
+A 0/4, B 0/4, C 2/12 (acquisition complémentaire fixe seulement), D 0/8. Pas de nouveau détecteur ni nouvelle version. Reprise du cloud auditée. [Rapport](README_S58.md).
