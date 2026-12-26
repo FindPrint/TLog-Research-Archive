@@ -78,3 +78,8 @@ jobs:
           python TLog_V3_2_3_Universel_Candidate.py --verify > "${RUNNER_TEMP}/v323-verify.json"
           python TLog_V3_2_3_Universel_Candidate.py --selftest-unified > "${RUNNER_TEMP}/v323-unified.json"
           python -c 'import json, os, pathlib; p=pathlib.Path(os.environ["RUNNER_TEMP"]); json.loads((p/"v323-verify.json").read_text()); r=json.loads((p/"v323-unified.json").read_text()); assert r["all_passed"] is True'
+      - name: V3.2.4 manifest and strict JSON software contract
+        run: |
+          python TLog_V3_2_4_Universel_Candidate.py --verify > "${RUNNER_TEMP}/v324-verify.json"
+          python TLog_V3_2_4_Universel_Candidate.py --selftest-unified > "${RUNNER_TEMP}/v324-unified.json"
+          python -c 'import json, os, pathlib; p=pathlib.Path(os.environ["RUNNER_TEMP"]); strict=lambda s: (_ for _ in ()).throw(ValueError(s)); v=json.loads((p/"v324-verify.json").read_text(),parse_constant=strict); assert v["theory_verified"] and v["sections_verified"] and v["registry_verified"] and v["full_source_seal"]["verified"]; r=json.loads((p/"v324-unified.json").read_text(),parse_constant=strict); assert r["all_passed"] is True'
