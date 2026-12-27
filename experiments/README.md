@@ -1,4 +1,4 @@
-# Index des expériences — S71 / Experiment index
+# Index des expériences — S72 / Experiment index
 
 Ce catalogue indexe les **fichiers effectivement accessibles dans la sélection publique**, et non tous les fichiers de la recherche privée. Les membres ZIP ci-dessous ne constituent pas des liens GitHub autonomes : ouvrir l'archive, puis chercher le chemin intérieur. Les rapports cumulés documentent d'autres résultats et trajectoires que la sélection physique. Les autres dépôts P/PDAC, Collatz, V8 etc. ne sont pas déclarés présents dans cette archive.
 
@@ -314,3 +314,11 @@ Les 29 champs produisent deux gains confirmatoires locaux dans S71-A pour chaos 
 [Rapport](../research/S71/README_S71.md) · [preuves](../research/S71/ASSETS.md) · [provenance](../research/S71/RECOVERY_INDEX_FR.md).
 
 A reconstruit code/protocole sans certifier l'identité octet à octet de l'ancien gel; aucun HELD antérieur. C reconstitue code/protocole/fit et 357 empreintes de développement ainsi que 27 agrégats HELD imprimés, pas les fichiers HELD d'origine. B et D initiaux interrompus/perdus; B-R1/D-R1 nouveaux protocoles et réserves, pas des résultats récupérés. Les deux partitions H5 B-R1 et C sont distinctes; B-R1 ne compare pas la seule topologie des groupes (poids quadratiques totaux 4 vs5 malgré df pénalisés égaux), voir [notes d'audit](../research/S71/AUDIT_NOTES_FR.md). D-R1 équivalences sur nuages IID, pas validation dynamique ni référence 4 universelle. Aucun modèle nul ne définit une phase.
+
+### S72
+
+Les chemins contrôlés comportent des détours, contournements et passages censurés : A et B ne démontrent pas de hiérarchie linéaire universelle. A 0/8 portes, 336 batteries principales +36 alias; B 0/4, les graphes dirigés et triplets ne surpassent pas les axes simples, H5 gagne seulement .000004891 contre H4 (marge .005). C 0/4 portes; des cadences différentes effacent ou inversent une orientation et les interactions de triplets peuvent rester invisibles par paire. D trois composites prospectifs non estimables (aucun passage h64 en DEV), et 0/8 équivalences à 4 autour des véritables transitions du contrôle. Aucun nouveau régime, ordre imposé, chaos/complexité ou référence universelle ne sont établis. C4 originale reste intacte; nul est une qualification, non une phase.
+
+[Rapport](../research/S72/README_S72.md) · [preuves](../research/S72/ASSETS.md).
+
+A : amendement technique R1 et LOFO gelés avant HELD, protocole initial et 100 témoins hors réserve conservés. B : le dernier K avant la première entrée future D peut être dans le passé observé ou le futur; les trajectoires sans K/D qualifiés sont censurées. Les scores sont groupés par trajectoire/branche/groupe et sur axes définis, pas une preuve causale ni un simulateur exact. H5 gain .000004891 sous marge .005 malgré Holm favorable; 0/4 portes. C : supplément entier exact secondaire après HELD, résultats/critères primaires intacts; 7 changements d'argmax par égalité exacte, aucune décision seuil .9 changée. D : P1–P3 composites passage non estimables (DEV h64 sans positifs, HELD4/48), ne pas remplacer par un score nul ni une perte chiffrée; P4 0/8 équivalences au crossing vrai, également 0/8 r libre DEV. Tous les bancs synthétiques, répétitions et vues dépendantes, aucune causalité ni nouvelle classe.

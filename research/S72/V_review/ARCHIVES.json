@@ -1,0 +1,142 @@
+{
+  "S72_A_Nonlinear_Paths_Public.zip": {
+    "bytes": 4167350,
+    "sha256": "90037145c74d0f91a25cc2ce1030526996651aa45b9a3f6833a9f541a9bea336",
+    "CRC": "PASS",
+    "members": 186,
+    "manifests": {
+      "MANIFEST.sha256": 185
+    }
+  },
+  "S72_B_Transitions_Full_Public.zip": {
+    "bytes": 99336833,
+    "sha256": "4aae65b9d147ca81ba7d90827cb645298551384a4106093d8e38499412c6810f",
+    "CRC": "PASS",
+    "members": 539,
+    "manifests": {
+      "MANIFEST_FULL.sha256": 538
+    }
+  },
+  "S72_C_Cadence_Memory_Public.zip": {
+    "bytes": 4341409,
+    "sha256": "7de30ded361374bc7db3045a72fee28fe3d9d3c12888b9a0371be180f90d2bba",
+    "CRC": "PASS",
+    "members": 21,
+    "manifests": {
+      "MANIFEST.sha256": 20
+    }
+  },
+  "S72_D_Transition_Reference_Public.zip": {
+    "bytes": 14300032,
+    "sha256": "631cf699f952fb450fb3ebafaaafc45248ca148b81f8a52e3f024ebdb57a1dcb",
+    "CRC": "PASS",
+    "members": 33,
+    "manifests": {
+      "MANIFEST.sha256": 32
+    }
+  },
+  "S72_B_Code_Metrics.zip": {
+    "bytes": 646428,
+    "sha256": "a019721952711e159d3b3908ec2c498a39d0312333f21bce15a51314d5e28c14",
+    "CRC": "PASS",
+    "members": 22,
+    "manifests": {
+      "MANIFEST_CODE.sha256": 21
+    }
+  },
+  "S72_B_Raw_CAL.zip": {
+    "bytes": 1748482,
+    "sha256": "a2556bf75f30178a8f99bfb9d790fd16b231bcd41d4a3f440c43c0a71049a78f",
+    "CRC": "PASS",
+    "members": 135,
+    "manifests": {
+      "MANIFEST_CAL.sha256": 134
+    }
+  },
+  "S72_B_Raw_HELD.zip": {
+    "bytes": 3004003,
+    "sha256": "d1735a99794944c31c1a931a9deec488f40a03f9c76c7291daca0ba6b59ed9e6",
+    "CRC": "PASS",
+    "members": 221,
+    "manifests": {
+      "MANIFEST_HELD.sha256": 220
+    }
+  },
+  "S72_B_Raw_TRAIN.zip": {
+    "bytes": 2275940,
+    "sha256": "a538eba108671fc05486b9f1ea089edf31ed543d5702a442cc1c33042e10ae9f",
+    "CRC": "PASS",
+    "members": 163,
+    "manifests": {
+      "MANIFEST_TRAIN.sha256": 162
+    }
+  },
+  "S72_B_FIT_128.zip": {
+    "bytes": 15940773,
+    "sha256": "476a41b1b0b5eb0369bd29f4779611717a23d75cd6f85f1f9d7f6e4da5932bef",
+    "CRC": "PASS",
+    "members": 4,
+    "manifests": {
+      "MANIFEST_FIT_128.sha256": 3
+    }
+  },
+  "S72_B_FIT_256.zip": {
+    "bytes": 17385070,
+    "sha256": "666d1acacf3d86c18cc5041491846f5b3aa8ead6762d73da9985c0b852b7c61a",
+    "CRC": "PASS",
+    "members": 4,
+    "manifests": {
+      "MANIFEST_FIT_256.sha256": 3
+    }
+  },
+  "S72_B_FIT_64.zip": {
+    "bytes": 14148275,
+    "sha256": "0aee857e92e24ba7f14cad372985b5343cacd6150765925863a16ba85e53f6bc",
+    "CRC": "PASS",
+    "members": 4,
+    "manifests": {
+      "MANIFEST_FIT_64.sha256": 3
+    }
+  },
+  "S72_B_PRED_128.zip": {
+    "bytes": 14726372,
+    "sha256": "57360a8ecd74c3bf05d71140080cbc92052294338bb919df636d8b8230fca6bd",
+    "CRC": "PASS",
+    "members": 4,
+    "manifests": {
+      "MANIFEST_PRED_128.sha256": 3
+    }
+  },
+  "S72_B_PRED_256.zip": {
+    "bytes": 14738038,
+    "sha256": "e7d2b64fd77430f92a9dd503d3697536ee21331778babc9a6dedd918a23ab5ea",
+    "CRC": "PASS",
+    "members": 4,
+    "manifests": {
+      "MANIFEST_PRED_256.sha256": 3
+    }
+  },
+  "S72_B_PRED_64.zip": {
+    "bytes": 14737575,
+    "sha256": "2808956f92da70b1c1fc3fac3f63c628b7ada99551b6bc070219f53edf3cce28",
+    "CRC": "PASS",
+    "members": 4,
+    "manifests": {
+      "MANIFEST_PRED_64.sha256": 3
+    }
+  },
+  "B_reconstructed_FIT.json": {
+    "sha256": "3468889b59781b3f4a36a38eaa45cc2bbc35c5604ce59c0fc96414486d0252d2",
+    "exact": true
+  },
+  "B_reconstructed_PREDICTIONS.json": {
+    "sha256": "908d826d6972f1095408700d7a18cdd0cbea0db59d94e20ab87b612d73dc94e3",
+    "exact": true
+  },
+  "B_common_payloads": {
+    "count": 535,
+    "exact": true,
+    "volumes": 10,
+    "note": "full master adds archive partition index; fit and prediction rebuilt from logical parts byte-exact"
+  }
+}

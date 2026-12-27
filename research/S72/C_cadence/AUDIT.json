@@ -1,0 +1,83 @@
+{
+  "unique_groups": 156,
+  "support_checks": 1872,
+  "batteries": 1116,
+  "brier_nll_cells": 33,
+  "gates": [
+    {
+      "ci": [
+        -0.12020566989805376,
+        0.003747862917800836
+      ],
+      "comparison": "FULL_vs_COUNT_MASK",
+      "coverage": 1.0,
+      "gain": -0.05423897558191985,
+      "groups": 48,
+      "holm": 0.941758027243424,
+      "iid_gain": null,
+      "kind": "direction",
+      "losses": 21,
+      "p": 0.235439506810856,
+      "pass": false,
+      "s": 1,
+      "wins": 27
+    },
+    {
+      "ci": [
+        -0.37234463856991107,
+        -0.0038703700105059717
+      ],
+      "comparison": "FULL_vs_COUNT_MASK",
+      "coverage": 1.0,
+      "gain": -0.1873708887633276,
+      "groups": 48,
+      "holm": 1.0,
+      "iid_gain": null,
+      "kind": "direction",
+      "losses": 31,
+      "p": 0.9853475266397353,
+      "pass": false,
+      "s": 3,
+      "wins": 17
+    },
+    {
+      "ci": [
+        -0.03905042774817488,
+        0.014064586957159304
+      ],
+      "comparison": "HISTORY_vs_FIRST",
+      "coverage": 1.0,
+      "gain": -0.012851969487355622,
+      "groups": 20,
+      "holm": 1.0,
+      "iid_gain": -0.016482708754411393,
+      "kind": "parity",
+      "losses": 13,
+      "p": 0.9423408508300781,
+      "pass": false,
+      "s": 1,
+      "wins": 7
+    },
+    {
+      "ci": [
+        -0.12640530985128345,
+        -0.009351765655512365
+      ],
+      "comparison": "FULL_vs_SIMPLE_MASK",
+      "coverage": 1.0,
+      "gain": -0.0664918011455369,
+      "groups": 20,
+      "holm": 1.0,
+      "iid_gain": -0.047913727354196654,
+      "kind": "parity",
+      "losses": 12,
+      "p": 0.8684120178222656,
+      "pass": false,
+      "s": 1,
+      "wins": 8
+    }
+  ],
+  "alias_pairs": 12,
+  "factor_values": 1518,
+  "source": "independent archived result reanalysis"
+}

@@ -1,3 +1,9 @@
+# Historique — état actuel S72
+
+## S72 — chemins non linéaires, transitions, cadence et contexte (27 décembre 2026)
+- Les chemins contrôlés comportent des détours, contournements et passages censurés : A et B ne démontrent pas de hiérarchie linéaire universelle. A 0/8 portes, 336 batteries principales +36 alias; B 0/4, les graphes dirigés et triplets ne surpassent pas les axes simples, H5 gagne seulement .000004891 contre H4 (marge .005). C 0/4 portes; des cadences différentes effacent ou inversent une orientation et les interactions de triplets peuvent rester invisibles par paire. D trois composites prospectifs non estimables (aucun passage h64 en DEV), et 0/8 équivalences à 4 autour des véritables transitions du contrôle. Aucun nouveau régime, ordre imposé, chaos/complexité ou référence universelle ne sont établis. C4 originale reste intacte; nul est une qualification, non une phase.
+- [Rapport S72](research/S72/README_S72.md); C4 originale, V3.2.5 R3, théorie et tests historiques intacts.
+
 # Historique — état actuel S71
 
 ## S71 — complexité, chaos, criticité et nuls (27 décembre 2026)

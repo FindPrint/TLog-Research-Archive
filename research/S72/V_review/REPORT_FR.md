@@ -1,0 +1,23 @@
+# S72-V — Audit indépendant de quatre bancs, ordre et référence
+
+Périmètre : source V3.2.5 SHA e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc, préservée. Aucun changement de théorie. Les analyses A/B/D ont été vérifiées par un agent distinct de leurs producteurs. Pour C, l'audit indépendant de calcul entier et d'intégrité réalisé par le parent est conservé **sans modification** dans C_root/ (script originel et JSON), sans attribuer nos propres analyses de C à une vérification indépendante. L'audit de C est limité aux identités/oracles et transports, non réentraînement indépendant. Le script d'origine audit_c_exact.py est prévu sous s72/root/ et peut être copié à cet emplacement pour un rejeu sans changement de code.
+
+## Vérifications des résultats
+
+| Banc | Contrôle indépendant | Résultat |
+|---|---|---|
+| A, chemins | 112 graines, 302 intervalles de drapeaux, 336 batteries, 864 scores, 8 critères; 12 alias×864 matrices, 256+32 cellules LOFO | 0/8. HELD 31 K strictement pré-D, 10 bypass/retard, 5 ambigus, 18 censurés D. Censurés ≠ bypass. Alias : 12/24 erreurs forcées chacune. |
+| B, graphes | 516 groupes,608 trajectoires,20 064 labels, 1 824 batteries, 1 305 cellules métriques, 31 900 rangs globaux, 26 100 paires modèle-grille cachées | 0/4. H5 gain 4,89e−6 < .005 malgré p Holm faible; chemins relationnels et +25 n'aident pas globalement. |
+| C, cadence/mémoire | contrôle parent indépendant des 576 oracles rationnels, 12 aliases et 1 518 identités T_log | 0/4 rapporté par banque; alias exact P+²=P−², inversion de flux à cadence 3, triple dépendance malgré paires indépendantes. Aucun estimand ne sépare des observations de loi identique sans information complémentaire. |
+| D, référence | 96 groupes,576 labels, 1 632 batteries, 347 scores par horizon,8 cellules rétro,80 640 valeurs factorielles,432 contrôles entiers du crossing | P1–P3 composites NON_ESTIMABLE (DEV h64 zéro positif, 11 comparaisons n=0) : pas échec de performance démontré. P4 effectivement évalué et non validé. |
+
+Précisions d'équité : A compare graph29 et projection graph-capacity à même nombre de colonnes 349, non égalité garantie du df effectif ; le libellé « Ridge » est LogisticRegression L2. LOFO est pré-gelé et secondaire. B H4/H5 mêmes 25 valeurs numériques uniques, poids quadratiques de blocs totaux1, df pénalisé≈3 dans les fits estimables ; les censures et différences d'espace/intercepts sont conservées. CONTEXT ajoute un bit d'acquisition; masquage ne prouve pas avantage algorithmique à même budget. D extrapolation historique du contrôle corrigée via diagnostic entier séparé pré-HELD, pas de changement des portes; les calibrations rétro utilisent DEV uniquement, et la cible du franchissement de contrôle n'est pas le passage dynamique. C correction exacte secondaire post-HELD préserve code primaire et sorties/portes, 0 sélection d'orientation changée; ne pas s'en servir pour ajuster les critères.
+
+Les labels des quatre bancs sont des propriétés de modèles synthétiques, pas une découverte de phase physique; K complexité et C criticité sont indépendamment programmés, D distinct de H-chaos. La variable nulle est une qualification ou hypothèse de référence et ne crée aucune classe de régime. Les chemins calculés, la dépendance conditionnelle, les orientations statistiques et la causalité sont des niveaux différents.
+
+## Transport
+Sceaux et empreintes de données/fit directement contrôlés dans rapports. ARCHIVES.json vérifie les quatre ZIP publics, tous manifestes/CRC, et les 10 volumes B (535 fichiers communs SHA identiques, recomposition canonique JSON des deux fichiers principaux FIT et PREDICTIONS exactement égale au master complet; pas une union naïve car le master contient les deux fichiers combinés). Les archives ne contiennent pas de modèles pickle/joblib et cet audit n'a pas chargé de modèle opaque. Les données sont entièrement synthétiques. Aucun nouvel entraînement, aucune réserve supplémentaire utilisée par cet audit.
+
+**Verdict :** les tests n'établissent aucune progression universelle saturation→complexité→criticité→chaos→divergence; bypass, coexistence, inversions, alias et censure sont traités. Des gains locaux ou une p-value faible n'autorisent aucune adoption. L'information d'acquisition et l'identifiabilité doivent rester centrales, tandis que la théorie et les 29 champs gardent leur provenance et leurs unités.
+
+Rejeu des audits : exécuter les scripts A/audit.py, B/audit.py, D/audit.py depuis la racine de travail avec les répertoires de banque en argument si nécessaires; archives.py vérifie les ZIP; C_root contient les preuves exactes du contrôle parent. Les résultats et méthodes restent distincts des validations scientifiques.
