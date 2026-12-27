@@ -1,0 +1,2 @@
+# Consolidation S67 avant migration
+Les 36 fichiers de stage/ sont les octets exacts de la consolidation préparée avant le feu vert de migration. Ils contiennent l'ancien projet de disposition et le manifeste pré-migration; ce ne sont pas le manifeste du HEAD courant, ni de nouvelles expérimentations. Les projections modernes de liens sont dans le HEAD courant, avec carte amendée documentée sous docs/s67/. Les textes de protocole proposés restent gelés et non exécutés.

@@ -1,3 +1,12 @@
+# Releases et instantanés — état S67
+Deux pré-releases publiques sont créées et pointent exactement au commit `efae97b02e8db79891c33d49a8e00188cff0c6e1` :
+- [archive-s66-2026-12-27](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) : instantané complet de la sélection publique S66, manifeste et rapport. Le Source code ZIP et le lien épinglé contiennent cet instantané.
+- [v3.2.4-candidate](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.4-candidate) : distribution logicielle autonome, .py, kit léger ZIP et SHA-256. Le ZIP Source code automatique n'est PAS le kit léger.
+Ces deux tags sont des jalons à ne pas déplacer. L’outil n’a pas changé et aucune validation scientifique universelle n’est revendiquée.
+[Historique des commits](RELEASE_HISTORY.csv) · [Carte des dépôts](s67/REPOSITORY_MAP_FR.md).
+
+## Historique antérieur (conservé)
+
 # Instantanés historiques et releases / Historical snapshots and releases
 
 Les commits originaux constituent des identifiants de version immuables. L'historique public ci-dessous est extrait du journal Git exact avant refonte. Les anciens instantanés ne sont pas réécrits ; aucune référence ne prétend être un DOI ou une review scientifique. [CSV machine-readable](RELEASE_HISTORY.csv). Les tags et releases GitHub sont des commodités d'accès supplémentaires, pas des validations.
@@ -26,4 +35,4 @@ Instantané S48 fusionné : [95b3cb483f](https://github.com/FindPrint/TLog-Resea
 
 Instantané S49 fusionné : [4c788c81d8](https://github.com/FindPrint/TLog-Research-Archive/commit/4c788c81d8a5a0e801b5a8c640fc417244e7a906), CI principale [51825650603](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/51825650603) réussie. S50 conserve la même référence V3.0.1.
 
-Instantané S50 fusionné : [26095b1919](https://github.com/FindPrint/TLog-Research-Archive/commit/26095b191914f289d85ab7b5f1250c90faa2d7cf), CI principale [51835272476](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/51835272476) réussie; échec initial exact S45 conservé. S51 candidate métrologie D1, [rapport](../README_S51.md).
+Instantané S50 fusionné : [26095b1919](https://github.com/FindPrint/TLog-Research-Archive/commit/26095b191914f289d85ab7b5f1250c90faa2d7cf), CI principale [51835272476](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/51835272476) réussie; échec initial exact S45 conservé. S51 candidate métrologie D1, [rapport](../research/S51/README_S51.md).

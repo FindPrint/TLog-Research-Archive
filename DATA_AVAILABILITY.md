@@ -1,4 +1,6 @@
-# Disponibilité des données et reproductibilité (S45-PUBLIC)
+# Disponibilité des données et reproductibilité — état S67, campagne S66
+
+**Statut public : sélection partiellement rejouable.** Le [jalon S66](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) conserve les 384 fichiers; les 383 entrées du manifeste sont vérifiées. Les fichiers de recherche ne sont pas requis pour exécuter le monolithe. Le [registre](experiments/INDEX.csv) donne les limitations par campagne; un rejeu de logiciel ou un contrôle SHA/CRC ne garantit ni accès aux données brutes ni réplication scientifique. Les annexes historiques ci-dessous sont datées par leur campagne.
 
 **Accéder aux données d'origine n'est pas la même chose que redistribuer nos copies.** Ce dépôt décrit les sources, versions, empreintes, scripts de récupération, résultats agrégés et protocoles publics. L'accès à une source tierce peut être gratuit sans autoriser tous les traitements ou toutes les redistributions. Les données mesurées sur des personnes, les prédictions individuelles, les fichiers horodatés et les clés de rapprochement ne sont pas ajoutés par cette refonte. Cela n'interdit pas un rejeu individuel par un auditeur qui obtient les données auprès des dépositaires en respectant leurs conditions.
 
@@ -63,7 +65,7 @@ Le 24 décembre 2026, les 22 références de chemins de scripts/protocoles exist
 
 ## S46 — source réelle nouvelle
 
-Sokas et al., [PhysioNet 1.0.0 (DOI 10.13026/mp8k-7p27)](https://doi.org/10.13026/mp8k-7p27), source CC BY-NC-SA 4.0. Les résultats agrégés et les scripts de reconstruction originaux sont dans [la campagne S46 réelle](Campagne_S46_Reel_public.zip). Les sources brutes, identifiants/valeurs individuelles et modèles sérialisés sont exclus; protocoles, partitions reproductibles et vérification des empreintes sont documentés.
+Sokas et al., [PhysioNet 1.0.0 (DOI 10.13026/mp8k-7p27)](https://doi.org/10.13026/mp8k-7p27), source CC BY-NC-SA 4.0. Les résultats agrégés et les scripts de reconstruction originaux sont dans [la campagne S46 réelle](https://github.com/FindPrint/TLog-Research-Archive/raw/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagne_S46_Reel_public.zip). Les sources brutes, identifiants/valeurs individuelles et modèles sérialisés sont exclus; protocoles, partitions reproductibles et vérification des empreintes sont documentés.
 
 S47 : 25 fichiers publics SIMUL (dont manifeste), agrégats et scripts seulement. Les 64 fichiers source et mesures individuelles, prédictions et modèles ne sont pas republiés. TCPD : 22 séries évaluées via tags officiels, aucune série brute ni annotations de vérité redistribuées. Voir registre des sources et rapports.
 
@@ -76,7 +78,7 @@ S49 — [HARTH UCI 779](https://doi.org/10.24432/C5NC90), CC BY 4.0. Les donnée
 S50 — HARTH S49 réanalysé (pas une nouvelle source) ; [OLST, PhysioNet 1.0](https://doi.org/10.13026/46hn-6b25), CC BY 4.0. Aucun signal humain ni résultat individuel ni modèle sérialisé dans la sélection publique. Sources et conditions d’accès indiquées dans les rapports. Les bancs synthétiques sont fournis avec graines et code.
 
 ## S51 — source et preuve
-BUT PPG v2.0.0, DOI 10.13026/tn53-8153, CC BY 4.0 : agrégats uniquement. Le code permet la reconstruction à partir de la source publique avec contrôles CRC/empreintes; aucune mesure ni référence individuelle republiée. Les trajectoires synthétiques S51, qualifications et résultats sont dans les trois lots publics. Voir [S51](README_S51.md).
+BUT PPG v2.0.0, DOI 10.13026/tn53-8153, CC BY 4.0 : agrégats uniquement. Le code permet la reconstruction à partir de la source publique avec contrôles CRC/empreintes; aucune mesure ni référence individuelle republiée. Les trajectoires synthétiques S51, qualifications et résultats sont dans les trois lots publics. Voir [S51](research/S51/README_S51.md).
 
 ## S52 — sources et sauvegardes séparées
 [Gait in Parkinson’s Disease](https://doi.org/10.13026/C24H3N), PhysioNet 1.0.0 ODC Attribution 1.0 : agrégats publics, source accessible selon sa licence, 101 empreintes éditeur vérifiées. Les preuves au niveau groupe ne sont pas publiées. Les études/id sont disjoints mais la source ne démontre pas l’absence de participants partagés. Les autres bancs S52 sont synthétiques. Les lots scellés successifs et leur inventaire détaché sont archivés ; les preuves privées ne sont pas intégrées au dépôt public.
@@ -90,24 +92,24 @@ Les nouveaux bancs utilisent des simulations et références exactes, sans donn�
 ## S55-R1 — sources et limites
 HAPT [UCI 341](https://doi.org/10.24432/C54G7M) (CC BY 4.0) figure déjà dans S19–S23 ; indépendante de WISDM S54 mais pas inédite pour le projet. Code et agrégats seulement. Archive source SHA 4ac4ae064227c07045a99551876b54d204837e995e298b6488559e209b3deb09. S55-B2 [MotionSense](https://github.com/mmalekzadeh/motion-sense) DOI 10.1145/3195258.3195260, commit auteur 261cb0d60611a049ab38127738e42cc510ed50f4, licence logicielle MIT et droits propres aux mesures non vérifiés. Aucune mesure brute, valeur individuelle, prédiction ni démographie publiée. Les autres volets sont synthétiques ou logiciels. Les données restent à la source officielle et les preuves individuelles dans la sauvegarde privée distincte.
 
-**S56 :** source HAR70+ UCI 780 (CC BY 4.0) référencée avec empreinte et script de reproduction; agrégats, code, protocole et contrôles publics uniquement. La sélection publique ne contient pas de signaux humains bruts, horodatages individuels, caractéristiques individuelles ni prédictions individuelles; preuves dérivées séparées dans la sauvegarde privée autorisée. Les autres volets S56 sont synthétiques/logiciels. Aucune inférence clinique ni biométrique. Voir [rapport S56](README_S56.md) et [registre](data/SOURCES.csv).
+**S56 :** source HAR70+ UCI 780 (CC BY 4.0) référencée avec empreinte et script de reproduction; agrégats, code, protocole et contrôles publics uniquement. La sélection publique ne contient pas de signaux humains bruts, horodatages individuels, caractéristiques individuelles ni prédictions individuelles; preuves dérivées séparées dans la sauvegarde privée autorisée. Les autres volets S56 sont synthétiques/logiciels. Aucune inférence clinique ni biométrique. Voir [rapport S56](research/S56/README_S56.md) et [registre](data/SOURCES.csv).
 
-**S57 :** preuves logicielles et données synthétiques uniquement ; aucun nouveau participant, aucune donnée humaine brute ou dérivée individuelle. Scripts, configurations et résultats sont séparés du monolithe. [Rapport](README_S57.md).
+**S57 :** preuves logicielles et données synthétiques uniquement ; aucun nouveau participant, aucune donnée humaine brute ou dérivée individuelle. Scripts, configurations et résultats sont séparés du monolithe. [Rapport](research/S57/README_S57.md).
 
-**S58 :** uniquement données synthétiques, contrôles appariés et Ising simulé. Aucun participant ni donnée humaine. Les archives de transport contiennent les ZIP originaux avec protocoles, scripts et preuves ; les résultats négatifs et l’incident sont conservés. [Rapport](README_S58.md).
+**S58 :** uniquement données synthétiques, contrôles appariés et Ising simulé. Aucun participant ni donnée humaine. Les archives de transport contiennent les ZIP originaux avec protocoles, scripts et preuves ; les résultats négatifs et l’incident sont conservés. [Rapport](research/S58/README_S58.md).
 
-**S59 :** uniquement données synthétiques, contrôles analytiques et Ising classique simulé, avec protocoles, scripts, traces et graines ; aucune donnée humaine. Les archives de transport contiennent les ZIP originaux. [Rapport](README_S59.md).
+**S59 :** uniquement données synthétiques, contrôles analytiques et Ising classique simulé, avec protocoles, scripts, traces et graines ; aucune donnée humaine. Les archives de transport contiennent les ZIP originaux. [Rapport](research/S59/README_S59.md).
 
-**S60 :** données synthétiques, Ising simulé et logiciels uniquement. Versions et preuves distinctes, incident/reprise documenté, aucun participant humain ni donnée individuelle. [Rapport](README_S60.md).
+**S60 :** données synthétiques, Ising simulé et logiciels uniquement. Versions et preuves distinctes, incident/reprise documenté, aucun participant humain ni donnée individuelle. [Rapport](research/S60/README_S60.md).
 
-**S61 :** données synthétiques, contrôles analytiques, Ising simulé et logiciels uniquement. Protocoles, traces, résultats, limitations et reprises conservés. [Rapport](README_S61.md).
+**S61 :** données synthétiques, contrôles analytiques, Ising simulé et logiciels uniquement. Protocoles, traces, résultats, limitations et reprises conservés. [Rapport](research/S61/README_S61.md).
 
-**S62 :** données synthétiques, géométries Ising exactes et tests logiciels. Aucun fichier humain, aucun checkpoint privé. Protocoles, traces, résultats, limites et rejeux préservés. [Rapport](README_S62.md).
+**S62 :** données synthétiques, géométries Ising exactes et tests logiciels. Aucun fichier humain, aucun checkpoint privé. Protocoles, traces, résultats, limites et rejeux préservés. [Rapport](research/S62/README_S62.md).
 
-**S63-P :** entièrement synthétique, préfixes/horizons, séries régénérées à partir de graines gelées et labels contrôlés, prédictions et protocoles accessibles dans [l’archive du pilote](S63_Pilot_Transport_Public.zip).
+**S63-P :** entièrement synthétique, préfixes/horizons, séries régénérées à partir de graines gelées et labels contrôlés, prédictions et protocoles accessibles dans [l’archive du pilote](https://github.com/FindPrint/TLog-Research-Archive/raw/efae97b02e8db79891c33d49a8e00188cff0c6e1/S63_Pilot_Transport_Public.zip).
 
-**S64 :** A/B/C/T synthétiques et analytiques, D simulation physique OU exacte, E mesures non humaines issues de [UCI 309](https://doi.org/10.24432/C5JS5P), CC BY 4.0, provenance et script de récupération dans la preuve E, données dérivées publiques. Aucun fichier humain. [Rapport](README_S64.md).
+**S64 :** A/B/C/T synthétiques et analytiques, D simulation physique OU exacte, E mesures non humaines issues de [UCI 309](https://doi.org/10.24432/C5JS5P), CC BY 4.0, provenance et script de récupération dans la preuve E, données dérivées publiques. Aucun fichier humain. [Rapport](research/S64/README_S64.md).
 
-**S65 :** données physiques non humaines SKAB, [source primaire](https://github.com/waico/SKAB), version épinglée et récupération documentée ; source brute non redistribuée, preuves dérivées et simulations analytiques accessibles, sans données individuelles humaines. [Rapport](README_S65.md).
+**S65 :** données physiques non humaines SKAB, [source primaire](https://github.com/waico/SKAB), version épinglée et récupération documentée ; source brute non redistribuée, preuves dérivées et simulations analytiques accessibles, sans données individuelles humaines. [Rapport](research/S65/README_S65.md).
 
-**S66 :** bancs analytiques et simulations synthétiques uniquement; aucune donnée humaine. Codes, résultats et réserves reconstruits selon les rapports, avec archive privée distincte et qualification des empreintes. [Rapport](README_S66.md).
+**S66 :** bancs analytiques et simulations synthétiques uniquement; aucune donnée humaine. Codes, résultats et réserves reconstruits selon les rapports, avec archive privée distincte et qualification des empreintes. [Rapport](research/S66/README_S66.md).

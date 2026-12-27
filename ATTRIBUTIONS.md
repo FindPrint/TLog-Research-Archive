@@ -1,3 +1,4 @@
+<!-- Projection de navigation S67; texte original conservé dans provenance/S66/layout/ATTRIBUTIONS.md. -->
 # Attributions et provenance des sources
 
 Les versions et attributions ci-dessous complètent le [registre](data/SOURCES.json) et le [contrat de disponibilité](DATA_AVAILABILITY.md). Les crédits renvoient vers les dépositaires; consulter leurs citations officielles et la version correspondante. Le texte original de TLog et le code du projet gardent leur attribution originale; voir [LICENSE_SCOPE.md](LICENSE_SCOPE.md). Ces crédits n'attribuent pas la licence MIT aux œuvres tierces et ne prétendent pas que les auteurs des datasets approuvent TLog.
@@ -29,7 +30,7 @@ Pour les contenus sous CC BY 4.0, conserver les attributions, la référence, la
 
 ## S46 — Sokas et al. (2022)
 
-[Wearable-based signals during physical exercises from patients with frailty after open-heart surgery](https://doi.org/10.13026/mp8k-7p27), PhysioNet 1.0.0, licence source CC BY-NC-SA 4.0. Le contenu original de TLog reste MIT, sans requalification des droits tiers. Voir la provenance et les limites dans [S46 réel](Campagne_S46_Reel_public.zip).
+[Wearable-based signals during physical exercises from patients with frailty after open-heart surgery](https://doi.org/10.13026/mp8k-7p27), PhysioNet 1.0.0, licence source CC BY-NC-SA 4.0. Le contenu original de TLog reste MIT, sans requalification des droits tiers. Voir la provenance et les limites dans [S46 réel](https://github.com/FindPrint/TLog-Research-Archive/raw/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagne_S46_Reel_public.zip).
 
 S47 — SIMUL Dataset : simpleLoc, https://simpleloc.github.io/SIMUL-dataset/, source CC BY-SA 4.0. TCPD/TCPDBench : van den Burg et Williams, arXiv:2003.06222, https://github.com/alan-turing-institute/TCPD et https://github.com/alan-turing-institute/TCPDBench. Le contenu tiers n'est pas MIT; aucun signal brut ni annotation vérité individuelle n'est ajouté.
 

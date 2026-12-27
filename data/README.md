@@ -1,0 +1,2 @@
+# Sources et identifiants historiques
+Les CSV/JSON et le script fetch_source.py restent identiques. Les noms de fichiers historiques dans leurs champs documentaires sont des identifiants de provenance, pas des dépendances présentes au nouveau HEAD. Résoudre ces identifiants via la carte S66 et le commit exact épinglé; respecter les conditions du producteur et la distinction données privées/publiques. Aucun téléchargement de données tierces n'est déclenché par la migration.

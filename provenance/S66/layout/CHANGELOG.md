@@ -1,0 +1,107 @@
+# S55-R1 — 26 décembre 2026
+
+[Campagne S55 et restauration documentée](README_S55.md) ; [audit V4.4.2](README_AUDIT_V442_FR.md). Candidate V3.2.0-S55A récupérée exactement, 107/107 tests historiques de S55 et 65/65 contrôles indépendants d’origine ; voir les preuves R1 et leurs différences. Deux routes exploratoires, aucune adoption physique.
+
+# S54 — 26 décembre 2026
+
+[Campagne S54](README_S54.md) : falsification spécifique de C4, contextes/acquisition et WISDM, Ising et portabilité. V3.1.0 et théorie inchangées ; aucune adoption générale. Tests historiques non assouplis.
+
+# S53 — 25–26 décembre 2026
+
+[Campagne S53](README_S53.md) : résultats négatifs et améliorations locales, aucune modification des monolithes, diagnostic numérique du rejeu historique S45, profil candidat séparé.
+
+# S52 — 25 décembre 2026
+
+[Campagne S52](README_S52.md) : qualification métrologique, géométrie des contradictions, mesure complémentaire, Ising et audit physique indépendant, contextes/ruptures, validation réelle. Aucun changement de V3.1.0 ni de V3.0.1 ; résultats négatifs, incident de rejeu flottant et défaut de référence du gap conservés. Les lots de sauvegarde scellés ont un inventaire détaché explicite, vérifié sans affaiblir les anciennes règles.
+
+# S51-R1 — 25 décembre 2026, reprise des preuves
+
+261/262 pièces originales récupérées à l’octet près. La télémétrie des scans natifs est régénérée séparément ; résultats scientifiques inchangés. Voir [rapport S51](README_S51.md).
+
+# S51 — 25 décembre 2026
+
+[Campagne S51](README_S51.md) : métrologie, invariances, abstention, falsification multi-budgets, Ising, BUT PPG. V3.1.0 candidate de métadonnées D1 uniquement; 101 tests logiciels; aucune adoption scientifique générale.
+
+# S50 — 25 décembre 2026
+
+[Campagne S50](README_S50.md) : falsification des contrastes, qualification de C4, abstention et ruptures. Aucun changement du monolithe V3.0.1.
+
+# S49 — 25 décembre 2026
+
+[Campagne S49](README_S49.md) : contradictions dynamiques, qualification de l’information et validation externe. Aucune modification opérationnelle du monolithe V3.0.1.
+
+# S48 — 25 décembre 2026
+
+[Campagne S48](README_S48.md) : C4, loupe, contextes, mesures réelles, ruptures, Ising, portabilité. V3.0.1 reste intact, aucun changement de version du moteur.
+
+# S47 — 24 décembre 2026
+
+V3.0.1 candidate unique : qualification du conflit de voisinage LB, tests intégrés et audit indépendant passés; campagnes de segmentation, contexte, C4, géométrie, Ising et nuls séparées. Aucune adoption scientifique générale. Le contrôle CI historique S45 reste strict; collecte diagnostic proposée. [Rapport](README_S47.md).
+
+# S46 — 24 décembre 2026
+
+V3.0 candidate unique (F1/F2/F3, multi-axes, loupe), deux réparations PCA, qualification d’entrées/sorties, résultats positifs et négatifs indépendants. Aucune adoption d’une loi universelle. Les onze sources antérieures et la théorie ne changent pas.
+
+# Journal des jalons / Milestones
+
+Ce journal documentaire n'est pas une publication de nouvelle version des moteurs, ni une réanalyse des données. Les historiques détaillés et conditions d'expérience restent la référence.
+
+| Jalon | Documentation primaire |
+|---|---|
+| S45-PUBLIC | Refonte de navigation, index machine-lisible et distinction des niveaux de preuve ; aucune modification des moteurs |
+| S45 | [Information conditionnelle, relations, gardes numériques](README_S45.md) ; Universel V2.6.1 et Blackbox V7.1 candidates |
+| S44 | [Géométrie des réponses et consolidation](README_S44.md) ; Universel V2.6 et Blackbox V7 candidates |
+| S43 | [Audit des 29 champs et C4](README_S43.md) ; Universel V2.5.5 candidate et originales supplémentaires |
+| S42 | [Qualification des contradictions](README_S42.md) |
+| S41 | [Calibration, faux positifs, identifiabilité](README_S41.md) |
+| S40 | [Audit Voie 3 corrigée](README_S40.md) ; Blackbox R2 |
+| S39 | [Audit Blackbox original](AUDIT_VOIE3_FR.md), [notes cumulatives](TLog_Recherche_Notes_Cumulatives_S39_Public.md) |
+| S38 | [Atlas des invariances](TLog_Recherche_Notes_Cumulatives_S38.md) |
+| S01–S37 | [Historique et archives d'audit](experiments/README.md) ; [notes S37](TLog_Recherche_Notes_Cumulatives_S37.md) |
+| F01–F13 | [Synthèse historique dans les notes cumulatives S45](TLog_Recherche_Notes_Cumulatives_S45_Public.md) ; disponibilité des fichiers de campagne d'origine non établie |
+
+Les [instructions historiques avant refonte](docs/historique/README.md) sont conservées textuellement.
+
+# S56 — 26 décembre 2026, métrologie multiscalaire
+
+V3.2.0 candidate et V3.1.0 référence préservées à l’octet près; 107/107 nouveaux tests complets de V3.2.0. Qualification de croissance locale, falsification instrument/latent, acquisition complémentaire, étude indépendante HAR70+, Ising classique/quantique et témoin analytique. Pas de nouveau détecteur adopté ni de nouvelle classe. [Rapport](README_S56.md).
+
+# S57 — 26 décembre 2026, V3.2.1 candidate
+
+Qualification de 29 champs, distinction native/F3, support exact multi-flux, paliers numériques et garde de support. 134/134 tests et 5 220/5 220 champs bruts exacts. Pas de modification des textes théoriques ni de validation physique générale. [Rapport](README_S57.md).
+
+# S58 — 26 décembre 2026, qualification et information observable
+
+A 0/4, B 0/4, C 2/12 (acquisition complémentaire fixe seulement), D 0/8. Pas de nouveau détecteur ni nouvelle version. Reprise du cloud auditée. [Rapport](README_S58.md).
+
+# S59 — 26 décembre 2026, fondation conditionnelle et dimensions
+
+Le lien canonique conditionnel et les contrôles géométriques sont documentés; les limites de la référence 4 dans les données observées, les tests physiques et les résultats négatifs sont conservés. Pas de nouvelle version du monolithe. [Rapport](README_S59.md).
+
+# S60 — 26 décembre 2026, refonte technique et audit scientifique
+
+V3.2.2 (725797 octets) : legacy archivé, déminification et stdout JSON strict. 132/132 tests actifs et parité 135/135 ; audit indépendant. Couplage physique, Theiler, support temporel, Cohen-d et comparateurs ciblés testés séparément; aucune adoption physique. [Rapport](README_S60.md).
+
+# S61 — 26 décembre 2026, sécurité numérique et contrat prospectif
+
+V3.2.3 : moments centraux fusionnables, fenêtre Theiler optionnelle et cutoff explicite, 144/144 tests actifs, audit indépendant. Les représentations intra-niveau et le couplage physique sont étudiés séparément. [Rapport](README_S61.md).
+
+# S62 — 26 décembre 2026
+
+V3.2.4 : correction Theiler F3 D2 en slots originaux et séparation métrologique opt-in. 158/158 tests logiciels; ni nouveau détecteur ni changement de théorie. [Rapport](README_S62.md).
+
+## S63-P — 26 décembre 2026
+
+Pilote exploratoire court/moyen/long et deux orientations de mesure, 180 groupes, 1080 batteries, 132 modèles, aucune modification de V3.2.4. [Rapport](README_S63_PILOT.md).
+
+## S64 — 26 décembre 2026, tomographie temporelle
+
+Six volets expérimentaux distincts, 13 990 contrôles logiciels du prototype séparé, nouvelles données physiques simulées et réelles. V3.2.4 inchangée, aucune adoption scientifique. [Rapport](README_S64.md).
+
+## S65 — 27 décembre 2026, acquisition hydraulique complémentaire
+
+Expériences ciblées à horizons différents, benchmark physique SKAB et témoin analytique. V3.2.4 inchangée. [Rapport](README_S65.md).
+
+## S66 — 27 décembre 2026
+
+Dimension géométrique, observation, dynamique et moyenne temporelle. Reconstitution documentée après interruption cloud. [Rapport](README_S66.md). Monolithe V3.2.4 inchangé.
