@@ -1,0 +1,1555 @@
+{
+  "C7_qualification": {
+    "0": {
+      "clean:AVAILABLE_DESCRIPTIVE": 2,
+      "constant:REFUSED_PREFLIGHT": 2,
+      "gap:REFUSED_PREFLIGHT": 2,
+      "quantized:AVAILABLE_DESCRIPTIVE": 2
+    },
+    "1": {
+      "clean:AVAILABLE_DESCRIPTIVE": 2,
+      "constant:REFUSED_PREFLIGHT": 2,
+      "gap:REFUSED_PREFLIGHT": 2,
+      "quantized:AVAILABLE_DESCRIPTIVE": 2
+    }
+  },
+  "alias_identical": true,
+  "archive_sha256": "826d9a43eb5deb1d427c7186b61353531a5c381b0b859ad8a980c18ef37862a0",
+  "checks": 1566,
+  "counts": {
+    "0": {
+      "batteries": 72,
+      "fields": 2088,
+      "groups": 64
+    },
+    "1": {
+      "batteries": 72,
+      "fields": 2088,
+      "groups": 64
+    }
+  },
+  "crc": true,
+  "engine_sha256": "e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+  "errors": {
+    "Chain": [
+      32,
+      32,
+      32,
+      32,
+      33,
+      31
+    ],
+    "H4": [
+      22,
+      23,
+      30,
+      18,
+      24,
+      36
+    ],
+    "H5": [
+      22,
+      23,
+      30,
+      18,
+      24,
+      36
+    ],
+    "H7core": [
+      22,
+      23,
+      30,
+      18,
+      24,
+      36
+    ],
+    "H7extra": [
+      25,
+      22,
+      30,
+      8,
+      26,
+      33
+    ],
+    "H7red": [
+      23,
+      21,
+      25,
+      18,
+      26,
+      37
+    ],
+    "Pseudo00": [
+      20,
+      24,
+      26,
+      17,
+      23,
+      31
+    ],
+    "Pseudo01": [
+      21,
+      22,
+      31,
+      14,
+      24,
+      32
+    ],
+    "Pseudo02": [
+      21,
+      26,
+      31,
+      15,
+      25,
+      39
+    ],
+    "Pseudo03": [
+      22,
+      23,
+      29,
+      21,
+      24,
+      33
+    ],
+    "Pseudo04": [
+      21,
+      24,
+      25,
+      18,
+      25,
+      34
+    ],
+    "Pseudo05": [
+      19,
+      23,
+      29,
+      13,
+      27,
+      37
+    ],
+    "Pseudo06": [
+      25,
+      23,
+      26,
+      18,
+      24,
+      32
+    ],
+    "Pseudo07": [
+      23,
+      24,
+      26,
+      13,
+      25,
+      36
+    ],
+    "Pseudo08": [
+      23,
+      23,
+      26,
+      17,
+      25,
+      35
+    ],
+    "Pseudo09": [
+      20,
+      23,
+      27,
+      16,
+      25,
+      32
+    ],
+    "Pseudo10": [
+      22,
+      24,
+      26,
+      15,
+      25,
+      31
+    ],
+    "Pseudo11": [
+      22,
+      24,
+      26,
+      18,
+      24,
+      31
+    ],
+    "Pseudo12": [
+      25,
+      22,
+      27,
+      16,
+      25,
+      37
+    ],
+    "Pseudo13": [
+      22,
+      24,
+      29,
+      17,
+      22,
+      37
+    ],
+    "Pseudo14": [
+      24,
+      21,
+      29,
+      19,
+      23,
+      29
+    ],
+    "Pseudo15": [
+      23,
+      24,
+      30,
+      16,
+      23,
+      35
+    ],
+    "RAW": [
+      22,
+      23,
+      28,
+      19,
+      24,
+      37
+    ],
+    "S": [
+      32,
+      25,
+      32,
+      39,
+      29,
+      27
+    ],
+    "S_extra": [
+      27,
+      29,
+      30,
+      1,
+      25,
+      30
+    ],
+    "S_red": [
+      30,
+      30,
+      31,
+      22,
+      26,
+      36
+    ],
+    "UniformExtra": [
+      21,
+      23,
+      28,
+      15,
+      24,
+      34
+    ],
+    "UniformRed": [
+      22,
+      23,
+      25,
+      19,
+      27,
+      37
+    ],
+    "add_BoxCounting": [
+      29,
+      25,
+      27,
+      36,
+      26,
+      31
+    ],
+    "add_C1": [
+      27,
+      25,
+      26,
+      22,
+      27,
+      38
+    ],
+    "add_C2": [
+      25,
+      24,
+      25,
+      27,
+      26,
+      29
+    ],
+    "add_C3": [
+      26,
+      28,
+      29,
+      23,
+      25,
+      30
+    ],
+    "add_C4": [
+      25,
+      26,
+      31,
+      25,
+      25,
+      28
+    ],
+    "add_CorrelationD2": [
+      31,
+      25,
+      25,
+      36,
+      26,
+      29
+    ],
+    "add_DFA_Dim": [
+      33,
+      26,
+      33,
+      36,
+      28,
+      30
+    ],
+    "add_FisherInfo": [
+      32,
+      27,
+      29,
+      35,
+      28,
+      29
+    ],
+    "add_GraphDimension": [
+      30,
+      24,
+      30,
+      34,
+      25,
+      29
+    ],
+    "add_Higuchi": [
+      31,
+      21,
+      38,
+      40,
+      27,
+      25
+    ],
+    "add_Hurst": [
+      33,
+      26,
+      33,
+      36,
+      28,
+      30
+    ],
+    "add_HurstRS_Raw": [
+      27,
+      30,
+      29,
+      36,
+      29,
+      28
+    ],
+    "add_InformationD1": [
+      28,
+      26,
+      28,
+      38,
+      28,
+      29
+    ],
+    "add_Katz": [
+      31,
+      18,
+      29,
+      39,
+      36,
+      26
+    ],
+    "add_LZ76_Witness": [
+      31,
+      24,
+      29,
+      36,
+      27,
+      27
+    ],
+    "add_LevinaBickel": [
+      32,
+      26,
+      27,
+      35,
+      27,
+      31
+    ],
+    "add_LocalPCA": [
+      32,
+      25,
+      32,
+      39,
+      29,
+      27
+    ],
+    "add_MFA_Dim": [
+      32,
+      27,
+      30,
+      34,
+      29,
+      25
+    ],
+    "add_MaxLyapunov": [
+      32,
+      26,
+      28,
+      36,
+      27,
+      29
+    ],
+    "add_MultifractalDeltaAlpha": [
+      33,
+      23,
+      30,
+      36,
+      26,
+      30
+    ],
+    "add_PCAIntrinsic95": [
+      30,
+      26,
+      26,
+      37,
+      27,
+      28
+    ],
+    "add_PermutationEntropy": [
+      31,
+      28,
+      28,
+      35,
+      29,
+      31
+    ],
+    "add_Petrosian": [
+      33,
+      32,
+      29,
+      32,
+      27,
+      36
+    ],
+    "add_SampleEn": [
+      29,
+      30,
+      30,
+      32,
+      29,
+      29
+    ],
+    "add_Sevcik": [
+      30,
+      19,
+      29,
+      33,
+      29,
+      28
+    ],
+    "add_SingularityFmax": [
+      30,
+      25,
+      33,
+      38,
+      27,
+      30
+    ],
+    "add_SpectralBeta": [
+      29,
+      27,
+      30,
+      29,
+      28,
+      26
+    ],
+    "add_SpectralDimension": [
+      32,
+      25,
+      32,
+      39,
+      29,
+      27
+    ],
+    "add_SpectralDimensionBruteInfo": [
+      29,
+      27,
+      30,
+      29,
+      28,
+      26
+    ],
+    "add_SpectralR2": [
+      31,
+      31,
+      31,
+      30,
+      28,
+      29
+    ],
+    "add_SpectralRegime": [
+      32,
+      25,
+      32,
+      39,
+      29,
+      27
+    ],
+    "add_TwoNN": [
+      30,
+      25,
+      27,
+      36,
+      27,
+      31
+    ],
+    "add_VisibilityGraph": [
+      29,
+      24,
+      28,
+      39,
+      28,
+      28
+    ],
+    "remove_BoxCounting": [
+      23,
+      23,
+      27,
+      21,
+      24,
+      36
+    ],
+    "remove_C1": [
+      25,
+      24,
+      28,
+      20,
+      22,
+      29
+    ],
+    "remove_C2": [
+      20,
+      23,
+      26,
+      20,
+      25,
+      36
+    ],
+    "remove_C3": [
+      21,
+      23,
+      28,
+      22,
+      24,
+      34
+    ],
+    "remove_C4": [
+      21,
+      22,
+      30,
+      19,
+      27,
+      40
+    ],
+    "remove_CorrelationD2": [
+      22,
+      23,
+      28,
+      18,
+      23,
+      37
+    ],
+    "remove_DFA_Dim": [
+      22,
+      23,
+      28,
+      18,
+      24,
+      36
+    ],
+    "remove_FisherInfo": [
+      20,
+      23,
+      24,
+      18,
+      24,
+      37
+    ],
+    "remove_GraphDimension": [
+      22,
+      23,
+      26,
+      20,
+      25,
+      33
+    ],
+    "remove_Higuchi": [
+      21,
+      23,
+      27,
+      20,
+      24,
+      36
+    ],
+    "remove_Hurst": [
+      22,
+      23,
+      28,
+      18,
+      24,
+      36
+    ],
+    "remove_HurstRS_Raw": [
+      22,
+      23,
+      26,
+      19,
+      24,
+      34
+    ],
+    "remove_InformationD1": [
+      22,
+      23,
+      28,
+      19,
+      24,
+      37
+    ],
+    "remove_Katz": [
+      21,
+      23,
+      28,
+      19,
+      23,
+      35
+    ],
+    "remove_LZ76_Witness": [
+      22,
+      23,
+      27,
+      20,
+      25,
+      36
+    ],
+    "remove_LevinaBickel": [
+      22,
+      25,
+      27,
+      19,
+      23,
+      36
+    ],
+    "remove_LocalPCA": [
+      21,
+      23,
+      28,
+      19,
+      24,
+      36
+    ],
+    "remove_MFA_Dim": [
+      21,
+      23,
+      27,
+      21,
+      25,
+      34
+    ],
+    "remove_MaxLyapunov": [
+      21,
+      23,
+      29,
+      19,
+      24,
+      36
+    ],
+    "remove_MultifractalDeltaAlpha": [
+      22,
+      25,
+      30,
+      18,
+      25,
+      37
+    ],
+    "remove_PCAIntrinsic95": [
+      21,
+      23,
+      28,
+      21,
+      24,
+      37
+    ],
+    "remove_PermutationEntropy": [
+      21,
+      23,
+      27,
+      20,
+      24,
+      37
+    ],
+    "remove_Petrosian": [
+      20,
+      23,
+      26,
+      21,
+      25,
+      28
+    ],
+    "remove_SampleEn": [
+      22,
+      23,
+      27,
+      21,
+      24,
+      35
+    ],
+    "remove_Sevcik": [
+      21,
+      24,
+      28,
+      19,
+      23,
+      34
+    ],
+    "remove_SingularityFmax": [
+      21,
+      23,
+      25,
+      21,
+      24,
+      36
+    ],
+    "remove_SpectralBeta": [
+      21,
+      23,
+      28,
+      17,
+      24,
+      35
+    ],
+    "remove_SpectralDimension": [
+      21,
+      23,
+      28,
+      19,
+      24,
+      36
+    ],
+    "remove_SpectralDimensionBruteInfo": [
+      21,
+      23,
+      28,
+      17,
+      24,
+      35
+    ],
+    "remove_SpectralR2": [
+      21,
+      23,
+      28,
+      17,
+      25,
+      36
+    ],
+    "remove_SpectralRegime": [
+      21,
+      23,
+      28,
+      19,
+      24,
+      36
+    ],
+    "remove_TwoNN": [
+      22,
+      23,
+      27,
+      19,
+      24,
+      35
+    ],
+    "remove_VisibilityGraph": [
+      21,
+      23,
+      26,
+      19,
+      24,
+      35
+    ]
+  },
+  "forced_chain": {
+    "ambiguous_bits": 258,
+    "counts": [
+      1,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "exact_tuple_bound": 0.109375,
+    "oracle_brier": 0.16796875,
+    "oracle_hamming": 0.3359375
+  },
+  "manifest_entries": 16,
+  "models": 94,
+  "order_audit": {
+    "actual_serialized_prediction_matches": true,
+    "affected_block": "simple shared by all 94 models; equal shape/weight equality cannot reveal permutation",
+    "consequence": "Confirmed software deployment mismatch, original scores descriptive of mismatched program only; gate results cannot validate intended model. Post-hoc deterministic order correction on same HELD not fresh scientific validation.",
+    "max_abs_difference_from_fit_order": 1.0,
+    "serialized_held_feature_order": [
+      "S0",
+      "S1",
+      "S10",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9"
+    ],
+    "training_feature_order": [
+      "S0",
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10"
+    ]
+  },
+  "original_program_gate_count": 2,
+  "prediction_cells": 36096,
+  "pseudo_atleast_as_good": 1,
+  "scores": {
+    "Chain": 0.2916666666666667,
+    "H4": 0.24343900194147736,
+    "H5": 0.24343900194147736,
+    "H7core": 0.24343900194147736,
+    "H7extra": 0.22778070509945372,
+    "H7red": 0.2513137882700598,
+    "Pseudo00": 0.23506098519892457,
+    "Pseudo01": 0.227637480280347,
+    "Pseudo02": 0.2401687054193767,
+    "Pseudo03": 0.23501072393809141,
+    "Pseudo04": 0.23915373986221336,
+    "Pseudo05": 0.23357993432872967,
+    "Pseudo06": 0.23533073651779593,
+    "Pseudo07": 0.2366681222594568,
+    "Pseudo08": 0.23805513802623857,
+    "Pseudo09": 0.23290836688716207,
+    "Pseudo10": 0.23114888887634022,
+    "Pseudo11": 0.23548763999007716,
+    "Pseudo12": 0.23652509639533395,
+    "Pseudo13": 0.23626498556265105,
+    "Pseudo14": 0.22924537167524559,
+    "Pseudo15": 0.2355204474986965,
+    "RAW": 0.2416845181571626,
+    "S": 0.329035876213551,
+    "S_extra": 0.25831326496649376,
+    "S_red": 0.31674059018448647,
+    "UniformExtra": 0.23396938429849626,
+    "UniformRed": 0.24297372751671367,
+    "add_BoxCounting": 0.30794940963042183,
+    "add_C1": 0.2853075740043896,
+    "add_C2": 0.26937362017454264,
+    "add_C3": 0.2816935233019056,
+    "add_C4": 0.2463163238295106,
+    "add_CorrelationD2": 0.3102019064604001,
+    "add_DFA_Dim": 0.31552878393641165,
+    "add_FisherInfo": 0.3163793028029991,
+    "add_GraphDimension": 0.3141981567737102,
+    "add_Higuchi": 0.32009100199443863,
+    "add_Hurst": 0.31552878393641165,
+    "add_HurstRS_Raw": 0.33388135522837054,
+    "add_InformationD1": 0.3132961826563178,
+    "add_Katz": 0.33155744353121586,
+    "add_LZ76_Witness": 0.3213438055199187,
+    "add_LevinaBickel": 0.3207160095612194,
+    "add_LocalPCA": 0.32903587621355096,
+    "add_MFA_Dim": 0.3096439431087348,
+    "add_MaxLyapunov": 0.3116732969044059,
+    "add_MultifractalDeltaAlpha": 0.3114102181490266,
+    "add_PCAIntrinsic95": 0.3155593639343886,
+    "add_PermutationEntropy": 0.33611743131705835,
+    "add_Petrosian": 0.3811936135948491,
+    "add_SampleEn": 0.3113176479897621,
+    "add_Sevcik": 0.3031748472870249,
+    "add_SingularityFmax": 0.31335365342300603,
+    "add_SpectralBeta": 0.30472634982924557,
+    "add_SpectralDimension": 0.32903587621355096,
+    "add_SpectralDimensionBruteInfo": 0.3047263498292455,
+    "add_SpectralR2": 0.3046238670465127,
+    "add_SpectralRegime": 0.32903587621355096,
+    "add_TwoNN": 0.3123125206538378,
+    "add_VisibilityGraph": 0.30890144933975067,
+    "remove_BoxCounting": 0.2436888513533888,
+    "remove_C1": 0.2447229956819943,
+    "remove_C2": 0.2442009124267117,
+    "remove_C3": 0.23931276464049667,
+    "remove_C4": 0.2551776439151449,
+    "remove_CorrelationD2": 0.2415935898787408,
+    "remove_DFA_Dim": 0.24161232087655635,
+    "remove_FisherInfo": 0.2416101419394517,
+    "remove_GraphDimension": 0.241262524301421,
+    "remove_Higuchi": 0.24254961108103712,
+    "remove_Hurst": 0.2416123208765563,
+    "remove_HurstRS_Raw": 0.24205822231697383,
+    "remove_InformationD1": 0.2420125265112835,
+    "remove_Katz": 0.242657230738801,
+    "remove_LZ76_Witness": 0.24129056134639867,
+    "remove_LevinaBickel": 0.23953928968763294,
+    "remove_LocalPCA": 0.24142795545134577,
+    "remove_MFA_Dim": 0.24218282568165775,
+    "remove_MaxLyapunov": 0.24166759543873947,
+    "remove_MultifractalDeltaAlpha": 0.24379292448637654,
+    "remove_PCAIntrinsic95": 0.24211078722404888,
+    "remove_PermutationEntropy": 0.24427745283610106,
+    "remove_Petrosian": 0.23549830096056182,
+    "remove_SampleEn": 0.24181628846283273,
+    "remove_Sevcik": 0.24347323637354001,
+    "remove_SingularityFmax": 0.2468865111883324,
+    "remove_SpectralBeta": 0.24236502775456725,
+    "remove_SpectralDimension": 0.24142795545134577,
+    "remove_SpectralDimensionBruteInfo": 0.24236502775456725,
+    "remove_SpectralR2": 0.24177046891003218,
+    "remove_SpectralRegime": 0.24142795545134574,
+    "remove_TwoNN": 0.24262125966231665,
+    "remove_VisibilityGraph": 0.24233950620593192
+  },
+  "seals": {
+    "DEV.sha256": 2,
+    "FREEZE.sha256": 2
+  },
+  "tests": {
+    "H7core": {
+      "ci": [
+        0.011407510268954873,
+        0.02011828538781118
+      ],
+      "gain": 0.015658296842023613,
+      "holm": 2.821443234644102e-06,
+      "losses": 13,
+      "p": 9.404810782147007e-07,
+      "passed": true,
+      "wins": 51
+    },
+    "H7red": {
+      "ci": [
+        0.016266187482106977,
+        0.03129950577024614
+      ],
+      "gain": 0.023533083170606026,
+      "holm": 2.0117159689665189e-07,
+      "losses": 11,
+      "p": 5.029289922416297e-08,
+      "passed": true,
+      "wins": 53
+    },
+    "S_extra": {
+      "ci": [
+        0.010997527988488878,
+        0.05123207313834696
+      ],
+      "gain": 0.030532559867040024,
+      "holm": 0.051710939158040446,
+      "losses": 25,
+      "p": 0.051710939158040446,
+      "passed": false,
+      "wins": 39
+    },
+    "UniformExtra": {
+      "ci": [
+        0.0029409389079843723,
+        0.009482762999732948
+      ],
+      "gain": 0.006188679199042526,
+      "holm": 0.008146902228698568,
+      "losses": 21,
+      "p": 0.004073451114349284,
+      "passed": false,
+      "wins": 43
+    }
+  },
+  "weights": {
+    "Chain": {
+      "added": 1.0,
+      "df": 8.0,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "H4": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 29,
+      "simple": 1.0
+    },
+    "H5": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 29,
+      "simple": 1.0
+    },
+    "H7core": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 29,
+      "simple": 1.0
+    },
+    "H7extra": {
+      "added": 1.0,
+      "df": 8.0,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "H7red": {
+      "added": 1.0,
+      "df": 8.000000000000002,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "Pseudo00": {
+      "added": 1.0,
+      "df": 8.000000000000002,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "Pseudo01": {
+      "added": 1.0000000000000004,
+      "df": 8.000000000000002,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "Pseudo02": {
+      "added": 1.0,
+      "df": 8.0,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "Pseudo03": {
+      "added": 1.0000000000000002,
+      "df": 8.0,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "Pseudo04": {
+      "added": 1.0000000000000002,
+      "df": 8.0,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "Pseudo05": {
+      "added": 1.0000000000000002,
+      "df": 8.0,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "Pseudo06": {
+      "added": 1.0,
+      "df": 8.000000000000002,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "Pseudo07": {
+      "added": 1.0000000000000002,
+      "df": 8.000000000000002,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "Pseudo08": {
+      "added": 1.0000000000000002,
+      "df": 8.000000000000002,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "Pseudo09": {
+      "added": 1.0000000000000002,
+      "df": 8.0,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "Pseudo10": {
+      "added": 1.0000000000000002,
+      "df": 8.0,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "Pseudo11": {
+      "added": 1.0000000000000004,
+      "df": 8.000000000000002,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "Pseudo12": {
+      "added": 1.0000000000000002,
+      "df": 8.0,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "Pseudo13": {
+      "added": 1.0000000000000002,
+      "df": 8.000000000000002,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "Pseudo14": {
+      "added": 1.0000000000000002,
+      "df": 8.000000000000002,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "Pseudo15": {
+      "added": 1.0000000000000002,
+      "df": 8.000000000000002,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "RAW": {
+      "added": 0.9999999999999994,
+      "df": 8.000000000000002,
+      "fields": 29,
+      "simple": 1.0
+    },
+    "S": {
+      "added": 0,
+      "df": 8.0,
+      "fields": 0,
+      "simple": 1.0
+    },
+    "S_extra": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 4,
+      "simple": 1.0
+    },
+    "S_red": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 4,
+      "simple": 1.0
+    },
+    "UniformExtra": {
+      "added": 0.9999999999999993,
+      "df": 8.000000000000002,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "UniformRed": {
+      "added": 0.9999999999999993,
+      "df": 8.000000000000002,
+      "fields": 33,
+      "simple": 1.0
+    },
+    "add_BoxCounting": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_C1": {
+      "added": 1.0000000000000002,
+      "df": 8.000000000000002,
+      "fields": 7,
+      "simple": 1.0
+    },
+    "add_C2": {
+      "added": 1.0,
+      "df": 8.0,
+      "fields": 5,
+      "simple": 1.0
+    },
+    "add_C3": {
+      "added": 1.0000000000000002,
+      "df": 8.000000000000002,
+      "fields": 6,
+      "simple": 1.0
+    },
+    "add_C4": {
+      "added": 1.0,
+      "df": 8.000000000000002,
+      "fields": 11,
+      "simple": 1.0
+    },
+    "add_CorrelationD2": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_DFA_Dim": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_FisherInfo": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_GraphDimension": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_Higuchi": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_Hurst": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_HurstRS_Raw": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_InformationD1": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_Katz": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_LZ76_Witness": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_LevinaBickel": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_LocalPCA": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_MFA_Dim": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_MaxLyapunov": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_MultifractalDeltaAlpha": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_PCAIntrinsic95": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_PermutationEntropy": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_Petrosian": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_SampleEn": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_Sevcik": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_SingularityFmax": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_SpectralBeta": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_SpectralDimension": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_SpectralDimensionBruteInfo": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_SpectralR2": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_SpectralRegime": {
+      "added": 1.0000000000000002,
+      "df": 8.000000000000002,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_TwoNN": {
+      "added": 0.9999999999999998,
+      "df": 7.999999999999999,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "add_VisibilityGraph": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 1,
+      "simple": 1.0
+    },
+    "remove_BoxCounting": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_C1": {
+      "added": 0.9999999999999997,
+      "df": 8.000000000000002,
+      "fields": 22,
+      "simple": 1.0
+    },
+    "remove_C2": {
+      "added": 0.9999999999999997,
+      "df": 8.0,
+      "fields": 24,
+      "simple": 1.0
+    },
+    "remove_C3": {
+      "added": 0.9999999999999996,
+      "df": 8.000000000000002,
+      "fields": 23,
+      "simple": 1.0
+    },
+    "remove_C4": {
+      "added": 1.0000000000000002,
+      "df": 8.000000000000002,
+      "fields": 18,
+      "simple": 1.0
+    },
+    "remove_CorrelationD2": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_DFA_Dim": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_FisherInfo": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_GraphDimension": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_Higuchi": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_Hurst": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_HurstRS_Raw": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_InformationD1": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_Katz": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_LZ76_Witness": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_LevinaBickel": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_LocalPCA": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_MFA_Dim": {
+      "added": 0.9999999999999998,
+      "df": 7.999999999999999,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_MaxLyapunov": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_MultifractalDeltaAlpha": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_PCAIntrinsic95": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_PermutationEntropy": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_Petrosian": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_SampleEn": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_Sevcik": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_SingularityFmax": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_SpectralBeta": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_SpectralDimension": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_SpectralDimensionBruteInfo": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_SpectralR2": {
+      "added": 0.9999999999999998,
+      "df": 8.000000000000002,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_SpectralRegime": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_TwoNN": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 28,
+      "simple": 1.0
+    },
+    "remove_VisibilityGraph": {
+      "added": 0.9999999999999998,
+      "df": 8.0,
+      "fields": 28,
+      "simple": 1.0
+    }
+  }
+}

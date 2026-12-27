@@ -1,0 +1,950 @@
+{
+  "alias_pairs_all_split_rough": 124,
+  "alias_prediction_pairs": 15120,
+  "archive_sha256": "177879543b657010cf960cbbf752f5fc946a8b60f8591431d3c40cf89942e113",
+  "battery_records": 4032,
+  "feature_order_weight_schema_checks": 189,
+  "field_objects": 116928,
+  "gates": [
+    {
+      "CI95": [
+        -0.011203288226878863,
+        -0.008586790575646203
+      ],
+      "baseline": "SIMPLE_DUP",
+      "by_family": {
+        "FAST": -0.004035063131430377,
+        "FAST_BORDER": -0.004791031004014594,
+        "IID": -0.0003657000318241078,
+        "MODULO_ALIAS": -0.04538701019834673,
+        "PERIOD": -0.004786688042424933,
+        "SLOW": -0.0031976919658577726,
+        "SLOW_BORDER": -0.004825715145340492,
+        "WALK_TRANSFER": 0.0013620448430608071
+      },
+      "candidate": "SIMPLE_PROBE",
+      "full_gate": false,
+      "gain": -0.009917693333636433,
+      "holm": 1,
+      "p": 0.9999999852904363,
+      "score_gate": false
+    },
+    {
+      "CI95": [
+        -1.6315428674791965e-05,
+        0.00017463071156973453
+      ],
+      "baseline": "PROBE_ALL_UNGROUPED",
+      "by_family": {
+        "FAST": -0.00015970834490327719,
+        "FAST_BORDER": 0.0002275842782362973,
+        "IID": -0.0015320586754248807,
+        "MODULO_ALIAS": 0.002352658812655721,
+        "PERIOD": 0.00023305291324595204,
+        "SLOW": -0.0003239392072288391,
+        "SLOW_BORDER": -0.0003185017816859391,
+        "WALK_TRANSFER": 9.126228191405905e-05
+      },
+      "candidate": "H7_GROUP_PROBE",
+      "full_gate": false,
+      "gain": 7.560857182565146e-05,
+      "holm": 1,
+      "p": 0.9988272773857233,
+      "score_gate": false
+    },
+    {
+      "CI95": [
+        -0.033219541207301174,
+        -0.029303697556850514
+      ],
+      "baseline": "H5_LITERAL",
+      "by_family": {
+        "FAST": -0.021009906723648875,
+        "FAST_BORDER": -0.03324706522444844,
+        "IID": -0.03079498138457642,
+        "MODULO_ALIAS": -0.07121147563141013,
+        "PERIOD": -0.019133009949838624,
+        "SLOW": -0.014767827870919925,
+        "SLOW_BORDER": -0.02207748950977243,
+        "WALK_TRANSFER": -0.024805593105970615
+      },
+      "candidate": "H5_NULL",
+      "full_gate": false,
+      "gain": -0.031235961750928402,
+      "holm": 1,
+      "p": 1.0,
+      "score_gate": false
+    },
+    {
+      "CI95": [
+        0.0006772673211573288,
+        0.0013120837726745666
+      ],
+      "baseline": "H7_GROUP_PROBE",
+      "by_family": {
+        "FAST": 0.0013061596078809666,
+        "FAST_BORDER": 0.001671328344857989,
+        "IID": -0.00029862712014078717,
+        "MODULO_ALIAS": -0.00023135482706043362,
+        "PERIOD": -5.452514736172219e-05,
+        "SLOW": 0.0007058039012590916,
+        "SLOW_BORDER": 0.0012905285605291062,
+        "WALK_TRANSFER": 0.006093212944549421
+      },
+      "candidate": "H7_TYPED_PROBE",
+      "full_gate": false,
+      "gain": 0.000997042318871039,
+      "holm": 5.883825455643951e-08,
+      "p": 1.4709563639109877e-08,
+      "score_gate": false
+    }
+  ],
+  "global": {
+    "ADD_C1": {
+      "FAST": [
+        0,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        4,
+        40
+      ],
+      "MODULO_ALIAS": [
+        13,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        16,
+        20
+      ]
+    },
+    "ADD_C2": {
+      "FAST": [
+        0,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        6,
+        40
+      ],
+      "MODULO_ALIAS": [
+        13,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        14,
+        20
+      ]
+    },
+    "ADD_C3": {
+      "FAST": [
+        0,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        5,
+        40
+      ],
+      "MODULO_ALIAS": [
+        13,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        13,
+        20
+      ]
+    },
+    "ADD_C4": {
+      "FAST": [
+        1,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        5,
+        40
+      ],
+      "MODULO_ALIAS": [
+        15,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        18,
+        20
+      ]
+    },
+    "ALL25": {
+      "FAST": [
+        0,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        4,
+        40
+      ],
+      "MODULO_ALIAS": [
+        14,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        16,
+        20
+      ]
+    },
+    "DROP_C1": {
+      "FAST": [
+        0,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        7,
+        40
+      ],
+      "MODULO_ALIAS": [
+        15,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        16,
+        20
+      ]
+    },
+    "DROP_C2": {
+      "FAST": [
+        0,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        4,
+        40
+      ],
+      "MODULO_ALIAS": [
+        14,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        16,
+        20
+      ]
+    },
+    "DROP_C3": {
+      "FAST": [
+        0,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        5,
+        40
+      ],
+      "MODULO_ALIAS": [
+        13,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        16,
+        20
+      ]
+    },
+    "DROP_C4": {
+      "FAST": [
+        0,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        5,
+        40
+      ],
+      "MODULO_ALIAS": [
+        13,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        14,
+        20
+      ]
+    },
+    "H4": {
+      "FAST": [
+        0,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        5,
+        40
+      ],
+      "MODULO_ALIAS": [
+        14,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        16,
+        20
+      ]
+    },
+    "H5_LITERAL": {
+      "FAST": [
+        0,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        5,
+        40
+      ],
+      "MODULO_ALIAS": [
+        14,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        16,
+        20
+      ]
+    },
+    "H5_NULL": {
+      "FAST": [
+        6,
+        40
+      ],
+      "FAST_BORDER": [
+        1,
+        20
+      ],
+      "IID": [
+        0,
+        40
+      ],
+      "MODULO_ALIAS": [
+        4,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        1,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        2,
+        20
+      ]
+    },
+    "H7_GROUP_PROBE": {
+      "FAST": [
+        1,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        1,
+        40
+      ],
+      "MODULO_ALIAS": [
+        5,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        18,
+        20
+      ]
+    },
+    "H7_LITERAL": {
+      "FAST": [
+        0,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        5,
+        40
+      ],
+      "MODULO_ALIAS": [
+        14,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        16,
+        20
+      ]
+    },
+    "H7_NULL": {
+      "FAST": [
+        6,
+        40
+      ],
+      "FAST_BORDER": [
+        1,
+        20
+      ],
+      "IID": [
+        0,
+        40
+      ],
+      "MODULO_ALIAS": [
+        4,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        1,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        2,
+        20
+      ]
+    },
+    "H7_TYPED_PROBE": {
+      "FAST": [
+        0,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        1,
+        40
+      ],
+      "MODULO_ALIAS": [
+        3,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        20,
+        20
+      ]
+    },
+    "META": {
+      "FAST": [
+        0,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        7,
+        40
+      ],
+      "MODULO_ALIAS": [
+        15,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        14,
+        20
+      ]
+    },
+    "PROBE_ALL_UNGROUPED": {
+      "FAST": [
+        1,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        1,
+        40
+      ],
+      "MODULO_ALIAS": [
+        5,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        18,
+        20
+      ]
+    },
+    "PROBE_META": {
+      "FAST": [
+        0,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        3,
+        40
+      ],
+      "MODULO_ALIAS": [
+        25,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        11,
+        20
+      ]
+    },
+    "SIMPLE_DUP": {
+      "FAST": [
+        0,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        6,
+        40
+      ],
+      "MODULO_ALIAS": [
+        14,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        6,
+        20
+      ]
+    },
+    "SIMPLE_PROBE": {
+      "FAST": [
+        0,
+        40
+      ],
+      "FAST_BORDER": [
+        0,
+        20
+      ],
+      "IID": [
+        3,
+        40
+      ],
+      "MODULO_ALIAS": [
+        22,
+        40
+      ],
+      "PERIOD": [
+        0,
+        20
+      ],
+      "SLOW": [
+        0,
+        40
+      ],
+      "SLOW_BORDER": [
+        0,
+        20
+      ],
+      "WALK_TRANSFER": [
+        6,
+        20
+      ]
+    }
+  },
+  "groups": {
+    "cal": 141,
+    "held": 240,
+    "null": 117,
+    "train": 112
+  },
+  "hash_checks": {
+    "DEV_INPUTS.sha256": 370,
+    "FIT_FROZEN.sha256": 2,
+    "FROZEN.sha256": 2,
+    "MANIFEST.sha256": 631,
+    "REPLAY.sha256": 4
+  },
+  "label_counts": [
+    [
+      560,
+      560,
+      560,
+      240,
+      560,
+      400,
+      560
+    ],
+    [
+      560,
+      560,
+      560,
+      240,
+      560,
+      400,
+      560
+    ],
+    [
+      560,
+      560,
+      560,
+      240,
+      560,
+      400,
+      560
+    ]
+  ],
+  "literal_grid_exact": 27,
+  "max_probability_deviation": 0.0,
+  "observation_hashes": 4032,
+  "probe_qualification": {
+    "FAST:0": {
+      "duplicate": 0,
+      "probe": 14,
+      "views": 120
+    },
+    "FAST:1": {
+      "duplicate": 2,
+      "probe": 1,
+      "views": 120
+    },
+    "FAST_BORDER:0": {
+      "duplicate": 0,
+      "probe": 5,
+      "views": 60
+    },
+    "FAST_BORDER:1": {
+      "duplicate": 0,
+      "probe": 0,
+      "views": 60
+    },
+    "IID:0": {
+      "duplicate": 0,
+      "probe": 0,
+      "views": 120
+    },
+    "IID:1": {
+      "duplicate": 1,
+      "probe": 1,
+      "views": 120
+    },
+    "MODULO_ALIAS:0": {
+      "duplicate": 2,
+      "probe": 16,
+      "views": 240
+    },
+    "MODULO_ALIAS:1": {
+      "duplicate": 4,
+      "probe": 4,
+      "views": 240
+    },
+    "PERIOD:0": {
+      "duplicate": 0,
+      "probe": 0,
+      "views": 60
+    },
+    "PERIOD:1": {
+      "duplicate": 0,
+      "probe": 0,
+      "views": 60
+    },
+    "SLOW:0": {
+      "duplicate": 1,
+      "probe": 90,
+      "views": 120
+    },
+    "SLOW:1": {
+      "duplicate": 2,
+      "probe": 1,
+      "views": 120
+    },
+    "SLOW_BORDER:0": {
+      "duplicate": 0,
+      "probe": 49,
+      "views": 60
+    },
+    "SLOW_BORDER:1": {
+      "duplicate": 0,
+      "probe": 0,
+      "views": 60
+    },
+    "WALK_TRANSFER:0": {
+      "duplicate": 0,
+      "probe": 39,
+      "views": 60
+    },
+    "WALK_TRANSFER:1": {
+      "duplicate": 0,
+      "probe": 1,
+      "views": 60
+    }
+  },
+  "rank_checks": 3828,
+  "rows_HELD": 560,
+  "saved_coefficient_prediction_grids": 189,
+  "scope": "No refit or selection. All 21\u00d79 prediction matrices reproduced from sealed coefficients and independently assembled ordered archived arrays. Qualification counts include branch-shared alias records; source intervention cost beyond scalar acquisition not modelled. Null q exchangeability not established. Exact alias structural incompatibility with simultaneous high power and low lift false alerts.",
+  "truth_checks": 28224
+}

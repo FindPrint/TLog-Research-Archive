@@ -1,0 +1,102 @@
+{
+  "C7": {
+    "dev": {
+      "clean:AVAILABLE_DESCRIPTIVE": 2,
+      "constant:REFUSED_PREFLIGHT": 2,
+      "gap:REFUSED_PREFLIGHT": 2,
+      "quantized:AVAILABLE_DESCRIPTIVE": 2
+    },
+    "fresh": {
+      "clean:AVAILABLE_DESCRIPTIVE": 2,
+      "constant:REFUSED_PREFLIGHT": 2,
+      "gap:REFUSED_PREFLIGHT": 2,
+      "quantized:AVAILABLE_DESCRIPTIVE": 2
+    },
+    "r0": {
+      "clean:AVAILABLE_DESCRIPTIVE": 2,
+      "constant:REFUSED_PREFLIGHT": 2,
+      "gap:REFUSED_PREFLIGHT": 2,
+      "quantized:AVAILABLE_DESCRIPTIVE": 2
+    }
+  },
+  "archived_seed_namespace": 7403001,
+  "assertions": 4250,
+  "fit_sha256": "cacc53a283b656b0db41396e251879a006d549e5dade3d6d31dadd88ae03d092",
+  "fresh_predictions": 36096,
+  "fresh_replay_exact": 2,
+  "gates": {
+    "H7core": {
+      "CI95": [
+        0.007598904972894512,
+        0.01459988232397591
+      ],
+      "gain": 0.010983176565394225,
+      "holm": 0.0003403235743249209,
+      "losses": 17,
+      "p": 0.0001134411914416403,
+      "passed": true,
+      "wins": 47
+    },
+    "H7red": {
+      "CI95": [
+        0.012029914932487151,
+        0.02100815373188436
+      ],
+      "gain": 0.016523285121138945,
+      "holm": 1.1125344484639449e-09,
+      "losses": 8,
+      "p": 2.781336121159862e-10,
+      "passed": true,
+      "wins": 56
+    },
+    "S_extra": {
+      "CI95": [
+        0.0015505918124768623,
+        0.02991679649154588
+      ],
+      "gain": 0.015001587927710964,
+      "holm": 0.2661543880139211,
+      "losses": 29,
+      "p": 0.2661543880139211,
+      "passed": false,
+      "wins": 35
+    },
+    "UniformExtra": {
+      "CI95": [
+        0.0017896408072179057,
+        0.006890273486307753
+      ],
+      "gain": 0.004327192210181783,
+      "holm": 0.0327657590988232,
+      "losses": 23,
+      "p": 0.0163828795494116,
+      "passed": false,
+      "wins": 41
+    }
+  },
+  "metrics": {
+    "dev": {
+      "legacy_disordered_models_affected": 0,
+      "max_abs_prediction_error": 0
+    },
+    "fresh": {
+      "legacy_disordered_models_affected": 0,
+      "max_abs_prediction_error": 0
+    },
+    "post": {
+      "legacy_disordered_models_affected": 94,
+      "max_abs_prediction_error": 0
+    }
+  },
+  "models": 94,
+  "new_seed_namespace": 7403991,
+  "posthoc_not_confirmatory": true,
+  "r0_fit_unchanged": true,
+  "raw_array_regenerations": {
+    "dev": 192,
+    "fresh": 192,
+    "r0": 192
+  },
+  "scope": "Technical correction diagnostic on old exposed reserve; independent fresh groups under same frozen generator, no refit, no changes of scientific criteria, no physical generalization.",
+  "unique_seed_tuples": 192
+}

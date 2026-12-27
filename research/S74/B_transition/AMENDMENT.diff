@@ -1,0 +1,11 @@
+--- run_R0.py	2026-12-27 14:06:47.335285792 -0500
++++ run.py	2026-12-27 14:06:47.745330714 -0500
+@@ -59,7 +59,7 @@
+  elif j==1:
+   ctrl=np.clip((.0016 if not held else .0019)*(time-ev),-.7,.27);w=rng.uniform(.8,1.1) if not held else rng.uniform(1.2,1.6);state[0]=rng.normal(0,.01,2);eps=rng.normal(size=(511,2))
+   for q in range(511):
+-   a,b=state[q];rad=a*a+b*b;state[q+1]=state[q]+DT*np.array([(ctrl[q]-rad)*a-w*b,w*a+(ctrl[q]-rad)*b])+noise*np.sqrt(DT)*eps[q]
++   a,b=state[q];rad=a*a+b*b;mu=ctrl[q];den=np.sqrt(1+rad*(np.expm1(2*mu*DT)/mu if mu!=0 else 2*DT));scale=np.exp(mu*DT)/den;co,si=np.cos(w*DT),np.sin(w*DT);state[q+1]=scale*np.array([co*a-si*b,si*a+co*b])+noise*np.sqrt(DT)*eps[q]
+   phy=np.array([phys_hopf(mu,w) for mu in ctrl]);actuals=np.flatnonzero((time>=ev)&(np.linalg.norm(state,axis=1)>.2));actual=int(actuals[0]) if len(actuals) else None
+  else:
+   tau=rng.uniform(3.,5.) if not held else rng.uniform(4.,6.);a=np.exp(-DT/tau);sigma=.09 if not held else .11

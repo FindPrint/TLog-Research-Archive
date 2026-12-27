@@ -1,0 +1,12 @@
+{
+  "scope": "Analytic 6-bit factorial compression, independent of measurement and no test labels used",
+  "tuple_count": 64,
+  "priority_codes": 7,
+  "code_sizes": [1, 1, 2, 4, 8, 16, 32],
+  "exact_tuple_success_upper_if_only_code": 0.109375,
+  "ambiguous_bit_cells": 258,
+  "all_bit_cells": 384,
+  "minimal_hamming_error": 0.3359375,
+  "minimal_brier_if_only_code": 0.16796875,
+  "note": "This bound applies exactly to the deliberately balanced factor grid and deterministic highest-active-axis compression, not arbitrary probabilistic representations or all physical systems. The chain model in this bank returns one argmax code and fixed conditional DEV centroids."
+}

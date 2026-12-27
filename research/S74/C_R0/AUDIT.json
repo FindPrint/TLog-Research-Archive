@@ -1,0 +1,536 @@
+{
+  "analytic_chain": {
+    "counts": [
+      1,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "oracle_Brier": 0.16796875
+  },
+  "assertions": 4399,
+  "field_counts": {
+    "Chain": 33,
+    "H4": 29,
+    "H5": 29,
+    "H7core": 29,
+    "H7extra": 33,
+    "H7red": 33,
+    "Pseudo00": 33,
+    "Pseudo01": 33,
+    "Pseudo02": 33,
+    "Pseudo03": 33,
+    "Pseudo04": 33,
+    "Pseudo05": 33,
+    "Pseudo06": 33,
+    "Pseudo07": 33,
+    "Pseudo08": 33,
+    "Pseudo09": 33,
+    "Pseudo10": 33,
+    "Pseudo11": 33,
+    "Pseudo12": 33,
+    "Pseudo13": 33,
+    "Pseudo14": 33,
+    "Pseudo15": 33,
+    "RAW": 29,
+    "S": 0,
+    "S_extra": 4,
+    "S_red": 4,
+    "UniformExtra": 33,
+    "UniformRed": 33,
+    "add_BoxCounting": 1,
+    "add_C1": 7,
+    "add_C2": 5,
+    "add_C3": 6,
+    "add_C4": 11,
+    "add_CorrelationD2": 1,
+    "add_DFA_Dim": 1,
+    "add_FisherInfo": 1,
+    "add_GraphDimension": 1,
+    "add_Higuchi": 1,
+    "add_Hurst": 1,
+    "add_HurstRS_Raw": 1,
+    "add_InformationD1": 1,
+    "add_Katz": 1,
+    "add_LZ76_Witness": 1,
+    "add_LevinaBickel": 1,
+    "add_LocalPCA": 1,
+    "add_MFA_Dim": 1,
+    "add_MaxLyapunov": 1,
+    "add_MultifractalDeltaAlpha": 1,
+    "add_PCAIntrinsic95": 1,
+    "add_PermutationEntropy": 1,
+    "add_Petrosian": 1,
+    "add_SampleEn": 1,
+    "add_Sevcik": 1,
+    "add_SingularityFmax": 1,
+    "add_SpectralBeta": 1,
+    "add_SpectralDimension": 1,
+    "add_SpectralDimensionBruteInfo": 1,
+    "add_SpectralR2": 1,
+    "add_SpectralRegime": 1,
+    "add_TwoNN": 1,
+    "add_VisibilityGraph": 1,
+    "remove_BoxCounting": 28,
+    "remove_C1": 22,
+    "remove_C2": 24,
+    "remove_C3": 23,
+    "remove_C4": 18,
+    "remove_CorrelationD2": 28,
+    "remove_DFA_Dim": 28,
+    "remove_FisherInfo": 28,
+    "remove_GraphDimension": 28,
+    "remove_Higuchi": 28,
+    "remove_Hurst": 28,
+    "remove_HurstRS_Raw": 28,
+    "remove_InformationD1": 28,
+    "remove_Katz": 28,
+    "remove_LZ76_Witness": 28,
+    "remove_LevinaBickel": 28,
+    "remove_LocalPCA": 28,
+    "remove_MFA_Dim": 28,
+    "remove_MaxLyapunov": 28,
+    "remove_MultifractalDeltaAlpha": 28,
+    "remove_PCAIntrinsic95": 28,
+    "remove_PermutationEntropy": 28,
+    "remove_Petrosian": 28,
+    "remove_SampleEn": 28,
+    "remove_Sevcik": 28,
+    "remove_SingularityFmax": 28,
+    "remove_SpectralBeta": 28,
+    "remove_SpectralDimension": 28,
+    "remove_SpectralDimensionBruteInfo": 28,
+    "remove_SpectralR2": 28,
+    "remove_SpectralRegime": 28,
+    "remove_TwoNN": 28,
+    "remove_VisibilityGraph": 28
+  },
+  "fits": 94,
+  "n_predictions": 36096,
+  "primary_gates": 2,
+  "stages": {
+    "DEV": {
+      "groups": 64,
+      "qualifications": {
+        "clean": [
+          "AVAILABLE_DESCRIPTIVE",
+          "AVAILABLE_DESCRIPTIVE"
+        ],
+        "constant": [
+          "REFUSED_PREFLIGHT",
+          "REFUSED_PREFLIGHT"
+        ],
+        "gap": [
+          "REFUSED_PREFLIGHT",
+          "REFUSED_PREFLIGHT"
+        ],
+        "quantized": [
+          "AVAILABLE_DESCRIPTIVE",
+          "AVAILABLE_DESCRIPTIVE"
+        ]
+      }
+    },
+    "HELD": {
+      "groups": 64,
+      "qualifications": {
+        "clean": [
+          "AVAILABLE_DESCRIPTIVE",
+          "AVAILABLE_DESCRIPTIVE"
+        ],
+        "constant": [
+          "REFUSED_PREFLIGHT",
+          "REFUSED_PREFLIGHT"
+        ],
+        "gap": [
+          "REFUSED_PREFLIGHT",
+          "REFUSED_PREFLIGHT"
+        ],
+        "quantized": [
+          "AVAILABLE_DESCRIPTIVE",
+          "AVAILABLE_DESCRIPTIVE"
+        ]
+      }
+    }
+  },
+  "weights": {
+    "Chain": {
+      "base": 1.0,
+      "extra_fields": 1.0
+    },
+    "H4": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "H5": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "H7core": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "H7extra": {
+      "base": 1.0,
+      "extra_fields": 1.0
+    },
+    "H7red": {
+      "base": 1.0,
+      "extra_fields": 1.0
+    },
+    "Pseudo00": {
+      "base": 1.0,
+      "extra_fields": 1.0
+    },
+    "Pseudo01": {
+      "base": 1.0,
+      "extra_fields": 1.0000000000000004
+    },
+    "Pseudo02": {
+      "base": 1.0,
+      "extra_fields": 1.0
+    },
+    "Pseudo03": {
+      "base": 1.0,
+      "extra_fields": 1.0000000000000002
+    },
+    "Pseudo04": {
+      "base": 1.0,
+      "extra_fields": 1.0000000000000002
+    },
+    "Pseudo05": {
+      "base": 1.0,
+      "extra_fields": 1.0000000000000002
+    },
+    "Pseudo06": {
+      "base": 1.0,
+      "extra_fields": 1.0
+    },
+    "Pseudo07": {
+      "base": 1.0,
+      "extra_fields": 1.0000000000000002
+    },
+    "Pseudo08": {
+      "base": 1.0,
+      "extra_fields": 1.0000000000000002
+    },
+    "Pseudo09": {
+      "base": 1.0,
+      "extra_fields": 1.0000000000000002
+    },
+    "Pseudo10": {
+      "base": 1.0,
+      "extra_fields": 1.0000000000000002
+    },
+    "Pseudo11": {
+      "base": 1.0,
+      "extra_fields": 1.0000000000000004
+    },
+    "Pseudo12": {
+      "base": 1.0,
+      "extra_fields": 1.0000000000000002
+    },
+    "Pseudo13": {
+      "base": 1.0,
+      "extra_fields": 1.0000000000000002
+    },
+    "Pseudo14": {
+      "base": 1.0,
+      "extra_fields": 1.0000000000000002
+    },
+    "Pseudo15": {
+      "base": 1.0,
+      "extra_fields": 1.0000000000000002
+    },
+    "RAW": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999994
+    },
+    "S": {
+      "base": 1.0,
+      "extra_fields": 0.0
+    },
+    "S_extra": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "S_red": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "UniformExtra": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999993
+    },
+    "UniformRed": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999993
+    },
+    "add_BoxCounting": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_C1": {
+      "base": 1.0,
+      "extra_fields": 1.0000000000000002
+    },
+    "add_C2": {
+      "base": 1.0,
+      "extra_fields": 1.0
+    },
+    "add_C3": {
+      "base": 1.0,
+      "extra_fields": 1.0000000000000002
+    },
+    "add_C4": {
+      "base": 1.0,
+      "extra_fields": 1.0
+    },
+    "add_CorrelationD2": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_DFA_Dim": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_FisherInfo": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_GraphDimension": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_Higuchi": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_Hurst": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_HurstRS_Raw": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_InformationD1": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_Katz": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_LZ76_Witness": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_LevinaBickel": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_LocalPCA": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_MFA_Dim": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_MaxLyapunov": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_MultifractalDeltaAlpha": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_PCAIntrinsic95": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_PermutationEntropy": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_Petrosian": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_SampleEn": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_Sevcik": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_SingularityFmax": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_SpectralBeta": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_SpectralDimension": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_SpectralDimensionBruteInfo": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_SpectralR2": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_SpectralRegime": {
+      "base": 1.0,
+      "extra_fields": 1.0000000000000002
+    },
+    "add_TwoNN": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "add_VisibilityGraph": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_BoxCounting": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_C1": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999997
+    },
+    "remove_C2": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999997
+    },
+    "remove_C3": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999996
+    },
+    "remove_C4": {
+      "base": 1.0,
+      "extra_fields": 1.0000000000000002
+    },
+    "remove_CorrelationD2": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_DFA_Dim": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_FisherInfo": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_GraphDimension": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_Higuchi": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_Hurst": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_HurstRS_Raw": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_InformationD1": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_Katz": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_LZ76_Witness": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_LevinaBickel": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_LocalPCA": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_MFA_Dim": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_MaxLyapunov": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_MultifractalDeltaAlpha": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_PCAIntrinsic95": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_PermutationEntropy": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_Petrosian": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_SampleEn": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_Sevcik": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_SingularityFmax": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_SpectralBeta": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_SpectralDimension": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_SpectralDimensionBruteInfo": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_SpectralR2": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_SpectralRegime": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_TwoNN": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    },
+    "remove_VisibilityGraph": {
+      "base": 1.0,
+      "extra_fields": 0.9999999999999998
+    }
+  }
+}
