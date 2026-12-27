@@ -1,0 +1,545 @@
+{
+  "acquisition": {
+    "P1_arm": "AB",
+    "P2_best_fixed_selected_on_DEV": [
+      "A256",
+      "B256"
+    ],
+    "P2_other_fixed_controls": [
+      "AA2",
+      "BB2"
+    ],
+    "arms": [
+      {
+        "A_reads": 128,
+        "B_reads": 128,
+        "code": 1,
+        "interval_w": 128,
+        "name": "AB",
+        "physical_attempts": 256
+      },
+      {
+        "A_reads": 256,
+        "B_reads": 0,
+        "code": 2,
+        "interval_w": 128,
+        "name": "AA2",
+        "physical_attempts": 256,
+        "type": "independent-read-noise-same-observable"
+      },
+      {
+        "A_reads": 0,
+        "B_reads": 256,
+        "code": 3,
+        "interval_w": 128,
+        "name": "BB2",
+        "physical_attempts": 256,
+        "type": "independent-read-noise-same-observable"
+      },
+      {
+        "A_reads": 256,
+        "B_reads": 0,
+        "code": 4,
+        "interval_w": 128,
+        "name": "A256",
+        "physical_attempts": 256,
+        "type": "single-sensor-fine-cadence"
+      },
+      {
+        "A_reads": 0,
+        "B_reads": 256,
+        "code": 5,
+        "interval_w": 128,
+        "name": "B256",
+        "physical_attempts": 256,
+        "type": "single-sensor-fine-cadence"
+      },
+      {
+        "A_reads": 128,
+        "B_reads": 0,
+        "code": 6,
+        "exact_copies": 128,
+        "name": "A_copy",
+        "physical_attempts": 128,
+        "type": "negative-control-not-equal-cost"
+      },
+      {
+        "A_reads_used": 128,
+        "code": 7,
+        "exact_copies": 128,
+        "name": "A_copy_discarded",
+        "physical_attempts": 256,
+        "type": "cost-wasted-control",
+        "unused_attempts": 128
+      }
+    ],
+    "copy_must_equal_Aonly_after_canonical_dedup": true,
+    "no_new_information_from_exact_copy": true,
+    "primary_budget": 256
+  },
+  "calibration": {
+    "CAL_null_lambda": 0.5,
+    "anchors": [
+      "Higuchi",
+      "TwoNN",
+      "LevinaBickel"
+    ],
+    "category_handling": "separate",
+    "f3_29": {
+      "backend": "f3",
+      "m_embed": 6,
+      "tau": "historical qualified value"
+    },
+    "minimum_reference_groups": 36,
+    "missing_center_imputation_has_separate_mask": true,
+    "no_jitter_or_extrapolation": true,
+    "nulls": {
+      "CAL_temporal_surrogates": {
+        "channel": "A",
+        "groups": 12,
+        "iaaft": 19,
+        "inference": "descriptive only; audit marginal/spectral residual, no extrapolated p",
+        "permutation": 19,
+        "selection": "first gaussian CAL seeds"
+      },
+      "group_label_permutation": {
+        "interpretation": "absence-of-association/future-leakage negative control",
+        "repetitions": 99,
+        "strata": [
+          "family",
+          "q",
+          "L"
+        ]
+      },
+      "stationary_IID_and_persistent": "STRESS; descriptive support stress, not change-point FPR"
+    },
+    "reference_unit": "independent CAL group; AB sensor and matching support/backend",
+    "signed_rank": "2*((count_less+0.5*count_equal+0.5)/(M+1))-1"
+  },
+  "consumed_reserved_seeds": 0,
+  "execution_authorized_by_this_document": false,
+  "execution_performed": false,
+  "families": {
+    "GAUSSIAN_COPULA_CUBE": {
+      "A": "sqrt(12)*(first coordinate-.5)",
+      "B": "sqrt(12)*(second coordinate-.5)",
+      "code": 2,
+      "invariant": "uniform unit cube via stationary gaussian AR transformed by Gaussian CDF",
+      "kernel": "z_next=lambda*z+sqrt(1-lambda^2)*epsilon"
+    },
+    "PRODUCT_SPHERE_HIDDEN_BLOCK": {
+      "A": "sqrt(a+1)*first coordinate block A",
+      "B": "sqrt(b+1)*first coordinate block B",
+      "code": 4,
+      "invariant": "uniform S^floor(q/2) x S^(q-floor(q/2))",
+      "kernel": "same geodesic kernel independently in each block; A block lambda=.5, B block lambda label"
+    },
+    "SPHERE": {
+      "A": "sqrt(q+1)*coordinate1",
+      "B": "sqrt(q+1)*coordinate2",
+      "code": 3,
+      "invariant": "uniform S^q",
+      "kernel": "x_next=lambda*x+sqrt(1-lambda^2)*u, uniform tangent unit u"
+    },
+    "TORUS": {
+      "A": "sqrt(2)*cos(first angle)",
+      "B": "sqrt(2)*cos(second angle)",
+      "code": 1,
+      "invariant": "q independent uniform circles",
+      "kernel": "each angle += independently signed theta",
+      "theta": "acos(lambda)"
+    }
+  },
+  "gates": {
+    "P1": {
+      "candidate": "S29",
+      "claim": "local representation utility, not new conditional information",
+      "comparators": [
+        "M29",
+        "U_best_single_DEV"
+      ]
+    },
+    "P2": {
+      "candidate": "AB",
+      "claim": "local benefit of additional complementary acquisition",
+      "comparators": [
+        "AA2",
+        "BB2",
+        "best_of_A256_B256_DEV"
+      ]
+    },
+    "P3": {
+      "candidate": "r4_log_each_size",
+      "claim": "local reference/form specificity only",
+      "comparators": "5_other_refs_log+3_other_forms_r4+baseline_without_T for each of n,w,L",
+      "geometry_gate_required": true,
+      "universal_reference_inference_permitted": false
+    }
+  },
+  "generated_data_count": 0,
+  "geometry_audit": {
+    "calibration": "FIT-only affine positive slope, same two parameters per method, guard resolution",
+    "cloud_sizes": [
+      1024,
+      2048
+    ],
+    "compare": [
+      "single TwoNN",
+      "single LB",
+      "same-estimand qualified arithmetic mean of calibrated TwoNN and LB",
+      "finite secant comparator"
+    ],
+    "gate": {
+      "absolute_tolerance": 0.5,
+      "each_HELD_family": true,
+      "maximum_mae": 0.25,
+      "minimum_coverage": 0.9,
+      "minimum_within_tolerance": 0.8
+    },
+    "groups_FIT": 72,
+    "groups_HELD": 72,
+    "integer_smooth_only_no_fractional_near4_qualification": true,
+    "methods": [
+      "two_nn_points_detail(trim=.10)",
+      "levina_bickel_cloud_detail(k=10)",
+      "positive-distance-correlation-secant(q10,q30)"
+    ],
+    "no_plateau_assumed_from_finite_secant": true,
+    "replicate_index": 0,
+    "same_cloud_same_cost_per_method": true,
+    "separate_from_scalar_acquisition": true
+  },
+  "model_capacity": {
+    "FIT_preprocessing": "median/IQR with precision guard, clip standardized values +/-20, missing flags",
+    "base_effective_df_centered_excluding_intercept": 4,
+    "base_rank_lte_4": "stop before HELD",
+    "capacity_scope": "equal effective linear df before clipping, not identical hypothesis classes",
+    "df_formula": "trace(XtX*(XtX+lambda*I)^-1)",
+    "df_match_tolerance": 1e-08,
+    "incremental_effective_df": 0.75,
+    "model": "linear Ridge probability",
+    "no_Held_hyperparameter_selection": true,
+    "probability_clip": [
+      0.001,
+      0.999
+    ],
+    "rank_zero": "common base fallback/qualification refusal",
+    "residual_base_crossfit_group_folds": 6
+  },
+  "monolith_modified": false,
+  "power_planning": {
+    "alpha_conservative_one_sided": 0.016666666666666666,
+    "assumed_paired_sd": 0.08,
+    "group_n": 216,
+    "no_sample_size_change_after_HELD": true,
+    "normal_approx_power_at_gain_0_01": 0.38,
+    "normal_approx_power_at_gain_0_02": 0.94,
+    "not_joint_gate_power": true,
+    "sensitivity_sd_0_10_power": 0.79,
+    "stop_if_DEV_paired_sd_exceeds": 0.1
+  },
+  "primary_endpoint": {
+    "P1_P2_view": "base",
+    "P3_group_aggregate": "same group mean Brier across five views",
+    "abstention": "common base or p=.5 and retain group",
+    "all_groups_denominator": true,
+    "coverage_minimum": 0.9,
+    "effect_minimum": 0.01,
+    "family_direction_guard": "positive gain in each HELD family",
+    "intersection_union": "maximum component p and minimum component gain",
+    "interval": "19999 stratified-family group bootstrap draws",
+    "metric": "paired group Brier improvement comparator minus candidate",
+    "multiplicity": {
+      "alpha": 0.05,
+      "method": "Holm",
+      "primary_tests": 3
+    },
+    "nll_guard": "candidate NLL no larger in every required comparison",
+    "paired_test": "one-sided paired group t approximation",
+    "planning_effect": 0.02
+  },
+  "protocol_id": "S67-C-P0",
+  "reference_test": {
+    "baseline_conditions_on": [
+      "d_A",
+      "d_B",
+      "n",
+      "w",
+      "L_declared",
+      "raw",
+      "mask"
+    ],
+    "comparators_per_size": 9,
+    "declared_true_D_is_oracle_diagnostic": true,
+    "forms": [
+      "log",
+      "linear_scaled_at_128",
+      "sqrt_scaled_at_128",
+      "constant_log128"
+    ],
+    "no_label_defined_by_reference4": true,
+    "primary_form": "log",
+    "primary_r": 4,
+    "proxy": "F3 TwoNN each sensor independently, no cross-field mean",
+    "refs": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "same_support_and_d_within_comparison": true,
+    "simultaneous_comparisons": 27,
+    "size_bases": [
+      "n",
+      "w_over_w0",
+      "L_declared"
+    ]
+  },
+  "representation": {
+    "common_masks_categories_for_numeric_value_duel": true,
+    "dedup_exact_relations": [
+      "Hurst vs DFA_Dim",
+      "SpectralDimensionBruteInfo vs SpectralBeta",
+      "SpectralDimension vs SpectralDimensionBruteInfo"
+    ],
+    "mean_semantics": "calibrated signed rank comparison only, never physical dimensional mean",
+    "models": [
+      "S29_separated",
+      "M29_class_balanced_calibrated_average",
+      "U_best_single_DEV",
+      "S3_anchors",
+      "M3_anchor_mean",
+      "C123",
+      "C123_C4",
+      "C123_C4_unique",
+      "C123_C4_unique_duplicate",
+      "S4_class_groups",
+      "pseudo_classes"
+    ],
+    "random_partition_controls": {
+      "if_infeasible": "report unavailable",
+      "preserve": "class sizes by primitive blocks, indivisible algebraic families, CAL missingness bins, categories separate",
+      "ranking_is_descriptive": true,
+      "select_strongest_on_DEV_only": true,
+      "target_count": 99
+    },
+    "single_candidate_set": "one of 28 numeric fields, same field chosen for A and B, or simple first-mode correlation; choose DEV only",
+    "single_selected_DEV_only": true,
+    "total_C4_removal_separate": true
+  },
+  "sampling": {
+    "base_interval_half_open": [
+      0,
+      128
+    ],
+    "count_attempted_qualified_and_missing_separately": true,
+    "directional_transfer": [
+      {
+        "test_view": "duration_x2",
+        "train_view": "duration_div2"
+      },
+      {
+        "test_view": "duration_div2",
+        "train_view": "duration_x2"
+      }
+    ],
+    "directional_transfer_interpretation": "support generalization only, never causal",
+    "first_mode_at_stride_k": "lambda^k",
+    "generator_step": 0.5,
+    "measurement_noise_sd": 0.2,
+    "measurement_quantization": {
+      "geometry_audit_unquantized": true,
+      "rule": "nearest_ties_to_even",
+      "same_all_arms": true,
+      "step": 0.000244140625
+    },
+    "no_compaction_interpolation": true,
+    "slots_max": 512,
+    "time_unit_reference": 1,
+    "views": [
+      {
+        "dt": 1,
+        "generator_slice": [
+          0,
+          256,
+          2
+        ],
+        "n": 128,
+        "name": "base",
+        "span": 127,
+        "w": 128
+      },
+      {
+        "dt": 0.5,
+        "generator_slice": [
+          0,
+          256,
+          1
+        ],
+        "n": 256,
+        "name": "cadence_x2",
+        "span": 127.5,
+        "w": 128
+      },
+      {
+        "dt": 2,
+        "generator_slice": [
+          0,
+          256,
+          4
+        ],
+        "n": 64,
+        "name": "cadence_div2",
+        "span": 126,
+        "w": 128
+      },
+      {
+        "dt": 1,
+        "generator_slice": [
+          0,
+          512,
+          2
+        ],
+        "n": 256,
+        "name": "duration_x2",
+        "span": 255,
+        "w": 256
+      },
+      {
+        "dt": 1,
+        "generator_slice": [
+          0,
+          128,
+          2
+        ],
+        "n": 64,
+        "name": "duration_div2",
+        "span": 63,
+        "w": 64
+      }
+    ]
+  },
+  "seeds_proposed_not_executed": {
+    "codes_channel": {
+      "A_noise": 2,
+      "B_noise": 3,
+      "alias": 7,
+      "geometric_cloud": 5,
+      "repeat_noise": 4,
+      "state": 1,
+      "surrogate": 6
+    },
+    "future_review_concrete_indexing_required": true,
+    "group_permutation_seed": 670992,
+    "inference_bootstrap_seed": 670991,
+    "random_partition_seed": 670993,
+    "scheme": "SeedSequence([670000,role_code,family_code,q_index,L_index,lambda_index,replicate,arm_code,channel_code])",
+    "secret_third_party_seed_optional_precommit": true,
+    "shared_latent_state_across_arms": true,
+    "state_arm_code": 0
+  },
+  "source": {
+    "s66_manifest_sha256": "b2fcd4801fbedb941e397ad1baa1bd2c3d3034a3a7ae24db38401ce6e2bca199",
+    "s66_readme_sha256": "364af288c16a0baf8556bf1e857477176c40753bcf7afcdb010c1aa89aacc9bf",
+    "sha256": "f89401dc3e894aa3c42a909b67e0fb75baa36d65d9d2024ffe09a8ec3fa70464",
+    "version": "TLog V3.2.4 candidate"
+  },
+  "splits": {
+    "ALIAS": {
+      "family": "PRODUCT_SPHERE_HIDDEN_BLOCK",
+      "included_in_primary": false,
+      "opposite_label_pairs": 24,
+      "role_code": 5
+    },
+    "CAL": {
+      "families": [
+        "TORUS",
+        "GAUSSIAN_COPULA_CUBE"
+      ],
+      "groups": 72,
+      "lambdas": [
+        0.5
+      ],
+      "replicates_per_cell": 2,
+      "role_code": 2
+    },
+    "FIT": {
+      "families": [
+        "TORUS",
+        "GAUSSIAN_COPULA_CUBE"
+      ],
+      "groups": 144,
+      "lambdas": [
+        0.35,
+        0.75
+      ],
+      "replicates_per_cell": 2,
+      "role_code": 1
+    },
+    "HELD": {
+      "families": [
+        "SPHERE",
+        "PRODUCT_SPHERE_HIDDEN_BLOCK"
+      ],
+      "groups": 216,
+      "groups_per_family": 108,
+      "groups_per_label": 108,
+      "lambdas": [
+        0.25,
+        0.65
+      ],
+      "replicates_per_cell": 3,
+      "role_code": 3
+    },
+    "STRESS": {
+      "families": [
+        "SPHERE",
+        "PRODUCT_SPHERE_HIDDEN_BLOCK"
+      ],
+      "groups_per_family_per_null": 12,
+      "groups_per_null": 24,
+      "included_in_primary": false,
+      "lambda_values": [
+        0.0,
+        0.9
+      ],
+      "role_code": 4
+    },
+    "held_families_parameters_separated": true,
+    "same_group_all_views_and_arms": true,
+    "unit": "independently generated latent group"
+  },
+  "status": "PROPOSED_REVIEW_AND_FREEZE_BEFORE_FUTURE_EXECUTION",
+  "stop_rules": [
+    "Before HELD: freeze code, manifest, actual seeds, DEV transformations, models and planned tests; missing input or unqualified model capacity stops; no HELD generated.",
+    "Before score read: exact alias/copy parity, source integrity, budget and clock checks; failure stops claim and preserves failure.",
+    "No substitution of estimator, reference, size definition, family, threshold, sample size or new analysis after HELD. Document all refusals.",
+    "Read three gates together. If P1 fails, no class/anchor-specific claim; P2/P3 independent. Secondary diagnostics require new prospective replication.",
+    "Even all three pass, no physical universality or monolith modification before independent physical replication.",
+    "Publish positive and negative findings, all frozen parameters, synthetic raw/results, exact replay and failure provenance."
+  ],
+  "target": {
+    "dynamics": "independently specified first-mode transition eigenvalue lambda at generator step .5",
+    "geometry": "local smooth support intrinsic dimension D=q, not qL or scalar embedding dimension",
+    "interpretation": "mixing/persistence, not physical phase or general stability",
+    "label": "lambda>.5",
+    "lambda_not_lyapunov": true,
+    "no_physical_truth_from_f3": true,
+    "physical_size_contract": "L noninteracting replicas, one measured cell, total local-state dimension L*q",
+    "physical_sizes_L": [
+      4,
+      16,
+      64
+    ],
+    "state_dimensions": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ]
+  }
+}

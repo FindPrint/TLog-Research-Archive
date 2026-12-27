@@ -16,13 +16,34 @@ jobs:
       NUMEXPR_NUM_THREADS: '1'
       PYTHONHASHSEED: '0'
       PYTHONDONTWRITEBYTECODE: '1'
+    defaults:
+      run:
+        working-directory: history
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout current lightweight HEAD
+        uses: actions/checkout@v4
+        with:
+          path: head
+          persist-credentials: false
+      - name: Checkout immutable S66 history
+        uses: actions/checkout@v4
+        with:
+          repository: FindPrint/TLog-Research-Archive
+          ref: efae97b02e8db79891c33d49a8e00188cff0c6e1
+          path: history
+          persist-credentials: false
+      - name: Verify historical commit pin
+        run: test "$(git rev-parse HEAD)" = efae97b02e8db79891c33d49a8e00188cff0c6e1
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -O tests/test_reproduce.py
       - run: python reproduce/reproduce.py verify
+      - name: Verify lightweight manifest and adversarial contracts
+        working-directory: head
+        run: |
+          python -O tests/test_lightweight_manifest.py
+          python reproduce/verify_lightweight.py --root . --history ../history
       - run: python -m pip install --require-hashes -r reproduce/requirements-linux-x86_64-cp312.sha256.txt
       - run: python -m pip check
       - name: Record numerical runtime
@@ -56,8 +77,24 @@ jobs:
       NUMEXPR_NUM_THREADS: '1'
       PYTHONHASHSEED: '0'
       PYTHONDONTWRITEBYTECODE: '1'
+    defaults:
+      run:
+        working-directory: history
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout current lightweight HEAD
+        uses: actions/checkout@v4
+        with:
+          path: head
+          persist-credentials: false
+      - name: Checkout immutable S66 history
+        uses: actions/checkout@v4
+        with:
+          repository: FindPrint/TLog-Research-Archive
+          ref: efae97b02e8db79891c33d49a8e00188cff0c6e1
+          path: history
+          persist-credentials: false
+      - name: Verify historical commit pin
+        run: test "$(git rev-parse HEAD)" = efae97b02e8db79891c33d49a8e00188cff0c6e1
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -83,3 +120,15 @@ jobs:
           python TLog_V3_2_4_Universel_Candidate.py --verify > "${RUNNER_TEMP}/v324-verify.json"
           python TLog_V3_2_4_Universel_Candidate.py --selftest-unified > "${RUNNER_TEMP}/v324-unified.json"
           python -c 'import json, os, pathlib; p=pathlib.Path(os.environ["RUNNER_TEMP"]); strict=lambda s: (_ for _ in ()).throw(ValueError(s)); v=json.loads((p/"v324-verify.json").read_text(),parse_constant=strict); assert v["theory_verified"] and v["sections_verified"] and v["registry_verified"] and v["full_source_seal"]["verified"]; r=json.loads((p/"v324-unified.json").read_text(),parse_constant=strict); assert r["all_passed"] is True'
+      - name: Verify current lightweight HEAD and exact dependency lock
+        working-directory: head
+        run: |
+          python reproduce/verify_lightweight.py --root . --history ../history
+          cmp reproduce/requirements-linux-x86_64-cp312.sha256.txt ../history/reproduce/requirements-linux-x86_64-cp312.sha256.txt
+          python -m pip check
+      - name: Active V3.2.4 standalone manifest and strict JSON software contract
+        working-directory: head
+        run: |
+          python TLog_V3_2_4_Universel_Candidate.py --verify > "${RUNNER_TEMP}/head-v324-verify.json"
+          python TLog_V3_2_4_Universel_Candidate.py --selftest-unified > "${RUNNER_TEMP}/head-v324-unified.json"
+          python -c 'import json, os, pathlib; p=pathlib.Path(os.environ["RUNNER_TEMP"]); strict=lambda s: (_ for _ in ()).throw(ValueError(s)); v=json.loads((p/"head-v324-verify.json").read_text(),parse_constant=strict); assert v["theory_verified"] and v["sections_verified"] and v["registry_verified"] and v["full_source_seal"]["verified"]; r=json.loads((p/"head-v324-unified.json").read_text(),parse_constant=strict); assert r["all_passed"] is True'

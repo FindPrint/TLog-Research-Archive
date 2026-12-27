@@ -1,0 +1,709 @@
+{
+  "date_utc": "2026-12-27",
+  "scope": "Unauthenticated official public GitHub API and pinned raw files. Public snapshots only, no private access, no external modification. No code identity unless byte hashes verified.",
+  "inventory_api": "https://api.github.com/users/FindPrint/repos?per_page=100&page=1&type=public",
+  "inventory_count": 24,
+  "refs_verified": 24,
+  "trees_verified": 22,
+  "repositories": [
+    {
+      "repo": "2026-11-28",
+      "canonical_url": "https://github.com/FindPrint/2026-11-28",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "ae5dcf8112efb08448bfff08003b992364b68de2",
+      "commit_url": "https://github.com/FindPrint/2026-11-28/commit/ae5dcf8112efb08448bfff08003b992364b68de2",
+      "ref_api": "https://api.github.com/repos/FindPrint/2026-11-28/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "BRANCHE_V8",
+      "version_reported": "UNIVERSAL_LOG V8.0.0",
+      "version_sources": "README.md, CITATION.cff, pyproject.toml",
+      "note": "Description V7.6.0 obsolète ; domaine-agnostique, version déclarée et non audit scientifique.",
+      "metadata_evidence": [
+        {
+          "path": "CITATION.cff",
+          "url": "https://raw.githubusercontent.com/FindPrint/2026-11-28/ae5dcf8112efb08448bfff08003b992364b68de2/CITATION.cff",
+          "status": 200,
+          "sha256": "4cfc39a9b7ba0005e85b503500febc2af75d0cbadcd4c2864737facae89ccad9"
+        },
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/2026-11-28/ae5dcf8112efb08448bfff08003b992364b68de2/README.md",
+          "status": 200,
+          "sha256": "81d1526d61961da8e101d6b8a8ba86359fd21bd9559475949ba7af6eda3f0976"
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/FindPrint/2026-11-28/ae5dcf8112efb08448bfff08003b992364b68de2/pyproject.toml",
+          "status": 200,
+          "sha256": "4a00bc767fb050e6388ae4dfec4c9b255a618f05c1e7ed08fdd84845e6219986"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/2026-11-28/git/trees/ae5dcf8112efb08448bfff08003b992364b68de2",
+      "tree_status": 200,
+      "tree_sha": "ae5dcf8112efb08448bfff08003b992364b68de2"
+    },
+    {
+      "repo": "BTC_Tlog",
+      "canonical_url": "https://github.com/FindPrint/BTC_Tlog",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "924064d8321055ffe3a99c7fd7e857a87f99c7dc",
+      "commit_url": "https://github.com/FindPrint/BTC_Tlog/commit/924064d8321055ffe3a99c7fd7e857a87f99c7dc",
+      "ref_api": "https://api.github.com/repos/FindPrint/BTC_Tlog/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "DOMAINE_FINANCE",
+      "version_reported": "Non déclarée",
+      "version_sources": "README minimal + noms notebooks BTC",
+      "note": "Exploration historique ; aucune recommandation financière.",
+      "metadata_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/BTC_Tlog/924064d8321055ffe3a99c7fd7e857a87f99c7dc/README.md",
+          "status": 200,
+          "sha256": "a77bd5eb8473560dc29807de2ba2f33df91e92403d53238553b2f4e55e44d868"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/BTC_Tlog/git/trees/924064d8321055ffe3a99c7fd7e857a87f99c7dc",
+      "tree_status": 200,
+      "tree_sha": "924064d8321055ffe3a99c7fd7e857a87f99c7dc"
+    },
+    {
+      "repo": "Canvas",
+      "canonical_url": "https://github.com/FindPrint/Canvas",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "3ed76e204fde51bc8920d54007a935b14249a072",
+      "commit_url": "https://github.com/FindPrint/Canvas/commit/3ed76e204fde51bc8920d54007a935b14249a072",
+      "ref_api": "https://api.github.com/repos/FindPrint/Canvas/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "LIEN_INCONNU",
+      "version_reported": "Non vérifiée",
+      "version_sources": "Inventory/ref seulement",
+      "note": "Ne pas considérer comme composante moteur sans preuve.",
+      "metadata_evidence": [],
+      "tree_api": null,
+      "tree_status": null,
+      "tree_sha": null
+    },
+    {
+      "repo": "Code",
+      "canonical_url": "https://github.com/FindPrint/Code",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "1ef321a9f6d0b6a98f00fbdd5a55cdc03babd50f",
+      "commit_url": "https://github.com/FindPrint/Code/commit/1ef321a9f6d0b6a98f00fbdd5a55cdc03babd50f",
+      "ref_api": "https://api.github.com/repos/FindPrint/Code/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "HISTORIQUE_MULTIDOMAINE",
+      "version_reported": "UNIVERSAL_LOG V6.2.0",
+      "version_sources": "README.md ; v6.0/v6.1/v6.2 identités SHA256 partielles",
+      "note": "Ensemble de cas multidomaines, distinct de la référence moderne.",
+      "metadata_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/Code/1ef321a9f6d0b6a98f00fbdd5a55cdc03babd50f/README.md",
+          "status": 200,
+          "sha256": "e1d3fce3df573847f161a824cdc7512bdf7e5e456db575693342a953d5aebec3"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/Code/git/trees/1ef321a9f6d0b6a98f00fbdd5a55cdc03babd50f",
+      "tree_status": 200,
+      "tree_sha": "1ef321a9f6d0b6a98f00fbdd5a55cdc03babd50f"
+    },
+    {
+      "repo": "Dissertation-",
+      "canonical_url": "https://github.com/FindPrint/Dissertation-",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "124fe21d7d7cd02f8f77c05ea39ae959a0c8f855",
+      "commit_url": "https://github.com/FindPrint/Dissertation-/commit/124fe21d7d7cd02f8f77c05ea39ae959a0c8f855",
+      "ref_api": "https://api.github.com/repos/FindPrint/Dissertation-/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "LIEN_INCONNU",
+      "version_reported": "Non déclarée",
+      "version_sources": "README minimal, PDF listés",
+      "note": "Lien scientifique précis non démontré.",
+      "metadata_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/Dissertation-/124fe21d7d7cd02f8f77c05ea39ae959a0c8f855/README.md",
+          "status": 200,
+          "sha256": "fa5c9e46fa21cac2ad469de3898604c2314a26f19642d25833f378e23280d13c"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/Dissertation-/git/trees/124fe21d7d7cd02f8f77c05ea39ae959a0c8f855",
+      "tree_status": 200,
+      "tree_sha": "124fe21d7d7cd02f8f77c05ea39ae959a0c8f855"
+    },
+    {
+      "repo": "FindPrint",
+      "canonical_url": "https://github.com/FindPrint/FindPrint",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "4f3be3f7b7fa28b4cd5bc61f5f0d9a295f4fba16",
+      "commit_url": "https://github.com/FindPrint/FindPrint/commit/4f3be3f7b7fa28b4cd5bc61f5f0d9a295f4fba16",
+      "ref_api": "https://api.github.com/repos/FindPrint/FindPrint/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "PROFIL",
+      "version_reported": "Sans version moteur",
+      "version_sources": "Description publique",
+      "note": "Profil projet, aucun moteur attesté.",
+      "metadata_evidence": [],
+      "tree_api": null,
+      "tree_status": null,
+      "tree_sha": null
+    },
+    {
+      "repo": "FindPrint-universal-log-collatz",
+      "canonical_url": "https://github.com/FindPrint/FindPrint-universal-log-collatz",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "342be55f17d8e1c93613dfb62334175aa62c8c84",
+      "commit_url": "https://github.com/FindPrint/FindPrint-universal-log-collatz/commit/342be55f17d8e1c93613dfb62334175aa62c8c84",
+      "ref_api": "https://api.github.com/repos/FindPrint/FindPrint-universal-log-collatz/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "DOMAINE_COLLATZ",
+      "version_reported": "7.60",
+      "version_sources": "README.md, CITATION.cff",
+      "note": "Branche arithmétique et 29 estimateurs ; pas V8.",
+      "metadata_evidence": [
+        {
+          "path": "CITATION.cff",
+          "url": "https://raw.githubusercontent.com/FindPrint/FindPrint-universal-log-collatz/342be55f17d8e1c93613dfb62334175aa62c8c84/CITATION.cff",
+          "status": 200,
+          "sha256": "fc1880c1a3a1e3e85c3e7f07c14ac23657d3f98df01b9ce996f51e269268108e"
+        },
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/FindPrint-universal-log-collatz/342be55f17d8e1c93613dfb62334175aa62c8c84/README.md",
+          "status": 200,
+          "sha256": "c8cb4590effb805e300feac67cf304f4b053089a5c08ffb55532ca4e1851ea3f"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/FindPrint-universal-log-collatz/git/trees/342be55f17d8e1c93613dfb62334175aa62c8c84",
+      "tree_status": 200,
+      "tree_sha": "342be55f17d8e1c93613dfb62334175aa62c8c84"
+    },
+    {
+      "repo": "pancreatic-cancer-open-data-reproducibility",
+      "canonical_url": "https://github.com/FindPrint/pancreatic-cancer-open-data-reproducibility",
+      "visibility": "public",
+      "archived": true,
+      "branch": "main",
+      "commit": "a7a98d43e942888efacac758a70caf4b13dcfc09",
+      "commit_url": "https://github.com/FindPrint/pancreatic-cancer-open-data-reproducibility/commit/a7a98d43e942888efacac758a70caf4b13dcfc09",
+      "ref_api": "https://api.github.com/repos/FindPrint/pancreatic-cancer-open-data-reproducibility/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "ARCHIVE_PDAC",
+      "version_reported": "Archivé, fusion annoncé vers tlogNext-cancer-pdac",
+      "version_sources": "README.md + archived true dans API",
+      "note": "Archive publique, aucun changement proposé.",
+      "metadata_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/pancreatic-cancer-open-data-reproducibility/a7a98d43e942888efacac758a70caf4b13dcfc09/README.md",
+          "status": 200,
+          "sha256": "6918ee9f8f205e7e45581592b98ca04e5b67bb6c674f6be123fc981b5009064e"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/pancreatic-cancer-open-data-reproducibility/git/trees/a7a98d43e942888efacac758a70caf4b13dcfc09",
+      "tree_status": 200,
+      "tree_sha": "a7a98d43e942888efacac758a70caf4b13dcfc09"
+    },
+    {
+      "repo": "pdac-systems-evidence-preclinical",
+      "canonical_url": "https://github.com/FindPrint/pdac-systems-evidence-preclinical",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "d4b329a388e8709fae737dca07a1f2d5765e0b4f",
+      "commit_url": "https://github.com/FindPrint/pdac-systems-evidence-preclinical/commit/d4b329a388e8709fae737dca07a1f2d5765e0b4f",
+      "ref_api": "https://api.github.com/repos/FindPrint/pdac-systems-evidence-preclinical/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "DOMAINE_PDAC",
+      "version_reported": "Non déclarée",
+      "version_sources": "README.md",
+      "note": "Préclinique, pas de diagnostic ni traitement.",
+      "metadata_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/pdac-systems-evidence-preclinical/d4b329a388e8709fae737dca07a1f2d5765e0b4f/README.md",
+          "status": 200,
+          "sha256": "2726c3cb0bab724a6280d78814a4cd41f0d3ce5843c6a928713cadc8ca9cdcea"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/pdac-systems-evidence-preclinical/git/trees/d4b329a388e8709fae737dca07a1f2d5765e0b4f",
+      "tree_status": 200,
+      "tree_sha": "d4b329a388e8709fae737dca07a1f2d5765e0b4f"
+    },
+    {
+      "repo": "Simulation-tlog",
+      "canonical_url": "https://github.com/FindPrint/Simulation-tlog",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "c9ff4a3e1099bb64e37279bf0028096688030f7b",
+      "commit_url": "https://github.com/FindPrint/Simulation-tlog/commit/c9ff4a3e1099bb64e37279bf0028096688030f7b",
+      "ref_api": "https://api.github.com/repos/FindPrint/Simulation-tlog/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "DOMAINE_SIMULATIONS",
+      "version_reported": "Non déclarée",
+      "version_sources": "README minimal + noms notebooks Ising/Bio/Cosmo",
+      "note": "Rôle d’après noms publics, code non comparé.",
+      "metadata_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/Simulation-tlog/c9ff4a3e1099bb64e37279bf0028096688030f7b/README.md",
+          "status": 200,
+          "sha256": "ec317d20706fc7788bbed7371a9e807c6d5f222b962c9803b9f11dc11b8e1405"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/Simulation-tlog/git/trees/c9ff4a3e1099bb64e37279bf0028096688030f7b",
+      "tree_status": 200,
+      "tree_sha": "c9ff4a3e1099bb64e37279bf0028096688030f7b"
+    },
+    {
+      "repo": "TLOG",
+      "canonical_url": "https://github.com/FindPrint/TLOG",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "092bc4baa77ebfebd4a9a94c857b42bb66a536ed",
+      "commit_url": "https://github.com/FindPrint/TLOG/commit/092bc4baa77ebfebd4a9a94c857b42bb66a536ed",
+      "ref_api": "https://api.github.com/repos/FindPrint/TLOG/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "HISTORIQUE_INDETERMINE",
+      "version_reported": "Non déclarée",
+      "version_sources": "README minimal",
+      "note": "Lien scientifique précis à établir.",
+      "metadata_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/TLOG/092bc4baa77ebfebd4a9a94c857b42bb66a536ed/README.md",
+          "status": 200,
+          "sha256": "605be80ca38ac4eeaf6f1468d82172f95c2d73b1db161782b80c3947e59af87b"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/TLOG/git/trees/092bc4baa77ebfebd4a9a94c857b42bb66a536ed",
+      "tree_status": 200,
+      "tree_sha": "092bc4baa77ebfebd4a9a94c857b42bb66a536ed"
+    },
+    {
+      "repo": "tlog-dynamics",
+      "canonical_url": "https://github.com/FindPrint/tlog-dynamics",
+      "visibility": "public",
+      "archived": false,
+      "branch": "master",
+      "commit": "fe63b81f5fd01fa5dc00b05c5ee894844476c520",
+      "commit_url": "https://github.com/FindPrint/tlog-dynamics/commit/fe63b81f5fd01fa5dc00b05c5ee894844476c520",
+      "ref_api": "https://api.github.com/repos/FindPrint/tlog-dynamics/git/ref/heads/master",
+      "ref_http": 200,
+      "category": "BRANCHE_THEORIE",
+      "version_reported": "2.6.0",
+      "version_sources": "README.md, CITATION.cff, pyproject.toml",
+      "note": "Outil distinct sur branche master ; version déclarée, pas identité V2.6 du dépôt moderne.",
+      "metadata_evidence": [
+        {
+          "path": "CITATION.cff",
+          "url": "https://raw.githubusercontent.com/FindPrint/tlog-dynamics/fe63b81f5fd01fa5dc00b05c5ee894844476c520/CITATION.cff",
+          "status": 200,
+          "sha256": "315e03d7485c558af99421553d12838f72d3156ac8a0781c02c673d9dc23c31c"
+        },
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/tlog-dynamics/fe63b81f5fd01fa5dc00b05c5ee894844476c520/README.md",
+          "status": 200,
+          "sha256": "77df2e884d06e8f0ae9aefe62f948bd313b5a586ca873a49549afe5b1f26b867"
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/FindPrint/tlog-dynamics/fe63b81f5fd01fa5dc00b05c5ee894844476c520/pyproject.toml",
+          "status": 200,
+          "sha256": "84f55948a81c17fc21321a6c7bb00c886f080dd3409c79b143e561639539bd4e"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/tlog-dynamics/git/trees/fe63b81f5fd01fa5dc00b05c5ee894844476c520",
+      "tree_status": 200,
+      "tree_sha": "fe63b81f5fd01fa5dc00b05c5ee894844476c520"
+    },
+    {
+      "repo": "TLog-Research-Archive",
+      "canonical_url": "https://github.com/FindPrint/TLog-Research-Archive",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "efae97b02e8db79891c33d49a8e00188cff0c6e1",
+      "commit_url": "https://github.com/FindPrint/TLog-Research-Archive/commit/efae97b02e8db79891c33d49a8e00188cff0c6e1",
+      "ref_api": "https://api.github.com/repos/FindPrint/TLog-Research-Archive/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "REFERENCE_MODERNE",
+      "version_reported": "V3.2.4 candidate technique S62 ; science S66",
+      "version_sources": "README.md, CITATION.cff (obsolète V3.1.0), fichier py exact",
+      "note": "Une candidate moderne, archive de résultats S66 ; pas de validité physique.",
+      "metadata_evidence": [
+        {
+          "path": "CITATION.cff",
+          "url": "https://raw.githubusercontent.com/FindPrint/TLog-Research-Archive/efae97b02e8db79891c33d49a8e00188cff0c6e1/CITATION.cff",
+          "status": 200,
+          "sha256": "ae3fd737f39b71410c56187f2de3ed594bf28e9a9537ad0979165ecf542a158b"
+        },
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/TLog-Research-Archive/efae97b02e8db79891c33d49a8e00188cff0c6e1/README.md",
+          "status": 200,
+          "sha256": "aad94c91fa3a1a9dad044b20c0d1aeb1ea73ce04f2e0e5f27f9b7edad95904e1"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/TLog-Research-Archive/git/trees/efae97b02e8db79891c33d49a8e00188cff0c6e1",
+      "tree_status": 200,
+      "tree_sha": "efae97b02e8db79891c33d49a8e00188cff0c6e1"
+    },
+    {
+      "repo": "tlogNext-cancer-pdac",
+      "canonical_url": "https://github.com/FindPrint/tlogNext-cancer-pdac",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "11433d3fe358c5c967f6013d56277bf6c8b57b01",
+      "commit_url": "https://github.com/FindPrint/tlogNext-cancer-pdac/commit/11433d3fe358c5c967f6013d56277bf6c8b57b01",
+      "ref_api": "https://api.github.com/repos/FindPrint/tlogNext-cancer-pdac/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "DOMAINE_PDAC",
+      "version_reported": "V6.2.0 travail, V6.1 référence, V6.0 historique",
+      "version_sources": "README.md et VERSION_STATUS.md ; empreinte V6.2.0 vérifiée",
+      "note": "Recherche exploratoire/préclinique seulement, aucun remède/traitement démontré.",
+      "metadata_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/tlogNext-cancer-pdac/11433d3fe358c5c967f6013d56277bf6c8b57b01/README.md",
+          "status": 200,
+          "sha256": "419fb06ac71daf3533e21f761cdf2ad11f963d21f46bf4d47819e8b48f5f9380"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/tlogNext-cancer-pdac/git/trees/11433d3fe358c5c967f6013d56277bf6c8b57b01",
+      "tree_status": 200,
+      "tree_sha": "11433d3fe358c5c967f6013d56277bf6c8b57b01"
+    },
+    {
+      "repo": "tlogNext-pdac-phase2",
+      "canonical_url": "https://github.com/FindPrint/tlogNext-pdac-phase2",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "40f2963032ad1e659ead4175377f1bdd84c49330",
+      "commit_url": "https://github.com/FindPrint/tlogNext-pdac-phase2/commit/40f2963032ad1e659ead4175377f1bdd84c49330",
+      "ref_api": "https://api.github.com/repos/FindPrint/tlogNext-pdac-phase2/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "DOMAINE_PDAC",
+      "version_reported": "Phase 2, sans version moteur unique attestée",
+      "version_sources": "README.md",
+      "note": "Dépôt de suite PDAC ; pas une version moderne générique.",
+      "metadata_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/tlogNext-pdac-phase2/40f2963032ad1e659ead4175377f1bdd84c49330/README.md",
+          "status": 200,
+          "sha256": "206b151a338489bf344195160f6615b1666ff2db1ff0a54d6614c5b8750d9de9"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/tlogNext-pdac-phase2/git/trees/40f2963032ad1e659ead4175377f1bdd84c49330",
+      "tree_status": 200,
+      "tree_sha": "40f2963032ad1e659ead4175377f1bdd84c49330"
+    },
+    {
+      "repo": "tlogNext-pipeline-actions",
+      "canonical_url": "https://github.com/FindPrint/tlogNext-pipeline-actions",
+      "visibility": "public",
+      "archived": true,
+      "branch": "main",
+      "commit": "111b1e66ce7a58fd858a894aa4b7be98f9f09737",
+      "commit_url": "https://github.com/FindPrint/tlogNext-pipeline-actions/commit/111b1e66ce7a58fd858a894aa4b7be98f9f09737",
+      "ref_api": "https://api.github.com/repos/FindPrint/tlogNext-pipeline-actions/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "ARCHIVE_PDAC",
+      "version_reported": "Archivé ; V6.2.0 fichier historique",
+      "version_sources": "README.md + archived true, identité SHA256 V6.2.0",
+      "note": "Archive workflows, fusion annoncée vers tlogNext-cancer-pdac.",
+      "metadata_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/tlogNext-pipeline-actions/111b1e66ce7a58fd858a894aa4b7be98f9f09737/README.md",
+          "status": 200,
+          "sha256": "ef688d60c7a1556946eec2b2c17c8dfea0bd9ab9b30b3e08c7caa168f65d5bf8"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/tlogNext-pipeline-actions/git/trees/111b1e66ce7a58fd858a894aa4b7be98f9f09737",
+      "tree_status": 200,
+      "tree_sha": "111b1e66ce7a58fd858a894aa4b7be98f9f09737"
+    },
+    {
+      "repo": "tlogv-universal-log",
+      "canonical_url": "https://github.com/FindPrint/tlogv-universal-log",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "4636e892e979b83078bf4d90199462d6d7717f55",
+      "commit_url": "https://github.com/FindPrint/tlogv-universal-log/commit/4636e892e979b83078bf4d90199462d6d7717f55",
+      "ref_api": "https://api.github.com/repos/FindPrint/tlogv-universal-log/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "BRANCHE_V8",
+      "version_reported": "TLogV package 1.3.0 ; UNIVERSAL_LOG 8.13.0",
+      "version_sources": "README.md, CITATION.cff, pyproject.toml, fichier py exact",
+      "note": "Deux numérotations distinctes ; V8.11.3 anciens moteurs vérifiés.",
+      "metadata_evidence": [
+        {
+          "path": "CITATION.cff",
+          "url": "https://raw.githubusercontent.com/FindPrint/tlogv-universal-log/4636e892e979b83078bf4d90199462d6d7717f55/CITATION.cff",
+          "status": 200,
+          "sha256": "ccb18db6b9e2ceddc11ab1e906c76454df45b273ec345ff29314c8c601dfcd01"
+        },
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/tlogv-universal-log/4636e892e979b83078bf4d90199462d6d7717f55/README.md",
+          "status": 200,
+          "sha256": "39efd8ce6b76dd3d08edc583314e7ca26d3d6ae0474c0f794e639df96a71b787"
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/FindPrint/tlogv-universal-log/4636e892e979b83078bf4d90199462d6d7717f55/pyproject.toml",
+          "status": 200,
+          "sha256": "0180cf92f96347926da14e2636fb7a508592c4036f23df1ad2a694d09a2e3f39"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/tlogv-universal-log/git/trees/4636e892e979b83078bf4d90199462d6d7717f55",
+      "tree_status": 200,
+      "tree_sha": "4636e892e979b83078bf4d90199462d6d7717f55"
+    },
+    {
+      "repo": "T_log-",
+      "canonical_url": "https://github.com/FindPrint/T_log-",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "64a3c0972dcd22fe88457d895f4d6b64f9d4dd01",
+      "commit_url": "https://github.com/FindPrint/T_log-/commit/64a3c0972dcd22fe88457d895f4d6b64f9d4dd01",
+      "ref_api": "https://api.github.com/repos/FindPrint/T_log-/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "HISTORIQUE_CODE",
+      "version_reported": "Pas de version courante déclarée ; fichiers V3.5, V4.4, V5.9, V6.0, V7.4",
+      "version_sources": "README minimal + arbre ; fichier nommé V4.4.2 hash distinct",
+      "note": "Noms de fichiers ne font pas preuve de versions actives.",
+      "metadata_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/T_log-/64a3c0972dcd22fe88457d895f4d6b64f9d4dd01/README.md",
+          "status": 200,
+          "sha256": "8d06854dc8e9b209ee50dacef3a2fe74495339a95ae28e5d8ecb8e8980eea366"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/T_log-/git/trees/64a3c0972dcd22fe88457d895f4d6b64f9d4dd01",
+      "tree_status": 200,
+      "tree_sha": "64a3c0972dcd22fe88457d895f4d6b64f9d4dd01"
+    },
+    {
+      "repo": "universal-log-mushroom-173-tension",
+      "canonical_url": "https://github.com/FindPrint/universal-log-mushroom-173-tension",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "a9cfc0341a42f6c2d247722e8ab41c4d21d73e8a",
+      "commit_url": "https://github.com/FindPrint/universal-log-mushroom-173-tension/commit/a9cfc0341a42f6c2d247722e8ab41c4d21d73e8a",
+      "ref_api": "https://api.github.com/repos/FindPrint/universal-log-mushroom-173-tension/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "DOMAINE_CHAMPIGNONS",
+      "version_reported": "8.11.3",
+      "version_sources": "Description + noms moteurs + SHA256 vérifiés",
+      "note": "173 espèces, campagne descriptive.",
+      "metadata_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/universal-log-mushroom-173-tension/a9cfc0341a42f6c2d247722e8ab41c4d21d73e8a/README.md",
+          "status": 200,
+          "sha256": "430cdbd369ea953018acfc95ecc177e4492a56310e95b66b806b5aa7c4dd5cb1"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/universal-log-mushroom-173-tension/git/trees/a9cfc0341a42f6c2d247722e8ab41c4d21d73e8a",
+      "tree_status": 200,
+      "tree_sha": "a9cfc0341a42f6c2d247722e8ab41c4d21d73e8a"
+    },
+    {
+      "repo": "universal-log-mushroom-tension",
+      "canonical_url": "https://github.com/FindPrint/universal-log-mushroom-tension",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "5a7ecefdb7f0e7924448e91b208d3f62c5434091",
+      "commit_url": "https://github.com/FindPrint/universal-log-mushroom-tension/commit/5a7ecefdb7f0e7924448e91b208d3f62c5434091",
+      "ref_api": "https://api.github.com/repos/FindPrint/universal-log-mushroom-tension/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "DOMAINE_CHAMPIGNONS",
+      "version_reported": "8.11.3",
+      "version_sources": "README.md",
+      "note": "Campagne grammaire descriptive distincte.",
+      "metadata_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/universal-log-mushroom-tension/5a7ecefdb7f0e7924448e91b208d3f62c5434091/README.md",
+          "status": 200,
+          "sha256": "a824e4497ce64bbb4fa6a0a349e810f50617bc7857da8579595612eb3ba5c232"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/universal-log-mushroom-tension/git/trees/5a7ecefdb7f0e7924448e91b208d3f62c5434091",
+      "tree_status": 200,
+      "tree_sha": "5a7ecefdb7f0e7924448e91b208d3f62c5434091"
+    },
+    {
+      "repo": "universal-log-research",
+      "canonical_url": "https://github.com/FindPrint/universal-log-research",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "5ddfc94c564a79910cd75bf92d5795fb59b6a785",
+      "commit_url": "https://github.com/FindPrint/universal-log-research/commit/5ddfc94c564a79910cd75bf92d5795fb59b6a785",
+      "ref_api": "https://api.github.com/repos/FindPrint/universal-log-research/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "HISTORIQUE_RECHERCHE",
+      "version_reported": "Livre blanc actif V11 ; étude V12 en assemblage ; exemple pipeline V6.0.1",
+      "version_sources": "README.md, README_V12_CURRENT.md",
+      "note": "Version de livre blanc ≠ version moteur ; plusieurs moteurs historiques.",
+      "metadata_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/universal-log-research/5ddfc94c564a79910cd75bf92d5795fb59b6a785/README.md",
+          "status": 200,
+          "sha256": "2295e462d31e81f82514d1e251ccd7fb569c2f07dd759b0c77ae495f805852fe"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/universal-log-research/git/trees/5ddfc94c564a79910cd75bf92d5795fb59b6a785",
+      "tree_status": 200,
+      "tree_sha": "5ddfc94c564a79910cd75bf92d5795fb59b6a785"
+    },
+    {
+      "repo": "universal-log-tension-grammar",
+      "canonical_url": "https://github.com/FindPrint/universal-log-tension-grammar",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "9cba6ec6bae5100a8710316338020d32314287a8",
+      "commit_url": "https://github.com/FindPrint/universal-log-tension-grammar/commit/9cba6ec6bae5100a8710316338020d32314287a8",
+      "ref_api": "https://api.github.com/repos/FindPrint/universal-log-tension-grammar/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "HISTORIQUE_GRAMMAIRE",
+      "version_reported": "8.11.3",
+      "version_sources": "README.md + SHA256 des deux moteurs",
+      "note": "Campagne grammaire contextuelle.",
+      "metadata_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/universal-log-tension-grammar/9cba6ec6bae5100a8710316338020d32314287a8/README.md",
+          "status": 200,
+          "sha256": "7fc8a3034b45dd4a3ce15176cdfb3024a8d4c9d9b8900b24fdacb5e46a07c544"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/universal-log-tension-grammar/git/trees/9cba6ec6bae5100a8710316338020d32314287a8",
+      "tree_status": 200,
+      "tree_sha": "9cba6ec6bae5100a8710316338020d32314287a8"
+    },
+    {
+      "repo": "universal-log-tlog",
+      "canonical_url": "https://github.com/FindPrint/universal-log-tlog",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "89bd6a6e03b8cc11ea6611c131c109765f312c3c",
+      "commit_url": "https://github.com/FindPrint/universal-log-tlog/commit/89bd6a6e03b8cc11ea6611c131c109765f312c3c",
+      "ref_api": "https://api.github.com/repos/FindPrint/universal-log-tlog/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "BRANCHE_THEORIE_V1",
+      "version_reported": "TLog V1.4.1",
+      "version_sources": "README.md, CITATION.cff, monolithe V1.4.1 exact",
+      "note": "Description historique V8.39 obsolète ; dossiers V8.40 historiques, pas d’identité au V3.2.4.",
+      "metadata_evidence": [
+        {
+          "path": "CITATION.cff",
+          "url": "https://raw.githubusercontent.com/FindPrint/universal-log-tlog/89bd6a6e03b8cc11ea6611c131c109765f312c3c/CITATION.cff",
+          "status": 200,
+          "sha256": "0e29e5792e45df9e5016e6b7e8bd6d65fe8b6522e7c49bb28d0de5891cd48eb3"
+        },
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/universal-log-tlog/89bd6a6e03b8cc11ea6611c131c109765f312c3c/README.md",
+          "status": 200,
+          "sha256": "93c0f62234001a4fddc2e04338b7364a17f20c75cffa57e3e1d9591b0e25c6be"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/universal-log-tlog/git/trees/89bd6a6e03b8cc11ea6611c131c109765f312c3c",
+      "tree_status": 200,
+      "tree_sha": "89bd6a6e03b8cc11ea6611c131c109765f312c3c"
+    },
+    {
+      "repo": "universal-log-v8113-calibration",
+      "canonical_url": "https://github.com/FindPrint/universal-log-v8113-calibration",
+      "visibility": "public",
+      "archived": false,
+      "branch": "main",
+      "commit": "0834036675a57d4bcd413388dcfedafeca2c2a73",
+      "commit_url": "https://github.com/FindPrint/universal-log-v8113-calibration/commit/0834036675a57d4bcd413388dcfedafeca2c2a73",
+      "ref_api": "https://api.github.com/repos/FindPrint/universal-log-v8113-calibration/git/ref/heads/main",
+      "ref_http": 200,
+      "category": "HISTORIQUE_CALIBRATION",
+      "version_reported": "8.11.3",
+      "version_sources": "README.md",
+      "note": "Campagnes MaxT/phase B/C.",
+      "metadata_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/FindPrint/universal-log-v8113-calibration/0834036675a57d4bcd413388dcfedafeca2c2a73/README.md",
+          "status": 200,
+          "sha256": "74341b6d563848fe4e1be0f537b339b18a0d83d1a315f19066e67dba4c7b3ad8"
+        }
+      ],
+      "tree_api": "https://api.github.com/repos/FindPrint/universal-log-v8113-calibration/git/trees/0834036675a57d4bcd413388dcfedafeca2c2a73",
+      "tree_status": 200,
+      "tree_sha": "0834036675a57d4bcd413388dcfedafeca2c2a73"
+    }
+  ],
+  "unverified_public_aliases": {
+    "V1Demo": {
+      "url": "https://api.github.com/repos/FindPrint/V1Demo",
+      "status": 404,
+      "error": "Not Found"
+    },
+    "V2Demo": {
+      "url": "https://api.github.com/repos/FindPrint/V2Demo",
+      "status": 404,
+      "error": "Not Found"
+    },
+    "3-Multi-domain-dynamics": {
+      "url": "https://api.github.com/repos/FindPrint/3-Multi-domain-dynamics",
+      "status": 404,
+      "error": "Not Found"
+    },
+    "Next-Domain-Cosmology": {
+      "url": "https://api.github.com/repos/FindPrint/Next-Domain-Cosmology",
+      "status": 404,
+      "error": "Not Found"
+    },
+    "solar-dynamics": {
+      "url": "https://api.github.com/repos/FindPrint/solar-dynamics",
+      "status": 404,
+      "error": "Not Found"
+    },
+    "V8": {
+      "url": "https://api.github.com/repos/FindPrint/V8",
+      "status": 404,
+      "error": "Not Found"
+    }
+  },
+  "primary_current_sha256": "f89401dc3e894aa3c42a909b67e0fb75baa36d65d9d2024ffe09a8ec3fa70464",
+  "current_commit": "efae97b02e8db79891c33d49a8e00188cff0c6e1",
+  "theory_original_sha256": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5"
+}

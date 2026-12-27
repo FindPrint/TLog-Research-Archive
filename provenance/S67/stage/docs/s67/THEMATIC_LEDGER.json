@@ -1,0 +1,2564 @@
+{
+  "claims": [
+    {
+      "claim_id": "T01",
+      "decision": "Conserver formule historique comme indice descriptif, ne pas valider r4 via reparamétrisation.",
+      "evidence_nature": "analytic_exact",
+      "scope_limit": "Hypothèse de comparaison r fixe et n dimensionless positif; n=1 donne T=0, 0<n<1 inverse signe, ln n interdit pour n≤0. Gain de modèle fini reste possible.",
+      "source_refs": [
+        {
+          "claim_id": "S07-main",
+          "source": {
+            "bytes": 13559,
+            "declared_ref": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s7_root_report_s7.md",
+            "member": "S23_payloads/resultat_s7_root_report_s7.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s7_root_report_s7.md",
+            "sha256": "ed42dac88bc189c3b8a80f69241931f3cd9fb44079253f35a99a2818eb9557c9",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S01-S08_audit.zip"
+          },
+          "stage": 7
+        },
+        {
+          "claim_id": "S24-main",
+          "source": {
+            "bytes": 6540,
+            "declared_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S24/README_AUDIT.md",
+            "member": "S37_archive/S24/README_AUDIT.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S24/README_AUDIT.md",
+            "sha256": "3dedc66e9dbc8dab3439bb114fc8778e5ba193565371622798ee1dc955a5c3bb",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S23-S28_audit.zip"
+          },
+          "stage": 24
+        },
+        {
+          "claim_id": "S34-main",
+          "source": {
+            "bytes": 15785,
+            "declared_ref": "Campagnes_S34-S37_audit.zip::S37_archive/S34/root/README_S34.md",
+            "member": "S37_archive/S34/root/README_S34.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S34-S37_audit.zip::S37_archive/S34/root/README_S34.md",
+            "sha256": "c26c54e22f3ffe6c36dc5b732dda3ee4fbe35aaaa99c10cf3c5fdf64cc1f0554",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S34-S37_audit.zip"
+          },
+          "stage": 34
+        },
+        {
+          "claim_id": "S59-main",
+          "source": {
+            "bytes": 12604,
+            "declared_ref": "README_S59.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S59.md",
+            "sha256": "385f2d182d90e24c8800c2797ed0b02f0bf93167cae29f6746434bad417765fc",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S59.md"
+          },
+          "stage": 59
+        },
+        {
+          "claim_id": "S64-main",
+          "source": {
+            "bytes": 9779,
+            "declared_ref": "README_S64.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S64.md",
+            "sha256": "13b10b37dcf4a7b313363b20b8475a3fc7d45acf10883eec337b7b8847fe08b1",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S64.md"
+          },
+          "stage": 64
+        },
+        {
+          "claim_id": "S65-main",
+          "source": {
+            "bytes": 9185,
+            "declared_ref": "README_S65.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S65.md",
+            "sha256": "b84089f850f40f6d54aefa70749bc8befe51ffb8c126ca94268d123c83b3c777",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S65.md"
+          },
+          "stage": 65
+        }
+      ],
+      "stages": [
+        7,
+        24,
+        34,
+        59,
+        64,
+        65
+      ],
+      "statement": "Pour n>1, sign T_r=sign(d−r); à n fixé, T_r est affine en d; T_r=T_4+(4−r)ln(n). Si d et n sont parents d'un modèle, ajouter T ne crée pas d'information conditionnelle.",
+      "status": "conditional_identity",
+      "theme": "d/r/n"
+    },
+    {
+      "claim_id": "T02",
+      "decision": "Préserver pont conditionnel à proposer dans texte explicatif, pas modifier T_log ni seuil opérationnel.",
+      "evidence_nature": "analytic_exact+physical_local",
+      "scope_limit": "D spatial, b=L/L0 sans dimension; n=N/N0=b^D multiplie par D. Flot marginal en D4 non nul: g(b)=g0/(1+a g0 ln b). Pas dimension de plongement ni théorie universelle.",
+      "source_refs": [
+        {
+          "claim_id": "S59-main",
+          "source": {
+            "bytes": 12604,
+            "declared_ref": "README_S59.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S59.md",
+            "sha256": "385f2d182d90e24c8800c2797ed0b02f0bf93167cae29f6746434bad417765fc",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S59.md"
+          },
+          "stage": 59
+        },
+        {
+          "claim_id": "S60-main",
+          "source": {
+            "bytes": 11344,
+            "declared_ref": "README_S60.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S60.md",
+            "sha256": "875adbab47ddf0723a7150902dd517296a6fe22aa4ceb9c345ea41812e61d8e8",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S60.md"
+          },
+          "stage": 60
+        },
+        {
+          "claim_id": "S61-main",
+          "source": {
+            "bytes": 10198,
+            "declared_ref": "README_S61.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S61.md",
+            "sha256": "983be5e8e287dc02cd6621e2d863d1c539b2fde6db2215967eb77089d9bc5c70",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S61.md"
+          },
+          "stage": 61
+        },
+        {
+          "claim_id": "S62-main",
+          "source": {
+            "bytes": 6693,
+            "declared_ref": "README_S62.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S62.md",
+            "sha256": "b3829fcf9ffb33f4e7cbcb9718f7f1121acebc7d0815d1cb1d83ef19d94e3bb9",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S62.md"
+          },
+          "stage": 62
+        }
+      ],
+      "stages": [
+        59,
+        60,
+        61,
+        62
+      ],
+      "statement": "Pour champ scalaire euclidien avec terme cinétique ∇phi au niveau arbre, y_p=D−p(D−2)/2 et D_c=2p/(p−2); p4→4, p6→3, p3→6. T(D,b)=-ln(g4(b)/g4(1)) uniquement sous loi canonique b^{4−D}.",
+      "status": "conditional_identity",
+      "theme": "canonique4"
+    },
+    {
+      "claim_id": "T03",
+      "decision": "Suspendre recherche de forme log sur petites grilles sans couplage/propagateur et échelles physiques indépendantes.",
+      "evidence_nature": "physical_local_held_reported",
+      "scope_limit": "Tailles finies, masses appariées avec incertitude, ni réfutation de RG établi ni preuve unique de log T_log. S62 deux tailles insuffisantes et nuisance z modifie pente.",
+      "source_refs": [
+        {
+          "claim_id": "S59-main",
+          "source": {
+            "bytes": 12604,
+            "declared_ref": "README_S59.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S59.md",
+            "sha256": "385f2d182d90e24c8800c2797ed0b02f0bf93167cae29f6746434bad417765fc",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S59.md"
+          },
+          "stage": 59
+        },
+        {
+          "claim_id": "S60-main",
+          "source": {
+            "bytes": 11344,
+            "declared_ref": "README_S60.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S60.md",
+            "sha256": "875adbab47ddf0723a7150902dd517296a6fe22aa4ceb9c345ea41812e61d8e8",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S60.md"
+          },
+          "stage": 60
+        },
+        {
+          "claim_id": "S61-main",
+          "source": {
+            "bytes": 10198,
+            "declared_ref": "README_S61.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S61.md",
+            "sha256": "983be5e8e287dc02cd6621e2d863d1c539b2fde6db2215967eb77089d9bc5c70",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S61.md"
+          },
+          "stage": 61
+        },
+        {
+          "claim_id": "S62-main",
+          "source": {
+            "bytes": 6693,
+            "declared_ref": "README_S62.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S62.md",
+            "sha256": "b3829fcf9ffb33f4e7cbcb9718f7f1121acebc7d0815d1cb1d83ef19d94e3bb9",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S62.md"
+          },
+          "stage": 62
+        }
+      ],
+      "stages": [
+        59,
+        60,
+        61,
+        62
+      ],
+      "statement": "S59 susceptibilité4D : MAE lnχ L² .155636 contre log .031485 et puissance libre .026061; IC contre puissance inclut0. S60 pente4D HELD −.4247 IC[−1.0129,.1642]; S61 tailles L20/L24 +.1065 IC[−.5694,.7927].",
+      "status": "negative_transfer",
+      "theme": "identification physique du logarithme"
+    },
+    {
+      "claim_id": "T04",
+      "decision": "Régistre d'estimands et gardes; pas addition/arbitrage arbitraire de dimensions.",
+      "evidence_nature": "analytic_exact+local_held_reported",
+      "scope_limit": "Dimension du support, de mesure, du nuage de plongement, de graphe, PCA et spectre ne sont pas interchangeables; dimension physique D n'est pas d instrumentale.",
+      "source_refs": [
+        {
+          "claim_id": "S43-main",
+          "source": {
+            "bytes": 30929,
+            "declared_ref": "README_S43.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S43.md",
+            "sha256": "20e6e8c21a3ef6c8ac9436a17f858fc65e4e2fbd4121eb711d7c939a390773af",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S43.md"
+          },
+          "stage": 43
+        },
+        {
+          "claim_id": "S59-main",
+          "source": {
+            "bytes": 12604,
+            "declared_ref": "README_S59.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S59.md",
+            "sha256": "385f2d182d90e24c8800c2797ed0b02f0bf93167cae29f6746434bad417765fc",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S59.md"
+          },
+          "stage": 59
+        },
+        {
+          "claim_id": "S66-main",
+          "source": {
+            "bytes": 8133,
+            "declared_ref": "README_S66.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S66.md",
+            "sha256": "364af288c16a0baf8556bf1e857477176c40753bcf7afcdb010c1aa89aacc9bf",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S66.md"
+          },
+          "stage": 66
+        }
+      ],
+      "stages": [
+        43,
+        59,
+        66
+      ],
+      "statement": "Même objet Cantor biaisé peut avoir D0=4.5, D1=3.91476, D2=3.63703; donc seuil4 dépend de la grandeur. IID m6→3 change signe172/180 S59; S66 m3→6 signe TwoNN87/104, LB84/104,D2 100/104.",
+      "status": "counterexample",
+      "theme": "dimensions multiples"
+    },
+    {
+      "claim_id": "T05",
+      "decision": "Exiger référence dynamique indépendante et préciser cible avant dénomination de régime.",
+      "evidence_nature": "analytic_exact+local_held_reported",
+      "scope_limit": "Pente de croissance locale à horizon/support donné ≠ exposant physique global; exemples ne réfutent pas toute application locale.",
+      "source_refs": [
+        {
+          "claim_id": "S39-main",
+          "source": {
+            "bytes": 2051087,
+            "declared_ref": "TLog_Recherche_Notes_Cumulatives_S39_Public.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "TLog_Recherche_Notes_Cumulatives_S39_Public.md",
+            "sha256": "7d62e736181a0b5330ef50d8b1b53d2eae83be5e10095f1f5b3d4ec5065c927f",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/TLog_Recherche_Notes_Cumulatives_S39_Public.md"
+          },
+          "stage": 39
+        },
+        {
+          "claim_id": "S43-main",
+          "source": {
+            "bytes": 30929,
+            "declared_ref": "README_S43.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S43.md",
+            "sha256": "20e6e8c21a3ef6c8ac9436a17f858fc65e4e2fbd4121eb711d7c939a390773af",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S43.md"
+          },
+          "stage": 43
+        },
+        {
+          "claim_id": "S56-main",
+          "source": {
+            "bytes": 20855,
+            "declared_ref": "README_S56.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S56.md",
+            "sha256": "89e8dfbddd999ca5e49f9b35cb04da794a98d069f9f036a3fe0fbdb54d590414",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S56.md"
+          },
+          "stage": 56
+        },
+        {
+          "claim_id": "S59-main",
+          "source": {
+            "bytes": 12604,
+            "declared_ref": "README_S59.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S59.md",
+            "sha256": "385f2d182d90e24c8800c2797ed0b02f0bf93167cae29f6746434bad417765fc",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S59.md"
+          },
+          "stage": 59
+        },
+        {
+          "claim_id": "S66-main",
+          "source": {
+            "bytes": 8133,
+            "declared_ref": "README_S66.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S66.md",
+            "sha256": "364af288c16a0baf8556bf1e857477176c40753bcf7afcdb010c1aa89aacc9bf",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S66.md"
+          },
+          "stage": 66
+        }
+      ],
+      "stages": [
+        39,
+        43,
+        56,
+        59,
+        66
+      ],
+      "statement": "Même dimension et stabilité différente, même observation alias; Lorenz/Hénon peuvent être chaotiques à faible dimension; S56 OU contraction vraie −2/s mais pente locale positive≈2/s. S66 q seuil quelconque ne sépare pas λ (48/96 erreurs),0/139 portes.",
+      "status": "counterexample",
+      "theme": "dimension vs dynamique"
+    },
+    {
+      "claim_id": "T06",
+      "decision": "Conserver w et q séparés; jamais remplacer n de la théorie par quantité arbitraire sans test.",
+      "evidence_nature": "local_held_reported+analytic_exact",
+      "scope_limit": "Nombre brut, taille physique, durée, cadence, support réellement retenu, résolution, n_eff propre à estimand distincts. Ne pas traiter tout n_eff comme effectif universel.",
+      "source_refs": [
+        {
+          "claim_id": "S27-main",
+          "source": {
+            "bytes": 24164,
+            "declared_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S27/root/README_S27.md",
+            "member": "S37_archive/S27/root/README_S27.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S27/root/README_S27.md",
+            "sha256": "bf15d88acb7b2b5c24d5c5d661a8dd65309cfba2ef3ee69d5d8763c2d343b816",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S23-S28_audit.zip"
+          },
+          "stage": 27
+        },
+        {
+          "claim_id": "S28-main",
+          "source": {
+            "bytes": 23326,
+            "declared_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S28/root/README_S28.md",
+            "member": "S37_archive/S28/root/README_S28.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S28/root/README_S28.md",
+            "sha256": "a111e09b1902be4c73b94866e958115c3a93b0461bc80e422434f7690784f3b7",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S23-S28_audit.zip"
+          },
+          "stage": 28
+        },
+        {
+          "claim_id": "S51-main",
+          "source": {
+            "bytes": 11161,
+            "declared_ref": "README_S51.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S51.md",
+            "sha256": "2558d15378c6694ea83302500d74daabe5c41567c7da537872745119b8a3cf72",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S51.md"
+          },
+          "stage": 51
+        },
+        {
+          "claim_id": "S53-main",
+          "source": {
+            "bytes": 11605,
+            "declared_ref": "README_S53.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S53.md",
+            "sha256": "ea40cae8658cb79c149f9153e9e6529f28f8a58190089037091acf95288f100f",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S53.md"
+          },
+          "stage": 53
+        },
+        {
+          "claim_id": "S59-main",
+          "source": {
+            "bytes": 12604,
+            "declared_ref": "README_S59.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S59.md",
+            "sha256": "385f2d182d90e24c8800c2797ed0b02f0bf93167cae29f6746434bad417765fc",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S59.md"
+          },
+          "stage": 59
+        },
+        {
+          "claim_id": "S64-main",
+          "source": {
+            "bytes": 9779,
+            "declared_ref": "README_S64.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S64.md",
+            "sha256": "13b10b37dcf4a7b313363b20b8475a3fc7d45acf10883eec337b7b8847fe08b1",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S64.md"
+          },
+          "stage": 64
+        },
+        {
+          "claim_id": "S65-main",
+          "source": {
+            "bytes": 9185,
+            "declared_ref": "README_S65.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S65.md",
+            "sha256": "b84089f850f40f6d54aefa70749bc8befe51ffb8c126ca94268d123c83b3c777",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S65.md"
+          },
+          "stage": 65
+        },
+        {
+          "claim_id": "S66-main",
+          "source": {
+            "bytes": 8133,
+            "declared_ref": "README_S66.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S66.md",
+            "sha256": "364af288c16a0baf8556bf1e857477176c40753bcf7afcdb010c1aa89aacc9bf",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S66.md"
+          },
+          "stage": 66
+        }
+      ],
+      "stages": [
+        27,
+        28,
+        51,
+        53,
+        59,
+        64,
+        65,
+        66
+      ],
+      "statement": "S66 même durée B256→B_mid_coarse3408/3596 champs diffèrent (r4 96/512 signes), même n B256→B_long_coarse3379/3598 (51/512). Affine 0/3599. S65 même n80 mais durée/cadence changée12/60 signes.",
+      "status": "counterexample",
+      "theme": "n observation/w fenêtre"
+    },
+    {
+      "claim_id": "T07",
+      "decision": "Ne pas multiplier orientations/combinaisons comme preuves indépendantes; toute information nouvelle requiert observation supplémentaire.",
+      "evidence_nature": "analytic_exact+methodological_audit",
+      "scope_limit": "Seules différences simples sur même support, pas généralisation à tous résidus calibrés hétérogènes. Relation d'ordre supérieur peut être invisible aux marges mais présente dans joint complet.",
+      "source_refs": [
+        {
+          "claim_id": "S04-main",
+          "source": {
+            "bytes": 17412,
+            "declared_ref": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s4_root_report_s4.md",
+            "member": "S23_payloads/resultat_s4_root_report_s4.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s4_root_report_s4.md",
+            "sha256": "bedda067fef30f796cbc6c9ef3f972c685a5201ba3e9e96fc2329876ff01ed98",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S01-S08_audit.zip"
+          },
+          "stage": 4
+        },
+        {
+          "claim_id": "S15-main",
+          "source": {
+            "bytes": 16677,
+            "declared_ref": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s15_root_REPORT_S15.md",
+            "member": "S23_payloads/resultat_s15_root_REPORT_S15.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s15_root_REPORT_S15.md",
+            "sha256": "cf8810f2efd1723d0032dce4399a67cc5f5837bef0bf459710a3af621e7b79f6",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S09-S16_audit.zip"
+          },
+          "stage": 15
+        },
+        {
+          "claim_id": "S20-main",
+          "source": {
+            "bytes": 13661,
+            "declared_ref": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s20_root_REPORT_S20.md",
+            "member": "S23_payloads/resultat_s20_root_REPORT_S20.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s20_root_REPORT_S20.md",
+            "sha256": "fd340f927f6a1cc15eed76017bc42e344f78f19022e71c316798605f806d194a",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S17-S23_audit.zip"
+          },
+          "stage": 20
+        },
+        {
+          "claim_id": "S42-main",
+          "source": {
+            "bytes": 16249,
+            "declared_ref": "README_S42.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S42.md",
+            "sha256": "474fdad30b4f08843ed53229daf5dab3f23a899e3173634ced92116f1dbc76f8",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S42.md"
+          },
+          "stage": 42
+        },
+        {
+          "claim_id": "S43-main",
+          "source": {
+            "bytes": 30929,
+            "declared_ref": "README_S43.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S43.md",
+            "sha256": "20e6e8c21a3ef6c8ac9436a17f858fc65e4e2fbd4121eb711d7c939a390773af",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S43.md"
+          },
+          "stage": 43
+        },
+        {
+          "claim_id": "S50-main",
+          "source": {
+            "bytes": 21567,
+            "declared_ref": "README_S50.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S50.md",
+            "sha256": "1ad36985a09524a73e75b1ef50c79d170d873ac4cff755378e81223e6d3f77b1",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S50.md"
+          },
+          "stage": 50
+        },
+        {
+          "claim_id": "S64-main",
+          "source": {
+            "bytes": 9779,
+            "declared_ref": "README_S64.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S64.md",
+            "sha256": "13b10b37dcf4a7b313363b20b8475a3fc7d45acf10883eec337b7b8847fe08b1",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S64.md"
+          },
+          "stage": 64
+        }
+      ],
+      "stages": [
+        4,
+        15,
+        20,
+        42,
+        43,
+        50,
+        64
+      ],
+      "statement": "Si C=f(X,D) et D calibration connue, I(Y;C|X,D)=0; 28 numériques: 756 différences orientées de rang≤27; 7 échelles42 différences rang≤6. HARTH S50 six contrastes rang3, Ridge prédictions à≈1e−14.",
+      "status": "conditional_identity",
+      "theme": "redondance des flux dérivés"
+    },
+    {
+      "claim_id": "T08",
+      "decision": "Préserver C4 témoin typé, utiliser ablations ajout/retrait et pseudo-groupes, ne pas créer C5 ni promouvoir C4 comme preuve de chaos.",
+      "evidence_nature": "local_held_reported+transfer_reported+retrospective_reported",
+      "scope_limit": "C4 11 témoins (dans F25 registre7/5/6/11), dont SpectralRegime catégoriel, distincte de l'ancre spectrale et porte C4. Redondances Hurst=2−DFA (selon backend), SpectralDimensionBrute=(5−β)/2. Aucun test global établit inutilité universelle.",
+      "source_refs": [
+        {
+          "claim_id": "S43-main",
+          "source": {
+            "bytes": 30929,
+            "declared_ref": "README_S43.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S43.md",
+            "sha256": "20e6e8c21a3ef6c8ac9436a17f858fc65e4e2fbd4121eb711d7c939a390773af",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S43.md"
+          },
+          "stage": 43
+        },
+        {
+          "claim_id": "S44-main",
+          "source": {
+            "bytes": 26024,
+            "declared_ref": "README_S44.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S44.md",
+            "sha256": "eb9a082b3dd205011a1688454023e2fb2510ec1b074294610bd19a4515a7623e",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S44.md"
+          },
+          "stage": 44
+        },
+        {
+          "claim_id": "S45-main",
+          "source": {
+            "bytes": 34043,
+            "declared_ref": "README_S45.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S45.md",
+            "sha256": "19b24a21350f7925dbead6d16fbb1bfea3f52640a1b6c32f535dae4afbda6f2e",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S45.md"
+          },
+          "stage": 45
+        },
+        {
+          "claim_id": "S47-main",
+          "source": {
+            "bytes": 20531,
+            "declared_ref": "README_S47.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S47.md",
+            "sha256": "d2261a1426e1c96cafd87603ce966b19c8c483f7cb9bf39d6af5258c9846c126",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S47.md"
+          },
+          "stage": 47
+        },
+        {
+          "claim_id": "S48-main",
+          "source": {
+            "bytes": 13728,
+            "declared_ref": "README_S48.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S48.md",
+            "sha256": "910f49a3fcef4718727348ea87f96a3250aa789e6d263e0909c770be9d71377b",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S48.md"
+          },
+          "stage": 48
+        },
+        {
+          "claim_id": "S49-main",
+          "source": {
+            "bytes": 12077,
+            "declared_ref": "README_S49.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S49.md",
+            "sha256": "98805818c716cf08811a5491cc4a59a7d7ea98bebc367056e74737ea2bf1fcc7",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S49.md"
+          },
+          "stage": 49
+        },
+        {
+          "claim_id": "S50-main",
+          "source": {
+            "bytes": 21567,
+            "declared_ref": "README_S50.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S50.md",
+            "sha256": "1ad36985a09524a73e75b1ef50c79d170d873ac4cff755378e81223e6d3f77b1",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S50.md"
+          },
+          "stage": 50
+        },
+        {
+          "claim_id": "S53-main",
+          "source": {
+            "bytes": 11605,
+            "declared_ref": "README_S53.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S53.md",
+            "sha256": "ea40cae8658cb79c149f9153e9e6529f28f8a58190089037091acf95288f100f",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S53.md"
+          },
+          "stage": 53
+        },
+        {
+          "claim_id": "S54-main",
+          "source": {
+            "bytes": 19236,
+            "declared_ref": "README_S54.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S54.md",
+            "sha256": "fc35f400baeac096f6c3055a47b026c5eaf4e544d07246f64ec7ba7dab1e5125",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S54.md"
+          },
+          "stage": 54
+        },
+        {
+          "claim_id": "S55-main",
+          "source": {
+            "bytes": 14168,
+            "declared_ref": "README_S55.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S55.md",
+            "sha256": "efd673246881ed2733bddb8f4d995e421ed36576342717c4929cd523829350d1",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S55.md"
+          },
+          "stage": 55
+        },
+        {
+          "claim_id": "S56-main",
+          "source": {
+            "bytes": 20855,
+            "declared_ref": "README_S56.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S56.md",
+            "sha256": "89e8dfbddd999ca5e49f9b35cb04da794a98d069f9f036a3fe0fbdb54d590414",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S56.md"
+          },
+          "stage": 56
+        },
+        {
+          "claim_id": "S58-main",
+          "source": {
+            "bytes": 10388,
+            "declared_ref": "README_S58.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S58.md",
+            "sha256": "4bd59778ea3044175c4c0f86e15b66ea2e1c97939b97499c4d743676bcee9a7e",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S58.md"
+          },
+          "stage": 58
+        },
+        {
+          "claim_id": "S59-main",
+          "source": {
+            "bytes": 12604,
+            "declared_ref": "README_S59.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S59.md",
+            "sha256": "385f2d182d90e24c8800c2797ed0b02f0bf93167cae29f6746434bad417765fc",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S59.md"
+          },
+          "stage": 59
+        },
+        {
+          "claim_id": "S63-main",
+          "source": {
+            "bytes": 6089,
+            "declared_ref": "README_S63_PILOT.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S63_PILOT.md",
+            "sha256": "5266f5271083f359f530c5fc419c9379d11d013738bbe076d7c0e70107dfac3f",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S63_PILOT.md"
+          },
+          "stage": 63
+        },
+        {
+          "claim_id": "S64-main",
+          "source": {
+            "bytes": 9779,
+            "declared_ref": "README_S64.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S64.md",
+            "sha256": "13b10b37dcf4a7b313363b20b8475a3fc7d45acf10883eec337b7b8847fe08b1",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S64.md"
+          },
+          "stage": 64
+        },
+        {
+          "claim_id": "S65-main",
+          "source": {
+            "bytes": 9185,
+            "declared_ref": "README_S65.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S65.md",
+            "sha256": "b84089f850f40f6d54aefa70749bc8befe51ffb8c126ca94268d123c83b3c777",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S65.md"
+          },
+          "stage": 65
+        },
+        {
+          "claim_id": "S66-main",
+          "source": {
+            "bytes": 8133,
+            "declared_ref": "README_S66.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S66.md",
+            "sha256": "364af288c16a0baf8556bf1e857477176c40753bcf7afcdb010c1aa89aacc9bf",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S66.md"
+          },
+          "stage": 66
+        }
+      ],
+      "stages": [
+        43,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        53,
+        54,
+        55,
+        56,
+        58,
+        59,
+        63,
+        64,
+        65,
+        66
+      ],
+      "statement": "C4 brute favorable local Ridge S43 et S44 mais IC/second modèle insuffisants; EMG/TaiChi négatif, S48 0/8, S54 réplique S53 non confirmée 1/12 C4. HARTH m4=0 343/354 via catégories; S66 ajout C4 à C123 dégrade LR7.46%,ET3.17%.",
+      "status": "negative_transfer",
+      "theme": "C4 locale et spécificité"
+    },
+    {
+      "claim_id": "T09",
+      "decision": "Libellé pente locale/support, ne pas annoncer exposant physique.",
+      "evidence_nature": "transfer_reported+analytic_exact",
+      "scope_limit": "Labels d'activité et instruments différents; horizons physiques connus; résultat prédictif local non mesure Lyapunov vrai ni mécanisme causal.",
+      "source_refs": [
+        {
+          "claim_id": "S54-main",
+          "source": {
+            "bytes": 19236,
+            "declared_ref": "README_S54.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S54.md",
+            "sha256": "fc35f400baeac096f6c3055a47b026c5eaf4e544d07246f64ec7ba7dab1e5125",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S54.md"
+          },
+          "stage": 54
+        },
+        {
+          "claim_id": "S55-main",
+          "source": {
+            "bytes": 14168,
+            "declared_ref": "README_S55.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S55.md",
+            "sha256": "efd673246881ed2733bddb8f4d995e421ed36576342717c4929cd523829350d1",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S55.md"
+          },
+          "stage": 55
+        },
+        {
+          "claim_id": "S56-main",
+          "source": {
+            "bytes": 20855,
+            "declared_ref": "README_S56.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S56.md",
+            "sha256": "89e8dfbddd999ca5e49f9b35cb04da794a98d069f9f036a3fe0fbdb54d590414",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S56.md"
+          },
+          "stage": 56
+        },
+        {
+          "claim_id": "S57-main",
+          "source": {
+            "bytes": 8794,
+            "declared_ref": "README_S57.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S57.md",
+            "sha256": "a5828736fe481acf362c2a7825e084ba6822c17c5750d494cd2dbb8f9500a301",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S57.md"
+          },
+          "stage": 57
+        }
+      ],
+      "stages": [
+        54,
+        55,
+        56,
+        57
+      ],
+      "statement": "HAPT LR .03887→.01831 et MotionSense gains .24s; HAPT déjà S19–23, pas corpus inédit; horizon physique WISDM .60s apparié ne transfère pas. HAR70+0/8 et retrait LY garde gain exploratoire 29.",
+      "status": "local_not_specific",
+      "theme": "croissance locale"
+    },
+    {
+      "claim_id": "T10",
+      "decision": "Ne pas imposer interdiction absolue; si un seul duel futur, comparer moyenne qualifiée vs vecteur à même budget/capacité, signes/disponibilité conservés.",
+      "evidence_nature": "analytic_exact+local_held_reported+retrospective_reported",
+      "scope_limit": "Moyenne de métrique sur unités indépendantes ≠ moyenne temporelle (filtre; deux lectures vs une, pas budget égal) ≠ moyenne d'estimands/ancres. Une mesure homogène peut être moyennée avec covariance justifiée. Aucune comparaison confirmatoire globale des fusions interclasses.",
+      "source_refs": [
+        {
+          "claim_id": "S24-main",
+          "source": {
+            "bytes": 6540,
+            "declared_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S24/README_AUDIT.md",
+            "member": "S37_archive/S24/README_AUDIT.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S24/README_AUDIT.md",
+            "sha256": "3dedc66e9dbc8dab3439bb114fc8778e5ba193565371622798ee1dc955a5c3bb",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S23-S28_audit.zip"
+          },
+          "stage": 24
+        },
+        {
+          "claim_id": "S39-main",
+          "source": {
+            "bytes": 2051087,
+            "declared_ref": "TLog_Recherche_Notes_Cumulatives_S39_Public.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "TLog_Recherche_Notes_Cumulatives_S39_Public.md",
+            "sha256": "7d62e736181a0b5330ef50d8b1b53d2eae83be5e10095f1f5b3d4ec5065c927f",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/TLog_Recherche_Notes_Cumulatives_S39_Public.md"
+          },
+          "stage": 39
+        },
+        {
+          "claim_id": "S46-main",
+          "source": {
+            "bytes": 16265,
+            "declared_ref": "README_S46.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S46.md",
+            "sha256": "48be50ec93d1153bc3ba481640e4d76535033264dd03676852eeff80189bd0ce",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S46.md"
+          },
+          "stage": 46
+        },
+        {
+          "claim_id": "S48-main",
+          "source": {
+            "bytes": 13728,
+            "declared_ref": "README_S48.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S48.md",
+            "sha256": "910f49a3fcef4718727348ea87f96a3250aa789e6d263e0909c770be9d71377b",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S48.md"
+          },
+          "stage": 48
+        },
+        {
+          "claim_id": "S49-main",
+          "source": {
+            "bytes": 12077,
+            "declared_ref": "README_S49.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S49.md",
+            "sha256": "98805818c716cf08811a5491cc4a59a7d7ea98bebc367056e74737ea2bf1fcc7",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S49.md"
+          },
+          "stage": 49
+        },
+        {
+          "claim_id": "S50-main",
+          "source": {
+            "bytes": 21567,
+            "declared_ref": "README_S50.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S50.md",
+            "sha256": "1ad36985a09524a73e75b1ef50c79d170d873ac4cff755378e81223e6d3f77b1",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S50.md"
+          },
+          "stage": 50
+        },
+        {
+          "claim_id": "S61-main",
+          "source": {
+            "bytes": 10198,
+            "declared_ref": "README_S61.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S61.md",
+            "sha256": "983be5e8e287dc02cd6621e2d863d1c539b2fde6db2215967eb77089d9bc5c70",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S61.md"
+          },
+          "stage": 61
+        },
+        {
+          "claim_id": "S66-main",
+          "source": {
+            "bytes": 8133,
+            "declared_ref": "README_S66.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S66.md",
+            "sha256": "364af288c16a0baf8556bf1e857477176c40753bcf7afcdb010c1aa89aacc9bf",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S66.md"
+          },
+          "stage": 66
+        }
+      ],
+      "stages": [
+        24,
+        39,
+        46,
+        48,
+        49,
+        50,
+        61,
+        66
+      ],
+      "statement": "S61 exact-centred 64 mondes: moyennes par niveau toutes nulles, VAR32/32 mais faux18–20/32 dérives lisses. S66 longue moyenne LR+29 .12717 vs décim .08795/.07529 inverse pour LR simple .05637 vs .07547/.07129.",
+      "status": "counterexample+local_mixed",
+      "theme": "moyennes et agrégation"
+    },
+    {
+      "claim_id": "T11",
+      "decision": "Conserver joint synchronisé, étalons exacts; pas nouveau régime sans référence indépendante.",
+      "evidence_nature": "analytic_exact+local_held_reported",
+      "scope_limit": "Complément par rapport à résumé, non nouvelle information au-delà du joint, non C5 et non ordre4=dimension critique4; facteur caché/selection peut imiter interaction.",
+      "source_refs": [
+        {
+          "claim_id": "S05-main",
+          "source": {
+            "bytes": 21784,
+            "declared_ref": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s5_root_report_s5.md",
+            "member": "S23_payloads/resultat_s5_root_report_s5.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s5_root_report_s5.md",
+            "sha256": "bf396208c419bdcb07c49e7d93c88560b70ad858b85de2bda0f3813f394d3dfb",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S01-S08_audit.zip"
+          },
+          "stage": 5
+        },
+        {
+          "claim_id": "S06-main",
+          "source": {
+            "bytes": 19118,
+            "declared_ref": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s6_root_report_s6.md",
+            "member": "S23_payloads/resultat_s6_root_report_s6.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s6_root_report_s6.md",
+            "sha256": "dc9e1e1278a7560a6ca9adafc6538a2d0c618dcacd132eb9e2e25d4bf33b634c",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S01-S08_audit.zip"
+          },
+          "stage": 6
+        },
+        {
+          "claim_id": "S07-main",
+          "source": {
+            "bytes": 13559,
+            "declared_ref": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s7_root_report_s7.md",
+            "member": "S23_payloads/resultat_s7_root_report_s7.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s7_root_report_s7.md",
+            "sha256": "ed42dac88bc189c3b8a80f69241931f3cd9fb44079253f35a99a2818eb9557c9",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S01-S08_audit.zip"
+          },
+          "stage": 7
+        },
+        {
+          "claim_id": "S16-main",
+          "source": {
+            "bytes": 21175,
+            "declared_ref": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s16_root_REPORT_S16.md",
+            "member": "S23_payloads/resultat_s16_root_REPORT_S16.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s16_root_REPORT_S16.md",
+            "sha256": "7a8e13a5be7deb165dae87f6d86bff28d883e8a47ab7e186d3430e9ba2f0e313",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S09-S16_audit.zip"
+          },
+          "stage": 16
+        },
+        {
+          "claim_id": "S17-main",
+          "source": {
+            "bytes": 25421,
+            "declared_ref": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s17_root_REPORT_S17.md",
+            "member": "S23_payloads/resultat_s17_root_REPORT_S17.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s17_root_REPORT_S17.md",
+            "sha256": "d9833ff2b2c8b86b1be5d0c6032951e8acf312cc2d530a50a5ce02d8492a9353",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S17-S23_audit.zip"
+          },
+          "stage": 17
+        },
+        {
+          "claim_id": "S18-main",
+          "source": {
+            "bytes": 26956,
+            "declared_ref": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s18_root_REPORT_S18.md",
+            "member": "S23_payloads/resultat_s18_root_REPORT_S18.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s18_root_REPORT_S18.md",
+            "sha256": "3ec0255eb9d64df922c86e546255ed16baa5cebc84a366a8583c8c6615e9dca2",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S17-S23_audit.zip"
+          },
+          "stage": 18
+        },
+        {
+          "claim_id": "S29-main",
+          "source": {
+            "bytes": 24520,
+            "declared_ref": "Campagnes_S29-S33_audit.zip::S37_archive/S29/root/README_S29.md",
+            "member": "S37_archive/S29/root/README_S29.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S29-S33_audit.zip::S37_archive/S29/root/README_S29.md",
+            "sha256": "3e87e7774c75366109d907e7fcebb972c5982b5890ec6bb9863e508a246087ad",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S29-S33_audit.zip"
+          },
+          "stage": 29
+        },
+        {
+          "claim_id": "S48-main",
+          "source": {
+            "bytes": 13728,
+            "declared_ref": "README_S48.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S48.md",
+            "sha256": "910f49a3fcef4718727348ea87f96a3250aa789e6d263e0909c770be9d71377b",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S48.md"
+          },
+          "stage": 48
+        },
+        {
+          "claim_id": "S49-main",
+          "source": {
+            "bytes": 12077,
+            "declared_ref": "README_S49.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S49.md",
+            "sha256": "98805818c716cf08811a5491cc4a59a7d7ea98bebc367056e74737ea2bf1fcc7",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S49.md"
+          },
+          "stage": 49
+        }
+      ],
+      "stages": [
+        5,
+        6,
+        7,
+        16,
+        17,
+        18,
+        29,
+        48,
+        49
+      ],
+      "statement": "Parité k=3/4/5 et joint peuvent distinguer états à mêmes marges propres, gain intersection S7 MCAR 85→452/3360; S18 exact4 référence IID admissible.",
+      "status": "conditional_identity+local_mixed",
+      "theme": "joint et ordre supérieur"
+    },
+    {
+      "claim_id": "T12",
+      "decision": "Choisir mesure liée à cible, pas plus de 29 dérivés; ne pas présenter gain analytique comme validation hydraulique.",
+      "evidence_nature": "analytic_exact+local_held_reported+transfer_reported",
+      "scope_limit": "Coût réel, temps, covariance, support, qualité de mesure, objectif et hypothèses connus; une copie exacte n'est pas lecture indépendante. Un capteur complement non séparateur n'aide pas.",
+      "source_refs": [
+        {
+          "claim_id": "S09-main",
+          "source": {
+            "bytes": 17025,
+            "declared_ref": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s9_root_REPORT_S9.md",
+            "member": "S23_payloads/resultat_s9_root_REPORT_S9.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s9_root_REPORT_S9.md",
+            "sha256": "add337e69b7fcb56426c25faa2b2d92e79a6cacd2513c2995e8bb97c028f4ca8",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S09-S16_audit.zip"
+          },
+          "stage": 9
+        },
+        {
+          "claim_id": "S10-main",
+          "source": {
+            "bytes": 19146,
+            "declared_ref": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s10_root_REPORT_S10.md",
+            "member": "S23_payloads/resultat_s10_root_REPORT_S10.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s10_root_REPORT_S10.md",
+            "sha256": "5337c25aed030588d9eeedf5dd790e17403b43bce86fd14966c16474835fa1d5",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S09-S16_audit.zip"
+          },
+          "stage": 10
+        },
+        {
+          "claim_id": "S19-main",
+          "source": {
+            "bytes": 13042,
+            "declared_ref": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s19_root_REPORT_S19.md",
+            "member": "S23_payloads/resultat_s19_root_REPORT_S19.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s19_root_REPORT_S19.md",
+            "sha256": "cb613a57c5d76691053c6f6ad3850897643d3556d6209148a8a46b503f18bb71",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S17-S23_audit.zip"
+          },
+          "stage": 19
+        },
+        {
+          "claim_id": "S29-main",
+          "source": {
+            "bytes": 24520,
+            "declared_ref": "Campagnes_S29-S33_audit.zip::S37_archive/S29/root/README_S29.md",
+            "member": "S37_archive/S29/root/README_S29.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S29-S33_audit.zip::S37_archive/S29/root/README_S29.md",
+            "sha256": "3e87e7774c75366109d907e7fcebb972c5982b5890ec6bb9863e508a246087ad",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S29-S33_audit.zip"
+          },
+          "stage": 29
+        },
+        {
+          "claim_id": "S30-main",
+          "source": {
+            "bytes": 27420,
+            "declared_ref": "Campagnes_S29-S33_audit.zip::S37_archive/S30/root/README_S30.md",
+            "member": "S37_archive/S30/root/README_S30.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S29-S33_audit.zip::S37_archive/S30/root/README_S30.md",
+            "sha256": "f54b331946c241cb61c0a196d6976aabc6bb3c59f27e7a5e749c8edbd9c37519",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S29-S33_audit.zip"
+          },
+          "stage": 30
+        },
+        {
+          "claim_id": "S31-main",
+          "source": {
+            "bytes": 23666,
+            "declared_ref": "Campagnes_S29-S33_audit.zip::S37_archive/S31/root/README_S31.md",
+            "member": "S37_archive/S31/root/README_S31.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S29-S33_audit.zip::S37_archive/S31/root/README_S31.md",
+            "sha256": "1f8203e80eeba7602aa3206b699d43229f77c5eda75b960b027519127a322e5e",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S29-S33_audit.zip"
+          },
+          "stage": 31
+        },
+        {
+          "claim_id": "S35-main",
+          "source": {
+            "bytes": 10605,
+            "declared_ref": "Campagnes_S34-S37_audit.zip::S37_archive/S35/root/README_S35.md",
+            "member": "S37_archive/S35/root/README_S35.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S34-S37_audit.zip::S37_archive/S35/root/README_S35.md",
+            "sha256": "e053b920c5c9e456026bd1ad2a2644a93d2e1264d8b1c876f98a9a13fc70b9fd",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S34-S37_audit.zip"
+          },
+          "stage": 35
+        },
+        {
+          "claim_id": "S36-main",
+          "source": {
+            "bytes": 10416,
+            "declared_ref": "Campagnes_S34-S37_audit.zip::S37_archive/S36/root/README_S36.md",
+            "member": "S37_archive/S36/root/README_S36.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S34-S37_audit.zip::S37_archive/S36/root/README_S36.md",
+            "sha256": "7b1389a9cde1258294057798134559b43b5dab2cde5e6ef3e6296da5e4c7f32b",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S34-S37_audit.zip"
+          },
+          "stage": 36
+        },
+        {
+          "claim_id": "S49-main",
+          "source": {
+            "bytes": 12077,
+            "declared_ref": "README_S49.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S49.md",
+            "sha256": "98805818c716cf08811a5491cc4a59a7d7ea98bebc367056e74737ea2bf1fcc7",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S49.md"
+          },
+          "stage": 49
+        },
+        {
+          "claim_id": "S52-main",
+          "source": {
+            "bytes": 16183,
+            "declared_ref": "README_S52.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S52.md",
+            "sha256": "aa9c53ebcacb42d6b511654559684ab17f671e17c9a002232d0599a432048c93",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S52.md"
+          },
+          "stage": 52
+        },
+        {
+          "claim_id": "S53-main",
+          "source": {
+            "bytes": 11605,
+            "declared_ref": "README_S53.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S53.md",
+            "sha256": "ea40cae8658cb79c149f9153e9e6529f28f8a58190089037091acf95288f100f",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S53.md"
+          },
+          "stage": 53
+        },
+        {
+          "claim_id": "S58-main",
+          "source": {
+            "bytes": 10388,
+            "declared_ref": "README_S58.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S58.md",
+            "sha256": "4bd59778ea3044175c4c0f86e15b66ea2e1c97939b97499c4d743676bcee9a7e",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S58.md"
+          },
+          "stage": 58
+        },
+        {
+          "claim_id": "S65-main",
+          "source": {
+            "bytes": 9185,
+            "declared_ref": "README_S65.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S65.md",
+            "sha256": "b84089f850f40f6d54aefa70749bc8befe51ffb8c126ca94268d123c83b3c777",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S65.md"
+          },
+          "stage": 65
+        },
+        {
+          "claim_id": "S66-main",
+          "source": {
+            "bytes": 8133,
+            "declared_ref": "README_S66.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S66.md",
+            "sha256": "364af288c16a0baf8556bf1e857477176c40753bcf7afcdb010c1aa89aacc9bf",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S66.md"
+          },
+          "stage": 66
+        }
+      ],
+      "stages": [
+        9,
+        10,
+        19,
+        29,
+        30,
+        31,
+        35,
+        36,
+        49,
+        52,
+        53,
+        58,
+        65,
+        66
+      ],
+      "statement": "Si P(X|Y0)=P(X|Y1), risque Bayes min(priors), égal .5 à priors égaux. S65 modèle gaussien : h0 répétition .11765 vs compC .20690; h2 compC .14076 vs répétition .41173, bruit partagé inverse meilleur capteur. S66 A+B bat A+A2 mais B+B2 bat A+B.",
+      "status": "conditional_identity+local_mixed",
+      "theme": "acquisition et alias"
+    },
+    {
+      "claim_id": "T13",
+      "decision": "Pas utiliser mot causal/avance confirmée hors hypothèses; préfixe, référence indépendante et intervention quand faisable.",
+      "evidence_nature": "analytic_exact+local_held_reported+technical_reported",
+      "scope_limit": "Orientation de différence signée, transfert de fenêtre, chronologie et relation causale sont distincts. Pas de prédiction future via fenêtre post-seuil. Réutilisation de passé erreur possible; conditionner sur collider crée lien, sur médiateur masque relation totale.",
+      "source_refs": [
+        {
+          "claim_id": "S23-main",
+          "source": {
+            "bytes": 16205,
+            "declared_ref": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s23_root_REPORT_S23.md",
+            "member": "S23_payloads/resultat_s23_root_REPORT_S23.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s23_root_REPORT_S23.md",
+            "sha256": "b340d2e7d257554f2d379106b69a9a8640a5a90e0bc6c12200da5de746cada12",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S17-S23_audit.zip"
+          },
+          "stage": 23
+        },
+        {
+          "claim_id": "S40-main",
+          "source": {
+            "bytes": 10062,
+            "declared_ref": "README_S40.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S40.md",
+            "sha256": "d244fbcfa31944399434af8bc456179fd40552dd3394e16f334925239b25575d",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S40.md"
+          },
+          "stage": 40
+        },
+        {
+          "claim_id": "S41-main",
+          "source": {
+            "bytes": 9859,
+            "declared_ref": "README_S41.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S41.md",
+            "sha256": "8cd39afde02fac22824adb85843153c5f417e47080e94cdf53ccaa767147dc8b",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S41.md"
+          },
+          "stage": 41
+        },
+        {
+          "claim_id": "S46-main",
+          "source": {
+            "bytes": 16265,
+            "declared_ref": "README_S46.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S46.md",
+            "sha256": "48be50ec93d1153bc3ba481640e4d76535033264dd03676852eeff80189bd0ce",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S46.md"
+          },
+          "stage": 46
+        },
+        {
+          "claim_id": "S47-main",
+          "source": {
+            "bytes": 20531,
+            "declared_ref": "README_S47.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S47.md",
+            "sha256": "d2261a1426e1c96cafd87603ce966b19c8c483f7cb9bf39d6af5258c9846c126",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S47.md"
+          },
+          "stage": 47
+        },
+        {
+          "claim_id": "S48-main",
+          "source": {
+            "bytes": 13728,
+            "declared_ref": "README_S48.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S48.md",
+            "sha256": "910f49a3fcef4718727348ea87f96a3250aa789e6d263e0909c770be9d71377b",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S48.md"
+          },
+          "stage": 48
+        },
+        {
+          "claim_id": "S49-main",
+          "source": {
+            "bytes": 12077,
+            "declared_ref": "README_S49.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S49.md",
+            "sha256": "98805818c716cf08811a5491cc4a59a7d7ea98bebc367056e74737ea2bf1fcc7",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S49.md"
+          },
+          "stage": 49
+        },
+        {
+          "claim_id": "S57-main",
+          "source": {
+            "bytes": 8794,
+            "declared_ref": "README_S57.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S57.md",
+            "sha256": "a5828736fe481acf362c2a7825e084ba6822c17c5750d494cd2dbb8f9500a301",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S57.md"
+          },
+          "stage": 57
+        },
+        {
+          "claim_id": "S61-main",
+          "source": {
+            "bytes": 10198,
+            "declared_ref": "README_S61.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S61.md",
+            "sha256": "983be5e8e287dc02cd6621e2d863d1c539b2fde6db2215967eb77089d9bc5c70",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S61.md"
+          },
+          "stage": 61
+        },
+        {
+          "claim_id": "S63-main",
+          "source": {
+            "bytes": 6089,
+            "declared_ref": "README_S63_PILOT.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S63_PILOT.md",
+            "sha256": "5266f5271083f359f530c5fc419c9379d11d013738bbe076d7c0e70107dfac3f",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S63_PILOT.md"
+          },
+          "stage": 63
+        },
+        {
+          "claim_id": "S64-main",
+          "source": {
+            "bytes": 9779,
+            "declared_ref": "README_S64.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S64.md",
+            "sha256": "13b10b37dcf4a7b313363b20b8475a3fc7d45acf10883eec337b7b8847fe08b1",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S64.md"
+          },
+          "stage": 64
+        },
+        {
+          "claim_id": "S65-main",
+          "source": {
+            "bytes": 9185,
+            "declared_ref": "README_S65.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S65.md",
+            "sha256": "b84089f850f40f6d54aefa70749bc8befe51ffb8c126ca94268d123c83b3c777",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S65.md"
+          },
+          "stage": 65
+        },
+        {
+          "claim_id": "S66-main",
+          "source": {
+            "bytes": 8133,
+            "declared_ref": "README_S66.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S66.md",
+            "sha256": "364af288c16a0baf8556bf1e857477176c40753bcf7afcdb010c1aa89aacc9bf",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S66.md"
+          },
+          "stage": 66
+        }
+      ],
+      "stages": [
+        23,
+        40,
+        41,
+        46,
+        47,
+        48,
+        49,
+        57,
+        61,
+        63,
+        64,
+        65,
+        66
+      ],
+      "statement": "S46 contexte caché96→4 associations après déclaration; collider gain .6075>direct .38011. S64 nonlin120/120 vrais carrés/opposé et aussi120/120 cause cachée; inversion donne associations inverses, 64 alias. S65 court→long +29 −5.82%, long→court C4 −34.69% MAE.",
+      "status": "counterexample+local_mixed",
+      "theme": "orientation/retard et causalité"
+    },
+    {
+      "claim_id": "T14",
+      "decision": "Déclarer non estimable/resolution insuffisante, nuls par type de processus, maximum/contrôle famille et réserves distinctes.",
+      "evidence_nature": "analytic_exact+local_held_reported",
+      "scope_limit": "Nul approché IAAFT n'est pas échangeabilité garantie, choix en fonction du résultat invalide; 5% local ≠ famille globale; absence d'alerte non qualifiée ≠ vrai négatif.",
+      "source_refs": [
+        {
+          "claim_id": "S14-main",
+          "source": {
+            "bytes": 11238,
+            "declared_ref": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s14_root_REPORT_S14.md",
+            "member": "S23_payloads/resultat_s14_root_REPORT_S14.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s14_root_REPORT_S14.md",
+            "sha256": "994f04fee2dfa601d967c24a9b25d898f430fc61680a849060d49e964ecd192d",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S09-S16_audit.zip"
+          },
+          "stage": 14
+        },
+        {
+          "claim_id": "S41-main",
+          "source": {
+            "bytes": 9859,
+            "declared_ref": "README_S41.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S41.md",
+            "sha256": "8cd39afde02fac22824adb85843153c5f417e47080e94cdf53ccaa767147dc8b",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S41.md"
+          },
+          "stage": 41
+        },
+        {
+          "claim_id": "S42-main",
+          "source": {
+            "bytes": 16249,
+            "declared_ref": "README_S42.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S42.md",
+            "sha256": "474fdad30b4f08843ed53229daf5dab3f23a899e3173634ced92116f1dbc76f8",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S42.md"
+          },
+          "stage": 42
+        },
+        {
+          "claim_id": "S45-main",
+          "source": {
+            "bytes": 34043,
+            "declared_ref": "README_S45.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S45.md",
+            "sha256": "19b24a21350f7925dbead6d16fbb1bfea3f52640a1b6c32f535dae4afbda6f2e",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S45.md"
+          },
+          "stage": 45
+        },
+        {
+          "claim_id": "S46-main",
+          "source": {
+            "bytes": 16265,
+            "declared_ref": "README_S46.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S46.md",
+            "sha256": "48be50ec93d1153bc3ba481640e4d76535033264dd03676852eeff80189bd0ce",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S46.md"
+          },
+          "stage": 46
+        },
+        {
+          "claim_id": "S47-main",
+          "source": {
+            "bytes": 20531,
+            "declared_ref": "README_S47.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S47.md",
+            "sha256": "d2261a1426e1c96cafd87603ce966b19c8c483f7cb9bf39d6af5258c9846c126",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S47.md"
+          },
+          "stage": 47
+        },
+        {
+          "claim_id": "S48-main",
+          "source": {
+            "bytes": 13728,
+            "declared_ref": "README_S48.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S48.md",
+            "sha256": "910f49a3fcef4718727348ea87f96a3250aa789e6d263e0909c770be9d71377b",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S48.md"
+          },
+          "stage": 48
+        },
+        {
+          "claim_id": "S49-main",
+          "source": {
+            "bytes": 12077,
+            "declared_ref": "README_S49.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S49.md",
+            "sha256": "98805818c716cf08811a5491cc4a59a7d7ea98bebc367056e74737ea2bf1fcc7",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S49.md"
+          },
+          "stage": 49
+        },
+        {
+          "claim_id": "S57-main",
+          "source": {
+            "bytes": 8794,
+            "declared_ref": "README_S57.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S57.md",
+            "sha256": "a5828736fe481acf362c2a7825e084ba6822c17c5750d494cd2dbb8f9500a301",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S57.md"
+          },
+          "stage": 57
+        },
+        {
+          "claim_id": "S62-main",
+          "source": {
+            "bytes": 6693,
+            "declared_ref": "README_S62.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S62.md",
+            "sha256": "b3829fcf9ffb33f4e7cbcb9718f7f1121acebc7d0815d1cb1d83ef19d94e3bb9",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S62.md"
+          },
+          "stage": 62
+        },
+        {
+          "claim_id": "S64-main",
+          "source": {
+            "bytes": 9779,
+            "declared_ref": "README_S64.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S64.md",
+            "sha256": "13b10b37dcf4a7b313363b20b8475a3fc7d45acf10883eec337b7b8847fe08b1",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S64.md"
+          },
+          "stage": 64
+        }
+      ],
+      "stages": [
+        14,
+        41,
+        42,
+        45,
+        46,
+        47,
+        48,
+        49,
+        57,
+        62,
+        64
+      ],
+      "statement": "p rang min1/(B+1); S41 4 cibles×2 stats B60 Bonferroni p min8/61=.1311 impossible à5%. S49 AR permutation i.i.d.142/160 contre bloc6/160; AR .99 bloc45/80 vs rotation2/80. S64 union4 méthodes 9.2–10%.",
+      "status": "negative_or_nonestimable",
+      "theme": "nuls global et résolution"
+    },
+    {
+      "claim_id": "T15",
+      "decision": "Améliorer information ou prédicteur avant ajuster seuil; distinguer risque conditionnel et couverture.",
+      "evidence_nature": "analytic_exact+local_held_reported",
+      "scope_limit": "Oracle borne sur prédictions fixées, pas performance atteignable par sélection; change si prédicteur/acquisition change; refus ne sont pas succès, couverture obligatoire.",
+      "source_refs": [
+        {
+          "claim_id": "S13-main",
+          "source": {
+            "bytes": 11342,
+            "declared_ref": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s13_root_REPORT_S13.md",
+            "member": "S23_payloads/resultat_s13_root_REPORT_S13.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s13_root_REPORT_S13.md",
+            "sha256": "c34fad1a6f90f3ee0ab73a0d4072a42a03ed0d2cd0ebea6d82eafe6781fbba11",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S09-S16_audit.zip"
+          },
+          "stage": 13
+        },
+        {
+          "claim_id": "S23-main",
+          "source": {
+            "bytes": 16205,
+            "declared_ref": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s23_root_REPORT_S23.md",
+            "member": "S23_payloads/resultat_s23_root_REPORT_S23.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s23_root_REPORT_S23.md",
+            "sha256": "b340d2e7d257554f2d379106b69a9a8640a5a90e0bc6c12200da5de746cada12",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S17-S23_audit.zip"
+          },
+          "stage": 23
+        },
+        {
+          "claim_id": "S31-main",
+          "source": {
+            "bytes": 23666,
+            "declared_ref": "Campagnes_S29-S33_audit.zip::S37_archive/S31/root/README_S31.md",
+            "member": "S37_archive/S31/root/README_S31.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S29-S33_audit.zip::S37_archive/S31/root/README_S31.md",
+            "sha256": "1f8203e80eeba7602aa3206b699d43229f77c5eda75b960b027519127a322e5e",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S29-S33_audit.zip"
+          },
+          "stage": 31
+        },
+        {
+          "claim_id": "S32-main",
+          "source": {
+            "bytes": 29910,
+            "declared_ref": "Campagnes_S29-S33_audit.zip::S37_archive/S32/root/README_S32.md",
+            "member": "S37_archive/S32/root/README_S32.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S29-S33_audit.zip::S37_archive/S32/root/README_S32.md",
+            "sha256": "8784d718782d04bcf63066df5942151dbd8bcc146cef1ff64f371c90a035b0b4",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S29-S33_audit.zip"
+          },
+          "stage": 32
+        },
+        {
+          "claim_id": "S33-main",
+          "source": {
+            "bytes": 15370,
+            "declared_ref": "Campagnes_S29-S33_audit.zip::S37_archive/S33/root/README_S33.md",
+            "member": "S37_archive/S33/root/README_S33.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S29-S33_audit.zip::S37_archive/S33/root/README_S33.md",
+            "sha256": "7b5ae30e2f1ab11ee1cd41bf17cfc456b9dc16d2b4e04a22a78a6372ee864f2f",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S29-S33_audit.zip"
+          },
+          "stage": 33
+        },
+        {
+          "claim_id": "S34-main",
+          "source": {
+            "bytes": 15785,
+            "declared_ref": "Campagnes_S34-S37_audit.zip::S37_archive/S34/root/README_S34.md",
+            "member": "S37_archive/S34/root/README_S34.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S34-S37_audit.zip::S37_archive/S34/root/README_S34.md",
+            "sha256": "c26c54e22f3ffe6c36dc5b732dda3ee4fbe35aaaa99c10cf3c5fdf64cc1f0554",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S34-S37_audit.zip"
+          },
+          "stage": 34
+        },
+        {
+          "claim_id": "S36-main",
+          "source": {
+            "bytes": 10416,
+            "declared_ref": "Campagnes_S34-S37_audit.zip::S37_archive/S36/root/README_S36.md",
+            "member": "S37_archive/S36/root/README_S36.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S34-S37_audit.zip::S37_archive/S36/root/README_S36.md",
+            "sha256": "7b1389a9cde1258294057798134559b43b5dab2cde5e6ef3e6296da5e4c7f32b",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S34-S37_audit.zip"
+          },
+          "stage": 36
+        },
+        {
+          "claim_id": "S37-main",
+          "source": {
+            "bytes": 11570,
+            "declared_ref": "Campagnes_S34-S37_audit.zip::S37_archive/S37/root/README_S37.md",
+            "member": "S37_archive/S37/root/README_S37.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S34-S37_audit.zip::S37_archive/S37/root/README_S37.md",
+            "sha256": "b58f9281f52f60f4c39893d38d23804d79b9fbe2df0e9934af5c11f94a48a747",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S34-S37_audit.zip"
+          },
+          "stage": 37
+        },
+        {
+          "claim_id": "S50-main",
+          "source": {
+            "bytes": 21567,
+            "declared_ref": "README_S50.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S50.md",
+            "sha256": "1ad36985a09524a73e75b1ef50c79d170d873ac4cff755378e81223e6d3f77b1",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S50.md"
+          },
+          "stage": 50
+        },
+        {
+          "claim_id": "S51-main",
+          "source": {
+            "bytes": 11161,
+            "declared_ref": "README_S51.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S51.md",
+            "sha256": "2558d15378c6694ea83302500d74daabe5c41567c7da537872745119b8a3cf72",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S51.md"
+          },
+          "stage": 51
+        },
+        {
+          "claim_id": "S52-main",
+          "source": {
+            "bytes": 16183,
+            "declared_ref": "README_S52.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S52.md",
+            "sha256": "aa9c53ebcacb42d6b511654559684ab17f671e17c9a002232d0599a432048c93",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S52.md"
+          },
+          "stage": 52
+        },
+        {
+          "claim_id": "S53-main",
+          "source": {
+            "bytes": 11605,
+            "declared_ref": "README_S53.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S53.md",
+            "sha256": "ea40cae8658cb79c149f9153e9e6529f28f8a58190089037091acf95288f100f",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S53.md"
+          },
+          "stage": 53
+        },
+        {
+          "claim_id": "S58-main",
+          "source": {
+            "bytes": 10388,
+            "declared_ref": "README_S58.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S58.md",
+            "sha256": "4bd59778ea3044175c4c0f86e15b66ea2e1c97939b97499c4d743676bcee9a7e",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S58.md"
+          },
+          "stage": 58
+        },
+        {
+          "claim_id": "S65-main",
+          "source": {
+            "bytes": 9185,
+            "declared_ref": "README_S65.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S65.md",
+            "sha256": "b84089f850f40f6d54aefa70749bc8befe51ffb8c126ca94268d123c83b3c777",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S65.md"
+          },
+          "stage": 65
+        }
+      ],
+      "stages": [
+        13,
+        23,
+        31,
+        32,
+        33,
+        34,
+        36,
+        37,
+        50,
+        51,
+        52,
+        53,
+        58,
+        65
+      ],
+      "statement": "S50-C 124/400 erreurs; couverture85%→au moins64/340=18.82% risque même oracle. À risque≤10%, accepter au plus306/400=76.5%. S51/53 certaines cibles opérationnelles mathématiquement impossibles.",
+      "status": "conditional_identity+negative",
+      "theme": "abstention et erreurs"
+    },
+    {
+      "claim_id": "T16",
+      "decision": "Figer candidat technique, version uniquement pour défauts reproduits et tests indépendants, campagnes externes.",
+      "evidence_nature": "technical_reported",
+      "scope_limit": "Reproductibilité code et tests de cas démontrés dans rapports, pas vérité de natures physiques; pas de généralisation multi-plateforme hors test. Deux textes théoriques préservés.",
+      "source_refs": [
+        {
+          "claim_id": "S24-main",
+          "source": {
+            "bytes": 6540,
+            "declared_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S24/README_AUDIT.md",
+            "member": "S37_archive/S24/README_AUDIT.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S24/README_AUDIT.md",
+            "sha256": "3dedc66e9dbc8dab3439bb114fc8778e5ba193565371622798ee1dc955a5c3bb",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S23-S28_audit.zip"
+          },
+          "stage": 24
+        },
+        {
+          "claim_id": "S25-main",
+          "source": {
+            "bytes": 15767,
+            "declared_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S25/root/README_S25.md",
+            "member": "S37_archive/S25/root/README_S25.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S25/root/README_S25.md",
+            "sha256": "5cf438165c5809c0552bf47859c569f723e33fa91fd1be5a287dbede9e04b9cb",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S23-S28_audit.zip"
+          },
+          "stage": 25
+        },
+        {
+          "claim_id": "S26-main",
+          "source": {
+            "bytes": 19756,
+            "declared_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S26/root/README_S26.md",
+            "member": "S37_archive/S26/root/README_S26.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S26/root/README_S26.md",
+            "sha256": "5689936d97dc683cdd11b0d7aa6199f0a456e145a64cd22cc7b552b435a3d67e",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S23-S28_audit.zip"
+          },
+          "stage": 26
+        },
+        {
+          "claim_id": "S27-main",
+          "source": {
+            "bytes": 24164,
+            "declared_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S27/root/README_S27.md",
+            "member": "S37_archive/S27/root/README_S27.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S27/root/README_S27.md",
+            "sha256": "bf15d88acb7b2b5c24d5c5d661a8dd65309cfba2ef3ee69d5d8763c2d343b816",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S23-S28_audit.zip"
+          },
+          "stage": 27
+        },
+        {
+          "claim_id": "S28-main",
+          "source": {
+            "bytes": 23326,
+            "declared_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S28/root/README_S28.md",
+            "member": "S37_archive/S28/root/README_S28.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S28/root/README_S28.md",
+            "sha256": "a111e09b1902be4c73b94866e958115c3a93b0461bc80e422434f7690784f3b7",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S23-S28_audit.zip"
+          },
+          "stage": 28
+        },
+        {
+          "claim_id": "S40-main",
+          "source": {
+            "bytes": 10062,
+            "declared_ref": "README_S40.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S40.md",
+            "sha256": "d244fbcfa31944399434af8bc456179fd40552dd3394e16f334925239b25575d",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S40.md"
+          },
+          "stage": 40
+        },
+        {
+          "claim_id": "S42-main",
+          "source": {
+            "bytes": 16249,
+            "declared_ref": "README_S42.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S42.md",
+            "sha256": "474fdad30b4f08843ed53229daf5dab3f23a899e3173634ced92116f1dbc76f8",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S42.md"
+          },
+          "stage": 42
+        },
+        {
+          "claim_id": "S43-main",
+          "source": {
+            "bytes": 30929,
+            "declared_ref": "README_S43.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S43.md",
+            "sha256": "20e6e8c21a3ef6c8ac9436a17f858fc65e4e2fbd4121eb711d7c939a390773af",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S43.md"
+          },
+          "stage": 43
+        },
+        {
+          "claim_id": "S44-main",
+          "source": {
+            "bytes": 26024,
+            "declared_ref": "README_S44.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S44.md",
+            "sha256": "eb9a082b3dd205011a1688454023e2fb2510ec1b074294610bd19a4515a7623e",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S44.md"
+          },
+          "stage": 44
+        },
+        {
+          "claim_id": "S45-main",
+          "source": {
+            "bytes": 34043,
+            "declared_ref": "README_S45.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S45.md",
+            "sha256": "19b24a21350f7925dbead6d16fbb1bfea3f52640a1b6c32f535dae4afbda6f2e",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S45.md"
+          },
+          "stage": 45
+        },
+        {
+          "claim_id": "S46-main",
+          "source": {
+            "bytes": 16265,
+            "declared_ref": "README_S46.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S46.md",
+            "sha256": "48be50ec93d1153bc3ba481640e4d76535033264dd03676852eeff80189bd0ce",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S46.md"
+          },
+          "stage": 46
+        },
+        {
+          "claim_id": "S47-main",
+          "source": {
+            "bytes": 20531,
+            "declared_ref": "README_S47.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S47.md",
+            "sha256": "d2261a1426e1c96cafd87603ce966b19c8c483f7cb9bf39d6af5258c9846c126",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S47.md"
+          },
+          "stage": 47
+        },
+        {
+          "claim_id": "S51-main",
+          "source": {
+            "bytes": 11161,
+            "declared_ref": "README_S51.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S51.md",
+            "sha256": "2558d15378c6694ea83302500d74daabe5c41567c7da537872745119b8a3cf72",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S51.md"
+          },
+          "stage": 51
+        },
+        {
+          "claim_id": "S55-main",
+          "source": {
+            "bytes": 14168,
+            "declared_ref": "README_S55.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S55.md",
+            "sha256": "efd673246881ed2733bddb8f4d995e421ed36576342717c4929cd523829350d1",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S55.md"
+          },
+          "stage": 55
+        },
+        {
+          "claim_id": "S57-main",
+          "source": {
+            "bytes": 8794,
+            "declared_ref": "README_S57.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S57.md",
+            "sha256": "a5828736fe481acf362c2a7825e084ba6822c17c5750d494cd2dbb8f9500a301",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S57.md"
+          },
+          "stage": 57
+        },
+        {
+          "claim_id": "S60-main",
+          "source": {
+            "bytes": 11344,
+            "declared_ref": "README_S60.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S60.md",
+            "sha256": "875adbab47ddf0723a7150902dd517296a6fe22aa4ceb9c345ea41812e61d8e8",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S60.md"
+          },
+          "stage": 60
+        },
+        {
+          "claim_id": "S61-main",
+          "source": {
+            "bytes": 10198,
+            "declared_ref": "README_S61.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S61.md",
+            "sha256": "983be5e8e287dc02cd6621e2d863d1c539b2fde6db2215967eb77089d9bc5c70",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S61.md"
+          },
+          "stage": 61
+        },
+        {
+          "claim_id": "S62-main",
+          "source": {
+            "bytes": 6693,
+            "declared_ref": "README_S62.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S62.md",
+            "sha256": "b3829fcf9ffb33f4e7cbcb9718f7f1121acebc7d0815d1cb1d83ef19d94e3bb9",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S62.md"
+          },
+          "stage": 62
+        }
+      ],
+      "stages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        51,
+        55,
+        57,
+        60,
+        61,
+        62
+      ],
+      "statement": "V3.2.4 exact f89401dc... 158/158 autotests, 20 sections; guards PCA/LB/qualification, causality cutoff, Cohen-d stable, D2 slots originaux, API séparation qualifiée. Ancien seuil absolu reste disponible historique, legacy archive séparée.",
+      "status": "technical_validated_reported",
+      "theme": "métrologie et logiciels"
+    },
+    {
+      "claim_id": "T17",
+      "decision": "Rapporter refus et effectifs réellement indépendants; si impossibilité label ou support, arrêter question plutôt que remplir.",
+      "evidence_nature": "transfer_reported+local_held_reported",
+      "scope_limit": "Ne pas compter manques comme zéro/true negative. Rig unique et faible effectif, pas population d'appareils; humains agrégats protégés.",
+      "source_refs": [
+        {
+          "claim_id": "S17-main",
+          "source": {
+            "bytes": 25421,
+            "declared_ref": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s17_root_REPORT_S17.md",
+            "member": "S23_payloads/resultat_s17_root_REPORT_S17.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s17_root_REPORT_S17.md",
+            "sha256": "d9833ff2b2c8b86b1be5d0c6032951e8acf312cc2d530a50a5ce02d8492a9353",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S17-S23_audit.zip"
+          },
+          "stage": 17
+        },
+        {
+          "claim_id": "S18-main",
+          "source": {
+            "bytes": 26956,
+            "declared_ref": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s18_root_REPORT_S18.md",
+            "member": "S23_payloads/resultat_s18_root_REPORT_S18.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s18_root_REPORT_S18.md",
+            "sha256": "3ec0255eb9d64df922c86e546255ed16baa5cebc84a366a8583c8c6615e9dca2",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S17-S23_audit.zip"
+          },
+          "stage": 18
+        },
+        {
+          "claim_id": "S27-main",
+          "source": {
+            "bytes": 24164,
+            "declared_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S27/root/README_S27.md",
+            "member": "S37_archive/S27/root/README_S27.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S27/root/README_S27.md",
+            "sha256": "bf15d88acb7b2b5c24d5c5d661a8dd65309cfba2ef3ee69d5d8763c2d343b816",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S23-S28_audit.zip"
+          },
+          "stage": 27
+        },
+        {
+          "claim_id": "S42-main",
+          "source": {
+            "bytes": 16249,
+            "declared_ref": "README_S42.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S42.md",
+            "sha256": "474fdad30b4f08843ed53229daf5dab3f23a899e3173634ced92116f1dbc76f8",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S42.md"
+          },
+          "stage": 42
+        },
+        {
+          "claim_id": "S45-main",
+          "source": {
+            "bytes": 34043,
+            "declared_ref": "README_S45.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S45.md",
+            "sha256": "19b24a21350f7925dbead6d16fbb1bfea3f52640a1b6c32f535dae4afbda6f2e",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S45.md"
+          },
+          "stage": 45
+        },
+        {
+          "claim_id": "S52-main",
+          "source": {
+            "bytes": 16183,
+            "declared_ref": "README_S52.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S52.md",
+            "sha256": "aa9c53ebcacb42d6b511654559684ab17f671e17c9a002232d0599a432048c93",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S52.md"
+          },
+          "stage": 52
+        },
+        {
+          "claim_id": "S64-main",
+          "source": {
+            "bytes": 9779,
+            "declared_ref": "README_S64.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S64.md",
+            "sha256": "13b10b37dcf4a7b313363b20b8475a3fc7d45acf10883eec337b7b8847fe08b1",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S64.md"
+          },
+          "stage": 64
+        },
+        {
+          "claim_id": "S65-main",
+          "source": {
+            "bytes": 9185,
+            "declared_ref": "README_S65.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S65.md",
+            "sha256": "b84089f850f40f6d54aefa70749bc8befe51ffb8c126ca94268d123c83b3c777",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S65.md"
+          },
+          "stage": 65
+        }
+      ],
+      "stages": [
+        17,
+        18,
+        27,
+        42,
+        45,
+        52,
+        64,
+        65
+      ],
+      "statement": "S42 C4 PASS0/504 refs, F2 sans plateau336; S64 gaz seuls44/144 vues communes et0/6 critères; S65 label persistance non estimable car0 essais DEV faible fraction, 0/3 gains.",
+      "status": "negative_or_nonestimable",
+      "theme": "non estimable réel et portée"
+    },
+    {
+      "claim_id": "T18",
+      "decision": "Publier synthèse, arrêter large sweep; un seul futur test strictement ciblé si question falsifiable indépendante et seuil préfixé, sinon conclure limite.",
+      "evidence_nature": "methodological_audit",
+      "scope_limit": "Pas de méta-analyse globale des effectifs, populations ou gates hétérogènes; pas de réemploi HELD comme confirmation ou choix a posteriori.",
+      "source_refs": [
+        {
+          "claim_id": "S01-main",
+          "source": {
+            "bytes": 4522,
+            "declared_ref": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s1_quantique_README.md",
+            "member": "S23_payloads/resultat_s1_quantique_README.md",
+            "resolved": true,
+            "resolved_ref": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s1_quantique_README.md",
+            "sha256": "d9ded3f220359d2b86aa4396a85dc017780b6e9ae70692a6bb2190eef959cb9e",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S01-S08_audit.zip"
+          },
+          "stage": 1
+        },
+        {
+          "claim_id": "S24-main",
+          "source": {
+            "bytes": 6540,
+            "declared_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S24/README_AUDIT.md",
+            "member": "S37_archive/S24/README_AUDIT.md",
+            "resolved": true,
+            "resolved_ref": "Campagnes_S23-S28_audit.zip::S37_archive/S24/README_AUDIT.md",
+            "sha256": "3dedc66e9dbc8dab3439bb114fc8778e5ba193565371622798ee1dc955a5c3bb",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Campagnes_S23-S28_audit.zip"
+          },
+          "stage": 24
+        },
+        {
+          "claim_id": "S45-main",
+          "source": {
+            "bytes": 34043,
+            "declared_ref": "README_S45.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S45.md",
+            "sha256": "19b24a21350f7925dbead6d16fbb1bfea3f52640a1b6c32f535dae4afbda6f2e",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S45.md"
+          },
+          "stage": 45
+        },
+        {
+          "claim_id": "S52-main",
+          "source": {
+            "bytes": 16183,
+            "declared_ref": "README_S52.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S52.md",
+            "sha256": "aa9c53ebcacb42d6b511654559684ab17f671e17c9a002232d0599a432048c93",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S52.md"
+          },
+          "stage": 52
+        },
+        {
+          "claim_id": "S57-main",
+          "source": {
+            "bytes": 8794,
+            "declared_ref": "README_S57.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S57.md",
+            "sha256": "a5828736fe481acf362c2a7825e084ba6822c17c5750d494cd2dbb8f9500a301",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S57.md"
+          },
+          "stage": 57
+        },
+        {
+          "claim_id": "S59-main",
+          "source": {
+            "bytes": 12604,
+            "declared_ref": "README_S59.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S59.md",
+            "sha256": "385f2d182d90e24c8800c2797ed0b02f0bf93167cae29f6746434bad417765fc",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S59.md"
+          },
+          "stage": 59
+        },
+        {
+          "claim_id": "S60-main",
+          "source": {
+            "bytes": 11344,
+            "declared_ref": "README_S60.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S60.md",
+            "sha256": "875adbab47ddf0723a7150902dd517296a6fe22aa4ceb9c345ea41812e61d8e8",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S60.md"
+          },
+          "stage": 60
+        },
+        {
+          "claim_id": "S61-main",
+          "source": {
+            "bytes": 10198,
+            "declared_ref": "README_S61.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S61.md",
+            "sha256": "983be5e8e287dc02cd6621e2d863d1c539b2fde6db2215967eb77089d9bc5c70",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S61.md"
+          },
+          "stage": 61
+        },
+        {
+          "claim_id": "S62-main",
+          "source": {
+            "bytes": 6693,
+            "declared_ref": "README_S62.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S62.md",
+            "sha256": "b3829fcf9ffb33f4e7cbcb9718f7f1121acebc7d0815d1cb1d83ef19d94e3bb9",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S62.md"
+          },
+          "stage": 62
+        },
+        {
+          "claim_id": "S63-main",
+          "source": {
+            "bytes": 6089,
+            "declared_ref": "README_S63_PILOT.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S63_PILOT.md",
+            "sha256": "5266f5271083f359f530c5fc419c9379d11d013738bbe076d7c0e70107dfac3f",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S63_PILOT.md"
+          },
+          "stage": 63
+        },
+        {
+          "claim_id": "S64-main",
+          "source": {
+            "bytes": 9779,
+            "declared_ref": "README_S64.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S64.md",
+            "sha256": "13b10b37dcf4a7b313363b20b8475a3fc7d45acf10883eec337b7b8847fe08b1",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S64.md"
+          },
+          "stage": 64
+        },
+        {
+          "claim_id": "S65-main",
+          "source": {
+            "bytes": 9185,
+            "declared_ref": "README_S65.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S65.md",
+            "sha256": "b84089f850f40f6d54aefa70749bc8befe51ffb8c126ca94268d123c83b3c777",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S65.md"
+          },
+          "stage": 65
+        },
+        {
+          "claim_id": "S66-main",
+          "source": {
+            "bytes": 8133,
+            "declared_ref": "README_S66.md",
+            "member": null,
+            "resolved": true,
+            "resolved_ref": "README_S66.md",
+            "sha256": "364af288c16a0baf8556bf1e857477176c40753bcf7afcdb010c1aa89aacc9bf",
+            "url": "https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README_S66.md"
+          },
+          "stage": 66
+        }
+      ],
+      "stages": [
+        1,
+        24,
+        45,
+        52,
+        57,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "statement": "Corpus S01–S66 conserve positifs et négatifs; aucune adoption d'un détecteur universel ou nouvelle classe. Les replays/empreintes authentifient calcul, non scientific novelty. Récurrences d'échecs justifient pause et synthèse plutôt qu'accumulation.",
+      "status": "stop_rule",
+      "theme": "publication et fin de programme"
+    }
+  ],
+  "commit": "efae97b02e8db79891c33d49a8e00188cff0c6e1",
+  "scope": "Cross-stage synthesis; analytic derivations under assumptions, archival results no new experiment"
+}

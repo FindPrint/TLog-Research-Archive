@@ -1,0 +1,292 @@
+# Index des expériences / Experiment index
+
+Ce catalogue indexe les **fichiers effectivement accessibles dans la sélection publique**, et non tous les fichiers de la recherche privée. Les membres ZIP ci-dessous ne constituent pas des liens GitHub autonomes : ouvrir l'archive, puis chercher le chemin intérieur. Les rapports cumulés documentent d'autres résultats et trajectoires que la sélection physique. Les autres dépôts P/PDAC, Collatz, V8 etc. ne sont pas déclarés présents dans cette archive.
+
+[CSV machine-lisible](INDEX.csv) : 69 entrées, treize campagnes antérieures F01–F13 documentées dans les notes (pas de paquet individuel vérifié) et F25-S01 à F25-S56. Le champ `public_bundles` liste les ZIP à la racine, le champ `report_members` les chemins effectivement recensés à l'intérieur (séparés par `;`, le préfixe `archive::` identifie le conteneur). `source_reference` renvoie à une synthèse publique. `outcome_not_reverified` signifie que le résultat individuel n'a pas été contrôlé dans cette refonte ; jamais que l'expérience a réussi ou échoué. `not_full_replay_in_public_refactor` indique que l'index ne certifie pas un rejeu intégral.
+
+## Historique antérieur
+
+| Période | Preuves accessibles et limites |
+|---|---|
+| F01–F09 | [Notes cumulatives S45](../TLog_Recherche_Notes_Cumulatives_S45_Public.md) : échec des règles universelles C2/C4, dépendance observationnelle ; disponibilité complète des campagnes d'origine et rejeu individuel non établis ici |
+| F10–F13 | [Notes cumulatives S45](../TLog_Recherche_Notes_Cumulatives_S45_Public.md) : observation de second ordre et limites d'identifiabilité ; mêmes limites d'accès |
+| F25-S01–S08 | [Historique F25 S01–S08](../Historique_F25_S01-S08_audit.zip) |
+| F25-S09–S16 | [Historique F25 S09–S16](../Historique_F25_S09-S16_audit.zip) |
+| F25-S17–S23 | [Historique F25 S17–S23](../Historique_F25_S17-S23_audit.zip) |
+| S23–S28 | [Campagnes S23–S28](../Campagnes_S23-S28_audit.zip) ; S23 est également documentée dans l'historique précédent |
+| S29–S33 | [Campagnes S29–S33](../Campagnes_S29-S33_audit.zip) |
+| S34–S37 | [Campagnes S34–S37](../Campagnes_S34-S37_audit.zip) |
+
+Les anciennes sélections regroupent des pièces d'audit, parfois sans toutes les entrées ou dépendances originales. [Inventaire S23](../INVENTAIRE_HISTORIQUE_S23.json) ; [notes S37](../TLog_Recherche_Notes_Cumulatives_S37.md).
+
+## Campagnes récentes
+
+### S38
+
+[TLog_Recherche_Notes_Cumulatives_S38.md](../TLog_Recherche_Notes_Cumulatives_S38.md) — Réponses dépendantes des instruments; pas d’adoption.
+
+- [Campagne_S38_atlas_public.zip](../Campagne_S38_atlas_public.zip) (90 entrées ZIP, manifeste(s) compris).
+
+### S39
+
+[TLog_Recherche_Notes_Cumulatives_S39_Public.md](../TLog_Recherche_Notes_Cumulatives_S39_Public.md) — Effacement des ruptures affines par normalisation séparée; limites du Blackbox.
+
+- [Campagne_S39_Voie3_audit.zip](../Campagne_S39_Voie3_audit.zip) (17 entrées ZIP, manifeste(s) compris).
+- [Campagne_S39_ruptures_public.zip](../Campagne_S39_ruptures_public.zip) (56 entrées ZIP, manifeste(s) compris).
+
+### S40
+
+[README_S40.md](../README_S40.md) — Correction temporelle de R2; pas de gain robuste.
+
+- [Campagne_S40_Voie3_public.zip](../Campagne_S40_Voie3_public.zip) (192 entrées ZIP, manifeste(s) compris).
+
+### S41
+
+[README_S41.md](../README_S41.md) — Contrôles de faux positifs insuffisants; pas d’adoption.
+
+- [Campagne_S41_Calibration_public.zip](../Campagne_S41_Calibration_public.zip) (20 entrées ZIP, manifeste(s) compris).
+- [Campagne_S41_Contradictions_public.zip](../Campagne_S41_Contradictions_public.zip) (167 entrées ZIP, manifeste(s) compris).
+
+### S42
+
+[README_S42.md](../README_S42.md) — Défaut Levina–Bickel reproduit; critères comparatifs non confirmés.
+
+- [Campagne_S42_Calibration_public.zip](../Campagne_S42_Calibration_public.zip) (32 entrées ZIP, manifeste(s) compris).
+- [Campagne_S42_Contradictions_public.zip](../Campagne_S42_Contradictions_public.zip) (187 entrées ZIP, manifeste(s) compris).
+
+### S43
+
+[README_S43.md](../README_S43.md) — Redondances exactes; piste C4 brute non confirmée.
+
+- [Campagne_S43_Audits_public.zip](../Campagne_S43_Audits_public.zip) (164 entrées ZIP, manifeste(s) compris).
+- [Campagne_S43_C4_public.zip](../Campagne_S43_C4_public.zip) (826 entrées ZIP, manifeste(s) compris).
+
+### S44
+
+[README_S44.md](../README_S44.md) — Gains locaux des 29 champs; transfert non confirmé, C4 directionnelle.
+
+- [Campagne_S44_Audit_public.zip](../Campagne_S44_Audit_public.zip) (44 entrées ZIP, manifeste(s) compris).
+- [Campagne_S44_Blackbox_public.zip](../Campagne_S44_Blackbox_public.zip) (27 entrées ZIP, manifeste(s) compris).
+- [Campagne_S44_Ising_public.zip](../Campagne_S44_Ising_public.zip) (83 entrées ZIP, manifeste(s) compris).
+- [Campagne_S44_Reel_public.zip](../Campagne_S44_Reel_public.zip) (29 entrées ZIP, manifeste(s) compris).
+- [Campagne_S44_Reponses_public.zip](../Campagne_S44_Reponses_public.zip) (745 entrées ZIP, manifeste(s) compris).
+- [Campagne_S44_Synthese_public.zip](../Campagne_S44_Synthese_public.zip) (26 entrées ZIP, manifeste(s) compris).
+- [Campagne_S44_Universel_public.zip](../Campagne_S44_Universel_public.zip) (26 entrées ZIP, manifeste(s) compris).
+
+### S45
+
+[README_S45.md](../README_S45.md) — 0/4 critères C4; relations locales; pas de nouvelle classe, transfert EMG non confirmé.
+
+- [Campagne_S45_Audit_public.zip](../Campagne_S45_Audit_public.zip) (22 entrées ZIP, manifeste(s) compris).
+- [Campagne_S45_Blackbox_public.zip](../Campagne_S45_Blackbox_public.zip) (111 entrées ZIP, manifeste(s) compris).
+- [Campagne_S45_Conditionnel_public.zip](../Campagne_S45_Conditionnel_public.zip) (297 entrées ZIP, manifeste(s) compris).
+- [Campagne_S45_Reel_public.zip](../Campagne_S45_Reel_public.zip) (46 entrées ZIP, manifeste(s) compris).
+- [Campagne_S45_Relations_public.zip](../Campagne_S45_Relations_public.zip) (44 entrées ZIP, manifeste(s) compris).
+- [Campagne_S45_Synthese_public.zip](../Campagne_S45_Synthese_public.zip) (38 entrées ZIP, manifeste(s) compris).
+- [Campagne_S45_Universel_public.zip](../Campagne_S45_Universel_public.zip) (22 entrées ZIP, manifeste(s) compris).
+
+
+## S45 : chemins d'entrée à l'intérieur des archives
+
+- **Universel** : `S45/universal/RAPPORT_S45_UNIVERSEL_FR.md`.
+- **Blackbox** : `S45/blackbox/README.md`, `S45/blackbox/RAPPORT_S45_BLACKBOX_V7_1.md`.
+- **Conditionnel C4** : `S45/conditional/README_REPRODUCTION.md`, `S45/conditional/RAPPORT_S45_CONDITIONNEL_FR.md`.
+- **Relations** : `S45/relations/README_REPRODUCTION.md`, `S45/relations/RAPPORT_S45_RELATIONS_FR.md`.
+- **Réel** : `S45/real/RAPPORT_S45_REEL_FR.md`.
+- **Audit indépendant** : `S45/review/README_REPRODUCTION.md`, `S45/review/RAPPORT_S45_AUDIT_INDEPENDANT_FR.md`.
+- **Synthèse** : `S45/root/README_S45.md`.
+
+Voir le [guide de reproduction](../docs/REPRODUCTION.md). Les données réelles originales, les résultats par participant, les modèles sérialisés et les journaux peuvent suivre des règles d'accès différentes ; les licences et les exclusions ne doivent pas être confondues. Toute nouvelle publication de résultats individuels doit respecter leur régime de droits et la confidentialité des personnes.
+
+## S46 — outil unifié, contexte, géométrie et nuls
+
+[Rapport S46](../README_S46.md), [guide](../GUIDE_V3_FR.md), [audit de sélection](../AUDIT_PUBLICATION_S46.json). Les archives de campagne conservent le code, les protocoles, les résultats synthétiques et agrégés autorisés. Le code courant V3.0 est hors archive. Aucune donnée individuelle de la source tierce PhysioNet n’est redistribuée.
+
+### S47
+
+[Rapport](../README_S47.md) · [Notes publiques S47](../TLog_Recherche_Notes_Cumulatives_S47_Public.md)
+
+- [Campagne_S47_Geometrie_public.zip](../Campagne_S47_Geometrie_public.zip) (42 fichiers + manifeste vérifiés).
+- [Campagne_S47_Contextes_public.zip](../Campagne_S47_Contextes_public.zip) (28 fichiers + manifeste vérifiés).
+- [Campagne_S47_Periodique_public.zip](../Campagne_S47_Periodique_public.zip) (4594 fichiers + manifeste vérifiés).
+- [Campagne_S47_Reel_public.zip](../Campagne_S47_Reel_public.zip) (25 fichiers + manifeste vérifiés).
+- [Campagne_S47_Segmentation_public.zip](../Campagne_S47_Segmentation_public.zip) (47 fichiers + manifeste vérifiés).
+- [Campagne_S47_Maintenance_CI_public.zip](../Campagne_S47_Maintenance_CI_public.zip) (9 fichiers + manifeste vérifiés).
+- [Campagne_S47_Ising_public.zip](../Campagne_S47_Ising_public.zip) (74 fichiers + manifeste vérifiés).
+- [Campagne_S47_Loupe_Partie_01_public.zip](../Campagne_S47_Loupe_Partie_01_public.zip) (80 fichiers + manifeste vérifiés).
+- [Campagne_S47_Loupe_Partie_02_public.zip](../Campagne_S47_Loupe_Partie_02_public.zip) (82 fichiers + manifeste vérifiés).
+  Les deux ZIP constituent une partition exhaustive des 162 fichiers Loupe, sans changement de contenu. Les empreintes de l’archive d’origine et la preuve de partition sont dans AUDIT_PUBLICATION_S47.json.
+- [Campagne_S47_Synthese_public.zip](../Campagne_S47_Synthese_public.zip) (8 fichiers + manifeste vérifiés).
+
+### S48
+
+[Rapport S48](../README_S48.md) — sept volets, V3.0.1 inchangée.
+
+- [Campagne_S48_C4_public.zip](../Campagne_S48_C4_public.zip) (31 fichiers manifestés + manifeste).
+- [Campagne_S48_Contextes_public.zip](../Campagne_S48_Contextes_public.zip) (27 fichiers manifestés + manifeste).
+- [Campagne_S48_Ising_public.zip](../Campagne_S48_Ising_public.zip) (32 fichiers manifestés + manifeste).
+- [Campagne_S48_Loupe_Partie_01_public.zip](../Campagne_S48_Loupe_Partie_01_public.zip) (11 fichiers manifestés + manifeste).
+- [Campagne_S48_Loupe_Partie_02_public.zip](../Campagne_S48_Loupe_Partie_02_public.zip) (32 fichiers manifestés + manifeste).
+- [Campagne_S48_Portabilite_public.zip](../Campagne_S48_Portabilite_public.zip) (22 fichiers manifestés + manifeste).
+- [Campagne_S48_Reel_public.zip](../Campagne_S48_Reel_public.zip) (22 fichiers manifestés + manifeste).
+- [Campagne_S48_Reel_independant_public.zip](../Campagne_S48_Reel_independant_public.zip) (21 fichiers manifestés + manifeste).
+- [Campagne_S48_Ruptures_public.zip](../Campagne_S48_Ruptures_public.zip) (21 fichiers manifestés + manifeste).
+- [Campagne_S48_Synthese_public.zip](../Campagne_S48_Synthese_public.zip) (10 fichiers manifestés + manifeste).
+
+### S49
+
+[Rapport S49](../README_S49.md). Le NPZ synthétique HELD repose sur quatre fragments exacts à extraire sous le même dossier transport.
+
+- [Campagne_S49_Contextes_public.zip](../Campagne_S49_Contextes_public.zip) (24 fichiers manifestés + manifeste).
+- [Campagne_S49_Contextes_Donnees_Partie_01_public.zip](../Campagne_S49_Contextes_Donnees_Partie_01_public.zip) (1 fichiers manifestés + manifeste).
+- [Campagne_S49_Contextes_Donnees_Partie_02_public.zip](../Campagne_S49_Contextes_Donnees_Partie_02_public.zip) (1 fichiers manifestés + manifeste).
+- [Campagne_S49_Contextes_Donnees_Partie_03_public.zip](../Campagne_S49_Contextes_Donnees_Partie_03_public.zip) (1 fichiers manifestés + manifeste).
+- [Campagne_S49_Contextes_Donnees_Partie_04_public.zip](../Campagne_S49_Contextes_Donnees_Partie_04_public.zip) (1 fichiers manifestés + manifeste).
+- [Campagne_S49_Oracle_public.zip](../Campagne_S49_Oracle_public.zip) (9 fichiers manifestés + manifeste).
+- [Campagne_S49_Qualification_public.zip](../Campagne_S49_Qualification_public.zip) (38 fichiers manifestés + manifeste).
+- [Campagne_S49_Reel_public.zip](../Campagne_S49_Reel_public.zip) (22 fichiers manifestés + manifeste).
+- [Campagne_S49_Synthese_public.zip](../Campagne_S49_Synthese_public.zip) (15 fichiers manifestés + manifeste).
+
+### S50
+
+[Rapport S50](../README_S50.md).
+
+- [Campagne_S50_Abstention_public.zip](../Campagne_S50_Abstention_public.zip) (34 fichiers manifestés + manifeste).
+- [Campagne_S50_Acquisition_public.zip](../Campagne_S50_Acquisition_public.zip) (32 fichiers manifestés + manifeste).
+- [Campagne_S50_HARTH_Reanalyse_public.zip](../Campagne_S50_HARTH_Reanalyse_public.zip) (18 fichiers manifestés + manifeste).
+- [Campagne_S50_Ising_public.zip](../Campagne_S50_Ising_public.zip) (34 fichiers manifestés + manifeste).
+- [Campagne_S50_Reel_public.zip](../Campagne_S50_Reel_public.zip) (23 fichiers manifestés + manifeste).
+- [Campagne_S50_Ruptures_public.zip](../Campagne_S50_Ruptures_public.zip) (22 fichiers manifestés + manifeste).
+- [Campagne_S50_Synthese_public.zip](../Campagne_S50_Synthese_public.zip) (65 fichiers manifestés + manifeste).
+
+## S51
+[Rapport](../README_S51.md) ; 265 membres de preuves et scripts (révision S51-R1, 261 originaux exacts et quatre fichiers de reprise) éligibles dans trois lots ZIP, dont les observations synthétiques individuelles. Aucun modèle physique universel adopté. Données humaines : agrégats, source et reconstruction privée uniquement.
+
+## S52 — qualification, géométrie, acquisition et falsification
+
+[Rapport S52](../README_S52.md) ; [inventaire par membre](../AUDIT_PUBLICATION_S52.json). Lots scellés aux étapes de sauvegarde et résultats finaux ; plusieurs contiennent des preuves recouvrantes, ne pas les compter comme observations indépendantes.
+
+- [S52_A_AUDIT_REPORT.zip](../S52_A_AUDIT_REPORT.zip) — 6 fichiers (manifestes inclus).
+- [S52_A_DEV_FREEZE.zip](../S52_A_DEV_FREEZE.zip) — 11 fichiers (manifestes inclus).
+- [S52_A_HELD_EVIDENCE.zip](../S52_A_HELD_EVIDENCE.zip) — 6 fichiers (manifestes inclus).
+- [S52_B_DEV_FREEZE.zip](../S52_B_DEV_FREEZE.zip) — 8 fichiers (manifestes inclus).
+- [S52_B_EXPERIENCES.zip](../S52_B_EXPERIENCES.zip) — 24 fichiers (manifestes inclus).
+- [S52_B_HELD_RAW_CHECKPOINT.zip](../S52_B_HELD_RAW_CHECKPOINT.zip) — 13 fichiers (manifestes inclus).
+- [S52_B_RESULTS_PRE_REPLAY.zip](../S52_B_RESULTS_PRE_REPLAY.zip) — 19 fichiers (manifestes inclus).
+- [S52_C_Experiences.zip](../S52_C_Experiences.zip) — 26 fichiers (manifestes inclus).
+- [S52_C_checkpoint_DEV_sans_pickle.zip](../S52_C_checkpoint_DEV_sans_pickle.zip) — 17 fichiers (manifestes inclus).
+- [S52_D_DEV_FREEZE.zip](../S52_D_DEV_FREEZE.zip) — 65 fichiers (manifestes inclus).
+- [S52_D_HELD_RAW_CHECKPOINT.zip](../S52_D_HELD_RAW_CHECKPOINT.zip) — 117 fichiers (manifestes inclus).
+- [S52_D_HELD_RESULTS.zip](../S52_D_HELD_RESULTS.zip) — 13 fichiers (manifestes inclus).
+- [S52_E_DEV_FREEZE.zip](../S52_E_DEV_FREEZE.zip) — 19 fichiers (manifestes inclus).
+- [S52_E_FULL.zip](../S52_E_FULL.zip) — 35 fichiers (manifestes inclus).
+- [S52_E_HELD_CONTEXT_CHECKPOINT.zip](../S52_E_HELD_CONTEXT_CHECKPOINT.zip) — 4 fichiers (manifestes inclus).
+- [S52_E_HELD_TEMPORAL_CHECKPOINT.zip](../S52_E_HELD_TEMPORAL_CHECKPOINT.zip) — 5 fichiers (manifestes inclus).
+- [S52_E_PARTIAL_DEV_CHECKPOINT.zip](../S52_E_PARTIAL_DEV_CHECKPOINT.zip) — 12 fichiers (manifestes inclus).
+- [S52_E_POSTHOC_CONTEXT.zip](../S52_E_POSTHOC_CONTEXT.zip) — 3 fichiers (manifestes inclus).
+- [S52_E_POSTHOC_THRESHOLD.zip](../S52_E_POSTHOC_THRESHOLD.zip) — 3 fichiers (manifestes inclus).
+- [S52_F_PUBLIC.zip](../S52_F_PUBLIC.zip) — 18 fichiers (manifestes inclus).
+- [S52_ROOT_AUDIT.zip](../S52_ROOT_AUDIT.zip) — 8 fichiers (manifestes inclus).
+
+Aucun nouveau détecteur adopté. Résultats humains agrégés uniquement. Voir les rapports pour les échecs du gap et de portabilité.
+
+### S53
+
+[Rapport S53](../README_S53.md) · [Inventaire](../AUDIT_PUBLICATION_S53.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S53_Public.md).
+- [S53_A_D1_PANEL_CHECKPOINT.zip](../S53_A_D1_PANEL_CHECKPOINT.zip) : 9 membres, 29557 octets.
+- [S53_A_DEV_FREEZE.zip](../S53_A_DEV_FREEZE.zip) : 31 membres, 3831872 octets.
+- [S53_A_DEV_RAW_CHECKPOINT.zip](../S53_A_DEV_RAW_CHECKPOINT.zip) : 12 membres, 3330278 octets.
+- [S53_A_EVALUATION_CHECKPOINT.zip](../S53_A_EVALUATION_CHECKPOINT.zip) : 11 membres, 3295180 octets.
+- [S53_A_HELD_RAW_CHECKPOINT.zip](../S53_A_HELD_RAW_CHECKPOINT.zip) : 126 membres, 13285988 octets.
+- [S53_A_NULS_HELD.zip](../S53_A_NULS_HELD.zip) : 9 membres, 245161 octets.
+- [S53_A_POSTHOC.zip](../S53_A_POSTHOC.zip) : 18 membres, 2392913 octets.
+- [S53_A_REPLAY_REPORT.zip](../S53_A_REPLAY_REPORT.zip) : 78 membres, 13839342 octets.
+- [S53_B_Experiences.zip](../S53_B_Experiences.zip) : 68 membres, 12000572 octets.
+- [S53_C_Experiences_Complet.zip](../S53_C_Experiences_Complet.zip) : 26 membres, 2872762 octets.
+- [S53_D_AUDIT_REPORT.zip](../S53_D_AUDIT_REPORT.zip) : 22 membres, 100975 octets.
+- [S53_D_DEV_FREEZE.zip](../S53_D_DEV_FREEZE.zip) : 21 membres, 16845067 octets.
+- [S53_D_HELD_ACQUISITION.zip](../S53_D_HELD_ACQUISITION.zip) : 24 membres, 7107352 octets.
+- [S53_D_HELD_CONTEXT.zip](../S53_D_HELD_CONTEXT.zip) : 4 membres, 22881806 octets.
+- [S53_D_NATIVE_REPLAY.zip](../S53_D_NATIVE_REPLAY.zip) : 18 membres, 407782 octets.
+- [S53_E_Experiences_Complet.zip](../S53_E_Experiences_Complet.zip) : 54 membres, 19937831 octets.
+- [S53_F_Portabilite_Experiences_Complet.zip](../S53_F_Portabilite_Experiences_Complet.zip) : 73 membres, 762155 octets.
+- [S53_ROOT_AUDIT.zip](../S53_ROOT_AUDIT.zip) : 28 membres, 73332 octets.
+
+## S54 — qualification et falsification
+
+[Rapport S54](../README_S54.md) · [Inventaire](../AUDIT_PUBLICATION_S54.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S54_Public.md).
+- [S54_A_Original_Public.zip](../S54_A_Original_Public.zip) : 61 pièces manifestées, 13641791 octets.
+- [S54_A_Replay_Public.zip](../S54_A_Replay_Public.zip) : 20 pièces manifestées, 13091546 octets.
+- [S54_B_DEV_RAW_01_public.zip](../S54_B_DEV_RAW_01_public.zip) : 1 pièces manifestées, 3524541 octets.
+- [S54_B_DEV_RAW_02_public.zip](../S54_B_DEV_RAW_02_public.zip) : 1 pièces manifestées, 3177716 octets.
+- [S54_B_DEV_Results_public.zip](../S54_B_DEV_Results_public.zip) : 69 pièces manifestées, 4796336 octets.
+- [S54_B_HELD_Atlas_public.zip](../S54_B_HELD_Atlas_public.zip) : 1 pièces manifestées, 6083057 octets.
+- [S54_B_HELD_Context_public.zip](../S54_B_HELD_Context_public.zip) : 3 pièces manifestées, 857077 octets.
+- [S54_B_HELD_RAW_01_public.zip](../S54_B_HELD_RAW_01_public.zip) : 1 pièces manifestées, 3574174 octets.
+- [S54_B_HELD_RAW_02_public.zip](../S54_B_HELD_RAW_02_public.zip) : 1 pièces manifestées, 3609456 octets.
+- [S54_B_HELD_RAW_03_public.zip](../S54_B_HELD_RAW_03_public.zip) : 1 pièces manifestées, 3598986 octets.
+- [S54_B_HELD_RAW_04_public.zip](../S54_B_HELD_RAW_04_public.zip) : 1 pièces manifestées, 2128686 octets.
+- [S54_B_HELD_Results_public.zip](../S54_B_HELD_Results_public.zip) : 70 pièces manifestées, 8952903 octets.
+- [S54_B_Protocol_Audit_public.zip](../S54_B_Protocol_Audit_public.zip) : 30 pièces manifestées, 57499 octets.
+- [S54_C_WISDM_PUBLIC.zip](../S54_C_WISDM_PUBLIC.zip) : 56 pièces manifestées, 156244 octets.
+- [S54_D_Ising_Experiences_Complet.zip](../S54_D_Ising_Experiences_Complet.zip) : 135 pièces manifestées, 17225081 octets.
+- [S54_E_Portabilite_Experiences_Complet.zip](../S54_E_Portabilite_Experiences_Complet.zip) : 82 pièces manifestées, 364177 octets.
+- [S54_ROOT_AUDIT.zip](../S54_ROOT_AUDIT.zip) : 9 pièces manifestées, 13873 octets.
+- [S54_ROOT_A_READBACK.zip](../S54_ROOT_A_READBACK.zip) : 2 pièces manifestées, 1847 octets.
+- [S54_ROOT_D_READBACK.zip](../S54_ROOT_D_READBACK.zip) : 4 pièces manifestées, 3481 octets.
+
+## S55-R1 — qualification et information à échelles multiples
+
+[Rapport de restauration et résultats](../README_S55.md), [guide V3.2.0](../GUIDE_V3_2_0_FR.md), [audit V4.4.2](../README_AUDIT_V442_FR.md). Les enveloppes de transport conservent les archives reconstruites avec leurs manifestes; les fichiers d’origine comparables dont les empreintes ont été vérifiées sont indiqués, les journaux R1 sont identifiés séparément. L’archive AMD est retrouvée exactement. Les archives ne contiennent pas les preuves individuelles de HAPT/MotionSense. Lire [inventaire de publication](../AUDIT_PUBLICATION_S55.json).
+
+- [S55_A_Logiciel_Public.zip](../S55_A_Logiciel_Public.zip)
+- [S55_B_Transport_Public.zip](../S55_B_Transport_Public.zip)
+- [S55_B2_Transport_Public.zip](../S55_B2_Transport_Public.zip)
+- [S55_C_Transport_Public.zip](../S55_C_Transport_Public.zip)
+- [S55_D_Transport_Public.zip](../S55_D_Transport_Public.zip)
+- [S55_E_Transport_Public.zip](../S55_E_Transport_Public.zip)
+- [S55_F_Portabilite_Public.zip](../S55_F_Portabilite_Public.zip)
+
+## S56 — réponse multiscalaire et qualification
+
+[Rapport](../README_S56.md) · [Audit](../AUDIT_PUBLICATION_S56.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S56_Public.md). Les preuves et scripts sont distincts de V3.2.0 candidate. Aucun nouveau monolithe, ni adoption scientifique générale. Archives : [S56_A_Transport_Public.zip](../S56_A_Transport_Public.zip) · [S56_B_Transport_Public.zip](../S56_B_Transport_Public.zip) · [S56_C_Transport_Public.zip](../S56_C_Transport_Public.zip) · [S56_D_Transport_Public.zip](../S56_D_Transport_Public.zip) · [S56_E_Transport_Public.zip](../S56_E_Transport_Public.zip) · [S56_F_Transport_Public.zip](../S56_F_Transport_Public.zip) · [S56_ROOT_Transport_Public.zip](../S56_ROOT_Transport_Public.zip). Pour ouvrir une archive de transport, extraire l’archive originale contenue dans le ZIP; si plusieurs parties existent, consulter REASSEMBLY.json et reconstruire le ZIP original sans changer ses octets. Les données humaines brutes et les sorties individuelles ne figurent pas dans la sélection publique.
+
+## S57 — qualification des contrats de mesure
+
+[Rapport](../README_S57.md) · [Audit](../AUDIT_PUBLICATION_S57.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S57_Public.md). Preuves logicielles et synthétiques séparées du monolithe. Archives : [S57_A_Transport_Public.zip](../S57_A_Transport_Public.zip) · [S57_B_Transport_Public.zip](../S57_B_Transport_Public.zip) · [S57_D_Transport_Public.zip](../S57_D_Transport_Public.zip) · [S57_E_Transport_Public.zip](../S57_E_Transport_Public.zip) · [S57_ROOT_Transport_Public.zip](../S57_ROOT_Transport_Public.zip) · [S57_R_Transport_Public.zip](../S57_R_Transport_Public.zip). Chaque ZIP de transport contient un ZIP original vérifié. Les conditions, refus et résultats négatifs sont conservés.
+
+## S58 — information observable
+
+[Rapport](../README_S58.md) · [Audit](../AUDIT_PUBLICATION_S58.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S58_Public.md). V3.2.1 gelée ; outils et recherches séparés. Archives : [S58_A_Transport_Public.zip](../S58_A_Transport_Public.zip) · [S58_B_Transport_Public.zip](../S58_B_Transport_Public.zip) · [S58_C_Transport_Public.zip](../S58_C_Transport_Public.zip) · [S58_D_Transport_Public.zip](../S58_D_Transport_Public.zip) · [S58_ROOT_Transport_Public.zip](../S58_ROOT_Transport_Public.zip). Extraire le ZIP de transport puis le ZIP original. Les modèles joblib ne doivent être chargés que si authentifiés et de confiance ; les scripts DEV permettent leur régénération.
+
+## S59 — fondations et information observable
+
+[Rapport](../README_S59.md) · [Audit](../AUDIT_PUBLICATION_S59.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S59_Public.md). V3.2.1 gelée ; outils et recherches séparés. Archives : [S59_A_Transport_Public.zip](../S59_A_Transport_Public.zip) · [S59_B_Transport_Public.zip](../S59_B_Transport_Public.zip) · [S59_C_Transport_Public.zip](../S59_C_Transport_Public.zip) · [S59_D_Transport_Public.zip](../S59_D_Transport_Public.zip) · [S59_E_Transport_Public.zip](../S59_E_Transport_Public.zip) · [S59_ROOT_Transport_Public.zip](../S59_ROOT_Transport_Public.zip). Extraire le ZIP de transport puis le ZIP original. Les modèles joblib ne doivent être chargés que si authentifiés et de confiance ; les scripts DEV permettent leur régénération.
+
+## S60 — refonte et couplage physique
+
+[Rapport](../README_S60.md) · [Audit](../AUDIT_PUBLICATION_S60.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S60_Public.md). Une candidate logicielle et archive historique distinctes; expériences : [S60_T_Transport_Public.zip](../S60_T_Transport_Public.zip) · [S60_V_Transport_Public.zip](../S60_V_Transport_Public.zip) · [S60_P_Transport_Public.zip](../S60_P_Transport_Public.zip) · [S60_M_Transport_Public.zip](../S60_M_Transport_Public.zip) · [S60_N_Transport_Public.zip](../S60_N_Transport_Public.zip) · [S60_H_Transport_Public.zip](../S60_H_Transport_Public.zip) · [S60_ROOT_Transport_Public.zip](../S60_ROOT_Transport_Public.zip). Extraire le ZIP de transport puis le ZIP original.
+
+## S61 — sécurité numérique et échelle physique
+
+[Rapport](../README_S61.md) · [Audit](../AUDIT_PUBLICATION_S61.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S61_Public.md). Candidate logicielle séparée ; archives : [S61_A_Transport_Public.zip](../S61_A_Transport_Public.zip) · [S61_B_Transport_Public.zip](../S61_B_Transport_Public.zip) · [S61_C_Transport_Public.zip](../S61_C_Transport_Public.zip) · [S61_D_Transport_Public.zip](../S61_D_Transport_Public.zip) · [S61_V_Transport_Public.zip](../S61_V_Transport_Public.zip) · [S61_ROOT_Transport_Public.zip](../S61_ROOT_Transport_Public.zip). Extraire le ZIP de transport puis le ZIP original.
+
+## S62 — métrologie, voisinage temporel et identifiabilité
+
+[Rapport](../README_S62.md) · [Audit](../AUDIT_PUBLICATION_S62.json) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S62_Public.md). Candidate séparée; archives : [S62_A_Transport_Public.zip](../S62_A_Transport_Public.zip) · [S62_B_Transport_Public.zip](../S62_B_Transport_Public.zip) · [S62_C_Transport_Public.zip](../S62_C_Transport_Public.zip) · [S62_D_Transport_Public.zip](../S62_D_Transport_Public.zip) · [S62_V_Transport_Public.zip](../S62_V_Transport_Public.zip) · [S62_ROOT_Transport_Public.zip](../S62_ROOT_Transport_Public.zip). Extraire le ZIP de transport puis le ZIP original. Le transport ROOT contient aussi le constructeur de publication.
+
+## S63-P — pilote court/moyen/long
+
+[Rapport](../README_S63_PILOT.md) · [Archive](../S63_Pilot_Transport_Public.zip) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S63_Pilot_Public.md) · [Audit](../AUDIT_PUBLICATION_S63_PILOT.json). Version V3.2.4 inchangée, étude exploratoire, pas de nouveau détecteur.
+
+## S64 — tomographie multi-horizon
+
+[Rapport](../README_S64.md) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S64_Public.md) · [Audit](../AUDIT_PUBLICATION_S64.json) · [Reconstitution des deux parties A](../RESTORE_S64_A.md). Archives : [S64_A_Part01_Transport_Public.zip](../S64_A_Part01_Transport_Public.zip) · [S64_A_Part02_Transport_Public.zip](../S64_A_Part02_Transport_Public.zip) · [S64_B_Transport_Public.zip](../S64_B_Transport_Public.zip) · [S64_C_Transport_Public.zip](../S64_C_Transport_Public.zip) · [S64_D_Transport_Public.zip](../S64_D_Transport_Public.zip) · [S64_E_Transport_Public.zip](../S64_E_Transport_Public.zip) · [S64_T_Transport_Public.zip](../S64_T_Transport_Public.zip) · [S64_ROOT_Transport_Public.zip](../S64_ROOT_Transport_Public.zip). V3.2.4 inchangée; module de recherche distinct.
+
+## S65 — acquisition complémentaire hydraulique
+
+[Rapport](../README_S65.md) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S65_Public.md) · [Audit](../AUDIT_PUBLICATION_S65.json). Archives : [S65_A_Transport_Public.zip](../S65_A_Transport_Public.zip) · [S65_B_Transport_Public.zip](../S65_B_Transport_Public.zip) · [S65_ROOT_Transport_Public.zip](../S65_ROOT_Transport_Public.zip). V3.2.4 inchangée.
+
+## S66 — géométrie, observation, dynamique
+
+[Rapport](../README_S66.md) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S66_Public.md) · [Audit](../AUDIT_PUBLICATION_S66.json). Archives : [S66_A_CODE_METRICS_Transport.zip](../S66_A_CODE_METRICS_Transport.zip) · [S66_A_RAW_DEV_Transport.zip](../S66_A_RAW_DEV_Transport.zip) · [S66_A_RAW_HELD_SMOOTH_Transport.zip](../S66_A_RAW_HELD_SMOOTH_Transport.zip) · [S66_A_RAW_HELD_CANTOR_Transport.zip](../S66_A_RAW_HELD_CANTOR_Transport.zip) · [S66_B_Observation_Public_Transport.zip](../S66_B_Observation_Public_Transport.zip) · [S66_B_Averaging_Exploratory_Public_Transport.zip](../S66_B_Averaging_Exploratory_Public_Transport.zip) · [S66_C_DynamicalReference_Public_R1_Transport.zip](../S66_C_DynamicalReference_Public_R1_Transport.zip) · [S66_B_Replays_Public_Transport.zip](../S66_B_Replays_Public_Transport.zip) · [S66_R_Reconstructed_Public_Transport.zip](../S66_R_Reconstructed_Public_Transport.zip). V3.2.4 inchangée.
