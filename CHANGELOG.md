@@ -1,3 +1,9 @@
+# Historique — état actuel S70
+
+## S70 — rotation, criticité et familles dynamiques (27 décembre 2026)
+- Les banques rotatives synthétiques distinguent confinement, amplification finie, rotation et transition. A valide 2/8 portes sur la reconnaissance d'expansion finie, pas une anticipation du futur; B 0/3 portes de criticité, C ne démontre pas la spécificité des classes ni des directions, D 0/4 portes prospectives et E 0/12. Le banc analytique E montre que 36/48 systèmes bornés amplifient à horizon fini dans la métrique déclarée, et des observations identiques peuvent précéder des confinements différents. Les 29 champs, familles d'estimands et C1–C4 sont étudiés séparément, avec statuts, ajouts/retraits et orientations; aucune nouvelle classe, causalité ou universalité de la référence 4 n'est validée.
+- [Rapport et preuves S70](research/S70/README_S70.md); V3.2.5 R3, théorie et tests historiques intacts.
+
 # Historique — état actuel S69
 
 ## S69 — recherche et falsification (27 décembre 2026)

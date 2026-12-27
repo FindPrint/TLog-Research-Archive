@@ -1,4 +1,4 @@
-# Index des expériences — S69 / Experiment index
+# Index des expériences — S70 / Experiment index
 
 Ce catalogue indexe les **fichiers effectivement accessibles dans la sélection publique**, et non tous les fichiers de la recherche privée. Les membres ZIP ci-dessous ne constituent pas des liens GitHub autonomes : ouvrir l'archive, puis chercher le chemin intérieur. Les rapports cumulés documentent d'autres résultats et trajectoires que la sélection physique. Les autres dépôts P/PDAC, Collatz, V8 etc. ne sont pas déclarés présents dans cette archive.
 
@@ -298,3 +298,11 @@ Le test principal D échoue à ses trois portes préétablies (0/3) : les 29 cha
 [Rapport](../research/S69/README_S69.md) · [preuves](../research/S69/ASSETS.md). Le CSV comporte les 79 entrées historiques et les nouveaux volets S69.
 
 **Qualification inter-banc S69-C (audit indépendant) :** des graines entières se recouvrent entre le banc des lois et le banc OU (36 loi DEV / OU DEV, 18 loi DEV / OU HELD, 24 loi HELD / OU HELD). Dans chacun des deux bancs, DEV et HELD sont disjoints et les modèles sont séparés. Les deux bancs ne sont pas conjointement indépendants et ne doivent pas être regroupés pour une inférence. L’archive C originale reste inchangée; aucun nouveau critère ni recalcul post-hoc.
+
+### S70
+
+Les banques rotatives synthétiques distinguent confinement, amplification finie, rotation et transition. A valide 2/8 portes sur la reconnaissance d'expansion finie, pas une anticipation du futur; B 0/3 portes de criticité, C ne démontre pas la spécificité des classes ni des directions, D 0/4 portes prospectives et E 0/12. Le banc analytique E montre que 36/48 systèmes bornés amplifient à horizon fini dans la métrique déclarée, et des observations identiques peuvent précéder des confinements différents. Les 29 champs, familles d'estimands et C1–C4 sont étudiés séparément, avec statuts, ajouts/retraits et orientations; aucune nouvelle classe, causalité ou universalité de la référence 4 n'est validée.
+
+[Rapport](../research/S70/README_S70.md) · [preuves](../research/S70/ASSETS.md).
+
+**Qualifications essentielles :** A reconnaît une expansion finie dont la fenêtre oracle recouvre partiellement l'observation, non une prédiction du futur. B — correction résiduelle OOF non imbriquée au second niveau, risque d'optimisme DEV ; aucune fuite HELD démontrée. C — relations descriptives et puissance globale insuffisantes ; les produits d'interaction ne sont pas comparés à tous les sous-ordres. D — supports et recence diffèrent selon les vues, les cibles sont futures et les phases de décimation peuvent différer en nombre de mesures. E — 48/48 réserves positives pour l'amplification, discrimination non estimable, pas de FPR ; métrique euclidienne q déclarée, si S n'est qu'un changement de coordonnées avec métrique transportée il ne crée pas d'amplification intrinsèque. Ne pas regrouper les bancs comme réalisations conjointement indépendantes. Voir les rapports exacts et la revue indépendante.

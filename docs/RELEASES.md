@@ -1,6 +1,10 @@
+# Releases — S70
+
+[Preuves S70](../research/S70/ASSETS.md) : release prévue après vérification, tag s70-rotation-families-evidence. Aucun changement de l’outil. [Conservation des 383 chemins S69](s70/PRESERVATION_S69.json), [baseline](s70/BASELINE_S69.sha256), vérification séparée par [verify_s70_preservation.py](../reproduce/verify_s70_preservation.py) avec le [ZIP codeload S69 immuable](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/95c7def38a7f586e9b3390aed33bfc9edb64344a).
+
 # Releases — S69
 
-[Preuves S69](../research/S69/ASSETS.md) : release prévue après vérification, tag s69-decisive-evidence. Aucun changement de l’outil. [Conservation exacte des 333 chemins S68](s69/PRESERVATION_S68.json), [baseline](s69/BASELINE_S68.sha256), vérification séparée par le script [verify_s69_preservation.py](../reproduce/verify_s69_preservation.py) avec le [ZIP codeload S68 immuable](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/f9c05cb8917589f71ec8413a738ca9f9112c6282).
+[Preuves S69](../research/S69/ASSETS.md) : [release s69-decisive-evidence](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s69-decisive-evidence) publiée et vérifiée; tag au [commit S69](https://github.com/FindPrint/TLog-Research-Archive/commit/95c7def38a7f586e9b3390aed33bfc9edb64344a), six ZIP et septième asset ASSETS_S69.sha256 identiques à l’octet. 383 fichiers Git vérifiés. [CI PR25](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/52118747954) réussie; [main](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/52119186511) réussie en tentative 2; [tag](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/52119422612) encore en échec sur S45 historique à la tentative 2, job moderne réussi. Aucun critère historique assoupli. Aucun changement de l’outil. [Conservation exacte des 333 chemins S68](s69/PRESERVATION_S68.json), [baseline](s69/BASELINE_S68.sha256), vérification séparée par le script [verify_s69_preservation.py](../reproduce/verify_s69_preservation.py) avec le [ZIP codeload S68 immuable](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/f9c05cb8917589f71ec8413a738ca9f9112c6282).
 
 # Releases — publication S68 vérifiée
 

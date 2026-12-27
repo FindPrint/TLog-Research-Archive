@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne scientifique : S69. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne scientifique : S70. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
 
@@ -12,7 +12,7 @@
 | Guide du monolithe | [GUIDE V3.2.5](docs/current/GUIDE_V3_2_5_FR.md) |
 | Théorie originale | [Texte original](theory/TLog_Theorie_Originale.txt) · [V2.4](theory/TLog_Theorie_V24.txt) |
 | Archive historique complète S66 | [Release S66](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) · [ZIP épinglé](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/efae97b02e8db79891c33d49a8e00188cff0c6e1) |
-| Résultats et limites | [Rapport S69](research/S69/README_S69.md) · [Preuves](research/S69/ASSETS.md) · [Rapport S66](research/S66/README_S66.md) · [Synthèse S01–S66](docs/s67/SYNTHESIS_S01_S66_FR.md) |
+| Résultats et limites | [Rapport S70](research/S70/README_S70.md) · [Preuves S70](research/S70/ASSETS.md) · [Rapport S69](research/S69/README_S69.md) · [Preuves S69](research/S69/ASSETS.md) · [Rapport S66](research/S66/README_S66.md) · [Synthèse S01–S66](docs/s67/SYNTHESIS_S01_S66_FR.md) |
 | Rejouer une campagne | [Registre](experiments/INDEX.csv) · [Procédure](docs/REPRODUCTION.md) · [Données et accès](DATA_AVAILABILITY.md) |
 
 Ne pas cloner toute l'archive pour utiliser l'outil. Le fichier .py est exécutable seul avec Python 3.10+, NumPy et SciPy installés. Le kit ZIP n'est ni une dépendance du monolithe ni un autre moteur. Les anciens codes sont des références historiques.
@@ -29,11 +29,17 @@ SHA-256 du monolithe : `e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5
 
 **S68 : correctif logiciel, pas une nouvelle campagne scientifique.** Résolution non qualifiée refusée, aucune frontière admissible inventée sur un support brut insuffisant, contrôle des lignes CSV manquantes et de DEV/HELD identique, décision Exact4 rationnelle exacte dans une enveloppe budgétaire et qualification explicite de l’approximation/sous-flux au-delà. [Rapport technique](docs/s68/README.md) · [Contre-audit indépendant R3](docs/s68/REPORT_R3_FR.md). La [V3.2.4 historique](archive/monoliths/TLog_V3_2_4_Universel_Candidate.py) reste intacte; sa [release originale](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.4-candidate) demeure disponible.
 
+## S70 — rotation, oscillations et familles dynamiques
+
+Les banques rotatives synthétiques distinguent confinement, amplification finie, rotation et transition. A valide 2/8 portes sur la reconnaissance d'expansion finie, pas une anticipation du futur; B 0/3 portes de criticité, C ne démontre pas la spécificité des classes ni des directions, D 0/4 portes prospectives et E 0/12. Le banc analytique E montre que 36/48 systèmes bornés amplifient à horizon fini dans la métrique déclarée, et des observations identiques peuvent précéder des confinements différents. Les 29 champs, familles d'estimands et C1–C4 sont étudiés séparément, avec statuts, ajouts/retraits et orientations; aucune nouvelle classe, causalité ou universalité de la référence 4 n'est validée.
+
+[Rapport et limites](research/S70/README_S70.md) · [Archives prévues](research/S70/ASSETS.md). V3.2.5, théorie et tests historiques inchangés.
+
 ## S69 — test décisif
 
 Le test principal D échoue à ses trois portes préétablies (0/3) : les 29 champs séparés ne battent pas Katz, l'acquisition complémentaire AB ne bat pas le meilleur capteur fixe B256 à budget égal, et la référence 4/logarithme ne valide pas le gain attendu. Les bancs géométriques et prospectifs confirment les limites de support et du signe; E passe 0/4 portes, A ne certifie pas un taux global de fausses alertes de 5 %. La récupération des quatre lois imposées dans C (12/12 sous-critères) est un contrôle positif du protocole, non une validation physique. Les deux géométries dynamiques construites à D=4 ont des exposants distincts et des signes LB opposés à l'interprétation naïve.
 
-[Rapport et limites](research/S69/README_S69.md) · [Archives prévues](research/S69/ASSETS.md). V3.2.5, théorie et tests historiques inchangés.
+[Rapport et limites](research/S69/README_S69.md) · [Archives publiées](research/S69/ASSETS.md). V3.2.5, théorie et tests historiques inchangés.
 
 ## Ce qui est établi, ce qui ne l'est pas
 

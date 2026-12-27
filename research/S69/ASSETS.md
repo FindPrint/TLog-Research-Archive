@@ -2,9 +2,9 @@
 
 [Rapport](README_S69.md) · [SHA-256](ASSETS_S69.sha256) · [JSON](ASSETS_S69.json)
 
-Liens prévus après vérification de la publication de la [release S69](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s69-decisive-evidence). Les ZIP restent hors du Git courant et ne sont pas requis par le monolithe.
+Les six archives et le manifeste ont été publiés, téléchargés et vérifiés à l’octet dans la [release S69](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s69-decisive-evidence). Le tag vise exactement le [commit S69](https://github.com/FindPrint/TLog-Research-Archive/commit/95c7def38a7f586e9b3390aed33bfc9edb64344a). Les ZIP restent hors du Git courant et ne sont pas requis par le monolithe.
 
-| Axe | Archive prévue | Octets | Fichiers | Résultat | Rejeu |
+| Axe | Archive publiée | Octets | Fichiers | Résultat | Rejeu |
 |---|---|---:|---:|---|---|
 | A_metrology | [S69_A_Metrology_Public.zip](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s69-decisive-evidence/S69_A_Metrology_Public.zip) | 6596529 | 65 | Aucun FPR global 5 % certifié; 0 alertes sous nuls et alternative | 2 groupes exacts |
 | B_geometry | [S69_B_Geometry_Dynamics_Public.zip](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s69-decisive-evidence/S69_B_Geometry_Dynamics_Public.zip) | 3725798 | 185 | Contre-exemple géométrie/dynamique; aucune adoption | 4 groupes géométriques + 2 dynamiques exacts |
