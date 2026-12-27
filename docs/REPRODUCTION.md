@@ -1,5 +1,5 @@
 # Reproduction — trois niveaux d'accès
-1. [Outil seul](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.4-candidate) : kit de démarrage léger, aucun téléchargement de campagne nécessaire; les autotests valident les contrats logiciels.
+1. [Outil seul](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.5-candidate) : kit de démarrage léger, aucun téléchargement de campagne nécessaire; les autotests valident les contrats logiciels.
 2. [Jalon historique S66](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) : sélection publique complète à ce commit, manifeste et rapport. La procédure historique ci-dessous s'applique à ses chemins originaux.
 3. Rejeu scientifique : consulter le contrat de chaque expérience dans [INDEX.csv](../experiments/INDEX.csv), les sources/versions et les exclusions; une recette absente ou une source individuelle inaccessible n'est pas une preuve manquante à inventer. Les rejets, les échecs de portabilité et les limites d'échantillon sont conservés. Une répétition des mêmes graines n'est pas une réplication indépendante.
 **S67 consolide les preuves, sans modifier la formule ni exécuter le futur protocole.**
@@ -13,8 +13,10 @@ Depuis un checkout moderne, télécharger le [ZIP source historique épinglé](h
 ```sh
 git clone --no-checkout https://github.com/FindPrint/TLog-Research-Archive.git ../history-s66
 git -C ../history-s66 checkout --detach efae97b02e8db79891c33d49a8e00188cff0c6e1
+git clone --no-checkout https://github.com/FindPrint/TLog-Research-Archive.git ../history-s67
+git -C ../history-s67 checkout --detach 374d81d54ec10747a372d11ef1330cddd9d3e1a7
 python -O tests/test_lightweight_manifest.py
-python -O reproduce/verify_lightweight.py --root . --history ../history-s66
+python -O reproduce/verify_lightweight.py --root . --history ../history-s66 --previous ../history-s67
 ```
 
 Le contrôle Git exige de télécharger ce checkout historique; pour utiliser seulement le monolithe, le kit léger suffit. Les exemples S46 / V3.0 et autres anciennes commandes ci-dessous sont historiques et ne peuvent être exécutés à la racine du HEAD moderne.
@@ -70,3 +72,5 @@ S48 : consulter [rapport](../research/S48/README_S48.md), les guides internes et
 S49 : [rapport](../research/S49/README_S49.md), protocoles et scripts dans les archives S49. Le NPZ synthétique HELD est transporté en quatre parties ; extraire les archives dans le même répertoire, vérifier parts.sha256 et reconstituer avec RECONSTRUIRE.py. Les contrôles stricts existants n’ont pas changé.
 
 S50 : [rapport](../research/S50/README_S50.md) et sept archives de preuves, expériences distinctes du monolithe. Rejeux ciblés ou complets comme indiqués dans chaque rapport. Aucun changement des contrôles historiques stricts.
+
+S68 : le [guide V3.2.5](current/GUIDE_V3_2_5_FR.md) documente les corrections techniques; les procédures scientifiques S66 et synthèses S67 restent inchangées.

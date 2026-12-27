@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Strict S67 lightweight checkout verifier; historic corpus checked separately.
+"""Strict S68 lightweight checkout verifier; historic corpus checked separately.
 
 No assertion statements (works under python -O), no network or archive fetch.
 Historical reference must be a separately checked-out, exact pinned commit.
@@ -22,8 +22,15 @@ BASELINE = "docs/s67/BASELINE_S66.sha256"
 MAP = "docs/s67/migration_map.json"
 HISTORY_COMMIT = "efae97b02e8db79891c33d49a8e00188cff0c6e1"
 HISTORY_MANIFEST_SHA256 = "b2fcd4801fbedb941e397ad1baa1bd2c3d3034a3a7ae24db38401ce6e2bca199"
-ACTIVE = "TLog_V3_2_4_Universel_Candidate.py"
-ACTIVE_SHA256 = "f89401dc3e894aa3c42a909b67e0fb75baa36d65d9d2024ffe09a8ec3fa70464"
+ACTIVE = "TLog_V3_2_5_Universel_Candidate.py"
+ACTIVE_SHA256 = "e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc"
+OLD_ACTIVE = "TLog_V3_2_4_Universel_Candidate.py"
+OLD_ACTIVE_SHA256 = "f89401dc3e894aa3c42a909b67e0fb75baa36d65d9d2024ffe09a8ec3fa70464"
+OLD_ACTIVE_ARCHIVE = "archive/monoliths/" + OLD_ACTIVE
+PREVIOUS_COMMIT = "374d81d54ec10747a372d11ef1330cddd9d3e1a7"
+PREVIOUS_MANIFEST_SHA256 = "aaea8e288dba114e8dff3f6cef382797203cdb32144013ed9aa8a92f6669337b"
+PREVIOUS_LAYOUT = "provenance/S67-published/layout/"
+PREVIOUS_BASELINE = "docs/s68/BASELINE_S67.sha256"
 LOCK = "reproduce/requirements-linux-x86_64-cp312.sha256.txt"
 LOCK_SHA256 = "3f0c6cc5c2c4b8062ed7628b8bc9883bd766cc046c97ff148670006e4c6e17ab"
 REPO = "https://github.com/FindPrint/TLog-Research-Archive"
@@ -165,12 +172,12 @@ def strict_json(raw):
         raise VerificationError("Malformed JSON") from exc
 
 
-def assert_history_commit(history):
+def assert_history_commit(history, expected=HISTORY_COMMIT):
     try:
         p=subprocess.run(["git","-C",str(history),"rev-parse","HEAD"],check=True,capture_output=True,text=True)
     except (OSError,subprocess.CalledProcessError) as exc:
         raise VerificationError("Historical checkout is not a readable git tree") from exc
-    check(p.stdout.strip()==HISTORY_COMMIT,"Wrong historical commit")
+    check(p.stdout.strip()==expected,f"Wrong historical commit: expected {expected}")
 
 
 def pin_history(root,history):
@@ -240,17 +247,68 @@ def verify_map(root,history,rows,old,map_name=MAP):
     return mapped
 
 
-def verify_lightweight(root,history):
-    root=Path(root);history=Path(history)
-    check(root.resolve()!=history.resolve() and not root.resolve().is_relative_to(history.resolve())
-          and not history.resolve().is_relative_to(root.resolve()), "History and HEAD must be separate checkouts")
+def verify_previous_preservation(root,previous,rows,prior):
+    """Each S67 path has an exact retained copy; current edits cannot overwrite evidence."""
+    for n,h in prior.items():
+        if n==OLD_ACTIVE:
+            targets=[OLD_ACTIVE_ARCHIVE]
+        elif n==MANIFEST:
+            targets=[PREVIOUS_LAYOUT+n]
+        else:
+            targets=[n,PREVIOUS_LAYOUT+n]
+        matches=[t for t in targets if rows.get(t)==h]
+        check(bool(matches),f"Previous S67 file not preserved exactly: {n}")
+        for t in matches:
+            check(sha(local_file(root,t))==h,f"Previous exact copy/hash mismatch: {n} -> {t}")
+    return len(prior)
+
+
+def verify_previous_baseline(root,prior):
+    baseline=parse_manifest(local_file(root,PREVIOUS_BASELINE).read_bytes(),allow_manifest=True)
+    check(baseline==prior,"Previous S67 baseline differs from pinned manifest plus self SHA")
+
+
+def pin_previous(root,previous,rows):
+    """Verify the exact previous lightweight commit independently of S66."""
+    previous=Path(previous)
+    assert_history_commit(previous,PREVIOUS_COMMIT)
+    pm=local_file(previous,MANIFEST)
+    check(sha(pm)==PREVIOUS_MANIFEST_SHA256,"Previous S67 manifest SHA mismatch")
+    prior=verify_tree(previous)
+    check(prior.get(OLD_ACTIVE)==OLD_ACTIVE_SHA256,"Previous active monolith mismatch")
+    check(prior.get(LOCK)==LOCK_SHA256,"Previous dependency lock mismatch")
+    prior[MANIFEST]=PREVIOUS_MANIFEST_SHA256
+    verify_previous_baseline(root,prior)
+    return verify_previous_preservation(root,previous,rows,prior)
+
+
+def verify_active_s68(root,rows,mapping):
+    """Exactly one root active candidate and the old active preserved at the archive path."""
+    check(rows.get(ACTIVE)==ACTIVE_SHA256,"Active V3.2.5 R3 monolith SHA mismatch")
+    check(rows.get(LOCK)==LOCK_SHA256,"Dependency lock SHA mismatch")
+    check(OLD_ACTIVE not in rows,"Previous monolith must not remain active at root")
+    check(rows.get(OLD_ACTIVE_ARCHIVE)==OLD_ACTIVE_SHA256,"Archived V3.2.4 mismatch")
+    root_candidates=sorted(n for n in rows if "/" not in n and re.fullmatch(r"TLog_.*Universel.*\.py",n))
+    check(root_candidates==[ACTIVE],f"Multiple or unexpected root universal monoliths: {root_candidates}")
+    old_active_row=mapping.get(OLD_ACTIVE,{})
+    check(old_active_row.get("action")=="history_source" and old_active_row.get("target_kind")=="git_tracked_path"
+          and old_active_row.get("target")==OLD_ACTIVE_ARCHIVE,"S66 mapping must preserve old active as archived source")
+    return True
+
+
+def verify_lightweight(root,history,previous):
+    root=Path(root);history=Path(history);previous=Path(previous)
+    resolved=[p.resolve() for p in (root,history,previous)]
+    check(all(a!=b and not a.is_relative_to(b) and not b.is_relative_to(a)
+              for i,a in enumerate(resolved) for b in resolved[i+1:]),
+          "History, previous S67 and HEAD must be separate checkouts")
     rows=verify_tree(root)
     check(not any(n.casefold().endswith(".zip") for n in rows),"Archive ZIP must not be tracked in lightweight HEAD")
-    check(rows.get(ACTIVE)==ACTIVE_SHA256,"Active monolith SHA mismatch")
-    check(rows.get(LOCK)==LOCK_SHA256,"Dependency lock SHA mismatch")
     old=pin_history(root,history)
     mapping=verify_map(root,history,rows,old)
-    print(f"PASS: {len(rows)} lightweight files; {len(mapping)} exact historical paths mapped; source and dependency lock pinned")
+    verify_active_s68(root,rows,mapping)
+    previous_count=pin_previous(root,previous,rows)
+    print(f"PASS: {len(rows)} lightweight files; {len(mapping)} exact historical S66 paths mapped; {previous_count} exact previous S67 paths retained; active R3, archived V3.2.4 and dependency lock pinned")
     return rows,mapping
 
 
@@ -258,9 +316,10 @@ def main(argv=None):
     ap=argparse.ArgumentParser(description=__doc__,allow_abbrev=False)
     ap.add_argument("--root",type=Path,default=Path(__file__).resolve().parent.parent)
     ap.add_argument("--history",type=Path,required=True)
+    ap.add_argument("--previous",type=Path,required=True)
     a=ap.parse_args(argv)
     try:
-        verify_lightweight(a.root,a.history)
+        verify_lightweight(a.root,a.history,a.previous)
     except (VerificationError,OSError,ValueError) as exc:
         ap.exit(1,f"FAIL: {exc}\n")
     return 0

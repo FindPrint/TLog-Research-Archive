@@ -1,0 +1,38 @@
+# Releases et instantanés — état S67
+Deux pré-releases publiques sont créées et pointent exactement au commit `efae97b02e8db79891c33d49a8e00188cff0c6e1` :
+- [archive-s66-2026-12-27](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) : instantané complet de la sélection publique S66, manifeste et rapport. Le Source code ZIP et le lien épinglé contiennent cet instantané.
+- [v3.2.4-candidate](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.4-candidate) : distribution logicielle autonome, .py, kit léger ZIP et SHA-256. Le ZIP Source code automatique n'est PAS le kit léger.
+Ces deux tags sont des jalons à ne pas déplacer. L’outil n’a pas changé et aucune validation scientifique universelle n’est revendiquée.
+[Historique des commits](RELEASE_HISTORY.csv) · [Carte des dépôts](s67/REPOSITORY_MAP_FR.md).
+
+## Historique antérieur (conservé)
+
+# Instantanés historiques et releases / Historical snapshots and releases
+
+Les commits originaux constituent des identifiants de version immuables. L'historique public ci-dessous est extrait du journal Git exact avant refonte. Les anciens instantanés ne sont pas réécrits ; aucune référence ne prétend être un DOI ou une review scientifique. [CSV machine-readable](RELEASE_HISTORY.csv). Les tags et releases GitHub sont des commodités d'accès supplémentaires, pas des validations.
+
+| État historique | Commit immuable |
+|---|---|
+| S45 — information conditionnelle et sécurité numérique | [662cdcced6](https://github.com/FindPrint/TLog-Research-Archive/commit/662cdcced6a635bccededb4d3aa6573d87df2c5d) |
+| S44 — géométrie des réponses et deux monolithes candidats | [2a984184a0](https://github.com/FindPrint/TLog-Research-Archive/commit/2a984184a049af80d98e9220a7a2a04a63060f44) |
+| S43 : publication des trois sources originales | [2240ec9043](https://github.com/FindPrint/TLog-Research-Archive/commit/2240ec9043177c6c812fcbba8ea4fd664e695d90) |
+| S43 : audit des 29 estimateurs, C4 et falsification | [ae75da7c08](https://github.com/FindPrint/TLog-Research-Archive/commit/ae75da7c0819741078e1b6dda4cdf7cac02ebdc9) |
+| S42 : qualification des contradictions et audit numérique | [b6acdaa767](https://github.com/FindPrint/TLog-Research-Archive/commit/b6acdaa767ae07b324b0b70ec23e35792f4ac933) |
+| S41 : qualifier les contradictions et la résolution des tests | [dd4b059373](https://github.com/FindPrint/TLog-Research-Archive/commit/dd4b0593737f59d13995a47af47da8adafbddf6b) |
+| S40 : Blackbox R2, causalité et falsification de la Voie 3 | [88ecac8796](https://github.com/FindPrint/TLog-Research-Archive/commit/88ecac87962ec6fa3400105e6a12e0f9ba08bc7c) |
+| S39 : contradictions et audit public Blackbox (Voie 3 candidate) | [fe9f4a69e7](https://github.com/FindPrint/TLog-Research-Archive/commit/fe9f4a69e7fee4944734093d8062a3503e6e8d49) |
+| S38 : atlas des invariances et sensibilités | [0706f16a06](https://github.com/FindPrint/TLog-Research-Archive/commit/0706f16a0684c86b6dbe7e6930e368413096ea37) |
+| Publier le socle TLog V2.5.4 et le dossier audité S01–S37 | [40845ff7ad](https://github.com/FindPrint/TLog-Research-Archive/commit/40845ff7ad76e8c47a300683ae4f0de2ce42fd4c) |
+| Initial commit | [f2e0e40ae3](https://github.com/FindPrint/TLog-Research-Archive/commit/f2e0e40ae3db70fc4f63df9f47ecc81085a71886) |
+
+Pour les nouveaux travaux, citer la version de l’outil, le commit exact, la campagne et son rapport, voir [CITATION.cff](../CITATION.cff). Pour les données tierces, citer la version/DOI du producteur en plus de TLog. Les releases éventuelles sont des instantanés versionnés de l’archive publique, jamais la sauvegarde privée ni une validation de théorie. Aucun DOI n’est attribué ici sans dépôt d’un objet dans un service d’archivage.
+
+Instantané S46 fusionné : [9711284856](https://github.com/FindPrint/TLog-Research-Archive/commit/9711284856a10031567d4b0b6889026fe7cc0396). CI post-fusion historique S45 en échec sur helpers.json, rejeu local exact; preuve conservée.
+
+Instantané S47 fusionné : [2f0c46ea3f](https://github.com/FindPrint/TLog-Research-Archive/commit/2f0c46ea3f6bdaf801793199313b1bb552498243), CI principale réussie [run 51802430619](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/51802430619). S48 ne modifie pas le monolithe.
+
+Instantané S48 fusionné : [95b3cb483f](https://github.com/FindPrint/TLog-Research-Archive/commit/95b3cb483fedef5fc203aab43a8ffb3b03989b87), CI principale [51820303750](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/51820303750) réussie. S49 conserve le même outil V3.0.1.
+
+Instantané S49 fusionné : [4c788c81d8](https://github.com/FindPrint/TLog-Research-Archive/commit/4c788c81d8a5a0e801b5a8c640fc417244e7a906), CI principale [51825650603](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/51825650603) réussie. S50 conserve la même référence V3.0.1.
+
+Instantané S50 fusionné : [26095b1919](https://github.com/FindPrint/TLog-Research-Archive/commit/26095b191914f289d85ab7b5f1250c90faa2d7cf), CI principale [51835272476](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/51835272476) réussie; échec initial exact S45 conservé. S51 candidate métrologie D1, [rapport](../research/S51/README_S51.md).

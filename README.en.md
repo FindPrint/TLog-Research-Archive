@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — research laboratory
-**One active tool: V3.2.4 software candidate (S62). Latest scientific campaign: S66. [Documentation consolidation: S67](docs/s67/README.md).**
+**One active tool: V3.2.5 software candidate (S68, R3 technical fix). Latest scientific campaign: S66. [Documentation consolidation: S67](docs/s67/README.md).**
 
 [Français](README.md) · [Version history](docs/MONOLITHES.md) · [Experiment index](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
 
@@ -7,9 +7,9 @@
 
 | Purpose | Direct link |
 |---|---|
-| Standalone Python tool (~773 kB) | [V3.2.4 .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.4-candidate/TLog_V3_2_4_Universel_Candidate.py) |
-| Optional complete starter kit (238 kB) | [ZIP](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.4-candidate/TLog_V3_2_4_Candidate_Standalone.zip) · [SHA-256](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.4-candidate/TLog_V3_2_4_Candidate_Standalone.zip.sha256) |
-| User guide (French) | [V3.2.4 guide](docs/current/GUIDE_V3_2_4_FR.md) |
+| Standalone Python tool (~780 kB) | [V3.2.5 .py](TLog_V3_2_5_Universel_Candidate.py) |
+| Optional starter kit (247 kB) | [ZIP planned after validation](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.5-candidate/TLog_V3_2_5_Candidate_Standalone.zip) · [SHA-256](docs/s68/ASSETS_S68.sha256) |
+| User guide (French) | [V3.2.5 guide](docs/current/GUIDE_V3_2_5_FR.md) |
 | Theory (French) | [Original](theory/TLog_Theorie_Originale.txt) · [V2.4](theory/TLog_Theorie_V24.txt) |
 | Complete S66 public historical snapshot | [S66 release](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) · [Pinned ZIP](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/efae97b02e8db79891c33d49a8e00188cff0c6e1) |
 | Results and limits (French) | [S66 report](research/S66/README_S66.md) · [S01–S66 synthesis](docs/s67/SYNTHESIS_S01_S66_FR.md) |
@@ -19,11 +19,14 @@ No need to clone the full archive. The .py runs directly with Python 3.10+, NumP
 
 ```sh
 python -m pip install numpy scipy
-python TLog_V3_2_4_Universel_Candidate.py --verify
-python TLog_V3_2_4_Universel_Candidate.py --selftest-unified
-python TLog_V3_2_4_Universel_Candidate.py --help-all
+python TLog_V3_2_5_Universel_Candidate.py --verify
+python TLog_V3_2_5_Universel_Candidate.py --selftest-unified
+python TLog_V3_2_5_Universel_Candidate.py --help-all
 ```
-Tool SHA-256: `f89401dc3e894aa3c42a909b67e0fb75baa36d65d9d2024ffe09a8ec3fa70464`. The original theory texts and formula remain unmodified.
+Tool SHA-256: `e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc`. The original theory texts and formula remain unmodified.
+
+
+**S68 is a software fix, not a new scientific campaign.** Unresolved resolution is refused; raw support cannot invent a cutpoint; blank CSV rows and identical DEV/HELD are checked; Exact4 has an exact-rational decision within a bounded budget and explicit approximate/underflow status beyond it. [Technical report (FR)](docs/s68/README.md) · [Independent R3 audit (FR)](docs/s68/REPORT_R3_FR.md). [Historical V3.2.4](archive/monoliths/TLog_V3_2_4_Universel_Candidate.py) remains unchanged; its [original release](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.4-candidate) remains available.
 
 ## Evidence and limitations
 TagPrint / FindPrint's project investigates `T_log(n,d)=(d−4)ln(n)`, calibrated estimator disagreement and observation qualification. Its four historical classes are saturation, criticality, divergence and null/reference. The 29 fields have heterogeneous estimands; their differences are not automatically independent information. At fixed d, n>1 cannot change the sign; at fixed n, the score is a transformation of d.

@@ -118,6 +118,57 @@ class LightweightTests(unittest.TestCase):
                 else:
                     with self.assertRaises(v.VerificationError):v.verify_map(root,history,rows,old)
 
+    def test_s68_previous_preservation(self):
+        for case in ("good","missing_changed","changed_archive","old_active_missing",
+                     "manifest_missing","baseline_omitted","baseline_wrong_hash"):
+            with self.subTest(case=case),tempfile.TemporaryDirectory() as d:
+                head=Path(d)/"head";previous=Path(d)/"previous"
+                head.mkdir();previous.mkdir()
+                old_content={"same.txt":b"same","changed.txt":b"old text",
+                             v.OLD_ACTIVE:b"old source",v.MANIFEST:b"old manifest"}
+                for n,b in old_content.items():(previous/n).write_bytes(b)
+                prior={n:digest(b) for n,b in old_content.items()}
+                new_content={"same.txt":b"same","changed.txt":b"new text",
+                             v.PREVIOUS_LAYOUT+"changed.txt":b"old text",
+                             v.OLD_ACTIVE_ARCHIVE:b"old source",
+                             v.PREVIOUS_LAYOUT+v.MANIFEST:b"old manifest"}
+                if case=="missing_changed":del new_content[v.PREVIOUS_LAYOUT+"changed.txt"]
+                if case=="changed_archive":new_content[v.PREVIOUS_LAYOUT+"changed.txt"]=b"tampered"
+                if case=="old_active_missing":del new_content[v.OLD_ACTIVE_ARCHIVE]
+                if case=="manifest_missing":del new_content[v.PREVIOUS_LAYOUT+v.MANIFEST]
+                for n,b in new_content.items():
+                    target=head/n;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(b)
+                base=dict(prior)
+                if case=="baseline_omitted":del base[v.MANIFEST]
+                if case=="baseline_wrong_hash":base["same.txt"]="0"*64
+                target=head/v.PREVIOUS_BASELINE;target.parent.mkdir(parents=True,exist_ok=True)
+                target.write_text("".join(f"{h}  {n}\n" for n,h in sorted(base.items())))
+                manifest(head,[*new_content,v.PREVIOUS_BASELINE])
+                rows=v.verify_tree(head)
+                if case=="good":
+                    v.verify_previous_baseline(head,prior)
+                    self.assertEqual(v.verify_previous_preservation(head,previous,rows,prior),4)
+                elif case.startswith("baseline"):
+                    with self.assertRaises(v.VerificationError):v.verify_previous_baseline(head,prior)
+                else:
+                    with self.assertRaises(v.VerificationError):v.verify_previous_preservation(head,previous,rows,prior)
+
+    def test_s68_active_pin_and_archive(self):
+        for case in ("good","wrong_R3","missing_R3","wrong_archive","old_root","other_root","wrong_map","wrong_lock"):
+            with self.subTest(case=case):
+                rows={v.ACTIVE:v.ACTIVE_SHA256,v.OLD_ACTIVE_ARCHIVE:v.OLD_ACTIVE_SHA256,v.LOCK:v.LOCK_SHA256}
+                mp={v.OLD_ACTIVE:{"action":"history_source","target_kind":"git_tracked_path","target":v.OLD_ACTIVE_ARCHIVE}}
+                if case=="wrong_R3":rows[v.ACTIVE]="0"*64
+                if case=="missing_R3":del rows[v.ACTIVE]
+                if case=="wrong_archive":rows[v.OLD_ACTIVE_ARCHIVE]="0"*64
+                if case=="old_root":rows[v.OLD_ACTIVE]=v.OLD_ACTIVE_SHA256
+                if case=="other_root":rows["TLog_V9_Universel_Candidate.py"]="1"*64
+                if case=="wrong_map":mp[v.OLD_ACTIVE]["action"]="active_keep"
+                if case=="wrong_lock":rows[v.LOCK]="0"*64
+                if case=="good":self.assertTrue(v.verify_active_s68(Path("."),rows,mp))
+                else:
+                    with self.assertRaises(v.VerificationError):v.verify_active_s68(Path("."),rows,mp)
+
 
 if __name__=="__main__":
     unittest.main()

@@ -1,3 +1,6 @@
+# Navigation historique S67
+Ce document décrit l’état S67. Le monolithe actif a ensuite reçu le correctif technique [V3.2.5-S68](../s68/README.md); la synthèse scientifique S01–S66 et le protocole proposé non exécuté restent inchangés.
+
 # S67 — consolidation documentaire (aucune campagne confirmatoire)
 Le monolithe actif V3.2.4 et les deux textes théoriques restent byte-identiques. La dernière campagne scientifique est S66. Le jalon [archive-s66-2026-12-27](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) et la [release logicielle légère](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.4-candidate) pointent exactement à efae97b02e8db79891c33d49a8e00188cff0c6e1; leurs actifs ont été relus et vérifiés. Les versions antérieures restent historiques.
 ## Lire

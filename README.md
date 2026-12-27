@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Outil actif unique : V3.2.4 candidate logicielle (S62). Dernière campagne scientifique : S66. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne scientifique : S66. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
 
@@ -7,9 +7,9 @@
 
 | Besoin | Accès direct |
 |---|---|
-| Monolithe autonome .py (~773 ko) | [Télécharger V3.2.4](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.4-candidate/TLog_V3_2_4_Universel_Candidate.py) |
-| Kit léger complet (238 ko, facultatif) | [ZIP](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.4-candidate/TLog_V3_2_4_Candidate_Standalone.zip) · [SHA-256](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.4-candidate/TLog_V3_2_4_Candidate_Standalone.zip.sha256) |
-| Guide du monolithe | [GUIDE V3.2.4](docs/current/GUIDE_V3_2_4_FR.md) |
+| Monolithe autonome .py (~780 ko) | [V3.2.5 .py](TLog_V3_2_5_Universel_Candidate.py) |
+| Kit léger facultatif (247 ko) | [ZIP prévu après validation](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.5-candidate/TLog_V3_2_5_Candidate_Standalone.zip) · [SHA-256](docs/s68/ASSETS_S68.sha256) |
+| Guide du monolithe | [GUIDE V3.2.5](docs/current/GUIDE_V3_2_5_FR.md) |
 | Théorie originale | [Texte original](theory/TLog_Theorie_Originale.txt) · [V2.4](theory/TLog_Theorie_V24.txt) |
 | Archive historique complète S66 | [Release S66](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) · [ZIP épinglé](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/efae97b02e8db79891c33d49a8e00188cff0c6e1) |
 | Résultats et limites | [Rapport S66](research/S66/README_S66.md) · [Synthèse S01–S66](docs/s67/SYNTHESIS_S01_S66_FR.md) |
@@ -19,12 +19,15 @@ Ne pas cloner toute l'archive pour utiliser l'outil. Le fichier .py est exécuta
 
 ```sh
 python -m pip install numpy scipy
-python TLog_V3_2_4_Universel_Candidate.py --verify
-python TLog_V3_2_4_Universel_Candidate.py --selftest-unified
-python TLog_V3_2_4_Universel_Candidate.py --help-all
+python TLog_V3_2_5_Universel_Candidate.py --verify
+python TLog_V3_2_5_Universel_Candidate.py --selftest-unified
+python TLog_V3_2_5_Universel_Candidate.py --help-all
 ```
 
-SHA-256 du monolithe : `f89401dc3e894aa3c42a909b67e0fb75baa36d65d9d2024ffe09a8ec3fa70464`. Les deux textes théoriques et la formule historique restent intacts.
+SHA-256 du monolithe : `e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc`. Les deux textes théoriques et la formule historique restent intacts.
+
+
+**S68 : correctif logiciel, pas une nouvelle campagne scientifique.** Résolution non qualifiée refusée, aucune frontière admissible inventée sur un support brut insuffisant, contrôle des lignes CSV manquantes et de DEV/HELD identique, décision Exact4 rationnelle exacte dans une enveloppe budgétaire et qualification explicite de l’approximation/sous-flux au-delà. [Rapport technique](docs/s68/README.md) · [Contre-audit indépendant R3](docs/s68/REPORT_R3_FR.md). La [V3.2.4 historique](archive/monoliths/TLog_V3_2_4_Universel_Candidate.py) reste intacte; sa [release originale](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.4-candidate) demeure disponible.
 
 ## Ce qui est établi, ce qui ne l'est pas
 

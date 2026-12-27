@@ -1,3 +1,8 @@
+# Releases — S68 (correctif technique)
+
+La distribution [v3.2.5-candidate](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.5-candidate) est prévue après validation de la publication. [Rapports S68](s68/README.md). Le parent V3.2.4 et la release historique S66 restent intacts. [S67 migré](https://github.com/FindPrint/TLog-Research-Archive/commit/374d81d54ec10747a372d11ef1330cddd9d3e1a7). **Dernière campagne scientifique : S66.**
+
+## État S67 conservé
 # Releases et instantanés — état S67
 Deux pré-releases publiques sont créées et pointent exactement au commit `efae97b02e8db79891c33d49a8e00188cff0c6e1` :
 - [archive-s66-2026-12-27](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) : instantané complet de la sélection publique S66, manifeste et rapport. Le Source code ZIP et le lien épinglé contiennent cet instantané.

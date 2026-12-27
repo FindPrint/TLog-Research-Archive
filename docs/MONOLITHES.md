@@ -1,5 +1,5 @@
 # Versions et usages — S67
-**Une seule candidate moderne active : V3.2.4-S62**, [monolithe](../TLog_V3_2_4_Universel_Candidate.py) · [distribution légère](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.4-candidate) · [guide](current/GUIDE_V3_2_4_FR.md). SHA-256 `f89401dc3e894aa3c42a909b67e0fb75baa36d65d9d2024ffe09a8ec3fa70464`. Pas de modification depuis S62; S66 est le dernier test scientifique, S67 une consolidation. Les autres versions ci-dessous sont historiques, non concurrentes. [Carte des dépôts](s67/REPOSITORY_MAP_FR.md).
+**Une seule candidate moderne active : V3.2.5-S68**, [monolithe](../TLog_V3_2_5_Universel_Candidate.py) · [release prévue](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.5-candidate) · [guide](current/GUIDE_V3_2_5_FR.md). SHA-256 e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc. Correctifs techniques documentés dans [S68](s68/README.md); S66 reste le dernier test scientifique, S67 consolidation. Aucune adoption physique.
 
 ## Historique des versions (textes d'époque conservés)
 
@@ -53,4 +53,4 @@ Selon [le rapport S45](../research/S45/README_S45.md), les tests logiciels et ce
 
 **S61 — [V3.2.3 candidate moderne](../archive/monoliths/TLog_V3_2_3_Universel_Candidate.py)** (SHA-256 9ec18a92d349564de3065a18d0adb519c89044d1452d3119454abc12249e35f3) : 144/144 tests actifs, audit indépendant de stabilité/prospectif et parité historique qualifiée. [Guide](../archive/monoliths/guides/GUIDE_V3_2_3_FR.md). V3.2.2 reste référence historique; aucune adoption physique.
 
-**S62 — [V3.2.4 candidate moderne](../TLog_V3_2_4_Universel_Candidate.py)** (SHA-256 f89401dc3e894aa3c42a909b67e0fb75baa36d65d9d2024ffe09a8ec3fa70464) : 158/158 tests actifs, audit indépendant, D2 F3 corrigé et séparation qualifiée optionnelle. [Guide](current/GUIDE_V3_2_4_FR.md). V3.2.3 reste référence historique; aucune adoption physique.
+**S62 — [V3.2.4 candidate moderne](../archive/monoliths/TLog_V3_2_4_Universel_Candidate.py)** (SHA-256 f89401dc3e894aa3c42a909b67e0fb75baa36d65d9d2024ffe09a8ec3fa70464) : 158/158 tests actifs, audit indépendant, D2 F3 corrigé et séparation qualifiée optionnelle. [Guide](../archive/monoliths/guides/GUIDE_V3_2_4_FR.md). V3.2.3 reste référence historique; aucune adoption physique.

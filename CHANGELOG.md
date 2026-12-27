@@ -1,3 +1,9 @@
+# Historique — état actuel S68
+## S68 — V3.2.5 candidate logicielle (27 décembre 2026)
+- Correctifs de résolution non qualifiée, support brut des seuils, import CSV et qualification DEV/HELD.
+- Exact4 : sélection exacte des queues, décision rationnelle bornée, qualification de la masse approximative et du sous-flux. Aucun changement de la formule ni registre.
+- [Rapport technique et contre-audit](docs/s68/README.md). V3.2.4 archivée à l’octet, [commit S67](https://github.com/FindPrint/TLog-Research-Archive/commit/374d81d54ec10747a372d11ef1330cddd9d3e1a7). S66 reste la dernière campagne scientifique; S67 synthèse inchangée.
+
 # Historique — état actuel S67
 ## S67 — consolidation documentaire et distribution (27 décembre 2026)
 - V3.2.4 candidate logicielle inchangée, distribuée séparément : [Release](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.4-candidate).
