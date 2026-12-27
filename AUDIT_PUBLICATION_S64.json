@@ -1,0 +1,219 @@
+{
+  "active_candidate_sha256": "f89401dc3e894aa3c42a909b67e0fb75baa36d65d9d2024ffe09a8ec3fa70464",
+  "monolith_unchanged": true,
+  "parent_main": "4bd77320710299abe35b33c6d7a4f148a4df743e",
+  "public_nonhuman_only": true,
+  "scientific_adoption": false,
+  "scope_without_audit_manifest": {
+    "CHANGELOG.md": {
+      "bytes": 7351,
+      "sha256": "020714a462dd74351f84134e9b420b8387feecee63689b9bcfa30d81e600cee3"
+    },
+    "DATA_AVAILABILITY.md": {
+      "bytes": 16678,
+      "sha256": "b38391ee1a2e59419ec56a3742e5e3535d68d690d449978052951e2c4336240f"
+    },
+    "README.en.md": {
+      "bytes": 9590,
+      "sha256": "ec64cd37791072ffe0e13103501a5822e73e65927765ba671236aff36a68786b"
+    },
+    "README.md": {
+      "bytes": 12175,
+      "sha256": "e2f8b25b7ed4c20fafc66d4525e53304158720259651fcbd060468bfa0bd833b"
+    },
+    "README_S64.md": {
+      "bytes": 9779,
+      "sha256": "13b10b37dcf4a7b313363b20b8475a3fc7d45acf10883eec337b7b8847fe08b1"
+    },
+    "RESTORE_S64_A.md": {
+      "bytes": 906,
+      "sha256": "9b7f3ea978203a7d40080b4a03279f9bc218681638b8b14f6df984f77cdf9269"
+    },
+    "S64_A_Part01_Transport_Public.zip": {
+      "bytes": 16001343,
+      "sha256": "e1cce580ab6db4bd7c8883d0192e1538d6fc2dc15dd568cd4deadbc6af6d8655"
+    },
+    "S64_A_Part02_Transport_Public.zip": {
+      "bytes": 15047383,
+      "sha256": "27270169074bd95d9c7d19c599af567cad3b9fc3f52ed17325fbe7d00b7dacb7"
+    },
+    "S64_A_RESTORE.json": {
+      "bytes": 759,
+      "sha256": "a21909c105982750ee1fd5bf36e939f3155e706ed7493a90538e1b925f3b7c71"
+    },
+    "S64_B_Transport_Public.zip": {
+      "bytes": 4649899,
+      "sha256": "75a2545670754b632413dc4ce9bae23bd0bcdeadbcf30a3a516d1fad3e1a1339"
+    },
+    "S64_C_Transport_Public.zip": {
+      "bytes": 2036979,
+      "sha256": "1ec070d77d672c75f28d5190a0ed55813eaf652b9072f417a5482bd0c272346a"
+    },
+    "S64_D_Transport_Public.zip": {
+      "bytes": 4106970,
+      "sha256": "8d133dca647feb0f47b6218e06df7db018d2ac7474a5739ad2b8c44ec7600058"
+    },
+    "S64_E_Transport_Public.zip": {
+      "bytes": 727543,
+      "sha256": "20f778dd7d238e803cd46e8c0862a56ee614d94154c00036edaac3402adc92b0"
+    },
+    "S64_ROOT_Transport_Public.zip": {
+      "bytes": 30396,
+      "sha256": "ef66dd97b8f4927ef722513b35c5a0abb35e9c3e2165df334fa385e16b03b0b6"
+    },
+    "S64_T_Transport_Public.zip": {
+      "bytes": 15335,
+      "sha256": "597f32aa44e46aeedd09c3793e6b6954ed26ff2a2cca7bea4603a01a1c544cdb"
+    },
+    "TLog_Recherche_Notes_Cumulatives_S64_Public.md": {
+      "bytes": 4700041,
+      "sha256": "9cbe65f7170aefbba02b9f0cafdf85315e574a9721185f411122a5d68ef5692a"
+    },
+    "experiments/INDEX.csv": {
+      "bytes": 44153,
+      "sha256": "3b58c847bae43806d2d4f6ff02c6f738235a9a2965a6c9b54ba40cb932b28723"
+    },
+    "experiments/README.md": {
+      "bytes": 27247,
+      "sha256": "16e5f06d74a2695a48365691e69b1061080047f62b5a58d8bf7cb0d768c1c935"
+    }
+  },
+  "transport_audit": {
+    "A": {
+      "inner": {
+        "bytes": 31046040,
+        "manifest_verified": 314,
+        "name": "S64_A_Tomography_Public.zip",
+        "sha256": "2eaed636c0ed6f93aa4be64aebb4eda4adda39eb46252a3c4baa27d00a6dc4bf",
+        "source_copies": [
+          "input/TLog_V3_2_4_Universel_Candidate.py"
+        ]
+      },
+      "reconstruction": {
+        "original": {
+          "bytes": 31046040,
+          "manifest_verified": 314,
+          "name": "S64_A_Tomography_Public.zip",
+          "sha256": "2eaed636c0ed6f93aa4be64aebb4eda4adda39eb46252a3c4baa27d00a6dc4bf",
+          "source_copies": [
+            "input/TLog_V3_2_4_Universel_Candidate.py"
+          ]
+        },
+        "parts": [
+          {
+            "bytes": 16000000,
+            "member": "S64_A_Tomography_Public.zip.part01",
+            "sha256": "fa8e0a4cc0e5cd8bb353ec508f524073ebb26028cbb46d9e3c0ce162a99a2e10",
+            "transport": "S64_A_Part01_Transport_Public.zip"
+          },
+          {
+            "bytes": 15046040,
+            "member": "S64_A_Tomography_Public.zip.part02",
+            "sha256": "69d609beb9213a894b4a9e5606eae7267119ce0939e84341a3bbd31b737edff1",
+            "transport": "S64_A_Part02_Transport_Public.zip"
+          }
+        ]
+      },
+      "transports": [
+        {
+          "bytes": 16001343,
+          "name": "S64_A_Part01_Transport_Public.zip",
+          "sha256": "e1cce580ab6db4bd7c8883d0192e1538d6fc2dc15dd568cd4deadbc6af6d8655"
+        },
+        {
+          "bytes": 15047383,
+          "name": "S64_A_Part02_Transport_Public.zip",
+          "sha256": "27270169074bd95d9c7d19c599af567cad3b9fc3f52ed17325fbe7d00b7dacb7"
+        }
+      ]
+    },
+    "B": {
+      "inner": {
+        "bytes": 4649491,
+        "manifest_verified": 20,
+        "name": "S64_B_Direction_Conditionnelle_Public.zip",
+        "sha256": "e1ae47a89ac47a2da33fbd28676ddc8150d5228e0e8646a0198f855a786a2766",
+        "source_copies": []
+      },
+      "transport": {
+        "bytes": 4649899,
+        "name": "S64_B_Transport_Public.zip",
+        "sha256": "75a2545670754b632413dc4ce9bae23bd0bcdeadbcf30a3a516d1fad3e1a1339"
+      }
+    },
+    "C": {
+      "inner": {
+        "bytes": 2036607,
+        "manifest_verified": 65,
+        "name": "S64_C_Multihorizon_Public.zip",
+        "sha256": "d643b30181fa6d12fb9433b1f6a56a58ac49ffae2af3faef800de547029adfa3",
+        "source_copies": [
+          "s64/input/TLog_V3_2_4_Universel_Candidate.py"
+        ]
+      },
+      "transport": {
+        "bytes": 2036979,
+        "name": "S64_C_Transport_Public.zip",
+        "sha256": "1ec070d77d672c75f28d5190a0ed55813eaf652b9072f417a5482bd0c272346a"
+      }
+    },
+    "D": {
+      "inner": {
+        "bytes": 4106583,
+        "manifest_verified": 132,
+        "name": "S64_D_Gaussian_Physical_Public.zip",
+        "sha256": "941116a13190c843a170fe9f7ed952db95bfb4f6dd7c629cd9cb5d6ca037913c",
+        "source_copies": [
+          "TLog_V3_2_4_Universel_Candidate.py"
+        ]
+      },
+      "transport": {
+        "bytes": 4106970,
+        "name": "S64_D_Transport_Public.zip",
+        "sha256": "8d133dca647feb0f47b6218e06df7db018d2ac7474a5739ad2b8c44ec7600058"
+      }
+    },
+    "E": {
+      "inner": {
+        "bytes": 727147,
+        "manifest_verified": 27,
+        "name": "S64_E_Physique_Prospective_Public.zip",
+        "sha256": "879aa7b44ee718dccc25f11d5c11e15d77fdbd98d3e09b4eac95081920c8cc24",
+        "source_copies": []
+      },
+      "transport": {
+        "bytes": 727543,
+        "name": "S64_E_Transport_Public.zip",
+        "sha256": "20f778dd7d238e803cd46e8c0862a56ee614d94154c00036edaac3402adc92b0"
+      }
+    },
+    "ROOT": {
+      "inner": {
+        "bytes": 30042,
+        "manifest_verified": 6,
+        "name": "S64_ROOT_Provenance.zip",
+        "sha256": "58681b09fe81dbcb5529146bcea1ae3674fd812ff17eec0b799a9c99ad675bf5",
+        "source_copies": []
+      },
+      "transport": {
+        "bytes": 30396,
+        "name": "S64_ROOT_Transport_Public.zip",
+        "sha256": "ef66dd97b8f4927ef722513b35c5a0abb35e9c3e2165df334fa385e16b03b0b6"
+      }
+    },
+    "T": {
+      "inner": {
+        "bytes": 14951,
+        "manifest_verified": 10,
+        "name": "S64_T_Decomposition_R1_Public.zip",
+        "sha256": "574130343529cbba66a5d6326a8d4b6ad4d535e02a6220e817afe4225839e352",
+        "source_copies": []
+      },
+      "transport": {
+        "bytes": 15335,
+        "name": "S64_T_Transport_Public.zip",
+        "sha256": "597f32aa44e46aeedd09c3793e6b6954ed26ff2a2cca7bea4603a01a1c544cdb"
+      }
+    }
+  }
+}

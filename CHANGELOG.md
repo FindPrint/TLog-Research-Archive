@@ -93,3 +93,7 @@ V3.2.4 : correction Theiler F3 D2 en slots originaux et séparation métrologiqu
 ## S63-P — 26 décembre 2026
 
 Pilote exploratoire court/moyen/long et deux orientations de mesure, 180 groupes, 1080 batteries, 132 modèles, aucune modification de V3.2.4. [Rapport](README_S63_PILOT.md).
+
+## S64 — 26 décembre 2026, tomographie temporelle
+
+Six volets expérimentaux distincts, 13 990 contrôles logiciels du prototype séparé, nouvelles données physiques simulées et réelles. V3.2.4 inchangée, aucune adoption scientifique. [Rapport](README_S64.md).
