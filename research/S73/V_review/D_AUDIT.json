@@ -1,0 +1,248 @@
+{
+  "acquisition_mae": {
+    "ET": {
+      "P256": 163.30461016656722,
+      "PV128": 174.60596510109463
+    },
+    "Ridge": {
+      "P256": 154.02228183792397,
+      "PV128": 148.95410092005852
+    }
+  },
+  "archive_sha256": "9aa35459ff1f4ef470eeaa03aeb1d9a7bf3e0c32cb5db056bbb248bd3c5d8ec2",
+  "assertions": 9329,
+  "counts": {
+    "DEV": {
+      "batteries": 324,
+      "groups": 6,
+      "refused_by_channel": {
+        "P": 0,
+        "V": 38
+      },
+      "statuses": {
+        "AVAILABLE_CATEGORY": 286,
+        "AVAILABLE_POINT": 7404,
+        "AVAILABLE_ZERO": 47,
+        "NON_ESTIMABLE": 557,
+        "REFUSED_PREFLIGHT": 1102
+      },
+      "views": 216
+    },
+    "HELD": {
+      "batteries": 108,
+      "groups": 2,
+      "refused_by_channel": {
+        "P": 0,
+        "V": 15
+      },
+      "statuses": {
+        "AVAILABLE_CATEGORY": 93,
+        "AVAILABLE_POINT": 2480,
+        "AVAILABLE_ZERO": 7,
+        "NON_ESTIMABLE": 117,
+        "REFUSED_PREFLIGHT": 435
+      },
+      "views": 72
+    }
+  },
+  "crc_ok": true,
+  "exceptions": [
+    "256/P256/128/ALL/Ridge",
+    "256/P256/128/C123/Ridge",
+    "256/P256/128/C4/Ridge"
+  ],
+  "gains": {
+    "ET": {
+      "ALL": {
+        "both_group_win": 16,
+        "denom": 18,
+        "mean_win": 17
+      },
+      "C123": {
+        "both_group_win": 11,
+        "denom": 18,
+        "mean_win": 14
+      },
+      "C4": {
+        "both_group_win": 10,
+        "denom": 18,
+        "mean_win": 14
+      },
+      "acquisition": {
+        "both_group_win": 0,
+        "denom": 9,
+        "mean_win": 0
+      }
+    },
+    "Ridge": {
+      "ALL": {
+        "both_group_win": 2,
+        "denom": 18,
+        "mean_win": 4
+      },
+      "C123": {
+        "both_group_win": 2,
+        "denom": 18,
+        "mean_win": 7
+      },
+      "C4": {
+        "both_group_win": 6,
+        "denom": 18,
+        "mean_win": 7
+      },
+      "acquisition": {
+        "both_group_win": 2,
+        "denom": 9,
+        "mean_win": 3
+      }
+    }
+  },
+  "group_scores": 324,
+  "horizon_seconds": {
+    "128": [
+      127.90990841146004,
+      160.73999999999978
+    ],
+    "16": [
+      15.988738551429833,
+      21.300000000000182
+    ],
+    "64": [
+      63.95495420572979,
+      80.03999999999996
+    ]
+  },
+  "local_exception": {
+    "256/P256/128/ALL/ET": {
+      "22": {
+        "mae": 248.9479508755504,
+        "rmse": 289.5775098173065
+      },
+      "4": {
+        "mae": 159.9618347694751,
+        "rmse": 307.37807016015523
+      },
+      "mean_mae": 204.45489282251276
+    },
+    "256/P256/128/ALL/Ridge": {
+      "22": {
+        "mae": 108.07046994536195,
+        "rmse": 133.04694916259243
+      },
+      "4": {
+        "mae": 49.98599830547187,
+        "rmse": 82.72761147647955
+      },
+      "mean_mae": 79.0282341254169
+    },
+    "256/P256/128/C123/ET": {
+      "22": {
+        "mae": 237.17749941983655,
+        "rmse": 275.94834685038353
+      },
+      "4": {
+        "mae": 161.34495217990658,
+        "rmse": 305.5088012587912
+      },
+      "mean_mae": 199.26122579987157
+    },
+    "256/P256/128/C123/Ridge": {
+      "22": {
+        "mae": 121.45425370932882,
+        "rmse": 147.1390803163805
+      },
+      "4": {
+        "mae": 60.495440984860885,
+        "rmse": 98.1089013038515
+      },
+      "mean_mae": 90.97484734709485
+    },
+    "256/P256/128/C4/ET": {
+      "22": {
+        "mae": 233.1901146713656,
+        "rmse": 269.88769823552116
+      },
+      "4": {
+        "mae": 153.6604587932675,
+        "rmse": 293.94861091147817
+      },
+      "mean_mae": 193.42528673231655
+    },
+    "256/P256/128/C4/Ridge": {
+      "22": {
+        "mae": 111.56564790977863,
+        "rmse": 120.22033356017782
+      },
+      "4": {
+        "mae": 87.79095098837202,
+        "rmse": 160.92388222443182
+      },
+      "mean_mae": 99.67829944907533
+    },
+    "256/P256/128/S/ET": {
+      "22": {
+        "mae": 234.42218292787993,
+        "rmse": 279.2787932125866
+      },
+      "4": {
+        "mae": 149.33934978562385,
+        "rmse": 303.7367741834941
+      },
+      "mean_mae": 191.8807663567519
+    },
+    "256/P256/128/S/Persistence": {
+      "22": {
+        "mae": 131.97933427376555,
+        "rmse": 163.9392669719875
+      },
+      "4": {
+        "mae": 78.29775558177805,
+        "rmse": 176.96198541693002
+      },
+      "mean_mae": 105.13854492777179
+    },
+    "256/P256/128/S/Ridge": {
+      "22": {
+        "mae": 139.64279125248217,
+        "rmse": 157.64716037375317
+      },
+      "4": {
+        "mae": 115.08650746133678,
+        "rmse": 211.0667601356018
+      },
+      "mean_mae": 127.36464935690947
+    }
+  },
+  "local_relative_gain": 0.24834194557564193,
+  "manifest_items": 19,
+  "models": 144,
+  "native_cadence": {
+    "DEV": [
+      0.999099999999089,
+      4.260000000000218
+    ],
+    "HELD": [
+      0.9992961593998189,
+      4.1599999999998545
+    ]
+  },
+  "persistence_wins": 141,
+  "predictions": 1944,
+  "report_discrepancies": [],
+  "scope": "Independent reaggregation and raw index/target/budget verification; not independent data generation or model fitting; two HELD trials from one machine, descriptive only.",
+  "source_sha256": "9a5b3fa76e24076c914b73378467539a550641e280015f5e2e88510b493f530f",
+  "width_seconds": {
+    "256": [
+      254.82052066346023,
+      315.89999999999964
+    ],
+    "512": [
+      510.6403374863994,
+      628.5799999999999
+    ],
+    "768": [
+      766.460154309329,
+      939.5999999999999
+    ]
+  }
+}

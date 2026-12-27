@@ -1,6 +1,10 @@
+# Releases — S73
+
+[Preuves S73](../research/S73/ASSETS.md) : release prévue après réussite des vérifications, tag `s73-observability-acquisition-evidence`. Le monolithe n’est pas modifié. [Conservation des 566 chemins S72](s73/PRESERVATION_S72.json), [baseline](s73/BASELINE_S72.sha256), contrôle séparé [verify_s73_preservation.py](../reproduce/verify_s73_preservation.py) et [ZIP S72](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/a59e7494cd74aebc7088179cac8f352270916d67).
+
 # Releases — S72
 
-[Preuves S72](../research/S72/ASSETS.md) : release prévue après vérification, tag s72-nonlinear-pathways-evidence. Aucun changement de l’outil. [Conservation des 506 chemins S71](s72/PRESERVATION_S71.json), [baseline](s72/BASELINE_S71.sha256), vérification séparée par [verify_s72_preservation.py](../reproduce/verify_s72_preservation.py) avec le [ZIP codeload S71 immuable](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/b75e8472e6ae43096543cca0f278f065c57254d1).
+[Preuves S72](../research/S72/ASSETS.md) : [release publiée et vérifiée](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s72-nonlinear-pathways-evidence). Cinq archives et manifeste relus conformes ; 566 fichiers exacts. PR/push/main réussis ; tag réussi après reprise du seul rejeu historique S45 en échec, sans modification de test. Aucun changement de l’outil. [Conservation des 506 chemins S71](s72/PRESERVATION_S71.json), [baseline](s72/BASELINE_S71.sha256), vérification séparée par [verify_s72_preservation.py](../reproduce/verify_s72_preservation.py) avec le [ZIP codeload S71 immuable](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/b75e8472e6ae43096543cca0f278f065c57254d1).
 
 # Releases — S71
 

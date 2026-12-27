@@ -1,0 +1,11 @@
+--- run_R0.py	2026-12-27 12:50:05.240597278 -0500
++++ run.py	2026-12-27 12:50:05.405478293 -0500
+@@ -52,7 +52,7 @@
+  for n in PAST:
+   for c in CHAN:
+    z=obs[c][256-n:256];key=f'{n}/{c}';bb[key]=battery(z)
+-   if split=='DEV' or (n==128 and c=='x1'):nn[key]=battery(z[rng.permutation(n)],'unordered')
++   if split=='DEV' or (n==128 and c=='x1'):nn[key]=battery(z[rng.permutation(n)],'ordered_time')
+  return dict(split=split,j=j,i=i,obs=obs,y=y,lab=lab,oracle=orac,batteries=bb,nulls=nn)
+ def args(s):return [(s,j,i) for j in range(4) for i in range(6 if s=='DEV' else 8)]
+ def run(s):

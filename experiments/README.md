@@ -1,4 +1,4 @@
-# Index des expériences — S72 / Experiment index
+# Index des expériences — S73 / Experiment index
 
 Ce catalogue indexe les **fichiers effectivement accessibles dans la sélection publique**, et non tous les fichiers de la recherche privée. Les membres ZIP ci-dessous ne constituent pas des liens GitHub autonomes : ouvrir l'archive, puis chercher le chemin intérieur. Les rapports cumulés documentent d'autres résultats et trajectoires que la sélection physique. Les autres dépôts P/PDAC, Collatz, V8 etc. ne sont pas déclarés présents dans cette archive.
 
@@ -322,3 +322,9 @@ Les chemins contrôlés comportent des détours, contournements et passages cens
 [Rapport](../research/S72/README_S72.md) · [preuves](../research/S72/ASSETS.md).
 
 A : amendement technique R1 et LOFO gelés avant HELD, protocole initial et 100 témoins hors réserve conservés. B : le dernier K avant la première entrée future D peut être dans le passé observé ou le futur; les trajectoires sans K/D qualifiés sont censurées. Les scores sont groupés par trajectoire/branche/groupe et sur axes définis, pas une preuve causale ni un simulateur exact. H5 gain .000004891 sous marge .005 malgré Holm favorable; 0/4 portes. C : supplément entier exact secondaire après HELD, résultats/critères primaires intacts; 7 changements d'argmax par égalité exacte, aucune décision seuil .9 changée. D : P1–P3 composites passage non estimables (DEV h64 sans positifs, HELD4/48), ne pas remplacer par un score nul ni une perte chiffrée; P4 0/8 équivalences au crossing vrai, également 0/8 r libre DEV. Tous les bancs synthétiques, répétitions et vues dépendantes, aucune causalité ni nouvelle classe.
+
+### S73
+
+L'acquisition complémentaire peut lever un alias exact (M) et réduit les erreurs dans les modèles A/C ; A échoue néanmoins sur la précision FPR et C ne confirme que 2/4 critères de référence 4. B : 0/4 portes prospectives, malgré des gains auxiliaires locaux sur chaos/complexité. D : persistance supérieure dans 141/144 comparaisons, une exception Ridge locale non confirmée. Aucun gain universel, nouvelle classe ou seuil 4 établi.
+
+[Rapport](../research/S73/README_S73.md) · [preuves](../research/S73/ASSETS.md).

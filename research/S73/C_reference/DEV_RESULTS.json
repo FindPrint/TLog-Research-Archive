@@ -1,0 +1,175 @@
+{
+  "acquisition": {
+    "BER": {
+      "complementary": 0.0,
+      "direct": 0.0,
+      "red": 0.5
+    },
+    "PASS": true,
+    "alias_groups": 24,
+    "critical": {
+      "complementary": {
+        "N": 24,
+        "mean_abs_error": 0.020450965576092075
+      },
+      "direct": {
+        "N": 24,
+        "mean_abs_error": 0.022289976067981138
+      },
+      "red": {
+        "N": 24,
+        "mean_abs_error": 0.01984512694257037
+      }
+    },
+    "gain": 0.5,
+    "gain_CI": [
+      0.5,
+      0.5
+    ],
+    "group_N": 24
+  },
+  "batteries": 576,
+  "reference": {
+    "F3_LevinaBickel": {
+      "PASS": true,
+      "free": {
+        "BER": 0.0,
+        "N": 48,
+        "coverage": 1.0,
+        "critical_N": 24,
+        "critical_near4": 4,
+        "errors": 0
+      },
+      "r2": {
+        "BER": 0.5,
+        "N": 48,
+        "coverage": 1.0,
+        "critical_N": 24,
+        "critical_near4": 4,
+        "errors": 24
+      },
+      "r4": {
+        "BER": 0.0,
+        "N": 48,
+        "coverage": 1.0,
+        "critical_N": 24,
+        "critical_near4": 4,
+        "errors": 0
+      },
+      "r8": {
+        "BER": 0.5,
+        "N": 48,
+        "coverage": 1.0,
+        "critical_N": 24,
+        "critical_near4": 4,
+        "errors": 24
+      }
+    },
+    "F3_TwoNN": {
+      "PASS": false,
+      "free": {
+        "BER": 0.25,
+        "N": 48,
+        "coverage": 1.0,
+        "critical_N": 24,
+        "critical_near4": 1,
+        "errors": 12
+      },
+      "r2": {
+        "BER": 0.5,
+        "N": 48,
+        "coverage": 1.0,
+        "critical_N": 24,
+        "critical_near4": 1,
+        "errors": 24
+      },
+      "r4": {
+        "BER": 0.5,
+        "N": 48,
+        "coverage": 1.0,
+        "critical_N": 24,
+        "critical_near4": 1,
+        "errors": 24
+      },
+      "r8": {
+        "BER": 0.5,
+        "N": 48,
+        "coverage": 1.0,
+        "critical_N": 24,
+        "critical_near4": 1,
+        "errors": 24
+      }
+    },
+    "native_LevinaBickel": {
+      "PASS": false,
+      "free": {
+        "BER": 0.0,
+        "N": 48,
+        "coverage": 1.0,
+        "critical_N": 24,
+        "critical_near4": 1,
+        "errors": 0
+      },
+      "r2": {
+        "BER": 0.0,
+        "N": 48,
+        "coverage": 1.0,
+        "critical_N": 24,
+        "critical_near4": 1,
+        "errors": 0
+      },
+      "r4": {
+        "BER": 0.0,
+        "N": 48,
+        "coverage": 1.0,
+        "critical_N": 24,
+        "critical_near4": 1,
+        "errors": 0
+      },
+      "r8": {
+        "BER": 0.5,
+        "N": 48,
+        "coverage": 1.0,
+        "critical_N": 24,
+        "critical_near4": 1,
+        "errors": 24
+      }
+    },
+    "native_TwoNN": {
+      "PASS": true,
+      "free": {
+        "BER": 0.08333333333333333,
+        "N": 48,
+        "coverage": 1.0,
+        "critical_N": 24,
+        "critical_near4": 3,
+        "errors": 4
+      },
+      "r2": {
+        "BER": 0.5,
+        "N": 48,
+        "coverage": 1.0,
+        "critical_N": 24,
+        "critical_near4": 3,
+        "errors": 24
+      },
+      "r4": {
+        "BER": 0.08333333333333333,
+        "N": 48,
+        "coverage": 1.0,
+        "critical_N": 24,
+        "critical_near4": 3,
+        "errors": 4
+      },
+      "r8": {
+        "BER": 0.4791666666666667,
+        "N": 48,
+        "coverage": 1.0,
+        "critical_N": 24,
+        "critical_near4": 3,
+        "errors": 23
+      }
+    }
+  },
+  "reference_all_PASS": false
+}

@@ -1,0 +1,710 @@
+{
+  "analytic_identity": "cos(3kπ/2−φ) = cos(kπ/2+φ)",
+  "budget": 32,
+  "duration": 25.132741228718345,
+  "n_rows": 25,
+  "noise": "independent equal variance Gaussian",
+  "rows": [
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 2.69793280580349e-176,
+          "d2": 32.00000000000001
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 1.3071801844197483e-79,
+          "d2": 14.222222222222221
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 2.753624118605763e-89,
+          "d2": 16.000000000000014
+        },
+        "twice": {
+          "bayes_error": 2.697932805803183e-176,
+          "d2": 32.00000000000003
+        }
+      },
+      "phase": 0,
+      "sigma": 0.1
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 7.708628950139952e-09,
+          "d2": 32.00000000000001
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 8.122042259340038e-05,
+          "d2": 14.222222222222221
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 3.1671241833119626e-05,
+          "d2": 16.000000000000014
+        },
+        "twice": {
+          "bayes_error": 7.708628950139899e-09,
+          "d2": 32.00000000000003
+        }
+      },
+      "phase": 0,
+      "sigma": 0.5
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 0.0023388674905236288,
+          "d2": 32.00000000000001
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 0.029673219395959925,
+          "d2": 14.222222222222221
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 0.022750131948179146,
+          "d2": 16.000000000000014
+        },
+        "twice": {
+          "bayes_error": 0.0023388674905236236,
+          "d2": 32.00000000000003
+        }
+      },
+      "phase": 0,
+      "sigma": 1.0
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 0.07864960352514251,
+          "d2": 32.00000000000001
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 0.17288929307558015,
+          "d2": 14.222222222222221
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 0.15865525393145696,
+          "d2": 16.000000000000014
+        },
+        "twice": {
+          "bayes_error": 0.07864960352514248,
+          "d2": 32.00000000000003
+        }
+      },
+      "phase": 0,
+      "sigma": 2.0
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 0.23975006109347669,
+          "d2": 32.00000000000001
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 0.31867594411696853,
+          "d2": 14.222222222222221
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 0.3085375387259868,
+          "d2": 16.000000000000014
+        },
+        "twice": {
+          "bayes_error": 0.23975006109347663,
+          "d2": 32.00000000000003
+        }
+      },
+      "phase": 0,
+      "sigma": 4.0
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 2.69793280580349e-176,
+          "d2": 32.00000000000001
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 1.3071801844199348e-79,
+          "d2": 14.222222222222207
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 2.7536241186059198e-89,
+          "d2": 16.000000000000007
+        },
+        "twice": {
+          "bayes_error": 2.69793280580349e-176,
+          "d2": 32.000000000000014
+        }
+      },
+      "phase": 0.39269908169872414,
+      "sigma": 0.1
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 7.708628950139952e-09,
+          "d2": 32.00000000000001
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 8.122042259340099e-05,
+          "d2": 14.222222222222207
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 3.16712418331198e-05,
+          "d2": 16.000000000000007
+        },
+        "twice": {
+          "bayes_error": 7.708628950139952e-09,
+          "d2": 32.000000000000014
+        }
+      },
+      "phase": 0.39269908169872414,
+      "sigma": 0.5
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 0.0023388674905236288,
+          "d2": 32.00000000000001
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 0.029673219395959988,
+          "d2": 14.222222222222207
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 0.022750131948179177,
+          "d2": 16.000000000000007
+        },
+        "twice": {
+          "bayes_error": 0.0023388674905236288,
+          "d2": 32.000000000000014
+        }
+      },
+      "phase": 0.39269908169872414,
+      "sigma": 1.0
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 0.07864960352514251,
+          "d2": 32.00000000000001
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 0.17288929307558026,
+          "d2": 14.222222222222207
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 0.15865525393145702,
+          "d2": 16.000000000000007
+        },
+        "twice": {
+          "bayes_error": 0.07864960352514251,
+          "d2": 32.000000000000014
+        }
+      },
+      "phase": 0.39269908169872414,
+      "sigma": 2.0
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 0.23975006109347669,
+          "d2": 32.00000000000001
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 0.31867594411696865,
+          "d2": 14.222222222222207
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 0.3085375387259869,
+          "d2": 16.000000000000007
+        },
+        "twice": {
+          "bayes_error": 0.23975006109347669,
+          "d2": 32.000000000000014
+        }
+      },
+      "phase": 0.39269908169872414,
+      "sigma": 4.0
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 2.69793280580349e-176,
+          "d2": 32.0
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 1.3071801844198227e-79,
+          "d2": 14.22222222222221
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 2.7536241186061556e-89,
+          "d2": 16.0
+        },
+        "twice": {
+          "bayes_error": 2.69793280580349e-176,
+          "d2": 32.0
+        }
+      },
+      "phase": 0.7853981633974483,
+      "sigma": 0.1
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 7.708628950139952e-09,
+          "d2": 32.0
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 8.122042259340077e-05,
+          "d2": 14.22222222222221
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 3.167124183311986e-05,
+          "d2": 16.0
+        },
+        "twice": {
+          "bayes_error": 7.708628950139952e-09,
+          "d2": 32.0
+        }
+      },
+      "phase": 0.7853981633974483,
+      "sigma": 0.5
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 0.0023388674905236288,
+          "d2": 32.0
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 0.029673219395959974,
+          "d2": 14.22222222222221
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 0.022750131948179195,
+          "d2": 16.0
+        },
+        "twice": {
+          "bayes_error": 0.0023388674905236288,
+          "d2": 32.0
+        }
+      },
+      "phase": 0.7853981633974483,
+      "sigma": 1.0
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 0.07864960352514251,
+          "d2": 32.0
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 0.1728892930755802,
+          "d2": 14.22222222222221
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 0.15865525393145707,
+          "d2": 16.0
+        },
+        "twice": {
+          "bayes_error": 0.07864960352514251,
+          "d2": 32.0
+        }
+      },
+      "phase": 0.7853981633974483,
+      "sigma": 2.0
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 0.23975006109347669,
+          "d2": 32.0
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 0.31867594411696853,
+          "d2": 14.22222222222221
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 0.3085375387259869,
+          "d2": 16.0
+        },
+        "twice": {
+          "bayes_error": 0.23975006109347669,
+          "d2": 32.0
+        }
+      },
+      "phase": 0.7853981633974483,
+      "sigma": 4.0
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 2.69793280580349e-176,
+          "d2": 32.0
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 1.3071801844197483e-79,
+          "d2": 14.222222222222221
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 2.7536241186067828e-89,
+          "d2": 15.999999999999986
+        },
+        "twice": {
+          "bayes_error": 2.6979328058047182e-176,
+          "d2": 31.99999999999997
+        }
+      },
+      "phase": 1.5707963267948966,
+      "sigma": 0.1
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 7.708628950139952e-09,
+          "d2": 32.0
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 8.122042259340038e-05,
+          "d2": 14.222222222222221
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 3.167124183312014e-05,
+          "d2": 15.999999999999986
+        },
+        "twice": {
+          "bayes_error": 7.708628950140096e-09,
+          "d2": 31.99999999999997
+        }
+      },
+      "phase": 1.5707963267948966,
+      "sigma": 0.5
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 0.0023388674905236288,
+          "d2": 32.0
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 0.029673219395959925,
+          "d2": 14.222222222222221
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 0.022750131948179254,
+          "d2": 15.999999999999986
+        },
+        "twice": {
+          "bayes_error": 0.0023388674905236405,
+          "d2": 31.99999999999997
+        }
+      },
+      "phase": 1.5707963267948966,
+      "sigma": 1.0
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 0.07864960352514251,
+          "d2": 32.0
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 0.17288929307558015,
+          "d2": 14.222222222222221
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 0.15865525393145719,
+          "d2": 15.999999999999986
+        },
+        "twice": {
+          "bayes_error": 0.07864960352514261,
+          "d2": 31.99999999999997
+        }
+      },
+      "phase": 1.5707963267948966,
+      "sigma": 2.0
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 0.23975006109347669,
+          "d2": 32.0
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 0.31867594411696853,
+          "d2": 14.222222222222221
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 0.308537538725987,
+          "d2": 15.999999999999986
+        },
+        "twice": {
+          "bayes_error": 0.23975006109347685,
+          "d2": 31.99999999999997
+        }
+      },
+      "phase": 1.5707963267948966,
+      "sigma": 4.0
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 2.69793280580349e-176,
+          "d2": 32.0
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 1.3071801844191898e-79,
+          "d2": 14.222222222222253
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 2.7536241186061556e-89,
+          "d2": 16.0
+        },
+        "twice": {
+          "bayes_error": 2.69793280580349e-176,
+          "d2": 32.0
+        }
+      },
+      "phase": 2.356194490192345,
+      "sigma": 0.1
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 7.708628950139952e-09,
+          "d2": 32.0
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 8.122042259339916e-05,
+          "d2": 14.222222222222253
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 3.167124183311986e-05,
+          "d2": 16.0
+        },
+        "twice": {
+          "bayes_error": 7.708628950139952e-09,
+          "d2": 32.0
+        }
+      },
+      "phase": 2.356194490192345,
+      "sigma": 0.5
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 0.0023388674905236288,
+          "d2": 32.0
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 0.0296732193959598,
+          "d2": 14.222222222222253
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 0.022750131948179195,
+          "d2": 16.0
+        },
+        "twice": {
+          "bayes_error": 0.0023388674905236288,
+          "d2": 32.0
+        }
+      },
+      "phase": 2.356194490192345,
+      "sigma": 1.0
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 0.07864960352514251,
+          "d2": 32.0
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 0.17288929307557988,
+          "d2": 14.222222222222253
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 0.15865525393145707,
+          "d2": 16.0
+        },
+        "twice": {
+          "bayes_error": 0.07864960352514251,
+          "d2": 32.0
+        }
+      },
+      "phase": 2.356194490192345,
+      "sigma": 2.0
+    },
+    {
+      "aliases": {
+        "interleaved": {
+          "bayes_error": 0.23975006109347669,
+          "d2": 32.0
+        },
+        "redundant": {
+          "bayes_error": 0.5,
+          "d2": 0.0
+        },
+        "velocity_common_scale": {
+          "bayes_error": 0.3186759441169683,
+          "d2": 14.222222222222253
+        }
+      },
+      "nonalias_repetition_control": {
+        "once": {
+          "bayes_error": 0.3085375387259869,
+          "d2": 16.0
+        },
+        "twice": {
+          "bayes_error": 0.23975006109347669,
+          "d2": 32.0
+        }
+      },
+      "phase": 2.356194490192345,
+      "sigma": 4.0
+    }
+  ],
+  "scope": "analytical known phase and rate hypotheses; not a physical experiment or TLog validation"
+}

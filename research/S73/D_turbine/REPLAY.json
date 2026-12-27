@@ -1,0 +1,37 @@
+{
+  "primary_workers": 2,
+  "replay_workers": 1,
+  "count": 5,
+  "files": [
+    {
+      "path": "DEV/EXTRACTION.json",
+      "sha256": "ffc03c04835011ab5c35b6e18a50843cdf6bc7b160eeab58544da2665079fcd3",
+      "bytes": 11690312,
+      "exact": true
+    },
+    {
+      "path": "DEV/FIT.json",
+      "sha256": "f86c1f4fa93c1b5d8a6184b22b45f864301aac6f7ea460c39babba9b079bf81f",
+      "bytes": 5560286,
+      "exact": true
+    },
+    {
+      "path": "HELD/EXTRACTION.json",
+      "sha256": "96cf39afea74fc99c40a9a8493069e96564604a5aaead3632604c1b8ff5ed90b",
+      "bytes": 3897246,
+      "exact": true
+    },
+    {
+      "path": "HELD/PREDICTIONS.json",
+      "sha256": "f117ea5970d991247acef58b041ea62fdb56d2c8a5d0a4b99f2340d769f79a8c",
+      "bytes": 194635,
+      "exact": true
+    },
+    {
+      "path": "HELD/SCORES.json",
+      "sha256": "efbd47f1587f38eaa0208905f173bdbe34ca25934dedfb50c894ae1abc6f0242",
+      "bytes": 27225,
+      "exact": true
+    }
+  ]
+}
