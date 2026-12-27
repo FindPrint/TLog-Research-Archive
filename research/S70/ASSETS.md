@@ -2,9 +2,9 @@
 
 [Rapport](README_S70.md) · [Périmètre](S70_SCOPE_FR.md) · [Registre des 29 champs](V_review/REGISTRY_FR.md) · [Revue indépendante](V_review/REPORT_FR.md) · [SHA-256](ASSETS_S70.sha256) · [JSON](ASSETS_S70.json)
 
-Liens prévus après vérification de la publication de la [release S70](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s70-rotation-families-evidence). Les ZIP restent hors du Git courant et ne sont pas requis par le monolithe.
+Les six archives ont été publiées et vérifiées à l’octet dans la [release S70](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s70-rotation-families-evidence). Le tag vise exactement le [commit S70](https://github.com/FindPrint/TLog-Research-Archive/commit/0f51f92dd777a3f1adb754d401cddd65e391a272). Les ZIP restent hors du Git courant et ne sont pas requis par le monolithe.
 
-| Axe | Archive prévue | Octets | Fichiers | Résultat | Rejeu |
+| Axe | Archive publiée | Octets | Fichiers | Résultat | Rejeu |
 |---|---|---:|---:|---|---|
 | A_rotation | [S70_A_Rotation_Chaos_Confinement_Public.zip](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s70-rotation-families-evidence/S70_A_Rotation_Chaos_Confinement_Public.zip) | 20083239 | 126 | 2/8 portes expansion finie; aucune prévision démontrée | 4 groupes et 5/5 sorties; réentraînement DEV exact |
 | B_critical | [S70_B_Full.zip](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s70-rotation-families-evidence/S70_B_Full.zip) | 20949553 | 272 | 0/3 portes; criticité non spécifique | 4 groupes fixes et 1700 objets exacts |

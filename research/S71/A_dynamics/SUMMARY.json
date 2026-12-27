@@ -1,0 +1,122 @@
+{
+  "DEV": {
+    "groups": 48,
+    "labels": {
+      "chaos": {
+        "0": 30,
+        "1": 12,
+        "None": 6
+      },
+      "complexity": {
+        "0": 6,
+        "1": 6,
+        "None": 36
+      },
+      "diverge": {
+        "0": 36,
+        "1": 6,
+        "None": 6
+      },
+      "local": {
+        "0": 10,
+        "1": 8,
+        "None": 30
+      }
+    },
+    "max_transition_error": 2.220446049250313e-16,
+    "statuses": {
+      "AVAILABLE_DESCRIPTIVE": 192
+    },
+    "warning_count": 0
+  },
+  "HELD": {
+    "groups": 64,
+    "labels": {
+      "chaos": {
+        "0": 40,
+        "1": 16,
+        "None": 8
+      },
+      "complexity": {
+        "0": 8,
+        "1": 8,
+        "None": 48
+      },
+      "diverge": {
+        "0": 48,
+        "1": 8,
+        "None": 8
+      },
+      "local": {
+        "0": 8,
+        "1": 16,
+        "None": 40
+      }
+    },
+    "max_transition_error": 1.1657341758564144e-15,
+    "statuses": {
+      "AVAILABLE_DESCRIPTIVE": 256
+    },
+    "warning_count": 0
+  },
+  "alias": {
+    "error_counts": [
+      12
+    ],
+    "max_diff": 0.0,
+    "models": 492,
+    "pairs_per_model": 12
+  },
+  "lyap_held_clean_prefix": {
+    "0": {
+      "correct_sign": 7,
+      "mae": 0.5239996204369184,
+      "n": 8,
+      "proxy_mean": 0.06895369701055609,
+      "truth_mean": 0.5929533174474745
+    },
+    "1": {
+      "correct_sign": 8,
+      "mae": 0.5047395230444691,
+      "n": 8,
+      "proxy_mean": 0.1884076575154762,
+      "truth_mean": 0.6931471805599453
+    },
+    "2": {
+      "correct_sign": 0,
+      "mae": 0.004623987507314197,
+      "n": 8,
+      "proxy_mean": 0.004623987507314197,
+      "truth_mean": 0.0
+    },
+    "3": {
+      "correct_sign": 0,
+      "mae": 0.05917942421232205,
+      "n": 8,
+      "proxy_mean": 0.05917942421232205,
+      "truth_mean": 0.0
+    },
+    "4": {
+      "correct_sign": 8,
+      "mae": 0.00030344182696079135,
+      "n": 8,
+      "proxy_mean": -0.006637812827938898,
+      "truth_mean": -0.006646930419222133
+    },
+    "5": {
+      "correct_sign": 1,
+      "mae": 0.018756444327293995,
+      "n": 8,
+      "proxy_mean": 0.0016648947066742758,
+      "truth_mean": -0.01709154962061972
+    },
+    "6": {
+      "correct_sign": 8,
+      "mae": 0.0007632881047359679,
+      "n": 8,
+      "proxy_mean": 0.006714303470595848,
+      "truth_mean": 0.005958277492272021
+    }
+  },
+  "predictions": 270336
+}

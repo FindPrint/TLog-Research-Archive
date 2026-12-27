@@ -1,4 +1,4 @@
-# Index des expériences — S70 / Experiment index
+# Index des expériences — S71 / Experiment index
 
 Ce catalogue indexe les **fichiers effectivement accessibles dans la sélection publique**, et non tous les fichiers de la recherche privée. Les membres ZIP ci-dessous ne constituent pas des liens GitHub autonomes : ouvrir l'archive, puis chercher le chemin intérieur. Les rapports cumulés documentent d'autres résultats et trajectoires que la sélection physique. Les autres dépôts P/PDAC, Collatz, V8 etc. ne sont pas déclarés présents dans cette archive.
 
@@ -306,3 +306,11 @@ Les banques rotatives synthétiques distinguent confinement, amplification finie
 [Rapport](../research/S70/README_S70.md) · [preuves](../research/S70/ASSETS.md).
 
 **Qualifications essentielles :** A reconnaît une expansion finie dont la fenêtre oracle recouvre partiellement l'observation, non une prédiction du futur. B — correction résiduelle OOF non imbriquée au second niveau, risque d'optimisme DEV ; aucune fuite HELD démontrée. C — relations descriptives et puissance globale insuffisantes ; les produits d'interaction ne sont pas comparés à tous les sous-ordres. D — supports et recence diffèrent selon les vues, les cibles sont futures et les phases de décimation peuvent différer en nombre de mesures. E — 48/48 réserves positives pour l'amplification, discrimination non estimable, pas de FPR ; métrique euclidienne q déclarée, si S n'est qu'un changement de coordonnées avec métrique transportée il ne crée pas d'amplification intrinsèque. Ne pas regrouper les bancs comme réalisations conjointement indépendantes. Voir les rapports exacts et la revue indépendante.
+
+### S71
+
+Les 29 champs produisent deux gains confirmatoires locaux dans S71-A pour chaos borné et divergence construite (ExtraTrees), mais aucune classe de chaos autonome ni spécificité T_log démontrée. S71-B-R1 passe 0/4 portes; complexité structurale, débit d'information, criticité et chaos ne forment pas automatiquement un ordre exclusif. S71-C retrouve un gain local H5 de .002392 sur H4, sous sa marge .005 et sans qualification globale du taux de fausses alertes. S71-D-R1 passe 2/10 portes d'équivalence méthodologique locale, pas la précision/calibration; référence 4 non universelle. Les partitions H5 sont différentes, la C4 originelle reste intacte, et nul/qualification n'est pas une phase. L'audit B-R1 précise que les poids quadratiques 4 vs5 ne comparent pas uniquement la topologie. Les limites de récupération après incident sont explicites.
+
+[Rapport](../research/S71/README_S71.md) · [preuves](../research/S71/ASSETS.md) · [provenance](../research/S71/RECOVERY_INDEX_FR.md).
+
+A reconstruit code/protocole sans certifier l'identité octet à octet de l'ancien gel; aucun HELD antérieur. C reconstitue code/protocole/fit et 357 empreintes de développement ainsi que 27 agrégats HELD imprimés, pas les fichiers HELD d'origine. B et D initiaux interrompus/perdus; B-R1/D-R1 nouveaux protocoles et réserves, pas des résultats récupérés. Les deux partitions H5 B-R1 et C sont distinctes; B-R1 ne compare pas la seule topologie des groupes (poids quadratiques totaux 4 vs5 malgré df pénalisés égaux), voir [notes d'audit](../research/S71/AUDIT_NOTES_FR.md). D-R1 équivalences sur nuages IID, pas validation dynamique ni référence 4 universelle. Aucun modèle nul ne définit une phase.

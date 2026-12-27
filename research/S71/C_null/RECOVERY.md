@@ -1,0 +1,7 @@
+# Incident cloud et reconstruction S71-C
+Le calcul original S71-C avait terminé TRAIN/CAL/null et HELD, résultats principaux consultés et transmis avant interruption. Le cloud a perdu les fichiers locaux pendant le lancement de l'audit post-résultats (transport executor key changed). Aucune archive originale n'avait été sauvegardée. Reconstitution à partir des appels d'exécution retenus, sans changement de protocole, de code ni de graine.
+- Protocole exact SHA 4b3f643d3e53b62459b97495df2c56f692538648cf16ca9b3ee87d1c6723f277.
+- Code exact SHA ad9186de26fb020ff7f3ee370541a02758482728d9e1b47cb572ea2ecf032afb.
+- Source monolithe restaurée et exacte e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc.
+- Les 357 empreintes TRAIN/CAL/null ont été reproduites par manifeste exact SHA c0b3838468d206892306a44784a205150f32fdd548f4e8608e52614c4e203583. Le fit sérialisé exact SHA 5bad5e179380f44c2555e0215f709fbf99c5fa530602b92cd071698ed6f26d7f et son manifeste exact 299bd2d6bf0e95ae2bb25be0c2558c6f02b079f0ab058aeb576cadf927ae4308 ont été vérifiés avant reconstitution HELD.
+- HELD même seed et même fit, pas d'autre réserve. Aucun hash original de fichiers HELD n'avait été conservé; on compare les agrégats numériques effectivement imprimés avant l'incident. Le nouveau paquet est une archive de récupération, **pas** le paquet original ni une réplication indépendante. L'audit et les rejeux sont nouveaux contrôles de la récupération.

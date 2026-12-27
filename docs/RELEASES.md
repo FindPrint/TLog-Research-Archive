@@ -1,6 +1,10 @@
+# Releases — S71
+
+[Preuves S71](../research/S71/ASSETS.md) : release prévue après vérification, tag s71-complexity-chaos-evidence. Aucun changement de l’outil. [Provenance](../research/S71/RECOVERY_INDEX_FR.md). [Conservation des 443 chemins S70](s71/PRESERVATION_S70.json), [baseline](s71/BASELINE_S70.sha256), vérification séparée par [verify_s71_preservation.py](../reproduce/verify_s71_preservation.py) avec le [ZIP codeload S70 immuable](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/0f51f92dd777a3f1adb754d401cddd65e391a272).
+
 # Releases — S70
 
-[Preuves S70](../research/S70/ASSETS.md) : release prévue après vérification, tag s70-rotation-families-evidence. Aucun changement de l’outil. [Conservation des 383 chemins S69](s70/PRESERVATION_S69.json), [baseline](s70/BASELINE_S69.sha256), vérification séparée par [verify_s70_preservation.py](../reproduce/verify_s70_preservation.py) avec le [ZIP codeload S69 immuable](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/95c7def38a7f586e9b3390aed33bfc9edb64344a).
+[Preuves S70](../research/S70/ASSETS.md) : [release s70-rotation-families-evidence](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s70-rotation-families-evidence) publiée et vérifiée au [commit S70](https://github.com/FindPrint/TLog-Research-Archive/commit/0f51f92dd777a3f1adb754d401cddd65e391a272), six archives téléchargées identiques à l’octet; 443 fichiers Git exacts. [CI PR](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/52124248722), [push](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/52124116586), [main](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/52124624720) et [tag](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/52124814800) passent dès la première tentative, y compris le rejeu historique S45. Aucun changement de l’outil. [Conservation des 383 chemins S69](s70/PRESERVATION_S69.json), [baseline](s70/BASELINE_S69.sha256), vérification séparée par [verify_s70_preservation.py](../reproduce/verify_s70_preservation.py) avec le [ZIP codeload S69 immuable](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/95c7def38a7f586e9b3390aed33bfc9edb64344a).
 
 # Releases — S69
 

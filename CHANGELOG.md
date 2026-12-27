@@ -1,3 +1,9 @@
+# Historique — état actuel S71
+
+## S71 — complexité, chaos, criticité et nuls (27 décembre 2026)
+- Les 29 champs produisent deux gains confirmatoires locaux dans S71-A pour chaos borné et divergence construite (ExtraTrees), mais aucune classe de chaos autonome ni spécificité T_log démontrée. S71-B-R1 passe 0/4 portes; complexité structurale, débit d'information, criticité et chaos ne forment pas automatiquement un ordre exclusif. S71-C retrouve un gain local H5 de .002392 sur H4, sous sa marge .005 et sans qualification globale du taux de fausses alertes. S71-D-R1 passe 2/10 portes d'équivalence méthodologique locale, pas la précision/calibration; référence 4 non universelle. Les partitions H5 sont différentes, la C4 originelle reste intacte, et nul/qualification n'est pas une phase. L'audit B-R1 précise que les poids quadratiques 4 vs5 ne comparent pas uniquement la topologie. Les limites de récupération après incident sont explicites.
+- [Rapport S71](research/S71/README_S71.md) et [provenance des reprises](research/S71/RECOVERY_INDEX_FR.md); C4 originale, V3.2.5 R3, théorie et tests historiques intacts.
+
 # Historique — état actuel S70
 
 ## S70 — rotation, criticité et familles dynamiques (27 décembre 2026)

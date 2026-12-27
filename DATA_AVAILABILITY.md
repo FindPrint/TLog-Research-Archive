@@ -1,4 +1,4 @@
-# Disponibilité des données et reproductibilité — état S70
+# Disponibilité des données et reproductibilité — état S71
 
 **Statut public : sélection partiellement rejouable.** Le [jalon S66](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) conserve les 384 fichiers; les 383 entrées du manifeste sont vérifiées. Les fichiers de recherche ne sont pas requis pour exécuter le monolithe. Le [registre](experiments/INDEX.csv) donne les limitations par campagne; un rejeu de logiciel ou un contrôle SHA/CRC ne garantit ni accès aux données brutes ni réplication scientifique. Les annexes historiques ci-dessous sont datées par leur campagne.
 
@@ -118,6 +118,10 @@ HAPT [UCI 341](https://doi.org/10.24432/C54G7M) (CC BY 4.0) figure déjà dans S
 
 **Qualification inter-banc S69-C (audit indépendant) :** des graines entières se recouvrent entre le banc des lois et le banc OU (36 loi DEV / OU DEV, 18 loi DEV / OU HELD, 24 loi HELD / OU HELD). Dans chacun des deux bancs, DEV et HELD sont disjoints et les modèles sont séparés. Les deux bancs ne sont pas conjointement indépendants et ne doivent pas être regroupés pour une inférence. L’archive C originale reste inchangée; aucun nouveau critère ni recalcul post-hoc.
 
-**S70 :** travaux synthétiques, générateurs, résultats et audits séparés de l’outil. Aucune nouvelle donnée humaine ou source empirique redistribuée. [Preuves prévues](research/S70/ASSETS.md).
+**S70 :** travaux synthétiques, générateurs, résultats et audits séparés de l’outil. Aucune nouvelle donnée humaine ou source empirique redistribuée. [Preuves publiées](research/S70/ASSETS.md).
 
 **Qualifications essentielles :** A reconnaît une expansion finie dont la fenêtre oracle recouvre partiellement l'observation, non une prédiction du futur. B — correction résiduelle OOF non imbriquée au second niveau, risque d'optimisme DEV ; aucune fuite HELD démontrée. C — relations descriptives et puissance globale insuffisantes ; les produits d'interaction ne sont pas comparés à tous les sous-ordres. D — supports et recence diffèrent selon les vues, les cibles sont futures et les phases de décimation peuvent différer en nombre de mesures. E — 48/48 réserves positives pour l'amplification, discrimination non estimable, pas de FPR ; métrique euclidienne q déclarée, si S n'est qu'un changement de coordonnées avec métrique transportée il ne crée pas d'amplification intrinsèque. Ne pas regrouper les bancs comme réalisations conjointement indépendantes. Voir les rapports exacts et la revue indépendante.
+
+**S71 :** bancs synthétiques et preuves analytiques ou techniques. [Périmètre](research/S71/S71_SCOPE_FR.md), [provenance de récupération](research/S71/RECOVERY_INDEX_FR.md), [preuves prévues](research/S71/ASSETS.md). Aucune donnée individuelle ou source empirique tierce redistribuée.
+
+A reconstruit code/protocole sans certifier l'identité octet à octet de l'ancien gel; aucun HELD antérieur. C reconstitue code/protocole/fit et 357 empreintes de développement ainsi que 27 agrégats HELD imprimés, pas les fichiers HELD d'origine. B et D initiaux interrompus/perdus; B-R1/D-R1 nouveaux protocoles et réserves, pas des résultats récupérés. Les deux partitions H5 B-R1 et C sont distinctes; B-R1 ne compare pas la seule topologie des groupes (poids quadratiques totaux 4 vs5 malgré df pénalisés égaux), voir [notes d'audit](research/S71/AUDIT_NOTES_FR.md). D-R1 équivalences sur nuages IID, pas validation dynamique ni référence 4 universelle. Aucun modèle nul ne définit une phase.

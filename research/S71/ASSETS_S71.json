@@ -1,0 +1,102 @@
+{
+  "tag": "s71-complexity-chaos-evidence",
+  "publication_status": "planned_after_verification",
+  "assets": [
+    {
+      "axis": "A_dynamics",
+      "name": "S71_A_Dynamics_Complexity_Chaos_Public.zip",
+      "bytes": 4864500,
+      "sha256": "de3954d285f02818d1a89f309fde7956317051598caec1d16e60cf00ad3cf983",
+      "members": 167,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s71-complexity-chaos-evidence/S71_A_Dynamics_Complexity_Chaos_Public.zip",
+      "outcome": "2/8 portes ET chaos et divergence; aucune spécificité H5",
+      "replay": "5/5 groupes et sorties score exactes; pas de rejeu fit complet",
+      "provenance": "Protocole reconstruit; gel original non certifié exact",
+      "evidence_type": "synthetic_reconstructed_preheld"
+    },
+    {
+      "axis": "B_R1",
+      "name": "S71_B_R1_Complexity_Public.zip",
+      "bytes": 6975854,
+      "sha256": "24702b00a8fbb722217baa9202da01b6f8c3bd0230350774cdc523c13f451fe4",
+      "members": 27,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s71-complexity-chaos-evidence/S71_B_R1_Complexity_Public.zip",
+      "outcome": "0/4 portes; H5 non adopté",
+      "replay": "10/10 JSON exacts",
+      "provenance": "Nouvelle campagne après perte B initial",
+      "evidence_type": "synthetic_new_replacement"
+    },
+    {
+      "axis": "C_null",
+      "name": "S71_C_Recovery_Full.zip",
+      "bytes": 16930484,
+      "sha256": "a81df7ffbca342a70943c3782d6913f3c0057aef8e60abafdbecb5143c1dcf88",
+      "members": 559,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s71-complexity-chaos-evidence/S71_C_Recovery_Full.zip",
+      "outcome": "Gain H5 inférieur à marge; contrôle global non qualifié",
+      "replay": "357 empreintes DEV/CAL/null et fit exacts; 27 agrégats HELD exacts",
+      "provenance": "Récupération; pas d’empreintes brutes HELD initiales",
+      "evidence_type": "synthetic_recovered"
+    },
+    {
+      "axis": "D_R1",
+      "name": "S71_D_R1_Geometry_Public.zip",
+      "bytes": 62024,
+      "sha256": "d4133557de741dca03bea0636bea59c11052fc2d2af4534733d92991eefbd17f",
+      "members": 13,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s71-complexity-chaos-evidence/S71_D_R1_Geometry_Public.zip",
+      "outcome": "2/10 équivalences locales uniquement",
+      "replay": "6 fichiers exacts",
+      "provenance": "Nouvelle campagne après perte D initial",
+      "evidence_type": "synthetic_new_replacement"
+    },
+    {
+      "axis": "V_review",
+      "name": "S71_V_Theory_Metrology_Public.zip",
+      "bytes": 13767,
+      "sha256": "67f3eba1d68bad43f41b77bc2da799baee355705ff33e5ae777e9fd7d10d168c",
+      "members": 4,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s71-complexity-chaos-evidence/S71_V_Theory_Metrology_Public.zip",
+      "outcome": "Contre-exemples analytiques; aucune adoption",
+      "replay": "3 payloads + manifeste exacts",
+      "provenance": "Transport régénéré; contenu repris exact",
+      "evidence_type": "analytical_evidence"
+    },
+    {
+      "axis": "D_R1_audit",
+      "name": "S71_D_R1_V_Independent_Audit.zip",
+      "bytes": 8884,
+      "sha256": "55a151efa1ac2ed5bc0399df2608b28e83fe84459469528bbf57843cc05be2ee",
+      "members": 4,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s71-complexity-chaos-evidence/S71_D_R1_V_Independent_Audit.zip",
+      "outcome": "3572 assertions dont 1728 mesures, portes reproduites",
+      "replay": "Recalcul indépendant documenté",
+      "provenance": "Audit nouveau du D-R1",
+      "evidence_type": "independent_audit"
+    },
+    {
+      "axis": "B_R1_audit",
+      "name": "S71_B_R1_Independent_Audit.zip",
+      "bytes": 9784,
+      "sha256": "fe7add6f161b1d78ca0594111aaf06a95da749486b1b7549b12d8bb93693d3d8",
+      "members": 4,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s71-complexity-chaos-evidence/S71_B_R1_Independent_Audit.zip",
+      "outcome": "20389 assertions; 0/4 portes; réserve sur poids 4 vs5",
+      "replay": "Recalcul indépendant documenté",
+      "provenance": "Audit nouveau du B-R1",
+      "evidence_type": "independent_audit"
+    },
+    {
+      "axis": "V_final",
+      "name": "S71_V_Final_Independent_Audit.zip",
+      "bytes": 27334,
+      "sha256": "b1e5a43c4b78736713952536fd7da0a552f01c962fea8cc032399456271475db",
+      "members": 16,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s71-complexity-chaos-evidence/S71_V_Final_Independent_Audit.zip",
+      "outcome": "Contrôles indépendants finaux A–D et transports",
+      "replay": "Rapport/contrôles récapitulatifs",
+      "provenance": "Audit post-récupération et des nouvelles campagnes",
+      "evidence_type": "independent_audit"
+    }
+  ]
+}
