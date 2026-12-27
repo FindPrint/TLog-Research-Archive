@@ -1,6 +1,6 @@
 # Monolithes archivés
 
-V3.2.4 est le seul candidat actif. Les sources ci-dessous restent conservées à l’octet près; certaines sont des prototypes exploratoires.
+V3.2.5 est le seul candidat actif (voir [outil courant](../../TLog_V3_2_5_Universel_Candidate.py)). V3.2.4 est son parent historique intact. Les sources ci-dessous restent conservées à l’octet près; certaines sont des prototypes exploratoires.
 
 | Ancien fichier | SHA-256 | Accès épinglé |
 |---|---|---|
@@ -22,3 +22,4 @@ V3.2.4 est le seul candidat actif. Les sources ci-dessous restent conservées à
 | Tlog_Blackbox_V7_1_Candidate.py | `942aa3a1cd36bc2860f5a9dcb48c8a1cbc8e457fd184acd50555f734cfac03f4` | [original](https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Tlog_Blackbox_V7_1_Candidate.py) |
 | Tlog_Blackbox_V7_Candidate.py | `42f36bb75fa2ef17af4d9e4821538ceae53193699af184acdc8f1968e56ba13b` | [original](https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Tlog_Blackbox_V7_Candidate.py) |
 | Tlog_Blackbox_original.py | `3cca2d52173c244017ac0bb65870425620dcff3f282f838f641bd24d8e69ccb1` | [original](https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/Tlog_Blackbox_original.py) |
+| TLog_V3_2_4_Universel_Candidate.py | f89401dc3e894aa3c42a909b67e0fb75baa36d65d9d2024ffe09a8ec3fa70464 | [original S67](https://github.com/FindPrint/TLog-Research-Archive/blob/374d81d54ec10747a372d11ef1330cddd9d3e1a7/TLog_V3_2_4_Universel_Candidate.py) |
