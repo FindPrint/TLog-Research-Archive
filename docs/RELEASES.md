@@ -1,3 +1,13 @@
+# Releases — S69
+
+[Preuves S69](../research/S69/ASSETS.md) : release prévue après vérification, tag s69-decisive-evidence. Aucun changement de l’outil. [Conservation exacte des 333 chemins S68](s69/PRESERVATION_S68.json), [baseline](s69/BASELINE_S68.sha256), vérification séparée par le script [verify_s69_preservation.py](../reproduce/verify_s69_preservation.py) avec le [ZIP codeload S68 immuable](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/f9c05cb8917589f71ec8413a738ca9f9112c6282).
+
+# Releases — publication S68 vérifiée
+
+La [pré-release V3.2.5](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.5-candidate) est publiée au [commit S68](https://github.com/FindPrint/TLog-Research-Archive/commit/f9c05cb8917589f71ec8413a738ca9f9112c6282), avec [monolithe .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.5-candidate/TLog_V3_2_5_Universel_Candidate.py), [kit autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.5-candidate/TLog_V3_2_5_Candidate_Standalone.zip) et [audit S68](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.5-candidate/S68_Technical_Validation_Public.zip). Six fichiers téléchargés ont été vérifiés à l’octet. [CI main S68](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/52115445188) verte; tag S68 : [échec historique initial puis réussite](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/52115781162). Aucun relâchement de S45.
+
+## État historique S68 avant publication (conservé)
+
 # Releases — S68 (correctif technique)
 
 La distribution [v3.2.5-candidate](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.5-candidate) est prévue après validation de la publication. [Rapports S68](s68/README.md). Le parent V3.2.4 et la release historique S66 restent intacts. [S67 migré](https://github.com/FindPrint/TLog-Research-Archive/commit/374d81d54ec10747a372d11ef1330cddd9d3e1a7). **Dernière campagne scientifique : S66.**

@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — research laboratory
-**One active tool: V3.2.5 software candidate (S68, R3 technical fix). Latest scientific campaign: S66. [Documentation consolidation: S67](docs/s67/README.md).**
+**One active tool: V3.2.5 software candidate (S68, R3 technical fix). Latest scientific campaign: S69. [Documentation consolidation: S67](docs/s67/README.md).**
 
 [Français](README.md) · [Version history](docs/MONOLITHES.md) · [Experiment index](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
 
@@ -8,11 +8,11 @@
 | Purpose | Direct link |
 |---|---|
 | Standalone Python tool (~780 kB) | [V3.2.5 .py](TLog_V3_2_5_Universel_Candidate.py) |
-| Optional starter kit (247 kB) | [ZIP planned after validation](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.5-candidate/TLog_V3_2_5_Candidate_Standalone.zip) · [SHA-256](docs/s68/ASSETS_S68.sha256) |
+| Optional starter kit (247 kB) | [Published standalone ZIP](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.5-candidate/TLog_V3_2_5_Candidate_Standalone.zip) · [SHA-256](docs/s68/ASSETS_S68.sha256) |
 | User guide (French) | [V3.2.5 guide](docs/current/GUIDE_V3_2_5_FR.md) |
 | Theory (French) | [Original](theory/TLog_Theorie_Originale.txt) · [V2.4](theory/TLog_Theorie_V24.txt) |
 | Complete S66 public historical snapshot | [S66 release](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) · [Pinned ZIP](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/efae97b02e8db79891c33d49a8e00188cff0c6e1) |
-| Results and limits (French) | [S66 report](research/S66/README_S66.md) · [S01–S66 synthesis](docs/s67/SYNTHESIS_S01_S66_FR.md) |
+| Results and limits (French) | [S69 report](research/S69/README_S69.md) · [Evidence](research/S69/ASSETS.md) · [S66 report](research/S66/README_S66.md) · [S01–S66 synthesis](docs/s67/SYNTHESIS_S01_S66_FR.md) |
 | Replay an experiment | [Index](experiments/INDEX.csv) · [Reproduction](docs/REPRODUCTION.md) · [Data availability](DATA_AVAILABILITY.md) |
 
 No need to clone the full archive. The .py runs directly with Python 3.10+, NumPy and SciPy installed. The optional starter ZIP is not a dependency or a second engine. Older monoliths are historical references.
@@ -28,12 +28,18 @@ Tool SHA-256: `e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc`
 
 **S68 is a software fix, not a new scientific campaign.** Unresolved resolution is refused; raw support cannot invent a cutpoint; blank CSV rows and identical DEV/HELD are checked; Exact4 has an exact-rational decision within a bounded budget and explicit approximate/underflow status beyond it. [Technical report (FR)](docs/s68/README.md) · [Independent R3 audit (FR)](docs/s68/REPORT_R3_FR.md). [Historical V3.2.4](archive/monoliths/TLog_V3_2_4_Universel_Candidate.py) remains unchanged; its [original release](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.4-candidate) remains available.
 
+## S69 — decisive test
+
+The main D test passes none of its three prespecified gates: separated 29-field representations do not beat Katz, complementary AB acquisition does not beat the best equal-budget fixed sensor B256, and reference 4/logarithm fails the required gain. The geometric and prospective tests expose support and sign sensitivity; E passes 0/4 gates, A cannot certify a 5% global false-positive rate. Recovery of four imposed laws in C (12/12 subcriteria) is a positive protocol control, not physical validation. Two constructed dynamics at D=4 have different exponents and LB signs opposite to the naive interpretation.
+
+[Report and limits (FR)](research/S69/README_S69.md) · [Planned evidence](research/S69/ASSETS.md). V3.2.5, theory and historical tests unchanged.
+
 ## Evidence and limitations
 TagPrint / FindPrint's project investigates `T_log(n,d)=(d−4)ln(n)`, calibrated estimator disagreement and observation qualification. Its four historical classes are saturation, criticality, divergence and null/reference. The 29 fields have heterogeneous estimands; their differences are not automatically independent information. At fixed d, n>1 cannot change the sign; at fixed n, the score is a transformation of d.
 
 Software tests, conditional analytical results, local gains and independent empirical replication are separate evidence levels. A universal reference 4, a new physical regime, causation and general superiority have not been established. S66 found a local geometric accuracy advantage for TwoNN but insufficient classification near 4; the dynamic reference test passed 0/139 prespecified gates. Temporal averages and extra measurements affect observations; neither is universally advantageous.
 
-**S67 is a consolidation, not a new experimental result.** [Scientific synthesis (FR)](docs/s67/SYNTHESIS_S01_S66_FR.md) · [Proposed protocol (not run; FR)](docs/s67/PROTOCOL_DECISIVE_FR.md) · [Repository map (FR)](docs/s67/REPOSITORY_MAP_FR.md).
+**S67 is a consolidation, not a new experimental result.** [Scientific synthesis (FR)](docs/s67/SYNTHESIS_S01_S66_FR.md) · [Original S67 protocol, executed in S69-D (FR)](docs/s67/PROTOCOL_DECISIVE_FR.md) · [Repository map (FR)](docs/s67/REPOSITORY_MAP_FR.md).
 
 ## Provenance
 The public selection is **partially replayable**, not exhaustively reproducible. Some historical inputs are absent or privately held; individual data are not automatically redistributable. Negative results, failures and provenance exceptions remain visible. S66 files were reconstructed after a cloud interruption and verified with explicitly qualified comparisons.

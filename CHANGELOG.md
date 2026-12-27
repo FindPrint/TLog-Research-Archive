@@ -1,8 +1,14 @@
+# Historique — état actuel S69
+
+## S69 — recherche et falsification (27 décembre 2026)
+- Le test principal D échoue à ses trois portes préétablies (0/3) : les 29 champs séparés ne battent pas Katz, l'acquisition complémentaire AB ne bat pas le meilleur capteur fixe B256 à budget égal, et la référence 4/logarithme ne valide pas le gain attendu. Les bancs géométriques et prospectifs confirment les limites de support et du signe; E passe 0/4 portes, A ne certifie pas un taux global de fausses alertes de 5 %. La récupération des quatre lois imposées dans C (12/12 sous-critères) est un contrôle positif du protocole, non une validation physique. Les deux géométries dynamiques construites à D=4 ont des exposants distincts et des signes LB opposés à l'interprétation naïve.
+- [Rapport et preuves S69](research/S69/README_S69.md); V3.2.5 R3, théorie et tests historiques intacts.
+
 # Historique — état actuel S68
 ## S68 — V3.2.5 candidate logicielle (27 décembre 2026)
 - Correctifs de résolution non qualifiée, support brut des seuils, import CSV et qualification DEV/HELD.
 - Exact4 : sélection exacte des queues, décision rationnelle bornée, qualification de la masse approximative et du sous-flux. Aucun changement de la formule ni registre.
-- [Rapport technique et contre-audit](docs/s68/README.md). V3.2.4 archivée à l’octet, [commit S67](https://github.com/FindPrint/TLog-Research-Archive/commit/374d81d54ec10747a372d11ef1330cddd9d3e1a7). S66 reste la dernière campagne scientifique; S67 synthèse inchangée.
+- [Rapport technique et contre-audit](docs/s68/README.md). V3.2.4 archivée à l’octet, [commit S67](https://github.com/FindPrint/TLog-Research-Archive/commit/374d81d54ec10747a372d11ef1330cddd9d3e1a7). À cette étape, S66 restait la dernière campagne scientifique; S67 synthèse inchangée.
 
 # Historique — état actuel S67
 ## S67 — consolidation documentaire et distribution (27 décembre 2026)

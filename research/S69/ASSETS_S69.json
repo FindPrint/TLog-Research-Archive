@@ -1,0 +1,66 @@
+{
+  "tag": "s69-decisive-evidence",
+  "publication_status": "planned_after_verification",
+  "assets": [
+    {
+      "axis": "A_metrology",
+      "name": "S69_A_Metrology_Public.zip",
+      "bytes": 6596529,
+      "sha256": "0e7a84d7c2ea7dd42a0175ad28788a4fac3e25c469b6892d975434b769119a13",
+      "members": 65,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s69-decisive-evidence/S69_A_Metrology_Public.zip",
+      "outcome": "Aucun FPR global 5 % certifié; 0 alertes sous nuls et alternative",
+      "replay": "2 groupes exacts"
+    },
+    {
+      "axis": "B_geometry",
+      "name": "S69_B_Geometry_Dynamics_Public.zip",
+      "bytes": 3725798,
+      "sha256": "46faf422de2506086d70f33206ca1bb444ebd39fe6d423991a87242bc01e87b5",
+      "members": 185,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s69-decisive-evidence/S69_B_Geometry_Dynamics_Public.zip",
+      "outcome": "Contre-exemple géométrie/dynamique; aucune adoption",
+      "replay": "4 groupes géométriques + 2 dynamiques exacts"
+    },
+    {
+      "axis": "C_scale",
+      "name": "S69_C_Scale_Public.zip",
+      "bytes": 1772985,
+      "sha256": "58ada8e874e611380b2e2437bb1370e8e97c4077ae105339b8639a287d91c040",
+      "members": 16,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s69-decisive-evidence/S69_C_Scale_Public.zip",
+      "outcome": "Lois imposées 12/12; 0/60 duels OU; pas de validation physique",
+      "replay": "5/5 preuves exactes"
+    },
+    {
+      "axis": "D_decisive",
+      "name": "S69_D_Full.zip",
+      "bytes": 57177242,
+      "sha256": "eeeeb1f748fb032fede092f86b122eab30a51abc1ef1df42cb8424670859cc77",
+      "members": 626,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s69-decisive-evidence/S69_D_Full.zip",
+      "outcome": "0/3 portes; qualification géométrique échouée",
+      "replay": "8 groupes/8 nuages rejoués; 7 011 contrôles d’inférence"
+    },
+    {
+      "axis": "E_horizons",
+      "name": "S69_E_Horizons_Public.zip",
+      "bytes": 1569304,
+      "sha256": "aee1b7a184df7005128bac6eea70b0b4d1692e55691bdd1b5e68d712af6b67cf",
+      "members": 19,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s69-decisive-evidence/S69_E_Horizons_Public.zip",
+      "outcome": "0/4 portes; aucun gain confirmé",
+      "replay": "7/7 preuves exactes"
+    },
+    {
+      "axis": "V_review",
+      "name": "S69_V_Independent_Audit_Public.zip",
+      "bytes": 28882,
+      "sha256": "98f4745fd83d1155ed7776e8f529ef3511f4aacc7e2e61470e9e108fd5d4a36d",
+      "members": 30,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s69-decisive-evidence/S69_V_Independent_Audit_Public.zip",
+      "outcome": "A–E recomputés; limites et résultats négatifs conservés",
+      "replay": "rejeux et audits partiels indépendants décrits"
+    }
+  ]
+}
