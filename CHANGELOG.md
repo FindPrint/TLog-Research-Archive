@@ -97,3 +97,7 @@ Pilote exploratoire court/moyen/long et deux orientations de mesure, 180 groupes
 ## S64 — 26 décembre 2026, tomographie temporelle
 
 Six volets expérimentaux distincts, 13 990 contrôles logiciels du prototype séparé, nouvelles données physiques simulées et réelles. V3.2.4 inchangée, aucune adoption scientifique. [Rapport](README_S64.md).
+
+## S65 — 27 décembre 2026, acquisition hydraulique complémentaire
+
+Expériences ciblées à horizons différents, benchmark physique SKAB et témoin analytique. V3.2.4 inchangée. [Rapport](README_S65.md).
