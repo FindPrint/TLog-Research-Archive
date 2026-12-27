@@ -15,9 +15,9 @@ Projet de recherche de TagPrint / FindPrint. État scientifique : **F25-S62 (26 
 | Référence gelée des campagnes | [V3.1.0](TLog_V3_1_0_Universel_Candidate.py) |
 | Parents historiques S45 | [Universel V2.6.1](TLog_V2_6_1_Candidate_Pipeline_Universel.py) · [Blackbox V7.1](Tlog_Blackbox_V7_1_Candidate.py) |
 | Théorie | [Originale](TLog_Theorie_Originale.txt) · [V2.4](TLog_Theorie_V24.txt) |
-| Dernier rapport scientifique | [S65](README_S65.md) |
+| Dernier rapport scientifique | [S66](README_S66.md) |
 | Audit V4.4.2 | [Rapport](README_AUDIT_V442_FR.md) · [Archive](Audit_V4_4_2_Public.zip) |
-| Notes cumulatives | [Corpus public S65](TLog_Recherche_Notes_Cumulatives_S65_Public.md) |
+| Notes cumulatives | [Corpus public S66](TLog_Recherche_Notes_Cumulatives_S66_Public.md) |
 | Campagnes, protocoles, données et codes | [Index des expériences](experiments/README.md) · [CSV](experiments/INDEX.csv) |
 
 V3.2.4-S62 est la candidate logicielle autonome moderne ; V3.1.0 est la référence gelée des campagnes, V3.0.1 restant son parent historique, en un seul fichier Python lisible avec NumPy/SciPy installés. Les versions parentes sont des références historiques; les modes F1/F2/F3 gardent des conventions distinctes quand leurs grandeurs ne sont pas équivalentes. Les campagnes scientifiques, leurs résultats et leurs scripts de rejeu sont distincts de ces moteurs. Les versions historiques restent disponibles à leur emplacement d'origine.
@@ -104,3 +104,6 @@ Les anciens liens, les monolithes et les archives conservent leur nom. Le [READM
 
 
 **S65 :** [acquisition complémentaire et propagation hydraulique](README_S65.md), mesures physiques et témoin analytique. V3.2.4 inchangée, expériences séparées.
+
+
+**S66 :** [Géométrie, observation, dynamique](README_S66.md). V3.2.4 inchangée; expériences séparées.

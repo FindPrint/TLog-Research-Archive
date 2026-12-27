@@ -15,8 +15,8 @@ Research project by TagPrint / FindPrint. Scientific status: **F25-S62 (26 Decem
 | Frozen research reference | [V3.1.0](TLog_V3_1_0_Universel_Candidate.py) |
 | Historical parent candidates | [Universal V2.6.1](TLog_V2_6_1_Candidate_Pipeline_Universel.py) · [Blackbox V7.1](Tlog_Blackbox_V7_1_Candidate.py) |
 | Theory | [Original](TLog_Theorie_Originale.txt) · [V2.4](TLog_Theorie_V24.txt) |
-| Latest scientific report (French) | [S65](README_S65.md) |
-| Cumulative notes (French) | [Public S65 notes](TLog_Recherche_Notes_Cumulatives_S65_Public.md) |
+| Latest scientific report (French) | [S66](README_S66.md) |
+| Cumulative notes (French) | [Public S66 notes](TLog_Recherche_Notes_Cumulatives_S66_Public.md) |
 | Protocols, data, results and code | [Experiment index](experiments/README.md) · [CSV](experiments/INDEX.csv) |
 
 The current standalone tool is a single Python file requiring NumPy and SciPy, not a dependency-free program. Scientific experiments and replay scripts are kept separate from the tools. Historical versions remain in place.
@@ -94,3 +94,6 @@ For citation, use the repository URL, tool version, campaign, specific commit, a
 
 
 **S65:** [complementary acquisition and hydraulic propagation (French)](README_S65.md). V3.2.4 unchanged, separate research.
+
+
+**S66 :** [Géométrie, observation, dynamique](README_S66.md). V3.2.4 inchangée; expériences séparées.

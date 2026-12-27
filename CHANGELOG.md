@@ -101,3 +101,7 @@ Six volets expérimentaux distincts, 13 990 contrôles logiciels du prototype s�
 ## S65 — 27 décembre 2026, acquisition hydraulique complémentaire
 
 Expériences ciblées à horizons différents, benchmark physique SKAB et témoin analytique. V3.2.4 inchangée. [Rapport](README_S65.md).
+
+## S66 — 27 décembre 2026
+
+Dimension géométrique, observation, dynamique et moyenne temporelle. Reconstitution documentée après interruption cloud. [Rapport](README_S66.md). Monolithe V3.2.4 inchangé.

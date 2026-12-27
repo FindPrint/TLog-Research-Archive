@@ -109,3 +109,5 @@ HAPT [UCI 341](https://doi.org/10.24432/C54G7M) (CC BY 4.0) figure déjà dans S
 **S64 :** A/B/C/T synthétiques et analytiques, D simulation physique OU exacte, E mesures non humaines issues de [UCI 309](https://doi.org/10.24432/C5JS5P), CC BY 4.0, provenance et script de récupération dans la preuve E, données dérivées publiques. Aucun fichier humain. [Rapport](README_S64.md).
 
 **S65 :** données physiques non humaines SKAB, [source primaire](https://github.com/waico/SKAB), version épinglée et récupération documentée ; source brute non redistribuée, preuves dérivées et simulations analytiques accessibles, sans données individuelles humaines. [Rapport](README_S65.md).
+
+**S66 :** bancs analytiques et simulations synthétiques uniquement; aucune donnée humaine. Codes, résultats et réserves reconstruits selon les rapports, avec archive privée distincte et qualification des empreintes. [Rapport](README_S66.md).
