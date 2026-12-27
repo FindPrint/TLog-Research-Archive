@@ -1,0 +1,59 @@
+# S74-B — géométrie de transition et ralentissement mesuré
+**Conclusion : 1/8 critères préfixés.** La mesure physique directe de la relaxation/réponse apporte une information utile sur le ralentissement lui-même, mais aucune augmentation par les 29 champs ne démontre une meilleure prévision de transition. Le ralentissement n'est ni une preuve suffisante de transition future ni une condition nécessaire à un changement abrupt. Cette distinction soutient la séparation conceptuelle des estimands, pas une adoption d'une nouvelle taxonomie H7 fondamentale. Monolithe V3.2.5 intact.
+
+## 1. Modèles indépendants
+Six familles sont simulées avec graines et paramètres distincts DEV/HELD : 
+0. Fold cubique dx/dt=r+x−x³, branche d'équilibre haute stable ; perte de stabilité à x=1/√3, r_c=−2/(3√3). Λ=1−3x*², τ=−1/λ, susceptibilité statique dx*/dr=−1/λ. 
+1. Hopf supercritique dz/dt=(μ+iω)z−|z|²z. Avant μ=0 l'origine est stable, temps de relaxation de l'enveloppe τ=−1/μ. La réponse à une force constante (DC) a norme 1/sqrt(μ²+ω²), distincte de réponse résonante/enveloppe 1/|μ| ; après bifurcation radial τ=1/(2μ), phase neutre. Ne pas traiter radial comme relaxation de tout système ni DC après cycle comme qualifiée.
+2. OU stable avec changement abrupt du moyen, τ fixe ; changement programmé sans bifurcation ni CSD.
+3. Approche de fold sans franchissement (CSD, pas transition par horizon).
+4. OU physique stationnaire avec dérive acquisition (gain/filtrage/offset variables).
+5. OU stationnaire témoin strict.
+Les oracles proviennent de la loi et d'équilibres/derivées indépendants du pipeline. Le probe de réponse est une perturbation infinitésimale numérique sur le modèle connu (dérivée centrée, racines déplacées, réponse de matrice Hopf/OU) ; ce n'est pas mesure indépendante de laboratoire. Aucun label calculé à partir des 29. Le contexte théorique des avertissements de bifurcation et des fluctuations est décrit par [Kuehn, Physica D (2011), DOI 10.1016/j.physd.2011.02.012](https://doi.org/10.1016/j.physd.2011.02.012) ; les signatures spectrales peuvent différer entre bifurcations [Detecting and distinguishing tipping points using spectral early warning signals](https://pmc.ncbi.nlm.nih.gov/articles/PMC7536046/). 
+36 DEV +48 HELD, 6 mécanismes ×6/8 groupes, nouvelles graines/rampes/fréquences/bruits/temps de forçage. 512 indices dt=.1 unité de simulation, cutoff strict t256. Les 9 orientations n64/128/256 passé→h64/128/256 futur prédisent le **franchissement paramétrique ou saut programmé** dans l'horizon, non la réalisation d'un seuil d'état, et non une prévision de phase thermodynamique. Les horizons imbriqués sont corrélés ; un groupe=une unité d'incertitude. Le ralentissement est une cible contemporaine indépendante : ratio τ(255)/τ(0)≥1.25. Pour chaque n le modèle n'accède qu'aux mesures de son préfixe n (même pour le probe et contrôle) ; des mesures supplémentaires ne sont pas de même budget que l'observation seule, et sont distinguées dans les comparaisons. Les fenêtres n64 avant/around/après un événement/pseudo-événement sont des diagnostics rétrospectifs, jamais en features prospectives. 
+Les labels réservés : h64 9 positifs/48, h128 18/48, h256 24/48 ; DEV respectivement6/36,12/36,18/36. Ralentissement 24/48 et18/36. Tous orientations DEV et HELD ont les deux classes. Fold et Hopf franchissent le paramètre 8/8 chacun, mais seuil d'état correspondant seulement 7/8 chacun en HELD (un retard/censure par famille); abrupt 8/8 par construction. Cela souligne la différence entre contrôle franchi et réponse réalisée. Les censeurs ne sont pas des échecs imputés à un détecteur. 
+
+## 2. Correction R1 avant HELD
+Dans R0, Euler Hopf linéarisé a multiplicateur de norme sqrt((1+μdt)^2+(ωdt)^2) >1 pour certaines μ<0. Cela déplace le seuil d'instabilité numérique par rapport à l'oracle continu. R1 (approuvé parent avant HELD): transition exacte du drift à μ,ω constants pendant un pas, z'=exp((μ+iω)dt) z /sqrt(1+|z|² expm1(2μdt)/μ), limite μ=0 avec dénominateur sqrt(1+2dt|z|²). Bruit additif même incrément après drift (splitting, **pas** SDE exacte ; rampe de μ traitée par slots), pas de modification de fold/OU. 42 contrôles solve_ivp paramètres non réservés incl μ=0, max erreur4.27e−12, 12/42 faux rayon Euler>1 pour μ<0, rayon exact exp(μdt). 30 groupes DEV non-Hopf byte-identiques ; six Hopf recalculés mêmes graines, contrôles/oracles/labels tous identiques, observations modifiées par correction et franchissements d'état plus tardifs (5/6 R0,4/6 R1). R0 code/protocole/fit/datos archivés distincts, R1 diff et preuves conservés. Aucun critère/seuil/cible/hyperparamètre changé après HELD.
+Sauvegarde privée actual fit R1 et cmp byte exact confirmées par parent avant GO HELD (BACKUP.md), hash exact du modèle et registre vérifiés. Audit supplémentaire feature-order : 6600 assertions, 2100 modèles, toutes matrices DEV fraîchement transformées = gelées et colonnes explicitement ordonnées exactement (FEATURE_SCHEMA.json). L'appel initial comparait probabilités à dispositions mémoire différentes (C/F), 960 modèles différaient au plus1.22e−15 (arrondi BLAS) malgré matrices égales ; en disposition contiguë identique toutes prédictions exactes. Production inchangée, script d'audit initial et corrigé conservés. Refit R1 en copie isolée avant HELD reproduit pickle, registre, schema et 2100 digests de prédictions DEV exactement. Le contrôle d'ordre ne modifie pas le modèle gelé.
+
+## 3. H4/H5/H7 et métrologie
+504 batteries (216 DEV,288 HELD), 0 warning, toutes générales AVAILABLE_DESCRIPTIVE, champs non estimables conservés. 29 valeurs individuelles par batterie, pas de moyenne entre estimands. H4 original 7/5/6/11 inchangé ; H5 exactement mêmes 29, groupes et poids (C4 témoins dynamiques, C5 qualification transversale), alias de noms ne crée aucune information et aucune performance distincte. H7 MAP hypothèse préfixée : C2 oldC1 rugosité/saturation proxy ; C3 oldC2 géométrie, C5 oldC3 complexité, C6 oldC4 témoins dynamiques non chaos certifié ; C1 mesure directe amplitude/confinement **fini**, non preuve de confinement asymptotique ; C4 mesure directe relaxation/réponse supplémentaire ; C7 qualification transversale masque/catégorie. C7 et H5 C5 ne sont pas des coordonnées numériques inventées. Les champs géométriques C3 mesurent des propriétés de représentation, **pas** un point de bifurcation validé. H7 C3 et add_C2 sont strictement le même vecteur, assertions et prédictions vérifiées. H7 C4 utilise le probe physique supplémentaire, n'est pas un nouveau regroupement de 29 et son gain ne constitue pas une amélioration à entrées égales.
+11 familles typées explicites (contrat unités et dépendances dans DEV_FIT.json), ablation de chaque champ L2 et classe/famille L2/ET, masques et catégories séparés, calibration DEV-only, dispersion quasi nulle désactivée et clamp±10. Les 29 valeurs/estimands et tables exhaustives INDIVIDUAL_29.csv/FAMILIES.csv, et les 29 champs avant/around/après par famille et même champ (BEFORE_AROUND_AFTER.csv), jamais moyenne croisée, avec pseudo-épisodes indiqués. Ce sont des diagnostics descriptifs à petit effectif; aucune inférence d'un seuil dimensionnel 4 universel. 
+La CSD physique est distincte de l'autocorrélation observée :
+| Famille HELD | τ_cut/τ_start | ΔACF1 around-before médian | ACF augmente /8 |
+|---|---:|---:|---:|
+| Fold franchi |1.634–3.727|+.2125|7|
+| Hopf franchi |1.991–11.2|+.0523|5|
+| Abrupt sans CSD |1|+.1539|8|
+| Fold approche, pas franchi |1.518|+.0529|5|
+| Dérive observation |1|−.00079|4|
+| Stationnaire |1|+.01331|4|
+
+Hopf DC susceptibilité ratio1.067–1.132 malgré τ/enveloppe ratio jusqu'à11.2 ; réponse DC ≠ relaxation. Le saut de moyenne (aucune CSD) augmente ACF1 dans8/8 autour du changement. CSD et transition sont séparées, et une seule métrique de mémoire ne suffit pas.
+
+## 4. Résultats prospectifs
+2100 classificateurs gelés (96 variantes, 9 orientations et cible slow n128, ET limité aux variantes/classe/famille définies), 100800 probabilités réservées. «L2» signifie régression logistique pénalisée L2, pas Ridge linéaire. ET 3 graines communes, 32 arbres profondeur4 feuille3 ; mêmes formes de modèles, pas garantie d'égalité de degrés de liberté effectifs ni d'équivalence de budget ajouté. Brier inférieur préférable. Moyenne des neuf orientations pour transition, et cible slow contemporaine à n128 :
+
+| Variante | Transition L2/ET | Slowing L2/ET |
+|---|---:|---:|
+| Simple | .21904/.18787 | .18698/.07907 |
+| 29 | .24992/.18268 | .03720/.08793 |
+| Direct physique supplémentaire | .14815/.13488 | .00001/.00401 |
+| Direct+29 | .14977/.14240 | .00002/.01222 |
+| H7 C3 (oldC2 géométrie) | .23145/.18757 | .16967/.08923 |
+| H7 C4 (τ/response directe) | .17807/.14303 | .00003/.01818 |
+| H7 C3+C4 | .18188/.14471 | .00004/.01704 |
+| H7 C1 finite amplitude | .21787/.17952 | .10896/.05559 |
+
+**1/8 gates**, et le seul succès concerne le ralentissement, pas la transition. 
+- Transition simple→29 : L2 gain−.030880 IC[−.05059,−.01134], ET+.005195 [−.01043,.02252], échecs.
+- Transition direct→direct29 : L2−.001622 [−.03005,.02999], ET−.007518 [−.02128,.00763], échecs.
+- Transition H7 C4→C3+C4 : L2−.003806 [−.02042,.01030], ET−.001680 [−.00613,.00312], échecs.
+- Slowing H7 C3→C3+C4 : L2+.169632 [.09795,.25363], Holm .38991 (échec signe après multiplicité) ; ET+.072182 [.04812,.09838], Holm 2.84e−14, succès. Les comparateurs direct/C4 font 0 erreurs sur ralentissement car mesurent indépendamment la grandeur de vérité (mêmes estimands de relaxation calculés par probe), c'est une validation du contrat, non découverte algorithmique ou autre classe physique fondamentale.
+Le passage C3→C3+C4 n'améliore donc pas la transition. Le signal seul 29 dégrade la prévision L2, petit gain ET sous seuil. L'ajout de mesures physiques directes améliore descriptivement transition par rapport à simple, mais ce n'est pas un duel entrée égale. Ajouter 29 à ces mesures directes n'aide pas. Les anciennes classes C1–C4 fournissent certaines tendances descriptives (slow add C1 L2 .08357, ET .07490), mais pas preuve d'une hiérarchie H7. Les neuf orientations, positif counts, NLL, décisions, couverture/risque, strata et toutes ablations sont dans les JSON/CSV. 
+Les contrôles négatifs restent importants : faux signaux après cutoff dans les témoins stationnaires j5, moyenne sur 9 orientations et groupes répétés, simple L2 .3194/ET .2731, 29 .2917/.3935, direct .5556/.1944 ; pas un taux de fausses alertes certifié à 5%. J3 CSD sans transition donne jusqu'à .125 pour direct L2 ; j4 dérive observation 29 L2 .06944. Ce ne sont pas 9 essais indépendants. Abrupt j2 et stationary j5 partagent la **distribution** du préfixe (OU identique, paramètres et capteur tirés indépendamment de l'événement futur, contrôle avant cutoff=0). Leur différence future programmée sans signal précurseur n'est pas identifiante à partir de cette histoire seule. Pas de paires bit-identiques affirmées pour ces groupes ; c'est une limite distributionnelle analytique du générateur.
+ 
+## 5. Portée et intégrité
+L'H7 ne doit pas être adoptée comme nouvelles classes fondamentales : elle peut être une carte explicite des objets de mesure, avec C4 réponse directe distincte de C3 géométrie, C1 confinement fini non universel et C7 qualification. Les 29 restent originaux et aucun renommage de H4/H5 ne change les données. Aucun d=4 imposé. Les données sont synthétiques, pas preuve de criticité universelle ou de prévision d'événements naturels. 
+Source V3.2.5 SHA e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc. R0 et R1 pré-réserve conservés, actual fit R0/R1 en checkpoint distinct sous SHA (privé, aucun pickle public). Refit R1 DEV exact, 4/4 groupes froids HELD/DEV et 4/4 sorties de score exactes par SHA (100800 probabilités). Digests modèle R0/R1, preuve d'ordre, script reproductible. Pas de modification de théorie ni de monolithe.

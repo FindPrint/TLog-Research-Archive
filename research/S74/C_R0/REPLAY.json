@@ -1,0 +1,31 @@
+{
+  "count": 4,
+  "workers_primary": 2,
+  "workers_replay": 1,
+  "files": [
+    {
+      "path": "DEV/FIT.json",
+      "SHA256": "cacc53a283b656b0db41396e251879a006d549e5dade3d6d31dadd88ae03d092",
+      "bytes": 821785,
+      "equal": true
+    },
+    {
+      "path": "DEV/RAW.json",
+      "SHA256": "f4bbe85a802b8dc7178a21de01c499c2e91725995bdb4a6ad481be84211ada60",
+      "bytes": 3630809,
+      "equal": true
+    },
+    {
+      "path": "HELD/RAW.json",
+      "SHA256": "8d8f7b2ff9c2f406558663b7d3ce84c68d0703bd1ca50982e9d0549cc3746d12",
+      "bytes": 3633934,
+      "equal": true
+    },
+    {
+      "path": "HELD/RESULTS.json",
+      "SHA256": "5c1e91ef0a02388ced89e381a71327904cf891ae19ba66553bd8160007221115",
+      "bytes": 674209,
+      "equal": true
+    }
+  ]
+}

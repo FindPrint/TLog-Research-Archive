@@ -1,4 +1,9 @@
-# Historique — état actuel S73
+# Historique — état actuel S74
+
+## S74 — carte H7, qualification et observables complémentaires (27 décembre 2026)
+
+- Les renommages H4/H5/H7 sont exactement équivalents à entrées et poids identiques. A 0/4 portes, alias confinement/chaos démontré ; B 1/8 porte (ralentissement ET, non transition) ; C-R0 invalidé par défaut d'ordre des colonnes, C-R1 2/4 sur réserve fraîche (acquisition, non spécificité H7). D 29 champs cartographiés et 754 contrôles analytiques. Proposition H8 nul/métrologie séparée non testée. Aucune nouvelle classe, référence universelle ni adoption du monolithe.
+- [Rapport](research/S74/README_S74.md), [preuves](research/S74/ASSETS.md). V3.2.5 R3 et théorie inchangées.
 
 ## S73 — observabilité et acquisition complémentaire (27 décembre 2026)
 

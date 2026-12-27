@@ -1,0 +1,59 @@
+{
+  "assertions": 853,
+  "exact_models": 94,
+  "gates": {
+    "H7core": {
+      "ci": [
+        0.007598904972894512,
+        0.01459988232397591
+      ],
+      "gain": 0.010983176565394225,
+      "holm": 0.0003403235743249209,
+      "p": 0.0001134411914416403,
+      "passed": true
+    },
+    "H7red": {
+      "ci": [
+        0.012029914932487151,
+        0.02100815373188436
+      ],
+      "gain": 0.016523285121138945,
+      "holm": 1.1125344484639449e-09,
+      "p": 2.781336121159862e-10,
+      "passed": true
+    },
+    "S_extra": {
+      "ci": [
+        0.0015505918124768623,
+        0.02991679649154588
+      ],
+      "gain": 0.015001587927710964,
+      "holm": 0.26615438801392105,
+      "p": 0.26615438801392105,
+      "passed": false
+    },
+    "UniformExtra": {
+      "ci": [
+        0.0017896408072179057,
+        0.006890273486307753
+      ],
+      "gain": 0.004327192210181783,
+      "holm": 0.0327657590988232,
+      "p": 0.0163828795494116,
+      "passed": false
+    }
+  },
+  "groups": 64,
+  "max_abs_prediction_difference": 0.0,
+  "models": 94,
+  "predictions": 36096,
+  "pseudo_count_equal_or_better": 1,
+  "qualification": {
+    "clean:AVAILABLE_DESCRIPTIVE": 2,
+    "constant:REFUSED_PREFLIGHT": 2,
+    "gap:REFUSED_PREFLIGHT": 2,
+    "quantized:AVAILABLE_DESCRIPTIVE": 2
+  },
+  "scope": "Fresh R1 frozen coefficients and explicit feature order; independent validation within same factorial generator, no refit and no universal claim.",
+  "unique_fresh_vs_R0": 64
+}

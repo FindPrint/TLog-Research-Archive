@@ -1,0 +1,62 @@
+{
+  "Hopf": [
+    {
+      "control_same": true,
+      "cross_R0": 423,
+      "cross_R1": 485,
+      "group": "1_00.json",
+      "labels_same": true,
+      "obs_maxdiff": 0.4930101575010816,
+      "physical_same": true
+    },
+    {
+      "control_same": true,
+      "cross_R0": 382,
+      "cross_R1": 427,
+      "group": "1_01.json",
+      "labels_same": true,
+      "obs_maxdiff": 0.1418731475715283,
+      "physical_same": true
+    },
+    {
+      "control_same": true,
+      "cross_R0": 397,
+      "cross_R1": 415,
+      "group": "1_02.json",
+      "labels_same": true,
+      "obs_maxdiff": 0.0760156487475982,
+      "physical_same": true
+    },
+    {
+      "control_same": true,
+      "cross_R0": 443,
+      "cross_R1": 471,
+      "group": "1_03.json",
+      "labels_same": true,
+      "obs_maxdiff": 0.0868548743917032,
+      "physical_same": true
+    },
+    {
+      "control_same": true,
+      "cross_R0": null,
+      "cross_R1": null,
+      "group": "1_04.json",
+      "labels_same": true,
+      "obs_maxdiff": 0.033271826052772784,
+      "physical_same": true
+    },
+    {
+      "control_same": true,
+      "cross_R0": 499,
+      "cross_R1": null,
+      "group": "1_05.json",
+      "labels_same": true,
+      "obs_maxdiff": 0.12894690530133598,
+      "physical_same": true
+    }
+  ],
+  "euler_false_instability": 12,
+  "max_solve_ivp_error": 4.267253217449252e-12,
+  "nonHopf_byte_identical": 30,
+  "probe_cases": 42
+}

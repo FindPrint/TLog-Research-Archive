@@ -1,6 +1,10 @@
+# Releases — S74
+
+[Preuves S74](../research/S74/ASSETS.md) : release prévue après réussite des vérifications, tag `s74-h7-measurement-axes-evidence`. Le monolithe n’est pas modifié. [Conservation des 668 chemins S73](s74/PRESERVATION_S73.json), [baseline](s74/BASELINE_S73.sha256), contrôle séparé [verify_s74_preservation.py](../reproduce/verify_s74_preservation.py) et [ZIP S73](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/fcf75ded28faae0980fbd99b3ab23bb07e154c8e).
+
 # Releases — S73
 
-[Preuves S73](../research/S73/ASSETS.md) : release prévue après réussite des vérifications, tag `s73-observability-acquisition-evidence`. Le monolithe n’est pas modifié. [Conservation des 566 chemins S72](s73/PRESERVATION_S72.json), [baseline](s73/BASELINE_S72.sha256), contrôle séparé [verify_s73_preservation.py](../reproduce/verify_s73_preservation.py) et [ZIP S72](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/a59e7494cd74aebc7088179cac8f352270916d67).
+[Preuves S73](../research/S73/ASSETS.md) : [release publiée](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s73-observability-acquisition-evidence). Six archives et manifeste redownload CMP exacts ; 668 fichiers Git conformes. PR29 et push réussis après reprise du seul historique S45 sur push ; main et tag verts dès première tentative. Le monolithe n’est pas modifié. [Conservation des 566 chemins S72](s73/PRESERVATION_S72.json), [baseline](s73/BASELINE_S72.sha256), contrôle séparé [verify_s73_preservation.py](../reproduce/verify_s73_preservation.py) et [ZIP S72](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/a59e7494cd74aebc7088179cac8f352270916d67).
 
 # Releases — S72
 

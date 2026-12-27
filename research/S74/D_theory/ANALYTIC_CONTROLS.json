@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "D2_native_bound": 5,
+    "DFA_native_bound": 3,
+    "PCA_count_bound": 28,
+    "algebraic_dependencies": 12,
+    "bounded_expanding": 45,
+    "bounded_petrosian": 16,
+    "hidden_axis_alias": 32,
+    "instrument_alias": 8,
+    "literal_partition": 133,
+    "prefix_alias": 67,
+    "rate_geometry": 16,
+    "regular_escape": 4,
+    "sevcik_bound": 8,
+    "spectral_conditional_bound": 5,
+    "tlog_decomp": 36,
+    "tlog_sign": 336
+  },
+  "registry_sha256": "65d1dbeedddd5d2e8457434639f8dd2db7fb9b3967ba149452b3d15bc4507294",
+  "results": {
+    "Tlog": "For n>1 sign equals sign(d−r); n=1 degeneracy; n/w metadata distinct from physical scale. With fixed d/n comparison sign unchanged. Native D2 available plateau d≤2 log10 n; n<100 cannot cross 4 by this rule. F3 Higuchi clip [1,2] and conditional spectral dimension [1,2] guarantee negative sign at r4 for n>1.",
+    "bounded_chaos": "analytic continuous circle doubling has derivative 2 and positive exponent ln2 yet bounded representatives; finite rational example not itself proof of asymptotic chaos.",
+    "literal_group_equivalence": "H5 and literal H7 merely relabel the same 29 coordinates; no numerical gain without a different feature transform, weighting, model or additional observation.",
+    "prefix_and_sensor_alias": "finite prefixes or identical gain-distorted observation cannot determine future escape/latent mechanism absent independent constraints.",
+    "regular_escape": "f(x)=x+1 on R has derivative 1, exponent 0, unbounded positions.",
+    "response_geometry": "different relaxation rates share the image of the state trajectory; response time changes with rate."
+  },
+  "scope": "exact arithmetic, elementary analytical constructions; not empirical TLog validation",
+  "total_assertions": 754
+}

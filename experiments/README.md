@@ -1,4 +1,4 @@
-# Index des expériences — S73 / Experiment index
+# Index des expériences — S74 / Experiment index
 
 Ce catalogue indexe les **fichiers effectivement accessibles dans la sélection publique**, et non tous les fichiers de la recherche privée. Les membres ZIP ci-dessous ne constituent pas des liens GitHub autonomes : ouvrir l'archive, puis chercher le chemin intérieur. Les rapports cumulés documentent d'autres résultats et trajectoires que la sélection physique. Les autres dépôts P/PDAC, Collatz, V8 etc. ne sont pas déclarés présents dans cette archive.
 
@@ -328,3 +328,9 @@ A : amendement technique R1 et LOFO gelés avant HELD, protocole initial et 100 
 L'acquisition complémentaire peut lever un alias exact (M) et réduit les erreurs dans les modèles A/C ; A échoue néanmoins sur la précision FPR et C ne confirme que 2/4 critères de référence 4. B : 0/4 portes prospectives, malgré des gains auxiliaires locaux sur chaos/complexité. D : persistance supérieure dans 141/144 comparaisons, une exception Ridge locale non confirmée. Aucun gain universel, nouvelle classe ou seuil 4 établi.
 
 [Rapport](../research/S73/README_S73.md) · [preuves](../research/S73/ASSETS.md).
+
+### S74
+
+Les renommages H4/H5/H7 sont exactement équivalents à entrées et poids identiques. A 0/4 portes, alias confinement/chaos démontré ; B 1/8 porte (ralentissement ET, non transition) ; C-R0 invalidé par défaut d'ordre des colonnes, C-R1 2/4 sur réserve fraîche (acquisition, non spécificité H7). D 29 champs cartographiés et 754 contrôles analytiques. Proposition H8 nul/métrologie séparée non testée. Aucune nouvelle classe, référence universelle ni adoption du monolithe.
+
+[Rapport](../research/S74/README_S74.md) · [preuves](../research/S74/ASSETS.md).
