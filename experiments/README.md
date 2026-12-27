@@ -278,3 +278,7 @@ Aucun nouveau détecteur adopté. Résultats humains agrégés uniquement. Voir 
 ## S63-P — pilote court/moyen/long
 
 [Rapport](../README_S63_PILOT.md) · [Archive](../S63_Pilot_Transport_Public.zip) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S63_Pilot_Public.md) · [Audit](../AUDIT_PUBLICATION_S63_PILOT.json). Version V3.2.4 inchangée, étude exploratoire, pas de nouveau détecteur.
+
+## S64 — tomographie multi-horizon
+
+[Rapport](../README_S64.md) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S64_Public.md) · [Audit](../AUDIT_PUBLICATION_S64.json) · [Reconstitution des deux parties A](../RESTORE_S64_A.md). Archives : [S64_A_Part01_Transport_Public.zip](../S64_A_Part01_Transport_Public.zip) · [S64_A_Part02_Transport_Public.zip](../S64_A_Part02_Transport_Public.zip) · [S64_B_Transport_Public.zip](../S64_B_Transport_Public.zip) · [S64_C_Transport_Public.zip](../S64_C_Transport_Public.zip) · [S64_D_Transport_Public.zip](../S64_D_Transport_Public.zip) · [S64_E_Transport_Public.zip](../S64_E_Transport_Public.zip) · [S64_T_Transport_Public.zip](../S64_T_Transport_Public.zip) · [S64_ROOT_Transport_Public.zip](../S64_ROOT_Transport_Public.zip). V3.2.4 inchangée; module de recherche distinct.
