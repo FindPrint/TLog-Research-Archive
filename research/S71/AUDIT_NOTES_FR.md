@@ -1,0 +1,7 @@
+# S71 — notes du contre-audit indépendant (supplément au rapport gelé)
+
+**B-R1 :** la comparaison H4/H5 des entrées utilise 28 champs numériques (aliases conservés), une normalisation par bloc divisant chaque colonne par la racine du nombre de colonnes dans son bloc, et le même total de 4 degrés de liberté pénalisés. Cependant la somme quadratique théorique des poids des colonnes de ces blocs vaut 4 pour H4 et 5 pour H5. La pondération relative du vecteur de base et des champs change donc simultanément avec la partition, même si le total de degrés de liberté pénalisés est identique. **Ceci n'est pas une comparaison pure de topologie des familles**, contrairement au contrôle de somme quadratique égale de S71-C (mais C utilise une autre partition, retire les alias et ne fixe pas les mêmes degrés effectifs). Les critères préétablis ne sont pas réajustés. L'audit indépendant confirme 0/4 portes et 20 389 assertions. [Rapport de contre-audit B-R1](B_R1_audit/REPORT_FR.md).
+
+Les preuves originales, y compris les résultats négatifs, demeurent intactes. L'audit de récupération C n'atteste pas l'identité des fichiers HELD originaux perdus; les agrégats imprimés et les empreintes de développement effectivement disponibles sont comparés. A est une reconstruction de protocole/code non certifiée octet à octet; B-R1 et D-R1 de nouvelles campagnes distinctes après l'interruption. Voir [provenance](RECOVERY_INDEX_FR.md) et [rapport consolidé](README_S71.md).
+
+Aucune adoption de H5, aucune modification des classes originales ni du monolithe.

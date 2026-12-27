@@ -1,0 +1,141 @@
+{
+  "D_Cantor_exact_decimal": [
+    "5.04743802857165949679621691474208683439668512105504342296526",
+    "3.64388732002876214270237619784178423542876273964032803567876",
+    "2.80836094618630752702165256573682518507288350874122070889604"
+  ],
+  "D_archive_sha256": "d4133557de741dca03bea0636bea59c11052fc2d2af4534733d92991eefbd17f",
+  "D_gates": [
+    {
+      "CI": [
+        0.14009120194374203,
+        0.18340136706901725
+      ],
+      "method": "native_TwoNN",
+      "metric": 0.16092000381791163,
+      "passed": false,
+      "type": "A1_precision"
+    },
+    {
+      "CI": [
+        -0.04746585792134392,
+        -0.008383567779417546
+      ],
+      "method": "native_TwoNN",
+      "metric": -0.029727822234339535,
+      "passed": false,
+      "type": "A2_cal_gain"
+    },
+    {
+      "CI": [
+        0.1390128298073898,
+        0.18331114924616015
+      ],
+      "method": "f3_TwoNN",
+      "metric": 0.1609201328586625,
+      "passed": false,
+      "type": "A1_precision"
+    },
+    {
+      "CI": [
+        -0.048166266989497754,
+        -0.008871566304071266
+      ],
+      "method": "f3_TwoNN",
+      "metric": -0.029879779546595323,
+      "passed": false,
+      "type": "A2_cal_gain"
+    },
+    {
+      "CI": [
+        0.17322662095406502,
+        0.18898143671038792
+      ],
+      "method": "native_LB",
+      "metric": 0.18063523187822836,
+      "passed": false,
+      "type": "A1_precision"
+    },
+    {
+      "CI": [
+        -0.037149323874553324,
+        -0.027994802824967344
+      ],
+      "method": "native_LB",
+      "metric": -0.03283318934866857,
+      "passed": false,
+      "type": "A2_cal_gain"
+    },
+    {
+      "CI": [
+        0.16891688189528423,
+        0.1829796371629043
+      ],
+      "method": "f3_LB",
+      "metric": 0.1759656425827473,
+      "passed": false,
+      "type": "A1_precision"
+    },
+    {
+      "CI": [
+        -0.04371244337348582,
+        -0.03024954784433017
+      ],
+      "method": "f3_LB",
+      "metric": -0.037112409237150215,
+      "passed": false,
+      "type": "A2_cal_gain"
+    },
+    {
+      "CI": [
+        -0.004360676206187698,
+        -0.004101129425581198
+      ],
+      "median_gap": 0.004099287353036829,
+      "method": "native_TwoNN~f3_TwoNN",
+      "metric": -0.004226649381244854,
+      "passed": true,
+      "type": "A3"
+    },
+    {
+      "CI": [
+        0.03422895038182988,
+        0.04591291984565205
+      ],
+      "median_gap": 0.03724660703730254,
+      "method": "native_LB~f3_LB",
+      "metric": 0.04004036566373707,
+      "passed": true,
+      "type": "A3"
+    }
+  ],
+  "D_max_raw_estimate_delta": 0.0,
+  "D_native_F3_and_raw_estimates_recomputed": 1728,
+  "D_scale_counts_n_and_fixed_flips_and_reestimated_flips": {
+    "2": [
+      384,
+      0,
+      37
+    ],
+    "4": [
+      384,
+      0,
+      4
+    ],
+    "8": [
+      384,
+      0,
+      0
+    ]
+  },
+  "D_source_hashes": 576,
+  "V_archive_sha256": "67f3eba1d68bad43f41b77bc2da799baee355705ff33e5ae777e9fd7d10d168c",
+  "V_euler_debruijn_word_counts_checked": 24546,
+  "V_exact_cylinders": 8190,
+  "V_payload": {
+    "THEORY_ORIGINAL": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5",
+    "THEORY_V24": "faab22711c3cca45ac2f630422955b57f10b3d4522b8638a599e174a68afc146"
+  },
+  "status": "PASS",
+  "total_checks": 3572
+}

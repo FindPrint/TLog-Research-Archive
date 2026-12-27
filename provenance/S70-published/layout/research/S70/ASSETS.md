@@ -1,0 +1,16 @@
+# S70 — preuves et téléchargements
+
+[Rapport](README_S70.md) · [Périmètre](S70_SCOPE_FR.md) · [Registre des 29 champs](V_review/REGISTRY_FR.md) · [Revue indépendante](V_review/REPORT_FR.md) · [SHA-256](ASSETS_S70.sha256) · [JSON](ASSETS_S70.json)
+
+Liens prévus après vérification de la publication de la [release S70](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s70-rotation-families-evidence). Les ZIP restent hors du Git courant et ne sont pas requis par le monolithe.
+
+| Axe | Archive prévue | Octets | Fichiers | Résultat | Rejeu |
+|---|---|---:|---:|---|---|
+| A_rotation | [S70_A_Rotation_Chaos_Confinement_Public.zip](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s70-rotation-families-evidence/S70_A_Rotation_Chaos_Confinement_Public.zip) | 20083239 | 126 | 2/8 portes expansion finie; aucune prévision démontrée | 4 groupes et 5/5 sorties; réentraînement DEV exact |
+| B_critical | [S70_B_Full.zip](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s70-rotation-families-evidence/S70_B_Full.zip) | 20949553 | 272 | 0/3 portes; criticité non spécifique | 4 groupes fixes et 1700 objets exacts |
+| C_families | [S70_C_Relations_Full.zip](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s70-rotation-families-evidence/S70_C_Relations_Full.zip) | 22339750 | 338 | Aucune spécificité des classes/directions; aucun gain confirmé | 2 groupes exacts, 1143 MSE et 1914 cibles recalculées |
+| D_horizons | [S70_D_Horizons_Public.zip](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s70-rotation-families-evidence/S70_D_Horizons_Public.zip) | 5027098 | 23 | 0/4 portes prospectives; aucun gain confirmé | 9/9 preuves exactes |
+| E_scale | [S70_E_Scale_Rotation_Public.zip](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s70-rotation-families-evidence/S70_E_Scale_Rotation_Public.zip) | 10450911 | 31 | 0/12 portes; discrimination amplification non estimable | 12/12 fichiers exacts |
+| V_review | [S70_V_Independent_Audit_Public.zip](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s70-rotation-families-evidence/S70_V_Independent_Audit_Public.zip) | 46223 | 24 | Revue des cinq bancs, estimands et limites | 47 batteries HELD fixées exactes dans 5 bancs; portes recalculées |
+
+**Qualifications essentielles :** A reconnaît une expansion finie dont la fenêtre oracle recouvre partiellement l'observation, non une prédiction du futur. B — correction résiduelle OOF non imbriquée au second niveau, risque d'optimisme DEV ; aucune fuite HELD démontrée. C — relations descriptives et puissance globale insuffisantes ; les produits d'interaction ne sont pas comparés à tous les sous-ordres. D — supports et recence diffèrent selon les vues, les cibles sont futures et les phases de décimation peuvent différer en nombre de mesures. E — 48/48 réserves positives pour l'amplification, discrimination non estimable, pas de FPR ; métrique euclidienne q déclarée, si S n'est qu'un changement de coordonnées avec métrique transportée il ne crée pas d'amplification intrinsèque. Ne pas regrouper les bancs comme réalisations conjointement indépendantes. Voir les rapports exacts et la revue indépendante.

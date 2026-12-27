@@ -5,4 +5,6 @@ Les rapports, notes et manifestes historiques déplacés sont conservés à l'oc
 
 **S69 :** [rapport](S69/README_S69.md) · [preuves](S69/ASSETS.md), ZIP publiés comme assets de release distincts de la sélection historique S66.
 
-**S70 :** [rapport](S70/README_S70.md) · [preuves](S70/ASSETS.md), ZIP prévus comme assets séparés de la sélection historique S66 et de la campagne S69.
+**S70 :** [rapport](S70/README_S70.md) · [preuves](S70/ASSETS.md), ZIP publiés comme assets séparés de la sélection historique S66 et de la campagne S69.
+
+**S71 :** [rapport](S71/README_S71.md) · [preuves](S71/ASSETS.md) · [provenance après incident](S71/RECOVERY_INDEX_FR.md). Les archives prévues restent distinctes de S70 et des originaux interrompus.

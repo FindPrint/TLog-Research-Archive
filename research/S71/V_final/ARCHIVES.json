@@ -1,0 +1,151 @@
+{
+  "S71_C_Recovery_Code_Metrics.zip": {
+    "bytes": 8100640,
+    "sha256": "10e2a6ebc3cd3b4acdf89d614f68ed2b8c64f789b8434638af639ea1eeda6b62",
+    "entries": 22,
+    "CRC": "PASS",
+    "manifests": {
+      "MANIFEST_CODE.sha256": {
+        "verified": 21,
+        "absent": 0
+      }
+    }
+  },
+  "S71_C_Recovery_Full.zip": {
+    "bytes": 16930484,
+    "sha256": "a81df7ffbca342a70943c3782d6913f3c0057aef8e60abafdbecb5143c1dcf88",
+    "entries": 559,
+    "CRC": "PASS",
+    "manifests": {
+      "MANIFEST_FULL.sha256": {
+        "verified": 558,
+        "absent": 0
+      }
+    }
+  },
+  "S71_C_Recovery_Raw_CAL.zip": {
+    "bytes": 1662472,
+    "sha256": "fee62dd7728356f14dd98c6be23886ca47fed9277b0d48d6bcbac61cad7c37b7",
+    "entries": 97,
+    "CRC": "PASS",
+    "manifests": {
+      "MANIFEST_CAL.sha256": {
+        "verified": 96,
+        "absent": 0
+      }
+    }
+  },
+  "S71_C_Recovery_Raw_HELD.zip": {
+    "bytes": 3206484,
+    "sha256": "72226f3d3183070b2c44643280a18d0a8e3ba30404892e6166b8d56dbe01fce7",
+    "entries": 181,
+    "CRC": "PASS",
+    "manifests": {
+      "MANIFEST_HELD.sha256": {
+        "verified": 180,
+        "absent": 0
+      }
+    }
+  },
+  "S71_C_Recovery_Raw_NULL.zip": {
+    "bytes": 1467348,
+    "sha256": "de64be0ed40c012e9eace8be847264b1f92a08e309c45a139dc57ff104def7a4",
+    "entries": 118,
+    "CRC": "PASS",
+    "manifests": {
+      "MANIFEST_NULL.sha256": {
+        "verified": 117,
+        "absent": 0
+      }
+    }
+  },
+  "S71_C_Recovery_Raw_TRAIN.zip": {
+    "bytes": 2493807,
+    "sha256": "7688d0c215abb1b7ea62ea5eab86df261e2378accf7516a757e09e646fb5cc98",
+    "entries": 145,
+    "CRC": "PASS",
+    "manifests": {
+      "MANIFEST_TRAIN.sha256": {
+        "verified": 144,
+        "absent": 0
+      }
+    }
+  },
+  "S71_D_R1_Geometry_Public.zip": {
+    "bytes": 62024,
+    "sha256": "d4133557de741dca03bea0636bea59c11052fc2d2af4534733d92991eefbd17f",
+    "entries": 13,
+    "CRC": "PASS",
+    "manifests": {
+      "MANIFEST.sha256": {
+        "verified": 12,
+        "absent": 0
+      }
+    }
+  },
+  "S71_V_Theory_Metrology_Public.zip": {
+    "bytes": 13767,
+    "sha256": "67f3eba1d68bad43f41b77bc2da799baee355705ff33e5ae777e9fd7d10d168c",
+    "entries": 4,
+    "CRC": "PASS",
+    "manifests": {
+      "MANIFEST.sha256": {
+        "verified": 3,
+        "absent": 0
+      }
+    }
+  },
+  "S71_A_Dynamics_Complexity_Chaos_Public.zip": {
+    "bytes": 4864500,
+    "sha256": "de3954d285f02818d1a89f309fde7956317051598caec1d16e60cf00ad3cf983",
+    "entries": 167,
+    "CRC": "PASS",
+    "manifests": {
+      "MANIFEST.sha256": {
+        "verified": 166,
+        "absent": 0
+      }
+    }
+  },
+  "S71_B_R1_Complexity_Public.zip": {
+    "bytes": 6975854,
+    "sha256": "24702b00a8fbb722217baa9202da01b6f8c3bd0230350774cdc523c13f451fe4",
+    "entries": 27,
+    "CRC": "PASS",
+    "manifests": {
+      "MANIFEST.sha256": {
+        "verified": 26,
+        "absent": 0
+      }
+    }
+  },
+  "S71_D_R1_V_Independent_Audit.zip": {
+    "bytes": 8884,
+    "sha256": "55a151efa1ac2ed5bc0399df2608b28e83fe84459469528bbf57843cc05be2ee",
+    "entries": 4,
+    "CRC": "PASS",
+    "manifests": {
+      "MANIFEST.sha256": {
+        "verified": 3,
+        "absent": 0
+      }
+    }
+  },
+  "S71_B_R1_Independent_Audit.zip": {
+    "bytes": 9784,
+    "sha256": "fe7add6f161b1d78ca0594111aaf06a95da749486b1b7549b12d8bb93693d3d8",
+    "entries": 4,
+    "CRC": "PASS",
+    "manifests": {
+      "MANIFEST.sha256": {
+        "verified": 3,
+        "absent": 0
+      }
+    }
+  },
+  "C_volume_union": {
+    "payloads": 558,
+    "exact": true
+  },
+  "V_original_payloads_exact": true
+}
