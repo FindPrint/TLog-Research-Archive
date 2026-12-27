@@ -286,3 +286,7 @@ Aucun nouveau détecteur adopté. Résultats humains agrégés uniquement. Voir 
 ## S65 — acquisition complémentaire hydraulique
 
 [Rapport](../README_S65.md) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S65_Public.md) · [Audit](../AUDIT_PUBLICATION_S65.json). Archives : [S65_A_Transport_Public.zip](../S65_A_Transport_Public.zip) · [S65_B_Transport_Public.zip](../S65_B_Transport_Public.zip) · [S65_ROOT_Transport_Public.zip](../S65_ROOT_Transport_Public.zip). V3.2.4 inchangée.
+
+## S66 — géométrie, observation, dynamique
+
+[Rapport](../README_S66.md) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S66_Public.md) · [Audit](../AUDIT_PUBLICATION_S66.json). Archives : [S66_A_CODE_METRICS_Transport.zip](../S66_A_CODE_METRICS_Transport.zip) · [S66_A_RAW_DEV_Transport.zip](../S66_A_RAW_DEV_Transport.zip) · [S66_A_RAW_HELD_SMOOTH_Transport.zip](../S66_A_RAW_HELD_SMOOTH_Transport.zip) · [S66_A_RAW_HELD_CANTOR_Transport.zip](../S66_A_RAW_HELD_CANTOR_Transport.zip) · [S66_B_Observation_Public_Transport.zip](../S66_B_Observation_Public_Transport.zip) · [S66_B_Averaging_Exploratory_Public_Transport.zip](../S66_B_Averaging_Exploratory_Public_Transport.zip) · [S66_C_DynamicalReference_Public_R1_Transport.zip](../S66_C_DynamicalReference_Public_R1_Transport.zip) · [S66_B_Replays_Public_Transport.zip](../S66_B_Replays_Public_Transport.zip) · [S66_R_Reconstructed_Public_Transport.zip](../S66_R_Reconstructed_Public_Transport.zip). V3.2.4 inchangée.
