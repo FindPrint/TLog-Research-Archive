@@ -1,0 +1,85 @@
+{
+  "DEV": {
+    "alias_p_max": 1.8491206810409986e-09,
+    "alias_theta_max": 2.441560240625746e-06,
+    "confine_pair": {
+      "[0, 1]": 18,
+      "[1, 1]": 18
+    },
+    "expansion": {
+      "0": 13,
+      "1": 22,
+      "None": 1
+    },
+    "groups": 36,
+    "h0_cross": {
+      "(0, 0)": 13,
+      "(1, 0)": 4,
+      "(1, 1)": 18,
+      "(None, 0)": 1
+    },
+    "qr_logdet_max": 2.6645352591003757e-14,
+    "refused": {
+      "AVAILABLE_DESCRIPTIVE": 132,
+      "REFUSED_PREFLIGHT": 12
+    },
+    "warning_count": 0
+  },
+  "HELD": {
+    "alias_p_max": 1.8585567034274279e-09,
+    "alias_theta_max": 2.573815895361868e-06,
+    "confine_pair": {
+      "[0, 1]": 23,
+      "[1, 1]": 24,
+      "[None, 1]": 1
+    },
+    "expansion": {
+      "0": 16,
+      "1": 31,
+      "None": 1
+    },
+    "groups": 48,
+    "h0_cross": {
+      "(0, 0)": 16,
+      "(1, 0)": 6,
+      "(1, 1)": 24,
+      "(1, None)": 1,
+      "(None, 0)": 1
+    },
+    "qr_logdet_max": 3.5083047578154947e-14,
+    "refused": {
+      "AVAILABLE_DESCRIPTIVE": 176,
+      "REFUSED_PREFLIGHT": 16
+    },
+    "warning_count": 0
+  },
+  "max_lyap": {
+    "lift0": {
+      "MAE": 0.6677857151947404,
+      "corr": -0.24210336322036916,
+      "n": 40
+    },
+    "lift1": {
+      "MAE": 0.5793492998852054,
+      "corr": 0.6708045882621805,
+      "n": 48
+    },
+    "pmod": {
+      "MAE": 0.6445785234220155,
+      "corr": 0.09674801712708611,
+      "n": 40
+    },
+    "theta": {
+      "MAE": 0.5323077190985895,
+      "corr": 0.28872147512237495,
+      "n": 48
+    }
+  },
+  "predictions": 232704,
+  "relation_counts": {
+    "all": 532,
+    "conditional": 168,
+    "conditional_gain_positive": 85,
+    "gain_positive": 352
+  }
+}

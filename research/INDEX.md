@@ -1,4 +1,4 @@
-# Catalogue des campagnes — S69 (historique S67 conservé)
+# Catalogue des campagnes — S70 (historique S67 conservé)
 
 Chaque pièce originale est accessible par son lien épinglé. Les archives ZIP restent inchangées (SHA-256); la référence de téléchargement historique est déjà épinglée, aucun nouvel upload individuel n’est nécessaire.
 
@@ -42,4 +42,5 @@ Chaque pièce originale est accessible par son lien épinglé. Les archives ZIP 
 | S64 | 8 | 5 | [preuves](S64/ASSETS.md) |
 | S65 | 3 | 3 | [preuves](S65/ASSETS.md) |
 | S66 | 9 | 3 | [preuves](S66/ASSETS.md) |
-| S69 | 6 (release prévue) | 31 | [preuves](S69/ASSETS.md) |
+| S69 | 6 (release publiée) | 31 | [preuves](S69/ASSETS.md) |
+| S70 | 6 (release prévue) | 44 | [preuves](S70/ASSETS.md) |

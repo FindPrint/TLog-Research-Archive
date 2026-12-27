@@ -1,0 +1,811 @@
+{
+  "ablations": {
+    "amp": {
+      "ET": {
+        "C123": 0.18465745231970057,
+        "add_positive": 26,
+        "base": 0.2268756495522465,
+        "best_add_descriptive": "PermutationEntropy",
+        "best_add_gain": 0.010705921987374856,
+        "drop_improves": 22,
+        "full": 0.18901906258340997
+      },
+      "LR": {
+        "C123": 0.24917561129594104,
+        "add_positive": 16,
+        "base": 0.31153154937855926,
+        "best_add_descriptive": "PermutationEntropy",
+        "best_add_gain": 0.06956897594742925,
+        "drop_improves": 16,
+        "full": 0.2996345144971389
+      }
+    },
+    "bounded": {
+      "ET": {
+        "C123": 0.16370773662939778,
+        "add_positive": 28,
+        "base": 0.16232245162380973,
+        "best_add_descriptive": "CorrelationD2",
+        "best_add_gain": 0.012199218723906613,
+        "drop_improves": 16,
+        "full": 0.16890468593216038
+      },
+      "LR": {
+        "C123": 0.37264663879491816,
+        "add_positive": 11,
+        "base": 0.30908500086072793,
+        "best_add_descriptive": "VisibilityGraph",
+        "best_add_gain": 0.012393541581640632,
+        "drop_improves": 15,
+        "full": 0.35701381518741176
+      }
+    },
+    "onset": {
+      "ET": {
+        "C123": 0.19331558475154673,
+        "add_positive": 0,
+        "base": 0.164164639617378,
+        "best_add_descriptive": "Katz",
+        "best_add_gain": -0.0032811704861503976,
+        "drop_improves": 22,
+        "full": 0.20048004144757794
+      },
+      "LR": {
+        "C123": 0.23736901221065207,
+        "add_positive": 9,
+        "base": 0.1547762922446484,
+        "best_add_descriptive": "MultifractalDeltaAlpha",
+        "best_add_gain": 0.036872516219843554,
+        "drop_improves": 14,
+        "full": 0.20392236226772056
+      }
+    }
+  },
+  "factors": {
+    "max_abs": 2.4868995751603507e-14,
+    "sign_d_mult": 2224,
+    "sign_n_L": 0,
+    "sign_n_mult": 0,
+    "sign_r_mult": 2224,
+    "sign_weight_mult": 0,
+    "total": 8064,
+    "valid": 8064
+  },
+  "field_status": {
+    "DEV": {
+      "BoxCounting": {
+        "AVAILABLE_POINT": 672
+      },
+      "CorrelationD2": {
+        "AVAILABLE_POINT": 672
+      },
+      "DFA_Dim": {
+        "AVAILABLE_POINT": 622,
+        "NON_ESTIMABLE": 50
+      },
+      "FisherInfo": {
+        "AVAILABLE_POINT": 672
+      },
+      "GraphDimension": {
+        "AVAILABLE_POINT": 641,
+        "NON_ESTIMABLE": 31
+      },
+      "Higuchi": {
+        "AVAILABLE_POINT": 672
+      },
+      "Hurst": {
+        "AVAILABLE_POINT": 622,
+        "NON_ESTIMABLE": 50
+      },
+      "HurstRS_Raw": {
+        "AVAILABLE_POINT": 672
+      },
+      "InformationD1": {
+        "AVAILABLE_POINT": 672
+      },
+      "Katz": {
+        "AVAILABLE_POINT": 672
+      },
+      "LZ76_Witness": {
+        "AVAILABLE_POINT": 672
+      },
+      "LevinaBickel": {
+        "AVAILABLE_POINT": 672
+      },
+      "LocalPCA": {
+        "AVAILABLE_POINT": 615,
+        "NON_ESTIMABLE": 57
+      },
+      "MFA_Dim": {
+        "AVAILABLE_POINT": 516,
+        "NON_ESTIMABLE": 156
+      },
+      "MaxLyapunov": {
+        "AVAILABLE_POINT": 480,
+        "NON_ESTIMABLE": 192
+      },
+      "MultifractalDeltaAlpha": {
+        "AVAILABLE_POINT": 672
+      },
+      "PCAIntrinsic95": {
+        "AVAILABLE_POINT": 672
+      },
+      "PermutationEntropy": {
+        "AVAILABLE_POINT": 672
+      },
+      "Petrosian": {
+        "AVAILABLE_POINT": 672
+      },
+      "SampleEn": {
+        "AVAILABLE_POINT": 672
+      },
+      "Sevcik": {
+        "AVAILABLE_POINT": 672
+      },
+      "SingularityFmax": {
+        "AVAILABLE_POINT": 672
+      },
+      "SpectralBeta": {
+        "AVAILABLE_POINT": 672
+      },
+      "SpectralDimension": {
+        "AVAILABLE_POINT": 46,
+        "NON_ESTIMABLE": 626
+      },
+      "SpectralDimensionBruteInfo": {
+        "AVAILABLE_POINT": 672
+      },
+      "SpectralR2": {
+        "AVAILABLE_POINT": 672
+      },
+      "SpectralRegime": {
+        "AVAILABLE_CATEGORY": 672
+      },
+      "TwoNN": {
+        "AVAILABLE_POINT": 672
+      },
+      "VisibilityGraph": {
+        "AVAILABLE_POINT": 672
+      }
+    },
+    "HELD": {
+      "BoxCounting": {
+        "AVAILABLE_POINT": 672
+      },
+      "CorrelationD2": {
+        "AVAILABLE_POINT": 672
+      },
+      "DFA_Dim": {
+        "AVAILABLE_POINT": 613,
+        "NON_ESTIMABLE": 59
+      },
+      "FisherInfo": {
+        "AVAILABLE_POINT": 672
+      },
+      "GraphDimension": {
+        "AVAILABLE_POINT": 648,
+        "NON_ESTIMABLE": 24
+      },
+      "Higuchi": {
+        "AVAILABLE_POINT": 672
+      },
+      "Hurst": {
+        "AVAILABLE_POINT": 613,
+        "NON_ESTIMABLE": 59
+      },
+      "HurstRS_Raw": {
+        "AVAILABLE_POINT": 672
+      },
+      "InformationD1": {
+        "AVAILABLE_POINT": 672
+      },
+      "Katz": {
+        "AVAILABLE_POINT": 672
+      },
+      "LZ76_Witness": {
+        "AVAILABLE_POINT": 672
+      },
+      "LevinaBickel": {
+        "AVAILABLE_POINT": 672
+      },
+      "LocalPCA": {
+        "AVAILABLE_POINT": 623,
+        "NON_ESTIMABLE": 49
+      },
+      "MFA_Dim": {
+        "AVAILABLE_POINT": 501,
+        "NON_ESTIMABLE": 171
+      },
+      "MaxLyapunov": {
+        "AVAILABLE_POINT": 480,
+        "NON_ESTIMABLE": 192
+      },
+      "MultifractalDeltaAlpha": {
+        "AVAILABLE_POINT": 672
+      },
+      "PCAIntrinsic95": {
+        "AVAILABLE_POINT": 672
+      },
+      "PermutationEntropy": {
+        "AVAILABLE_POINT": 672
+      },
+      "Petrosian": {
+        "AVAILABLE_POINT": 672
+      },
+      "SampleEn": {
+        "AVAILABLE_POINT": 672
+      },
+      "Sevcik": {
+        "AVAILABLE_POINT": 672
+      },
+      "SingularityFmax": {
+        "AVAILABLE_POINT": 672
+      },
+      "SpectralBeta": {
+        "AVAILABLE_POINT": 672
+      },
+      "SpectralDimension": {
+        "AVAILABLE_POINT": 87,
+        "NON_ESTIMABLE": 585
+      },
+      "SpectralDimensionBruteInfo": {
+        "AVAILABLE_POINT": 672
+      },
+      "SpectralR2": {
+        "AVAILABLE_POINT": 672
+      },
+      "SpectralRegime": {
+        "AVAILABLE_CATEGORY": 672
+      },
+      "TwoNN": {
+        "AVAILABLE_POINT": 672
+      },
+      "VisibilityGraph": {
+        "AVAILABLE_POINT": 672
+      }
+    }
+  },
+  "gate_checks": 12,
+  "gate_count": 12,
+  "gate_passes": 0,
+  "gates": [
+    {
+      "ci": [
+        -0.10572556986373743,
+        0.0002628881823844785
+      ],
+      "comp": "base",
+      "gain": -0.04914607002307216,
+      "holm": 1,
+      "losses": 22,
+      "model": "LR",
+      "p": 0.3327329060383094,
+      "pass": false,
+      "t": "onset",
+      "wins": 26
+    },
+    {
+      "ci": [
+        -0.0243073270987895,
+        0.09822109690384279
+      ],
+      "comp": "base+C123",
+      "gain": 0.03344664994293151,
+      "holm": 0.16117720696291118,
+      "losses": 16,
+      "model": "LR",
+      "p": 0.014652473360264654,
+      "pass": false,
+      "t": "onset",
+      "wins": 32
+    },
+    {
+      "ci": [
+        -0.0536776811113092,
+        -0.01865490188967041
+      ],
+      "comp": "base",
+      "gain": -0.03631540183019994,
+      "holm": 1,
+      "losses": 37,
+      "model": "ET",
+      "p": 0.9999691517961118,
+      "pass": false,
+      "t": "onset",
+      "wins": 11
+    },
+    {
+      "ci": [
+        -0.02122635371965751,
+        0.006173330830567454
+      ],
+      "comp": "base+C123",
+      "gain": -0.007164456696031271,
+      "holm": 1,
+      "losses": 22,
+      "model": "ET",
+      "p": 0.3327329060383094,
+      "pass": false,
+      "t": "onset",
+      "wins": 26
+    },
+    {
+      "ci": [
+        -0.04371664976339584,
+        0.06691408959778421
+      ],
+      "comp": "base",
+      "gain": 0.011897034881420366,
+      "holm": 0.0003701784466585424,
+      "losses": 10,
+      "model": "LR",
+      "p": 3.084820388821186e-05,
+      "pass": false,
+      "t": "amp",
+      "wins": 38
+    },
+    {
+      "ci": [
+        -0.12439189251602104,
+        0.02027240875836396
+      ],
+      "comp": "base+C123",
+      "gain": -0.050458903201197856,
+      "holm": 1,
+      "losses": 30,
+      "model": "LR",
+      "p": 0.9702683123731148,
+      "pass": false,
+      "t": "amp",
+      "wins": 18
+    },
+    {
+      "ci": [
+        0.015363683998136795,
+        0.06119666012616496
+      ],
+      "comp": "base",
+      "gain": 0.03785658696883654,
+      "holm": 0.29731687626885167,
+      "losses": 17,
+      "model": "ET",
+      "p": 0.02973168762688517,
+      "pass": false,
+      "t": "amp",
+      "wins": 31
+    },
+    {
+      "ci": [
+        -0.01715271309151863,
+        0.009745266917026995
+      ],
+      "comp": "base+C123",
+      "gain": -0.004361610263709386,
+      "holm": 1,
+      "losses": 30,
+      "model": "ET",
+      "p": 0.9702683123731148,
+      "pass": false,
+      "t": "amp",
+      "wins": 18
+    },
+    {
+      "ci": [
+        -0.12470762110870512,
+        0.028464996668882546
+      ],
+      "comp": "base",
+      "gain": -0.04792881432668381,
+      "holm": 1,
+      "losses": 28,
+      "model": "LR",
+      "p": 0.9032936735690313,
+      "pass": false,
+      "t": "bounded",
+      "wins": 20
+    },
+    {
+      "ci": [
+        -0.00022706366778485652,
+        0.03523952991333873
+      ],
+      "comp": "base+C123",
+      "gain": 0.01563282360750644,
+      "holm": 0.8703569378787182,
+      "losses": 19,
+      "model": "LR",
+      "p": 0.09670632643096869,
+      "pass": false,
+      "t": "bounded",
+      "wins": 29
+    },
+    {
+      "ci": [
+        -0.021439209405139395,
+        0.009583482300931211
+      ],
+      "comp": "base",
+      "gain": -0.006582234308350682,
+      "holm": 1,
+      "losses": 32,
+      "model": "ET",
+      "p": 0.9933583592188775,
+      "pass": false,
+      "t": "bounded",
+      "wins": 16
+    },
+    {
+      "ci": [
+        -0.015849063522633385,
+        0.005500158114599342
+      ],
+      "comp": "base+C123",
+      "gain": -0.005196949302762655,
+      "holm": 1,
+      "losses": 26,
+      "model": "ET",
+      "p": 0.764560493189144,
+      "pass": false,
+      "t": "bounded",
+      "wins": 22
+    }
+  ],
+  "main_predictions": 39168,
+  "models": 816,
+  "physical_sign": {
+    "2": {
+      "-1": {
+        "amp": 0,
+        "bounded": 0,
+        "n": 0,
+        "onset": 0
+      },
+      "0": {
+        "amp": 0,
+        "bounded": 0,
+        "n": 0,
+        "onset": 0
+      },
+      "1": {
+        "amp": 48,
+        "bounded": 36,
+        "n": 48,
+        "onset": 24
+      }
+    },
+    "4": {
+      "-1": {
+        "amp": 0,
+        "bounded": 0,
+        "n": 0,
+        "onset": 0
+      },
+      "0": {
+        "amp": 0,
+        "bounded": 0,
+        "n": 0,
+        "onset": 0
+      },
+      "1": {
+        "amp": 48,
+        "bounded": 36,
+        "n": 48,
+        "onset": 24
+      }
+    },
+    "8": {
+      "-1": {
+        "amp": 16,
+        "bounded": 12,
+        "n": 16,
+        "onset": 8
+      },
+      "0": {
+        "amp": 0,
+        "bounded": 0,
+        "n": 0,
+        "onset": 0
+      },
+      "1": {
+        "amp": 32,
+        "bounded": 24,
+        "n": 32,
+        "onset": 16
+      }
+    }
+  },
+  "relations": {
+    "better": 4829,
+    "total": 10976,
+    "valid": 9828
+  },
+  "scale_pairs": {
+    "double_cadence": {
+      "LevinaBickel_0": {
+        "max_diff": 8.063407551886467,
+        "n": 48,
+        "sign_change": 24
+      },
+      "LevinaBickel_1": {
+        "max_diff": 6.6122809200639665,
+        "n": 48,
+        "sign_change": 22
+      },
+      "TwoNN_0": {
+        "max_diff": 12.962055447520616,
+        "n": 48,
+        "sign_change": 0
+      },
+      "TwoNN_1": {
+        "max_diff": 10.884533709146728,
+        "n": 48,
+        "sign_change": 0
+      }
+    },
+    "double_duration": {
+      "LevinaBickel_0": {
+        "max_diff": 7.058164962205126,
+        "n": 48,
+        "sign_change": 11
+      },
+      "LevinaBickel_1": {
+        "max_diff": 6.100872485114232,
+        "n": 48,
+        "sign_change": 14
+      },
+      "TwoNN_0": {
+        "max_diff": 17.45359180336483,
+        "n": 48,
+        "sign_change": 0
+      },
+      "TwoNN_1": {
+        "max_diff": 13.170926013844745,
+        "n": 48,
+        "sign_change": 0
+      }
+    },
+    "double_duration_same_n": {
+      "LevinaBickel_0": {
+        "max_diff": 8.537567869810061,
+        "n": 48,
+        "sign_change": 18
+      },
+      "LevinaBickel_1": {
+        "max_diff": 6.762882669686094,
+        "n": 48,
+        "sign_change": 12
+      },
+      "TwoNN_0": {
+        "max_diff": 32.41332301310676,
+        "n": 48,
+        "sign_change": 0
+      },
+      "TwoNN_1": {
+        "max_diff": 21.17304087992076,
+        "n": 48,
+        "sign_change": 0
+      }
+    },
+    "half_cadence": {
+      "LevinaBickel_0": {
+        "max_diff": 8.97417481633223,
+        "n": 48,
+        "sign_change": 19
+      },
+      "LevinaBickel_1": {
+        "max_diff": 8.652640116006133,
+        "n": 48,
+        "sign_change": 13
+      },
+      "TwoNN_0": {
+        "max_diff": 11.279302852700905,
+        "n": 48,
+        "sign_change": 0
+      },
+      "TwoNN_1": {
+        "max_diff": 11.56977371868231,
+        "n": 48,
+        "sign_change": 0
+      }
+    },
+    "half_duration": {
+      "LevinaBickel_0": {
+        "max_diff": 5.236257958913616,
+        "n": 48,
+        "sign_change": 20
+      },
+      "LevinaBickel_1": {
+        "max_diff": 4.04110239002945,
+        "n": 48,
+        "sign_change": 21
+      },
+      "TwoNN_0": {
+        "max_diff": 9.983488298456042,
+        "n": 48,
+        "sign_change": 0
+      },
+      "TwoNN_1": {
+        "max_diff": 9.381446457846987,
+        "n": 48,
+        "sign_change": 2
+      }
+    },
+    "half_duration_same_n": {
+      "LevinaBickel_0": {
+        "max_diff": 8.532562028281745,
+        "n": 48,
+        "sign_change": 26
+      },
+      "LevinaBickel_1": {
+        "max_diff": 6.0706637872203,
+        "n": 48,
+        "sign_change": 24
+      },
+      "TwoNN_0": {
+        "max_diff": 13.487885287724744,
+        "n": 48,
+        "sign_change": 2
+      },
+      "TwoNN_1": {
+        "max_diff": 10.127925045708881,
+        "n": 48,
+        "sign_change": 2
+      }
+    }
+  },
+  "support_checks": 2016,
+  "truth": {
+    "DEV": {
+      "amp_and_bounded": 12,
+      "by_b": {
+        "0": {
+          "amp": 12,
+          "bounded": 12,
+          "onset": 12
+        },
+        "0.08": {
+          "amp": 12,
+          "bounded": 24,
+          "onset": 12
+        }
+      },
+      "groups": 48,
+      "max_jacobian_error": 1.0376810521961488e-10,
+      "no_amp_and_onset": 0,
+      "no_onset_amp": 0,
+      "positive": {
+        "amp": 24,
+        "bounded": 36,
+        "onset": 24
+      },
+      "seeds": [
+        705000,
+        705001,
+        705002,
+        705003,
+        705010,
+        705011,
+        705012,
+        705013,
+        705100,
+        705101,
+        705102,
+        705103,
+        705110,
+        705111,
+        705112,
+        705113,
+        706000,
+        706001,
+        706002,
+        706003,
+        706010,
+        706011,
+        706012,
+        706013,
+        706100,
+        706101,
+        706102,
+        706103,
+        706110,
+        706111,
+        706112,
+        706113,
+        707000,
+        707001,
+        707002,
+        707003,
+        707010,
+        707011,
+        707012,
+        707013,
+        707100,
+        707101,
+        707102,
+        707103,
+        707110,
+        707111,
+        707112,
+        707113
+      ],
+      "sigma_max": 1.271249150321405,
+      "sigma_min": 0.7775369028533353
+    },
+    "HELD": {
+      "amp_and_bounded": 36,
+      "by_b": {
+        "0": {
+          "amp": 24,
+          "bounded": 12,
+          "onset": 12
+        },
+        "0.08": {
+          "amp": 24,
+          "bounded": 24,
+          "onset": 12
+        }
+      },
+      "groups": 48,
+      "max_jacobian_error": 2.5226132294164927e-10,
+      "no_amp_and_onset": 0,
+      "no_onset_amp": 24,
+      "positive": {
+        "amp": 48,
+        "bounded": 36,
+        "onset": 24
+      },
+      "seeds": [
+        715000,
+        715001,
+        715002,
+        715003,
+        715010,
+        715011,
+        715012,
+        715013,
+        715100,
+        715101,
+        715102,
+        715103,
+        715110,
+        715111,
+        715112,
+        715113,
+        716000,
+        716001,
+        716002,
+        716003,
+        716010,
+        716011,
+        716012,
+        716013,
+        716100,
+        716101,
+        716102,
+        716103,
+        716110,
+        716111,
+        716112,
+        716113,
+        717000,
+        717001,
+        717002,
+        717003,
+        717010,
+        717011,
+        717012,
+        717013,
+        717100,
+        717101,
+        717102,
+        717103,
+        717110,
+        717111,
+        717112,
+        717113
+      ],
+      "sigma_max": 6.864344651710617,
+      "sigma_min": 1.3397089085385936
+    }
+  }
+}

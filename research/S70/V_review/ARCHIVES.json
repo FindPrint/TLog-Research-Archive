@@ -1,0 +1,189 @@
+[
+  {
+    "file": "s70/A_rotation/S70_A_Rotation_Chaos_Confinement_Public.zip",
+    "sha256": "65a8a978b877527825a2a7e7a86a6d51c1e816447a8eab72ed6f474006b91a12",
+    "bytes": 20083239,
+    "members": 126,
+    "crc": "PASS",
+    "manifests": {
+      "MANIFEST.sha256": {
+        "verified": 125,
+        "absent": 0
+      }
+    }
+  },
+  {
+    "file": "s70/B_critical/transport/S70_B_CRIT.zip",
+    "sha256": "e37e30c66ba7fcfb41a7812e37dc9a4c5e929f1034120180b8a2cff963eb69e7",
+    "bytes": 1735884,
+    "members": 25,
+    "crc": "PASS",
+    "manifests": {
+      "VOLUME.sha256": {
+        "verified": 24,
+        "absent": 0
+      }
+    }
+  },
+  {
+    "file": "s70/B_critical/transport/S70_B_Core.zip",
+    "sha256": "ad7b1b600be516c3cb69e0aab3959bccd9889d945d10e966a7ee9057b803d3f3",
+    "bytes": 3023941,
+    "members": 24,
+    "crc": "PASS",
+    "manifests": {
+      "VOLUME.sha256": {
+        "verified": 22,
+        "absent": 0
+      },
+      "MANIFEST.sha256": {
+        "verified": 22,
+        "absent": 248
+      }
+    }
+  },
+  {
+    "file": "s70/B_critical/transport/S70_B_FIT.zip",
+    "sha256": "005f3535fb49281f74a015d2c8646dba44866d11e5c85e832ffd47dcff29c313",
+    "bytes": 6934825,
+    "members": 97,
+    "crc": "PASS",
+    "manifests": {
+      "VOLUME.sha256": {
+        "verified": 96,
+        "absent": 0
+      }
+    }
+  },
+  {
+    "file": "s70/B_critical/transport/S70_B_Full.zip",
+    "sha256": "555544114431eb3e1c97889b31c22021957b67d15629960a65393f1d7efc16ab",
+    "bytes": 20949553,
+    "members": 272,
+    "crc": "PASS",
+    "manifests": {
+      "VOLUME.sha256": {
+        "verified": 270,
+        "absent": 0
+      },
+      "MANIFEST.sha256": {
+        "verified": 270,
+        "absent": 0
+      }
+    }
+  },
+  {
+    "file": "s70/B_critical/transport/S70_B_HELD.zip",
+    "sha256": "87df9b56cba4eeb70423d1e2b73e2ffbec8fc799ccbecd16c9520090d2debf91",
+    "bytes": 9255157,
+    "members": 129,
+    "crc": "PASS",
+    "manifests": {
+      "VOLUME.sha256": {
+        "verified": 128,
+        "absent": 0
+      }
+    }
+  },
+  {
+    "file": "s70/C_families/S70_C_Code_Metrics.zip",
+    "sha256": "36ce0217436d1b4326ffa09a52361d88aa0126f33ed87d79841b846eeb0fc99c",
+    "bytes": 4217353,
+    "members": 19,
+    "crc": "PASS",
+    "manifests": {
+      "MANIFEST_CODE.sha256": {
+        "verified": 18,
+        "absent": 0
+      }
+    }
+  },
+  {
+    "file": "s70/C_families/S70_C_Raw_CAL.zip",
+    "sha256": "cf7ddeeb46093459257a8edd51040ee0d2c309de24a77a231a918da887f7c598",
+    "bytes": 4488843,
+    "members": 80,
+    "crc": "PASS",
+    "manifests": {
+      "MANIFEST_CAL.sha256": {
+        "verified": 79,
+        "absent": 0
+      }
+    }
+  },
+  {
+    "file": "s70/C_families/S70_C_Raw_HELD.zip",
+    "sha256": "0a2d7a42a0703d1a06f1fdedecf4a0270bcd9c8573a2ed508eef39d32e963508",
+    "bytes": 6817545,
+    "members": 121,
+    "crc": "PASS",
+    "manifests": {
+      "MANIFEST_HELD.sha256": {
+        "verified": 120,
+        "absent": 0
+      }
+    }
+  },
+  {
+    "file": "s70/C_families/S70_C_Raw_TRAIN.zip",
+    "sha256": "04afe9bcd861e9866aeb25e2f22a4d4cdd944bf7b6be10ad3a51af88d51f49f8",
+    "bytes": 6816338,
+    "members": 121,
+    "crc": "PASS",
+    "manifests": {
+      "MANIFEST_TRAIN.sha256": {
+        "verified": 120,
+        "absent": 0
+      }
+    }
+  },
+  {
+    "file": "s70/C_families/S70_C_Relations_Full.zip",
+    "sha256": "8aed4541de8372c4264c7323504bb6a667fdd29fb304f68f1ded2381eaae13ca",
+    "bytes": 22339750,
+    "members": 338,
+    "crc": "PASS",
+    "manifests": {
+      "MANIFEST_FULL.sha256": {
+        "verified": 337,
+        "absent": 0
+      }
+    }
+  },
+  {
+    "file": "s70/D_horizons/S70_D_Horizons_Public.zip",
+    "sha256": "8254a8ce4b2563e8f404f1b07531880c95f059d02816d5e60189ff4c72d6c99d",
+    "bytes": 5027098,
+    "members": 23,
+    "crc": "PASS",
+    "manifests": {
+      "MANIFEST.sha256": {
+        "verified": 22,
+        "absent": 0
+      }
+    }
+  },
+  {
+    "file": "s70/E_scale/S70_E_Scale_Rotation_Public.zip",
+    "sha256": "a3cf5b1a5b375a1307d1be02e39507426a983de2a23dd85ec3943296cd8be271",
+    "bytes": 10450911,
+    "members": 31,
+    "crc": "PASS",
+    "manifests": {
+      "MANIFEST.sha256": {
+        "verified": 30,
+        "absent": 0
+      }
+    }
+  },
+  {
+    "volume_union": "s70/B_critical/transport/S70_B_Full.zip",
+    "payload_files": 270,
+    "identical": true
+  },
+  {
+    "volume_union": "s70/C_families/S70_C_Relations_Full.zip",
+    "payload_files": 337,
+    "identical": true
+  }
+]
