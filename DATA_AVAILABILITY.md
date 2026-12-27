@@ -105,3 +105,5 @@ HAPT [UCI 341](https://doi.org/10.24432/C54G7M) (CC BY 4.0) figure déjà dans S
 **S62 :** données synthétiques, géométries Ising exactes et tests logiciels. Aucun fichier humain, aucun checkpoint privé. Protocoles, traces, résultats, limites et rejeux préservés. [Rapport](README_S62.md).
 
 **S63-P :** entièrement synthétique, préfixes/horizons, séries régénérées à partir de graines gelées et labels contrôlés, prédictions et protocoles accessibles dans [l’archive du pilote](S63_Pilot_Transport_Public.zip).
+
+**S64 :** A/B/C/T synthétiques et analytiques, D simulation physique OU exacte, E mesures non humaines issues de [UCI 309](https://doi.org/10.24432/C5JS5P), CC BY 4.0, provenance et script de récupération dans la preuve E, données dérivées publiques. Aucun fichier humain. [Rapport](README_S64.md).

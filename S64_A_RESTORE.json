@@ -1,0 +1,25 @@
+{
+  "original": {
+    "bytes": 31046040,
+    "manifest_verified": 314,
+    "name": "S64_A_Tomography_Public.zip",
+    "sha256": "2eaed636c0ed6f93aa4be64aebb4eda4adda39eb46252a3c4baa27d00a6dc4bf",
+    "source_copies": [
+      "input/TLog_V3_2_4_Universel_Candidate.py"
+    ]
+  },
+  "parts": [
+    {
+      "bytes": 16000000,
+      "member": "S64_A_Tomography_Public.zip.part01",
+      "sha256": "fa8e0a4cc0e5cd8bb353ec508f524073ebb26028cbb46d9e3c0ce162a99a2e10",
+      "transport": "S64_A_Part01_Transport_Public.zip"
+    },
+    {
+      "bytes": 15046040,
+      "member": "S64_A_Tomography_Public.zip.part02",
+      "sha256": "69d609beb9213a894b4a9e5606eae7267119ce0939e84341a3bbd31b737edff1",
+      "transport": "S64_A_Part02_Transport_Public.zip"
+    }
+  ]
+}
