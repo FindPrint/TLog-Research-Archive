@@ -282,3 +282,7 @@ Aucun nouveau détecteur adopté. Résultats humains agrégés uniquement. Voir 
 ## S64 — tomographie multi-horizon
 
 [Rapport](../README_S64.md) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S64_Public.md) · [Audit](../AUDIT_PUBLICATION_S64.json) · [Reconstitution des deux parties A](../RESTORE_S64_A.md). Archives : [S64_A_Part01_Transport_Public.zip](../S64_A_Part01_Transport_Public.zip) · [S64_A_Part02_Transport_Public.zip](../S64_A_Part02_Transport_Public.zip) · [S64_B_Transport_Public.zip](../S64_B_Transport_Public.zip) · [S64_C_Transport_Public.zip](../S64_C_Transport_Public.zip) · [S64_D_Transport_Public.zip](../S64_D_Transport_Public.zip) · [S64_E_Transport_Public.zip](../S64_E_Transport_Public.zip) · [S64_T_Transport_Public.zip](../S64_T_Transport_Public.zip) · [S64_ROOT_Transport_Public.zip](../S64_ROOT_Transport_Public.zip). V3.2.4 inchangée; module de recherche distinct.
+
+## S65 — acquisition complémentaire hydraulique
+
+[Rapport](../README_S65.md) · [Notes cumulatives](../TLog_Recherche_Notes_Cumulatives_S65_Public.md) · [Audit](../AUDIT_PUBLICATION_S65.json). Archives : [S65_A_Transport_Public.zip](../S65_A_Transport_Public.zip) · [S65_B_Transport_Public.zip](../S65_B_Transport_Public.zip) · [S65_ROOT_Transport_Public.zip](../S65_ROOT_Transport_Public.zip). V3.2.4 inchangée.
