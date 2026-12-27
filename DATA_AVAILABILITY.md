@@ -1,4 +1,4 @@
-# Disponibilité des données et reproductibilité — état S72
+# Disponibilité des données et reproductibilité — état S73
 
 **Statut public : sélection partiellement rejouable.** Le [jalon S66](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) conserve les 384 fichiers; les 383 entrées du manifeste sont vérifiées. Les fichiers de recherche ne sont pas requis pour exécuter le monolithe. Le [registre](experiments/INDEX.csv) donne les limitations par campagne; un rejeu de logiciel ou un contrôle SHA/CRC ne garantit ni accès aux données brutes ni réplication scientifique. Les annexes historiques ci-dessous sont datées par leur campagne.
 
@@ -129,3 +129,5 @@ A reconstruit code/protocole sans certifier l'identité octet à octet de l'anci
 **S72 :** bancs synthétiques et preuves analytiques ou techniques. [Périmètre](research/S72/S72_SCOPE_FR.md), [témoins analytiques](research/S72/S72_EXACT_WITNESSES.json), [preuves prévues](research/S72/ASSETS.md). Aucune donnée individuelle ou source empirique tierce redistribuée.
 
 A : amendement technique R1 et LOFO gelés avant HELD, protocole initial et 100 témoins hors réserve conservés. B : le dernier K avant la première entrée future D peut être dans le passé observé ou le futur; les trajectoires sans K/D qualifiés sont censurées. Les scores sont groupés par trajectoire/branche/groupe et sur axes définis, pas une preuve causale ni un simulateur exact. H5 gain .000004891 sous marge .005 malgré Holm favorable; 0/4 portes. C : supplément entier exact secondaire après HELD, résultats/critères primaires intacts; 7 changements d'argmax par égalité exacte, aucune décision seuil .9 changée. D : P1–P3 composites passage non estimables (DEV h64 sans positifs, HELD4/48), ne pas remplacer par un score nul ni une perte chiffrée; P4 0/8 équivalences au crossing vrai, également 0/8 r libre DEV. Tous les bancs synthétiques, répétitions et vues dépendantes, aucune causalité ni nouvelle classe.
+
+**S73 :** Bancs A/B/C synthétiques, M analytique, D pilote non humain UCI994 (CC BY 4.0, archive officielle et attribution incluse), V audit de ces travaux. Pas de données humaines ni privées ; checkpoint B contenant pickle conservé privé, archive publique reproduisible par code et digests. [Rapport](research/S73/README_S73.md) · [preuves](research/S73/ASSETS.md).

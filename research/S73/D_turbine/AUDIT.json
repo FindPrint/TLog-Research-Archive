@@ -1,0 +1,45 @@
+{
+  "assertions": 6202,
+  "counts": {
+    "DEV": {
+      "batteries": 324,
+      "class_cells": {
+        "C1": 2268,
+        "C2": 1620,
+        "C3": 1944,
+        "C4": 3564
+      },
+      "field_cells": 9396,
+      "groups": 6,
+      "statuses": {
+        "AVAILABLE_CATEGORY": 286,
+        "AVAILABLE_POINT": 7404,
+        "AVAILABLE_ZERO": 47,
+        "NON_ESTIMABLE": 557,
+        "REFUSED_PREFLIGHT": 1102
+      },
+      "views": 216
+    },
+    "HELD": {
+      "batteries": 108,
+      "class_cells": {
+        "C1": 756,
+        "C2": 540,
+        "C3": 648,
+        "C4": 1188
+      },
+      "field_cells": 3132,
+      "groups": 2,
+      "statuses": {
+        "AVAILABLE_CATEGORY": 93,
+        "AVAILABLE_POINT": 2480,
+        "AVAILABLE_ZERO": 7,
+        "NON_ESTIMABLE": 117,
+        "REFUSED_PREFLIGHT": 435
+      },
+      "views": 72
+    }
+  },
+  "prediction_rows": 1944,
+  "score_groups": 324
+}

@@ -1,0 +1,61 @@
+{
+  "assertions": 28364,
+  "batteries": {
+    "batteries": 216,
+    "nulls": 216
+  },
+  "groups": 24,
+  "important_qualification": "R0 numeric qualified MaxLyapunov values remain present despite REFUSED_UNORDERED status because battery adapter does not enforce this status for numeric qual. R1 metadata fix changes status but leaves both raw and qualified values identical.",
+  "labels_negative": {
+    "16": 13,
+    "256": 15,
+    "64": 12,
+    "chaos": 12,
+    "complexity": 12
+  },
+  "labels_positive": {
+    "16": 11,
+    "256": 9,
+    "64": 12,
+    "chaos": 12,
+    "complexity": 12
+  },
+  "maxlyap_qual_nonmissing": {
+    "batteries": 216,
+    "nulls": 216
+  },
+  "original_protocol_prefix_exact": true,
+  "raw_and_qual_cell_equalities": {
+    "batteries": 12528,
+    "nulls": 12528
+  },
+  "scope": "DEV_ONLY_NO_IMPORT_NO_HELD_NO_FIT",
+  "seals": {
+    "FREEZE.sha256": {
+      "AMENDMENT.diff": "c886e6ccdc0dd442bdffca30b3b5b28014ee0830749d66ee3beae74915bb47f5",
+      "EOF": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "FREEZE_R0.sha256": "4f233e96f3f070adc1f10266bcea983bf1a8e2c26198e627af24335084492f8a",
+      "PROTOCOL.md": "126eb8e01a3e8571efb6b4941a572c82c602dc74091258692d8e05255795a518",
+      "PROTOCOL_R0.md": "aed26379d21a71d352526fb69aed09cefd94319cd001059925f8a1f745a38108",
+      "TLog_V3_2_5_Universel_Candidate.py": "e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+      "repair_R1.py": "2581e4793e6d974370d887e3fed6e53f54b6fe3092d456e43fb582f20a7d31e0",
+      "run.py": "8fdbeb19f156cecfdfc52614f23ab39e1740d024c2ac7b25dfcba085cf604f63",
+      "run_R0.py": "b8e99e7376b2360866050df37f78835bd8fe224a4941a15dd6efbd1eb172df99"
+    },
+    "FREEZE_R0.sha256": {
+      "PROTOCOL.md": "aed26379d21a71d352526fb69aed09cefd94319cd001059925f8a1f745a38108",
+      "TLog_V3_2_5_Universel_Candidate.py": "e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+      "run.py": "b8e99e7376b2360866050df37f78835bd8fe224a4941a15dd6efbd1eb172df99"
+    }
+  },
+  "source_diff_single_replacement": true,
+  "status_transitions": [
+    {
+      "count": 216,
+      "field": "MaxLyapunov",
+      "new": "AVAILABLE_LOCAL_DESCRIPTIVE",
+      "old": "REFUSED_UNORDERED"
+    }
+  ],
+  "support_limit": "Stored outputs include 29 raw/qualified/status objects, warning and overall status, but do not retain full support or permuted samples. Equality of input supports and permutation seed comes from exact unchanged generation code and separate repair_R1 regeneration assertions, not independent raw permutation replay by this script. No scientific adoption."
+}

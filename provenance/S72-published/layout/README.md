@@ -1,0 +1,70 @@
+# TLog / UNIVERSAL_LOG — laboratoire de recherche
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne scientifique : S72. [Consolidation documentaire : S67](docs/s67/README.md).**
+
+[English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## Télécharger selon votre besoin
+
+| Besoin | Accès direct |
+|---|---|
+| Monolithe autonome .py (~780 ko) | [V3.2.5 .py](TLog_V3_2_5_Universel_Candidate.py) |
+| Kit léger facultatif (247 ko) | [ZIP autonome publié](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.5-candidate/TLog_V3_2_5_Candidate_Standalone.zip) · [SHA-256](docs/s68/ASSETS_S68.sha256) |
+| Guide du monolithe | [GUIDE V3.2.5](docs/current/GUIDE_V3_2_5_FR.md) |
+| Théorie originale | [Texte original](theory/TLog_Theorie_Originale.txt) · [V2.4](theory/TLog_Theorie_V24.txt) |
+| Archive historique complète S66 | [Release S66](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) · [ZIP épinglé](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/efae97b02e8db79891c33d49a8e00188cff0c6e1) |
+| Résultats et limites | [Rapport S72](research/S72/README_S72.md) · [Preuves S72](research/S72/ASSETS.md) · [Rapport S71](research/S71/README_S71.md) · [Preuves S71](research/S71/ASSETS.md) · [Rapport S70](research/S70/README_S70.md) · [Preuves S70](research/S70/ASSETS.md) · [Rapport S69](research/S69/README_S69.md) · [Preuves S69](research/S69/ASSETS.md) · [Rapport S66](research/S66/README_S66.md) · [Synthèse S01–S66](docs/s67/SYNTHESIS_S01_S66_FR.md) |
+| Rejouer une campagne | [Registre](experiments/INDEX.csv) · [Procédure](docs/REPRODUCTION.md) · [Données et accès](DATA_AVAILABILITY.md) |
+
+Ne pas cloner toute l'archive pour utiliser l'outil. Le fichier .py est exécutable seul avec Python 3.10+, NumPy et SciPy installés. Le kit ZIP n'est ni une dépendance du monolithe ni un autre moteur. Les anciens codes sont des références historiques.
+
+```sh
+python -m pip install numpy scipy
+python TLog_V3_2_5_Universel_Candidate.py --verify
+python TLog_V3_2_5_Universel_Candidate.py --selftest-unified
+python TLog_V3_2_5_Universel_Candidate.py --help-all
+```
+
+SHA-256 du monolithe : `e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc`. Les deux textes théoriques et la formule historique restent intacts.
+
+
+**S68 : correctif logiciel, pas une nouvelle campagne scientifique.** Résolution non qualifiée refusée, aucune frontière admissible inventée sur un support brut insuffisant, contrôle des lignes CSV manquantes et de DEV/HELD identique, décision Exact4 rationnelle exacte dans une enveloppe budgétaire et qualification explicite de l’approximation/sous-flux au-delà. [Rapport technique](docs/s68/README.md) · [Contre-audit indépendant R3](docs/s68/REPORT_R3_FR.md). La [V3.2.4 historique](archive/monoliths/TLog_V3_2_4_Universel_Candidate.py) reste intacte; sa [release originale](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.4-candidate) demeure disponible.
+
+## S72 — chemins non linéaires et transitions
+
+Les chemins contrôlés comportent des détours, contournements et passages censurés : A et B ne démontrent pas de hiérarchie linéaire universelle. A 0/8 portes, 336 batteries principales +36 alias; B 0/4, les graphes dirigés et triplets ne surpassent pas les axes simples, H5 gagne seulement .000004891 contre H4 (marge .005). C 0/4 portes; des cadences différentes effacent ou inversent une orientation et les interactions de triplets peuvent rester invisibles par paire. D trois composites prospectifs non estimables (aucun passage h64 en DEV), et 0/8 équivalences à 4 autour des véritables transitions du contrôle. Aucun nouveau régime, ordre imposé, chaos/complexité ou référence universelle ne sont établis. C4 originale reste intacte; nul est une qualification, non une phase.
+
+[Rapport](research/S72/README_S72.md) · [Témoins analytiques](research/S72/S72_EXACT_WITNESSES.json) · [Archives prévues](research/S72/ASSETS.md). C4 originale, V3.2.5, théorie et tests historiques inchangés.
+
+## S71 — complexité, chaos, criticité et qualification
+
+Les 29 champs produisent deux gains confirmatoires locaux dans S71-A pour chaos borné et divergence construite (ExtraTrees), mais aucune classe de chaos autonome ni spécificité T_log démontrée. S71-B-R1 passe 0/4 portes; complexité structurale, débit d'information, criticité et chaos ne forment pas automatiquement un ordre exclusif. S71-C retrouve un gain local H5 de .002392 sur H4, sous sa marge .005 et sans qualification globale du taux de fausses alertes. S71-D-R1 passe 2/10 portes d'équivalence méthodologique locale, pas la précision/calibration; référence 4 non universelle. Les partitions H5 sont différentes, la C4 originelle reste intacte, et nul/qualification n'est pas une phase. L'audit B-R1 précise que les poids quadratiques 4 vs5 ne comparent pas uniquement la topologie. Les limites de récupération après incident sont explicites.
+
+[Rapport](research/S71/README_S71.md) · [Provenance des reprises](research/S71/RECOVERY_INDEX_FR.md) · [Archives publiées](research/S71/ASSETS.md) · [Notes d’audit](research/S71/AUDIT_NOTES_FR.md). C4 originale, V3.2.5, théorie et tests historiques inchangés.
+
+## S70 — rotation, oscillations et familles dynamiques
+
+Les banques rotatives synthétiques distinguent confinement, amplification finie, rotation et transition. A valide 2/8 portes sur la reconnaissance d'expansion finie, pas une anticipation du futur; B 0/3 portes de criticité, C ne démontre pas la spécificité des classes ni des directions, D 0/4 portes prospectives et E 0/12. Le banc analytique E montre que 36/48 systèmes bornés amplifient à horizon fini dans la métrique déclarée, et des observations identiques peuvent précéder des confinements différents. Les 29 champs, familles d'estimands et C1–C4 sont étudiés séparément, avec statuts, ajouts/retraits et orientations; aucune nouvelle classe, causalité ou universalité de la référence 4 n'est validée.
+
+[Rapport et limites](research/S70/README_S70.md) · [Archives publiées](research/S70/ASSETS.md). V3.2.5, théorie et tests historiques inchangés.
+
+## S69 — test décisif
+
+Le test principal D échoue à ses trois portes préétablies (0/3) : les 29 champs séparés ne battent pas Katz, l'acquisition complémentaire AB ne bat pas le meilleur capteur fixe B256 à budget égal, et la référence 4/logarithme ne valide pas le gain attendu. Les bancs géométriques et prospectifs confirment les limites de support et du signe; E passe 0/4 portes, A ne certifie pas un taux global de fausses alertes de 5 %. La récupération des quatre lois imposées dans C (12/12 sous-critères) est un contrôle positif du protocole, non une validation physique. Les deux géométries dynamiques construites à D=4 ont des exposants distincts et des signes LB opposés à l'interprétation naïve.
+
+[Rapport et limites](research/S69/README_S69.md) · [Archives publiées](research/S69/ASSETS.md). V3.2.5, théorie et tests historiques inchangés.
+
+## Ce qui est établi, ce qui ne l'est pas
+
+Le projet de TagPrint / FindPrint étudie `T_log(n,d)=(d−4)ln(n)`, la non-convergence des estimations, la qualification des observations et les quatre classes historiques saturation, criticité, divergence et nul. Les 29 champs ne mesurent pas tous la même grandeur; leurs contradictions ne sont pas automatiquement une nouvelle information. À d fixé, n>1 ne change pas le signe de T_log. À n fixé, le score est une transformation de d.
+
+Les tests logiciels, les preuves analytiques conditionnelles et les gains locaux sont séparés de la validation empirique. Le seuil universel 4, un nouveau régime physique, la causalité et la supériorité générale de TLog ne sont pas démontrés. S66 a retrouvé une précision géométrique locale de TwoNN, mais aucune méthode ne qualifie suffisamment la bande centrale autour de 4; le banc dynamique C n'a validé aucune de ses 139 portes. La moyenne temporelle et l'acquisition complémentaire ont des effets propres, dépendant du support et de la cible, distincts d'une fusion arbitraire des ancres.
+
+**S67 n'est pas une nouvelle expérience confirmatoire.** [Synthèse scientifique](docs/s67/SYNTHESIS_S01_S66_FR.md) · [Protocole original proposé S67, exécuté en S69-D](docs/s67/PROTOCOL_DECISIVE_FR.md) · [Cartographie des dépôts](docs/s67/REPOSITORY_MAP_FR.md).
+
+## Provenance et accès
+Cette archive publique est **partiellement rejouable**. Certaines sources historiques ne sont pas entièrement disponibles, certaines données individuelles ne peuvent pas être redistribuées, et un rejeu qualifié n'est pas une réplication indépendante. Les résultats négatifs, échecs et limites sont conservés. S66 a été reconstituée après un incident cloud, avec qualification des empreintes, et non présentée comme conservation intacte de tous les originaux. 
+[Manifestes](MANIFEST_PUBLICATION.sha256) · [Attributions](ATTRIBUTIONS.md) · [Historique](CHANGELOG.md) · [Instantané historique de la documentation S66](https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README.md).
+
+Recherche exploratoire, non évaluée par les pairs; aucune utilisation diagnostique, thérapeutique ou de décision à haut risque n'est validée.
+
+**Disposition S67 :** un outil actif, sources historiques séparées, 215 ZIP de recherche accessibles au commit épinglé, aucune republication individuelle. [Catalogue des preuves](research/INDEX.md) · [Implémentation et limites](docs/s67/MIGRATION_IMPLEMENTATION_FR.md).
