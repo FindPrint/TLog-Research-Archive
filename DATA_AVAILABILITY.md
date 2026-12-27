@@ -1,4 +1,4 @@
-# Disponibilité des données et reproductibilité — état S67, campagne S66
+# Disponibilité des données et reproductibilité — état S69
 
 **Statut public : sélection partiellement rejouable.** Le [jalon S66](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) conserve les 384 fichiers; les 383 entrées du manifeste sont vérifiées. Les fichiers de recherche ne sont pas requis pour exécuter le monolithe. Le [registre](experiments/INDEX.csv) donne les limitations par campagne; un rejeu de logiciel ou un contrôle SHA/CRC ne garantit ni accès aux données brutes ni réplication scientifique. Les annexes historiques ci-dessous sont datées par leur campagne.
 
@@ -113,3 +113,7 @@ HAPT [UCI 341](https://doi.org/10.24432/C54G7M) (CC BY 4.0) figure déjà dans S
 **S65 :** données physiques non humaines SKAB, [source primaire](https://github.com/waico/SKAB), version épinglée et récupération documentée ; source brute non redistribuée, preuves dérivées et simulations analytiques accessibles, sans données individuelles humaines. [Rapport](research/S65/README_S65.md).
 
 **S66 :** bancs analytiques et simulations synthétiques uniquement; aucune donnée humaine. Codes, résultats et réserves reconstruits selon les rapports, avec archive privée distincte et qualification des empreintes. [Rapport](research/S66/README_S66.md).
+
+**S69 :** données synthétiques, générateurs, résultats et audits séparés de l’outil. Aucune nouvelle donnée humaine ou source empirique redistribuée. [Preuves prévues](research/S69/ASSETS.md).
+
+**Qualification inter-banc S69-C (audit indépendant) :** des graines entières se recouvrent entre le banc des lois et le banc OU (36 loi DEV / OU DEV, 18 loi DEV / OU HELD, 24 loi HELD / OU HELD). Dans chacun des deux bancs, DEV et HELD sont disjoints et les modèles sont séparés. Les deux bancs ne sont pas conjointement indépendants et ne doivent pas être regroupés pour une inférence. L’archive C originale reste inchangée; aucun nouveau critère ni recalcul post-hoc.

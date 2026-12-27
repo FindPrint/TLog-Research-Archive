@@ -1,0 +1,1 @@
+Supplément algébrique sans réserve : 135 appels API nuages gaussiens fixes D2/4/6; w_n=.5,1,2, w_d relatifs et multiplications uniformes; oracle manuel et égalité de normalisation. Pas de sélection de modèle.
