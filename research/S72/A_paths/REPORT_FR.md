@@ -1,0 +1,55 @@
+# S72-A — chemins non linéaires, criticité, complexité et divergence
+**Conclusion : 0/8 gates prospectifs.** Les motifs de chemins, l'historique et les 29 champs ne valident pas une meilleure prédiction de divergence ou de waypoint dans ce banc. Les contre-exemples construits montrent qu'une complexité obligatoire n'est pas imposée par toutes les trajectoires possibles, et qu'une branche future indépendante peut être indéterminable à partir du préfixe. Ils ne prouvent pas qu'un système physique réel suit ou ne suit pas cette théorie. Le monolithe et la théorie sont inchangés.
+
+## 1. Vérités indépendantes et conditions
+États de générateur (non phases thermodynamiques) : C = épisode critique, K = waypoint de complexité, D = première divergence programmée, S = contexte sans ces flags. K n'est pas C, et D n'est pas chaos. Les trois flags latents sont indépendants au sens de représentation et peuvent coexister ; les routes explicitement définies contiennent un K obligatoire pré/post-cutoff, un saut C→D sans K, une boucle K→C→S→C→D avec cessation ultérieure de D, coexistence C+K ou K≈D, censure droite avec/sans K et branche facultative. C débute avant cutoff ; D est observé uniquement après cutoff, lorsqu'il est présent. La cible D signifie « D observé avant la fin de l'horizon après C », pas « diverge un jour »; la censure à droite n'est pas assimilée à une preuve de confinement permanent. K strictement antérieur lorsque k+3<d−3 en indices, avec intervalles de début ±3 ; ambiguïté lorsque les intervalles se chevauchent. La cible waypoint est donc conditionnelle aux chemins D qualifiés. Toute ambiguïté/censure est conservée. Toutes traces générées et labels dans les JSON bruts.
+48 DEV, 64 HELD indépendants, nouvelles graines et paramètres de durées, observation mix/AR/non-linéaire réservé (même famille de motifs pour le principal). Le complément LOFO retire complètement chaque motif j de DEV et teste uniquement les trajectoires réservées correspondantes, pour éviter d'assimiler nouveaux paramètres à nouveau mécanisme. Les trois flux mélangent les flags en présence de bruit, oscillations, gain, offset, mémoire, non-linéarité, sans transmettre les flags, le motif ou le paramètre aux modèles. L'ajout d'un signal symbolique tent est tiré indépendamment de la route, non une vérité de chaos du système physique. Le générateur ne constitue pas un Hamiltonien ou une transition critique connue expérimentalement ; aucune prétention physique.
+Budget identique : 3 flux×256 observations préfixe t0…255 (768 valeurs), w255 indices, dt1 index synthétique. Toute décision cible se situe après ce cutoff et avant t511 ; aucune donnée future fournie au modèle. On peut prédire des structures de route statistiquement liées au préfixe, pas un basculement exogène inconnu. 
+Contrôles pré-HELD : 8 témoins de route, témoin d'ambiguïté, invariance exacte du préfixe à modification exclusive du futur. R1 : inspection technique d'un intervalle vide potentiel j3 lorsque kpre HELD>220 ; correction min(kpre,200) avant toute réserve, original et diff conservés. 48/48 DEV identiques en flags/events/observation/labels/features, et 100/100 stress hors graines HELD confirment l'intervalle valide et K antérieur. Aucun critère, score ou modèle ajusté après HELD. Le parent a confirmé sauvegarde privée des gels et ajustements ainsi que relecture cmp exacte des archives avant consommation de HELD (voir BACKUP.md). Source SHA e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc, intacte.
+ 
+## 2. Atlas de routes de vérité
+| Partition | K strict avant D | Bypass/late K | Ambigu K–D | Censurés D |
+|---|---:|---:|---:|---:|
+| DEV |24|7|4|13|
+| HELD |31|10|5|18|
+
+HELD 46/64 D par horizon, waypoint qualifié 41/46, 31/41 strictement antérieurs (75.61%) et 10/41 bypass (24.39%). Cette proportion est **construite** par les routes du générateur, non une fréquence empirique générale. 30/64 ont K avant cutoff (dont censurés), 3/64 coexistence C+K. Le K peut précéder D sans le causer, peut apparaître après cutoff et n'autorise pas la prévision certaine de D. La coexistence C+K interdit une taxonomie forcée à un seul état. Les retours et sorties de D ne modifient pas la date du premier passage. La complexité obligatoire est donc réfutée dans ce banc alternatif par construction, pas falsifiée ou validée comme loi physique.
+
+## 3. Comparateurs et résultats
+Simple (36 features : stats, persistence et durée run), ordinal (81 avec niveaux quantiles et transitions), multiaxes (99 avec neuf axes dirigés lag1 et neuf lag4, y compris auto-corrélations), graph/history (171 avec blocs chronologiques). « Graph/history » est ici un vecteur de transitions ordinales et corrélations dirigées, ajusté par régression régularisée ou arbre, pas réseau de causalité ni graphe physique. Graph29 (349 colonnes : 29 valeurs par flux, masques et catégories) et graph_capacity (349 colonnes, projection pseudo-aléatoire non linéaire fixe des mêmes 171 features, aucune nouvelle information) : même capacité nominale, mêmes formes L2/ET (48 arbres profondeur5, feuille3, graines fixes). Le comptage de colonnes n'est pas une garantie d'égalité de degrés de liberté effectifs. Les 29 champs natifs sur chaque flux, originales C1–4, 11 familles typées et hypothèse H5 C4*=MaxLyapunov, C5*=reste C4 original, 15 sous-ensembles C1–4, tous ajouts/retraits individuels (un champ sur les trois flux ensemble) restent des vecteurs, pas moyenne inter-estimands. D1 grille non plate/D2 plateau qualifiés, autres numériques descriptifs, catégories séparées, dispersion DEV presque nulle désactivée, masques. Aucun changement de sens du monolithe. 336 batteries du principal +36 alias =372, aucune alerte warning capturée (les champs peuvent néanmoins être non estimables), les refus sont conservés. 
+864 classificateurs principaux, 108 variantes×2 cibles×4 modèles, 55296 probabilités réservées. Une trajectoire indépendante = une unité de décision/bootstrap. ET moyen 3 graines ; elles ne sont pas 3 répétitions physiques. Score constant de contrôle dérivé seulement prévalence DEV : D p=.729167→Brier .202257 et18 erreurs HELD ; waypoint p=.774194→.184742 et10 erreurs. 
+
+| Modèle | D Brier Ridge/ET | K strict avant D Ridge/ET |
+|---|---:|---:|
+| Simple | .28442/.20716 | .21127/.18230 |
+| Ordinal | .28768/.20641 | .24334/.20236 |
+| Multiaxes | .41344/.20273 | .24356/.19971 |
+| Graph | .29438/.20233 | .23988/.20123 |
+| Graph+29 | .34224/.20092 | .24329/.19485 |
+| Graph capacité appariée | .30384/.20038 | .24059/.19291 |
+| Graph+C1 | .34239/.20065 | .24065/.20076 |
+| Graph+C2 | .28363/.20648 | .24261/.19567 |
+| Graph+C3 | .29496/.20225 | .24163/.19933 |
+| Graph+C4 | .34107/.20302 | .24125/.20024 |
+| Graph+C4* | .30413/.20138 | .23919/.19973 |
+| Graph+C5* | .34330/.20241 | .24152/.19779 |
+
+**0/8 gates :** D simple→graph Ridge gain−.009959 IC[−.09623,.08083], ET+.004827 [−.009845,.02018] ; D graph→29 Ridge−.047858 [−.09705,−.003688], ET+.001409 [−.01094,.01512]. Waypoint simple→graph Ridge−.028607 [−.06754,.000051], ET−.018931 [−.03524,−.004257]; graph→29 Ridge−.003410 [−.009535,−.000161], ET+.006373 [−.000314,.01370]. Holm=1 pour sept gates, .017296 pour une détérioration au test des signes, pas de réussite. Aucune amélioration minimale .01 avec IC positif et Holm≤.05. Pour D ET simple/graph/29/capacité font tous18 erreurs (majorité) ; waypoint ces variantes Ridge/ET font tous10 erreurs (majorité). Le Brier de 29 est voisin de constante pour D ET, inférieur de seulement .00134 et graph_capacity est légèrement meilleur. Waypoint graph29 est moins bon que la constante, et la capacité appariée encore légèrement meilleure. Les résultats empêchent d'annoncer une détection de chemin améliorée dans ce banc. Les tables INDIVIDUAL_29.csv et FAMILIES.csv fournissent les ajouts/retraits exhaustifs et unités/estimands, fit JSON registre. 
+Comparaison H5 : C4* et C5* sont uniquement des candidats représentations, ne montrent pas une valeur spécifique confirmée. Les orientations laggées sont descriptives de l'association; le sens i→j n'est pas causalité, leurs valeurs sont calculées sur même préfixe. Pas de validation du seuil 4 ou d'une courbe logarithmique : n=256, w255 fixes, log(n) constant; multiplier d ou ajuster référence 2/4/8 modifie mathématiquement le signe. SUMMARY.json conserve les 360 cellules (2 estimateurs,3 flux,2 cibles,2 labels,3 références,5 transformations, soit 360) de signes dimensionnels individuels ; aucune moyenne de d. Ces cellules ne sont pas 360 tests indépendants.
+
+## 4. Transfert motif entièrement exclu (LOFO)
+256 ajustements supplémentaires pré-HELD, 8 motifs×4 variantes×2 cibles×4 modèles. Ajustement, imputation et normalisation DEV sans motif j ; test sur 8 groupes HELD du motif inconnu. Les 256 modèles sont estimables sur DEV (mais omission du bypass j2 laisse seulement 1 waypoint négatif, déséquilibre honnêtement conservé). Les cibles waypoint n'ont aucun label dans les motifs entièrement censurés. 2048 probabilités (incl ambiguïtés/censure), 64 groupes D et41 K strict qualifié. 
+| LOFO | D Ridge/ET(moy.) | Waypoint Ridge/ET(moy.) |
+|---|---:|---:|
+| Simple | .5642/.2844 | .2464/.2335 |
+| Graph | .4394/.2856 | .2460/.2268 |
+| Graph29 | .3985/.2954 | .2447/.2296 |
+| Graph capacité | .4491/.2757 | .2445/.2308 |
+
+LOFO est descriptif : 29 aide Ridge D sur un comparateur graph déjà faible, mais ET dégrade et la projection capacité appariée est meilleure ; performance nettement inférieure à constante. Waypoint pas de gain robuste. C'est un autre niveau de difficulté, sans adaptation aux motifs réservés et sans preuve de généralisation. 
+
+## 5. Alias prospectif (limite exacte)
+12 groupes indépendants, trois continuations après cutoff (censure, D bypass, K strict après cutoff puis D). Même préfixe et mêmes features exactement (incl 29) parce que les observations causales n'utilisent pas futur. Pour prédire D, comparer censure vs bypass ; pour prédire K avant D, comparer bypass vs prior ; toutes alternatives équiprobables dans ce témoin, pas une distribution universelle. Chaque modèle préfixe reçoit la même paire de features : 864 modèles×12 paires, **10 368 égalités de probabilités à l'octet**, chacun exactement12/24 erreurs, minimum irréductible50% sur ce banc. Brier minimal .25 pour posterior .5. Cela démontre pourquoi des mesures complémentaires après le cutoff ou des conditions précurseurs identifiables sont nécessaires. L'absence d'information avant cutoff ne prouve pas l'absence d'une vraie divergence future.
+ 
+## 6. Intégrité et limites
+Tous résultats négatifs et preuves brutes conservés. Source, protocole, amendement, modèles DEV pré-HELD et LOFO gelés ; sauvegarde privée confirmée par le parent. Rejeu froid 4 groupes + 1 alias 5/5 exactement, scores principaux/LOFO 5/5 SHA identiques, 55296 probabilités principales et 2048 LOFO reproduites. Aucun refit intégral indépendant revendiqué ; modèles pré-HELD effectivement vérifiés et utilisés. Pickles locaux préservés dans checkpoints DEV distincts sous SHA ; archive scientifique sans pickle préchargé, reconstruire localement. 

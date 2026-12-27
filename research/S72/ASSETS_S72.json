@@ -1,0 +1,71 @@
+{
+  "tag": "s72-nonlinear-pathways-evidence",
+  "publication_status": "planned_after_verification",
+  "assets": [
+    {
+      "axis": "A_paths",
+      "asset_id": "A_paths",
+      "name": "S72_A_Nonlinear_Paths_Public.zip",
+      "bytes": 4167350,
+      "sha256": "90037145c74d0f91a25cc2ce1030526996651aa45b9a3f6833a9f541a9bea336",
+      "members": 186,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s72-nonlinear-pathways-evidence/S72_A_Nonlinear_Paths_Public.zip",
+      "outcome": "0/8 portes; voie intermédiaire facultative construite",
+      "replay": "5/5 groupes et 5/5 scores exacts; 864 modèles principaux/256 LOFO",
+      "provenance": "Amendement technique et LOFO gelés avant HELD",
+      "evidence_type": "synthetic_evidence"
+    },
+    {
+      "axis": "B_graph",
+      "asset_id": "B_graph",
+      "name": "S72_B_Transitions_Full_Public.zip",
+      "bytes": 99336833,
+      "sha256": "4aae65b9d147ca81ba7d90827cb645298551384a4106093d8e38499412c6810f",
+      "members": 539,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s72-nonlinear-pathways-evidence/S72_B_Transitions_Full_Public.zip",
+      "outcome": "0/4 portes; H5 gain .000004891 sous seuil .005",
+      "replay": "39064 assertions et 2 groupes rejoués exacts",
+      "provenance": "Fit et partitions scellés avant HELD",
+      "evidence_type": "synthetic_evidence"
+    },
+    {
+      "axis": "C_cadence",
+      "asset_id": "C_cadence",
+      "name": "S72_C_Cadence_Memory_Public.zip",
+      "bytes": 4341409,
+      "sha256": "7de30ded361374bc7db3045a72fee28fe3d9d3c12888b9a0371be180f90d2bba",
+      "members": 21,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s72-nonlinear-pathways-evidence/S72_C_Cadence_Memory_Public.zip",
+      "outcome": "0/4 portes; alias de cadence/mémoire exacts",
+      "replay": "8/8 fichiers rejoués exacts",
+      "provenance": "Supplément exact secondaire après HELD; primaires intacts",
+      "evidence_type": "synthetic_evidence"
+    },
+    {
+      "axis": "D_reference",
+      "asset_id": "D_reference",
+      "name": "S72_D_Transition_Reference_Public.zip",
+      "bytes": 14300032,
+      "sha256": "631cf699f952fb450fb3ebafaaafc45248ca148b81f8a52e3f024ebdb57a1dcb",
+      "members": 33,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s72-nonlinear-pathways-evidence/S72_D_Transition_Reference_Public.zip",
+      "outcome": "P1–P3 non estimables; P4 0/8 équivalences",
+      "replay": "13/13 fichiers scientifiques exacts",
+      "provenance": "DEV h64 refusé avant réserve; aucune réparation",
+      "evidence_type": "synthetic_evidence"
+    },
+    {
+      "axis": "V_review",
+      "asset_id": "V_review",
+      "name": "S72_V_Independent_Audit_Public.zip",
+      "bytes": 26071,
+      "sha256": "d07787d26f46d57192c0820ac87da532ddb44c98c51e9550a806959f476e9439",
+      "members": 15,
+      "url": "https://github.com/FindPrint/TLog-Research-Archive/releases/download/s72-nonlinear-pathways-evidence/S72_V_Independent_Audit_Public.zip",
+      "outcome": "Contre-audit des bancs et limites",
+      "replay": "Audits A/B/D et contrôle entier C root; indépendants des ajustements",
+      "provenance": "Audit distinct, aucun nouveau fit ni réserve",
+      "evidence_type": "independent_audit"
+    }
+  ]
+}

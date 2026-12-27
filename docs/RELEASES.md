@@ -1,6 +1,10 @@
+# Releases — S72
+
+[Preuves S72](../research/S72/ASSETS.md) : release prévue après vérification, tag s72-nonlinear-pathways-evidence. Aucun changement de l’outil. [Conservation des 506 chemins S71](s72/PRESERVATION_S71.json), [baseline](s72/BASELINE_S71.sha256), vérification séparée par [verify_s72_preservation.py](../reproduce/verify_s72_preservation.py) avec le [ZIP codeload S71 immuable](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/b75e8472e6ae43096543cca0f278f065c57254d1).
+
 # Releases — S71
 
-[Preuves S71](../research/S71/ASSETS.md) : release prévue après vérification, tag s71-complexity-chaos-evidence. Aucun changement de l’outil. [Provenance](../research/S71/RECOVERY_INDEX_FR.md). [Conservation des 443 chemins S70](s71/PRESERVATION_S70.json), [baseline](s71/BASELINE_S70.sha256), vérification séparée par [verify_s71_preservation.py](../reproduce/verify_s71_preservation.py) avec le [ZIP codeload S70 immuable](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/0f51f92dd777a3f1adb754d401cddd65e391a272).
+[Preuves S71](../research/S71/ASSETS.md) : [release s71-complexity-chaos-evidence](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s71-complexity-chaos-evidence) publiée et vérifiée au [commit S71](https://github.com/FindPrint/TLog-Research-Archive/commit/b75e8472e6ae43096543cca0f278f065c57254d1), huit archives et manifeste retéléchargés conformes à l’octet; 506 fichiers Git exacts. [CI PR](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/52129770239), [push](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/52129830342), [main](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/52130366997) et [tag](https://github.com/FindPrint/TLog-Research-Archive/actions/runs/52130667295) réussies, y compris contrôle historique S45. Aucun changement de l’outil. [Provenance](../research/S71/RECOVERY_INDEX_FR.md). [Conservation des 443 chemins S70](s71/PRESERVATION_S70.json), [baseline](s71/BASELINE_S70.sha256), vérification séparée par [verify_s71_preservation.py](../reproduce/verify_s71_preservation.py) avec le [ZIP codeload S70 immuable](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/0f51f92dd777a3f1adb754d401cddd65e391a272).
 
 # Releases — S70
 

@@ -1,0 +1,2 @@
+# Contrôle indépendant exact de S72-C
+Le script et le résultat sont les fichiers exacts produits séparément par la synthèse. Pour reproduire, télécharger l'archive scientifique S72-C de la release prévue dans le dossier voisin `C_cadence/`, puis exécuter `python root_audit/audit_c_exact.py` depuis S72. L'archive n'est pas un fichier Git et le contrôle n'est pas un rejeu statistique complet. Les corrections secondaires de l'oracle, sans modification des résultats HELD, sont documentées dans le rapport de C.

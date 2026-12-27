@@ -2,9 +2,9 @@
 
 [Rapport](README_S71.md) · [Périmètre](S71_SCOPE_FR.md) · [Provenance des reprises](RECOVERY_INDEX_FR.md) · [Notes d’audit](AUDIT_NOTES_FR.md) · [SHA-256](ASSETS_S71.sha256) · [JSON](ASSETS_S71.json)
 
-Liens prévus après vérification de la [release S71](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s71-complexity-chaos-evidence). Les ZIP restent hors du Git courant et ne sont pas requis par le monolithe.
+Les huit archives et le manifeste ont été publiés et vérifiés à l’octet dans la [release S71](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s71-complexity-chaos-evidence). Le tag vise exactement le [commit S71](https://github.com/FindPrint/TLog-Research-Archive/commit/b75e8472e6ae43096543cca0f278f065c57254d1). Les ZIP restent hors du Git courant et ne sont pas requis par le monolithe.
 
-| Axe | Archive prévue | Octets | Fichiers | Résultat | Rejeu / provenance |
+| Axe | Archive publiée | Octets | Fichiers | Résultat | Rejeu / provenance |
 |---|---|---:|---:|---|---|
 | A_dynamics | [S71_A_Dynamics_Complexity_Chaos_Public.zip](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s71-complexity-chaos-evidence/S71_A_Dynamics_Complexity_Chaos_Public.zip) | 4864500 | 167 | 2/8 portes ET chaos et divergence; aucune spécificité H5 | 5/5 groupes et sorties score exactes; pas de rejeu fit complet ; Protocole reconstruit; gel original non certifié exact |
 | B_R1 | [S71_B_R1_Complexity_Public.zip](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s71-complexity-chaos-evidence/S71_B_R1_Complexity_Public.zip) | 6975854 | 27 | 0/4 portes; H5 non adopté | 10/10 JSON exacts ; Nouvelle campagne après perte B initial |

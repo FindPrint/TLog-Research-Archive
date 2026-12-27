@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne scientifique : S71. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne scientifique : S72. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
 
@@ -12,7 +12,7 @@
 | Guide du monolithe | [GUIDE V3.2.5](docs/current/GUIDE_V3_2_5_FR.md) |
 | Théorie originale | [Texte original](theory/TLog_Theorie_Originale.txt) · [V2.4](theory/TLog_Theorie_V24.txt) |
 | Archive historique complète S66 | [Release S66](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) · [ZIP épinglé](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/efae97b02e8db79891c33d49a8e00188cff0c6e1) |
-| Résultats et limites | [Rapport S71](research/S71/README_S71.md) · [Preuves S71](research/S71/ASSETS.md) · [Rapport S70](research/S70/README_S70.md) · [Preuves S70](research/S70/ASSETS.md) · [Rapport S69](research/S69/README_S69.md) · [Preuves S69](research/S69/ASSETS.md) · [Rapport S66](research/S66/README_S66.md) · [Synthèse S01–S66](docs/s67/SYNTHESIS_S01_S66_FR.md) |
+| Résultats et limites | [Rapport S72](research/S72/README_S72.md) · [Preuves S72](research/S72/ASSETS.md) · [Rapport S71](research/S71/README_S71.md) · [Preuves S71](research/S71/ASSETS.md) · [Rapport S70](research/S70/README_S70.md) · [Preuves S70](research/S70/ASSETS.md) · [Rapport S69](research/S69/README_S69.md) · [Preuves S69](research/S69/ASSETS.md) · [Rapport S66](research/S66/README_S66.md) · [Synthèse S01–S66](docs/s67/SYNTHESIS_S01_S66_FR.md) |
 | Rejouer une campagne | [Registre](experiments/INDEX.csv) · [Procédure](docs/REPRODUCTION.md) · [Données et accès](DATA_AVAILABILITY.md) |
 
 Ne pas cloner toute l'archive pour utiliser l'outil. Le fichier .py est exécutable seul avec Python 3.10+, NumPy et SciPy installés. Le kit ZIP n'est ni une dépendance du monolithe ni un autre moteur. Les anciens codes sont des références historiques.
@@ -29,11 +29,17 @@ SHA-256 du monolithe : `e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5
 
 **S68 : correctif logiciel, pas une nouvelle campagne scientifique.** Résolution non qualifiée refusée, aucune frontière admissible inventée sur un support brut insuffisant, contrôle des lignes CSV manquantes et de DEV/HELD identique, décision Exact4 rationnelle exacte dans une enveloppe budgétaire et qualification explicite de l’approximation/sous-flux au-delà. [Rapport technique](docs/s68/README.md) · [Contre-audit indépendant R3](docs/s68/REPORT_R3_FR.md). La [V3.2.4 historique](archive/monoliths/TLog_V3_2_4_Universel_Candidate.py) reste intacte; sa [release originale](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.4-candidate) demeure disponible.
 
+## S72 — chemins non linéaires et transitions
+
+Les chemins contrôlés comportent des détours, contournements et passages censurés : A et B ne démontrent pas de hiérarchie linéaire universelle. A 0/8 portes, 336 batteries principales +36 alias; B 0/4, les graphes dirigés et triplets ne surpassent pas les axes simples, H5 gagne seulement .000004891 contre H4 (marge .005). C 0/4 portes; des cadences différentes effacent ou inversent une orientation et les interactions de triplets peuvent rester invisibles par paire. D trois composites prospectifs non estimables (aucun passage h64 en DEV), et 0/8 équivalences à 4 autour des véritables transitions du contrôle. Aucun nouveau régime, ordre imposé, chaos/complexité ou référence universelle ne sont établis. C4 originale reste intacte; nul est une qualification, non une phase.
+
+[Rapport](research/S72/README_S72.md) · [Témoins analytiques](research/S72/S72_EXACT_WITNESSES.json) · [Archives prévues](research/S72/ASSETS.md). C4 originale, V3.2.5, théorie et tests historiques inchangés.
+
 ## S71 — complexité, chaos, criticité et qualification
 
 Les 29 champs produisent deux gains confirmatoires locaux dans S71-A pour chaos borné et divergence construite (ExtraTrees), mais aucune classe de chaos autonome ni spécificité T_log démontrée. S71-B-R1 passe 0/4 portes; complexité structurale, débit d'information, criticité et chaos ne forment pas automatiquement un ordre exclusif. S71-C retrouve un gain local H5 de .002392 sur H4, sous sa marge .005 et sans qualification globale du taux de fausses alertes. S71-D-R1 passe 2/10 portes d'équivalence méthodologique locale, pas la précision/calibration; référence 4 non universelle. Les partitions H5 sont différentes, la C4 originelle reste intacte, et nul/qualification n'est pas une phase. L'audit B-R1 précise que les poids quadratiques 4 vs5 ne comparent pas uniquement la topologie. Les limites de récupération après incident sont explicites.
 
-[Rapport](research/S71/README_S71.md) · [Provenance des reprises](research/S71/RECOVERY_INDEX_FR.md) · [Archives prévues](research/S71/ASSETS.md) · [Notes d’audit](research/S71/AUDIT_NOTES_FR.md). C4 originale, V3.2.5, théorie et tests historiques inchangés.
+[Rapport](research/S71/README_S71.md) · [Provenance des reprises](research/S71/RECOVERY_INDEX_FR.md) · [Archives publiées](research/S71/ASSETS.md) · [Notes d’audit](research/S71/AUDIT_NOTES_FR.md). C4 originale, V3.2.5, théorie et tests historiques inchangés.
 
 ## S70 — rotation, oscillations et familles dynamiques
 
