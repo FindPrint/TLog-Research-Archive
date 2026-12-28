@@ -1,0 +1,511 @@
+=======================================================================
+LE PARAMÈTRE DE TENSION LOGARITHMIQUE — T_log
+Hypothèse de travail H8 : six axes dynamiques et deux qualifications
+Synthèse théorique candidate C1–C8, état des validations S75
+=======================================================================
+
+Projet : TagPrint / TLog – UNIVERSAL_LOG
+Date : 27 décembre 2026 (heure de Toronto)
+Statut : proposition de révision théorique, non validée comme loi
+universelle, non intégrée au moteur universel. Préparée à partir des
+formulations de l'auteur et des campagnes S70–S75.
+Outil de référence inchangé : TLog_V3_2_5_Universel_Candidate.py
+SHA-256 : e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc
+Commit public S75 : 1341f91739ea478d60523a1168498a4e202d2d5f
+
+Ce texte constitue une nouvelle hypothèse distincte. Il ne remplace ni le
+texte originel TLog ni sa version V2.4, ni le texte harmonisé C1–C5 de
+l'auteur. Il ne faut pas confondre les identifiants des familles du
+registre logiciel historique avec ceux des rubriques H8.
+
+RÉSUMÉ
+
+La tension logarithmique T_log mesure une distance dimensionnelle à une
+référence multipliée par un logarithme de taille. La théorie propose de
+confronter plusieurs observations plutôt que de réduire arbitrairement
+leurs désaccords à une dimension unique. Les campagnes de falsification
+ont établi des limites : la dimension géométrique et la dynamique ne sont
+pas équivalentes, un désaccord d'estimateurs peut être construit par
+l'observation, et une absence apparente de signal peut provenir d'une
+information insuffisante. H8 sépare les axes de confinement, de
+saturation-rugosité, de criticité-transition, de ralentissement-réponse,
+de complexité et de chaos. Deux couches transversales spécifient le nul
+statistique (C7) et la qualification métrologique (C8). Ces huit
+rubriques peuvent se combiner sur plusieurs échelles ; elles ne
+constituent pas huit états exclusifs ni un ordre linéaire obligatoire.
+
+1. FORMULATION MATHÉMATIQUE ET DOMAINE
+
+Formule originale :
+    T_log(n,d) = (d - 4) ln(n).
+
+Forme de sensibilité expérimentale :
+    T(d,r,n) = (d - r) ln(n).
+La référence r = 4 est conservée comme hypothèse historique. Les
+références alternatives, notamment 2 et 8, sont des contrôles de
+falsification, non des substitutions silencieuses.
+
+Convention originale (n > 1) :
+    d < 4 : signe négatif, candidat saturation/confinement;
+    d = 4 : signe nul, candidat équilibre/criticité;
+    d > 4 : signe positif, candidat divergence.
+Ces interprétations sont des hypothèses à tester, non des implications
+mathématiques sur la stabilité, l'énergie, la transition ou le chaos.
+À n = 1, T vaut zéro quel que soit d : aucune discrimination possible.
+Une taille physique doit être rendue sans dimension (L/L0, N/N0 selon
+le modèle). Ne pas remplacer le nombre d'observations n par un nombre
+effectif ou un volume physique sans expliciter précisément le changement.
+
+Distinction des grandeurs :
+    D : dimension spatiale ou ambiante du modèle physique;
+    d : dimension effective selon une définition géométrique précise;
+    d_j : estimation de l'estimand j, avec son type et son support;
+    m : dimension de plongement; tau : délai réellement choisi;
+    n_brut : nombre de lectures physiques ou de lignes;
+    n_utilisé,j : support effectivement employé par l'estimateur;
+    n_eff : taille statistique effective si définissable pour un estimand;
+    L : taille physique, w : durée de fenêtre, dt : cadence;
+    r : référence dimensionnelle, fixée ou testée séparément.
+
+Les unités doivent rester cohérentes. Les comptages, entropies,
+exposants, p-valeurs et indicatrices catégorielles ne sont pas des
+dimensions interchangeables. On ne calcule T_log qu'avec un d dont la
+définition et le support conviennent à l'interprétation visée. Un champ
+manquant ne reçoit pas artificiellement d = 0. Une dimension cible ne
+peut pas être obtenue en moyennant des grandeurs d'unités différentes.
+
+Identités de doublement et de division :
+    T(d,r,2n)   = T(d,r,n) + (d-r) ln(2).
+    T(d,r,n/2)  = T(d,r,n) - (d-r) ln(2), pour n/2 > 1.
+    T(2d,r,n)   = T(d,r,n) + d ln(n).
+    T(d/2,r,n)  = T(d,r,n) - (d/2) ln(n).
+    T(d,2r,n)   = T(d,r,n) - r ln(n).
+    T(d,r/2,n)  = T(d,r,n) + (r/2) ln(n).
+Ces relations sont des contrôles algébriques. Doubler la valeur numérique
+d ne signifie pas doubler la dimension physique d'un système. À d et r
+fixes, le signe pour n > 1 ne dépend que de d-r. Augmenter le nombre de
+points change mécaniquement l'amplitude, pas la classe de signe. En
+pratique d_j peut changer avec le support n,w,m,dt : cette variation
+doit être mesurée séparément du facteur ln(n).
+
+Pour des paires à n et r communs, (d-r), (d-r)ln(n), (d-r)sqrt(n) et
+(d-r)n donnent le même ordre. Tester la contribution du logarithme
+exige donc plusieurs tailles indépendantes, des cibles pertinentes,
+des comparateurs à fonction de taille alternative, et une réserve de
+tailles non utilisées pour ajuster le modèle.
+
+La référence 4 possède une interprétation particulière dans le
+changement d'échelle canonique d'un couplage quartique, si d désigne
+la dimension spatiale et n=L/L0. Ce lien est conditionnel au modèle :
+il ne justifie pas d=4 pour tout estimateur ou domaine. À D=4 le
+terme canonique s'annule, alors que des corrections logarithmiques
+liées à la dynamique du couplage marginal peuvent subsister.
+
+2. HUIT RUBRIQUES, SIX AXES NON EXCLUSIFS
+
+C1 — CONFINEMENT, RÉTENTION, FUITE ET RETOUR
+
+Question : le système reste-t-il borné dans une métrique, un domaine et
+un horizon définis ? Peut-il revenir après une perturbation ?
+
+Observables candidates :
+    - étendue physique et enveloppe de confinement;
+    - temps de premier passage, temps de retour, probabilité de sortie;
+    - croissance du déplacement quadratique ou d'une norme pertinente;
+    - taux de retour après perturbation contrôlée, lorsque mesurable.
+La stabilité locale et le bornage global sont des propriétés différentes.
+Un attracteur chaotique peut être borné. Une trajectoire finie sans
+sortie ne prouve pas un bornage permanent. Une dimension de support,
+même exactement connue, ne certifie pas le confinement.
+
+C2 — SATURATION, RUGOSITÉ ET STRUCTURE DE BASE
+
+Question : la géométrie de l'observation, son ordre et son amplitude
+indiquent-ils un plancher, une saturation ou une structure répétitive ?
+
+Famille historique pilote (sept champs de C1 historique) :
+    Higuchi, Katz, Petrosian, Sevcik, BoxCounting, DFA_Dim,
+    PermutationEntropy.
+Les six premiers sont des mesures de géométrie/rugosité ou des
+approximations dimensionnelles sous hypothèses ; l'entropie permutée
+mesure l'ordre des motifs, pas une dimension de Hausdorff. Certains
+estimateurs de courbe ont un support typique voisin de [1,2], mais
+leur signe relativement à 4 peut relever de leur construction, et
+non de l'état du système. L'amplitude brute, une normalisation commune
+pré/post et la forme normalisée séparément doivent rester distinctes.
+Une saturation physique exige un plateau, une borne, une loi de
+réponse ou un mécanisme défini : la seule rugosité n'en est pas la preuve.
+
+C3 — CRITICITÉ, GÉOMÉTRIE DES TRANSITIONS
+
+Question : un changement de structure, une transition ou un passage
+est-il détectable à une échelle physique et un contrôle définis ?
+
+Famille historique pilote (cinq champs de C2 historique) :
+    CorrelationD2, InformationD1, TwoNN, VisibilityGraph, FisherInfo.
+Grassberger–Procaccia est une méthode de calcul de D2, non un sixième
+estimand. La dimension de corrélation peut exiger un plateau et des
+conditions de support ; aucun plateau implique abstention.
+D1, TwoNN, D2, graphes et information ne sont ni identiques ni
+automatiquement des mesures du même phénomène. La proximité à 4 ne
+prouve pas une transition critique. Un vrai point critique doit être
+qualifié indépendamment (paramètre de contrôle, susceptibilité ou
+autres observables de domaine, échelle finie, dynamique de transition).
+Une rupture discrète, une dérive, une bifurcation et une transition de
+phase ne sont pas synonymes.
+
+C4 — CRITICITÉ, RALENTISSEMENT ET RÉPONSE
+
+Question : la dynamique de réponse et ses temps caractéristiques
+changent-ils, indépendamment d'une rupture observée ?
+
+Observables candidates :
+    - taux de relaxation, temps de corrélation physique;
+    - autocorrélation à délai fixé, sous les hypothèses adéquates;
+    - susceptibilité, réponse impulsionnelle ou à perturbation;
+    - variance ou longueur de corrélation, si pertinentes au domaine.
+L'autocorrélation seule peut être modifiée par une rupture de niveau,
+une dérive ou un instrument. Un ralentissement peut précéder, suivre
+ou ne jamais accompagner une transition. Une susceptibilité mesurée
+n'est pas une dimension. C3 et C4 restent séparées et croisées.
+Les 29 champs historiques ne disposent pas d'un estimand direct et
+universel de confinement C1 ou de ralentissement physique C4 ;
+certaines mesures servent de proxys, qui doivent être qualifiés.
+
+C5 — DYNAMIQUE-COMPLEXITÉ, DEGRÉS DE LIBERTÉ ET ORGANISATION
+
+Question : quelle structure géométrique, informationnelle, modale ou
+multiscalaire échappe à une observation trop simple ?
+
+Famille historique pilote (six champs de C3 historique) :
+    LevinaBickel, PCAIntrinsic95, LocalPCA, GraphDimension,
+    MFA_Dim, LZ76_Witness.
+Les estimateurs de voisinage, de sous-espaces, de graphes et de
+description n'estiment pas nécessairement la même quantité. Le
+nombre de composantes PCA dépend notamment de la règle de variance,
+de la métrique et de l'échelle des variables. LZ76 est un témoin
+algorithmique, pas la complexité exacte de Kolmogorov. Le plafond
+numérique du plongement n'est pas une découverte de la dimension
+physique. Complexité élevée n'implique pas chaos, et une dynamique
+chaotique peut avoir une dimension géométrique basse.
+
+C6 — CHAOS ET DIVERGENCE DYNAMIQUE
+
+Question : existe-t-il une expansion dynamique ou une sensibilité
+aux conditions initiales, qualifiée dans une métrique et un temps
+physique spécifiés ?
+
+Famille historique pilote de onze champs (C4 historique) :
+    SpectralBeta, SpectralR2, SpectralDimension,
+    SpectralDimensionBruteInfo, SpectralRegime, Hurst, HurstRS_Raw,
+    SampleEn, MaxLyapunov, MultifractalDeltaAlpha, SingularityFmax.
+Cette affectation est une carte expérimentale, pas l'affirmation que
+ces onze champs mesurent le chaos. Le spectre, Hurst, les entropies et
+la multifractalité décrivent des propriétés temporelles ou
+structurelles; SpectralR2 et SpectralRegime qualifient ou décrivent
+le modèle spectral. MaxLyapunov est un proxy plus directement
+dynamique, mais son estimation temporelle finie doit être confrontée
+à des trajectoires voisines, à un contrôle de bruit et de continuité,
+à une échelle de temps connue et à des hypothèses de reconstruction.
+L'expansion locale d'une perturbation, la croissance sans borne, la
+divergence trajectorielle et le chaos déterministe sont à distinguer.
+Sur une dynamique de rotation, distinguer rotation régulière,
+rotation avec diffusion, expansion locale ou contraction, et chaos.
+Une rotation sans chaos et un chaos borné peuvent partager un support
+géométrique. Une valeur positive de MaxLyapunov sur un mélange
+observé ne démontre pas le signe de l'exposant du mécanisme latent.
+
+C7 — HYPOTHÈSES NULLES, RÉFÉRENCE STATISTIQUE TRANSVERSALE
+
+Question : quelle hypothèse précise les valeurs observées permettent
+de rejeter, à quel niveau et sur quel support ?
+
+Familles candidates :
+    - permutation : conservation des valeurs, destruction de leur ordre;
+    - bruit blanc : modèle IID dans une loi déclarée ;
+    - AR(1)/ARMA : dépendance linéaire stationnaire spécifiée ;
+    - IAAFT : substituts préservant approximativement distribution et
+      spectre, selon convergence et hypothèses du modèle ;
+    - fGn et fBm à H défini : modèles distincts, pas des nuls universels ;
+    - rééchantillonnage par blocs, quand stationnarité et support le
+      permettent (pour l'incertitude, non interchangeable avec un nul) ;
+    - nuls de périodicité, dérive, capteurs communs et dépendance
+      conditionnelle adaptés à la question posée.
+Chaque nul spécifie ce qu'il conserve, ce qu'il détruit, l'alternative,
+la statistique et le support. La statistique observée et les substituts
+doivent utiliser les mêmes règles, fenêtres, plongements et sélection
+de seuils lorsque la calibration l'exige.
+
+Pour B substituts échangeables sous le nul, une convention de test
+unilatéral par rang est p = (1 + nombre de scores nuls >= score observé) /
+(B+1). Les égalités, la direction et les tests bilatéraux doivent être
+fixés à l'avance. Ne jamais extrapoler une précision supérieure à la
+résolution des substituts sans une justification distincte.
+La famille globale doit tenir compte des fenêtres, axes et moteurs
+scannés, par exemple avec une statistique maximum et un protocole
+de calibration par groupe, ou une correction explicitement adaptée
+au contrôle de multiplicité visé.
+
+Rejeter le nul de constance du capteur ne signifie pas rejeter le
+nul de constance physique. Ne pas rejeter un nul n'établit ni sa vérité,
+ni une absence d'effet. C7 n'est ni une dimension d_null universelle
+ni un régime physique.
+
+C8 — MÉTROLOGIE, OBSERVABILITÉ, IDENTIFIABILITÉ
+
+Question : la mesure et le protocole permettent-ils de distinguer
+les mécanismes associés à une conclusion précise ?
+
+Contrats :
+    - qualification des unités, horodatages, cadence, durée et support;
+    - résolution instrumentale, dispersion résolue, saturation de capteur,
+      lacunes, doublons, bruit et transformations d'observation;
+    - cohérence de la géométrie, plongement m/tau, exclusion Theiler,
+      support comparé entre réel, substituts et bootstraps;
+    - définition de la population, des flux, des réplications indépendantes,
+      du contrôle et du contexte ; distinction entre mesures répétées
+      et capteurs complémentaires ;
+    - invariance attendue (selon l'estimand) aux unités, permutations
+      quand l'ordre est arbitraire, décalages, recalages et observations
+      redondantes ; sensibilité déclarée lorsqu'elle est légitime ;
+    - estimation résolue, zéro valide, dispersion inférieure à la
+      résolution, hors support d'apprentissage, non estimable ;
+    - qualification de l'identifiabilité et de la précision pour
+      l'effet cible ; décision d'abstention indépendante du signe T_log.
+Un calcul peut être numérique sans être admissible pour une attribution
+physique. Un refus est une sortie scientifique distincte d'une absence
+de phénomène. Une grande matrice de rang numérique complet peut être
+mal conditionnée et insuffisamment résolue. Une calibration déclarée
+doit être testée indépendamment si elle fonde l'attribution.
+
+Exemple analytique :
+    A = theta + g
+    B = theta + c*g
+où theta représente un effet physique et g un effet instrumental.
+    c = 1 : les deux capteurs ont une réponse redondante. Le couple
+    (theta=2,g=0) et (theta=0,g=2) donne la même observation;
+    aucune méthode ne peut les distinguer à partir de ces mesures.
+    c = 0 : le second capteur mesure theta directement, à calibration
+    et précision suffisantes.
+    c proche de 1 : le système peut avoir un rang algébrique complet
+    sans précision suffisante pour la décision.
+    c déclaré 0 mais réel 1 : une qualification erronée peut produire
+    une fausse attribution avec forte confiance.
+Cet exemple ne constitue pas une théorie physique générale ; il
+fournit un obstacle falsifiable à toute prétention d'universalité
+sans hypothèses d'acquisition et de calibration.
+
+3. REGISTRE DES 29 CHAMPS ET EXCLUSIONS
+
+La répartition historique H4 reste exactement 7 + 5 + 6 + 11 = 29.
+La carte expérimentale littérale H8 propose leur rangement C2–C3–C5–C6,
+avec C1 et C4 supplémentaires et C7/C8 transversaux. Le code actuel
+V3.2.5 ne modifie pas ces identifiants historiques.
+
+DANCo, l'homologie persistante et la complexité exacte de Kolmogorov
+sont des exclusions nommées du registre actuel, non des placeholders.
+Grassberger–Procaccia est une implémentation de D2, pas une nouvelle
+dimension indépendante. Plusieurs champs résultent de dépendances
+algébriques exactes (Hurst lié à DFA_Dim dans le contrat correspondant,
+SpectralDimensionBruteInfo dérivée de SpectralBeta) ou de fits communs.
+Ils ne doivent pas être comptés comme autant de confirmations
+indépendantes. Une autre carte par estimands compatibles peut être
+testée, sans remplacer la carte historique ni masquer le statut
+numérique de chaque champ.
+
+4. GRAMMAIRE, TRIANGULATION ET NON-CONVERGENCE
+
+La grammaire originelle saturation-criticité-divergence demeure une
+hypothèse interprétative. H8 admet une combinaison d'états non
+exclusifs, au lieu de forcer une classification mono-axiale.
+
+Voie 1 — Loupe de surface.
+Une projection et un estimand déclaré fournissent une description
+locale et éventuellement une tension relative à la référence.
+Risque : ne pas observer une transition latente ou mesurer surtout
+le comportement du capteur.
+
+Voie 2 — Triangulation d'échelle.
+Conserver les 29 champs qualifiés, leurs familles, leurs intervalles et
+les modèles nuls propres. La triangulation est une confrontation,
+pas une moyenne de dimensions. Les désaccords bruts entre
+quantités non commensurables ne sont pas directement des écarts
+dimensionnels. On compare chaque mesure sur son support et à son
+propre nul. Des contrastes de rangs ou de scores calibrés peuvent
+être étudiés, puis comparés à leurs désaccords attendus sous nul.
+La normalisation doit être apprise uniquement en développement,
+les états non estimables conservés et les dépendances documentées.
+
+Voie 3 — Loupe relationnelle et multiscalaire (exploratoire).
+Examiner les relations entre rubriques, fenêtres, instruments, seuils
+et contextes. Mesurer les interactions directes, indirectes et
+conditionnelles dans les deux sens, ainsi que les boucles et les
+interactions à plusieurs facteurs. Distinguer la possibilité de
+meilleure prédiction de l'identification causale. Un gain par
+conditionnement peut provenir d'une cause commune, d'un médiateur,
+d'un collidant, d'un artefact ou d'une mesure complémentaire.
+
+Une représentation vectorielle peut conserver les coordonnées et
+les contradictions, mais la projection vers un seul T_log ou une
+norme résultante exige une métrique justifiée pour les estimands
+comparables, une calibration, une validation indépendante et une
+mesure explicite de l'incertitude. Aucune somme d'ancres hétérogènes,
+aucune orientation angulaire arbitraire et aucune pondération ne
+doivent être déclarées physiquement vraies par leur seule forme.
+
+Si C = f(X,D_cal) est un contraste déterministe des estimateurs X
+et des paramètres de calibration D_cal, alors l'information
+conditionnelle I(Y;C | X,D_cal)=0. Un contraste peut néanmoins être
+une représentation facilitant l'apprentissage ou l'abstention
+à capacité finie. Un nouvel instrument peut apporter une information
+supplémentaire ; il ne faut pas confondre ces deux mécanismes.
+
+5. ORDRE NON LINÉAIRE ET TOMOGRAPHIE DES ÉCHELLES
+
+H8 ne postule ni C1→C2→C3→C4→C5→C6, ni un ordre inverse obligatoire.
+Orientations à tester entre court, intermédiaire et long terme :
+    court→court, court→intermédiaire, court→long ;
+    intermédiaire→court, intermédiaire→intermédiaire, intermédiaire→long ;
+    long→court, long→intermédiaire, long→long.
+Chaque origine temporelle t et horizon h doivent être explicites.
+Une fenêtre longue peut expliquer a posteriori une anomalie locale,
+mais ne doit pas contenir des observations futures si l'objectif est
+de prévoir. Ne pas présenter une relation rétrospective comme une
+anticipation causale. Comparer la même durée et le même nombre de
+lectures lorsque ces contraintes sont possibles, ou tracer leur
+compromis lorsqu'elles ne le sont pas.
+
+Tester les évolutions avant/autour/après un seuil, les ruptures
+multiples, les passages directs et indirects ainsi que les chemins
+censurés. Évaluer les interactions non linéaires de paires, triplets
+et ordres supérieurs contre des comparateurs simples, des pseudo-
+partitions et les effets communs. L'atlas conserve chaque mesure et
+son état ; aucune dimension globale n'est fabriquée par moyenne.
+
+6. EXEMPLES DE FALSIFICATION ET BILAN S75
+
+S74 démontre que renommer une partition sans modifier les entrées,
+les règles ni les poids conserve exactement les sorties. Sur une
+réserve synthétique, l'acquisition complémentaire apporte un gain
+local, sans établir la spécificité H7. La géométrie de transition
+et le ralentissement présentent notamment des comportements distincts.
+
+S75-A : 13 824 groupes indépendants, 27 648 décisions appariées.
+H7 fusionnée et H8 typée, à règles et entrées identiques, ont des
+décisions identiques. H8 détaille les motifs de refus. Couverture
+16,67 %, risque parmi les décisions admissibles 5,03 %; le risque
+33,70 % de C7 seule correspond à une couverture de 100 %, donc la
+différence n'est pas un gain à couverture égale. Le critère de
+fausses alertes par strate échoue. 3/4 critères, dont deux structurels.
+
+S75-B : 64 configurations HELD indépendantes, 64 DEV et 32 REF,
+480 batteries demandées (dont refus déclarés), 177 fits, 203 904
+probabilités réservées auditées. 0/4 portes. Le modèle simple bat
++29 dans neuf combinaisons fenêtre/horizon. À orientation primaire,
+Brier simple 0,23824 et +29 0,30025; la famille C6 a un gain local
+descriptif sur le témoin artificiel de chaos (0,229→0,202→0,173
+avec rangs C7). Ce gain n'est pas une confirmation, et l'exposant
+estimé du mélange ne certifie pas le mécanisme latent. Le plan
+compare des proxys, pas six vérités physiques universelles.
+
+S75-C : 1 024 groupes indépendants, budget de lecture égal.
+Sur 256 perturbations purement instrumentales, le nul de constance
+du capteur A est rejeté 256/256. La mesure complémentaire bien
+calibrée réduit les fausses attributions physiques à 9/256.
+Une calibration erronée les remonte à 256/256. La porte de fausses
+alertes stationnaires échoue néanmoins (18/256, Wilson supérieur
+0,10839 > 0,10). 4/5 portes, aucune adoption globale.
+
+S75-D : 72 groupes, 4 536 vues appariées, 54 batteries natives.
+Même dimension d=4 pour des diffusions bornées et libres.
+T_log calculé sur le d exact vaut zéro, mais les taux de relaxation
+de deux systèmes bornés sont distincts (pi²/(2L²) vs 2pi²/L²).
+Le rapport 4 provient ici de leurs fréquences spatiales, non de la
+dimension critique. Changer m=8 vers m=4 inverse la catégorie autour
+de 4 dans 72/72 cas périodiques, sans changer le processus.
+0/6 portes descriptives ; m/tau documentés séparément de la porte
+agrégée n,w. Les différences de dimension, de dynamique et de
+géométrie d'observation sont explicitement conservées.
+
+S75-V : contre-audit indépendant, recomputation et rejeux exacts
+sur les objets annoncés, sans ajustement HELD. Les chiffres ci-dessus
+proviennent de modèles synthétiques et d'arguments analytiques; ils
+ne sont pas des mesures physiques expérimentales de mécanismes
+nouveaux. Ils ne démontrent ni l'universalité de la référence 4,
+ni un détecteur de huit classes, ni un bénéfice général des 29 champs.
+
+7. CRITÈRES SCIENTIFIQUES POUR L'ADOPTION
+
+Avant de modifier le moteur universel :
+    a) définir la vérité mesurable et les alternatives concurrentes ;
+    b) geler orientations, critères de calibration et de rejet ;
+    c) assurer suffisance statistique et indépendance des groupes ;
+    d) comparer aux méthodes simples, aux regroupements aléatoires,
+       aux observables de domaine et aux mêmes mesures sans T_log ;
+    e) tester faux positifs par famille et globalement, puissance
+       y compris refus, couverture, risque sélectif et incertitude ;
+    f) répliquer sur nouveaux mécanismes et instruments ;
+    g) valider le code, ses entrées, sa portabilité et sa provenance.
+Une version logiciel techniquement vérifiée ne valide pas la théorie.
+Un hachage vérifie des octets, pas le bien-fondé des hypothèses.
+
+8. PROGRAMME PROPOSÉ POUR S76 (NON LANCÉ)
+
+Priorité : distinguer C6 chaos réellement dynamique et chaos apparent
+produit par l'observateur, en reliant C8 à une calibration indépendante.
+
+A — mécanismes contrôlés : rotations non chaotiques, cartes
+chaotiques bornées, expansion locale non chaotique, bruit et mélanges,
+à support géométrique et durée comparables. Utiliser une vérité
+dynamique indépendante (exposant tangent mesuré dans le modèle,
+contrôle de perturbations ou taux de retour), et des comparateurs
+simples. Prévoir alias exacts, changements d'instruments, m/tau,
+résolution et échelles court/moyen/long.
+
+B — validation C7/C8 : nuls spécifiés avant réserve; qualification
+de leur adéquation et mesure séparée de rang/précision. Comparer
+C7 seul, C8 + C7 et un comparateur par confiance à couverture égale.
+Mesurer le coût d'abstention et l'acquisition indépendante à budget
+égal, incluant la calibration erronée. Ne pas choisir les seuils
+après observation du test.
+
+C — référence 4 : étudier la relation entre dimension physique,
+dimension estimée et dynamique uniquement lorsque ces grandeurs sont
+définies séparément. Tester les variations r=2,4,8, n, w, m et la
+taille physique avec contrôles ×2/÷2, et alternatives au logarithme.
+
+Décision d'adoption : aucune adoption tant que les critères
+prospectifs et la réplication indépendante ne sont pas satisfaits.
+La version V3.2.5 reste l'unique outil autonome de référence. H8
+est une proposition de théorie séparée des expériences et du code.
+
+CONCLUSION
+
+La tension entre mesures, familles et échelles n'est pas un nouveau
+principe physique par définition. Sa valeur scientifique potentielle
+est de qualifier la structure observée, de révéler un désaccord
+au-delà de celui attendu par le nul, et de signaler l'information
+manquante ou une acquisition nécessaire. C1–C8 est une carte de
+questions falsifiables non exclusives, avec une séparation stricte
+entre dynamique, nul statistique et observabilité. Cette prudence
+préserve l'intuition de l'auteur et expose la théorie à la
+falsification plutôt que de fabriquer une confirmation.
+
+SOURCES INTERNES ET REPRODUCTIBILITÉ
+
+Théorie historique publique, inchangée :
+https://github.com/FindPrint/TLog-Research-Archive/blob/1341f91739ea478d60523a1168498a4e202d2d5f/theory/TLog_Theorie_Originale.txt
+Version V2.4 historique :
+https://github.com/FindPrint/TLog-Research-Archive/blob/1341f91739ea478d60523a1168498a4e202d2d5f/theory/TLog_Theorie_V24.txt
+Proposition H8 S74 :
+https://github.com/FindPrint/TLog-Research-Archive/blob/aaee875df4117f7be0525dfcfdc7aae53e3d93ea/research/S74/H8_PROPOSITION_FR.md
+Rapport S75 et résultats :
+https://github.com/FindPrint/TLog-Research-Archive/blob/1341f91739ea478d60523a1168498a4e202d2d5f/research/S75/README_S75.md
+Archives séparées cœur scientifique :
+https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s75-null-observability-evidence
+Monolithe .py autonome, intact :
+https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.5-candidate/TLog_V3_2_5_Universel_Candidate.py
+
+=======================================================================
+FIN — VERSION CANDIDATE H8 / S75 ; AUCUNE ADOPTION SCIENTIFIQUE.
+=======================================================================
