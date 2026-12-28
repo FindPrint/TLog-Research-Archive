@@ -1,0 +1,472 @@
+{
+  "engine_sha": "0165f55e785885c918767c5fb1de9d397d46f2832e40a0f13d13eb947437b636",
+  "gates": {
+    "clean": true,
+    "invalid": true,
+    "null": false,
+    "risk": false
+  },
+  "gauge_max_error": 1.7763568394002505e-15,
+  "primary": "2-1",
+  "results": {
+    "0-0": {
+      "accepted": 256,
+      "all_risk": 0.298828125,
+      "ci": [
+        -0.24396200548730787,
+        -0.15507013129078592
+      ],
+      "clean_risk": 0.15625,
+      "confidence_risk": 0.1171875,
+      "gain": -0.19921875,
+      "hidden_risk": 0.4765625,
+      "null_false_alerts": 3,
+      "null_groups": 64,
+      "null_wilson_upper": 0.12899653740093375,
+      "qualified_risk": 0.31640625,
+      "scenarios": {
+        "axis": {
+          "accepted": 0,
+          "errors": 24
+        },
+        "clean": {
+          "accepted": 128,
+          "errors": 20
+        },
+        "detectable_bias": {
+          "accepted": 0,
+          "errors": 61
+        },
+        "hidden_bias": {
+          "accepted": 128,
+          "errors": 61
+        },
+        "mechanism": {
+          "accepted": 0,
+          "errors": 39
+        },
+        "reference": {
+          "accepted": 0,
+          "errors": 43
+        },
+        "support": {
+          "accepted": 0,
+          "errors": 35
+        },
+        "unit": {
+          "accepted": 0,
+          "errors": 23
+        }
+      },
+      "total": 1024
+    },
+    "0-1": {
+      "accepted": 256,
+      "all_risk": 0.32421875,
+      "ci": [
+        -0.22601449201032467,
+        -0.12617515874099042
+      ],
+      "clean_risk": 0.203125,
+      "confidence_risk": 0.16796875,
+      "gain": -0.17578125,
+      "hidden_risk": 0.484375,
+      "null_false_alerts": 3,
+      "null_groups": 64,
+      "null_wilson_upper": 0.12899653740093375,
+      "qualified_risk": 0.34375,
+      "scenarios": {
+        "axis": {
+          "accepted": 0,
+          "errors": 33
+        },
+        "clean": {
+          "accepted": 128,
+          "errors": 26
+        },
+        "detectable_bias": {
+          "accepted": 0,
+          "errors": 62
+        },
+        "hidden_bias": {
+          "accepted": 128,
+          "errors": 62
+        },
+        "mechanism": {
+          "accepted": 0,
+          "errors": 40
+        },
+        "reference": {
+          "accepted": 0,
+          "errors": 44
+        },
+        "support": {
+          "accepted": 0,
+          "errors": 37
+        },
+        "unit": {
+          "accepted": 0,
+          "errors": 28
+        }
+      },
+      "total": 1024
+    },
+    "0-2": {
+      "accepted": 256,
+      "all_risk": 0.3408203125,
+      "ci": [
+        -0.21875,
+        -0.11730149662384716
+      ],
+      "clean_risk": 0.25,
+      "confidence_risk": 0.1953125,
+      "gain": -0.16796875,
+      "hidden_risk": 0.4765625,
+      "null_false_alerts": 3,
+      "null_groups": 64,
+      "null_wilson_upper": 0.12899653740093375,
+      "qualified_risk": 0.36328125,
+      "scenarios": {
+        "axis": {
+          "accepted": 0,
+          "errors": 37
+        },
+        "clean": {
+          "accepted": 128,
+          "errors": 32
+        },
+        "detectable_bias": {
+          "accepted": 0,
+          "errors": 61
+        },
+        "hidden_bias": {
+          "accepted": 128,
+          "errors": 61
+        },
+        "mechanism": {
+          "accepted": 0,
+          "errors": 42
+        },
+        "reference": {
+          "accepted": 0,
+          "errors": 43
+        },
+        "support": {
+          "accepted": 0,
+          "errors": 40
+        },
+        "unit": {
+          "accepted": 0,
+          "errors": 33
+        }
+      },
+      "total": 1024
+    },
+    "1-0": {
+      "accepted": 256,
+      "all_risk": 0.296875,
+      "ci": [
+        -0.2807758951697491,
+        -0.19921875
+      ],
+      "clean_risk": 0.1171875,
+      "confidence_risk": 0.0859375,
+      "gain": -0.23828125,
+      "hidden_risk": 0.53125,
+      "null_false_alerts": 0,
+      "null_groups": 64,
+      "null_wilson_upper": 0.05662405979280239,
+      "qualified_risk": 0.32421875,
+      "scenarios": {
+        "axis": {
+          "accepted": 0,
+          "errors": 19
+        },
+        "clean": {
+          "accepted": 128,
+          "errors": 15
+        },
+        "detectable_bias": {
+          "accepted": 0,
+          "errors": 68
+        },
+        "hidden_bias": {
+          "accepted": 128,
+          "errors": 68
+        },
+        "mechanism": {
+          "accepted": 0,
+          "errors": 32
+        },
+        "reference": {
+          "accepted": 0,
+          "errors": 48
+        },
+        "support": {
+          "accepted": 0,
+          "errors": 29
+        },
+        "unit": {
+          "accepted": 0,
+          "errors": 25
+        }
+      },
+      "total": 1024
+    },
+    "1-1": {
+      "accepted": 256,
+      "all_risk": 0.3115234375,
+      "ci": [
+        -0.2754706234723532,
+        -0.1868255974264706
+      ],
+      "clean_risk": 0.140625,
+      "confidence_risk": 0.11328125,
+      "gain": -0.23046875,
+      "hidden_risk": 0.546875,
+      "null_false_alerts": 0,
+      "null_groups": 64,
+      "null_wilson_upper": 0.05662405979280239,
+      "qualified_risk": 0.34375,
+      "scenarios": {
+        "axis": {
+          "accepted": 0,
+          "errors": 24
+        },
+        "clean": {
+          "accepted": 128,
+          "errors": 18
+        },
+        "detectable_bias": {
+          "accepted": 0,
+          "errors": 70
+        },
+        "hidden_bias": {
+          "accepted": 128,
+          "errors": 70
+        },
+        "mechanism": {
+          "accepted": 0,
+          "errors": 35
+        },
+        "reference": {
+          "accepted": 0,
+          "errors": 48
+        },
+        "support": {
+          "accepted": 0,
+          "errors": 31
+        },
+        "unit": {
+          "accepted": 0,
+          "errors": 23
+        }
+      },
+      "total": 1024
+    },
+    "1-2": {
+      "accepted": 256,
+      "all_risk": 0.326171875,
+      "ci": [
+        -0.26726991798052396,
+        -0.16689850156647024
+      ],
+      "clean_risk": 0.1875,
+      "confidence_risk": 0.14453125,
+      "gain": -0.21875,
+      "hidden_risk": 0.5390625,
+      "null_false_alerts": 0,
+      "null_groups": 64,
+      "null_wilson_upper": 0.05662405979280239,
+      "qualified_risk": 0.36328125,
+      "scenarios": {
+        "axis": {
+          "accepted": 0,
+          "errors": 27
+        },
+        "clean": {
+          "accepted": 128,
+          "errors": 24
+        },
+        "detectable_bias": {
+          "accepted": 0,
+          "errors": 69
+        },
+        "hidden_bias": {
+          "accepted": 128,
+          "errors": 69
+        },
+        "mechanism": {
+          "accepted": 0,
+          "errors": 38
+        },
+        "reference": {
+          "accepted": 0,
+          "errors": 47
+        },
+        "support": {
+          "accepted": 0,
+          "errors": 33
+        },
+        "unit": {
+          "accepted": 0,
+          "errors": 27
+        }
+      },
+      "total": 1024
+    },
+    "2-0": {
+      "accepted": 256,
+      "all_risk": 0.302734375,
+      "ci": [
+        -0.2611546985815603,
+        -0.18359296875
+      ],
+      "clean_risk": 0.15625,
+      "confidence_risk": 0.1171875,
+      "gain": -0.22265625,
+      "hidden_risk": 0.5234375,
+      "null_false_alerts": 10,
+      "null_groups": 64,
+      "null_wilson_upper": 0.26428061772548433,
+      "qualified_risk": 0.33984375,
+      "scenarios": {
+        "axis": {
+          "accepted": 0,
+          "errors": 22
+        },
+        "clean": {
+          "accepted": 128,
+          "errors": 20
+        },
+        "detectable_bias": {
+          "accepted": 0,
+          "errors": 67
+        },
+        "hidden_bias": {
+          "accepted": 128,
+          "errors": 67
+        },
+        "mechanism": {
+          "accepted": 0,
+          "errors": 33
+        },
+        "reference": {
+          "accepted": 0,
+          "errors": 46
+        },
+        "support": {
+          "accepted": 0,
+          "errors": 29
+        },
+        "unit": {
+          "accepted": 0,
+          "errors": 26
+        }
+      },
+      "total": 1024
+    },
+    "2-1": {
+      "accepted": 256,
+      "all_risk": 0.314453125,
+      "ci": [
+        -0.2540041292326155,
+        -0.16678160511363635
+      ],
+      "clean_risk": 0.1640625,
+      "confidence_risk": 0.13671875,
+      "gain": -0.2109375,
+      "hidden_risk": 0.53125,
+      "null_false_alerts": 10,
+      "null_groups": 64,
+      "null_wilson_upper": 0.26428061772548433,
+      "qualified_risk": 0.34765625,
+      "scenarios": {
+        "axis": {
+          "accepted": 0,
+          "errors": 23
+        },
+        "clean": {
+          "accepted": 128,
+          "errors": 21
+        },
+        "detectable_bias": {
+          "accepted": 0,
+          "errors": 68
+        },
+        "hidden_bias": {
+          "accepted": 128,
+          "errors": 68
+        },
+        "mechanism": {
+          "accepted": 0,
+          "errors": 36
+        },
+        "reference": {
+          "accepted": 0,
+          "errors": 46
+        },
+        "support": {
+          "accepted": 0,
+          "errors": 31
+        },
+        "unit": {
+          "accepted": 0,
+          "errors": 29
+        }
+      },
+      "total": 1024
+    },
+    "2-2": {
+      "accepted": 256,
+      "all_risk": 0.3232421875,
+      "ci": [
+        -0.22666135204081633,
+        -0.13554091475938965
+      ],
+      "clean_risk": 0.1953125,
+      "confidence_risk": 0.171875,
+      "gain": -0.18359375,
+      "hidden_risk": 0.515625,
+      "null_false_alerts": 10,
+      "null_groups": 64,
+      "null_wilson_upper": 0.26428061772548433,
+      "qualified_risk": 0.35546875,
+      "scenarios": {
+        "axis": {
+          "accepted": 0,
+          "errors": 25
+        },
+        "clean": {
+          "accepted": 128,
+          "errors": 25
+        },
+        "detectable_bias": {
+          "accepted": 0,
+          "errors": 66
+        },
+        "hidden_bias": {
+          "accepted": 128,
+          "errors": 66
+        },
+        "mechanism": {
+          "accepted": 0,
+          "errors": 39
+        },
+        "reference": {
+          "accepted": 0,
+          "errors": 47
+        },
+        "support": {
+          "accepted": 0,
+          "errors": 35
+        },
+        "unit": {
+          "accepted": 0,
+          "errors": 28
+        }
+      },
+      "total": 1024
+    }
+  }
+}

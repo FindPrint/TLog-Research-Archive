@@ -1,0 +1,31 @@
+{
+  "A": {
+    "cal_null_groups": 32,
+    "dev_groups": 96,
+    "max_gradient_mean_logloss": 8.359685560325782e-05,
+    "n_models": 9,
+    "prefit": {
+      "entries": [
+        "PROTOCOL.md",
+        "s81a.py",
+        "PRE_DEV.sha256",
+        "fit.json"
+      ],
+      "sha256": "eea0505a29ac84e64b7179a318cffea1ed30abaf77308747804393ee55d02329"
+    }
+  },
+  "B": {
+    "dev_groups": 128,
+    "prediction_values_dev_checked": 2560,
+    "prefit": {
+      "entries": [
+        "protocol.json",
+        "run.py",
+        "fitted_dev.json",
+        "dev_groups.json"
+      ],
+      "sha256": "c2488c655aac84f9fe1fee03647ff4b96191b8850a8f5263909c3d4891f16763"
+    }
+  },
+  "scope": "Post-GO only if explicit flag; otherwise DEV/CAL"
+}

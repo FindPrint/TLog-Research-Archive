@@ -1,0 +1,26 @@
+{
+ "id":"S81-B-PHYSICAL-DISPERSION-R0",
+ "status":"preregistered synthetic physical numerical model, not laboratory observations",
+ "groups":{"DEV":32,"HELD":64,"unit":"one independently generated configuration per regime"},
+ "regimes":["dry_bending","wet_bending","dry_crossover","wet_crossover"],
+ "seeds":{"DEV":815103,"HELD":815173,"bootstrap":815199},
+ "axes":{"x":"k/k0, k inverse physical length, strictly positive and dimensionless","y":"ln(omega_squared(k)/omega_squared(k0))","DEV":[0.65,1.35,2.15,3.3],"HELD":[0.53,0.81,1.18,1.75,2.6,3.6]},
+ "models":["R2","R4","R5","R8","CROSSOVER"],
+ "generator":"linear plate dispersion with gravity, tension, bending and finite-depth added mass; measured coefficients perturbed independently by 3% lognormal; frequency-squared observations with independent 1% Gaussian log-noise (anchor independently measured)",
+ "fit":"one group-local anchor shared across all methods; all slopes fixed; crossover has no response-fitted shape parameters, uses independent simulated metrology; DEV selects best fixed model in each regime and fits 90% group-max residual envelope for every model/regime; no fitted scale-feature compensation",
+ "qualification":"from measured physical coefficients alone, require bending contribution >98% and (wet only) deep water kH>=4, sheet inertia <=1% of added water mass over evaluated scales",
+ "primary_gates":[
+ "dry_bending: paired average log-absolute-error R4 lower than each R2/R5/R8, with min paired benefit >0.05 and bootstrap lower 95% percentile >0",
+ "wet_bending: paired average log-absolute-error R5 lower than each R2/R4/R8, with min paired benefit >0.05 and bootstrap lower 95% percentile >0",
+ "dry_crossover: crossover vs DEV-selected best fixed power, paired benefit >0.05 and lower 95% percentile >0",
+ "wet_crossover: crossover vs DEV-selected best fixed power, paired benefit >0.05 and lower 95% percentile >0"
+ ],
+ "qualifiers":"Gates are conjunctions; reports include all paired group differences and 20000 paired group bootstrap replicates per declared contrast, by regime. Model calibration and parameter qualification do not establish geometric dimension, chaos, causality or universality. No clinical interpretation.",
+ "sources":[
+ {"url":"https://labo.msc.u-paris.fr/~berhanu/papers/Deike2017_PhysRevFluids.2.064803.pdf","description":"Deike, Berhanu & Falcon (2017), equations (1)-(4), DOI 10.1103/PhysRevFluids.2.064803. Dry tension/bending powers k²/k⁴ versus wet k³/k⁵ and gravity k. Finite-depth sheet mass derived from linear boundary condition; no observations copied."},
+ {"url":"https://zenodo.org/records/17937482","description":"candidate Euler–Bernoulli beam archive; API retrieval 403 and browser-index open unavailable, raw acquisition not established"},
+ {"url":"https://dcc.ligo.org/public/0028/T950034/000/T950034.pdf","description":"primary beam test tables explored, repeated lengths within specimens and reported clamping dependence. Already inspected, not held; no numerical raw redistribution."},
+ {"url":"https://research.tudelft.nl/en/datasets/dic-measurements-of-flexible-floating-sheet-data-underlying-the-p/","description":"two regular wave conditions, surface elevation and error; no established matched multi-scale independent dispersion measurements"},
+ {"url":"https://www.ccp-wsi.ac.uk/catalogue/test_case_016/","description":"four floating structures, deflection and surface elevation time series, not direct matched dispersion pairs; no raw acquired"}
+ ]
+}

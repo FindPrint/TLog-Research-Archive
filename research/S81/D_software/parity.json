@@ -1,0 +1,38 @@
+{
+  "functions_and_classes": 334,
+  "unchanged_function_ast": 328,
+  "changed": [
+    "v25_manifest",
+    "v30_native_main",
+    "f3_main",
+    "main",
+    "s46_feature_cli",
+    "s80_f3_cloud_cli"
+  ],
+  "checks": {
+    "identical_function_names": true,
+    "changed_only_interface_manifest": true,
+    "--theory_byte_exact": true,
+    "--theory-original_byte_exact": true,
+    "voie1_no_numeric_changes": true,
+    "voie2_no_numeric_changes": true,
+    "no_execution_on_import": true,
+    "parent_import_silent": true,
+    "candidate_import_silent": true
+  },
+  "summary": {
+    "voie1": {
+      "top_level_keys": 13,
+      "differences": [
+        "version"
+      ]
+    },
+    "voie2": {
+      "top_level_keys": 26,
+      "differences": [
+        "version"
+      ]
+    }
+  },
+  "all_passed": true
+}

@@ -1,0 +1,25 @@
+{
+  "call_edges_checked": 762,
+  "extra_cli": {
+    "loupe": {
+      "json": true,
+      "rc": 0,
+      "stdout_bytes": 22522557
+    },
+    "multiaxis": {
+      "json": true,
+      "rc": 0,
+      "stdout_bytes": 27157
+    }
+  },
+  "help_invocations": 25,
+  "recorded_cli_invocations": 51,
+  "recorded_nonmatching_rc": [
+    "audit output first",
+    "F3 malformed CSV",
+    "F3 missing CSV",
+    "unordered malformed CSV"
+  ],
+  "scope": "Independent AST verification and consistency review of E runtime records; candidate independently re-executed elsewhere. Not a full independent rerun of 53 CLI calls.",
+  "static_span_rows_verified": 334
+}

@@ -1,0 +1,417 @@
+{
+  "source": "TLog_V3_2_6_Universel_Candidate.py",
+  "sha256": "0165f55e785885c918767c5fb1de9d397d46f2832e40a0f13d13eb947437b636",
+  "bytes": 792605,
+  "line_count": 21014,
+  "sections": [
+    {
+      "section": "01 THEORIE_ET_CONTRATS",
+      "start": 54,
+      "end": 1012,
+      "lines": 959,
+      "top_level_defs": 0,
+      "docstrings": 0,
+      "long_lines": 124,
+      "semicolon_lines": 5,
+      "longest_line": 227,
+      "outgoing_sections": []
+    },
+    {
+      "section": "02 NUMERIQUE_ET_PRETRAITEMENT",
+      "start": 1015,
+      "end": 1420,
+      "lines": 406,
+      "top_level_defs": 19,
+      "docstrings": 12,
+      "long_lines": 0,
+      "semicolon_lines": 2,
+      "longest_line": 100,
+      "outgoing_sections": []
+    },
+    {
+      "section": "02A QUALIFICATION_OBSERVATION_SUPPORT",
+      "start": 1422,
+      "end": 3056,
+      "lines": 1635,
+      "top_level_defs": 13,
+      "docstrings": 4,
+      "long_lines": 91,
+      "semicolon_lines": 116,
+      "longest_line": 305,
+      "outgoing_sections": [
+        "02 NUMERIQUE_ET_PRETRAITEMENT",
+        "03 REGISTRE_ESTIMATEURS"
+      ]
+    },
+    {
+      "section": "03 REGISTRE_ESTIMATEURS",
+      "start": 3059,
+      "end": 4493,
+      "lines": 1435,
+      "top_level_defs": 41,
+      "docstrings": 35,
+      "long_lines": 0,
+      "semicolon_lines": 6,
+      "longest_line": 99,
+      "outgoing_sections": [
+        "02 NUMERIQUE_ET_PRETRAITEMENT"
+      ]
+    },
+    {
+      "section": "04 NULS_INCERTITUDE_C4",
+      "start": 4496,
+      "end": 4916,
+      "lines": 421,
+      "top_level_defs": 9,
+      "docstrings": 6,
+      "long_lines": 1,
+      "semicolon_lines": 0,
+      "longest_line": 108,
+      "outgoing_sections": [
+        "02 NUMERIQUE_ET_PRETRAITEMENT",
+        "03 REGISTRE_ESTIMATEURS"
+      ]
+    },
+    {
+      "section": "05 TRIANGULATION_VOIES",
+      "start": 4919,
+      "end": 5605,
+      "lines": 687,
+      "top_level_defs": 11,
+      "docstrings": 8,
+      "long_lines": 2,
+      "semicolon_lines": 1,
+      "longest_line": 138,
+      "outgoing_sections": [
+        "02 NUMERIQUE_ET_PRETRAITEMENT",
+        "03 REGISTRE_ESTIMATEURS",
+        "04 NULS_INCERTITUDE_C4"
+      ]
+    },
+    {
+      "section": "06 AXES_MULTI_FLUX",
+      "start": 5608,
+      "end": 7614,
+      "lines": 2007,
+      "top_level_defs": 34,
+      "docstrings": 20,
+      "long_lines": 5,
+      "semicolon_lines": 9,
+      "longest_line": 184,
+      "outgoing_sections": [
+        "02 NUMERIQUE_ET_PRETRAITEMENT"
+      ]
+    },
+    {
+      "section": "07A EXTENSIONS_EXPERIMENTALES",
+      "start": 7617,
+      "end": 9070,
+      "lines": 1454,
+      "top_level_defs": 8,
+      "docstrings": 2,
+      "long_lines": 19,
+      "semicolon_lines": 11,
+      "longest_line": 350,
+      "outgoing_sections": [
+        "08 TESTS_LOGICIELS_ET_INTERFACE"
+      ]
+    },
+    {
+      "section": "08 TESTS_LOGICIELS_ET_INTERFACE",
+      "start": 9073,
+      "end": 10705,
+      "lines": 1633,
+      "top_level_defs": 13,
+      "docstrings": 2,
+      "long_lines": 18,
+      "semicolon_lines": 12,
+      "longest_line": 254,
+      "outgoing_sections": [
+        "02 NUMERIQUE_ET_PRETRAITEMENT",
+        "02A QUALIFICATION_OBSERVATION_SUPPORT",
+        "03 REGISTRE_ESTIMATEURS",
+        "04 NULS_INCERTITUDE_C4",
+        "05 TRIANGULATION_VOIES",
+        "06 AXES_MULTI_FLUX",
+        "07A EXTENSIONS_EXPERIMENTALES",
+        "10 INTERFACE_UNIFIEE",
+        "15 S55_QUALIFICATION_EXPLORATOIRE"
+      ]
+    },
+    {
+      "section": "09 VOIE_3_BLACKBOX_QUALIFIEE",
+      "start": 10707,
+      "end": 12844,
+      "lines": 2138,
+      "top_level_defs": 58,
+      "docstrings": 18,
+      "long_lines": 5,
+      "semicolon_lines": 9,
+      "longest_line": 145,
+      "outgoing_sections": [
+        "02 NUMERIQUE_ET_PRETRAITEMENT",
+        "08 TESTS_LOGICIELS_ET_INTERFACE",
+        "19 S62_CONTRATS_METROLOGIQUES"
+      ]
+    },
+    {
+      "section": "10 INTERFACE_UNIFIEE",
+      "start": 12846,
+      "end": 13085,
+      "lines": 240,
+      "top_level_defs": 4,
+      "docstrings": 2,
+      "long_lines": 15,
+      "semicolon_lines": 22,
+      "longest_line": 192,
+      "outgoing_sections": [
+        "02 NUMERIQUE_ET_PRETRAITEMENT",
+        "08 TESTS_LOGICIELS_ET_INTERFACE",
+        "09 VOIE_3_BLACKBOX_QUALIFIEE"
+      ]
+    },
+    {
+      "section": "11 MULTI_AXES_CONTROLES",
+      "start": 13089,
+      "end": 14445,
+      "lines": 1357,
+      "top_level_defs": 27,
+      "docstrings": 20,
+      "long_lines": 8,
+      "semicolon_lines": 20,
+      "longest_line": 270,
+      "outgoing_sections": [
+        "03 REGISTRE_ESTIMATEURS",
+        "06 AXES_MULTI_FLUX"
+      ]
+    },
+    {
+      "section": "12 LOUPE_MULTISCALAIRE",
+      "start": 14447,
+      "end": 16361,
+      "lines": 1915,
+      "top_level_defs": 26,
+      "docstrings": 9,
+      "long_lines": 18,
+      "semicolon_lines": 26,
+      "longest_line": 447,
+      "outgoing_sections": []
+    },
+    {
+      "section": "13 NUL_PERIODIQUE_EXPLORATOIRE",
+      "start": 16363,
+      "end": 16748,
+      "lines": 386,
+      "top_level_defs": 8,
+      "docstrings": 1,
+      "long_lines": 0,
+      "semicolon_lines": 2,
+      "longest_line": 91,
+      "outgoing_sections": []
+    },
+    {
+      "section": "14 INTERFACE_EXTENSIONS_V30",
+      "start": 16750,
+      "end": 17412,
+      "lines": 663,
+      "top_level_defs": 10,
+      "docstrings": 4,
+      "long_lines": 2,
+      "semicolon_lines": 7,
+      "longest_line": 106,
+      "outgoing_sections": [
+        "02 NUMERIQUE_ET_PRETRAITEMENT",
+        "02A QUALIFICATION_OBSERVATION_SUPPORT",
+        "03 REGISTRE_ESTIMATEURS",
+        "08 TESTS_LOGICIELS_ET_INTERFACE",
+        "09 VOIE_3_BLACKBOX_QUALIFIEE",
+        "11 MULTI_AXES_CONTROLES",
+        "12 LOUPE_MULTISCALAIRE",
+        "13 NUL_PERIODIQUE_EXPLORATOIRE"
+      ]
+    },
+    {
+      "section": "15 S55_QUALIFICATION_EXPLORATOIRE",
+      "start": 17414,
+      "end": 18114,
+      "lines": 701,
+      "top_level_defs": 13,
+      "docstrings": 6,
+      "long_lines": 2,
+      "semicolon_lines": 2,
+      "longest_line": 109,
+      "outgoing_sections": [
+        "02 NUMERIQUE_ET_PRETRAITEMENT",
+        "03 REGISTRE_ESTIMATEURS",
+        "08 TESTS_LOGICIELS_ET_INTERFACE",
+        "11 MULTI_AXES_CONTROLES",
+        "14 INTERFACE_EXTENSIONS_V30"
+      ]
+    },
+    {
+      "section": "16 S57_QUALIFICATION_METROLOGIQUE",
+      "start": 18116,
+      "end": 18820,
+      "lines": 705,
+      "top_level_defs": 8,
+      "docstrings": 4,
+      "long_lines": 0,
+      "semicolon_lines": 2,
+      "longest_line": 99,
+      "outgoing_sections": [
+        "02 NUMERIQUE_ET_PRETRAITEMENT",
+        "02A QUALIFICATION_OBSERVATION_SUPPORT",
+        "03 REGISTRE_ESTIMATEURS",
+        "08 TESTS_LOGICIELS_ET_INTERFACE",
+        "09 VOIE_3_BLACKBOX_QUALIFIEE",
+        "14 INTERFACE_EXTENSIONS_V30",
+        "15 S55_QUALIFICATION_EXPLORATOIRE",
+        "19 S62_CONTRATS_METROLOGIQUES"
+      ]
+    },
+    {
+      "section": "17 S57_SUPPORT_MULTI_FLUX",
+      "start": 18822,
+      "end": 19718,
+      "lines": 897,
+      "top_level_defs": 14,
+      "docstrings": 14,
+      "long_lines": 4,
+      "semicolon_lines": 11,
+      "longest_line": 169,
+      "outgoing_sections": [
+        "08 TESTS_LOGICIELS_ET_INTERFACE",
+        "14 INTERFACE_EXTENSIONS_V30"
+      ]
+    },
+    {
+      "section": "18 S61_CONTRATS_PROSPECTIFS",
+      "start": 19720,
+      "end": 20496,
+      "lines": 777,
+      "top_level_defs": 10,
+      "docstrings": 5,
+      "long_lines": 0,
+      "semicolon_lines": 3,
+      "longest_line": 95,
+      "outgoing_sections": [
+        "02 NUMERIQUE_ET_PRETRAITEMENT",
+        "05 TRIANGULATION_VOIES",
+        "06 AXES_MULTI_FLUX",
+        "08 TESTS_LOGICIELS_ET_INTERFACE",
+        "09 VOIE_3_BLACKBOX_QUALIFIEE",
+        "11 MULTI_AXES_CONTROLES",
+        "14 INTERFACE_EXTENSIONS_V30",
+        "15 S55_QUALIFICATION_EXPLORATOIRE",
+        "16 S57_QUALIFICATION_METROLOGIQUE"
+      ]
+    },
+    {
+      "section": "19 S62_CONTRATS_METROLOGIQUES",
+      "start": 20498,
+      "end": 20739,
+      "lines": 242,
+      "top_level_defs": 4,
+      "docstrings": 2,
+      "long_lines": 34,
+      "semicolon_lines": 37,
+      "longest_line": 281,
+      "outgoing_sections": [
+        "02 NUMERIQUE_ET_PRETRAITEMENT",
+        "09 VOIE_3_BLACKBOX_QUALIFIEE",
+        "15 S55_QUALIFICATION_EXPLORATOIRE",
+        "16 S57_QUALIFICATION_METROLOGIQUE",
+        "18 S61_CONTRATS_PROSPECTIFS"
+      ]
+    },
+    {
+      "section": "20 S80_NUAGE_NON_ORDONNE",
+      "start": 20741,
+      "end": 21011,
+      "lines": 271,
+      "top_level_defs": 4,
+      "docstrings": 3,
+      "long_lines": 5,
+      "semicolon_lines": 3,
+      "longest_line": 119,
+      "outgoing_sections": [
+        "02 NUMERIQUE_ET_PRETRAITEMENT",
+        "08 TESTS_LOGICIELS_ET_INTERFACE",
+        "09 VOIE_3_BLACKBOX_QUALIFIEE",
+        "14 INTERFACE_EXTENSIONS_V30",
+        "15 S55_QUALIFICATION_EXPLORATOIRE"
+      ]
+    }
+  ],
+  "imports": [
+    "__future__",
+    "argparse",
+    "collections",
+    "concurrent",
+    "csv",
+    "datetime",
+    "decimal",
+    "fractions",
+    "functools",
+    "hashlib",
+    "html",
+    "importlib",
+    "io",
+    "itertools",
+    "json",
+    "math",
+    "numbers",
+    "numpy",
+    "os",
+    "pathlib",
+    "re",
+    "scipy",
+    "sys",
+    "tempfile",
+    "time",
+    "types",
+    "typing",
+    "warnings"
+  ],
+  "top_level_defs": 334,
+  "duplicate_defs": {},
+  "no_internal_load": [
+    "load_series",
+    "_weighted_mean_var",
+    "_signed_d_block",
+    "_signed_d_intervals",
+    "_smooth_matrix",
+    "v25_group_balanced_scan",
+    "v25_isolated_axis_resolution",
+    "build_benchmark_signals",
+    "f3_generate_lorenz",
+    "f3_generate_ar1",
+    "f3_map_tdcnw_card",
+    "s46_ma_markdown",
+    "_s57_mf_key"
+  ],
+  "unused_parameter_candidates": [
+    {
+      "name": "_v25_legacy_voie1",
+      "line": 5009,
+      "parameters": "seed"
+    },
+    {
+      "name": "_signed_d_block",
+      "line": 6157,
+      "parameters": "csum;csum2;csum_w;csum_w2"
+    },
+    {
+      "name": "smooth_surrogate_matrix",
+      "line": 7048,
+      "parameters": "smooth_window;block_len"
+    },
+    {
+      "name": "f3_diagnose_mtw_sensitivity",
+      "line": 12363,
+      "parameters": "seed"
+    }
+  ],
+  "direct_call_edges": 762,
+  "limitations": "AST names only, not runtime reachability; no-load can be public API; lexical semicolons and long lines can include strings/docstrings; parameter candidates are not verified bugs."
+}

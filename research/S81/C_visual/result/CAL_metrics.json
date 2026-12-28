@@ -1,0 +1,98 @@
+{
+  "c7": {
+    "false_alarms": 3,
+    "null_count": 96,
+    "positive_alert": 80,
+    "threshold": 0.9779549387567043,
+    "wilson95": [
+      0.010684070371201164,
+      0.0878867932453698
+    ]
+  },
+  "scores": [
+    {
+      "brier": 0.17511159052363992,
+      "coverage": 1.0,
+      "errors": 47,
+      "key": "numeric/logistic",
+      "qualified_brier": 0.17511159052363992
+    },
+    {
+      "brier": 0.23204410595892952,
+      "coverage": 1.0,
+      "errors": 69,
+      "key": "numeric/rff128_logistic",
+      "qualified_brier": 0.23204410595892952
+    },
+    {
+      "brier": 0.13843825073240829,
+      "coverage": 1.0,
+      "errors": 37,
+      "key": "derived/logistic",
+      "qualified_brier": 0.13843825073240829
+    },
+    {
+      "brier": 0.17151540216892983,
+      "coverage": 1.0,
+      "errors": 51,
+      "key": "derived/rff128_logistic",
+      "qualified_brier": 0.17151540216892983
+    },
+    {
+      "brier": 0.16766767118386802,
+      "coverage": 1.0,
+      "errors": 46,
+      "key": "numeric_derived/logistic",
+      "qualified_brier": 0.16766767118386802
+    },
+    {
+      "brier": 0.2165937405860162,
+      "coverage": 1.0,
+      "errors": 67,
+      "key": "numeric_derived/rff128_logistic",
+      "qualified_brier": 0.2165937405860162
+    },
+    {
+      "brier": 0.11891087369659496,
+      "coverage": 1.0,
+      "errors": 30,
+      "key": "numeric_tlog/logistic",
+      "qualified_brier": 0.11891087369659496
+    },
+    {
+      "brier": 0.19047097419753634,
+      "coverage": 1.0,
+      "errors": 59,
+      "key": "numeric_tlog/rff128_logistic",
+      "qualified_brier": 0.19047097419753634
+    },
+    {
+      "brier": 0.046563888715946876,
+      "coverage": 1.0,
+      "errors": 12,
+      "key": "numeric_camera/logistic",
+      "qualified_brier": 0.046563888715946876
+    },
+    {
+      "brier": 0.13103171659021925,
+      "coverage": 1.0,
+      "errors": 38,
+      "key": "numeric_camera/rff128_logistic",
+      "qualified_brier": 0.13103171659021925
+    },
+    {
+      "brier": 0.1864400440915609,
+      "coverage": 1.0,
+      "errors": 51,
+      "key": "numeric_redundant/logistic",
+      "qualified_brier": 0.1864400440915609
+    },
+    {
+      "brier": 0.21915240725887655,
+      "coverage": 1.0,
+      "errors": 62,
+      "key": "numeric_redundant/rff128_logistic",
+      "qualified_brier": 0.21915240725887655
+    }
+  ]
+}

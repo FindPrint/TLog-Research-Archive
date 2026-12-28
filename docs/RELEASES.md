@@ -1,3 +1,7 @@
+# Releases — S81
+
+[Preuves S81](../research/S81/ASSETS.md) : release prévue après vérification, tag `s81-conditional-contract-visual-human-audit`. Monolithe actif et texte original intacts. [Conservation du parent S80](s81/PRESERVATION_S80.json) · [ZIP S80](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/80e1bad8337377ca4e6b7f5929a16ac533dd0461).
+
 # Releases — S80
 
 [Preuves S80](../research/S80/ASSETS.md) : release prévue après vérification, tag `s80-metrology-scale-foundations-evidence`. Monolithe actif et texte original intacts. [Conservation du parent S79](s80/PRESERVATION_S79.json) · [ZIP S79](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/fc3264dfd029b4b683eb4861a62d6399eb009563).

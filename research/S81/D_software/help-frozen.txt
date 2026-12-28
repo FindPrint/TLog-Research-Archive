@@ -1,0 +1,18 @@
+TLog 3.2.7-candidate-s81
+F1/F2 : --help ; --mode voie1|voie2|axe|nuage ; --input ...
+F3 : --f3 --help ; --blackbox --help (alias)
+Historique : --pipeline retiré; utiliser V3.2.1 archivée
+Contrats/outils : --joint4, --exact4, --observation-contract, --axis-contract ; --s8-discrete, --s10-ablation, --s11-guard
+Routes actives : --blackbox, --f3, --loupe, --multiaxis, --periodic-exploratory, --prospective, --qualified-battery, --qualified-growth, --s55-axis, --s55-spectrum, --s57-multiflux, --s80-f3-cloud
+--verify ; --theory-original ; --theory ; --capabilities ; --doctor
+--selftest-fast (natif) ; --selftest-unified (natif rapide + F3 + extensions) ; --selftest-all (natif complet + rapide + F3 + extensions).
+
+Premiers pas (remplacer NOM par le nom de votre colonne) :
+1. --doctor : environnement, NumPy et SciPy requis.
+2. --verify : intégrité du fichier, pas validation de la théorie.
+3. --input donnees.csv --column NOM --axis-kind index --qualify : vérifier les données.
+4. --qualified-battery --input donnees.csv --column NOM --order unordered : métadonnées des champs sans interprétation temporelle.
+5. --s80-f3-cloud --input nuage.csv --columns x,y --order unordered : géométrie directe non ordonnée.
+6. --loupe --help ; --multiaxis --help : analyses descriptives et options explicites.
+Déclarez les axes physiques et leurs unités ; les indices ne sont pas des secondes.
+Les sorties ne certifient ni régime, ni causalité. Les scores F1/F2/F3 ne sont pas interchangeables.
