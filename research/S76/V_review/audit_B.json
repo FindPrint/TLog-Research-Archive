@@ -1,0 +1,116 @@
+{
+  "campaign_replay_receipt": {
+    "battery_replays": 24,
+    "exact": true,
+    "group_replays": 8,
+    "predictions_exact": true,
+    "results_exact": true
+  },
+  "checkpoints": {
+    "S76_B_PREHELD.zip": "0a162886033365f71f812aeaf392a9d8abbe5798cb91cba725f63c08ea3564f5",
+    "S76_B_PREHELD_FULL.zip": "f30992ae25c50351b4caf7369cb47a97a05ae45ff41feb0f3b5aa9a45016bf84",
+    "S76_B_PREHELD_LZMA.zip": "d949168c1f13f2e4dda0debf80048981c9521ff39b4ddffa4fa4a1f226a9910e"
+  },
+  "checks": 80943,
+  "dev_refit_receipt": {
+    "exact": true,
+    "fit_sha": "74076da2aa2fd3657768645898e1bf005607189705fe30ad87d27c56ab882530",
+    "held_used": false
+  },
+  "fit_sha256": "74076da2aa2fd3657768645898e1bf005607189705fe30ad87d27c56ab882530",
+  "gates": [
+    {
+      "ci95": [
+        -0.1469965820198521,
+        -0.03030627970507985
+      ],
+      "gain": -0.08556715021469494,
+      "holm_p": 1,
+      "min_gain": 0.01,
+      "p": 0.9976,
+      "pass": false
+    },
+    {
+      "ci95": [
+        -0.1341266698253444,
+        0.014537439382022491
+      ],
+      "gain": -0.05821896902488639,
+      "holm_p": 1,
+      "min_gain": 0.01,
+      "p": 0.9297,
+      "pass": false
+    },
+    {
+      "ci95": [
+        -0.0872168538937315,
+        -0.028426192326904312
+      ],
+      "gain": -0.057804815911902716,
+      "holm_p": 1,
+      "min_gain": 0.01,
+      "p": 0.9997,
+      "pass": false
+    },
+    {
+      "ci95": [
+        -0.002652045967593273,
+        0.0029949045993303966
+      ],
+      "gain": 0.00019780116286610108,
+      "holm_p": 1,
+      "min_gain": 0.005,
+      "p": 0.44675,
+      "pass": false
+    },
+    {
+      "ci95": [
+        -0.04542712499000427,
+        0.0539257647584874
+      ],
+      "gain": 0.005889891175135825,
+      "holm_p": 1,
+      "min_gain": 0.01,
+      "p": 0.4167,
+      "pass": false
+    },
+    {
+      "ci95": [
+        -0.040461484470219196,
+        0.3328358762076031
+      ],
+      "gain": 0.13697326072238084,
+      "holm_p": 0.4899,
+      "min_gain": 0.01,
+      "p": 0.08165,
+      "pass": false
+    }
+  ],
+  "held_refit": false,
+  "interaction_audit": {
+    "fields_by_window": 3045,
+    "interpretation": "Descriptive contrasts, conditional values selection-biased if unavailable; no causal graph or multiplicity-adjusted confirmatory claims.",
+    "pairs_triples": 35
+  },
+  "max_abs_prediction_delta": 2.4424906541753444e-15,
+  "max_dev_kkt": 2.272202391517819e-12,
+  "models_checked": 177,
+  "predictions_checked": 203904,
+  "schema_counts": {
+    "128": 422,
+    "256": 422,
+    "64": 422
+  },
+  "scope": "B primary C6 scheduled map phase at horizon, not necessarily cumulative positive finite exponent nor global asymptotic chaos. Synthetic schedule-linked precursor. C7 ranks only clean; reference pools not calibrated p-values.  Equal-realized-coverage comparator uses unlabeled held batch; bootstrap masks fixed; not prospective operating threshold.",
+  "selection": {
+    "accepted": 32,
+    "coverage": 0.5,
+    "errors_confidence": 19,
+    "errors_metrology": 19,
+    "risks": [
+      0.59375,
+      0.59375
+    ]
+  },
+  "status": "PASS"
+}

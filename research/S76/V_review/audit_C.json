@@ -1,0 +1,211 @@
+{
+  "all_512_A_aliases_exact": true,
+  "all_512_redundant_buffered_shifted_observations_and_challenge_aliases_exact": true,
+  "checks": 107704,
+  "clean_power": 0.9999999999999963,
+  "exact_size": 0.038462916804804625,
+  "exact_tail_denominator": "9223372036854775808",
+  "exact_tail_numerator": "354757791313306637",
+  "gates": {
+    "G1_complementary": true,
+    "G2_redundant_refused": true,
+    "G3_buffer_detected": true,
+    "G4_context_shift_counterexample": true,
+    "G5_noisy_refused": true
+  },
+  "metrics": {
+    "D/buffered": {
+      "challenge_pass": 0,
+      "cond_ci": null,
+      "cond_rej": null,
+      "coverage": 0.0,
+      "design_power": 0.9999999999999963,
+      "n": 512,
+      "op_ci": [
+        0.0,
+        0.007446975722882736
+      ],
+      "op_rej": 0.0,
+      "qualified": 0,
+      "qualified_rejected": 0,
+      "raw_rejected": 512,
+      "refused": 512
+    },
+    "D/complementary": {
+      "challenge_pass": 493,
+      "cond_ci": [
+        0.9922682401951476,
+        1.0
+      ],
+      "cond_rej": 1.0,
+      "coverage": 0.962890625,
+      "design_power": 0.9999999999999963,
+      "n": 512,
+      "op_ci": [
+        0.9427707550251679,
+        0.976116224481382
+      ],
+      "op_rej": 0.962890625,
+      "qualified": 493,
+      "qualified_rejected": 493,
+      "raw_rejected": 512,
+      "refused": 19
+    },
+    "D/noisy": {
+      "challenge_pass": 0,
+      "cond_ci": null,
+      "cond_rej": null,
+      "coverage": 0.0,
+      "design_power": 0.15327588494237165,
+      "n": 512,
+      "op_ci": [
+        0.0,
+        0.007446975722882736
+      ],
+      "op_rej": 0.0,
+      "qualified": 0,
+      "qualified_rejected": 0,
+      "raw_rejected": 82,
+      "refused": 512
+    },
+    "D/redundant": {
+      "challenge_pass": 0,
+      "cond_ci": null,
+      "cond_rej": null,
+      "coverage": 0.0,
+      "design_power": 0.9999999999999963,
+      "n": 512,
+      "op_ci": [
+        0.0,
+        0.007446975722882736
+      ],
+      "op_rej": 0.0,
+      "qualified": 0,
+      "qualified_rejected": 0,
+      "raw_rejected": 24,
+      "refused": 512
+    },
+    "D/shifted_context": {
+      "challenge_pass": 493,
+      "cond_ci": [
+        0.9922682401951476,
+        1.0
+      ],
+      "cond_rej": 1.0,
+      "coverage": 0.962890625,
+      "design_power": 0.9999999999999963,
+      "n": 512,
+      "op_ci": [
+        0.9427707550251679,
+        0.976116224481382
+      ],
+      "op_rej": 0.962890625,
+      "qualified": 493,
+      "qualified_rejected": 493,
+      "raw_rejected": 512,
+      "refused": 19
+    },
+    "R/buffered": {
+      "challenge_pass": 0,
+      "cond_ci": null,
+      "cond_rej": null,
+      "coverage": 0.0,
+      "design_power": 0.9999999999999963,
+      "n": 512,
+      "op_ci": [
+        0.0,
+        0.007446975722882736
+      ],
+      "op_rej": 0.0,
+      "qualified": 0,
+      "qualified_rejected": 0,
+      "raw_rejected": 512,
+      "refused": 512
+    },
+    "R/complementary": {
+      "challenge_pass": 493,
+      "cond_ci": [
+        0.01852372398503142,
+        0.049589470314454806
+      ],
+      "cond_rej": 0.030425963488843813,
+      "coverage": 0.962890625,
+      "design_power": 0.9999999999999963,
+      "n": 512,
+      "op_ci": [
+        0.017833270017133897,
+        0.04777110947198617
+      ],
+      "op_rej": 0.029296875,
+      "qualified": 493,
+      "qualified_rejected": 15,
+      "raw_rejected": 16,
+      "refused": 19
+    },
+    "R/noisy": {
+      "challenge_pass": 0,
+      "cond_ci": null,
+      "cond_rej": null,
+      "coverage": 0.0,
+      "design_power": 0.15327588494237165,
+      "n": 512,
+      "op_ci": [
+        0.0,
+        0.007446975722882736
+      ],
+      "op_rej": 0.0,
+      "qualified": 0,
+      "qualified_rejected": 0,
+      "raw_rejected": 25,
+      "refused": 512
+    },
+    "R/redundant": {
+      "challenge_pass": 0,
+      "cond_ci": null,
+      "cond_rej": null,
+      "coverage": 0.0,
+      "design_power": 0.9999999999999963,
+      "n": 512,
+      "op_ci": [
+        0.0,
+        0.007446975722882736
+      ],
+      "op_rej": 0.0,
+      "qualified": 0,
+      "qualified_rejected": 0,
+      "raw_rejected": 24,
+      "refused": 512
+    },
+    "R/shifted_context": {
+      "challenge_pass": 493,
+      "cond_ci": [
+        0.9922682401951476,
+        1.0
+      ],
+      "cond_rej": 1.0,
+      "coverage": 0.962890625,
+      "design_power": 0.9999999999999963,
+      "n": 512,
+      "op_ci": [
+        0.9427707550251679,
+        0.976116224481382
+      ],
+      "op_rej": 0.962890625,
+      "qualified": 493,
+      "qualified_rejected": 493,
+      "raw_rejected": 512,
+      "refused": 19
+    }
+  },
+  "monte_carlo_rows_used_as_independent_units": false,
+  "noisy_power": 0.15327588494237165,
+  "paired_groups": 512,
+  "reading_budget": 152,
+  "replay_sha256": {
+    "decisions.csv": "8058c5a827abe2d6fc910ead5f9844f0378051bcdce0a96630c5ba60af2d1b99",
+    "summary.json": "f38cb4dbeda10c39cb4dea6a23561ba2dd7618666712669dadc4d6318ba8ee14"
+  },
+  "scope": "Controlled exact binary model. Equal 152 reads per view includes only B challenge responses at 24 known input states; assumes challenge states and expected bits are free known interventions, not measured extra sensor samples. No physical acquisition cost claim. C7 rejects association null, not proves deterministic chaos. G4 expected failure of physical attribution under unseen context shift, not an efficacy gate. G2/G5 refusal rules are structural. Calibration applicability itself is not inferred. Bayes risk of A-only and aliased views is .5 under equal priors.",
+  "threshold": 39,
+  "views": 5120
+}

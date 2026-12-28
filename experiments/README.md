@@ -1,4 +1,4 @@
-# Index des expériences — S75 / Experiment index
+# Index des expériences — S76 / Experiment index
 
 Ce catalogue indexe les **fichiers effectivement accessibles dans la sélection publique**, et non tous les fichiers de la recherche privée. Les membres ZIP ci-dessous ne constituent pas des liens GitHub autonomes : ouvrir l'archive, puis chercher le chemin intérieur. Les rapports cumulés documentent d'autres résultats et trajectoires que la sélection physique. Les autres dépôts P/PDAC, Collatz, V8 etc. ne sont pas déclarés présents dans cette archive.
 
@@ -338,3 +338,7 @@ Les renommages H4/H5/H7 sont exactement équivalents à entrées et poids identi
 ### S75
 
 [Rapport](../research/S75/README_S75.md) · [Archives](../research/S75/ASSETS.md). H8 dissocie les nuls nommés C7 et l'observabilité C8. A : décisions H7/H8 exactement identiques, couverture 16,67 %, fausses alertes par strate échouées ; B 0/4, 29 champs non supérieurs au simple, C6 local descriptif ; C 4/5, calibration fausse et non-identifiabilité démontrées ; D 0/6, même dimension 4 et dynamiques distinctes. Aucune adoption, référence 4 non universellement justifiée. Les six rubriques dynamiques restent des hypothèses non exclusives.
+
+### S76
+
+[Rapport](../research/S76/README_S76.md) · [Archives](../research/S76/ASSETS.md). A 0/4 : gain C6+rangs non confirmé, MaxLyapunov positif même sous bruit et non-chaos. B 0/6 : prédiction de phase extensive future, aucun gain général. C : alias exact chaos/reset sur A seule; canal complémentaire détecte 493/512, 15/512 faux rejets; défaut hors challenge donne 493/512 fausses attributions. D 0/8 : dimensions multifractales d'un même système se trouvent des deux côtés de 4, taux tangent indépendant de la dimension. Aucun détecteur ni nouvelle classe adoptés.
