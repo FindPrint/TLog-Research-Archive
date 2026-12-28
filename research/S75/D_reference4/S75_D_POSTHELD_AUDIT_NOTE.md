@@ -1,0 +1,5 @@
+# S75-D — Clarification d'audit post-HELD
+
+Le protocole mentionne n, w, m et τ dans ses contrôles primaires d'instabilité. La porte agrégée `measurement_stability` du code gelé évalue effectivement les variations n et w en géométrie directe ; les variations m et τ sont évaluées séparément dans `delay_geometry`. C'est une imprécision de périmètre dans la formulation de la porte, et non un changement des calculs. Les deux portes n/w échouent déjà. Le contrôle distinct m/τ montre aussi 72/72 changements de catégorie autour de 4 pour m8→4 en géométrie de délai périodique, bien au-delà de 5%. La conclusion générale de stabilité ne change donc pas. Aucune nouvelle réserve, modification de seuil, réexécution postérieure ou redéfinition des six portes n'est effectuée. Les codes et protocoles gelés, ainsi que les quatre résultats réservés, conservent exactement leurs SHA-256.
+
+Le rapport republié avant publication a intégré cette même clarification ; cette note autonome est jointe pour la visibilité du point d'audit.

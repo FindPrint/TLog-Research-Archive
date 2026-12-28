@@ -1,4 +1,4 @@
-# Disponibilité des données et reproductibilité — état S74
+# Disponibilité des données et reproductibilité — état S75
 
 **Statut public : sélection partiellement rejouable.** Le [jalon S66](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) conserve les 384 fichiers; les 383 entrées du manifeste sont vérifiées. Les fichiers de recherche ne sont pas requis pour exécuter le monolithe. Le [registre](experiments/INDEX.csv) donne les limitations par campagne; un rejeu de logiciel ou un contrôle SHA/CRC ne garantit ni accès aux données brutes ni réplication scientifique. Les annexes historiques ci-dessous sont datées par leur campagne.
 
@@ -133,3 +133,5 @@ A : amendement technique R1 et LOFO gelés avant HELD, protocole initial et 100 
 **S73 :** Bancs A/B/C synthétiques, M analytique, D pilote non humain UCI994 (CC BY 4.0, archive officielle et attribution incluse), V audit de ces travaux. Pas de données humaines ni privées ; checkpoint B contenant pickle conservé privé, archive publique reproduisible par code et digests. [Rapport](research/S73/README_S73.md) · [preuves](research/S73/ASSETS.md).
 
 **S74 :** Bancs synthétiques A, B, C-R0/C-R1, audit analytique D et V. R0 C conservé explicitement invalidé ; nouvelle réserve C-R1 distincte, correction B avant réserve. Aucun document théorique privé, donnée humaine/privée ni pickle exécutable dans les ZIP publics. [Rapport](research/S74/README_S74.md) · [preuves](research/S74/ASSETS.md).
+
+**S75 :** bancs entièrement synthétiques, protocoles et résultats réservés séparés; aucune donnée individuelle humaine ni source empirique tierce. [Rapport](research/S75/README_S75.md) · [preuves](research/S75/ASSETS.md).

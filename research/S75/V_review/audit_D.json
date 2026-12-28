@@ -1,0 +1,64 @@
+{
+  "analytic_rows": 162,
+  "batteries": 54,
+  "checkpoint_remote_commit": "f59bc0a8935048de6b2c01fedf5862b6f1fbf3fd",
+  "checkpoint_remote_readback": "byte exact (root verified before GO)",
+  "checkpoint_sha256": "ff7f6803ffac8082e53ac5540cd07140aca7c87ed69d4cda7fd2d83ed5a9f742",
+  "common_factor_rank_identities": 192,
+  "delay_cells": 30,
+  "gates": [
+    {
+      "delay_additional_stability_control": false,
+      "full_n_w_m_tau_stability": false,
+      "implemented": {
+        "confinement_pair": false,
+        "estimator": "TwoNN",
+        "iid_ref4": false,
+        "measurement_stability": false
+      },
+      "periodic_m4_vs_m8": {
+        "available": 72,
+        "comparable": 72,
+        "estimator": "TwoNN",
+        "groups": 72,
+        "m": 4,
+        "median": 3.299288954915351,
+        "r4sign_flips_from_base": 72,
+        "tau": 2,
+        "topology": "periodic"
+      }
+    },
+    {
+      "delay_additional_stability_control": false,
+      "full_n_w_m_tau_stability": false,
+      "implemented": {
+        "confinement_pair": false,
+        "estimator": "LevinaBickel",
+        "iid_ref4": false,
+        "measurement_stability": false
+      },
+      "periodic_m4_vs_m8": {
+        "available": 72,
+        "comparable": 72,
+        "estimator": "LevinaBickel",
+        "groups": 72,
+        "m": 4,
+        "median": 3.2153966265011573,
+        "r4sign_flips_from_base": 72,
+        "tau": 2,
+        "topology": "periodic"
+      }
+    }
+  ],
+  "groups": 72,
+  "max_abs_mc_se": 1.8207679784020878,
+  "measurement_stability_cells": 108,
+  "physical_reference_cells": 54,
+  "protocol_note": "The implemented measurement_stability gate is n,w-only; the frozen primary-controls description also mentions m,tau, which are separately reported. Appending those delay controls leaves both estimates failed; the frozen gate definition and result are unchanged.",
+  "ranking_cells": 960,
+  "replay_files_byte_exact": 4,
+  "sign_accuracy_cells": 108,
+  "status": "PASS_RECOMPUTATION",
+  "unit_cells": 24,
+  "views": 4536
+}

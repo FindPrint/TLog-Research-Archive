@@ -1,0 +1,30 @@
+{
+  "campaign": "S75-B",
+  "version": "R0",
+  "frozen_design": "Before DEV/CAL generation; HELD forbidden before remote checkpoint confirmation",
+  "source_sha256": "e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+  "namespaces": {"DEV": 7510021, "REF": 7510022, "HELD": 7510023},
+  "groups": {"DEV": 64, "REF": 32, "HELD": 64},
+  "windows": [64,128,256],
+  "horizons": [32,96,256],
+  "cutoff": 256,
+  "mechanism_bits": ["free_walk_vs_reflected","rough_vs_smooth_driver","future_level_step","slow_vs_fast_relaxation","three_vs_one_mode","logistic_r4_vs_r3_2"],
+  "note": "Six independent controlled proxy labels, not a classification of physical regimes. C3 alone is time-horizon dependent; other labels describe the controlled latent mechanism. Mixing interactions are observational, not evidence of physical causal coupling.",
+  "quality_profiles": ["clean","quantized","gapped","noisy"],
+  "quality_assignment": "Seeded independent permutation, balanced in each split; no targeted labels",
+  "declared_quantization": 0.25,
+  "references": "Independent 16 stationary AR(1) phi=.3 + 16 phi=.8, unit variance, exact sampling, no claim of universal null adequacy",
+  "ridge_lambda": 4.0,
+  "scale_floor": "max(64*spacing(max(1,maxabs)), 1e-10*max(1,maxabs)); unavailable values imputed at DEV median with separate availability/status indicator",
+  "grouping": "H7 literal old C1->C2; old C2->C3; old C3->C5; old C4->C6. C1,C4 physical proxies outside 29. H8 named C7 ranks and C8 metrology separate. No averaging of estimators.",
+  "pseudo_partitions": 16,
+  "primary_orientation": {"window":128,"horizon":96},
+  "primary_gates": [
+    "simple+29 vs simple, paired mean Brier gain >= 0.01",
+    "H7 group weighting vs ungrouped same fields, paired mean Brier gain >= 0.005",
+    "C7 named empirical rank features + C8 support vs ungrouped same fields, paired mean Brier gain >= 0.01 (representation comparison, not independent info)",
+    "H8 split qualification policy vs unqualified classifier with equal coverage: selective error <= and Brier gain >= 0.01; coverage>=0.5"
+  ],
+  "uncertainty": "All primary paired CIs bootstrap over whole independent groups, fixed 4000 draws, one-sided paired sign-flip randomization 19999 draws, Holm correction across 4; primary gate also requires 95% CI lower >0 and Holm p<=.05. Nonprimary scores descriptive only.",
+  "replay": "Recompute 8 fixed nonreserve and 8 HELD batteries; verify all features/predictions from saved raw qualified objects and frozen fit; no HELD refit."
+}

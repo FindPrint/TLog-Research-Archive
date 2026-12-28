@@ -1,3 +1,10 @@
+# Historique — état actuel S75
+
+## S75 — nuls, métrologie et qualification (27 décembre 2026)
+
+- H8 dissocie les nuls nommés C7 et l'observabilité C8. A : décisions H7/H8 exactement identiques, couverture 16,67 %, fausses alertes par strate échouées ; B 0/4, 29 champs non supérieurs au simple, C6 local descriptif ; C 4/5, calibration fausse et non-identifiabilité démontrées ; D 0/6, même dimension 4 et dynamiques distinctes. Aucune adoption, référence 4 non universellement justifiée. Les six rubriques dynamiques restent des hypothèses non exclusives.
+- [Rapport](research/S75/README_S75.md), [preuves](research/S75/ASSETS.md). Monolithe et théorie intacts.
+
 # Historique — état actuel S74
 
 ## S74 — carte H7, qualification et observables complémentaires (27 décembre 2026)
