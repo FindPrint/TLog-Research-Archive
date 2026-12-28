@@ -1,0 +1,23 @@
+--- s79b_R0_predev.py	2026-12-28 07:54:54.799588533 -0500
++++ s79b.py	2026-12-28 07:55:09.618421760 -0500
+@@ -105,7 +105,7 @@
+     return r[mode]['views'][W.index(w)]
+ def schema(rows):
+     b=view(rows[0],W[0])['battery'][0]['fields']
+-    keys=list(b)
++    keys=list(getmono().V25_BATTERY_NAMES);assert set(keys)==set(b)
+     return {'keys':keys,'classes':{k:b[k]['class'] for k in keys},'typed':{k:str(b[k]['quantity_type']) for k in keys},'base_dim':len(view(rows[0],W[0])['base'])}
+ def rawvec(views,ss,qual=False):
+     # three scalars per field per channel: value, missing-state, category flag. Category uses fixed two states, missing encoded by None.
+@@ -117,7 +117,10 @@
+                 val=1. if v=='powerlaw_fbm' else 0. if v=='nonqualified_spectrum' else np.nan
+                 vec.extend([val,float(not np.isfinite(val))]);continue
+             ok=isinstance(v,(int,float)) and np.isfinite(v)
+-            if qual and k=='LevinaBickel' and s is not None and s!='AVAILABLE_DESCRIPTIVE':ok=False
++            if qual and k=='LevinaBickel':
++                nested=(f.get('known_support') or {}).get('qualification') or {}
++                s=s or nested.get('status')
++                if s!='AVAILABLE_DESCRIPTIVE':ok=False
+             if qual and k=='MaxLyapunov' and s is not None and s!='AVAILABLE_LOCAL_DESCRIPTIVE':ok=False
+             vec.extend([float(v) if ok else np.nan,float(not ok)])
+     return vec

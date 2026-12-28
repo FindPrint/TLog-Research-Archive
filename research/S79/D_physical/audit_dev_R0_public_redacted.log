@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "audit_dev_R0.py", line 30, in <module>
+    assert gmax<.001 and rmax<1e-9
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+expected R0 exit=1

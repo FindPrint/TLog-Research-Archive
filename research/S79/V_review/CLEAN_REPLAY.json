@@ -1,0 +1,48 @@
+{
+  "A": {
+    "clean_checks": 191320,
+    "completed": true,
+    "differences": {},
+    "local_checks": 191320
+  },
+  "B": {
+    "clean_checks": 118266,
+    "completed": true,
+    "differences": {
+      "checks": [
+        118267,
+        118266
+      ]
+    },
+    "local_checks": 118267
+  },
+  "C": {
+    "clean_checks": 394420,
+    "completed": true,
+    "differences": {},
+    "local_checks": 394420
+  },
+  "D": {
+    "clean_checks": 4822,
+    "completed": true,
+    "differences": {
+      "checks": [
+        11452,
+        4822
+      ],
+      "max_rich_delta": [
+        4.766853578530572e-12,
+        0.0
+      ],
+      "raw_checks": [
+        6630,
+        0
+      ],
+      "raw_optional": [
+        true,
+        false
+      ]
+    },
+    "local_checks": 11452
+  }
+}

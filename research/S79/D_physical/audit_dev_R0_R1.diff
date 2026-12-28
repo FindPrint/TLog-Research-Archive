@@ -1,0 +1,11 @@
+--- audit_dev_R0.py	2026-12-28 08:00:53.976859456 -0500
++++ audit_dev_s79d.py	2026-12-28 08:01:17.391982496 -0500
+@@ -21,7 +21,7 @@
+ for name,entry in f['models'].items():
+  w,e=name.split('_'); e=int(e)
+  for c in (2,3,4):
+-  a=entry['pairs'][str(c)]; X=prep([obs(r,w,1,e)+obs(r,w,c,e) for r in d],a);b=np.array(a['coef']);v=expit(X@b+a['bias'])-y
++  a=entry['pairs'][str(c)]; X=prep([obs(r,w,1,0)+obs(r,w,c,0)+(obs(r,w,1,e)[len(obs(r,w,1,0)):]+obs(r,w,c,e)[len(obs(r,w,c,0)):]) for r in d],a);b=np.array(a['coef']);v=expit(X@b+a['bias'])-y
+   g=np.r_[X.T@v+b/.1,np.sum(v)]/len(y);gmax=max(gmax,float(np.max(abs(g))));checks+=len(g)
+   cv=np.array(entry['cv'][str(c)]['probabilities']);res=(cv-y)**2
+   np.testing.assert_allclose(res,entry['cv'][str(c)]['loss'],atol=1e-15);checks+=len(v)

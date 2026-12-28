@@ -1,0 +1,44 @@
+{
+  "all_predictions": 56592,
+  "checks": 118267,
+  "gates_passed": 1,
+  "groups": 72,
+  "max_pred_delta": 0.0,
+  "max_scalar_recurrence_observation_delta": 3.1119865340455166,
+  "max_scalar_recurrence_truth_delta": 0.34073058042414583,
+  "scalar_arithmetic_sensitive_groups": [
+    {
+      "family": "mixed",
+      "ob_delta": 0.0016835170053635107,
+      "seed": 7903005,
+      "target_delta": 1.3322676295501878e-15
+    },
+    {
+      "family": "quadratic",
+      "ob_delta": 1.981880784265765,
+      "seed": 7903009,
+      "target_delta": 1.1026186673297626e-15
+    },
+    {
+      "family": "quadratic",
+      "ob_delta": 3.1119865340455166,
+      "seed": 7903021,
+      "target_delta": 0.26667005706818836
+    },
+    {
+      "family": "mixed",
+      "ob_delta": 0.007269875008651505,
+      "seed": 7903041,
+      "target_delta": 6.445715109215655e-06
+    },
+    {
+      "family": "quadratic",
+      "ob_delta": 2.220446049250313e-16,
+      "seed": 7903069,
+      "target_delta": 0.34073058042414583
+    }
+  ],
+  "scope": "direct dynamics and archived observation descriptors, C7 and C8, all frozen fit input/prediction matrices and CAL random selection; no held refit; F3 fields archived values",
+  "selected_random": "random_3",
+  "unseen": 36
+}

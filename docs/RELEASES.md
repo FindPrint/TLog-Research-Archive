@@ -1,3 +1,7 @@
+# Releases — S79
+
+[Preuves S79](../research/S79/ASSETS.md) : release prévue après vérification, tag `s79-estimator-contribution-evidence`. Monolithe et théorie intacts. [Conservation du parent S78](s79/PRESERVATION_S78.json) · [ZIP S78](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/e20e1e182c28632ada540baddf0e2bb9239ef974).
+
 # Releases — S78
 
 [Preuves S78](../research/S78/ASSETS.md) : release prévue après vérification, tag `s78-active-experimental-design-evidence`. Monolithe et théorie intacts. [Conservation du parent S77](s78/PRESERVATION_S77.json) · [ZIP S77](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/e9cfeff6a621582d2350af3390e771da53f55758).

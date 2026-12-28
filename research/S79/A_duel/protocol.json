@@ -1,0 +1,32 @@
+{
+ "study":"S79-A fair independent replication of S78-B",
+ "monolith_sha256":"e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+ "N":96,"noise_sigma":0.12,"blocks":8,"width":0.18,"impulses":4,"budget_scalar":384,
+ "policies":["REPEAT","FACTORIAL","RANDOM_BALANCED","CLASSICAL","JOINT"],
+ "splits":{
+  "REF":{"seed":79010111,"per_family_class":10,"families":["negative_real","mixed_sign","jordan"]},
+  "DEV":{"seed":79010221,"per_family_class":16,"families":["negative_real","mixed_sign","jordan"]},
+  "CAL":{"seed":79010331,"per_family_class":8,"families":["negative_real","mixed_sign","jordan"]},
+  "HELD":{"seed":79010441,"per_family_class":12,"families":["negative_real","mixed_sign","jordan","elliptic_negative","oblique_near_defective","shear_opposite"]}
+ },
+ "stable_rho_DEV_REF_CAL":[0.91,0.985],"unstable_rho_DEV_REF_CAL":[1.008,1.025],
+ "stable_rho_HELD":[0.94,0.995],"unstable_rho_HELD":[1.001,1.018],
+ "target":"binary truth independently known as spectral radius rho(A)>1 (not chaos or finite growth). Complete 2x2 impulse response, independent Gaussian measurement noise. Data are numerical simulations; no physical validation.",
+ "acquisition":"First action fixed 00. Each experiment unit impulse, one scalar response t=0..95 (384 total); common noise indexed by action and occurrence count not position; identical unordered acquisition sets have identical traces; never give selector future measurements. REPEAT all 00; FACTORIAL each pair; RANDOM_BALANCED random order all four; CLASSICAL nominal analytic bank greedy class-separation expected utility; JOINT empirical REF bank same utility. Both adaptives use same width, posterior, novelty bonus .03 and deterministic tie tolerance 1e-10*max(1,max_abs_score), clipped p; nominal bank includes broad ordinary/negative/mixed real, rotations and triangular cases but not truth/parameters of reserved system.",
+ "representation":"Order-invariant action-specific slots, lexicographic raw sorting for repeats; missing slots zero-pad with separate presence masks. Each record BASIC 8 raw time-block means plus 8 absolute RMS time-block values; RICH adds all 96 raw values, 8 spectral band powers and log amplitude, per-record pooled AR2 slope and rescaled residual. Equal pooled logistic model architecture, penalty C=.2, grouped total weight 1 per independent DEV system over five policies. Prediction models are not told policy name. Every policy uses identical F3 29-field battery per acquired trace. Each field separately encoded with value/missing mask or categorical one-hot; no anchor averaging. Per-estimator single-add and full leave-one-out at 4 impulses, H8 source group C2,C3,C5,C6 (old C1-C4 mapping), descriptive only. C1 confinement and C4 critical response absent as independent physical estimands; C7/C8 separate. Availability by field. BASIC and RICH report 2/4 impulses, common models for each budget.",
+ "C7":"Named null of zero cross-transfer on exactly diagonal negative_real witnesses. Bonferroni 32 potential blocks, Gaussian noise known. Under alias declared channels false; do not interpret as physical. C8 distinct actual/declaration design rank by unique pairs; no universality.",
+ "alias":"Paired same system and noise as clean but output sensor 1 reads 0 unbeknownst to classifier. HELD only, no refit.",
+ "primary":[
+ {"name":"G1","left":["JOINT","BASIC"],"right":["JOINT","BASIC29"],"subset":"clean_all"},
+ {"name":"G2","left":["JOINT","RICH"],"right":["JOINT","RICH29"],"subset":"clean_all"},
+ {"name":"G3","left":["FACTORIAL","RICH"],"right":["FACTORIAL","RICH29"],"subset":"clean_all"},
+ {"name":"G4","left":["CLASSICAL","RICH"],"right":["CLASSICAL","RICH29"],"subset":"clean_all"},
+ {"name":"G5","left":["FACTORIAL","RICH29"],"right":["JOINT","RICH29"],"subset":"clean_all"},
+ {"name":"G6","left":["CLASSICAL","RICH29"],"right":["JOINT","RICH29"],"subset":"clean_all"},
+ {"name":"G7","left":["JOINT","RICH"],"right":["JOINT","RICH29"],"subset":"clean_OOD"}
+ ],
+ "gate_rule":"Primary 4 acquisitions; paired Brier gain >=0.01, independent system bootstrap 5000 CI lower >0, Holm family one-sided random sign test 19999 permutations <=0.05 (sign symmetry assumption), all primary gates required for broad adoption. Separate policy and representation interpretation, not four or eight class validation. No held refit. Descriptive subgroup/ablations no adoption.",
+ "calibration":"DEV model normalization: median imputation of numeric missing, mean/std only per coordinate, refuses near-zero dispersion <=1e-10*max(1,abs(mean)); probability logistic. CAL confidence absolute margin lower quartile. Risk at fixed threshold and matched coverage 50% descriptive.",
+ "replay":"Recompute witnesses independent of held labels; replace unused future occurrences and verify prefix invariance. Freeze source and protocol + actual fitted coefficients, REF bank and metadata before HELD.",
+ "note":"No human data, third party raw, new monolith or theoretical change."
+}

@@ -1,0 +1,35 @@
+{
+  "checks": 394420,
+  "gates": {
+    "G1_F3_LB": true,
+    "G1_F3_TwoNN": false,
+    "G1_native_LB": false,
+    "G1_native_TwoNN": false,
+    "G2_F3_LB": false,
+    "G2_F3_TwoNN": false,
+    "G2_native_LB": false,
+    "G2_native_TwoNN": false,
+    "G3": false,
+    "G4_F3_LB": false,
+    "G4_F3_TwoNN": false,
+    "G4_native_LB": false,
+    "G4_native_TwoNN": false,
+    "G5": true,
+    "G6": true,
+    "G7": true,
+    "G8": true
+  },
+  "gates_passed": 5,
+  "geometric_views_verified": 560,
+  "independent_groups": 80,
+  "max_geometry_delta": 4.440892098500626e-15,
+  "max_prediction_delta": 2.220446049250313e-16,
+  "max_pulse_delta": 6.661338147750939e-16,
+  "max_read_delta": 0.0,
+  "predictions": 321920,
+  "scope": "independent OLS calibration, held metrology, Bernoulli closed-form and instrument calibration, all frozen scores and gates, structural gauge identities. Native/F3 direct cloud geometry recomputed with independent neighbor equations; response fields from bank records; no refit.",
+  "simultaneous_near4": {
+    "simultaneous_near4": 12,
+    "views": 64
+  }
+}

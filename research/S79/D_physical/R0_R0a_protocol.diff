@@ -1,0 +1,72 @@
+--- PROTOCOL_D_R0.json	2026-12-28 07:57:28.473287445 -0500
++++ PROTOCOL_D.json	2026-12-28 07:57:28.514424602 -0500
+@@ -1,20 +1,51 @@
+ {
+- "campaign":"S79-D-R0",
+- "status":"historical experimental replay; feasibility, no new excitation",
+- "source":{"url":"https://raw.githubusercontent.com/ebpfly/shmtools/747392d82d17e5ef8d1bbe31bbd696894151b0e5/examples/data/data_files/data3SS.mat","sha256":"d738160e7d0a2c422a1189e3fe6c47c6e978be068247f55dc5a94ca381773e0f","bytes":25940175,"original":"Figueiredo et al. (2009), report LA-14393, DOI 10.2172/961604; documented in Champneys et al. 2021 table1, DOI 10.1177/1475921720920233","qualification":"public software mirror subset 10 records/state; official historical URL unavailable, no independent byte match to original full 50-record/state dataset. Only metadata shape/states inspected before protocol. No raw redistribution."},
+- "monolith_sha256":"e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+- "source_layout":"8192 x 5 x 170, 320Hz documented, input force channel0; four synchronous-by-layout acceleration channels1..4; states 1..17 ten records each. No external timestamps; no separate clock verification.",
+- "target":"binary introduced bumper mechanism state>=10 (not proof of event, actual contact frequency, intrinsic chaos, or generic damage); states1..9 are mass/stiffness operational changes in source task",
+- "dev_states":[1,2,3,4,5,10,11,12,15,16],
+- "held_states":[6,7,8,9,13,14,17],
+- "split":"state-held, one physical laboratory rig, balanced 10 records/state; repeated acquisitions not independent structures",
+- "windows":[128,256,512],"primary_window":256,
+- "budget":"one common force channel and acceleration channel1 as first view, then one of channels2/3/4 for entire same prefix; 3*N scalar readings total, all plans same measured data. Replay of co-recorded channels, not actual sequential sensor relocation. No choice of excitation (single random shaker regime).",
+- "classes":"same 29 typed F3 fields, no class-average. C7 named non-bumper baseline and OOD false rejects, separate C8 support and channel duplication checks. H8 labels not validated.",
+- "representations":"rich force-response spectral/log band transfer magnitudes, coherence, phase, moments, AR and lag correlations; rich+same F3 29 raw numeric, categorical and missing flags. Fold DEV medians only, standardization z with zero variance inactive; logistic C=0.1 same for all models; no target-dependent hyperparameter tuning. No cross-channel means of dimensions.",
+- "plans":"fixed pair (1,4); balanced random across (1,2),(1,3),(1,4), expected Brier across candidate plans (not probability averaging); DEV best fixed pair by leave-one-state-out Brier; adaptive second sensor based solely common force+channel1 features, Ridge alpha=10 predicting pair's leave-one-state-out observed Brier; all plans applied in rich and +29, same policy and model capacity per representation.",
+- "named_null_C7":"healthy operational states with no introduced bumper: upper empirical 95% percentile ('higher') computed from DEV state-out probability for primary fixed 1,4 per window/model, descriptive error on held healthy state groups; no exchangeability guarantee.",
+- "C8":"support valid if prefix finite, nonconstant signal and force, all typed supports retained, no calibration certificates; exact duplicate challenge substitutes stored second response with actual first trace, all 2-channel budget paid as nominal, physically only one distinct response; repetition does not create new information; report detection and model probabilities without certifying generalized alias recognition. Noisy alias not simulated.",
+- "inference":"report state-equal mean Brier and each held state separately, paired state bootstrap 95% descriptive, no p-values. Feasibility only 7 held configs one rig. Predeclared descriptive screens: +29 gain >=0.01 Brier on primary fixed and DEV-best, each >0 also windows128/512; adaptive gain >=0.01 vs DEV-best for each rep, no generalized adoption. Include all comparisons incl failures. No selection from held.",
+- "freeze":"DEV models including all normalization, coefficients, CV and policy fits to JSON; preheld archive exact readback to private by root before HELD. Main data SHA verified at entry. No HELD tuning. Replay with same fit, state-group scores."
++  "campaign": "S79-D-R0a",
++  "status": "historical experimental replay; feasibility, no new excitation",
++  "source": {
++    "url": "https://raw.githubusercontent.com/ebpfly/shmtools/747392d82d17e5ef8d1bbe31bbd696894151b0e5/examples/data/data_files/data3SS.mat",
++    "sha256": "d738160e7d0a2c422a1189e3fe6c47c6e978be068247f55dc5a94ca381773e0f",
++    "bytes": 25940175,
++    "original": "Figueiredo et al. (2009), report LA-14393, DOI 10.2172/961604; documented in Champneys et al. 2021 table1, DOI 10.1177/1475921720920233",
++    "qualification": "public software mirror subset 10 records/state; official historical URL unavailable, no independent byte match to original full 50-record/state dataset. Only metadata shape/states inspected before protocol. No raw redistribution."
++  },
++  "monolith_sha256": "e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
++  "source_layout": "8192 x 5 x 170, input force channel0; four co-recorded acceleration channels1..4; states 1..17 ten records each. Primary reuse article reports 320Hz but mirror README reports 2000Hz, and mirror MAT carries no sampling metadata. Therefore no physical time/frequency claim; work in sample index and cycles per sample. Co-recorded array layout; no external timestamps or clock/calibration verification.",
++  "target": "binary introduced bumper mechanism state>=10 (not proof of event, actual contact frequency, intrinsic chaos, or generic damage); states1..9 are mass/stiffness operational changes in source task",
++  "dev_states": [
++    1,
++    2,
++    3,
++    4,
++    5,
++    10,
++    11,
++    12,
++    15,
++    16
++  ],
++  "held_states": [
++    6,
++    7,
++    8,
++    9,
++    13,
++    14,
++    17
++  ],
++  "split": "state-held, one physical laboratory rig, balanced 10 records/state; repeated acquisitions not independent structures",
++  "windows": [
++    128,
++    256,
++    512
++  ],
++  "primary_window": 256,
++  "budget": "one common force channel and acceleration channel1 as first view, then one of channels2/3/4 for entire same prefix; 3*N scalar readings total, all plans same measured data. Replay of co-recorded channels, not actual sequential sensor relocation. No choice of excitation (single random shaker regime).",
++  "classes": "same 29 typed F3 fields, no class-average. C7 named non-bumper baseline and OOD false rejects, separate C8 support and channel duplication checks. H8 labels not validated.",
++  "representations": "rich force-response spectral/log band transfer magnitudes, coherence, phase, moments, AR and lag correlations; rich+same F3 29 raw numeric, categorical and missing flags. Fold DEV medians only, standardization z with zero variance inactive; logistic C=0.1 same for all models; no target-dependent hyperparameter tuning. No cross-channel means of dimensions.",
++  "plans": "fixed pair (1,4); balanced random across (1,2),(1,3),(1,4), expected Brier across candidate plans (not probability averaging); DEV best fixed pair by leave-one-state-out Brier; adaptive second sensor based solely common force+channel1 features, Ridge alpha=10 predicting pair's leave-one-state-out observed Brier; all plans applied in rich and +29, same policy and model capacity per representation.",
++  "named_null_C7": "healthy operational states with no introduced bumper: upper empirical 95% percentile ('higher') computed from DEV state-out probability for primary fixed 1,4 per window/model, descriptive error on held healthy state groups; no exchangeability guarantee.",
++  "C8": "support valid if prefix finite, nonconstant signal and force, all typed supports retained, no calibration certificates; exact duplicate challenge substitutes stored second response with actual first trace, all 2-channel budget paid as nominal, physically only one distinct response; repetition does not create new information; report detection and model probabilities without certifying generalized alias recognition. Noisy alias not simulated.",
++  "inference": "report state-equal mean Brier and each held state separately, paired state bootstrap 95% descriptive, no p-values. Feasibility only 7 held configs one rig. Predeclared descriptive screens: +29 gain >=0.01 Brier on primary fixed and DEV-best, each >0 also windows128/512; adaptive gain >=0.01 vs DEV-best for each rep, no generalized adoption. Include all comparisons incl failures. No selection from held.",
++  "freeze": "DEV models including all normalization, coefficients, CV and policy fits to JSON; preheld archive exact readback to private by root before HELD. Main data SHA verified at entry. No HELD tuning. Replay with same fit, state-group scores.",
++  "preDEV_amendment": "R0 stopped before output fit or any HELD computation after reading pinned mirror README: cadence conflict. R0a uses fs=1 normalized cycles/sample in Welch; bins 0..0.5 as same proportions. All other protocol fields unchanged; original R0 preserved."
+ }

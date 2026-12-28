@@ -1,4 +1,4 @@
-# Index des expériences — S78 / Experiment index
+# Index des expériences — S79 / Experiment index
 
 Ce catalogue indexe les **fichiers effectivement accessibles dans la sélection publique**, et non tous les fichiers de la recherche privée. Les membres ZIP ci-dessous ne constituent pas des liens GitHub autonomes : ouvrir l'archive, puis chercher le chemin intérieur. Les rapports cumulés documentent d'autres résultats et trajectoires que la sélection physique. Les autres dépôts P/PDAC, Collatz, V8 etc. ne sont pas déclarés présents dans cette archive.
 
@@ -350,3 +350,7 @@ Les renommages H4/H5/H7 sont exactement équivalents à entrées et poids identi
 ### S78
 
 [Rapport](../research/S78/README_S78.md) · [Archives](../research/S78/ASSETS.md). A : faisabilité sur 72 impacts (216 traces), +29 gain local de 17,79 % sur le plan capteur seul à 4096 points, non reproduit aux fenêtres voisines (deux configurations réservées). B : 2/5 portes; Brier conjoint +29 0,08254→0,02116, adaptation vs factoriel/classique non confirmée, alias dégrade. C : contre-exemple exact, 9,5 % vs 45,5 % selon calibration. D : 1/9 structurelle, aucun gain référence 4. Aucune adoption générale; V3.2.5 et théorie intactes.
+
+### S79
+
+[Rapport](../research/S79/README_S79.md) · [Archives](../research/S79/ASSETS.md). A : 4/7 portes, +29 améliore trois représentations riches également enrichies mais le simple reste meilleur; B : 1/6, seul le nul nommé C7 satisfait; C : 5/17 dont un gain de calibration géométrique F3 Levina–Bickel, convergence commune à 4 non démontrée; D : faisabilité sur 17 états (170 enregistrements), gain +29 non démontré à acquisitions identiques. Aucun critère global d'adoption, V3.2.5 et théorie intactes.
