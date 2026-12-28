@@ -1,0 +1,19 @@
+{
+  "status": "ANALYTIC_CONTROL_ONLY",
+  "passed": 8,
+  "raw_reconstruction": true,
+  "max_past_trend_shift_if_retro_suffix": "18103/330",
+  "causal_prefix_equal": true,
+  "regular_slope": "1",
+  "same_values_gapped_axis_slope": "9/17",
+  "noise_expected_energy_before": 8,
+  "noise_expected_energy_after_affine_fit": "6",
+  "step_at_8": "10",
+  "late_residual": "0",
+  "late_raw_level": "10",
+  "opposite_slopes": [
+    "62/21",
+    "-62/21"
+  ],
+  "unit_slope": "31/2100"
+}

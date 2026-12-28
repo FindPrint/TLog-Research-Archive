@@ -1,0 +1,42 @@
+usage: TLog_V3_3_0_Universel_Candidate.py [-h] --input INPUT [--output OUTPUT]
+                                          [--column COLUMN]
+                                          [--axis-column AXIS_COLUMN]
+                                          [--method {retrospective_affine,causal_rolling_affine,causal_prefix_affine}]
+                                          [--axis-kind {time,index,scale}]
+                                          [--axis-unit AXIS_UNIT]
+                                          [--value-unit VALUE_UNIT]
+                                          [--order {ordered}]
+                                          [--min-support MIN_SUPPORT]
+                                          [--window WINDOW]
+                                          [--expected-step EXPECTED_STEP]
+                                          [--gap-limit GAP_LIMIT]
+                                          [--axis-tolerance AXIS_TOLERANCE]
+                                          [--resolution RESOLUTION]
+                                          [--clock-provenance CLOCK_PROVENANCE]
+                                          [--battery] [--backend {native,f3}]
+
+TLog: detrending opt-in / décomposition brute-tendance-résidu qualifiée
+
+options:
+  -h, --help            show this help message and exit
+  --input INPUT
+  --output OUTPUT
+  --column COLUMN
+  --axis-column AXIS_COLUMN
+  --method {retrospective_affine,causal_rolling_affine,causal_prefix_affine}
+  --axis-kind {time,index,scale}
+  --axis-unit AXIS_UNIT
+  --value-unit VALUE_UNIT
+  --order {ordered}
+  --min-support MIN_SUPPORT
+  --window WINDOW
+  --expected-step EXPECTED_STEP
+  --gap-limit GAP_LIMIT
+  --axis-tolerance AXIS_TOLERANCE
+  --resolution RESOLUTION
+  --clock-provenance CLOCK_PROVENANCE
+  --battery
+  --backend {native,f3}
+
+JSON schema tlog-detrend-v1, or CSV with declared columns/axis/method. No
+physical verdict.

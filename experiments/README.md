@@ -1,4 +1,8 @@
-# Index des expériences — S82 / Experiment index
+# Index des expériences — S83 / Experiment index
+
+## S83 — campagne détrendage et V3.3.0 candidate
+
+A 6/7 (intervention et capteur complémentaire utiles en simulation, biais commun non identifiable), B 1/7 (détrendage local non généralisé, brut complet meilleur à acquisition égale), C 1/6 (signal brut sur mesures NASA, aucun gain de détrendage), E 8/8 témoins. D V3.3.0 autonome, 195/195 tests intégrés et revue indépendante 128/128, registres de commandes consolidés. Nouveaux modules opt-in seulement ; V3.2.5 active, théorie et anciens moteurs préservés. [Rapport](../research/S83/README_S83.md) · [Archives](../research/S83/ASSETS.md).
 
 ### S82 : calibration dimensionnelle
 A 5/6 (modèle conforme seulement; nuls constants admis), B 3/7 (29 champs et H8 non confirmés), C aucun critère global sur données instrumentales, D 3/6 (transfert et prédiction échouent, permutation R0 corrigée séparément R1), E 9/9 identités analytiques. Aucune adoption de calibration physique; V3.2.5 active et V3.2.7 candidate intactes. [Rapport](../research/S82/README_S82.md) · [Archives](../research/S82/ASSETS.md).

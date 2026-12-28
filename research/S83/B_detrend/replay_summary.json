@@ -1,0 +1,118 @@
+{
+  "dev": [
+    {
+      "file": "cal_neg_groups.json.gz",
+      "sha256": "e2b33f54ad09168a692502bd5b59d853215262cab60b3003ec971bd0afedb454",
+      "bytes": 772730,
+      "equal_bytes": true
+    },
+    {
+      "file": "dev_groups.json.gz",
+      "sha256": "4d84743a0a5bbaae154d39986faf96ab8f28feb66ddb1412dce597773fd3bc14",
+      "bytes": 3248812,
+      "equal_bytes": true
+    },
+    {
+      "file": "fit.json",
+      "sha256": "2f1250eb89b373c95c3f48ec81b259c94357dd97792941d9cafa21246dbd02fc",
+      "bytes": 2839755,
+      "equal_bytes": true
+    },
+    {
+      "file": "null_cal.json.gz",
+      "sha256": "fe9c5380bc1fde6f288da93fde77abadd4bb9426f9edb005d10e8536ab0d0b24",
+      "bytes": 332402,
+      "equal_bytes": true
+    },
+    {
+      "file": "null_dev.json.gz",
+      "sha256": "14e4ee3875fa11b7ddc4237953a0942b61d9eedbaa329dc0dafd034681b28a38",
+      "bytes": 166517,
+      "equal_bytes": true
+    },
+    {
+      "file": "structural.json",
+      "sha256": "9ccd3a97de662f7a4e213b8bc42d784a1a6f738970baf462a48299589b425537",
+      "bytes": 1830,
+      "equal_bytes": true
+    }
+  ],
+  "held": [
+    {
+      "file": "aliases.json.gz",
+      "sha256": "68cf0bdba91e69cd775634119da81e825650a9a670ef21d47bf792cce1636fe2",
+      "bytes": 155673,
+      "equal_bytes": true
+    },
+    {
+      "file": "held_groups.json.gz",
+      "sha256": "65f0d1b675f5688ad36169df1d34dc8912547b7e8a79a7763d511d8b6ad5b852",
+      "bytes": 3227049,
+      "equal_bytes": true
+    },
+    {
+      "file": "null_decisions.json.gz",
+      "sha256": "9b51b7843fe5e9b3131c88cd0e2853fe8ca3248f606419fbfa653f1c0fb29653",
+      "bytes": 979,
+      "equal_bytes": true
+    },
+    {
+      "file": "null_held.json.gz",
+      "sha256": "18e1c53d1447a300768d5bca84151cbdad425f0a5573c1fab04b858f4d0bcefb",
+      "bytes": 441502,
+      "equal_bytes": true
+    },
+    {
+      "file": "predictions.json.gz",
+      "sha256": "25f9c0185cce4fee6181544e30723a59aaa47b28a571fc054ee36b7a07bc09f7",
+      "bytes": 484080,
+      "equal_bytes": true
+    },
+    {
+      "file": "summary.json",
+      "sha256": "37cf740bf9dd347e093aefd36b535873d483577f88f25d52614b548afdc9d4ab",
+      "bytes": 1197491,
+      "equal_bytes": true
+    }
+  ],
+  "supplement_dev": [
+    {
+      "file": "cal_features.json.gz",
+      "sha256": "6d02a0c9c50200ab134fddd004d05cfc8aa7ffa8a2b8ff12abd70977ac629963",
+      "bytes": 20361,
+      "equal_bytes": true
+    },
+    {
+      "file": "dev_features.json.gz",
+      "sha256": "628d8fb60a4b5f8d8e3f87a36bc31762d3b4a8f1163b41bffdf3ecc371172565",
+      "bytes": 129773,
+      "equal_bytes": true
+    },
+    {
+      "file": "fit.json",
+      "sha256": "53cd922d9f351f52f450db9977faa3aee369480849d1e4e8330442a9bc3d263c",
+      "bytes": 57078,
+      "equal_bytes": true
+    }
+  ],
+  "supplement_held": [
+    {
+      "file": "held_features.json.gz",
+      "sha256": "8d6813ba98b76825d3e2b93a1eef22d6658f7c106762743ede85e8ea9311c957",
+      "bytes": 129779,
+      "equal_bytes": true
+    },
+    {
+      "file": "predictions.json.gz",
+      "sha256": "d7b20113b740abb2b481a27b8a58c56b83e932bdf41f8a0fd73c7a90dde52b1b",
+      "bytes": 22393,
+      "equal_bytes": true
+    },
+    {
+      "file": "scores.json",
+      "sha256": "e75c2fd68464bd2b0c877fae7ae2ba30706a6627efb725fd79e3b4fd84544613",
+      "bytes": 1028,
+      "equal_bytes": true
+    }
+  ]
+}

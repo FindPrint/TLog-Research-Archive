@@ -1,0 +1,282 @@
+{
+  "tag": "s83-controlled-detrending-v33-evidence",
+  "assets": [
+    {
+      "name": "S83_A_Intervention_Observability_Public.zip",
+      "bytes": 1807955,
+      "sha256": "4caf8d74fc61f313582264e4630b2c6f26c4b148d8dfd4e907bafd3c0e363dc9",
+      "entries": 20,
+      "payload_hashes": 19,
+      "manifest_member": "MANIFEST.sha256"
+    },
+    {
+      "name": "S83_B_Causal_Detrending_Public.zip",
+      "bytes": 15486109,
+      "sha256": "51b1db914abc7182be3940830cc2495c731451b157d96f27d53dff252ee48b6c",
+      "entries": 53,
+      "payload_hashes": 52,
+      "manifest_member": "MANIFEST.sha256"
+    },
+    {
+      "name": "S83_C_Milling_Detrend_Public.zip",
+      "bytes": 2810560,
+      "sha256": "666f641ba2e5959a787c9aa0ba6692abc48eb95f04bf04ed27e0fc974205c71b",
+      "entries": 28,
+      "payload_hashes": 27,
+      "manifest_member": "MANIFEST.sha256"
+    },
+    {
+      "name": "S83_D_V3_3_0_Technical_Evidence_Public.zip",
+      "bytes": 128677,
+      "sha256": "e403819e5af2947890402ee0eebdd730f92a7c9c2b3aecf12f5fdeec68e99171",
+      "entries": 29,
+      "payload_hashes": 28,
+      "manifest_member": "MANIFEST.sha256"
+    },
+    {
+      "name": "S83_E_ControlledDetrend_Analytic.zip",
+      "bytes": 6344,
+      "sha256": "38801bd7459fab1fe7a3af8a6e523d55260104fb7f67aed14dd240c4a062036a",
+      "entries": 7,
+      "payload_hashes": 6,
+      "manifest_member": "MANIFEST.sha256"
+    },
+    {
+      "name": "S83_V_Software_Independent_Public.zip",
+      "bytes": 76702,
+      "sha256": "c4ce0767db15231dee4daa4c70d0a1002efba55c1131341aaebf31b818fe1396",
+      "entries": 19,
+      "payload_hashes": 18,
+      "manifest_member": "MANIFEST.sha256"
+    },
+    {
+      "name": "S83_V_Science_Independent_Public.zip",
+      "bytes": 22773,
+      "sha256": "1f979f7bef00e0be1e2db567889224cfd787ce51369334a707d6c97c1007514e",
+      "entries": 10,
+      "payload_hashes": 9,
+      "manifest_member": "MANIFEST.sha256"
+    },
+    {
+      "name": "TLog_V3_3_0_Universel_Candidate.py",
+      "bytes": 855901,
+      "sha256": "84c16c692388d04fad579948d0175fc4196bce2de90a50ff9f64230eda9bfbb3",
+      "kind": "standalone_technical_candidate"
+    }
+  ],
+  "selection": {
+    "A_intervention": {
+      "asset": "S83_A_Intervention_Observability_Public.zip",
+      "copied": [
+        "AUDIT.json",
+        "MANIFEST.sha256",
+        "PRE_DEV.sha256",
+        "PRE_HELD.sha256",
+        "PROTOCOL.md",
+        "REPLAY.json",
+        "REPORT_S83_A.md",
+        "audit.py",
+        "environment.json",
+        "held/summary.json",
+        "plot.py",
+        "run.py"
+      ],
+      "release_only": [
+        "dev/cal_groups.json",
+        "dev/dev_groups.json",
+        "dev/fit.json",
+        "held/alias_groups.json",
+        "held/alias_predictions.json",
+        "held/held_groups.json",
+        "held/predictions.json",
+        "intervention.svg"
+      ]
+    },
+    "B_detrend": {
+      "asset": "S83_B_Causal_Detrending_Public.zip",
+      "copied": [
+        "MANIFEST.sha256",
+        "REPORT.md",
+        "PROTOCOL.md",
+        "SUPPLEMENT_PROTOCOL.md",
+        "run.py",
+        "supplement.py",
+        "audit.py",
+        "supplement_audit.py",
+        "plot.py",
+        "plot_warmup.py",
+        "PRE_DEV.sha256",
+        "PREHELD.sha256",
+        "SUPPLEMENT_PREDEV.sha256",
+        "SUPPLEMENT_PREHELD.sha256",
+        "environment.json",
+        "dev.log",
+        "held.log",
+        "audit.log",
+        "supplement_dev.log",
+        "supplement_held.log",
+        "supplement_audit.log",
+        "replay_summary.json",
+        "S83_B_summary_compact.json",
+        "held_inventory.json",
+        "field_add_retract.csv",
+        "family_add_retract_pairs.csv",
+        "S83_B_summary.svg",
+        "S83_B_alias.svg",
+        "S83_B_warmup.svg",
+        "dev/structural.json",
+        "supplement_dev/fit.json",
+        "supplement_held/scores.json"
+      ],
+      "release_only": [
+        "S83_B_PREHELD.zip",
+        "S83_B_WARMUP_PREHELD.zip",
+        "all_model_scores.csv",
+        "S83_B_summary.png",
+        "S83_B_alias.png",
+        "S83_B_warmup.png",
+        "dev/cal_neg_groups.json.gz",
+        "dev/dev_groups.json.gz",
+        "dev/fit.json",
+        "dev/null_cal.json.gz",
+        "dev/null_dev.json.gz",
+        "held/aliases.json.gz",
+        "held/held_groups.json.gz",
+        "held/null_decisions.json.gz",
+        "held/null_held.json.gz",
+        "held/predictions.json.gz",
+        "held/summary.json",
+        "supplement_dev/cal_features.json.gz",
+        "supplement_dev/dev_features.json.gz",
+        "supplement_held/held_features.json.gz",
+        "supplement_held/predictions.json.gz"
+      ]
+    },
+    "C_physical": {
+      "asset": "S83_C_Milling_Detrend_Public.zip",
+      "copied": [
+        "AUDIT_PREHELD.sha256",
+        "FIT_FROZEN.sha256",
+        "FROZEN_PREDEV.sha256",
+        "PROTOCOL_S83C.md",
+        "PUBLIC_PROJECTION.sha256",
+        "REPORT_S83_C.md",
+        "SOURCES.md",
+        "SOURCE_HASHES.sha256",
+        "SOURCE_RECORD.json",
+        "audit.json",
+        "audit.py",
+        "environment.json",
+        "plot.py",
+        "public_plot.py",
+        "public_projection.py",
+        "replay_verification.json",
+        "reproduire.sh",
+        "run.py",
+        "MANIFEST.sha256"
+      ],
+      "release_only": [
+        "dev/fit.json",
+        "dev/measurements.public.json",
+        "dev/predictions.public.json",
+        "dev/summary.json",
+        "held/measurements.public.json",
+        "held/predictions.public.json",
+        "held/summary.json",
+        "held_case_scores.png",
+        "held_predictions_public.png"
+      ]
+    },
+    "D_software": {
+      "asset": "S83_D_V3_3_0_Technical_Evidence_Public.zip",
+      "copied": [
+        "GUIDE_V3_3_EN.md",
+        "GUIDE_V3_3_FR.md",
+        "MANIFEST.sha256",
+        "REPORT_S83_D.md",
+        "build_audit.json",
+        "build_candidate.py",
+        "build_replay.log",
+        "environment.json",
+        "example_detrend.json",
+        "example_detrend.stderr",
+        "example_flow.stderr",
+        "example_flow_calibration.json",
+        "example_flow_result.json",
+        "focused_contracts.json",
+        "focused_contracts.log",
+        "help-all.txt",
+        "help-calibrate-flow.txt",
+        "help-detrend.txt",
+        "probe_S81_candidate.stderr",
+        "probe_S81_unchanged.py",
+        "section21.pyfrag",
+        "section22.pyfrag",
+        "selftest_all.json",
+        "selftest_all.stderr",
+        "test_v33_contracts.py",
+        "verify.json",
+        "verify.stderr"
+      ],
+      "release_only": [
+        "example_detrend_result.json",
+        "probe_S81_candidate.json"
+      ]
+    },
+    "E_analytic": {
+      "asset": "S83_E_ControlledDetrend_Analytic.zip",
+      "copied": [
+        "PROTOCOL.md",
+        "exact_detrend.py",
+        "PRE_RUN.sha256",
+        "results.json",
+        "replay.json",
+        "REPORT.md",
+        "MANIFEST.sha256"
+      ],
+      "release_only": []
+    },
+    "V_software": {
+      "asset": "S83_V_Software_Independent_Public.zip",
+      "copied": [
+        "PROTOCOL_BEFORE_CANDIDATE.md",
+        "PRE_PROTOCOL.sha256",
+        "PRE_TEST_SOURCES.sha256",
+        "PRE_TEST_SOURCES_RENAMED.sha256",
+        "audit_common.py",
+        "audit_routes.py",
+        "audit_routes_R0a_constant_fixture.py",
+        "audit_extra_numeric.py",
+        "BASELINE_COMMON.json",
+        "COMMON_R0.json",
+        "COMMON_R0.log",
+        "ROUTES_R0.log",
+        "ROUTES_R0_FIXTURE_R1.log",
+        "EXTRA_NUMERIC_R0.json",
+        "ENVIRONMENT.json",
+        "REPORT_FR.md",
+        "MANIFEST.sha256"
+      ],
+      "release_only": [
+        "ROUTES_R0.json",
+        "ROUTES_R0_FIXTURE_R1.json"
+      ]
+    },
+    "V_science": {
+      "asset": "S83_V_Science_Independent_Public.zip",
+      "copied": [
+        "MANIFEST.sha256",
+        "REPORT_S83_V_SCIENCE.md",
+        "review_B.py",
+        "review_B.json",
+        "review_C.py",
+        "review_C.json",
+        "review_E.py",
+        "review_E.json",
+        "check_C_public_D_scope.py",
+        "check_C_public_D_scope.json"
+      ],
+      "release_only": []
+    }
+  }
+}

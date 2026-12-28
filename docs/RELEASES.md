@@ -1,6 +1,10 @@
+# Releases — S83
+
+[Archives et nouveau monolithe](../research/S83/ASSETS.md), release prévue après vérification tag `s83-controlled-detrending-v33-evidence`. [Conservation du parent S82](s83/PRESERVATION_S82.json) · [ZIP S82](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/15b868741a5ec74b476314c6fb6bfec7c2372e63).
+
 # Releases — S82
 
-[Preuves S82](../research/S82/ASSETS.md) : release prévue après vérification, tag `s82-dimensional-calibration-evidence`. Monolithe actif, candidate et théorie intacts. [Conservation du parent S81](s82/PRESERVATION_S81.json) · [ZIP S81](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/e987876690f0fee049b58c508a4b7662e0d5f00f).
+[Preuves S82](../research/S82/ASSETS.md) : release publiée et vérifiée, tag `s82-dimensional-calibration-evidence`. Monolithe actif, candidate et théorie intacts. [Conservation du parent S81](s82/PRESERVATION_S81.json) · [ZIP S81](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/e987876690f0fee049b58c508a4b7662e0d5f00f).
 
 # Releases — S81
 

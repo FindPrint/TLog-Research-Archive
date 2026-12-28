@@ -1,4 +1,8 @@
-# Disponibilité des données et reproductibilité — état S82
+# Disponibilité des données et reproductibilité — état S83
+
+## S83 — sources, logiciel et limites
+
+A/B synthétiques, E analytique, C mesures instrumentales publiques NASA/UC Berkeley. C: source brute et VB exacts non republiés; archive publique projetée et recette de récupération épinglée. Registres historiques intacts; [source supplémentaire](data/SOURCES_S83.csv) · [attribution](docs/s83/ATTRIBUTIONS_S83.md) · [preuves](research/S83/ASSETS.md). V3.3.0 candidate autonome, pas d’adoption automatique des nouveaux résultats.
 
 ## S82 — disponibilité et limites
 

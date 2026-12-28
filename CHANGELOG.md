@@ -1,3 +1,10 @@
+# Historique — état actuel S83
+
+## S83 — détrendage et V3.3.0 candidate, 28 décembre 2026
+
+- A 6/7 (intervention et capteur complémentaire utiles en simulation, biais commun non identifiable), B 1/7 (détrendage local non généralisé, brut complet meilleur à acquisition égale), C 1/6 (signal brut sur mesures NASA, aucun gain de détrendage), E 8/8 témoins. D V3.3.0 autonome, 195/195 tests intégrés et revue indépendante 128/128, registres de commandes consolidés. Nouveaux modules opt-in seulement ; V3.2.5 active, théorie et anciens moteurs préservés.
+- [Rapport](research/S83/README_S83.md), [preuves et code](research/S83/ASSETS.md).
+
 # Historique — état actuel S82
 
 ## S82 — calibration dimensionnelle (28 décembre 2026)

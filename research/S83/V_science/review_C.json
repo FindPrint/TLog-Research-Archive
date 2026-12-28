@@ -1,0 +1,282 @@
+{
+  "VB_raw_key_absent": true,
+  "assertions": 13443,
+  "novelty_checked_files": 527,
+  "novelty_matches": 0,
+  "output_scope": "aggregates only, no vendor endpoint labels",
+  "results": {
+    "dev": {
+      "F3_batteries": 292,
+      "adopt": false,
+      "cases": 8,
+      "individual_models_scored": 38,
+      "observed": 66,
+      "primary": {
+        "et:PAIR_vs_RAW": {
+          "groups": 7,
+          "p_holm": null,
+          "pass": false,
+          "per_case_common_n": {
+            "1": 13,
+            "2": 13,
+            "3": 14,
+            "4": 7,
+            "5": 6,
+            "6": 1,
+            "7": 7,
+            "8": 5
+          }
+        },
+        "et:RAW_vs_BASE": {
+          "groups": 7,
+          "p_holm": null,
+          "pass": false,
+          "per_case_common_n": {
+            "1": 13,
+            "2": 13,
+            "3": 14,
+            "4": 7,
+            "5": 6,
+            "6": 1,
+            "7": 7,
+            "8": 5
+          }
+        },
+        "et:RESID_vs_RAW": {
+          "groups": 7,
+          "p_holm": null,
+          "pass": false,
+          "per_case_common_n": {
+            "1": 13,
+            "2": 13,
+            "3": 14,
+            "4": 7,
+            "5": 6,
+            "6": 1,
+            "7": 7,
+            "8": 5
+          }
+        },
+        "ridge:PAIR_vs_RAW": {
+          "groups": 7,
+          "p_holm": null,
+          "pass": false,
+          "per_case_common_n": {
+            "1": 13,
+            "2": 13,
+            "3": 14,
+            "4": 7,
+            "5": 6,
+            "6": 1,
+            "7": 7,
+            "8": 5
+          }
+        },
+        "ridge:RAW_vs_BASE": {
+          "groups": 7,
+          "p_holm": null,
+          "pass": false,
+          "per_case_common_n": {
+            "1": 13,
+            "2": 13,
+            "3": 14,
+            "4": 7,
+            "5": 6,
+            "6": 1,
+            "7": 7,
+            "8": 5
+          }
+        },
+        "ridge:RESID_vs_RAW": {
+          "groups": 7,
+          "p_holm": null,
+          "pass": false,
+          "per_case_common_n": {
+            "1": 13,
+            "2": 13,
+            "3": 14,
+            "4": 7,
+            "5": 6,
+            "6": 1,
+            "7": 7,
+            "8": 5
+          }
+        }
+      },
+      "rows": 73,
+      "secondary_model_pairs": 30,
+      "valid_macro": 45,
+      "valid_micro": 73
+    },
+    "held": {
+      "F3_batteries": 376,
+      "adopt": false,
+      "cases": 8,
+      "individual_models_scored": 38,
+      "observed": 80,
+      "primary": {
+        "et:PAIR_vs_RAW": {
+          "candidate": 0.14211790614657324,
+          "ci95": [
+            -0.00636873577891651,
+            0.0037744369744358796
+          ],
+          "gain": -0.0013067961417053357,
+          "groups": 8,
+          "p": 0.6875,
+          "p_holm": 1.0,
+          "pass": false,
+          "per_case_common_n": {
+            "10": 10,
+            "11": 20,
+            "12": 12,
+            "13": 13,
+            "14": 7,
+            "15": 6,
+            "16": 3,
+            "9": 9
+          },
+          "ref": 0.1408111100048679,
+          "relative_gain": -0.009280490308329784,
+          "signed_means": 256
+        },
+        "et:RAW_vs_BASE": {
+          "candidate": 0.1408111100048679,
+          "ci95": [
+            0.00407034179878103,
+            0.043964796538241924
+          ],
+          "gain": 0.024668029135406024,
+          "groups": 8,
+          "p": 0.03125,
+          "p_holm": 0.15625,
+          "pass": false,
+          "per_case_common_n": {
+            "10": 10,
+            "11": 20,
+            "12": 12,
+            "13": 13,
+            "14": 7,
+            "15": 6,
+            "16": 3,
+            "9": 9
+          },
+          "ref": 0.16547913914027393,
+          "relative_gain": 0.14907032550184676,
+          "signed_means": 256
+        },
+        "et:RESID_vs_RAW": {
+          "candidate": 0.14369717481679717,
+          "ci95": [
+            -0.008337954679186299,
+            0.0008985263173623397
+          ],
+          "gain": -0.0028860648119292554,
+          "groups": 8,
+          "p": 0.828125,
+          "p_holm": 1.0,
+          "pass": false,
+          "per_case_common_n": {
+            "10": 10,
+            "11": 20,
+            "12": 12,
+            "13": 13,
+            "14": 7,
+            "15": 6,
+            "16": 3,
+            "9": 9
+          },
+          "ref": 0.1408111100048679,
+          "relative_gain": -0.02049600213952921,
+          "signed_means": 256
+        },
+        "ridge:PAIR_vs_RAW": {
+          "candidate": 0.14785035218147977,
+          "ci95": [
+            -0.03994396423832179,
+            -0.009618691839569295
+          ],
+          "gain": -0.025507910505293982,
+          "groups": 8,
+          "p": 0.98828125,
+          "p_holm": 1.0,
+          "pass": false,
+          "per_case_common_n": {
+            "10": 10,
+            "11": 20,
+            "12": 12,
+            "13": 13,
+            "14": 7,
+            "15": 6,
+            "16": 3,
+            "9": 9
+          },
+          "ref": 0.12234244167618577,
+          "relative_gain": -0.2084960064211237,
+          "signed_means": 256
+        },
+        "ridge:RAW_vs_BASE": {
+          "candidate": 0.12234244167618577,
+          "ci95": [
+            0.01524608653538364,
+            0.03523624887739349
+          ],
+          "gain": 0.02628239679776856,
+          "groups": 8,
+          "p": 0.0078125,
+          "p_holm": 0.046875,
+          "pass": true,
+          "per_case_common_n": {
+            "10": 10,
+            "11": 20,
+            "12": 12,
+            "13": 13,
+            "14": 7,
+            "15": 6,
+            "16": 3,
+            "9": 9
+          },
+          "ref": 0.14862483847395433,
+          "relative_gain": 0.1768371765287025,
+          "signed_means": 256
+        },
+        "ridge:RESID_vs_RAW": {
+          "candidate": 0.1262206757402085,
+          "ci95": [
+            -0.02137575656507061,
+            0.013411525450360114
+          ],
+          "gain": -0.0038782340640227415,
+          "groups": 8,
+          "p": 0.671875,
+          "p_holm": 1.0,
+          "pass": false,
+          "per_case_common_n": {
+            "10": 10,
+            "11": 20,
+            "12": 12,
+            "13": 13,
+            "14": 7,
+            "15": 6,
+            "16": 3,
+            "9": 9
+          },
+          "ref": 0.12234244167618577,
+          "relative_gain": -0.03169982559517323,
+          "signed_means": 256
+        }
+      },
+      "rows": 94,
+      "secondary_model_pairs": 30,
+      "valid_macro": 67,
+      "valid_micro": 94
+    }
+  },
+  "source_archive": "https://data.nasa.gov/docs/legacy/mill.zip",
+  "source_case_runs": 167,
+  "source_catalogue": "https://data.nasa.gov/dataset/milling-wear",
+  "source_donor": "UC Berkeley BEST Lab",
+  "source_license_scope": "NASA dataset catalogue public; other-license-specified display, metadata generic government-works link, no file-specific third-party license established",
+  "source_projection_files_exact": 4,
+  "status": "PASS"
+}
