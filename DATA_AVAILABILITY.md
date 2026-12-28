@@ -1,4 +1,4 @@
-# Disponibilité des données et reproductibilité — état S79
+# Disponibilité des données et reproductibilité — état S80
 
 **Statut public : sélection partiellement rejouable.** Le [jalon S66](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) conserve les 384 fichiers; les 383 entrées du manifeste sont vérifiées. Les fichiers de recherche ne sont pas requis pour exécuter le monolithe. Le [registre](experiments/INDEX.csv) donne les limitations par campagne; un rejeu de logiciel ou un contrôle SHA/CRC ne garantit ni accès aux données brutes ni réplication scientifique. Les annexes historiques ci-dessous sont datées par leur campagne.
 
@@ -143,3 +143,5 @@ A : amendement technique R1 et LOFO gelés avant HELD, protocole initial et 100 
 **S78 :** banc physique sur des mesures publiques, bancs synthétiques et analytiques, protocoles et résultats séparés du monolithe; aucune donnée humaine ni brute tierce redistribuée. [Rapport](research/S78/README_S78.md) · [preuves](research/S78/ASSETS.md).
 
 **S79 :** protocoles et résultats séparés du monolithe; provenance et restrictions de données documentées. [Rapport](research/S79/README_S79.md) · [preuves](research/S79/ASSETS.md).
+
+**S80 :** modèles synthétiques, analyses mathématiques et contrôles logiciels séparés du monolithe actif. [Rapport](research/S80/README_S80.md) · [preuves](research/S80/ASSETS.md).

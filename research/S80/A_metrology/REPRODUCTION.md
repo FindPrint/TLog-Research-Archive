@@ -1,0 +1,9 @@
+# Reproduire S80-A
+
+Python, NumPy et SciPy (versions exactes dans environment.json). Le moteur gelé n'est pas dupliqué dans cet ensemble. Télécharger le monolithe à https://raw.githubusercontent.com/FindPrint/TLog-Research-Archive/e20e1e182c28632ada540baddf0e2bb9239ef974/TLog_V3_2_5_Universel_Candidate.py et vérifier son SHA-256 e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc. Définir TLOG_MONOLITH avec son chemin absolu.
+
+Décompresser dans un répertoire neuf. Vérifier MANIFEST.sha256 (depuis le répertoire archive) et FROZEN.sha256; ne pas écraser les preuves HELD historiques. Pour réexécuter le DEV, lancer python s80a.py dev --workers 2 --out /nouveau/dev ; comparer avec les données DEV archivées. Pour rejouer intégralement HELD (qui est maintenant publié, pas une nouvelle réserve), créer un fichier PRIVATE_GO.txt dans votre copie de travail avec la mention 'public replay of previously released reserve', puis python s80a.py held --workers 2 --out /nouveau/held. Les quatre calibrations DEV archivées restent les seules utilisées.
+
+Utiliser OPENBLAS_NUM_THREADS=1 et OMP_NUM_THREADS=1 pour les commandes de référence. L'audit indépendant python audit_s80a.py peut être exécuté sans monolithe. Pour reproduire l'incident de sérialisation R0 : python s80a.py replay --workers 1 --out /nouveau/replay ; échec attendu uniquement sur order.json. Le rejeu documentaire corrigé python replay_serialization_r1.py (dans une copie de travail distincte) compare quatre fichiers de sortie et les six témoins. Le diagnostic descriptif peut être recalculé par python diagnostic_map.py.
+
+Les fichiers METHOD_NOTE_PREHELD.sha256 et DIAGNOSTIC_PREHELD.sha256 ont été générés avant réserve avec chemins relatifs au répertoire de campagne (préfixe s80/A/). Ils sont conservés intacts, ne sont pas les manifests racine de ce ZIP. Le MANIFEST.sha256 porte les chemins portables de l'archive.

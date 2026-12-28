@@ -1,0 +1,91 @@
+{
+  "checks": 94092,
+  "DEV": 96,
+  "HELD": 192,
+  "unseen": 96,
+  "held_predictions": 4608,
+  "DEV_selected": {
+    "CONSTANT": {
+      "alpha": 0.0,
+      "mse": 0.021065933326379526
+    },
+    "LENGTH_POLY": {
+      "alpha": 0.1,
+      "mse": 0.117396417904463
+    },
+    "LOG_INTEGRAL": {
+      "alpha": 0.1,
+      "mse": 0.013480651605077372
+    },
+    "POWER": {
+      "alpha": 0.001,
+      "mse": 0.011871711897665463
+    },
+    "SATURATING": {
+      "alpha": 0.0001,
+      "mse": 0.01306110765809676
+    },
+    "SPLINE": {
+      "alpha": 0.1,
+      "mse": 0.013532072615804941
+    }
+  },
+  "comparator": "POWER",
+  "gates": [
+    {
+      "ci95": [
+        -0.10761962048857743,
+        -0.03763655439760461
+      ],
+      "gain": -0.07060127119576157,
+      "gate": "G1",
+      "holm": 1.0,
+      "left": "CONSTANT",
+      "n": 192,
+      "p": 1.0,
+      "pass": false
+    },
+    {
+      "ci95": [
+        -0.044346384782746114,
+        -0.01589881214698706
+      ],
+      "gain": -0.029013336178751157,
+      "gate": "G2",
+      "holm": 1.0,
+      "left": "POWER",
+      "n": 192,
+      "p": 1.0,
+      "pass": false
+    },
+    {
+      "ci95": [
+        -0.08714375508512914,
+        -0.03163217118209156
+      ],
+      "gain": -0.05745627996004394,
+      "gate": "G3",
+      "holm": 1.0,
+      "left": "POWER",
+      "n": 96,
+      "p": 1.0,
+      "pass": false
+    },
+    {
+      "coverage": 1.0,
+      "gate": "G4",
+      "pass": false,
+      "penalties": {
+        "length_power": 0.004523979101293065,
+        "log_flow": -0.00465343594496938,
+        "log_periodic": 0.160633367551116,
+        "saturating": 0.001840634036051423,
+        "smooth_crossover": 0.007142929248458715,
+        "two_crossover": 0.004592543080557055
+      }
+    }
+  ],
+  "max_independent_prediction_delta": 5.551115123125783e-15,
+  "max_stationarity_residual": 7.317035866094557e-12,
+  "qualification": "Synthetic held scale targets measured separately from fit; model class test, not proof of universal log law"
+}

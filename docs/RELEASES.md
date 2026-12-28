@@ -1,3 +1,7 @@
+# Releases — S80
+
+[Preuves S80](../research/S80/ASSETS.md) : release prévue après vérification, tag `s80-metrology-scale-foundations-evidence`. Monolithe actif et texte original intacts. [Conservation du parent S79](s80/PRESERVATION_S79.json) · [ZIP S79](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/fc3264dfd029b4b683eb4861a62d6399eb009563).
+
 # Releases — S79
 
 [Preuves S79](../research/S79/ASSETS.md) : release prévue après vérification, tag `s79-estimator-contribution-evidence`. Monolithe et théorie intacts. [Conservation du parent S78](s79/PRESERVATION_S78.json) · [ZIP S78](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/e20e1e182c28632ada540baddf0e2bb9239ef974).

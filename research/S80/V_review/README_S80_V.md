@@ -1,0 +1,72 @@
+# S80-V — Relecture indépendante des calculs et des limites d'interprétation
+
+Cette relecture utilise le monolithe V3.2.5 épinglé (e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc), les archives publiques et les sorties des banques S80. Elle est indépendante des scripts de calcul de banque pour les formules, regroupements et scores indiqués, mais ce n'est pas une expertise externe institutionnelle. Les deux textes théoriques et la source de référence n'ont pas été modifiés. Aucun texte privé, donnée humaine ni fichier de l'autre IA n'est redistribué.
+
+## Historique S79 : contrôle exploratoire, pas nouvelle réserve
+
+Recalcul à partir du ZIP public S79-C exact (988d6314b1cd15391c2aaac9135290a7378b81e6a2a095304b85715bb423162b). Les erreurs absolues F3 brute/calibrée sont 0,361528/0,213989 et native calibrée 0,224359. La famille smooth_graph représente 94,289 % du gain net F3 ; à d=2, la calibration F3 dégrade l'erreur (0,079323 → 0,129661). L'avantage moyen de la variante F3 calibrée sur la native calibrée est 0,010370 ; intervalle bootstrap groupé 95 % avec autre graine [−0,006222 ; 0,027069]. Sur les mêmes nuages de 768 observations, inversion de l'ordre : changement maximal 0,616611, 9/80 > 0,25, trois changements de signe brut, quatre sorties/entrées de la bande ±0,25 de 4 pour les d=4 vrais (aucun changement du signe après calibration). À 384 points, écart maximum 3,56e−15. Ces chiffres reproduisent une anomalie de support, pas une confirmation métrologique sur des données nouvelles.
+
+## Contrat d'interprétation
+
+- Les unités statistiques sont les groupes/trajectoires à graines disjointes *au sein de chaque banc* ; les fenêtres, tailles, inversions et voies multivoies répétées ne sont pas des réplications indépendantes. Certains identifiants de graines sont utilisés dans plusieurs générateurs ; les résultats des bancs ne sont donc pas regroupés dans une méta-analyse d'indépendance présumée.
+- Une empreinte locale valide l'intégrité des fichiers gelés mais ne prouve pas seule la chronologie d'une préinscription ; la vérification indépendante des fichiers locaux est dans FROZEN_AUDIT.json, la preuve externe de dépôt préalable relève de la publication générale. Les ZIP de pré-gel A/C contiennent les paramètres réellement ajustés et empreintes DEV (et CAL pour C), pas la totalité des entrées locales ; B/D contiennent également les entrées de développement. Aucun ajustement scientifique sur la réserve par ce script.
+- Un désaccord calculé à partir de données X et paramètres fixés D est une fonction de X,D ; il ne contient pas d'information conditionnelle nouvelle sur une cible étant donné X,D, mais peut aider un modèle à capacité limitée. Il faut distinguer représentation, acquisition complémentaire et observabilité.
+- Un contraste logarithmique de deux observables strictement positives est une croissance relative, pas une énergie ni un régime. L'additivité homogène et la continuité justifient conditionnellement la forme logarithmique, non le seuil 4. Un contraste intégral nécessite les pentes logarithmiques d'observables typées au long d'une échelle déclarée, pas une moyenne inter-ancres.
+- Les groupes géométriques ou dynamiques simulés servent de contrôle et de falsification, jamais de substitut à des expériences physiques indépendantes. La référence 4 dans un modèle quartique dont l'équation contient 4−D est une propriété de ce modèle, non une identification indépendante d'une dimension critique universelle.
+
+## Logiciel V3.2.6, distinct du banc métrologique A
+
+La relecture a confirmé les deux SHA sources, les textes théoriques byte pour byte, 90 égalités historiques directes (deux méthodes × cinq tailles × trois dimensions × trois Theiler), 30 comparaisons de permutations strictes et 15 empreintes de supports reconstruits indépendamment par tri Python de tuples/rangs PCG64. Les deux conversions à perte de précision ont été refusées ; sortie CLI JSON stricte et protection contre écrasement de l'entrée ainsi que son hardlink passent. Le test ne garantit pas tout comportement externe. L'option lexicographique+PCG64 de la candidate diffère de la sélection par hachage du banc A ; elle ne reçoit aucune approbation scientifique du fait de ces contrôles. La version 3.2.5 reste unique référence active.
+
+## Identités d'échelle
+
+L'audit direct de scale_tension sur le monolithe de référence produit 2 406 contrôles structurels (lois de puissance, pentes, composition, changement d'unités, n doublé, signes alternants et garde des entrées) ; erreur maximum sur les lois de puissance 7,11e−15. L'identité structurelle est distincte des tests prédictifs.
+
+## Contrôles limités au développement avant réserve
+
+Le script audit_dev_only.py reproduit 4 320 valeurs factorielles de géométrie A (écart max 1,07e−14), 3 456 ajustements B (écart prédictif max 4,45e−15 ; résidu des équations normales 3,61e−12), les traces synthétiques de 72 DEV et 64 CAL de C et les conditions de stationnarité des 153 paires de modèles (gradient logistic max 1,90e−5 ; Ridge 3,12e−13), ainsi que les solutions de flot et 640 variances D (écart log-couplage max 7,49e−12). Ces vérifications portent exclusivement sur les données de développement et de calibration.
+
+## Intégrité de la réserve après GO
+
+Le fichier de récupération fourni par l'agent de coordination, 1 403 862 octets, SHA-256 984748654b5a2ca11a38104266638d819a7489c299d778ba21c98bc2839a86f3, a été relu indépendamment. CRC correct, fermeture exacte du manifeste externe (4 entrées), 4 ZIP internes exacts et CRC corrects, empreintes locales de toutes les entrées gelées et octets des quatre ajustements effectivement appris identiques. L'événement réseau de dépôt privé et relecture avant GO est attesté par la coordination (Release privée épinglée avant le lancement des réserves) ; cette relecture n'a pas elle-même accédé au dépôt privé. Aucun contenu de cette sauvegarde n'est inclus ici.
+
+## Résultats des audits de réserve
+
+| Volet | Groupes DEV / CAL / HELD | Contrôles de relecture | Décisions reproduites |
+|---|---:|---:|---|
+| A géométrie | 40 / – / 80 | 106 457 | 2/8 : couverture et ordre exact seulement |
+| B échelle | 96 / – / 192 | 94 092 | 0/4 |
+| C désaccords | 72 / 64 / 96 | 578 199 | 0/7 |
+| D flot contrôlé | 160 / – / 320 | 145 543 | 10/10, dont identité G10 structurelle et contrôles spécifiques G8–G9 |
+
+Les décomptes sont des comparaisons logiques/numériques réalisées par les scripts (et non des expériences physiques, ni un nombre de réplications indépendantes). Total des quatre scripts : 924 291. Les scripts vérifient les groupes et paramètres réellement utilisés, les prédictions conservées, les scores, le découpage, les tests préfixés et les probabilités Holm. Les écarts d'arrondi entre deux implémentations sont explicites dans les JSON. Les quatre résultats sont séparés.
+
+### A — métrologie de Levina–Bickel
+
+Les quatre nouvelles familles réservent 80 groupes, 720 vues et 1 440 comparaisons d'ordre. Les références et ajustements sont vérifiés par pseudo-inverse sur DEV, les valeurs géométriques par KD-tree et calcul direct (écart max 2,14e−14) et les prédictions sur réserve par application des coefficients gelés (50 400 cellules). Coût moyen à refus préfixé égal 2 : native calibrée inverse-support 0,278885 ; historique F3 inverse-support 0,249585 ; variante canonique standardisée/pooled inverse-support 0,242270 ; full standardisée/pooled 0,234639. Aucun gain de précision n'atteint les critères préfixés. La bande 4 ±0,25 contient 90/144 vues d=4 vrais (62,5 %, inférieur au seuil annoncé 80 %) et 2/576 d'autres dimensions. L'invariance à l'ordre du même multiensemble est une propriété structurelle de sélection; elle ne valide ni métrique universelle, ni reconnaissance de criticité. Les groupes avec bruit continu ne partagent pas la même dimension de support mesurée que le latent sans bruit.
+
+### B — concurrence des modèles d'échelle
+
+Tous les profils et mesures distinctes de support/cible ont été reconstruits par les graines ; les coefficients ont été vérifiés via équations normales pondérées (96 groupes DEV et 192 réservés), puis calcul des prédictions et des pertes sur les 4 intervalles avec les coefficients de chaque groupe issus exclusivement des supports ; hyperparamètres préfixés sur DEV. Écart prédictif maximal 5,56e−15. MSE mesurée constante 0,032971, puissance alternative gelée 0,074559, intégrale logarithmique 0,103572. Le contraste puissance − intégrale vaut −0,029013 (IC groupé 95 % [−0,044346 ; −0,015899]) ; sur les 96 groupes de familles inconnues −0,057456. Les quatre portes échouent. Une famille génératrice log_flow favorise localement l'intégrale, mais la famille log_periodic expose un fort déficit. L'identité exacte relative du contraste n'est pas invalidée ; la capacité prédictive de cette paramétrisation n'est pas confirmée, même sur le banc synthétique.
+
+### C — désaccord conditionnel et qualification
+
+Les traces synthétiques, sondes indépendantes, cibles de seconde impulsion, standardisations par champ, nuisances et coefficients DEV/CAL ont été reconstruits ou contrôlés. 117 504 prédictions individuelles de classification et régression reproduites ; écart maximal nul pour les probabilités. Brier à 128 slots : simple riche 0,097728, +29 0,101063, +résidus conditionnels 0,104190, +résidus à toutes sources 0,107931. Erreurs 21/23/23/30 sur 192 décisions appariées. Aucun gain confirmatoire (0/7), malgré certains gains secondaires locaux de régression. C7 rejette 16/96 nuls et 53/96 changés, couverture 100 %, borne supérieure Wilson 25,37 %. C8 reconnaît seulement 3/18 véritables clips (sensibilité 16,7 %), spécificité 100 % dans ce banc. Au budget de couverture 50 %, risques 2/96 et 1/96 ; gain observé infime, intervalle inclut zéro, test non concluant. C7 n'est pas un détecteur de mécanisme, C8 ne qualifie pas universellement l'instrument. Les 29 mesures et leurs résidus sont des transformations de ce qui a été acquis, pas une information physique nouvellement acquise.
+
+### D — mécanisme numérique spécifié
+
+Les coefficients de modèle sur DEV, l'intégration indépendante du flot, les tirages de fluctuations synthétiques et tous les MAE ont été reproduits, avec 20 480 lignes de prédictions réservées et écart log-couplage max 1,50e−10 contre une intégration alternative. Tous les critères passent dans ce modèle stipulé. En quartique faible, ref4 logarithmique MAE 0,020976, référence libre DEV 0,020924 (r estimée 3,999313), r2 2,247266, r8 4,502448. En quartique fini, le modèle non linéaire améliore 0,279739 → 0,022477 et la mesure proxy de fluctuation 0,040037 → 0,009481. En sextique faible, r3 et multiplicité 2 (0,020710) battent r4 à multiplicité identique (2,250781), contre-exemple explicite à une référence universellement fixée à 4. À D=4, la contribution canonique vaut zéro et le flot marginal a un contraste non nul. Les qualifications G8/G9 n'établissent que les contrôles synthétiques annoncés (8/200 rejets du nul, 187/200 standards acceptés, 0/200 alias acceptés) ; G10 est une identité. La dimension D du générateur est spatiale par construction, pas d_eff estimée. Le proxy unidimensionnel de fluctuation partage le mécanisme établi, mais les échantillons sont indépendants ; il ne remplace pas une mesure sur champ en D dimensions, une simulation Ising ou une équation testée empiriquement. Le test de référence 4 est réussi **conditionnellement au mécanisme quartique choisi**, et ne justifie pas de déplacer ni universaliser 4. Un ajustement de quadrature avant réserve (R0a) garde les mêmes coefficients et entrées DEV et améliore uniquement une portée numérique ; les deux étapes sont conservées. Dans le script d'audit indépendant, une correction après ouverture de réserve a converti explicitement un tampon de sortie np.divide en float (le rapport b−1 pouvait être de type entier). Le diff est joint; aucun seuil, modèle, ajustement ni données de la banque D n'ont été modifiés à cette occasion.
+
+### F — prototype visuel (aucune réserve)
+
+La relecture indépendante confirme les neuf empreintes des sources DEV exactes, 2 265 comparaisons d'extraits et diagnostics numériques, 8 PNG et 8 SVG intègres et 32 empreintes de l'archive. Les groupes et champs extraits correspondent aux entrées DEV (C : aucun calcul de C7, statut C8 copié), les cas indisponibles sont masqués, l'intégrale B est calculée sur les supports, les fenêtres finies de la série respectent les lacunes, et le nuage sans ordre a l'empreinte du support retenu indépendante de son ordre. Aucun calcul prédictif HELD dans ce volet. Les labels d'origine d'une figure descriptive peuvent être affichés mais ne doivent jamais être fournis à un classificateur ; le proxy d'image déterministe ne donne pas une mesure indépendante. La concordance ne garantit pas toutes les exécutions sur données privées ou sur une autre plateforme graphique.
+
+## Reproduction
+
+Les scripts de cette archive attendent les fichiers extraits des archives A à F, ou l'arborescence d'origine complète. Voir l'aide des interfaces CLI. L'audit de sauvegarde privée est fourni pour le propriétaire disposant de sa copie ; les fichiers privés eux-mêmes ne sont pas redistribués. Les tests de référence V3.2.5/V3.2.6 utilisent les deux sources inchangées et leur SHA. Le code de relecture ne contient ni les fichiers de réanalyse fournis par une autre IA ni ses textes.
+
+L'archive A conserve aussi son premier constat de rejeu : les prédictions identiques et les 1 440 lignes d'ordre égales après appariement ne donnaient pas la même sérialisation lorsque les clés JSON étaient triées. Le rejeu R1 corrige uniquement l'ordre de sérialisation, sans toucher à la banque, au fit ou aux résultats originaux. Il ne convient pas de qualifier silencieusement R0 comme identique au niveau octet.
+
+Pour rejouer les scripts F et de gel depuis les archives publiques, extraire A, B, C, F aux racines correspondantes et le contenu du dossier S80_D de l'archive D à la racine D. Copier le monolithe de référence V3.2.5 épinglé sous C/monolith.py pour vérifier son empreinte dans le manifeste de gel C. Aucun résultat de la réserve n'est nécessaire pour la vérification propre à F.
+
+Les six ZIP publics A–F ont tous passé la vérification indépendante de fermeture exacte de leur manifeste et CRC : 159 entrées, dont 153 fichiers hachés hors manifestes. Voir ARCHIVE_AUDIT.json pour les noms et empreintes complets.

@@ -1,0 +1,26 @@
+{
+  "A": {
+    "DEV_groups": 40,
+    "factorized_values": 4320,
+    "max_abs_delta": 1.0658141036401503e-14
+  },
+  "B": {
+    "DEV_groups": 96,
+    "fits": 3456,
+    "pred_max_abs_delta": 4.440892098500626e-15,
+    "max_gradient": 3.609557097661309e-12
+  },
+  "C": {
+    "DEV_groups": 72,
+    "CAL_groups": 64,
+    "model_pairs": 153,
+    "logistic_max_gradient": 1.8938869241820582e-05,
+    "ridge_max_gradient": 3.110428581365454e-13
+  },
+  "D": {
+    "DEV_groups": 160,
+    "ODE_max_abs_delta": 7.482903185973555e-12,
+    "variance_checks": 640
+  },
+  "scope": "DEV/CAL ONLY, no HELD or scientific adoption"
+}

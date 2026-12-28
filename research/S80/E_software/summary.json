@@ -1,0 +1,88 @@
+{
+  "active": false,
+  "boundary_membership": {
+    "419": {
+      "legacy_LB_original": 4.016160835148339,
+      "legacy_LB_reversed": 4.016160835148338,
+      "legacy_n_retained": 419,
+      "legacy_same_membership_reverse": true,
+      "legacy_stride": 1,
+      "s80_LB": 4.016160835148339,
+      "s80_n_retained": 419,
+      "s80_reverse_exact": true
+    },
+    "420": {
+      "legacy_LB_original": 4.026821617138229,
+      "legacy_LB_reversed": 4.026821617138229,
+      "legacy_n_retained": 420,
+      "legacy_same_membership_reverse": true,
+      "legacy_stride": 1,
+      "s80_LB": 4.026821617138229,
+      "s80_n_retained": 420,
+      "s80_reverse_exact": true
+    },
+    "421": {
+      "legacy_LB_original": 3.841725445090139,
+      "legacy_LB_reversed": 3.8417254450901384,
+      "legacy_n_retained": 211,
+      "legacy_same_membership_reverse": true,
+      "legacy_stride": 2,
+      "s80_LB": 4.0260567248383285,
+      "s80_n_retained": 420,
+      "s80_reverse_exact": true
+    },
+    "422": {
+      "legacy_LB_original": 3.841725445090139,
+      "legacy_LB_reversed": 3.8166265009626614,
+      "legacy_n_retained": 211,
+      "legacy_same_membership_reverse": false,
+      "legacy_stride": 2,
+      "s80_LB": 4.027249997651422,
+      "s80_n_retained": 420,
+      "s80_reverse_exact": true
+    },
+    "768": {
+      "legacy_LB_original": 4.072903934260219,
+      "legacy_LB_reversed": 4.093584180638466,
+      "legacy_n_retained": 384,
+      "legacy_same_membership_reverse": false,
+      "legacy_stride": 2,
+      "s80_LB": 3.9367742022367773,
+      "s80_n_retained": 420,
+      "s80_reverse_exact": true
+    }
+  },
+  "candidate_sha256": "0165f55e785885c918767c5fb1de9d397d46f2832e40a0f13d13eb947437b636",
+  "candidate_version": "3.2.6-candidate-s80",
+  "extension_suites": 11,
+  "extension_suites_passed": 11,
+  "f3_passed": true,
+  "f3_total": 9,
+  "fast": 24,
+  "fast_total": 24,
+  "independent_audit_pass": true,
+  "independent_named_checks": 626,
+  "native_full": 49,
+  "native_full_total": 49,
+  "note": "software contract only; content-hash selection in scientific A is distinct from PCG64 canonical multiset selection in technical E",
+  "parent_sha256": "e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+  "physical_validation": "NOT_ESTABLISHED",
+  "platform": {
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  },
+  "replay": {
+    "audit_json_bitwise": true,
+    "builder_bitwise": true
+  },
+  "s80_embedded": 13,
+  "s80_embedded_total": 13,
+  "status": "TECHNICAL_CANDIDATE_NOT_ADOPTED",
+  "verify": {
+    "full_source_seal": true,
+    "registry": true,
+    "sections": true,
+    "theory": true
+  }
+}

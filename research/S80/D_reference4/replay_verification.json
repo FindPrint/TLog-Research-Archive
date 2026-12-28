@@ -1,0 +1,53 @@
+{
+  "exact_count": 8,
+  "files": [
+    {
+      "identical": true,
+      "original": "held/groups.json",
+      "replay": "held_replay/groups.json",
+      "sha256": "f74e07b3dd4fd31da531b86b560f54847022aadcc4534b4439410ea9e26f0fe9"
+    },
+    {
+      "identical": true,
+      "original": "held/predictions.json",
+      "replay": "held_replay/predictions.json",
+      "sha256": "e834b3388349b48b62f3d3f67d4e5c4638e5a4201e66bc92162435b644ece4f4"
+    },
+    {
+      "identical": true,
+      "original": "held/losses.json",
+      "replay": "held_replay/losses.json",
+      "sha256": "cdaee771d3f4401c2096fde46b90e7d5f8c900c6c695befc654a12d31b5c9f76"
+    },
+    {
+      "identical": true,
+      "original": "held/controls.json",
+      "replay": "held_replay/controls.json",
+      "sha256": "2d0417372298a52f1e4811143d32e05bd036817bc7561ac750de56ada92dd8c4"
+    },
+    {
+      "identical": true,
+      "original": "held/identities.json",
+      "replay": "held_replay/identities.json",
+      "sha256": "4f8e1d9c1468d061e1a5852c1d6f5b3e394fc9f04d74142255e49d6545e2c35e"
+    },
+    {
+      "identical": true,
+      "original": "held/summary.json",
+      "replay": "held_replay/summary.json",
+      "sha256": "940ce64f47ef8b9824747e0643cf26c2e7756345f4c9540d7d6704b54dba2e90"
+    },
+    {
+      "identical": true,
+      "original": "dev/groups.json",
+      "replay": "dev_replay/groups.json",
+      "sha256": "cf8940a97e0cfa6e9b7b52297e92aaf8773e4b226ce649d777c1ea1899920f15"
+    },
+    {
+      "identical": true,
+      "original": "dev/fit.json",
+      "replay": "dev_replay/fit.json",
+      "sha256": "9e2a5659c8b75559eb604412da9f5d16fdfe19dd590803e4259de5563a0f960e"
+    }
+  ]
+}

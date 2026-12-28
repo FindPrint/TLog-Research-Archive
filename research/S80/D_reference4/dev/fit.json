@@ -1,0 +1,38 @@
+{
+  "canonical_free_r": 3.9993134694779355,
+  "code_sha256": "3ccaa47350bd5e538184e9969de0d21f415d03c8b1e66f12cb3b064632916fe7",
+  "groups_sha256": "cf8940a97e0cfa6e9b7b52297e92aaf8773e4b226ce649d777c1ea1899920f15",
+  "nonlinear": {
+    "r2_log": {
+      "a": 0.0,
+      "boundary": true,
+      "dev_mse": 1.5908293755007459,
+      "optimizer_success": true
+    },
+    "r4_linear": {
+      "a": 1.5058577331640925,
+      "boundary": false,
+      "dev_mse": 0.2792431282148059,
+      "optimizer_success": true
+    },
+    "r4_log": {
+      "a": 0.9879947981306275,
+      "boundary": false,
+      "dev_mse": 0.0005937236467057985,
+      "optimizer_success": true
+    },
+    "r4_sqrt": {
+      "a": 1.2949222101134055,
+      "boundary": false,
+      "dev_mse": 0.05173022652877209,
+      "optimizer_success": true
+    },
+    "r8_log": {
+      "a": 4.0,
+      "boundary": true,
+      "dev_mse": 2.470807426182256,
+      "optimizer_success": true
+    }
+  },
+  "protocol_sha256": "763b01ecf157ebd34e9529fc799e9051deea122df5e2e3d84a0b54f65aa00c78"
+}

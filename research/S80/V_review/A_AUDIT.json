@@ -1,0 +1,20 @@
+{
+  "checks": 106457,
+  "DEV": 40,
+  "HELD": 80,
+  "method_calibrations": 70,
+  "predictions": 50400,
+  "geometric_estimate_max_abs_delta": 2.1316282072803006e-14,
+  "canonical_order_checks": 1440,
+  "gates": {
+    "G1": false,
+    "G2": false,
+    "G3": false,
+    "G4": false,
+    "G5": false,
+    "G6": true,
+    "G7": true,
+    "G8": false
+  },
+  "qualification": "Known geometric support, not physical regime; permutation contract structural only"
+}

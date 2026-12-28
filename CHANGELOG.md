@@ -1,3 +1,10 @@
+# Historique — état actuel S80
+
+## S80 — métrologie, fondements mathématiques et référence 4 (28 décembre 2026)
+
+- A 2/8 (couverture/invariance), gain de précision sous marge; B 0/4, identité logarithmique conditionnelle préservée; C 0/7, désaccord calibré non supérieur; D 11/11 contrastes et contrôles mixtes réussis dans le modèle quartique RG stipulé, sextique favorise 3, pas de loi universelle. E candidate autonome V3.2.6 technique distincte, non active; F prototype visuel DEV seulement. V3.2.5 et théorie originales intactes.
+- [Rapport](research/S80/README_S80.md), [preuves](research/S80/ASSETS.md). Monolithe actif et textes originaux intacts.
+
 # Historique — état actuel S79
 
 ## S79 — contribution des 29 estimateurs (28 décembre 2026)
