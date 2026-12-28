@@ -1,0 +1,384 @@
+{
+  "actual_impacts_held": 24,
+  "actual_impacts_total": 72,
+  "adoption_reason": "Two HELD configurations on one physical structure; local middle-support gain but no general improvement and joint does not beat sensor-only.",
+  "batteries": 648,
+  "battery_replay_exact": 36,
+  "c7_envelope": {
+    "2048": {
+      "M3-M5": {
+        "any_feature_envelope_exceedance": 18,
+        "interpretation": "descriptive only; no global size or physical attribution",
+        "overlapping_pairs": 36,
+        "unavailable": 0
+      },
+      "M4": {
+        "any_feature_envelope_exceedance": 3,
+        "interpretation": "descriptive only; no global size or physical attribution",
+        "overlapping_pairs": 36,
+        "unavailable": 0
+      }
+    },
+    "4096": {
+      "M3-M5": {
+        "any_feature_envelope_exceedance": 13,
+        "interpretation": "descriptive only; no global size or physical attribution",
+        "overlapping_pairs": 36,
+        "unavailable": 0
+      },
+      "M4": {
+        "any_feature_envelope_exceedance": 2,
+        "interpretation": "descriptive only; no global size or physical attribution",
+        "overlapping_pairs": 36,
+        "unavailable": 0
+      }
+    },
+    "8192": {
+      "M3-M5": {
+        "any_feature_envelope_exceedance": 15,
+        "interpretation": "descriptive only; no global size or physical attribution",
+        "overlapping_pairs": 36,
+        "unavailable": 0
+      },
+      "M4": {
+        "any_feature_envelope_exceedance": 5,
+        "interpretation": "descriptive only; no global size or physical attribution",
+        "overlapping_pairs": 36,
+        "unavailable": 0
+      }
+    }
+  },
+  "campaign": "S78-A-R0a",
+  "categorical": 648,
+  "dev_configurations": 4,
+  "environment": {
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "field_cells": 18792,
+  "held_configurations": 2,
+  "held_predicted_probabilities": 262656,
+  "independent_physical_structures": 1,
+  "kind": "physical retrospective historical replay, custom mass count target",
+  "local_audit": {
+    "archive_hash_and_member_check": true,
+    "checks": 285080,
+    "configurations_held": 2,
+    "passed": true,
+    "predictions_reconstructed": 262656
+  },
+  "matched_marginal_budget": true,
+  "models_frozen": 76,
+  "numeric_available": 17496,
+  "numeric_unavailable_spectral_dimension": 648,
+  "overlapping_portfolios_each_held_config_each_design": 432,
+  "preheld_actual_fit_sha256": "506f6c6e6946db8b35c764d98e26e29ab6060298493d18eb0afca4388daca1a0",
+  "preheld_inner_sha256": "fd7d658f24b3eeea6142063d870507219eb31cda48419a8ba044051a50b9d47b",
+  "primary_config_metrics": {
+    "EXC": {
+      "M3-M5": {
+        "all29": {
+          "accuracy": 0.5277777777777778,
+          "brier": 0.2644851165639071,
+          "mae": 0.4385384457894228,
+          "overlapping_views": 432
+        },
+        "base": {
+          "accuracy": 0.4444444444444444,
+          "brier": 0.3581965531454563,
+          "mae": 0.5194600977396152,
+          "overlapping_views": 432
+        }
+      },
+      "M4": {
+        "all29": {
+          "accuracy": 0.9907407407407407,
+          "brier": 0.04250082603259955,
+          "mae": 0.16113094417128673,
+          "overlapping_views": 432
+        },
+        "base": {
+          "accuracy": 1.0,
+          "brier": 0.03951261331138107,
+          "mae": 0.16346245279025157,
+          "overlapping_views": 432
+        }
+      }
+    },
+    "JOINT": {
+      "M3-M5": {
+        "all29": {
+          "accuracy": 0.5787037037037037,
+          "brier": 0.25079264266491536,
+          "mae": 0.43268777036753153,
+          "overlapping_views": 432
+        },
+        "base": {
+          "accuracy": 0.5092592592592593,
+          "brier": 0.31962222281396757,
+          "mae": 0.5143918803722181,
+          "overlapping_views": 432
+        }
+      },
+      "M4": {
+        "all29": {
+          "accuracy": 0.9722222222222222,
+          "brier": 0.044216632924687596,
+          "mae": 0.16463031811432624,
+          "overlapping_views": 432
+        },
+        "base": {
+          "accuracy": 0.9953703703703703,
+          "brier": 0.038470075738986566,
+          "mae": 0.16159847261270124,
+          "overlapping_views": 432
+        }
+      }
+    },
+    "REP": {
+      "M3-M5": {
+        "all29": {
+          "accuracy": 0.6111111111111112,
+          "brier": 0.27535366865851824,
+          "mae": 0.4217329972350798,
+          "overlapping_views": 432
+        },
+        "base": {
+          "accuracy": 0.5,
+          "brier": 0.3458136904038707,
+          "mae": 0.5031899784078427,
+          "overlapping_views": 432
+        }
+      },
+      "M4": {
+        "all29": {
+          "accuracy": 0.9444444444444444,
+          "brier": 0.06301757565806827,
+          "mae": 0.19236636751275085,
+          "overlapping_views": 432
+        },
+        "base": {
+          "accuracy": 1.0,
+          "brier": 0.053582600956659975,
+          "mae": 0.1911183216034701,
+          "overlapping_views": 432
+        }
+      }
+    },
+    "SENS": {
+      "M3-M5": {
+        "all29": {
+          "accuracy": 0.6805555555555556,
+          "brier": 0.24776331218241582,
+          "mae": 0.4105062959259541,
+          "overlapping_views": 432
+        },
+        "base": {
+          "accuracy": 0.5972222222222222,
+          "brier": 0.3074342192326888,
+          "mae": 0.5023136148253025,
+          "overlapping_views": 432
+        }
+      },
+      "M4": {
+        "all29": {
+          "accuracy": 1.0,
+          "brier": 0.03571088439207467,
+          "mae": 0.15818663783297537,
+          "overlapping_views": 432
+        },
+        "base": {
+          "accuracy": 1.0,
+          "brier": 0.03737110866198212,
+          "mae": 0.1643967819922567,
+          "overlapping_views": 432
+        }
+      }
+    }
+  },
+  "primary_duration_seconds": 0.0625,
+  "primary_metrics": {
+    "ALL29": {
+      "EXC": {
+        "accuracy": 0.7592592592592593,
+        "brier": 0.15349297129825332,
+        "mae": 0.29983469498035475,
+        "overlapping_views": 864
+      },
+      "JOINT": {
+        "accuracy": 0.775462962962963,
+        "brier": 0.14750463779480147,
+        "mae": 0.2986590442409289,
+        "overlapping_views": 864
+      },
+      "REP": {
+        "accuracy": 0.7777777777777778,
+        "brier": 0.16918562215829325,
+        "mae": 0.30704968237391533,
+        "overlapping_views": 864
+      },
+      "SENS": {
+        "accuracy": 0.8402777777777778,
+        "brier": 0.14173709828724523,
+        "mae": 0.28434646687946474,
+        "overlapping_views": 864
+      }
+    },
+    "BASE": {
+      "EXC": {
+        "accuracy": 0.7222222222222222,
+        "brier": 0.19885458322841867,
+        "mae": 0.3414612752649334,
+        "overlapping_views": 864
+      },
+      "JOINT": {
+        "accuracy": 0.7523148148148149,
+        "brier": 0.17904614927647708,
+        "mae": 0.33799517649245964,
+        "overlapping_views": 864
+      },
+      "REP": {
+        "accuracy": 0.75,
+        "brier": 0.19969814568026534,
+        "mae": 0.3471541500056564,
+        "overlapping_views": 864
+      },
+      "SENS": {
+        "accuracy": 0.7986111111111112,
+        "brier": 0.17240266394733547,
+        "mae": 0.3333551984087796,
+        "overlapping_views": 864
+      }
+    },
+    "C1": {
+      "EXC": {
+        "accuracy": 0.7546296296296295,
+        "brier": 0.19078315701692736,
+        "mae": 0.33662563352553804,
+        "overlapping_views": 864
+      },
+      "JOINT": {
+        "accuracy": 0.75,
+        "brier": 0.1819672946158355,
+        "mae": 0.3324160092799169,
+        "overlapping_views": 864
+      },
+      "REP": {
+        "accuracy": 0.7916666666666667,
+        "brier": 0.19359554279338625,
+        "mae": 0.33866884845506173,
+        "overlapping_views": 864
+      },
+      "SENS": {
+        "accuracy": 0.7986111111111112,
+        "brier": 0.1716313046643024,
+        "mae": 0.3211922162483134,
+        "overlapping_views": 864
+      }
+    },
+    "C2": {
+      "EXC": {
+        "accuracy": 0.7314814814814815,
+        "brier": 0.20851823484528814,
+        "mae": 0.3424603704874952,
+        "overlapping_views": 864
+      },
+      "JOINT": {
+        "accuracy": 0.7291666666666666,
+        "brier": 0.1925065574221398,
+        "mae": 0.34487089462196724,
+        "overlapping_views": 864
+      },
+      "REP": {
+        "accuracy": 0.7222222222222222,
+        "brier": 0.2115231243680274,
+        "mae": 0.34897884714577904,
+        "overlapping_views": 864
+      },
+      "SENS": {
+        "accuracy": 0.7708333333333333,
+        "brier": 0.1831349653233453,
+        "mae": 0.33433768239028666,
+        "overlapping_views": 864
+      }
+    },
+    "C3": {
+      "EXC": {
+        "accuracy": 0.7037037037037037,
+        "brier": 0.18259508302336946,
+        "mae": 0.3308165623790371,
+        "overlapping_views": 864
+      },
+      "JOINT": {
+        "accuracy": 0.7824074074074074,
+        "brier": 0.15332454211798546,
+        "mae": 0.31434601715482174,
+        "overlapping_views": 864
+      },
+      "REP": {
+        "accuracy": 0.7222222222222222,
+        "brier": 0.18686858396536396,
+        "mae": 0.3351037644396113,
+        "overlapping_views": 864
+      },
+      "SENS": {
+        "accuracy": 0.8125,
+        "brier": 0.14928444038499084,
+        "mae": 0.3085860981008932,
+        "overlapping_views": 864
+      }
+    },
+    "C4": {
+      "EXC": {
+        "accuracy": 0.7824074074074074,
+        "brier": 0.1585688967931029,
+        "mae": 0.2986720777351827,
+        "overlapping_views": 864
+      },
+      "JOINT": {
+        "accuracy": 0.7824074074074074,
+        "brier": 0.14620708087254033,
+        "mae": 0.294914682712136,
+        "overlapping_views": 864
+      },
+      "REP": {
+        "accuracy": 0.75,
+        "brier": 0.17005408179824127,
+        "mae": 0.3054332263454765,
+        "overlapping_views": 864
+      },
+      "SENS": {
+        "accuracy": 0.7986111111111112,
+        "brier": 0.15065647710635172,
+        "mae": 0.2940286987888545,
+        "overlapping_views": 864
+      }
+    }
+  },
+  "primary_raw_points": 4096,
+  "qualified_traces_total": 216,
+  "response_traces_held": 72,
+  "response_traces_total": 216,
+  "same_force_time_exact_events_dev": 48,
+  "same_force_time_exact_events_held": 24,
+  "scientific_adoption": false,
+  "source": "https://info.ippt.gov.pl/~ljank/index.php?id=benchmark.html",
+  "spectral_r2_only_PRIMARY": {
+    "joint": {
+      "accuracy": 0.8240740740740741,
+      "brier": 0.13309152376701422,
+      "mae": 0.28670756910743467,
+      "overlapping_views": 864
+    },
+    "sensor": {
+      "accuracy": 0.7986111111111112,
+      "brier": 0.14137876790807855,
+      "mae": 0.29272470435444553,
+      "overlapping_views": 864
+    }
+  },
+  "strict_output_replay_files": 3
+}

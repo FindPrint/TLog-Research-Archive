@@ -1,0 +1,49 @@
+{
+  "all_exact": true,
+  "comparisons": {
+    "audit.json": {
+      "replay_equal": true,
+      "sha256": "1f8e08f1106143ffb90e58687296a314ef13f81ce5bb551b769dcf65c43a41a3"
+    },
+    "dev/dev.json": {
+      "replay_equal": true,
+      "sha256": "060a951e76d3e9a6fc487fd06e4098b5dbe8828b6ef6894d4f59fbed05ecd673"
+    },
+    "dev/fit.json": {
+      "replay_equal": true,
+      "sha256": "f5ba8dbb73bde9b858b78abc974f861948c21a2b5c6baa1f87a01f2750428dd0"
+    },
+    "dev/ref.json": {
+      "replay_equal": true,
+      "sha256": "0cbf82e71e5f7eb1d3084517ccf10ad94d4850f98846a549993b6bff9e2d2adf"
+    },
+    "held/atlas.json": {
+      "replay_equal": true,
+      "sha256": "9c58e2b32b6ce9f83a97b7b2824406129774dbd234541a8a9b2917198ab2418c"
+    },
+    "held/groups.json": {
+      "replay_equal": true,
+      "sha256": "f4af775f0ff9ea4e336049847df238638493dc7130da90059e58bed0b35acfc5"
+    },
+    "held/losses.json": {
+      "replay_equal": true,
+      "sha256": "c8a8b9e03486fe8283395efaeb2c36a507e0d436ae4598becc99b87a4d451275"
+    },
+    "held/null_test.json": {
+      "replay_equal": true,
+      "sha256": "f03ad86f7bed368daaec1da645079e7940dc77bf91ec92fa83a6d0a020c7f9be"
+    },
+    "held/predictions.json": {
+      "replay_equal": true,
+      "sha256": "fc1074f6dbd44a57590b9bd5c330c08867e38c03f5a477fb4a05d32171e0568c"
+    },
+    "held/summary.json": {
+      "replay_equal": true,
+      "sha256": "b38728cbe58e64f173adf0fc3f4e74361546e2b8ef15a4a6bf09acfa6a26e013"
+    }
+  },
+  "workers": [
+    2,
+    3
+  ]
+}

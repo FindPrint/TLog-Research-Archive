@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "audit.py", line 77, in <module>
+    chk(near(sv,q["selection"][j]));chk(a==min(sv,key=lambda z:(-z[1],z[0]))[0])
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "audit.py", line 17, in chk
+    assert b;checks+=1
+           ^
+AssertionError

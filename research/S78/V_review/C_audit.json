@@ -1,0 +1,10 @@
+{
+  "checks": 179,
+  "counterexample_scope": "Finite artificial conditional response; all scores exact under known stipulations. One-variable heuristic reported in bank is not best one-variable rule; fixed is optimal under either one-variable constraint. Joint still wins correctly calibrated.",
+  "policy_optimization": {
+    "input_only_optimal": "11/40",
+    "joint": "19/200",
+    "sensor_only_optimal": "11/40"
+  },
+  "reported_all_scores_verified": true
+}

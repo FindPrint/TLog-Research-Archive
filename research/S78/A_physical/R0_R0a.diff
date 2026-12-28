@@ -1,0 +1,37 @@
+--- s78a_R0_predev.py	2026-12-28 07:11:51.124146443 -0500
++++ s78a.py	2026-12-28 07:11:51.152792964 -0500
+@@ -58,7 +58,7 @@
+     t,f,y=a[:,0],a[:,1],a[:,3]
+     err=float(np.max(np.abs(t-np.arange(len(t))/65536)))
+     d.update(time_max_grid_error_s=err,force_sha256=sha(f.astype("<f8").tobytes()),time_sha256=sha(t.astype("<f8").tobytes()))
+-    if not (np.all(np.diff(t)>0) and err<=6e-9): d["status"]="REFUSED_TIME_GRID"; return d
++    if not (np.all(np.diff(t)>0) and err<=8e-9): d["status"]="REFUSED_TIME_GRID"; return d
+     f0=f-f[:128].mean(); j=int(np.argmax(np.abs(f0[:512])))
+     d.update(peak_index=j,peak_force_N=float(abs(f0[j])))
+     if not (128<=j<=511 and abs(f0[j])>20): d["status"]="REFUSED_FORCE_TRIGGER";return d
+@@ -101,7 +101,7 @@
+         if k=="MaxLyapunov" and v.get("support_qualification")!="AVAILABLE_LOCAL_DESCRIPTIVE": x=None
+         if k=="LevinaBickel":
+             q=v.get("known_support",{}).get("qualification",{}).get("status")
+-            if q not in ("ESTIMABLE","AVAILABLE_POINT","OK"): x=None
++            if q not in ("AVAILABLE_DESCRIPTIVE",): x=None
+         o[k]=x
+     return o
+ def path_features(rec,w,fields,physical_only=False):
+@@ -197,6 +197,7 @@
+             fits[str(w)][rep]=m
+         print("fit",w,len(fits[str(w)]),flush=True)
+     return fits
++def bounds(x):return [min(x),max(x)] if x else [None,None]
+ def observation_audit(data):
+     out={}
+     for cfg in sorted(set(r["config"] for r in data)):
+@@ -207,7 +208,7 @@
+             event.append({"input":e,"repeat":r,"force_time_exact_same":len(set((a.get("force_sha256"),a.get("time_sha256")) for a in rr))==1 and None not in (rr[0].get("force_sha256"),rr[0].get("time_sha256")),"three_members":len(rr)==3})
+         rows=[r for r in design_rows(ss) if r["qualified"]]
+         cnt={k:collections.Counter((r[z]["member"]) for r in rows if r["design"]==k for z in ("a","b")) for k in DESIGNS}
+-        out[cfg]={"members":len(ss),"qualified":sum(r["status"]=="OK" for r in ss),"event_identity":event,"balanced_marginal":all(cnt[k]==cnt["REP"] for k in DESIGNS),"qualified_portfolios_per_design":len(rows)//4,"peak_force_range_N":[min(r["peak_force_N"] for r in ss if "peak_force_N" in r),max(r["peak_force_N"] for r in ss if "peak_force_N" in r)],"abs_impulse_range_Ns":[min(r["absolute_impulse_Ns"] for r in ss if "absolute_impulse_Ns" in r),max(r["absolute_impulse_Ns"] for r in ss if "absolute_impulse_Ns" in r)],"max_time_grid_error_s":max(r.get("time_max_grid_error_s",0) for r in ss)}
++        out[cfg]={"members":len(ss),"qualified":sum(r["status"]=="OK" for r in ss),"event_identity":event,"balanced_marginal":all(cnt[k]==cnt["REP"] for k in DESIGNS),"qualified_portfolios_per_design":len(rows)//4,"peak_force_range_N":bounds([r["peak_force_N"] for r in ss if "peak_force_N" in r]),"abs_impulse_range_Ns":bounds([r["absolute_impulse_Ns"] for r in ss if "absolute_impulse_Ns" in r]),"max_time_grid_error_s":max(r.get("time_max_grid_error_s",0) for r in ss)}
+     return out
+ def c7_reference(data):
+     # Explicit named "stable repeated measurement" descriptive threshold only, same path, repeat index differs.

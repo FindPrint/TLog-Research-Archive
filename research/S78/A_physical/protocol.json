@@ -1,0 +1,61 @@
+{
+  "campaign": "S78-A-R0a",
+  "purpose": "Historical replay of controlled physical impact-response acquisitions, feasibility only.",
+  "source": "https://info.ippt.gov.pl/~ljank/index.php?id=benchmark.html",
+  "paper": "https://info.ippt.gov.pl/~ljank/docs/papers/A_benchmark_for_identification_of_structural_modifications_and_inelastic_impacts_-_the_structure_test_data_and_an_example_solution.pdf",
+  "source_scope": "Suwa\u0142a and Jankowski SMART'11 physical steel-node/tube structure benchmark. Six modified mass configurations. Original measured force and acceleration plus derived displacement; use only measured force and acceleration and time. No explicit redistribution license identified; raw archives and traces excluded from public output. Known mass count from description is target, not estimated from traces.",
+  "dev": [
+    "M1",
+    "M3",
+    "M2-M5",
+    "M3-M4"
+  ],
+  "held": [
+    "M4",
+    "M3-M5"
+  ],
+  "split_rationale": "Two single and two double DEV, one single and one double HELD, predetermined from configuration names only. M1 development archive inspected for format and force timing only; no reserve content before checkpoint. Two held configurations do not provide a statistically credible transfer or false-alarm estimate: all effects descriptive, no adoption.",
+  "input_nodes": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "response_nodes": [
+    1,
+    2,
+    3
+  ],
+  "replicates": [
+    1,
+    2,
+    3
+  ],
+  "clock": "Time column seconds; verify strictly increasing, 16384 rows, deviations from nominal 1/65536 s grid <= 8e-9 s, no compacting. Decimal source time values rounded, exact nominal cadence independently checked.",
+  "trigger": "Maximum absolute centered force within first 512 rows, baseline from first 128. Require 128 <= peak <= 511, force peak > 20 N, impulse from peak-64:peak+256 positive absolute integral >0, and enough post-trigger support. No use of future for shorter prefix.",
+  "raw_support_lengths": [
+    2048,
+    4096,
+    8192
+  ],
+  "post_trigger_lengths_after_fir_decimation": [
+    128,
+    256,
+    512
+  ],
+  "measured_budget": "Two distinct recorded impacts (repeat indices differ) with one force trace and one acceleration channel each. Same number of raw points per trace; equal across designs for each support, plus identical first-512 trigger prelude and same pre-trigger baseline. Balanced marginal distributions of input, response, repeat, source force amplitude. Force amplitudes between events may differ.",
+  "designs": {
+    "REP": "same input and response, second repeat",
+    "EXC": "different input, same response, second repeat",
+    "SENS": "same input, different response, second repeat",
+    "JOINT": "different input and response, second repeat"
+  },
+  "portfolio": "All ordered anchors e=1..4,s=1..3,r1,r2 distinct; e_alt distinct and s_alt distinct. For each of 432 indices per configuration exactly one portfolio per design. Some REP/EXC/SENS examples repeated to balance all four designs. These are overlapping views of the same acquisitions, never independent units. Equal marginal per-acquisition force budget exactly checked. No trace averaging/fusion across events.",
+  "physical_features": "Fixed baseline: acceleration mean of first 128 removed; divide response by integrated absolute baseline-corrected force around trigger (64 pre,256 post). From each support: log RMS, log max abs, log RMS first-half/second-half, signed skew, zero-crossing rate, lag-1 corr, dominant non-DC FFT frequency <=2000Hz, spectral power fractions 0-150,150-500,500-1000,1000-2000Hz, log spectral power 0-2000Hz; include input/response one-hot. Force impulse and amplitude logged for audits only, not predictions. No claim of identified modal eigenfrequencies based on short windows.",
+  "tlog_features": "F3 s57_qualified_battery with ordered time, measured time-grid provenance, dt=16/65536, m_embed=6, decimate each acceleration/impulse prefix separately via scipy.signal.resample_poly(up=1,down=16,padtype=constant) to same nominal cadence; no suffix leakage or concatenation. Preserve 29 raw values, status, semantic typed contract/support and qualification. SpectralRegime encoded separately as categorical. All numeric unavailable handled via median and missing indicator, no numeric substitution in archived values. Qualified MaxLyapunov kept only when local descriptive support, never physical chaos claim, and nonqualified LevinaBickel excluded. All other numeric finite descriptive points not validity claims.",
+  "models": "One L2 penalized logistic model per window and feature representation, pooled all four design rows with identical unit-group weights, no strategy label. Baseline vs +29, original C1-C4 blocks added to baseline, all individual additions and all individual removals primary middle support only, fixed regularization. DEV-only feature clipping to [min,max] and median/mad-free standardization tolerance scale-aware; unavailable indicators retained if varying. Actual fit parameters exported JSON. Baseline and TLog share same raw acquisitions and timing. Predict HELD from frozen fit only.",
+  "primary_window": 4096,
+  "report": "Brier, MAE, accuracy; configuration-separated per design and support with aggregate equal weight over two HELD configurations. Effects not inferential; no p-values/CI from pseudo-replicates. Marginal distributions equal, trace identity and force/time exact equality audited by configuration, input, repeat. H8 descriptively maps historic blocks to C2/C3/C5/C6 without asserting physical roles. H8 C1 confinement not measured (finite short transients), C4 response decay proxy, C7 repeatability empirical named null descriptive only, C8 acquisition qualification/no ensemble inference. No forecast horizons from retrospective physical target, no d=4 inferences.",
+  "stopping_rule": "All public results limited to feasibility even if positive; invalid timing/force/missing paths yield explicit refusal, not fabricated portfolios. No model refits or selection changes after held. Preserve all negative results.",
+  "adaptation_before_reserve": "R0 DEV time gate refused all 144 files: common rounded grid max residual 6.015624998134683e-9 s exceeded 6e-9 by 1.56e-11 s. Corrected bound to 8e-9 (0.05243% nominal cadence), preserving strict monotonic and 16384 rows. R0 DEV refusal file and traceback preserved. LB qualification status corrected in code to actual AVAILABLE_DESCRIPTIVE before any usable model fits. Audit ranges handle empty population explicitly. No held content opened, no scientific thresholds changed."
+}

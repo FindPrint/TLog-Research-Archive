@@ -1,0 +1,26 @@
+{
+  "A": {
+    "clean_public_assertions": 297628,
+    "difference": "Optional raw archive audit not included",
+    "original_assertions": 307139,
+    "status": "PASS"
+  },
+  "B": {
+    "clean_public_assertions": 66479,
+    "difference": "Optional local monolith-file hash absent in public ZIP",
+    "original_assertions": 66480,
+    "status": "PASS"
+  },
+  "C": {
+    "clean_public_assertions": 179,
+    "difference": "Exact JSON",
+    "original_assertions": 179,
+    "status": "PASS"
+  },
+  "D": {
+    "clean_public_assertions": 19291,
+    "difference": "Exact JSON",
+    "original_assertions": 19291,
+    "status": "PASS"
+  }
+}

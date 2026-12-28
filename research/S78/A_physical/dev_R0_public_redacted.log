@@ -1,0 +1,15 @@
+processed M1 traces 36
+processed M3 traces 36
+processed M2-M5 traces 36
+processed M3-M4 traces 36
+Traceback (most recent call last):
+  File "[dossier]/s78a.py", line 295, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "[dossier]/s78a.py", line 275, in main
+    dump(BASE/"DEV.json",data); audit=observation_audit(data);dump(BASE/"DEV_audit.json",audit)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "[dossier]/s78a.py", line 210, in observation_audit
+    out[cfg]={"members":len(ss),"qualified":sum(r["status"]=="OK" for r in ss),"event_identity":event,"balanced_marginal":all(cnt[k]==cnt["REP"] for k in DESIGNS),"qualified_portfolios_per_design":len(rows)//4,"peak_force_range_N":[min(r["peak_force_N"] for r in ss if "peak_force_N" in r),max(r["peak_force_N"] for r in ss if "peak_force_N" in r)],"abs_impulse_range_Ns":[min(r["absolute_impulse_Ns"] for r in ss if "absolute_impulse_Ns" in r),max(r["absolute_impulse_Ns"] for r in ss if "absolute_impulse_Ns" in r)],"max_time_grid_error_s":max(r.get("time_max_grid_error_s",0) for r in ss)}
+                                                                                                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: min() iterable argument is empty

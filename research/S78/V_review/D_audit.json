@@ -1,0 +1,20 @@
+{
+  "checks": 19291,
+  "gates": {
+    "G1": false,
+    "G2": false,
+    "G3": false,
+    "G4": false,
+    "G5": false,
+    "G6": false,
+    "G7": false,
+    "G8": true,
+    "G9": false
+  },
+  "independent_held_groups": 40,
+  "physical_qualification": {
+    "NOT_ESTABLISHED": 240
+  },
+  "predictions_verified": 64800,
+  "qualification": "G8 exact paired cloud identity by design, not gain; G7 recall exact D=4 only. Response targets are analytic ensemble expectations; no deterministic chaos truth. No held refitting."
+}

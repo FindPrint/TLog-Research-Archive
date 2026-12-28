@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne scientifique : S77. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne scientifique : S78. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
 
@@ -12,7 +12,7 @@
 | Guide du monolithe | [GUIDE V3.2.5](docs/current/GUIDE_V3_2_5_FR.md) |
 | Théorie originale | [Texte original](theory/TLog_Theorie_Originale.txt) · [V2.4](theory/TLog_Theorie_V24.txt) · [Hypothèse H8 (C1–C8), texte distinct non adopté](theory/TLog_Theorie_C1_C8_H8_Candidate_S75.txt) |
 | Archive historique complète S66 | [Release S66](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) · [ZIP épinglé](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/efae97b02e8db79891c33d49a8e00188cff0c6e1) |
-| Résultats et limites | [Rapport S77](research/S77/README_S77.md) · [Preuves S77](research/S77/ASSETS.md) · [Rapport S76](research/S76/README_S76.md) · [Preuves S76](research/S76/ASSETS.md) · [Rapport S75](research/S75/README_S75.md) · [Preuves S75](research/S75/ASSETS.md) · [Rapport S74](research/S74/README_S74.md) · [Preuves S74](research/S74/ASSETS.md) · [Rapport S73](research/S73/README_S73.md) · [Preuves S73](research/S73/ASSETS.md) · [Rapport S72](research/S72/README_S72.md) · [Preuves S72](research/S72/ASSETS.md) · [Rapport S71](research/S71/README_S71.md) · [Preuves S71](research/S71/ASSETS.md) · [Rapport S70](research/S70/README_S70.md) · [Preuves S70](research/S70/ASSETS.md) · [Rapport S69](research/S69/README_S69.md) · [Preuves S69](research/S69/ASSETS.md) · [Rapport S66](research/S66/README_S66.md) · [Synthèse S01–S66](docs/s67/SYNTHESIS_S01_S66_FR.md) |
+| Résultats et limites | [Rapport S78](research/S78/README_S78.md) · [Preuves S78](research/S78/ASSETS.md) · [Rapport S77](research/S77/README_S77.md) · [Preuves S77](research/S77/ASSETS.md) · [Rapport S76](research/S76/README_S76.md) · [Preuves S76](research/S76/ASSETS.md) · [Rapport S75](research/S75/README_S75.md) · [Preuves S75](research/S75/ASSETS.md) · [Rapport S74](research/S74/README_S74.md) · [Preuves S74](research/S74/ASSETS.md) · [Rapport S73](research/S73/README_S73.md) · [Preuves S73](research/S73/ASSETS.md) · [Rapport S72](research/S72/README_S72.md) · [Preuves S72](research/S72/ASSETS.md) · [Rapport S71](research/S71/README_S71.md) · [Preuves S71](research/S71/ASSETS.md) · [Rapport S70](research/S70/README_S70.md) · [Preuves S70](research/S70/ASSETS.md) · [Rapport S69](research/S69/README_S69.md) · [Preuves S69](research/S69/ASSETS.md) · [Rapport S66](research/S66/README_S66.md) · [Synthèse S01–S66](docs/s67/SYNTHESIS_S01_S66_FR.md) |
 | Rejouer une campagne | [Registre](experiments/INDEX.csv) · [Procédure](docs/REPRODUCTION.md) · [Données et accès](DATA_AVAILABILITY.md) |
 
 Ne pas cloner toute l'archive pour utiliser l'outil. Le fichier .py est exécutable seul avec Python 3.10+, NumPy et SciPy installés. Le kit ZIP n'est ni une dépendance du monolithe ni un autre moteur. Les anciens codes sont des références historiques.
@@ -28,6 +28,12 @@ SHA-256 du monolithe : `e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5
 
 
 **S68 : correctif logiciel, pas une nouvelle campagne scientifique.** Résolution non qualifiée refusée, aucune frontière admissible inventée sur un support brut insuffisant, contrôle des lignes CSV manquantes et de DEV/HELD identique, décision Exact4 rationnelle exacte dans une enveloppe budgétaire et qualification explicite de l’approximation/sous-flux au-delà. [Rapport technique](docs/s68/README.md) · [Contre-audit indépendant R3](docs/s68/REPORT_R3_FR.md). La [V3.2.4 historique](archive/monoliths/TLog_V3_2_4_Universel_Candidate.py) reste intacte; sa [release originale](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.4-candidate) demeure disponible.
+
+## S78 — conception expérimentale active
+
+A : faisabilité sur 72 impacts (216 traces), +29 gain local de 17,79 % sur le plan capteur seul à 4096 points, non reproduit aux fenêtres voisines (deux configurations réservées). B : 2/5 portes; Brier conjoint +29 0,08254→0,02116, adaptation vs factoriel/classique non confirmée, alias dégrade. C : contre-exemple exact, 9,5 % vs 45,5 % selon calibration. D : 1/9 structurelle, aucun gain référence 4. Aucune adoption générale; V3.2.5 et théorie intactes.
+
+[Rapport S78](research/S78/README_S78.md) · [Archives S78](research/S78/ASSETS.md). V3.2.5 et théorie inchangées.
 
 ## S77 — réponses aux perturbations contrôlées
 
