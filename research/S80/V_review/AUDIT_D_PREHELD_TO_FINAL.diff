@@ -1,0 +1,11 @@
+--- audit_D.py.preheld	2026-12-28 10:17:00.639914043 -0500
++++ audit_D.py	2026-12-28 10:58:50.104743241 -0500
+@@ -19,7 +19,7 @@
+ def logistic(y,D,b,r,a,k):
+  x=qmap(b,k);l=r-D
+  integ=x.copy() if isinstance(x,np.ndarray) else np.asarray(x)
+- integ=np.divide(np.expm1(l*x),l,out=np.array(integ,copy=True),where=l!=0)
++ integ=np.divide(np.expm1(l*x),l,out=np.array(integ,dtype=float,copy=True),where=l!=0)
+  return -l*x+np.log1p(a*np.exp(y)*integ)
+ def run(bank):
+  proto=load(bank/'PROTOCOL_D.json');dev=load(bank/'dev/groups.json');held=load(bank/'held/groups.json');fit=load(bank/'dev/fit.json');pred=load(bank/'held/predictions.json');s=load(bank/'held/summary.json');controls=load(bank/'held/controls.json');ident=load(bank/'held/identities.json')

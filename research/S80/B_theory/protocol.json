@@ -1,0 +1,33 @@
+{
+  "campaign":"S80-B",
+  "status":"Synthetic scale-law prediction and exact mathematical identities; no universal physical law or new phase claim",
+  "monolith_sha256":"e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+  "groups":{
+    "DEV":{"seed_start":8002000,"per_family":32,"families":["log_flow","length_power","saturating"]},
+    "HELD":{"seed_start":8003000,"per_family":32,"families":["log_flow","length_power","saturating","log_periodic","smooth_crossover","two_crossover"]},
+    "unit":"Independent group (one parameter draw and independent measurement noise); target intervals within group correlated, average losses before inference; 96 DEV, 192 HELD, 96 wholly unseen-family HELD"
+  },
+  "support_t_log_L_over_L0":[-0.5,-0.2,0.15,0.45,0.8,1.1],
+  "target_t_log_L_over_L0":[-0.35,0.3,0.95,1.25,1.55,1.9],
+  "interval_index_pairs":[[0,1],[1,2],[3,4],[3,5]],
+  "design":"Reference R(L)=exp(b_r+r*t), r independently chosen from 2,4,6. Q(L)=R(L)*exp(f(t)) positive. f controlled law, not an estimate of physical dimension. At support, independent noisy log Q and log R, and independently noisy local derivatives d log Q/dt and d log R/dt; each pair reduced to one contrast and one slope, same input for all models. Independent measurement errors per channel: sigma level .04 and slope .09. Target actual noisy endpoint log Q/log R measured independently on never-observed scales, not computed from support estimates. Exact analytic target secondary. The target scales and units are known, target levels not used by model. All models use identical budget of 24 support scalar measurements. At least six distinct scales per group; no future data in predictor. Shapes fixed before DEV; t dimensionless, physical L0 drawn separately; no interpretation as count N.",
+  "models":{
+    "LOG_INTEGRAL":"f=a+b*t+c*t^2/2+d*t^3/3, i.e. integrated quadratic local log-scale contrast slope",
+    "LENGTH_POLY":"primitive degree 3 in L/L0−1",
+    "POWER":"f=a+b*t+c*(exp(.55*t)-1)+d*(exp(-.55*t)-1)",
+    "SATURATING":"f=a+b*t+c*(L/(.6+L)-1/1.6)+d*(L/(3+L)-.25), L dimensionless",
+    "SPLINE":"f=a+b*t+c*max(t,0)^2/2+d*max(t-.65,0)^2/2",
+    "CONSTANT":"intercept plus constant local logarithmic slope, fewer coefficients"
+  },
+  "fitting":"Joint weighted least squares of six log level contrasts and six slope contrasts with known measurement variance; intercept unpenalized, other column norms normalized on support design. Ridge alpha grid [0,0.0001,0.001,0.01,0.1,1]; per model choose on DEV group mean measured target MSE (all four intervals). Strongest matched-capacity alternative chosen on DEV, not HELD. All candidate fit coefficients on each HELD group are obtained only from support data with frozen hyperparameters; no target data used until score. Actual DEV fits, selection, complete DEV traces, protocol and code hashed.",
+  "primary":"Mean squared error predicting independent measured log-ratio contrasts, group average over four intervals. Lower better. True-target MSE, interpolation/extrapolation and per-family descriptive; no post-HELD selection.",
+  "gates":{
+    "G1":"CONST − LOG_INTEGRAL measured contrast MSE gain all HELD; Holm alpha=.05, 95% paired group bootstrap lower strictly > 0.0025",
+    "G2":"Best matched-capacity DEV alternative − LOG_INTEGRAL measured MSE gain all HELD; Holm alpha=.05, bootstrap lower > .0025",
+    "G3":"Same G2 on 96 unseen-family HELD groups; same Holm family and lower > .0025",
+    "G4":"Coverage 100% groups and worst per-family LOG_INTEGRAL measured MSE no more than .01 above frozen alternative (not an inference statement). Global adoption of this predictor within bank requires all four, never establishes universal theory."
+  },
+  "statistics":"20,000 fixed-seed percentile paired bootstrap and 19,999 sign randomizations one-sided (sign symmetry assumption) of group means, Holm 3. Exact ties retained. No family chosen after HELD.",
+  "replay":"Independent regeneration of group seeds, exact archived DEV and HELD output with same stack; audit scores and coefficients independently, allow explicitly reported roundoff in independent formula. Exact theory identities separate from prediction.",
+  "licenses":"All generated synthetic numeric data and new code; monolith only referenced by public pinned SHA, not duplicated in this evidence."
+}

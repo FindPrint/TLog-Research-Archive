@@ -1,0 +1,38 @@
+{
+  "checkpoint": {
+    "filename": "S80_ALL_PREHELD_READBACK.zip",
+    "sha256": "984748654b5a2ca11a38104266638d819a7489c299d778ba21c98bc2839a86f3",
+    "bytes": 1403862,
+    "entries": 5,
+    "payload_hashes": 4,
+    "CRC": "PASS",
+    "exact_manifest": true
+  },
+  "nested": {
+    "A": {
+      "archive_sha256": "cdab056cc74b11b0e95dab5a8238c27321d607b2a94b1a36eed6763adbcb80e9",
+      "entries": 5,
+      "actual_fit_sha256": "ff65bd33765d43b30743ccf3165a738e2fd2f7465a5386de58b42dbf29680d2b",
+      "all_current_frozen_members_match": true
+    },
+    "B": {
+      "archive_sha256": "8091830ba26cff4f4c11a044d020845cb0af2507dbb524fbcf07c6b68512b3a1",
+      "entries": 7,
+      "actual_fit_sha256": "c20bd2385cd2555b95e3af459466229e1109434d373e537803031bb4cb648ea1",
+      "all_current_frozen_members_match": true
+    },
+    "C": {
+      "archive_sha256": "032b58f94c5170340df8f0e5e11ee8d2b258b97ea18c8c9b6f24a28104f8a908",
+      "entries": 6,
+      "actual_fit_sha256": "0567f0d3411e27e1a6c923ecf15282104d7e386da237bd2bae154991357eb6ec",
+      "all_current_frozen_members_match": true
+    },
+    "D": {
+      "archive_sha256": "b4992d9ca2e27f068d57cd5dad1afc6b04fc32c81c3af3c0854c8c2af84d7641",
+      "entries": 13,
+      "actual_fit_sha256": "9e2a5659c8b75559eb604412da9f5d16fdfe19dd590803e4259de5563a0f960e",
+      "all_current_frozen_members_match": true
+    }
+  },
+  "scope": "Exact local remote readback provided by root; no independent network retrieval or attendance at remote timestamp. Root reported private Release s80-preheld-checkpoint pinned commit 5561852cb09746f422fe7a87fb98a7bf01b520e2 before GO."
+}

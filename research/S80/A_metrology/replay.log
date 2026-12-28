@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/264ea55f65f0/s80/A/s80a.py", line 244, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/264ea55f65f0/s80/A/s80a.py", line 242, in main
+    dump(p/(k+'.json'),obj);assert hashfile(p/(k+'.json'))==hashfile(ROOT/'held'/(k+'.json'))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,4 +1,4 @@
-# Index des expériences — S79 / Experiment index
+# Index des expériences — S80 / Experiment index
 
 Ce catalogue indexe les **fichiers effectivement accessibles dans la sélection publique**, et non tous les fichiers de la recherche privée. Les membres ZIP ci-dessous ne constituent pas des liens GitHub autonomes : ouvrir l'archive, puis chercher le chemin intérieur. Les rapports cumulés documentent d'autres résultats et trajectoires que la sélection physique. Les autres dépôts P/PDAC, Collatz, V8 etc. ne sont pas déclarés présents dans cette archive.
 
@@ -354,3 +354,7 @@ Les renommages H4/H5/H7 sont exactement équivalents à entrées et poids identi
 ### S79
 
 [Rapport](../research/S79/README_S79.md) · [Archives](../research/S79/ASSETS.md). A : 4/7 portes, +29 améliore trois représentations riches également enrichies mais le simple reste meilleur; B : 1/6, seul le nul nommé C7 satisfait; C : 5/17 dont un gain de calibration géométrique F3 Levina–Bickel, convergence commune à 4 non démontrée; D : faisabilité sur 17 états (170 enregistrements), gain +29 non démontré à acquisitions identiques. Aucun critère global d'adoption, V3.2.5 et théorie intactes.
+
+### S80
+
+[Rapport](../research/S80/README_S80.md) · [Archives](../research/S80/ASSETS.md). A 2/8 (couverture/invariance), gain de précision sous marge; B 0/4, identité logarithmique conditionnelle préservée; C 0/7, désaccord calibré non supérieur; D 11/11 contrastes et contrôles mixtes réussis dans le modèle quartique RG stipulé, sextique favorise 3, pas de loi universelle. E candidate autonome V3.2.6 technique distincte, non active; F prototype visuel DEV seulement. V3.2.5 et théorie originales intactes.

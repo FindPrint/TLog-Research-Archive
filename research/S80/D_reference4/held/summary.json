@@ -1,0 +1,4090 @@
+{
+  "control_summary": {
+    "alias_accept": 0,
+    "cal_n": 200,
+    "clean_accept": 187,
+    "null_n": 200,
+    "null_reject": 8,
+    "null_wilson": [
+      0.020405632066152306,
+      0.07693206820093293
+    ],
+    "threshold": 2.497705474412374
+  },
+  "description": "Synthetic conditional model. G10 structural; G8/G9 specific known null/calibration. No universe conclusion.",
+  "fit_sha256": "9e2a5659c8b75559eb604412da9f5d16fdfe19dd590803e4259de5563a0f960e",
+  "gates": {
+    "G1": true,
+    "G10": true,
+    "G2": true,
+    "G3": true,
+    "G4": true,
+    "G5": true,
+    "G6": true,
+    "G7": true,
+    "G8": true,
+    "G9": true
+  },
+  "groups": 320,
+  "held_scales": 1280,
+  "identities_summary": {
+    "marginal_min": 0.0035272629571299063,
+    "max_canonical_error": 8.881784197001252e-16,
+    "max_marginal_error": 1.1657341758564144e-14
+  },
+  "models": 16,
+  "predictions": 20480,
+  "scores": [
+    {
+      "D": "all",
+      "family": "cubic",
+      "mae_fluct": 0.04527757754277262,
+      "mae_tension": 0.31385606837800567,
+      "mae_true_fluct": 0.04165910079674749,
+      "mae_true_tension": 0.31080718930600215,
+      "model": "canonical_free_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "cubic",
+      "mae_fluct": 0.12826483251887386,
+      "mae_tension": 1.937828122415643,
+      "mae_true_fluct": 0.1280885074128933,
+      "mae_true_tension": 1.9383253316885896,
+      "model": "canonical_r2_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "cubic",
+      "mae_fluct": 0.12075987541387505,
+      "mae_tension": 2.3943900691415427,
+      "mae_true_fluct": 0.11886789207185533,
+      "mae_true_tension": 2.391571219788342,
+      "model": "canonical_r4_linear",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "cubic",
+      "mae_fluct": 0.045338992645777634,
+      "mae_tension": 0.31459992154346644,
+      "mae_true_fluct": 0.04173273909811104,
+      "mae_true_tension": 0.31157950347654284,
+      "model": "canonical_r4_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "cubic",
+      "mae_fluct": 0.08382953707607085,
+      "mae_tension": 0.9897561819424636,
+      "mae_true_fluct": 0.08167056558707639,
+      "mae_true_tension": 0.9871976251772793,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "cubic",
+      "mae_fluct": 0.4717049638395407,
+      "mae_tension": 4.811886383079754,
+      "mae_true_fluct": 0.4713576844619606,
+      "mae_true_tension": 4.811389173806807,
+      "model": "canonical_r8_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "cubic",
+      "mae_fluct": 0.12826483251887386,
+      "mae_tension": 1.937828122415643,
+      "mae_true_fluct": 0.1280885074128933,
+      "mae_true_tension": 1.9383253316885896,
+      "model": "nonlinear_r2_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "cubic",
+      "mae_fluct": 0.03573408870011259,
+      "mae_tension": 1.2423399814134766,
+      "mae_true_fluct": 0.03343540533682038,
+      "mae_true_tension": 1.2417828511594347,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "cubic",
+      "mae_fluct": 0.015080637979159836,
+      "mae_tension": 0.0691131766623025,
+      "mae_true_fluct": 0.009314443241269737,
+      "mae_true_tension": 0.05701834400763238,
+      "model": "nonlinear_r4_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "cubic",
+      "mae_fluct": 0.026240671029429796,
+      "mae_tension": 0.48697679543728867,
+      "mae_true_fluct": 0.023483296279868275,
+      "mae_true_tension": 0.4852429263631752,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "cubic",
+      "mae_fluct": 0.2200779804231042,
+      "mae_tension": 1.7833637035596435,
+      "mae_true_fluct": 0.21973070104552422,
+      "mae_true_tension": 1.7828664942866972,
+      "model": "nonlinear_r8_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "cubic",
+      "mae_fluct": 0.15022914967387474,
+      "mae_tension": 4.187732957580775,
+      "mae_true_fluct": 0.15013200558366485,
+      "mae_true_tension": 4.188230166853723,
+      "model": "sextic_ref2_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "cubic",
+      "mae_fluct": 0.08652983849725057,
+      "mae_tension": 2.2565859420324346,
+      "mae_true_fluct": 0.0858404739067059,
+      "mae_true_tension": 2.2591296563159142,
+      "model": "sextic_ref3_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "cubic",
+      "mae_fluct": 0.12007801473289628,
+      "mae_tension": 1.6037550021527338,
+      "mae_true_fluct": 0.11937740755162989,
+      "mae_true_tension": 1.6022591928566627,
+      "model": "sextic_ref4_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "cubic",
+      "mae_fluct": 0.5816642020211834,
+      "mae_tension": 9.311696053410019,
+      "mae_true_fluct": 0.5813169226436034,
+      "mae_true_tension": 9.311198844137072,
+      "model": "sextic_ref8_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "cubic",
+      "mae_fluct": 0.12462419864678873,
+      "mae_tension": 1.1607703255873114,
+      "mae_true_fluct": 0.12383142903774202,
+      "mae_true_tension": 1.1584596486354508,
+      "model": "zero",
+      "n_groups": 80
+    },
+    {
+      "D": 2,
+      "family": "cubic",
+      "mae_fluct": 0.10840192052633818,
+      "mae_tension": 0.7964295972281515,
+      "mae_true_fluct": 0.10643477714338655,
+      "mae_true_tension": 0.8012384973977705,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "cubic",
+      "mae_fluct": 0.21709990022581901,
+      "mae_tension": 1.453307540773746,
+      "mae_true_fluct": 0.2176391230338423,
+      "mae_true_tension": 1.4478940235968212,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "cubic",
+      "mae_fluct": 0.27607565596532857,
+      "mae_tension": 4.359192459226254,
+      "mae_true_fluct": 0.2743754814226195,
+      "mae_true_tension": 4.364605976403179,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "cubic",
+      "mae_fluct": 0.10849305053760092,
+      "mae_tension": 0.7971918036925723,
+      "mae_true_fluct": 0.10652740264758868,
+      "mae_true_tension": 0.8020108115683114,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "cubic",
+      "mae_fluct": 0.20556417374097236,
+      "mae_tension": 2.017080328035229,
+      "mae_true_fluct": 0.2037294586754428,
+      "mae_true_tension": 2.02233210301338,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "cubic",
+      "mae_fluct": 0.36357578381379063,
+      "mae_tension": 5.296406964721651,
+      "mae_true_fluct": 0.36299561575477285,
+      "mae_true_tension": 5.3018204818985755,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "cubic",
+      "mae_fluct": 0.21709990022581901,
+      "mae_tension": 1.453307540773746,
+      "mae_true_fluct": 0.2176391230338423,
+      "mae_true_tension": 1.4478940235968212,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "cubic",
+      "mae_fluct": 0.050660778272850246,
+      "mae_tension": 0.3080068665145601,
+      "mae_true_fluct": 0.04830433223250577,
+      "mae_true_tension": 0.3110787319463479,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "cubic",
+      "mae_fluct": 0.028599230924430764,
+      "mae_tension": 0.17306124861749483,
+      "mae_true_fluct": 0.026185789566843386,
+      "mae_true_tension": 0.17473063355372348,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "cubic",
+      "mae_fluct": 0.04553941205313659,
+      "mae_tension": 0.2788553928000875,
+      "mae_true_fluct": 0.043180414366780155,
+      "mae_true_tension": 0.2811718451088883,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "cubic",
+      "mae_fluct": 0.09194901040557787,
+      "mae_tension": 0.5996911301409074,
+      "mae_true_fluct": 0.09136884234656004,
+      "mae_true_tension": 0.6051046473178323,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "cubic",
+      "mae_fluct": 0.21709990022581901,
+      "mae_tension": 1.453307540773746,
+      "mae_true_fluct": 0.2176391230338423,
+      "mae_true_tension": 1.4478940235968212,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "cubic",
+      "mae_fluct": 0.10849305053760092,
+      "mae_tension": 0.7971918036925723,
+      "mae_true_fluct": 0.10652740264758868,
+      "mae_true_tension": 0.8020108115683114,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "cubic",
+      "mae_fluct": 0.28973313205842427,
+      "mae_tension": 3.0465021295565187,
+      "mae_true_fluct": 0.2891529639994065,
+      "mae_true_tension": 3.051915646733444,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "cubic",
+      "mae_fluct": 0.4276198645289715,
+      "mae_tension": 12.046121470217049,
+      "mae_true_fluct": 0.42703969646995366,
+      "mae_true_tension": 12.051534987393973,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "cubic",
+      "mae_fluct": 0.21709990022581901,
+      "mae_tension": 1.453307540773746,
+      "mae_true_fluct": 0.2176391230338423,
+      "mae_true_tension": 1.4478940235968212,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "cubic",
+      "mae_fluct": 0.072825225804028,
+      "mae_tension": 0.4572469723531871,
+      "mae_true_fluct": 0.07187021053964579,
+      "mae_true_tension": 0.4548737641115769,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "cubic",
+      "mae_fluct": 0.2176321380646355,
+      "mae_tension": 1.7927684599136327,
+      "mae_true_fluct": 0.21727582565679787,
+      "mae_true_tension": 1.7942587568830148,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "cubic",
+      "mae_fluct": 0.24789579765481978,
+      "mae_tension": 2.2387068559845664,
+      "mae_true_fluct": 0.24704518282892765,
+      "mae_true_tension": 2.236943660699551,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "cubic",
+      "mae_fluct": 0.07294088156765319,
+      "mae_tension": 0.45801170574413774,
+      "mae_true_fluct": 0.0719870225094919,
+      "mae_true_tension": 0.4556460782821175,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "cubic",
+      "mae_fluct": 0.15497356635559567,
+      "mae_tension": 1.0678407288507417,
+      "mae_true_fluct": 0.15407029839889125,
+      "mae_true_tension": 1.065806724004652,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "cubic",
+      "mae_fluct": 0.427387247475341,
+      "mae_tension": 4.956946045581765,
+      "mae_true_fluct": 0.42774355988317864,
+      "mae_true_tension": 4.955455748612383,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "cubic",
+      "mae_fluct": 0.2176321380646355,
+      "mae_tension": 1.7927684599136327,
+      "mae_true_fluct": 0.21727582565679787,
+      "mae_true_tension": 1.7942587568830148,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "cubic",
+      "mae_fluct": 0.037589930921757345,
+      "mae_tension": 0.22209931884955642,
+      "mae_true_fluct": 0.035467374648206554,
+      "mae_true_tension": 0.2180681396922245,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "cubic",
+      "mae_fluct": 0.016558301704913354,
+      "mae_tension": 0.08793555321330955,
+      "mae_true_fluct": 0.014093882346543267,
+      "mae_true_tension": 0.08377315471314628,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "cubic",
+      "mae_fluct": 0.030467227794742875,
+      "mae_tension": 0.1798808488047503,
+      "mae_true_fluct": 0.028742957916673563,
+      "mae_true_tension": 0.17540677320931597,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "cubic",
+      "mae_fluct": 0.14896307617035465,
+      "mae_tension": 0.9469011166758285,
+      "mae_true_fluct": 0.14931938857819227,
+      "mae_true_tension": 0.9454108197064464,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "cubic",
+      "mae_fluct": 0.2696558436136762,
+      "mae_tension": 2.9177208774961985,
+      "mae_true_fluct": 0.2692995312058386,
+      "mae_true_tension": 2.9192111744655813,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "cubic",
+      "mae_fluct": 0.09987407334760168,
+      "mae_tension": 0.6678160423310664,
+      "mae_true_fluct": 0.09907315988352214,
+      "mae_true_tension": 0.6693063393004487,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "cubic",
+      "mae_fluct": 0.222027055480314,
+      "mae_tension": 1.5820887928340661,
+      "mae_true_fluct": 0.22226555455151836,
+      "mae_true_tension": 1.5805984958646837,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "cubic",
+      "mae_fluct": 0.5001451514282629,
+      "mae_tension": 10.581708133494597,
+      "mae_true_fluct": 0.5005014638361006,
+      "mae_true_tension": 10.580217836525215,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "cubic",
+      "mae_fluct": 0.09987407334760168,
+      "mae_tension": 0.6678160423310664,
+      "mae_true_fluct": 0.09907315988352214,
+      "mae_true_tension": 0.6693063393004487,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "cubic",
+      "mae_fluct": 0.022886750007456998,
+      "mae_tension": 0.16083408046376413,
+      "mae_true_fluct": 0.021134278518545196,
+      "mae_true_tension": 0.1513102840643449,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "cubic",
+      "mae_fluct": 0.12497142046670717,
+      "mae_tension": 2.089526919289902,
+      "mae_true_fluct": 0.12456880112816157,
+      "mae_true_tension": 2.097822236930247,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "cubic",
+      "mae_fluct": 0.02297210570124862,
+      "mae_tension": 0.1615988138547148,
+      "mae_true_fluct": 0.0212316437859001,
+      "mae_true_tension": 0.15208259823488554,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "cubic",
+      "mae_fluct": 0.02297210570124862,
+      "mae_tension": 0.1615988138547148,
+      "mae_true_fluct": 0.0212316437859001,
+      "mae_true_tension": 0.15208259823488554,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "cubic",
+      "mae_fluct": 0.02297210570124862,
+      "mae_tension": 0.1615988138547148,
+      "mae_true_fluct": 0.0212316437859001,
+      "mae_true_tension": 0.15208259823488554,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "cubic",
+      "mae_fluct": 0.5248583922353834,
+      "mae_tension": 4.660187586205495,
+      "mae_true_fluct": 0.5252610115739291,
+      "mae_true_tension": 4.651892268565151,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "cubic",
+      "mae_fluct": 0.12497142046670717,
+      "mae_tension": 2.089526919289902,
+      "mae_true_fluct": 0.12456880112816157,
+      "mae_true_tension": 2.097822236930247,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "cubic",
+      "mae_fluct": 0.030230509076224932,
+      "mae_tension": 0.2489249963826995,
+      "mae_true_fluct": 0.027713595397419893,
+      "mae_true_tension": 0.2531367524485035,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "cubic",
+      "mae_fluct": 0.009770470789378103,
+      "mae_tension": 0.03214149559661321,
+      "mae_true_fluct": 0.003457192882850322,
+      "mae_true_tension": 0.015052004873066523,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "cubic",
+      "mae_fluct": 0.01499744962229292,
+      "mae_tension": 0.0934364081880731,
+      "mae_true_fluct": 0.010992822464576012,
+      "mae_true_tension": 0.0960182434675595,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "cubic",
+      "mae_fluct": 0.264289320132534,
+      "mae_tension": 1.7745057014224135,
+      "mae_true_fluct": 0.2646919394710796,
+      "mae_true_tension": 1.7662103837820686,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "cubic",
+      "mae_fluct": 0.15006421926583247,
+      "mae_tension": 4.339431754455035,
+      "mae_true_fluct": 0.14966159992728684,
+      "mae_true_tension": 4.347727072095379,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "cubic",
+      "mae_fluct": 0.12497142046670717,
+      "mae_tension": 2.089526919289902,
+      "mae_true_fluct": 0.12456880112816157,
+      "mae_true_tension": 2.097822236930247,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "cubic",
+      "mae_fluct": 0.02297210570124862,
+      "mae_tension": 0.1615988138547148,
+      "mae_true_fluct": 0.0212316437859001,
+      "mae_true_tension": 0.15208259823488554,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "cubic",
+      "mae_fluct": 0.6301048304518693,
+      "mae_tension": 9.15999725653576,
+      "mae_true_fluct": 0.6305074497904148,
+      "mae_true_tension": 9.151701938895416,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "cubic",
+      "mae_fluct": 0.02297210570124862,
+      "mae_tension": 0.1615988138547148,
+      "mae_true_fluct": 0.0212316437859001,
+      "mae_true_tension": 0.15208259823488554,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "cubic",
+      "mae_fluct": 0.012109948441560273,
+      "mae_tension": 0.08340315839633877,
+      "mae_true_fluct": 0.00588319420138211,
+      "mae_true_tension": 0.07885482821818969,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "cubic",
+      "mae_fluct": 0.05346630695536762,
+      "mae_tension": 2.1731583199526234,
+      "mae_true_fluct": 0.053162287012804274,
+      "mae_true_tension": 2.170277692776402,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "cubic",
+      "mae_fluct": 0.03468444241132506,
+      "mae_tension": 1.7115279316965175,
+      "mae_true_fluct": 0.03253287026798102,
+      "mae_true_tension": 1.7063264579984228,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "cubic",
+      "mae_fluct": 0.012118673624207548,
+      "mae_tension": 0.08410081310791309,
+      "mae_true_fluct": 0.005924238986741553,
+      "mae_true_tension": 0.0796271423887303,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "cubic",
+      "mae_fluct": 0.019976499616535658,
+      "mae_tension": 0.541655876902991,
+      "mae_true_fluct": 0.017442421361951455,
+      "mae_true_tension": 0.5370293495237023,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "cubic",
+      "mae_fluct": 0.5451800513429429,
+      "mae_tension": 4.576556185542774,
+      "mae_true_fluct": 0.5451138097162941,
+      "mae_true_tension": 4.579436812718995,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "cubic",
+      "mae_fluct": 0.05346630695536762,
+      "mae_tension": 2.1731583199526234,
+      "mae_true_fluct": 0.053162287012804274,
+      "mae_true_tension": 2.170277692776402,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "cubic",
+      "mae_fluct": 0.03769349561674746,
+      "mae_tension": 1.8376463087256711,
+      "mae_true_fluct": 0.03553845723946599,
+      "mae_true_tension": 1.832612919876079,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "cubic",
+      "mae_fluct": 0.01074952359915041,
+      "mae_tension": 0.028108261463034107,
+      "mae_true_fluct": 0.002002904715311043,
+      "mae_true_tension": 0.006040844414269981,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "cubic",
+      "mae_fluct": 0.02380149713409443,
+      "mae_tension": 0.6430341947867309,
+      "mae_true_fluct": 0.021438218308949836,
+      "mae_true_tension": 0.636936498397011,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "cubic",
+      "mae_fluct": 0.3083202791746267,
+      "mae_tension": 2.5247461442108623,
+      "mae_true_fluct": 0.30825403754797787,
+      "mae_true_tension": 2.527626771387084,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "cubic",
+      "mae_fluct": 0.06971757934263102,
+      "mae_tension": 5.548015572700322,
+      "mae_true_fluct": 0.0696393213844529,
+      "mae_true_tension": 5.545134945524101,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "cubic",
+      "mae_fluct": 0.061285369647195914,
+      "mae_tension": 3.2981107375351897,
+      "mae_true_fluct": 0.06120488746687373,
+      "mae_true_tension": 3.2952301103589683,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "cubic",
+      "mae_fluct": 0.03750338354265452,
+      "mae_tension": 1.0482059023700574,
+      "mae_true_fluct": 0.03644037518846421,
+      "mae_true_tension": 1.045325275193836,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "cubic",
+      "mae_fluct": 0.6872645934203943,
+      "mae_tension": 7.951413438290473,
+      "mae_true_fluct": 0.6871983517937454,
+      "mae_true_tension": 7.954294065466693,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "cubic",
+      "mae_fluct": 0.10920954778195333,
+      "mae_tension": 1.201698932795075,
+      "mae_true_fluct": 0.10909677125674097,
+      "mae_true_tension": 1.2045795599712965,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "cubic",
+      "mae_fluct": 0.010164042934479619,
+      "mae_tension": 0.07136653344858684,
+      "mae_true_fluct": 0.002973043580777773,
+      "mae_true_tension": 0.06775857273812885,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "cubic",
+      "mae_fluct": 0.028154396881839905,
+      "mae_tension": 2.1803793721483107,
+      "mae_true_fluct": 0.027796500232860413,
+      "mae_true_tension": 2.181373948256463,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "cubic",
+      "mae_fluct": 0.0221713753366531,
+      "mae_tension": 3.5009242849456603,
+      "mae_true_fluct": 0.01915428205384844,
+      "mae_true_tension": 3.4978974056056726,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "cubic",
+      "mae_fluct": 0.010170251798177873,
+      "mae_tension": 0.07209647131799411,
+      "mae_true_fluct": 0.002993387560832908,
+      "mae_true_tension": 0.06853088690866962,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "cubic",
+      "mae_fluct": 0.015661339966001952,
+      "mae_tension": 1.160605162068642,
+      "mae_true_fluct": 0.011879005713196295,
+      "mae_true_tension": 1.1587373511097763,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "cubic",
+      "mae_fluct": 0.49752334433024514,
+      "mae_tension": 4.569335133347087,
+      "mae_true_fluct": 0.4956744253816287,
+      "mae_true_tension": 4.568340557238935,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "cubic",
+      "mae_fluct": 0.028154396881839905,
+      "mae_tension": 2.1803793721483107,
+      "mae_true_fluct": 0.027796500232860413,
+      "mae_true_tension": 2.181373948256463,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "cubic",
+      "mae_fluct": 0.022495729612982997,
+      "mae_tension": 3.5950224165948965,
+      "mae_true_fluct": 0.020153267166503654,
+      "mae_true_tension": 3.5940177118340193,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "cubic",
+      "mae_fluct": 0.009725662877926554,
+      "mae_tension": 0.02431932442106083,
+      "mae_true_fluct": 0.0008324466948006724,
+      "mae_true_tension": 0.005495082483955638,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "cubic",
+      "mae_fluct": 0.01639776854288218,
+      "mae_tension": 1.2396771326068017,
+      "mae_true_fluct": 0.013062068342361802,
+      "mae_true_tension": 1.2366812716331013,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "cubic",
+      "mae_fluct": 0.28686821623242786,
+      "mae_tension": 3.070974425348206,
+      "mae_true_fluct": 0.28501929728381137,
+      "mae_true_tension": 3.0699798492400534,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "cubic",
+      "mae_fluct": 0.044608205921414915,
+      "mae_tension": 6.680189042478576,
+      "mae_true_fluct": 0.04442045236690358,
+      "mae_true_tension": 6.6811836185867275,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "cubic",
+      "mae_fluct": 0.03802527848714722,
+      "mae_tension": 4.430284207313443,
+      "mae_true_fluct": 0.03782811840738339,
+      "mae_true_tension": 4.431278783421595,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "cubic",
+      "mae_fluct": 0.028154396881839905,
+      "mae_tension": 2.1803793721483107,
+      "mae_true_fluct": 0.027796500232860413,
+      "mae_true_tension": 2.181373948256463,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "cubic",
+      "mae_fluct": 0.6631865702764186,
+      "mae_tension": 6.819239968512219,
+      "mae_true_fluct": 0.6613376513278022,
+      "mae_true_tension": 6.818245392404068,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "cubic",
+      "mae_fluct": 0.17396536617732097,
+      "mae_tension": 2.3194302981819543,
+      "mae_true_fluct": 0.17211644722870448,
+      "mae_true_tension": 2.318435722073802,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": "all",
+      "family": "finite",
+      "mae_fluct": 0.03997507056887259,
+      "mae_tension": 0.2790262843638704,
+      "mae_true_fluct": 0.035327163518939865,
+      "mae_true_tension": 0.27334867250520717,
+      "model": "canonical_free_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "finite",
+      "mae_fluct": 0.1345468736812922,
+      "mae_tension": 1.9724880757586092,
+      "mae_true_fluct": 0.13476010507988379,
+      "mae_true_tension": 1.9757838484893846,
+      "model": "canonical_r2_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "finite",
+      "mae_fluct": 0.11078017797832222,
+      "mae_tension": 2.3647830001275723,
+      "mae_true_fluct": 0.10936965777328148,
+      "mae_true_tension": 2.3621562820231157,
+      "model": "canonical_r4_linear",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "finite",
+      "mae_fluct": 0.040036614115925,
+      "mae_tension": 0.27973903768348424,
+      "mae_true_fluct": 0.03539983370330026,
+      "mae_true_tension": 0.2741209866757478,
+      "model": "canonical_r4_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "finite",
+      "mae_fluct": 0.07597641539929363,
+      "mae_tension": 0.9602787347687489,
+      "mae_true_fluct": 0.07376955335978562,
+      "mae_true_tension": 0.9576581665121646,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "finite",
+      "mae_fluct": 0.45774285108423196,
+      "mae_tension": 4.777226429736787,
+      "mae_true_fluct": 0.45723930154528897,
+      "mae_true_tension": 4.773930657006014,
+      "model": "canonical_r8_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "finite",
+      "mae_fluct": 0.1345468736812922,
+      "mae_tension": 1.9724880757586092,
+      "mae_true_fluct": 0.13476010507988379,
+      "mae_true_tension": 1.9757838484893846,
+      "model": "nonlinear_r2_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "finite",
+      "mae_fluct": 0.028908731314890336,
+      "mae_tension": 1.2077720409055128,
+      "mae_true_fluct": 0.027337071141011526,
+      "mae_true_tension": 1.2071187575685502,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "finite",
+      "mae_fluct": 0.009481084025719993,
+      "mae_tension": 0.022476810702012424,
+      "mae_true_fluct": 0.0015999880828050956,
+      "mae_true_tension": 0.003874406482126791,
+      "model": "nonlinear_r4_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "finite",
+      "mae_fluct": 0.018261309292619803,
+      "mae_tension": 0.44187404099523847,
+      "mae_true_fluct": 0.015922711351261092,
+      "mae_true_tension": 0.4391508873319346,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "finite",
+      "mae_fluct": 0.20952849704514884,
+      "mae_tension": 1.7395159160339453,
+      "mae_true_fluct": 0.20886069616904698,
+      "mae_true_tension": 1.7370935354858765,
+      "model": "nonlinear_r8_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "finite",
+      "mae_fluct": 0.15631135997673576,
+      "mae_tension": 4.222392910923742,
+      "mae_true_fluct": 0.1565395474527898,
+      "mae_true_tension": 4.225688683654516,
+      "model": "sextic_ref2_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "finite",
+      "mae_fluct": 0.08580413215037433,
+      "mae_tension": 2.26747450947511,
+      "mae_true_fluct": 0.08591770465087414,
+      "mae_true_tension": 2.267219642766506,
+      "model": "sextic_ref3_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "finite",
+      "mae_fluct": 0.11056439616935491,
+      "mae_tension": 1.573759209727847,
+      "mae_true_fluct": 0.110010103035505,
+      "mae_true_tension": 1.5734448352758228,
+      "model": "sextic_ref4_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "finite",
+      "mae_fluct": 0.5688824219738962,
+      "mae_tension": 9.277036100067052,
+      "mae_true_fluct": 0.5683788724349531,
+      "mae_true_tension": 9.273740327336277,
+      "model": "sextic_ref8_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "finite",
+      "mae_fluct": 0.12686671603549557,
+      "mae_tension": 1.1835969445120766,
+      "mae_true_fluct": 0.12573633712186064,
+      "mae_true_tension": 1.182542896524368,
+      "model": "zero",
+      "n_groups": 80
+    },
+    {
+      "D": 2,
+      "family": "finite",
+      "mae_fluct": 0.09204542181409398,
+      "mae_tension": 0.7372262804879676,
+      "mae_true_fluct": 0.091456494856444,
+      "mae_true_tension": 0.7278171715222632,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "finite",
+      "mae_fluct": 0.23264701873575475,
+      "mae_tension": 1.5129636804615465,
+      "mae_true_fluct": 0.23242334741888152,
+      "mae_true_tension": 1.5213153494723284,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "finite",
+      "mae_fluct": 0.24678894268133916,
+      "mae_tension": 4.299936068225457,
+      "mae_true_fluct": 0.246423703404332,
+      "mae_true_tension": 4.291184650527672,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "finite",
+      "mae_fluct": 0.09213144223235303,
+      "mae_tension": 0.7379910138789184,
+      "mae_true_fluct": 0.09154397175813811,
+      "mae_true_tension": 0.7285894856928041,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "finite",
+      "mae_fluct": 0.18203906102483167,
+      "mae_tension": 1.957892173363181,
+      "mae_true_fluct": 0.18155532796353707,
+      "mae_true_tension": 1.9489107771378729,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "finite",
+      "mae_fluct": 0.32935071629342544,
+      "mae_tension": 5.236750825033851,
+      "mae_true_fluct": 0.32957438761029867,
+      "mae_true_tension": 5.22839915602307,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "finite",
+      "mae_fluct": 0.23264701873575475,
+      "mae_tension": 1.5129636804615465,
+      "mae_true_fluct": 0.23242334741888152,
+      "mae_true_tension": 1.5213153494723284,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "finite",
+      "mae_fluct": 0.03196839464929097,
+      "mae_tension": 0.19300252568927811,
+      "mae_true_fluct": 0.03019598192279566,
+      "mae_true_tension": 0.19070407052594296,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "finite",
+      "mae_fluct": 0.0056965211152181375,
+      "mae_tension": 0.02513575459076541,
+      "mae_true_fluct": 0.0022368697026611635,
+      "mae_true_tension": 0.009994078378342626,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "finite",
+      "mae_fluct": 0.020378612483165498,
+      "mae_tension": 0.1221927806149082,
+      "mae_true_fluct": 0.018612412635133507,
+      "mae_true_tension": 0.1134439813064706,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "finite",
+      "mae_fluct": 0.061648848992150576,
+      "mae_tension": 0.4025938533856618,
+      "mae_true_fluct": 0.06105126362322997,
+      "mae_true_tension": 0.39860914528841423,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "finite",
+      "mae_fluct": 0.23264701873575475,
+      "mae_tension": 1.5129636804615465,
+      "mae_true_fluct": 0.23242334741888152,
+      "mae_true_tension": 1.5213153494723284,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "finite",
+      "mae_fluct": 0.09213144223235303,
+      "mae_tension": 0.7379910138789184,
+      "mae_true_fluct": 0.09154397175813811,
+      "mae_true_tension": 0.7285894856928041,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "finite",
+      "mae_fluct": 0.26142780013835043,
+      "mae_tension": 2.9868459898687183,
+      "mae_true_fluct": 0.2616514714552236,
+      "mae_true_tension": 2.978494320857936,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "finite",
+      "mae_fluct": 0.38987844507385333,
+      "mae_tension": 11.986465330529247,
+      "mae_true_fluct": 0.39010211639072656,
+      "mae_true_tension": 11.978113661518465,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "finite",
+      "mae_fluct": 0.23264701873575475,
+      "mae_tension": 1.5129636804615465,
+      "mae_true_fluct": 0.23242334741888152,
+      "mae_true_tension": 1.5213153494723284,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "finite",
+      "mae_fluct": 0.060091258376162304,
+      "mae_tension": 0.375412292388097,
+      "mae_true_fluct": 0.05906870262592474,
+      "mae_true_tension": 0.3744406782628028,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "finite",
+      "mae_fluct": 0.23460787315581197,
+      "mae_tension": 1.8765267049777326,
+      "mae_true_fluct": 0.2348523372154058,
+      "mae_true_tension": 1.8746918427317891,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "finite",
+      "mae_fluct": 0.23418392219364664,
+      "mae_tension": 2.156642587812274,
+      "mae_true_fluct": 0.2333041755934185,
+      "mae_true_tension": 2.156510574850777,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "finite",
+      "mae_fluct": 0.060207096719651694,
+      "mae_tension": 0.3761744988525177,
+      "mae_true_fluct": 0.05918616586750282,
+      "mae_true_tension": 0.37521299243334344,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "finite",
+      "mae_fluct": 0.14221758371874185,
+      "mae_tension": 0.9858929810871446,
+      "mae_true_fluct": 0.14126774934143163,
+      "mae_true_tension": 0.9853736381558779,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "finite",
+      "mae_fluct": 0.41238965928498345,
+      "mae_tension": 4.873187800517665,
+      "mae_true_fluct": 0.4121451952253896,
+      "mae_true_tension": 4.875022662763609,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "finite",
+      "mae_fluct": 0.23460787315581197,
+      "mae_tension": 1.8765267049777326,
+      "mae_true_fluct": 0.2348523372154058,
+      "mae_true_tension": 1.8746918427317891,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "finite",
+      "mae_fluct": 0.025893147688168448,
+      "mae_tension": 0.146702276074455,
+      "mae_true_fluct": 0.023193847418141934,
+      "mae_true_tension": 0.14328344014151925,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "finite",
+      "mae_fluct": 0.007513970385652576,
+      "mae_tension": 0.022813507472993162,
+      "mae_true_fluct": 0.0023043603560298272,
+      "mae_true_tension": 0.00516214709578942,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "finite",
+      "mae_fluct": 0.017588774613346517,
+      "mae_tension": 0.0947041768022551,
+      "mae_true_fluct": 0.014901094822863864,
+      "mae_true_tension": 0.09070849062181724,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "finite",
+      "mae_fluct": 0.13277797828532728,
+      "mae_tension": 0.8385005754345403,
+      "mae_true_fluct": 0.13253351422573345,
+      "mae_true_tension": 0.8403354376804839,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "finite",
+      "mae_fluct": 0.28695780098066337,
+      "mae_tension": 3.0014791225602986,
+      "mae_true_fluct": 0.28720226504025714,
+      "mae_true_tension": 2.9996442603143554,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "finite",
+      "mae_fluct": 0.1145950563344001,
+      "mae_tension": 0.7515742873951664,
+      "mae_true_fluct": 0.11463348775501699,
+      "mae_true_tension": 0.7497394251492229,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "finite",
+      "mae_fluct": 0.2096334204307839,
+      "mae_tension": 1.498330547769966,
+      "mae_true_fluct": 0.20938895637119004,
+      "mae_true_tension": 1.5001654100159096,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "finite",
+      "mae_fluct": 0.4841044646205863,
+      "mae_tension": 10.497949888430497,
+      "mae_true_fluct": 0.48386000056099254,
+      "mae_true_tension": 10.49978475067644,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "finite",
+      "mae_fluct": 0.1145950563344001,
+      "mae_tension": 0.7515742873951664,
+      "mae_true_fluct": 0.11463348775501699,
+      "mae_true_tension": 0.7497394251492229,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "finite",
+      "mae_fluct": 0.02153692129184747,
+      "mae_tension": 0.14293585874010004,
+      "mae_true_fluct": 0.018398058488403493,
+      "mae_true_tension": 0.13948250983453953,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "finite",
+      "mae_fluct": 0.1291982392277772,
+      "mae_tension": 2.1080539448750617,
+      "mae_true_fluct": 0.12967849733448886,
+      "mae_true_tension": 2.1096500111600522,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "finite",
+      "mae_fluct": 0.021620839050206536,
+      "mae_tension": 0.14367588010441212,
+      "mae_true_fluct": 0.018497430749322093,
+      "mae_true_tension": 0.14025482400508016,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "finite",
+      "mae_fluct": 0.021620839050206536,
+      "mae_tension": 0.14367588010441212,
+      "mae_true_fluct": 0.018497430749322093,
+      "mae_true_tension": 0.14025482400508016,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "finite",
+      "mae_fluct": 0.021620839050206536,
+      "mae_tension": 0.14367588010441212,
+      "mae_true_fluct": 0.018497430749322093,
+      "mae_true_tension": 0.14025482400508016,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "finite",
+      "mae_fluct": 0.5224286714238054,
+      "mae_tension": 4.641660560620335,
+      "mae_true_fluct": 0.5219484133170937,
+      "mae_true_tension": 4.640064494335346,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "finite",
+      "mae_fluct": 0.1291982392277772,
+      "mae_tension": 2.1080539448750617,
+      "mae_true_fluct": 0.12967849733448886,
+      "mae_true_tension": 2.1096500111600522,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "finite",
+      "mae_fluct": 0.0318904061651133,
+      "mae_tension": 0.27189601416993314,
+      "mae_true_fluct": 0.031017598130220318,
+      "mae_true_tension": 0.2707410981859191,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "finite",
+      "mae_fluct": 0.00964428559607029,
+      "mae_tension": 0.018909849226731168,
+      "mae_true_fluct": 0.0013649532938595742,
+      "mae_true_tension": 0.0021797258433924028,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "finite",
+      "mae_fluct": 0.01621419189418576,
+      "mae_tension": 0.1129782704671557,
+      "mae_true_fluct": 0.013816800077816205,
+      "mae_true_tension": 0.11109612068932655,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "finite",
+      "mae_fluct": 0.26050795745038524,
+      "mae_tension": 1.7343689810445975,
+      "mae_true_fluct": 0.2600276993436736,
+      "mae_true_tension": 1.7327729147596074,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "finite",
+      "mae_fluct": 0.15461890606102088,
+      "mae_tension": 4.357958780040194,
+      "mae_true_fluct": 0.15509916416773256,
+      "mae_true_tension": 4.359554846325184,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "finite",
+      "mae_fluct": 0.1291982392277772,
+      "mae_tension": 2.1080539448750617,
+      "mae_true_fluct": 0.12967849733448886,
+      "mae_true_tension": 2.1096500111600522,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "finite",
+      "mae_fluct": 0.021620839050206536,
+      "mae_tension": 0.14367588010441212,
+      "mae_true_fluct": 0.018497430749322093,
+      "mae_true_tension": 0.14025482400508016,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "finite",
+      "mae_fluct": 0.6264063187426219,
+      "mae_tension": 9.141470230950599,
+      "mae_true_fluct": 0.6259260606359103,
+      "mae_true_tension": 9.13987416466561,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "finite",
+      "mae_fluct": 0.021620839050206536,
+      "mae_tension": 0.14367588010441212,
+      "mae_true_fluct": 0.018497430749322093,
+      "mae_true_tension": 0.14025482400508016,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "finite",
+      "mae_fluct": 0.013281536901243148,
+      "mae_tension": 0.07999430665914373,
+      "mae_true_fluct": 0.005389276559655173,
+      "mae_true_tension": 0.07118972121712538,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "finite",
+      "mae_fluct": 0.051955235163496385,
+      "mae_tension": 2.1711920591212452,
+      "mae_true_fluct": 0.051946837846713265,
+      "mae_true_tension": 2.1779427997774663,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "finite",
+      "mae_fluct": 0.033026205432803185,
+      "mae_tension": 1.7128402052641039,
+      "mae_true_fluct": 0.03168433921469687,
+      "mae_true_tension": 1.71290360369727,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "finite",
+      "mae_fluct": 0.013298194762478871,
+      "mae_tension": 0.08073180109692579,
+      "mae_true_fluct": 0.005432503579629641,
+      "mae_true_tension": 0.07196203538766599,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "finite",
+      "mae_fluct": 0.02045212892843934,
+      "mae_tension": 0.542738171943055,
+      "mae_true_fluct": 0.016940301487881337,
+      "mae_true_tension": 0.5435893164347774,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "finite",
+      "mae_fluct": 0.5430930265417816,
+      "mae_tension": 4.578522446374151,
+      "mae_true_fluct": 0.5431014238585646,
+      "mae_true_tension": 4.57177170571793,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "finite",
+      "mae_fluct": 0.051955235163496385,
+      "mae_tension": 2.1711920591212452,
+      "mae_true_fluct": 0.051946837846713265,
+      "mae_true_tension": 2.1779427997774663,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "finite",
+      "mae_fluct": 0.03583961896094973,
+      "mae_tension": 1.8348931838952607,
+      "mae_true_fluct": 0.0345666507025936,
+      "mae_true_tension": 1.8368837243429041,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "finite",
+      "mae_fluct": 0.012195969464249197,
+      "mae_tension": 0.02364533463100444,
+      "mae_true_fluct": 0.001252475332467409,
+      "mae_true_tension": 0.0010914672054497087,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "finite",
+      "mae_fluct": 0.02317996601030181,
+      "mae_tension": 0.6413530958429394,
+      "mae_true_fluct": 0.02071028070712395,
+      "mae_true_tension": 0.6418122961100368,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "finite",
+      "mae_fluct": 0.3084830423339905,
+      "mae_tension": 2.5520550507273065,
+      "mae_true_fluct": 0.3084914396507736,
+      "mae_true_tension": 2.5453043100710855,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "finite",
+      "mae_fluct": 0.06807497435611809,
+      "mae_tension": 5.546049311868943,
+      "mae_true_fluct": 0.06806657703933497,
+      "mae_true_tension": 5.552800052525164,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "finite",
+      "mae_fluct": 0.05981599319664515,
+      "mae_tension": 3.296144476703812,
+      "mae_true_fluct": 0.05980759587986203,
+      "mae_true_tension": 3.3028952173600326,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "finite",
+      "mae_fluct": 0.03581391910381293,
+      "mae_tension": 1.0462396415386794,
+      "mae_true_fluct": 0.03561315101785971,
+      "mae_true_tension": 1.0529903821949,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "finite",
+      "mae_fluct": 0.6872532074779838,
+      "mae_tension": 7.95337969912185,
+      "mae_true_fluct": 0.687261604794767,
+      "mae_true_tension": 7.946628958465629,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "finite",
+      "mae_fluct": 0.10742335334765904,
+      "mae_tension": 1.203665193626453,
+      "mae_true_fluct": 0.10710520113869092,
+      "mae_true_tension": 1.1969144529702322,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "finite",
+      "mae_fluct": 0.012920214461016044,
+      "mae_tension": 0.05956268354404362,
+      "mae_true_fluct": 0.0023232850642718895,
+      "mae_true_tension": 0.053813281689304736,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "finite",
+      "mae_fluct": 0.02432600212362076,
+      "mae_tension": 2.1937039893574592,
+      "mae_true_fluct": 0.024899505583929504,
+      "mae_true_tension": 2.195319239305287,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "finite",
+      "mae_fluct": 0.018280980533615605,
+      "mae_tension": 3.510820259231614,
+      "mae_true_fluct": 0.016938639904637853,
+      "mae_true_tension": 3.50992775703478,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "finite",
+      "mae_fluct": 0.01292549781493485,
+      "mae_tension": 0.060121994484647445,
+      "mae_true_fluct": 0.002339096561908607,
+      "mae_true_tension": 0.054585595859845515,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "finite",
+      "mae_fluct": 0.013552464274248752,
+      "mae_tension": 1.1711944673459518,
+      "mae_true_fluct": 0.010586957256755977,
+      "mae_true_tension": 1.1701622768272144,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "finite",
+      "mae_fluct": 0.4814521818771639,
+      "mae_tension": 4.556010516137938,
+      "mae_true_fluct": 0.4794270877150979,
+      "mae_true_tension": 4.55439526619011,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "finite",
+      "mae_fluct": 0.02432600212362076,
+      "mae_tension": 2.1937039893574592,
+      "mae_true_fluct": 0.024899505583929504,
+      "mae_true_tension": 2.195319239305287,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "finite",
+      "mae_fluct": 0.01895208911092921,
+      "mae_tension": 3.5923662046986373,
+      "mae_true_fluct": 0.017711277531306146,
+      "mae_true_tension": 3.5939814546464657,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "finite",
+      "mae_fluct": 0.012354673567409769,
+      "mae_tension": 0.02187960758856792,
+      "mae_true_fluct": 0.0008412817290075047,
+      "mae_true_tension": 0.0009446138876597959,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "finite",
+      "mae_fluct": 0.013945001462099446,
+      "mae_tension": 1.238141881248934,
+      "mae_true_fluct": 0.011572968513367941,
+      "mae_true_tension": 1.238693547932022,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "finite",
+      "mae_fluct": 0.2842246581638906,
+      "mae_tension": 3.17006111957762,
+      "mae_true_fluct": 0.2821995640018246,
+      "mae_true_tension": 3.168445869629792,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "finite",
+      "mae_fluct": 0.039258099750121726,
+      "mae_tension": 6.693513659687724,
+      "mae_true_fluct": 0.039906383597742845,
+      "mae_true_tension": 6.695128909635552,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "finite",
+      "mae_fluct": 0.033279929760696145,
+      "mae_tension": 4.443608824522591,
+      "mae_true_fluct": 0.033924970526864724,
+      "mae_true_tension": 4.445224074470419,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "finite",
+      "mae_fluct": 0.02432600212362076,
+      "mae_tension": 2.1937039893574592,
+      "mae_true_fluct": 0.024899505583929504,
+      "mae_true_tension": 2.195319239305287,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "finite",
+      "mae_fluct": 0.6567696739544351,
+      "mae_tension": 6.805915351303071,
+      "mae_true_fluct": 0.6547445797923691,
+      "mae_true_tension": 6.804300101355243,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "finite",
+      "mae_fluct": 0.1580473127094575,
+      "mae_tension": 2.3061056809728058,
+      "mae_true_fluct": 0.1560222185473915,
+      "mae_true_tension": 2.304490431024978,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": "all",
+      "family": "sextic",
+      "mae_fluct": 0.011747570509681378,
+      "mae_tension": 2.2530463971034473,
+      "mae_true_fluct": 0.0006574229302233573,
+      "mae_true_tension": 2.249396101011295,
+      "model": "canonical_free_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "sextic",
+      "mae_fluct": 0.013271376910701311,
+      "mae_tension": 1.3548236599252976,
+      "mae_true_fluct": 0.002733099254853408,
+      "mae_true_tension": 1.3498266195878486,
+      "model": "canonical_r2_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "sextic",
+      "mae_fluct": 0.06952174621670075,
+      "mae_tension": 2.4030386576500966,
+      "mae_true_fluct": 0.060467712923799544,
+      "mae_true_tension": 2.4023692689375666,
+      "model": "canonical_r4_linear",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "sextic",
+      "mae_fluct": 0.011747586196945378,
+      "mae_tension": 2.2536741332505352,
+      "mae_true_fluct": 0.0006598884951973135,
+      "mae_true_tension": 2.250035018537827,
+      "model": "canonical_r4_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "sextic",
+      "mae_fluct": 0.02374410056958797,
+      "mae_tension": 2.251032596837301,
+      "mae_true_fluct": 0.014206725815657937,
+      "mae_true_tension": 2.2500350185378273,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "sextic",
+      "mae_fluct": 0.14578076064883194,
+      "mae_tension": 6.750590377969433,
+      "mae_true_fluct": 0.1412420860939286,
+      "mae_true_tension": 6.749844688868092,
+      "model": "canonical_r8_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "sextic",
+      "mae_fluct": 0.013271376910701311,
+      "mae_tension": 1.3548236599252976,
+      "mae_true_fluct": 0.002733099254853408,
+      "mae_true_tension": 1.3498266195878486,
+      "model": "nonlinear_r2_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "sextic",
+      "mae_fluct": 0.05552066842238419,
+      "mae_tension": 2.208285243181639,
+      "mae_true_fluct": 0.04646610446119233,
+      "mae_true_tension": 2.2076156291604923,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "sextic",
+      "mae_fluct": 0.011747567683565071,
+      "mae_tension": 2.2536027542551595,
+      "mae_true_fluct": 0.0006576812415262899,
+      "mae_true_tension": 2.249874586637181,
+      "model": "nonlinear_r4_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "sextic",
+      "mae_fluct": 0.02345823410177511,
+      "mae_tension": 2.248204147624718,
+      "mae_true_fluct": 0.013919896514559039,
+      "mae_true_tension": 2.2472063819992685,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "sextic",
+      "mae_fluct": 0.12980883937772444,
+      "mae_tension": 6.574409089997522,
+      "mae_true_fluct": 0.12526940021927407,
+      "mae_true_tension": 6.57366340089618,
+      "model": "nonlinear_r8_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "sextic",
+      "mae_fluct": 0.013264829282237791,
+      "mae_tension": 2.249028962691095,
+      "mae_true_fluct": 0.002769732984354786,
+      "mae_true_tension": 2.2497746517924377,
+      "model": "sextic_ref2_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "sextic",
+      "mae_fluct": 0.011597950101756536,
+      "mae_tension": 0.02070999531610262,
+      "mae_true_fluct": 4.5594825649859785e-05,
+      "mae_true_tension": 0.00013018337269481706,
+      "model": "sextic_ref3_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "sextic",
+      "mae_fluct": 0.03436955314345764,
+      "mae_tension": 2.2507807076391697,
+      "mae_true_fluct": 0.02543701697167009,
+      "mae_true_tension": 2.250035018537827,
+      "model": "sextic_ref4_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "sextic",
+      "mae_fluct": 0.42690155121691536,
+      "mae_tension": 11.2504000482997,
+      "mae_true_fluct": 0.42346205309770857,
+      "mae_true_tension": 11.249654359198356,
+      "model": "sextic_ref8_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "sextic",
+      "mae_fluct": 0.013339278113052402,
+      "mae_tension": 3.1526180472821914,
+      "mae_true_fluct": 0.002992593548600846,
+      "mae_true_tension": 3.149775975670044,
+      "model": "zero",
+      "n_groups": 80
+    },
+    {
+      "D": 2,
+      "family": "sextic",
+      "mae_fluct": 0.011759163518720637,
+      "mae_tension": 0.023430401626610507,
+      "mae_true_fluct": 0.0002011977455620758,
+      "mae_true_tension": 0.0004471113840917654,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "sextic",
+      "mae_fluct": 0.020219713633483568,
+      "mae_tension": 2.2408921375420743,
+      "mae_true_fluct": 0.0131096290887898,
+      "mae_true_tension": 2.2493523928305414,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "sextic",
+      "mae_fluct": 0.24209494459152703,
+      "mae_tension": 3.5721773728660136,
+      "mae_true_fluct": 0.2390211421298961,
+      "mae_true_tension": 3.5631476071694586,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "sextic",
+      "mae_fluct": 0.011757772763652335,
+      "mae_tension": 0.02347982567988772,
+      "mae_true_fluct": 0.00020959464094182437,
+      "mae_true_tension": 0.0005524423345910634,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "sextic",
+      "mae_fluct": 0.06675007185299991,
+      "mae_tension": 1.2305934350587824,
+      "mae_true_fluct": 0.062174710890224395,
+      "mae_true_tension": 1.2208737337796598,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "sextic",
+      "mae_fluct": 0.3022526833305278,
+      "mae_tension": 4.508822367953323,
+      "mae_true_fluct": 0.30004492165723284,
+      "mae_true_tension": 4.500362112664856,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "sextic",
+      "mae_fluct": 0.020219713633483568,
+      "mae_tension": 2.2408921375420743,
+      "mae_true_fluct": 0.0131096290887898,
+      "mae_true_tension": 2.2493523928305414,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "sextic",
+      "mae_fluct": 0.17443650046398843,
+      "mae_tension": 2.6210748989372323,
+      "mae_true_fluct": 0.17136194505510913,
+      "mae_true_tension": 2.6120440066975963,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "sextic",
+      "mae_fluct": 0.011758054080069483,
+      "mae_tension": 0.02338151704357221,
+      "mae_true_fluct": 0.00019949696402164763,
+      "mae_true_tension": 8.869171927175946e-06,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "sextic",
+      "mae_fluct": 0.06533824106067804,
+      "mae_tension": 1.2174595648600142,
+      "mae_true_fluct": 0.06075909709571689,
+      "mae_true_tension": 1.2077389269510097,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "sextic",
+      "mae_fluct": 0.25178150789668186,
+      "mae_tension": 3.9121585569917716,
+      "mae_true_fluct": 0.2495737336907875,
+      "mae_true_tension": 3.9036983017033045,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "sextic",
+      "mae_fluct": 0.020219713633483568,
+      "mae_tension": 2.2408921375420743,
+      "mae_true_fluct": 0.0131096290887898,
+      "mae_true_tension": 2.2493523928305414,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "sextic",
+      "mae_fluct": 0.011757772763652335,
+      "mae_tension": 0.02347982567988772,
+      "mae_true_fluct": 0.00020959464094182437,
+      "mae_true_tension": 0.0005524423345910634,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "sextic",
+      "mae_fluct": 0.11536337072158953,
+      "mae_tension": 2.2589175327881907,
+      "mae_true_fluct": 0.11284936861645758,
+      "mae_true_tension": 2.2504572774997236,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "sextic",
+      "mae_fluct": 0.6383186170524509,
+      "mae_tension": 11.258536873448719,
+      "mae_true_fluct": 0.636380953136353,
+      "mae_true_tension": 11.250076618160252,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "sextic",
+      "mae_fluct": 0.020219713633483568,
+      "mae_tension": 2.2408921375420743,
+      "mae_true_fluct": 0.0131096290887898,
+      "mae_true_tension": 2.2493523928305414,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "sextic",
+      "mae_fluct": 0.014402115443826694,
+      "mae_tension": 1.1163673731007928,
+      "mae_true_fluct": 0.002313012575146779,
+      "mae_true_tension": 1.1242438232872485,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "sextic",
+      "mae_fluct": 0.013515935415012923,
+      "mae_tension": 1.132765147893799,
+      "mae_true_fluct": 0.0004953835193553403,
+      "mae_true_tension": 1.1248886977073433,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "sextic",
+      "mae_fluct": 0.072965117696271,
+      "mae_tension": 2.8984372696887677,
+      "mae_true_fluct": 0.06269366064104198,
+      "mae_true_tension": 2.906313719875223,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "sextic",
+      "mae_fluct": 0.014403662747386616,
+      "mae_tension": 1.1171396872713335,
+      "mae_true_fluct": 0.002316268045233315,
+      "mae_true_tension": 1.1250161374577892,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "sextic",
+      "mae_fluct": 0.019409963425843384,
+      "mae_tension": 1.727300332993868,
+      "mae_true_fluct": 0.008176736604189473,
+      "mae_true_tension": 1.7351767831803233,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "sextic",
+      "mae_fluct": 0.23023068179859985,
+      "mae_tension": 5.616949357601598,
+      "mae_true_fluct": 0.2235645566705453,
+      "mae_true_tension": 5.624825807788054,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "sextic",
+      "mae_fluct": 0.013515935415012923,
+      "mae_tension": 1.132765147893799,
+      "mae_true_fluct": 0.0004953835193553403,
+      "mae_true_tension": 1.1248886977073433,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "sextic",
+      "mae_fluct": 0.0706181261763795,
+      "mae_tension": 2.8760252169122476,
+      "mae_true_fluct": 0.060344956211026035,
+      "mae_true_tension": 2.8839016670987028,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "sextic",
+      "mae_fluct": 0.014403282654837191,
+      "mae_tension": 1.1169788792632618,
+      "mae_true_fluct": 0.0023153745340772063,
+      "mae_true_tension": 1.1248553294497172,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "sextic",
+      "mae_fluct": 0.019392443338313615,
+      "mae_tension": 1.7264590994460014,
+      "mae_true_fluct": 0.008158282480449669,
+      "mae_true_tension": 1.734335549632457,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "sextic",
+      "mae_fluct": 0.20646570856078267,
+      "mae_tension": 5.387139214197369,
+      "mae_true_fluct": 0.19979957371970222,
+      "mae_true_tension": 5.395015664383823,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "sextic",
+      "mae_fluct": 0.013487770051118895,
+      "mae_tension": 2.257717565476365,
+      "mae_true_fluct": 0.0006283205073831857,
+      "mae_true_tension": 2.2498411152899096,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "sextic",
+      "mae_fluct": 0.013619047113818991,
+      "mae_tension": 0.01958969281972825,
+      "mae_true_fluct": 1.3635528413864437e-05,
+      "mae_true_tension": 6.371987522282851e-05,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "sextic",
+      "mae_fluct": 0.02394742170838874,
+      "mae_tension": 2.2420921048538998,
+      "mae_true_fluct": 0.01377296046915713,
+      "mae_true_tension": 2.249968555040355,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "sextic",
+      "mae_fluct": 0.5866587592640324,
+      "mae_tension": 11.24171144551443,
+      "mae_true_fluct": 0.580207106107844,
+      "mae_true_tension": 11.249587895700884,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "sextic",
+      "mae_fluct": 0.013619047113818991,
+      "mae_tension": 0.01958969281972825,
+      "mae_true_fluct": 1.3635528413864437e-05,
+      "mae_true_tension": 6.371987522282851e-05,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "sextic",
+      "mae_fluct": 0.010756543321687888,
+      "mae_tension": 2.2464374623797125,
+      "mae_true_fluct": 0.00044922653726821825,
+      "mae_true_tension": 2.2491476378129254,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "sextic",
+      "mae_fluct": 0.010849976068610073,
+      "mae_tension": 0.01972930776967819,
+      "mae_true_fluct": 1.8101311952522375e-06,
+      "mae_true_tension": 1.5116818333729687e-05,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "sextic",
+      "mae_fluct": 0.010756427682849118,
+      "mae_tension": 2.2472097765502532,
+      "mae_true_fluct": 0.0004496917773023912,
+      "mae_true_tension": 2.249919951983466,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "sextic",
+      "mae_fluct": 0.010756427682849118,
+      "mae_tension": 2.2472097765502532,
+      "mae_true_fluct": 0.0004496917773023912,
+      "mae_true_tension": 2.249919951983466,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "sextic",
+      "mae_fluct": 0.010756427682849118,
+      "mae_tension": 2.2472097765502532,
+      "mae_true_fluct": 0.0004496917773023912,
+      "mae_true_tension": 2.249919951983466,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "sextic",
+      "mae_fluct": 0.1153786417147208,
+      "mae_tension": 6.747019446880518,
+      "mae_true_fluct": 0.11356612048379647,
+      "mae_true_tension": 6.7497296223137315,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "sextic",
+      "mae_fluct": 0.010849976068610073,
+      "mae_tension": 0.01972930776967819,
+      "mae_true_fluct": 1.8101311952522375e-06,
+      "mae_true_tension": 1.5116818333729687e-05,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "sextic",
+      "mae_fluct": 0.01075647702269527,
+      "mae_tension": 2.2470320022203794,
+      "mae_true_fluct": 0.00044956032761626387,
+      "mae_true_tension": 2.2497421776535926,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "sextic",
+      "mae_fluct": 0.010756436618568664,
+      "mae_tension": 2.2471646212503025,
+      "mae_true_fluct": 0.0004496583812114499,
+      "mae_true_tension": 2.249874796683515,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "sextic",
+      "mae_fluct": 0.010756449036177014,
+      "mae_tension": 2.247118497658717,
+      "mae_true_fluct": 0.0004496242736363055,
+      "mae_true_tension": 2.2498286730919297,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "sextic",
+      "mae_fluct": 0.11078058864977118,
+      "mae_tension": 6.706129776829359,
+      "mae_true_fluct": 0.10896561125701498,
+      "mae_true_tension": 6.708839952262572,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "sextic",
+      "mae_fluct": 0.010858760042750108,
+      "mae_tension": 2.252599893780012,
+      "mae_true_fluct": 5.704166879002236e-05,
+      "mae_true_tension": 2.249889718346799,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "sextic",
+      "mae_fluct": 0.010849976068610073,
+      "mae_tension": 0.01972930776967819,
+      "mae_true_fluct": 1.8101311952522375e-06,
+      "mae_true_tension": 1.5116818333729687e-05,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "sextic",
+      "mae_fluct": 0.010756427682849118,
+      "mae_tension": 2.2472097765502532,
+      "mae_true_fluct": 0.0004496917773023912,
+      "mae_true_tension": 2.249919951983466,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "sextic",
+      "mae_fluct": 0.45460678065728877,
+      "mae_tension": 11.246829117210783,
+      "mae_true_fluct": 0.4550257573442974,
+      "mae_true_tension": 11.249539292643995,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "sextic",
+      "mae_fluct": 0.010756427682849118,
+      "mae_tension": 2.2472097765502532,
+      "mae_true_fluct": 0.0004496917773023912,
+      "mae_true_tension": 2.249919951983466,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "sextic",
+      "mae_fluct": 0.010463443460897247,
+      "mae_tension": 3.3767362733235022,
+      "mae_true_fluct": 0.00022530579814068231,
+      "mae_true_tension": 3.374097356280491,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "sextic",
+      "mae_fluct": 0.010430741963004536,
+      "mae_tension": 1.1276037523289104,
+      "mae_true_fluct": 2.9531042144870234e-05,
+      "mae_true_tension": 1.1249648352858987,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "sextic",
+      "mae_fluct": 0.010446778359921647,
+      "mae_tension": 1.5962110050766087,
+      "mae_true_fluct": 0.000112270343945918,
+      "mae_true_tension": 1.5935720880335975,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "sextic",
+      "mae_fluct": 0.010463469486453901,
+      "mae_tension": 3.3775085874940425,
+      "mae_true_fluct": 0.00022547039007344248,
+      "mae_true_tension": 3.374869670451031,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "sextic",
+      "mae_fluct": 0.010453869222474958,
+      "mae_tension": 2.7673479417715083,
+      "mae_true_fluct": 0.00015763694583416366,
+      "mae_true_tension": 2.764709024728497,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "sextic",
+      "mae_fluct": 0.06046678681609987,
+      "mae_tension": 7.8773182578243075,
+      "mae_true_fluct": 0.05595460050524843,
+      "mae_true_tension": 7.874679340781295,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "sextic",
+      "mae_fluct": 0.010430741963004536,
+      "mae_tension": 1.1276037523289104,
+      "mae_true_fluct": 2.9531042144870234e-05,
+      "mae_true_tension": 1.1249648352858987,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "sextic",
+      "mae_fluct": 0.010446776051409853,
+      "mae_tension": 1.59614714691227,
+      "mae_true_fluct": 0.00011226282709798051,
+      "mae_true_tension": 1.5935082298692587,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "sextic",
+      "mae_fluct": 0.010463467316497136,
+      "mae_tension": 3.3774741675585678,
+      "mae_true_fluct": 0.0002254607483056295,
+      "mae_true_tension": 3.3748352505155568,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "sextic",
+      "mae_fluct": 0.01045386690895536,
+      "mae_tension": 2.7672969549203597,
+      "mae_true_fluct": 0.00015762783332417402,
+      "mae_true_tension": 2.764658037877348,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "sextic",
+      "mae_fluct": 0.059498249582282794,
+      "mae_tension": 7.865840367068652,
+      "mae_true_fluct": 0.05498506442478179,
+      "mae_true_tension": 7.863201450025641,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "sextic",
+      "mae_fluct": 0.010423459463496997,
+      "mae_tension": 2.2472535004187884,
+      "mae_true_fluct": 3.4077169112389435e-05,
+      "mae_true_tension": 2.2498924174618,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "sextic",
+      "mae_fluct": 0.01042659650294569,
+      "mae_tension": 0.020269663802801076,
+      "mae_true_fluct": 1.798415108666962e-06,
+      "mae_true_tension": 1.2417703332517904e-05,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "sextic",
+      "mae_fluct": 0.01044002813106534,
+      "mae_tension": 2.2525561699114767,
+      "mae_true_fluct": 8.392150265156863e-05,
+      "mae_true_tension": 2.2499172528684652,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "sextic",
+      "mae_fluct": 0.3258555128207044,
+      "mae_tension": 11.252175510572005,
+      "mae_true_fluct": 0.32235843529341945,
+      "mae_true_tension": 11.249536593528994,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "sextic",
+      "mae_fluct": 0.01057782199666159,
+      "mae_tension": 4.502461005076609,
+      "mae_true_fluct": 0.0007429812447577767,
+      "mae_true_tension": 4.499822088033597,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "sextic",
+      "mae_fluct": 0.01135658680327442,
+      "mae_tension": 4.5022604750866195,
+      "mae_true_fluct": 9.837199499903096e-05,
+      "mae_true_tension": 4.499044576291718,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "sextic",
+      "mae_fluct": 0.011340517473395446,
+      "mae_tension": 2.2531279540920277,
+      "mae_true_fluct": 2.9142492781778287e-05,
+      "mae_true_tension": 2.249912055297126,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "sextic",
+      "mae_fluct": 0.011345462752934972,
+      "mae_tension": 1.701157864068838,
+      "mae_true_fluct": 6.179972681132594e-05,
+      "mae_true_tension": 1.698892977626087,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "sextic",
+      "mae_fluct": 0.011356598304384923,
+      "mae_tension": 4.50303278925716,
+      "mae_true_fluct": 9.841762243559433e-05,
+      "mae_true_tension": 4.499816890462259,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "sextic",
+      "mae_fluct": 0.011350170663772481,
+      "mae_tension": 3.282711497812091,
+      "mae_true_fluct": 7.485286073925616e-05,
+      "mae_true_tension": 3.2794955990171895,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "sextic",
+      "mae_fluct": 0.020575009584211358,
+      "mae_tension": 9.002842459587425,
+      "mae_true_fluct": 0.013080231152820108,
+      "mae_true_tension": 8.999626560792523,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "sextic",
+      "mae_fluct": 0.011340517473395446,
+      "mae_tension": 2.2531279540920277,
+      "mae_true_fluct": 2.9142492781778287e-05,
+      "mae_true_tension": 2.249912055297126,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "sextic",
+      "mae_fluct": 0.011345462397447907,
+      "mae_tension": 1.7011469509260626,
+      "mae_true_fluct": 6.179788511223583e-05,
+      "mae_true_tension": 1.6988820644833116,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "sextic",
+      "mae_fluct": 0.011356597747852882,
+      "mae_tension": 4.503014586160091,
+      "mae_true_fluct": 9.841558001551579e-05,
+      "mae_true_tension": 4.499798687365189,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "sextic",
+      "mae_fluct": 0.011350170164751516,
+      "mae_tension": 3.282686621238498,
+      "mae_true_fluct": 7.485088966815295e-05,
+      "mae_true_tension": 3.279470722443597,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "sextic",
+      "mae_fluct": 0.02051814219910369,
+      "mae_tension": 9.000777534900456,
+      "mae_true_fluct": 0.013023018004083902,
+      "mae_true_tension": 8.997561636105555,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "sextic",
+      "mae_fluct": 0.011334443220339385,
+      "mae_tension": 2.2466817162382373,
+      "mae_true_fluct": 1.9596487698532797e-05,
+      "mae_true_tension": 2.249897615033139,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "sextic",
+      "mae_fluct": 0.011336358059755589,
+      "mae_tension": 0.020481486508417884,
+      "mae_true_fluct": 1.1354125896909095e-06,
+      "mae_true_tension": 7.2201319939457775e-06,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "sextic",
+      "mae_fluct": 0.011340517473395446,
+      "mae_tension": 2.2531279540920277,
+      "mae_true_fluct": 2.9142492781778287e-05,
+      "mae_true_tension": 2.249912055297126,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "sextic",
+      "mae_fluct": 0.12906808629010047,
+      "mae_tension": 11.252747294752556,
+      "mae_true_fluct": 0.12333801360662904,
+      "mae_true_tension": 11.249531395957655,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "sextic",
+      "mae_fluct": 0.011523380138448754,
+      "mae_tension": 6.752937624422293,
+      "mae_true_fluct": 0.000647030103740398,
+      "mae_true_tension": 6.749721725627391,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": "all",
+      "family": "weak",
+      "mae_fluct": 0.012195528203811538,
+      "mae_tension": 0.020924306557094353,
+      "mae_true_fluct": 0.00010950340295908626,
+      "mae_true_tension": 0.0013871442340394214,
+      "model": "canonical_free_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "weak",
+      "mae_fluct": 0.01673077649548567,
+      "mae_tension": 2.2472662718094574,
+      "mae_true_fluct": 0.006725866857812235,
+      "mae_true_tension": 2.248304927473643,
+      "model": "canonical_r2_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "weak",
+      "mae_fluct": 0.08924908618863779,
+      "mae_tension": 2.1443856744818794,
+      "mae_true_fluct": 0.07974170522164058,
+      "mae_true_tension": 2.1389542446743386,
+      "model": "canonical_r4_linear",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "weak",
+      "mae_fluct": 0.012197977252950212,
+      "mae_tension": 0.02097633243228822,
+      "mae_true_fluct": 0.00011249533218961432,
+      "mae_true_tension": 0.0015999076914893994,
+      "model": "canonical_r4_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "weak",
+      "mae_fluct": 0.0352057774349813,
+      "mae_tension": 0.739724484743648,
+      "mae_true_fluct": 0.024944891992638187,
+      "mae_true_tension": 0.7335899206404592,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "weak",
+      "mae_fluct": 0.22097709460261278,
+      "mae_tension": 4.502448233685939,
+      "mae_true_fluct": 0.217361482318109,
+      "mae_true_tension": 4.501409578021754,
+      "model": "canonical_r8_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "weak",
+      "mae_fluct": 0.01673077649548567,
+      "mae_tension": 2.2472662718094574,
+      "mae_true_fluct": 0.006725866857812235,
+      "mae_true_tension": 2.248304927473643,
+      "model": "nonlinear_r2_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "weak",
+      "mae_fluct": 0.06370384079409631,
+      "mae_tension": 1.802645148171822,
+      "mae_true_fluct": 0.05418885236629249,
+      "mae_true_tension": 1.7974796162296904,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "weak",
+      "mae_fluct": 0.012180061466698602,
+      "mae_tension": 0.02079145981085215,
+      "mae_true_fluct": 9.065497619729427e-05,
+      "mae_true_tension": 2.918175494849334e-05,
+      "model": "nonlinear_r4_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "weak",
+      "mae_fluct": 0.03182266711168164,
+      "mae_tension": 0.7167818949407099,
+      "mae_true_fluct": 0.021557365270000038,
+      "mae_true_tension": 0.7107039110147515,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "weak",
+      "mae_fluct": 0.1687897930409077,
+      "mae_tension": 4.009333422583197,
+      "mae_true_fluct": 0.1651688874164278,
+      "mae_true_tension": 4.008294766919011,
+      "model": "nonlinear_r8_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "weak",
+      "mae_fluct": 0.01673414803600686,
+      "mae_tension": 4.497171106974589,
+      "mae_true_fluct": 0.006841777598291285,
+      "mae_true_tension": 4.4982097626387745,
+      "model": "sextic_ref2_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "weak",
+      "mae_fluct": 0.012373373032947336,
+      "mae_tension": 2.251131084043049,
+      "mae_true_fluct": 0.0012266744030651152,
+      "mae_true_tension": 2.250533996257746,
+      "model": "sextic_ref3_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "weak",
+      "mae_fluct": 0.0531021844689624,
+      "mae_tension": 1.3545942993622013,
+      "mae_true_fluct": 0.0436269655271754,
+      "mae_true_tension": 1.3513400468724974,
+      "model": "sextic_ref4_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "weak",
+      "mae_fluct": 0.5246826884616683,
+      "mae_tension": 9.002257904016206,
+      "mae_true_fluct": 0.5217931503434168,
+      "mae_true_tension": 9.001219248352019,
+      "model": "sextic_ref8_log",
+      "n_groups": 80
+    },
+    {
+      "D": "all",
+      "family": "weak",
+      "mae_fluct": 0.01670635864858746,
+      "mae_tension": 1.3541494896146289,
+      "mae_true_fluct": 0.006693744746595826,
+      "mae_true_tension": 1.3487458011272946,
+      "model": "zero",
+      "n_groups": 80
+    },
+    {
+      "D": 2,
+      "family": "weak",
+      "mae_fluct": 0.009638118916899424,
+      "mae_tension": 0.020384469400565118,
+      "mae_true_fluct": 0.00042390265163399186,
+      "mae_true_tension": 0.0048123979457589785,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "weak",
+      "mae_fluct": 0.03119582416726375,
+      "mae_tension": 2.2509929669559248,
+      "mae_true_fluct": 0.02719235933819803,
+      "mae_true_tension": 2.2443321632048745,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "weak",
+      "mae_fluct": 0.29337480513055025,
+      "mae_tension": 3.5643466623040934,
+      "mae_true_fluct": 0.29122275034696676,
+      "mae_true_tension": 3.5681678367951255,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "weak",
+      "mae_fluct": 0.009650413130373358,
+      "mae_tension": 0.02041219295875,
+      "mae_true_fluct": 0.000436644499058475,
+      "mae_true_tension": 0.005572671960257708,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "weak",
+      "mae_fluct": 0.1169545733657551,
+      "mae_tension": 1.2235981034605041,
+      "mae_true_fluct": 0.11364912672143658,
+      "mae_true_tension": 1.2258939634053265,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "weak",
+      "mae_fluct": 0.4186041247220853,
+      "mae_tension": 4.498721538539472,
+      "mae_true_fluct": 0.41688186212452616,
+      "mae_true_tension": 4.505382342290522,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "weak",
+      "mae_fluct": 0.03119582416726375,
+      "mae_tension": 2.2509929669559248,
+      "mae_true_fluct": 0.02719235933819803,
+      "mae_true_tension": 2.2443321632048745,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "weak",
+      "mae_fluct": 0.18858628640695163,
+      "mae_tension": 2.002567970701599,
+      "mae_true_fluct": 0.18643038219981123,
+      "mae_true_tension": 2.006375227703242,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "weak",
+      "mae_fluct": 0.009560928968096637,
+      "mae_tension": 0.019896078085458877,
+      "mae_true_fluct": 0.0003342737681222875,
+      "mae_true_tension": 0.00010694236711359089,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "weak",
+      "mae_fluct": 0.1003325296299314,
+      "mae_tension": 1.1157633510786917,
+      "mae_true_fluct": 0.09701741935503086,
+      "mae_true_tension": 1.1180426328381814,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "weak",
+      "mae_fluct": 0.29674951529133664,
+      "mae_tension": 3.146262101417971,
+      "mae_true_fluct": 0.2950270632153782,
+      "mae_true_tension": 3.152922905169021,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "weak",
+      "mae_fluct": 0.03119582416726375,
+      "mae_tension": 2.2509929669559248,
+      "mae_true_fluct": 0.02719235933819803,
+      "mae_true_tension": 2.2443321632048745,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "weak",
+      "mae_fluct": 0.009650413130373358,
+      "mae_tension": 0.02041219295875,
+      "mae_true_fluct": 0.000436644499058475,
+      "mae_true_tension": 0.005572671960257708,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "weak",
+      "mae_fluct": 0.19823859984681103,
+      "mae_tension": 2.2488167033743403,
+      "mae_true_fluct": 0.19639841248516754,
+      "mae_true_tension": 2.2554775071253905,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "weak",
+      "mae_fluct": 0.6922378700181833,
+      "mae_tension": 11.24843604403487,
+      "mae_true_fluct": 0.691087299117015,
+      "mae_true_tension": 11.25509684778592,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 2,
+      "family": "weak",
+      "mae_fluct": 0.03119582416726375,
+      "mae_tension": 2.2509929669559248,
+      "mae_true_fluct": 0.02719235933819803,
+      "mae_true_tension": 2.2443321632048745,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "weak",
+      "mae_fluct": 0.010951313455609334,
+      "mae_tension": 0.022994387655649297,
+      "mae_true_fluct": 8.473988041068047e-05,
+      "mae_true_tension": 0.0007281019682691056,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "weak",
+      "mae_fluct": 0.012286194001678987,
+      "mae_tension": 2.2457704764389055,
+      "mae_true_fluct": 0.004962831334286211,
+      "mae_true_tension": 2.2484849879672044,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "weak",
+      "mae_fluct": 0.11249444562027203,
+      "mae_tension": 1.786843717353893,
+      "mae_true_fluct": 0.10718159328304624,
+      "mae_true_tension": 1.782717429615362,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "weak",
+      "mae_fluct": 0.01095104693693291,
+      "mae_tension": 0.022992393756565567,
+      "mae_true_fluct": 8.636471613615061e-05,
+      "mae_true_tension": 0.0014198471979284463,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "weak",
+      "mae_fluct": 0.01868830456754783,
+      "mae_tension": 0.6160233283424066,
+      "mae_true_fluct": 0.010875665635745848,
+      "mae_true_tension": 0.6115804929204629,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "weak",
+      "mae_fluct": 0.33449164036559076,
+      "mae_tension": 4.503944029056493,
+      "mae_true_fluct": 0.3315383340632857,
+      "mae_true_tension": 4.501229517528193,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "weak",
+      "mae_fluct": 0.012286194001678987,
+      "mae_tension": 2.2457704764389055,
+      "mae_true_fluct": 0.004962831334286211,
+      "mae_true_tension": 2.2484849879672044,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "weak",
+      "mae_fluct": 0.08955752576827944,
+      "mae_tension": 1.6394278965394313,
+      "mae_true_fluct": 0.08421137364602868,
+      "mae_true_tension": 1.635297041943494,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "weak",
+      "mae_fluct": 0.010951144837222777,
+      "mae_tension": 0.02271934659122591,
+      "mae_true_fluct": 8.015829791781573e-05,
+      "mae_true_tension": 2.1794116061443986e-05,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "weak",
+      "mae_fluct": 0.018395193759797788,
+      "mae_tension": 0.6087272880465799,
+      "mae_true_fluct": 0.010570755744046704,
+      "mae_true_tension": 0.6042776266163761,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "weak",
+      "mae_fluct": 0.2494360454318669,
+      "mae_tension": 3.7772510377081012,
+      "mae_true_fluct": 0.24648258085315844,
+      "mae_true_tension": 3.7745365261798027,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "weak",
+      "mae_fluct": 0.01233558267309149,
+      "mae_tension": 3.3707228940214713,
+      "mae_true_fluct": 0.005196497263406867,
+      "mae_true_tension": 3.37343740554977,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "weak",
+      "mae_fluct": 0.012063273981384275,
+      "mae_tension": 1.1208180588563392,
+      "mae_true_fluct": 0.004106857818016483,
+      "mae_true_tension": 1.123532570384638,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "weak",
+      "mae_fluct": 0.026923565175559175,
+      "mae_tension": 1.1290867763087933,
+      "mae_true_fluct": 0.02131059910711807,
+      "mae_true_tension": 1.1263722647804946,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "weak",
+      "mae_fluct": 0.6709271005898068,
+      "mae_tension": 10.128706116969322,
+      "mae_true_fluct": 0.6682952396842704,
+      "mae_true_tension": 10.125991605441026,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 3,
+      "family": "weak",
+      "mae_fluct": 0.012063273981384275,
+      "mae_tension": 1.1208180588563392,
+      "mae_true_fluct": 0.004106857818016483,
+      "mae_true_tension": 1.123532570384638,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "weak",
+      "mae_fluct": 0.013007497556653265,
+      "mae_tension": 0.021912572056885845,
+      "mae_true_fluct": 2.456223398556584e-05,
+      "mae_true_tension": 0.00035469122249910526,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "weak",
+      "mae_fluct": 0.012837268700265919,
+      "mae_tension": 2.241692447888697,
+      "mae_true_fluct": 0.0009819885101499237,
+      "mae_true_tension": 2.24940472066105,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "weak",
+      "mae_fluct": 0.013007685331028118,
+      "mae_tension": 0.02214496694667828,
+      "mae_true_fluct": 2.5059281405720793e-05,
+      "mae_true_tension": 0.0005001145040823135,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "weak",
+      "mae_fluct": 0.013007685331028118,
+      "mae_tension": 0.02214496694667828,
+      "mae_true_fluct": 2.5059281405720793e-05,
+      "mae_true_tension": 0.0005001145040823135,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "weak",
+      "mae_fluct": 0.013007685331028118,
+      "mae_tension": 0.02214496694667828,
+      "mae_true_fluct": 2.5059281405720793e-05,
+      "mae_true_tension": 0.0005001145040823135,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "weak",
+      "mae_fluct": 0.21541277128491865,
+      "mae_tension": 4.5080220576067,
+      "mae_true_fluct": 0.20805609860616298,
+      "mae_true_tension": 4.5003097848343465,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "weak",
+      "mae_fluct": 0.012837268700265919,
+      "mae_tension": 2.241692447888697,
+      "mae_true_fluct": 0.0009819885101499237,
+      "mae_true_tension": 2.24940472066105,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "weak",
+      "mae_fluct": 0.013006938291888665,
+      "mae_tension": 0.021781728584690744,
+      "mae_true_fluct": 2.3248380450240774e-05,
+      "mae_true_tension": 0.0014613959551754928,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "weak",
+      "mae_fluct": 0.013007521080133389,
+      "mae_tension": 0.02199995282166783,
+      "mae_true_fluct": 2.446113892800965e-05,
+      "mae_true_tension": 8.738413473378872e-06,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "weak",
+      "mae_fluct": 0.013007326073255929,
+      "mae_tension": 0.021876652287694927,
+      "mae_true_fluct": 2.389949446243364e-05,
+      "mae_true_tension": 0.0005081798571099856,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "weak",
+      "mae_fluct": 0.1743355218954959,
+      "mae_tension": 4.2294935687335435,
+      "mae_true_fluct": 0.16697864950818367,
+      "mae_true_tension": 4.22178129596119,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "weak",
+      "mae_fluct": 0.01282980607696319,
+      "mae_tension": 4.49159728305383,
+      "mae_true_fluct": 0.0011076524564398536,
+      "mae_true_tension": 4.499309555826182,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "weak",
+      "mae_fluct": 0.012837268700265919,
+      "mae_tension": 2.241692447888697,
+      "mae_true_fluct": 0.0009819885101499237,
+      "mae_true_tension": 2.24940472066105,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "weak",
+      "mae_fluct": 0.013007685331028118,
+      "mae_tension": 0.02214496694667828,
+      "mae_true_fluct": 2.5059281405720793e-05,
+      "mae_true_tension": 0.0005001145040823135,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "weak",
+      "mae_fluct": 0.5856093411433583,
+      "mae_tension": 9.007831727936964,
+      "mae_true_fluct": 0.5785567983245476,
+      "mae_true_tension": 9.000119455164612,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 4,
+      "family": "weak",
+      "mae_fluct": 0.013007685331028118,
+      "mae_tension": 0.02214496694667828,
+      "mae_true_fluct": 2.5059281405720793e-05,
+      "mae_true_tension": 0.0005001145040823135,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "weak",
+      "mae_fluct": 0.015057808875796198,
+      "mae_tension": 0.021588892630675767,
+      "mae_true_fluct": 9.112343397538192e-06,
+      "mae_true_tension": 0.00048033700536356805,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "weak",
+      "mae_fluct": 0.01502383463303951,
+      "mae_tension": 2.2517372761945906,
+      "mae_true_fluct": 0.00033166554206258414,
+      "mae_true_tension": 2.249611513604644,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "weak",
+      "mae_fluct": 0.015032320353832939,
+      "mae_tension": 1.7873408758681344,
+      "mae_true_fluct": 0.00019377989063947172,
+      "mae_true_tension": 1.7810042608569452,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "weak",
+      "mae_fluct": 0.01505784017145068,
+      "mae_tension": 0.021562505050833083,
+      "mae_true_fluct": 9.184119116163736e-06,
+      "mae_true_tension": 0.0002933215604884812,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "weak",
+      "mae_fluct": 0.0150455073728783,
+      "mae_tension": 0.6169266588929984,
+      "mae_true_fluct": 0.00011853744776993413,
+      "mae_true_tension": 0.6098673241620459,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "weak",
+      "mae_fluct": 0.10335346939122902,
+      "mae_tension": 4.4979772293008065,
+      "mae_true_fluct": 0.09985037846780212,
+      "mae_true_tension": 4.500102991890754,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "weak",
+      "mae_fluct": 0.01502383463303951,
+      "mae_tension": 2.2517372761945906,
+      "mae_true_fluct": 0.00033166554206258414,
+      "mae_true_tension": 2.249611513604644,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "weak",
+      "mae_fluct": 0.015032289212104245,
+      "mae_tension": 1.787860930003748,
+      "mae_true_fluct": 0.00019387394966672092,
+      "mae_true_tension": 1.7815395988367537,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "weak",
+      "mae_fluct": 0.015057811885673915,
+      "mae_tension": 0.021584227892275334,
+      "mae_true_fluct": 9.170083770998136e-06,
+      "mae_true_tension": 5.421411494581493e-06,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "weak",
+      "mae_fluct": 0.015045474921166837,
+      "mae_tension": 0.6173376766297682,
+      "mae_true_fluct": 0.00011864852604645537,
+      "mae_true_tension": 0.6102947883808676,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "weak",
+      "mae_fluct": 0.09179436599922829,
+      "mae_tension": 4.413354317586407,
+      "mae_true_fluct": 0.08828668921268987,
+      "mae_true_tension": 4.415480080176355,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "weak",
+      "mae_fluct": 0.015036734528630533,
+      "mae_tension": 5.62659452894229,
+      "mae_true_fluct": 0.00043863311200166046,
+      "mae_true_tension": 5.624468766352343,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "weak",
+      "mae_fluct": 0.015025832269943896,
+      "mae_tension": 3.3766896937771573,
+      "mae_true_fluct": 0.0003802008252433292,
+      "mae_true_tension": 3.37456393118721,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "weak",
+      "mae_fluct": 0.015030311016233491,
+      "mae_tension": 1.1267848586120248,
+      "mae_true_fluct": 0.00024026719782126518,
+      "mae_true_tension": 1.1246590960220777,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "weak",
+      "mae_fluct": 0.44318080394904635,
+      "mae_tension": 7.872834482048505,
+      "mae_true_fluct": 0.44031099678738816,
+      "mae_true_tension": 7.8749602446384515,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 5,
+      "family": "weak",
+      "mae_fluct": 0.015136208551969484,
+      "mae_tension": 1.1231199765531077,
+      "mae_true_fluct": 0.0008688152560957767,
+      "mae_true_tension": 1.1252457391430548,
+      "model": "zero",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "weak",
+      "mae_fluct": 0.012322902214099466,
+      "mae_tension": 0.017741211041695723,
+      "mae_true_fluct": 5.1999053676549806e-06,
+      "mae_true_tension": 0.00056019302830635,
+      "model": "canonical_free_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "weak",
+      "mae_fluct": 0.012310760975180184,
+      "mae_tension": 2.246138191569169,
+      "mae_true_fluct": 0.00016048956436441955,
+      "mae_true_tension": 2.249691251930442,
+      "model": "canonical_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "weak",
+      "mae_fluct": 0.01233617450750563,
+      "mae_tension": 3.5612521499365988,
+      "mae_true_fluct": 8.534330614474311e-05,
+      "mae_true_tension": 3.5623815816001776,
+      "model": "canonical_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "weak",
+      "mae_fluct": 0.012322900694965987,
+      "mae_tension": 0.017769603448614158,
+      "mae_true_fluct": 5.2240452315614055e-06,
+      "mae_true_tension": 0.00021358323469004847,
+      "model": "canonical_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "weak",
+      "mae_fluct": 0.012332816537697133,
+      "mae_tension": 1.2199293660756523,
+      "mae_true_fluct": 5.6070876832858135e-05,
+      "mae_true_tension": 1.2201077082103788,
+      "model": "canonical_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "weak",
+      "mae_fluct": 0.03302346724924005,
+      "mae_tension": 4.503576313926228,
+      "mae_true_fluct": 0.030480738328767965,
+      "mae_true_tension": 4.500023253564955,
+      "model": "canonical_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "weak",
+      "mae_fluct": 0.012310760975180184,
+      "mae_tension": 2.246138191569169,
+      "mae_true_fluct": 0.00016048956436441955,
+      "mae_true_tension": 2.249691251930442,
+      "model": "nonlinear_r2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "weak",
+      "mae_fluct": 0.012336164291257576,
+      "mae_tension": 3.561587215029639,
+      "mae_true_fluct": 8.538365550563552e-05,
+      "mae_true_tension": 3.5627248167097876,
+      "model": "nonlinear_r4_linear",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "weak",
+      "mae_fluct": 0.01232290056236629,
+      "mae_tension": 0.017757693663632793,
+      "mae_true_fluct": 5.211592247360286e-06,
+      "mae_true_tension": 3.0124665994714535e-06,
+      "model": "nonlinear_r4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "weak",
+      "mae_fluct": 0.012332811174256251,
+      "mae_tension": 1.220204506660815,
+      "mae_true_fluct": 5.610323041373502e-05,
+      "mae_true_tension": 1.2203963273812226,
+      "model": "nonlinear_r4_sqrt",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "weak",
+      "mae_fluct": 0.031633516586610726,
+      "mae_tension": 4.480306087469961,
+      "mae_true_fluct": 0.029069454292728815,
+      "mae_true_tension": 4.476753027108687,
+      "model": "nonlinear_r8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "weak",
+      "mae_fluct": 0.012272792734085346,
+      "mae_tension": 6.745947861899434,
+      "mae_true_fluct": 0.00027374582141000484,
+      "mae_true_tension": 6.749500922260707,
+      "model": "sextic_ref2_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "weak",
+      "mae_fluct": 0.012290077082769224,
+      "mae_tension": 4.496043026734301,
+      "mae_true_fluct": 0.00022768036285736488,
+      "mae_true_tension": 4.499596087095574,
+      "model": "sextic_ref3_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "weak",
+      "mae_fluct": 0.012310760975180184,
+      "mae_tension": 2.246138191569169,
+      "mae_true_fluct": 0.00016048956436441955,
+      "mae_true_tension": 2.249691251930442,
+      "model": "sextic_ref4_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "weak",
+      "mae_fluct": 0.23145832660794702,
+      "mae_tension": 6.75348114909136,
+      "mae_true_fluct": 0.23071541780386265,
+      "mae_true_tension": 6.749928088730087,
+      "model": "sextic_ref8_log",
+      "n_groups": 16
+    },
+    {
+      "D": 6,
+      "family": "weak",
+      "mae_fluct": 0.012128801211291661,
+      "mae_tension": 2.253671478761096,
+      "mae_true_fluct": 0.001275632039263114,
+      "mae_true_tension": 2.2501184183998224,
+      "model": "zero",
+      "n_groups": 16
+    }
+  ],
+  "tests": [
+    {
+      "D": null,
+      "candidate": "canonical_r4_log",
+      "ci": [
+        2.220610059986088,
+        2.231735889991777
+      ],
+      "comparator": "canonical_r2_log",
+      "family": "weak",
+      "gain": 2.226289939377169,
+      "gate": "G1",
+      "groups_gain": 80,
+      "holm_p": 0.00055,
+      "margin": 0.02,
+      "metric": "mae_tension",
+      "n": 80,
+      "p": 5e-05,
+      "pass": true
+    },
+    {
+      "D": null,
+      "candidate": "canonical_r4_log",
+      "ci": [
+        4.476757578408562,
+        4.485803350268779
+      ],
+      "comparator": "canonical_r8_log",
+      "family": "weak",
+      "gain": 4.481471901253651,
+      "gate": "G1",
+      "groups_gain": 80,
+      "holm_p": 0.00055,
+      "margin": 0.02,
+      "metric": "mae_tension",
+      "n": 80,
+      "p": 5e-05,
+      "pass": true
+    },
+    {
+      "D": null,
+      "candidate": "canonical_r4_log",
+      "ci": [
+        1.8349566526523584,
+        2.4117938226481055
+      ],
+      "comparator": "canonical_r4_linear",
+      "family": "weak",
+      "gain": 2.1234093420495914,
+      "gate": "G2",
+      "groups_gain": 64,
+      "holm_p": 0.00055,
+      "margin": 0.02,
+      "metric": "mae_tension",
+      "n": 80,
+      "p": 5e-05,
+      "pass": true
+    },
+    {
+      "D": null,
+      "candidate": "canonical_r4_log",
+      "ci": [
+        0.6183690513008497,
+        0.8177307248002054
+      ],
+      "comparator": "canonical_r4_sqrt",
+      "family": "weak",
+      "gain": 0.7187481523113598,
+      "gate": "G2",
+      "groups_gain": 64,
+      "holm_p": 0.00055,
+      "margin": 0.02,
+      "metric": "mae_tension",
+      "n": 80,
+      "p": 5e-05,
+      "pass": true
+    },
+    {
+      "D": null,
+      "candidate": "nonlinear_r4_log",
+      "ci": [
+        0.19866958140948537,
+        0.31965684145404233
+      ],
+      "comparator": "canonical_r4_log",
+      "family": "finite",
+      "gain": 0.2572622269814719,
+      "gate": "G3",
+      "groups_gain": 75,
+      "holm_p": 0.00055,
+      "margin": 0.02,
+      "metric": "mae_tension",
+      "n": 80,
+      "p": 5e-05,
+      "pass": true
+    },
+    {
+      "D": null,
+      "candidate": "nonlinear_r4_log",
+      "ci": [
+        1.8879843338817295,
+        2.0101698710925477
+      ],
+      "comparator": "nonlinear_r2_log",
+      "family": "finite",
+      "gain": 1.9500112650565966,
+      "gate": "G3",
+      "groups_gain": 80,
+      "holm_p": 0.00055,
+      "margin": 0.02,
+      "metric": "mae_tension",
+      "n": 80,
+      "p": 5e-05,
+      "pass": true
+    },
+    {
+      "D": null,
+      "candidate": "nonlinear_r4_log",
+      "ci": [
+        1.4886723204590395,
+        1.9447158044704198
+      ],
+      "comparator": "nonlinear_r8_log",
+      "family": "finite",
+      "gain": 1.7170391053319327,
+      "gate": "G3",
+      "groups_gain": 80,
+      "holm_p": 0.00055,
+      "margin": 0.02,
+      "metric": "mae_tension",
+      "n": 80,
+      "p": 5e-05,
+      "pass": true
+    },
+    {
+      "D": null,
+      "candidate": "nonlinear_r4_log",
+      "ci": [
+        0.19334317328672643,
+        0.3024457576772165
+      ],
+      "comparator": "canonical_r4_log",
+      "family": "cubic",
+      "gain": 0.24548674488116395,
+      "gate": "G4",
+      "groups_gain": 78,
+      "holm_p": 0.00055,
+      "margin": 0.02,
+      "metric": "mae_tension",
+      "n": 80,
+      "p": 5e-05,
+      "pass": true
+    },
+    {
+      "D": 4,
+      "candidate": "nonlinear_r4_log",
+      "ci": [
+        0.09424964651897515,
+        0.15483326860713995
+      ],
+      "comparator": "canonical_r4_log",
+      "family": "finite",
+      "gain": 0.12476603087768094,
+      "gate": "G5",
+      "groups_gain": 15,
+      "holm_p": 0.00055,
+      "margin": 0.02,
+      "metric": "mae_tension",
+      "n": 16,
+      "p": 5e-05,
+      "pass": true
+    },
+    {
+      "D": null,
+      "candidate": "sextic_ref3_log",
+      "ci": [
+        2.2250304961056844,
+        2.2346916917839734
+      ],
+      "comparator": "sextic_ref4_log",
+      "family": "sextic",
+      "gain": 2.2300707123230668,
+      "gate": "G6",
+      "groups_gain": 80,
+      "holm_p": 0.00055,
+      "margin": 0.02,
+      "metric": "mae_tension",
+      "n": 80,
+      "p": 5e-05,
+      "pass": true
+    },
+    {
+      "D": null,
+      "candidate": "nonlinear_r4_log",
+      "ci": [
+        0.0229536556814873,
+        0.03856732633899906
+      ],
+      "comparator": "canonical_r4_log",
+      "family": "finite",
+      "gain": 0.030555530090205,
+      "gate": "G7",
+      "groups_gain": 69,
+      "holm_p": 0.00055,
+      "margin": 0.001,
+      "metric": "mae_fluct",
+      "n": 80,
+      "p": 5e-05,
+      "pass": true
+    }
+  ]
+}

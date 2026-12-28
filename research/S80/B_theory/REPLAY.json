@@ -1,0 +1,31 @@
+{
+  "all_passed": true,
+  "checks": 5,
+  "files": {
+    "dev/fit.json": {
+      "bytes": 753397,
+      "exact": true,
+      "sha256": "c20bd2385cd2555b95e3af459466229e1109434d373e537803031bb4cb648ea1"
+    },
+    "dev/groups.json": {
+      "bytes": 124480,
+      "exact": true,
+      "sha256": "23bc990cb3706d84d84dc0bcc913f0d070bfd17b786d06765169403d9798ae5e"
+    },
+    "held/groups.json": {
+      "bytes": 249394,
+      "exact": true,
+      "sha256": "f7fe6009b9048bf6e28e0980a934e414b251beabcae9e5a80f4aec74fbf3dda3"
+    },
+    "held/predictions.json": {
+      "bytes": 480748,
+      "exact": true,
+      "sha256": "9587e569caab6f209d2de787e6b73815902cfa0aa47756e1f40a4c713f846c11"
+    },
+    "held/summary.json": {
+      "bytes": 8869,
+      "exact": true,
+      "sha256": "71bd98e318dc85904e6d26662430492e7aba89a48eca1bbfc35579b5bb9f49d2"
+    }
+  }
+}

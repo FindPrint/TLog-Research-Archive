@@ -1,0 +1,416 @@
+--- TLog_V3_2_5_Universel_Candidate.py
++++ TLog_V3_2_6_Universel_Candidate.py
+@@ -1,6 +1,6 @@
+ #!/usr/bin/env python3
+ # -*- coding: utf-8 -*-
+-"""TLog V3.2.5-candidate-s68 — outil universel moderne, statique et autonome.
++"""TLog V3.2.6-candidate-s80 — outil universel moderne, statique et autonome.
+ Auteur de la théorie : TagPrint / Zackary Drasse-Ménard.
+ Qualification observation et support en section 02A, CLI native stricte par défaut;
+ Gardes natives de support TwoNN et Levina–Bickel; contrats typés.
+@@ -13,12 +13,13 @@
+ S57 : qualification technique opt-in du support, de la croissance locale et des 29 champs.
+ S61 : calcul de séparation par moments centraux, contrat prospectif explicite et variantes Theiler opt-in.
+ S62 : support Theiler F3 D2 en slots originaux après sous-échantillonnage; séparation métrologique opt-in.
++S80 : nuage F3 non ordonné opt-in ; cloud externe holographique refusé explicitement.
+ Aucun résultat de campagne embarqué. Candidature logicielle, non-validation physique.
+ """
+ from __future__ import annotations
+ 
+ _TLOG_SECTION_SHA256 = {
+-    '01 THEORIE_ET_CONTRATS': 'dd4a52102ac42c0cc4b16f3476e7f92503fdc2060a68e466e7c504a0dbff9c8b',
++    '01 THEORIE_ET_CONTRATS': '999aed6b684944e82113b7a88c9607ef8693490b8a3e0bc108b8fa017113b6bb',
+     '02 NUMERIQUE_ET_PRETRAITEMENT': 'ad72777730386c785e20d1a4ad5a2ce5898ee4a648aad92fdd698456eaf306a3',
+     '02A QUALIFICATION_OBSERVATION_SUPPORT': '9ee0ed728bc60f4fe01c15dd4ee2ae95c8fd5cd8754905988a286513119e0bda',
+     '03 REGISTRE_ESTIMATEURS': '085e3d90aa703809eb45434cc9c4fe65c155f939756edb6e33ddb9d9051f99e0',
+@@ -26,9 +27,9 @@
+     '05 TRIANGULATION_VOIES': '8c7d2cd087799adb62a2c521d65f7c584997b5a18ebc338f0b87d0dfb309113a',
+     '06 AXES_MULTI_FLUX': '2b6bebfe4b09c57e557533f2f40b58cfb09b432b6f4571b42de55ca3bc92d83f',
+     '07A EXTENSIONS_EXPERIMENTALES': 'f5dcd454efeb73e1c7f0261117741751511a76e7376daa9df3b31a0ef5711004',
+-    '08 TESTS_LOGICIELS_ET_INTERFACE': '3201a35271acaa8b6fed846343323e74e24acb32dcd4ef89a83d8001df6b2c86',
+-    '09 VOIE_3_BLACKBOX_QUALIFIEE': '9734700cc8a1366fecac1d37c6450b1a9f98c6fceb27128f94e7c786d5c4c451',
+-    '10 INTERFACE_UNIFIEE': 'f263c8955fb7b83b3a0108f396be2ee416f3da0637fa395733a78e4b49721f22',
++    '08 TESTS_LOGICIELS_ET_INTERFACE': '19f3b23498afab84a020f9154bf5a53fe93c6d1d7cbcd6cb7d54e44840382a5a',
++    '09 VOIE_3_BLACKBOX_QUALIFIEE': 'c4c3f080dc443a1f289a4afed3654deb6a31e27b2383488dac935202ffc367c4',
++    '10 INTERFACE_UNIFIEE': 'ee09e1e0ca41b7868abc87d1c94b9c1bba1385ccefdd0109ffa9d6089d03ef4b',
+     '11 MULTI_AXES_CONTROLES': 'eb14246328eb59aef670661d5310b61757bd4156f31c767048c615b98ad8c124',
+     '12 LOUPE_MULTISCALAIRE': '1ee9438ea09c22636e8e099fa694fcf85b1f0bd6c6b23dcff350e6923df8ea34',
+     '13 NUL_PERIODIQUE_EXPLORATOIRE': 'd200116bfd9dc4c4fed73de240e3f4b8209c0aa3c96e16eddd94b30b92273359',
+@@ -38,6 +39,7 @@
+     '17 S57_SUPPORT_MULTI_FLUX': '335e781fdc0815071896410f2a390a733db1e6ef9590717048b02bdc2ba07769',
+     '18 S61_CONTRATS_PROSPECTIFS': '34e77acb110bb49a28c513bf2e7b5d64ac5fe7635c62d9d35e6866ce893cea59',
+     '19 S62_CONTRATS_METROLOGIQUES': '9b30e0dcb8c6945c0c10c90b1b199cbfe341a073a63e410f6ac8b70328036d0b',
++    '20 S80_NUAGE_NON_ORDONNE': 'ee03c1af5ff4a95f9a46c83dcb58396685a3681fe3ea949baa3ef58a8c356ea7',
+ }
+ _TLOG_ARCHIVED_LEGACY_SLICE_SHA256 = (
+     '9ebde60aecd44472eea59863052e5b3495519516d7e859d53ca6dbe7e121d5f3'
+@@ -46,7 +48,7 @@
+     'a7883ac114aa59b8f3256b2f4598ab0e1abae945109bb774a9b911a64e64fcd2'
+ )
+ # fmt: off
+-_TLOG_SOURCE_SEAL_SHA256 = '85041b8369da095634683bfeaeeb4316f8a59d3115401d694e344297fd3c6e21'
++_TLOG_SOURCE_SEAL_SHA256 = '62cf98687ed35e51f8389d782006901219797f0c27d277c1d901d3a94143a2f2'
+ # fmt: on
+ 
+ # === BEGIN TLOG 01 THEORIE_ET_CONTRATS ===
+@@ -94,7 +96,8 @@
+ from scipy.spatial.distance import pdist
+ 
+ 
+-VERSION = "3.2.5-candidate-s68"
++VERSION = "3.2.6-candidate-s80"
++S80_PARENT_SHA256 = "e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc"
+ S68_PARENT_SHA256 = "f89401dc3e894aa3c42a909b67e0fb75baa36d65d9d2024ffe09a8ec3fa70464"
+ S62_PARENT_SHA256 = (
+     "9ec18a92d349564de3065a18d0adb519c89044d1452d3119454abc12249e35f3"
+@@ -9146,7 +9149,7 @@
+     )
+     return {
+         "version": VERSION,
+-        "distribution": "universal_modern_S68_candidate",
++        "distribution": "universal_modern_S80_candidate",
+         "experimental": True,
+         "monolith_sha256": hashlib.sha256(here).hexdigest(),
+         "full_source_seal": full_seal,
+@@ -9172,7 +9175,8 @@
+             "verified": registry_verified,
+         },
+         "registry_verified": registry_verified,
+-        "parent_sha256": S68_PARENT_SHA256,
++        "parent_sha256": S80_PARENT_SHA256,
++        "s68_previous_parent_sha256": S68_PARENT_SHA256,
+         "s62_previous_parent_sha256": S62_PARENT_SHA256,
+         "s61_previous_parent_sha256": S61_PARENT_SHA256,
+         "s60_previous_parent_sha256": S60_PARENT_SHA256,
+@@ -9195,7 +9199,7 @@
+         == {n: c for c, ns in V25_BATTERY_CLASSES.items() for n in ns},
+         "capabilities": v30_capabilities(),
+         "observation_qualification": "Strict native CLI only; programmatic native loaders unchanged; metadata and support separate",
+-        "boundary": "One formatted modern source; 07B archived, not loaded. S61 separation/prospectivity and S62 corrected F3 D2 support; opt-in qualified separation; native/F3 remain distinct; scientific campaigns separate.",
++        "boundary": "One formatted modern source; 07B archived, not loaded. S61 separation/prospectivity and S62 corrected F3 D2 support; opt-in qualified separation; native/F3 remain distinct; S80 unordered cloud opt-in; scientific campaigns separate.",
+     }
+ 
+ 
+@@ -11724,8 +11728,8 @@
+     return d
+ 
+ 
+-def f3_twonn_dimension(cloud, theiler=2):
+-    D = f3_pairwise_distances_with_theiler(cloud, theiler)
++def f3_twonn_dimension(cloud, theiler=2, *, max_points=420):
++    D = f3_pairwise_distances_with_theiler(cloud, theiler, max_points=max_points)
+     if len(D) < 8:
+         return np.nan
+     r = np.sort(D, axis=1)[:, :2]
+@@ -11746,9 +11750,9 @@
+ 
+ # Replace the whole original f3_levina_bickel_mle with these two definitions.
+ # The legacy scalar interface keeps its NaN convention.
+-def s47_f3_levina_bickel_detail(cloud, k=10, theiler=2):
++def s47_f3_levina_bickel_detail(cloud, k=10, theiler=2, *, max_points=420):
+     """Même estimateur F3/colonnes standardisées, abstention explicite si conflit heuristique. Ne mesure pas une stabilité physique."""
+-    D = f3_pairwise_distances_with_theiler(cloud, theiler)
++    D = f3_pairwise_distances_with_theiler(cloud, theiler, max_points=max_points)
+     result = {
+         "value": None,
+         "raw_dimension_before_model_guard": None,
+@@ -12387,6 +12391,9 @@
+ 
+ 
+ def f3_compute_holographic_state(x, cloud=None):
++    """Historical series-only anchors; an external cloud is not interchangeable."""
++    if cloud is not None:
++        raise ValueError("External cloud not supported for series anchors; use s80_f3_cloud_detail with explicit unordered declaration")
+     v = f3_compute_29_estimators(x)
+     d = [v.get(k) for k in ("Higuchi", "TwoNN", "LevinaBickel")]
+     return {
+@@ -12944,6 +12951,11 @@
+             "physical_qualification": "NOT_ESTABLISHED",
+             "causal_qualification": "NOT_ESTABLISHED",
+         },
++        "s80_unordered_geometry": {
++            "entrypoints": ["--s80-f3-cloud"],
++            "functions": ["s80_f3_cloud_detail"],
++            "meaning": "Explicit unordered, canonical multiset, no temporal exclusion; descriptive only; S68 chronological F3 preserved",
++        },
+         "registered_routes": sorted(V30_ROUTES),
+         "registered_extension_tests": sorted(V30_EXTENSION_SELFTESTS),
+         "scientific_campaigns": "separate archives only; no campaign payload or results integrated",
+@@ -20726,5 +20738,277 @@
+ 
+ # === END TLOG 19 S62_CONTRATS_METROLOGIQUES ===
+ 
++# === BEGIN TLOG 20 S80_NUAGE_NON_ORDONNE ===
++# Opt-in technical geometry; no campaign fit, regime, or physical verdict.
++S80_CLOUD_MAX_POINTS = 2048
++
++
++def _s80_received_float64(cloud):
++    """Refuse demonstrably lossy conversion of provided real coordinates.
++
++    Binary64-valued inputs are not claims about unobserved precision. CSV
++    ingestion already supplies parsed binary64 values; the source decimal
++    precision is not reconstructed.
++    """
++    raw = np.asarray(cloud)
++    if raw.dtype.kind not in "iuf" or raw.ndim != 2 or raw.shape[1] == 0:
++        raise ValueError("Rectangular real numeric 2-D cloud required")
++    with np.errstate(over="ignore", invalid="ignore", under="ignore"):
++        a = raw.astype(np.float64, copy=True)
++    if raw.dtype.kind in "iu":
++        # Python integer comparison is exact even at int64/uint64 endpoints,
++        # whereas casting rounded binary64 back to integer can overflow.
++        far = raw > 2**53
++        if raw.dtype.kind == "i":
++            far |= raw < -(2**53)
++        if any(int(v) != int(w) for v, w in zip(raw[far], a[far])):
++            raise ValueError("Lossy integer to float64 coordinate conversion refused")
++    elif raw.dtype.itemsize > np.dtype(np.float64).itemsize:
++        finite = np.isfinite(raw)
++        if not np.array_equal(raw[finite], a[finite].astype(raw.dtype)):
++            raise ValueError("Lossy extended precision to float64 coordinate conversion refused")
++    if not isinstance(cloud, np.ndarray):
++        # A mixed Python sequence may have been upcast by np.asarray itself.
++        # Check exact integers/extended scalars before this coercion as well.
++        objs = np.asarray(cloud, dtype=object)
++        for v, w in zip(objs.ravel(), a.ravel()):
++            if isinstance(v, (bool, np.bool_)):
++                raise ValueError("Boolean coordinate refused")
++            if isinstance(v, (int, np.integer)) and int(v) != int(w):
++                raise ValueError("Lossy sequence integer to float64 conversion refused")
++            if isinstance(v, np.floating) and v.dtype.itemsize > 8 and np.isfinite(v):
++                if v != v.dtype.type(w):
++                    raise ValueError("Lossy sequence extended precision conversion refused")
++    return a
++
++
++def s80_f3_cloud_detail(cloud, *, order, max_points=420, seed=0, k=10, theiler=0):
++    """Qualified direct geometry of an explicitly *unordered* received cloud.
++
++    A canonical lexicographic multiset of finite float64 rows (signed zeros
++    normalized, multiplicities preserved) precedes PCG64 sampling without
++    replacement. Coordinates, not original row numbers, determine the selected
++    multiset. Column order/units, density, sample budget and seed remain part of
++    the measurement. No IID assumption, time exclusion, physical size or
++    calibrated dimension/regime is inferred. Legacy chronological F3 is unchanged.
++    """
++    if order != "unordered":
++        raise ValueError("Explicit unordered declaration required; use historical temporal F3 for time series")
++    s55_int(theiler, "theiler", 0, 0)
++    budget = s55_int(max_points, "max_points", 6, S80_CLOUD_MAX_POINTS)
++    seed = s55_int(seed, "seed", 0, 2**63 - 1)
++    k = s55_int(k, "k", 3, S80_CLOUD_MAX_POINTS)
++    a = _s80_received_float64(cloud)
++    n, ambient = map(int, a.shape)
++    result = {
++        "status": "NON_ESTIMABLE_INPUT",
++        "order": "unordered",
++        "order_declared_by_caller": True,
++        "n_nominal": n,
++        "n_retained": 0,
++        "n_effective": None,
++        "n_effective_reason": "NOT_ESTABLISHED",
++        "physical_size": None,
++        "max_points": budget,
++        "sampling_seed": seed,
++        "sampling_policy": "CANONICAL_MULTISET_PCG64_WITHOUT_REPLACEMENT",
++        "stride_raw_slots": None,
++        "theiler": 0,
++        "ambient_input_dimension": ambient,
++        "metric": "COLUMN_STANDARDIZED_ON_RETAINED_ACTIVE_COLUMNS",
++        "duplicate_rows_preserved": True,
++        "columns": [],
++        "selected_multiset_sha256": None,
++        "TwoNN": {"value": None, "status": "NON_ESTIMABLE_INPUT"},
++        "LevinaBickel": {"value": None, "status": "NON_ESTIMABLE_INPUT"},
++        "physical_qualification": "NOT_ESTABLISHED",
++        "model_validation": "NOT_ESTABLISHED",
++        "calibration": "NONE",
++        "received_coordinate_dtype": "float64",
++        "source_decimal_precision": "NOT_ESTABLISHED",
++        "exchangeability": "NOT_ASSERTED",
++    }
++
++    def refuse(status):
++        result["status"] = status
++        for name in ("TwoNN", "LevinaBickel"):
++            result[name]["status"] = status
++        return result
++
++    if n < 6:
++        return refuse("NON_ESTIMABLE_INSUFFICIENT_ROWS")
++    if not np.isfinite(a).all():
++        return refuse("NON_ESTIMABLE_NONFINITE_OR_GAP")
++    a[a == 0.0] = 0.0
++    canonical = a[np.lexsort(a[:, ::-1].T)]
++    if n > budget:
++        rng = np.random.Generator(np.random.PCG64(seed))
++        idx = np.sort(rng.choice(n, size=budget, replace=False))
++        sub = canonical[idx]
++        result["subsampled"] = True
++    else:
++        sub = canonical
++        result["subsampled"] = False
++    result["n_retained"] = len(sub)
++    result["selected_multiset_sha256"] = hashlib.sha256(
++        np.ascontiguousarray(sub, dtype="<f8").tobytes(order="C")
++    ).hexdigest()
++    result["selected_multiset_shape"] = [len(sub), ambient]
++    result["retained_duplicate_rows"] = int(len(sub) - len(np.unique(sub, axis=0)))
++    active = []
++    issues = []
++    for j in range(ambient):
++        col, chosen = canonical[:, j], sub[:, j]
++        if np.all(col == col[0]):
++            st = "EXACT_CONSTANT_COLUMN_EXCLUDED"
++        elif f3_input(col)[1] != "OK":
++            st = "NON_ESTIMABLE_FULL_COLUMN_" + f3_input(col)[1]
++            issues.append(st)
++        elif np.all(chosen == chosen[0]):
++            st = "NON_ESTIMABLE_SUBSAMPLE_LOST_VARIATION"
++            issues.append(st)
++        elif f3_input(chosen)[1] != "OK":
++            st = "NON_ESTIMABLE_RETAINED_COLUMN_" + f3_input(chosen)[1]
++            issues.append(st)
++        else:
++            st = "AVAILABLE_DESCRIPTIVE"
++            active.append(j)
++        result["columns"].append({"index": j, "status": st})
++    result["active_columns"] = active
++    result["metric_dimension"] = len(active)
++    if issues:
++        return refuse("NON_ESTIMABLE_COLUMN_SUPPORT")
++    if not active:
++        return refuse("NON_ESTIMABLE_CONSTANT_CLOUD")
++    # Legacy engine receives the canonical retained cloud; cap exactly matches
++    # its rows so no second stride decimation occurs. No temporal exclusion.
++    u = sub[:, active]
++    with np.errstate(all="ignore"):
++        t = _finite(f3_twonn_dimension(u, theiler=0, max_points=len(u)))
++        lb = s47_f3_levina_bickel_detail(
++            u, k=k, theiler=0, max_points=len(u)
++        )
++    # Do not expose a nonfinite or nonpositive dimension as available.
++    t = t if t is not None and t > 0 else None
++    result["TwoNN"] = {
++        "value": t,
++        "status": "AVAILABLE_DESCRIPTIVE" if t is not None else "NON_ESTIMABLE_SUPPORT",
++    }
++    result["LevinaBickel"] = lb
++    count = int(t is not None) + int(lb["value"] is not None)
++    result["status"] = (
++        "AVAILABLE_DESCRIPTIVE" if count == 2
++        else "PARTIAL_DESCRIPTIVE" if count else "NON_ESTIMABLE_SUPPORT"
++    )
++    return result
++
++
++def s80_f3_cloud_cli(argv):
++    p = argparse.ArgumentParser(
++        description=f"TLog {VERSION}: direct unordered geometry, descriptive only",
++        allow_abbrev=False,
++    )
++    p.add_argument("--input", required=True, help="CSV or numeric NPY")
++    p.add_argument("--columns", required=True, type=s46_name_list,
++                   help="Explicit numeric coordinate names (NPY: x1,x2,...)")
++    p.add_argument("--order", required=True, choices=("unordered",))
++    p.add_argument("--max-points", type=int, default=420)
++    p.add_argument("--seed", type=int, default=0)
++    p.add_argument("--k", type=int, default=10)
++    p.add_argument("--theiler", type=int, default=0)
++    p.add_argument("--output")
++    q = p.parse_args(argv)
++    try:
++        s46_protect_paths(p, [q.input], [q.output])
++        if pathlib.Path(q.input).suffix.lower() == ".npy":
++            # Inspect original NPY dtype before the ordinary float64 loader.
++            data = np.load(q.input, allow_pickle=False)
++            if data.ndim == 1:
++                data = data[:, None]
++            if data.ndim != 2 or not data.shape[0] or not data.shape[1]:
++                raise ValueError("A nonempty vector or 2D cloud is required")
++            labels = ["x%d" % (j + 1) for j in range(data.shape[1])]
++            if any(c not in labels for c in q.columns):
++                raise ValueError("Invalid selected NPY columns")
++            names = list(q.columns)
++            data = data[:, [labels.index(c) for c in names]]
++            ingestion = {
++                "source_format": "npy",
++                "rows": int(len(data)),
++                "source_coordinate_dtype": str(data.dtype),
++                "conversion_policy": "LOSSY_RECEIVED_NUMERIC_CONVERSION_REFUSED",
++            }
++        else:
++            data, names, _, _, _, ingestion = s46_input_table(q.input, columns=q.columns)
++            ingestion["conversion_policy"] = "CSV_PARSED_BINARY64_SOURCE_DECIMAL_PRECISION_NOT_ESTABLISHED"
++        out = s80_f3_cloud_detail(
++            data, order=q.order, max_points=q.max_points,
++            seed=q.seed, k=q.k, theiler=q.theiler
++        )
++        out["selected_columns"] = names
++        out["ingestion"] = ingestion
++        s46_write_json(out, q.output, q.input)
++        return 0
++    except (ValueError, TypeError, RuntimeError, OSError, OverflowError) as exc:
++        p.error(str(exc))
++
++
++def s80_unordered_geometry_selftest():
++    """Software contracts only; no evidence of estimator accuracy."""
++    rng = np.random.default_rng(80803)
++    checks = {}
++    def estimate(a, **kw):
++        return s80_f3_cloud_detail(a, order="unordered", **kw)
++
++    x = rng.normal(size=(768, 4))
++    for n in (419, 420, 421, 422, 768):
++        a = x[:n]
++        r = estimate(a)
++        checks[f"permutation_{n}"] = (
++            r == estimate(a[::-1]) == estimate(a[rng.permutation(n)])
++            and r["n_nominal"] == n and r["n_retained"] == min(n, 420)
++            and r["stride_raw_slots"] is None
++            and r["physical_qualification"] == "NOT_ESTABLISHED"
++        )
++    d = np.vstack([x[:768], x[:20]])
++    a = estimate(d, max_points=1000)
++    checks["duplicates_preserved"] = (
++        a == estimate(d[::-1], max_points=1000)
++        and a["retained_duplicate_rows"] == 20
++    )
++    checks["constant_refused"] = estimate(np.ones((768, 3)))["status"] == "NON_ESTIMABLE_CONSTANT_CLOUD"
++    checks["gap_not_compacted"] = estimate(np.r_[x[:-1], [[np.nan] * 4]])["status"] == "NON_ESTIMABLE_NONFINITE_OR_GAP"
++    try:
++        estimate(np.array([[2**53 + 1, j] for j in range(8)], dtype=np.int64))
++    except ValueError:
++        checks["lossy_int_refused"] = True
++    else:
++        checks["lossy_int_refused"] = False
++    for label, kw in (
++        ("temporal_refused", {"order": "ordered_time"}),
++        ("theiler_refused", {"order": "unordered", "theiler": 2}),
++    ):
++        try:
++            s80_f3_cloud_detail(x, **kw)
++        except ValueError:
++            checks[label] = True
++        else:
++            checks[label] = False
++    z = rng.normal(size=64)
++    try:
++        f3_compute_holographic_state(z, cloud=x)
++    except ValueError:
++        checks["holographic_cloud_not_ignored"] = True
++    else:
++        checks["holographic_cloud_not_ignored"] = False
++    checks["holographic_legacy_x"] = f3_compute_holographic_state(z)["qualification"] == "NO_PHYSICAL_REGIME_ASSIGNED"
++    return {"tests": checks, "passed": sum(checks.values()), "total": len(checks),
++            "all_passed": all(checks.values()), "scope": "software_contracts_only"}
++
++
++V30_ROUTES["--s80-f3-cloud"] = s80_f3_cloud_cli
++V30_EXTENSION_SELFTESTS["S80_unordered_geometry"] = s80_unordered_geometry_selftest
++# === END TLOG 20 S80_NUAGE_NON_ORDONNE ===
++
+ if __name__ == "__main__":
+     raise SystemExit(main())
