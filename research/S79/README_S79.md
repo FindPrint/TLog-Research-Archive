@@ -1,0 +1,67 @@
+# S79 — Confirmation de la contribution spécifique des 29 champs, des familles et de la référence 4
+
+**28 décembre 2026, campagne extérieure au monolithe.** Le fichier autonome V3.2.5, ses textes théoriques et H8 candidate (C1–C8) sont inchangés. SHA-256 du monolithe : `e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc`. Une amélioration de prédiction à données identiques n'est pas une création d'information indépendante des observations. Une dimension estimée n'est pas une mesure générale de stabilité ou de chaos.
+
+## Résumé
+
+S78-B avait montré un gain local substantiel des 29 champs sur un plan d'acquisition conjointe, sans les fournir aux plans concurrents. S79 impose des comparaisons plus équitables. Les budgets, les acquisitions et représentations sont appariés autant que possible; les protocoles, modèles effectifs, normalisations, réserves et critères sont figés avant évaluation. Aucune modification après réserve à la version active.
+
+| Volet | Périmètre indépendant | Conclusion |
+|---|---|---|
+| [A — duel enrichi équitable](A_duel/README_S79_A.md) | 96 DEV, 48 CAL, 144 HELD (3 familles inédites + 3 transférées), alias apparié | 4/7 portes : +29 améliore la représentation riche de 3 stratégies et le sous-groupe hors domaine; mais le comparateur simple demeure meilleur, +29 dégrade ce dernier et l'adaptatif ne domine pas les alternatives également enrichies. |
+| [B — dynamiques non linéaires, familles et horizons](B_nonlinear/README_S79_B.md) | 60 DEV, 30 CAL, 72 HELD dont 36 mécanismes nouveaux; 64 nouveaux témoins nuls | 1/6, uniquement C7 nul nommé; les cinq portes de performance échouent, même si la structure de familles est localement intéressante. |
+| [C — calibration externe, dimension et référence](C_calibration/README_S79_C.md) | 60 DEV et 80 HELD groupes, 320 vues de nuages, 160 trajectoires appariées | 5/17 dont une seule porte d'amélioration de précision d'estimateur, F3 Levina–Bickel. Aucune validation de référence commune 4 ni gain spécifique de T_log. |
+| [D — structure physique à trois étages](D_physical/README_S79_D.md) | 1 installation, 17 états structuraux, 170 enregistrements; 10 DEV, 7 HELD états | Gain +29 à acquisitions identiques non démontré. Sélection adaptative et sélection des capteurs mêlent les effets d'observation et de représentation. Faisabilité uniquement. |
+| [V — revue indépendante](V_review/README_S79_V.md) | 715 459 contrôles logiques/scalaires, portée dans les rapports (pas de systèmes indépendants supplémentaires) | Résultats et limites recoupés; pas de nouvelle validation physique générale. |
+
+## A. Acquisition identique, enrichissement identique et modèle commun
+
+Les systèmes linéaires discrets 2×2 indépendants ont une vérité de stabilité d'origine donnée par leur rayon spectral, pas par une dimension. Chaque plan utilise quatre impulsions et 384 lectures scalaires, première action commune. Le bruit est indexé par action et occurrence plutôt que par position, ce qui rend les traces multiensembles exactement identiques lorsqu'un même ensemble d'acquisitions est choisi. Les caractéristiques sont ordonnées par action, modèle logistique partagé et entraîné sur les mêmes groupes, sans indicatrice de politique. Les modèles riches et simples sont distincts, mais le même enrichissement +29 et les mêmes règles sont appliqués aux stratégies concurrentes.
+
+| Comparaison primaire | Gain Brier (positif = mieux) | IC apparié 95 % | Holm | Verdict |
+|---|---:|---|---:|---|
+| JOINT BASIC → BASIC29 | −0,029741 | [−0,049802 ; −0,012311] | 0,99975 | FAIL |
+| JOINT RICH → RICH29 | +0,025242 | [0,007025 ; 0,045616] | 0,02370 | PASS |
+| FACTORIAL RICH → RICH29 | +0,024930 | [0,007297 ; 0,045211] | 0,02825 | PASS |
+| CLASSICAL RICH → RICH29 | +0,024672 | [0,006665 ; 0,044018] | 0,02825 | PASS |
+| FACTORIAL RICH29 → JOINT RICH29 | +0,001456 | [−0,000272 ; 0,004511] | 0,48970 | FAIL |
+| CLASSICAL RICH29 → JOINT RICH29 | +0,001934 | [−0,000138 ; 0,005382] | 0,36795 | FAIL |
+| JOINT RICH → RICH29 (72 groupes OOD) | +0,057549 | [0,022325 ; 0,095627] | 0,00875 | PASS |
+
+JOINT enrichi passe de 0,095366 à 0,070124 pour la représentation riche. Mais le comparateur BASIC à RMS et moyennes de blocs d'une même mesure (pas une moyenne de dimensions) donne **0,043062**, enrichi 0,072804. Le comparateur simple l'emporte donc sur le modèle riche avec +29. Il s'agit d'un bénéfice local de représentation ou régularisation conditionné à l'architecture, et non d'information indépendante ou de supériorité universelle. 140/144 JOINT et 143/144 CLASSICAL complètent le factoriel. À ensemble de mesures identique, prédictions identiques; les différences restantes ne viennent pas de l'ordre. 70 représentations dont ajouts/retraits champ par champ et familles constituent des analyses descriptives, non de multiples confirmations.
+
+L'alias de capteur déclaré entraîne sur JOINT RICH29 Brier 0,070124→0,213234 (17→37 erreurs); rang déclaré trompeur sur 144/144. Sur 24 systèmes diagonaux, nul C7 « transfert croisé nul » : 0 rejet propre et 3 sous alias. Le nul n'identifie pas le mécanisme, et le rang n'établit pas la calibration. Les groupes alias sont appariés, pas de nouveaux systèmes. Aucune adoption générale.
+
+## B. Familles, non-linéarité et temps
+
+Systèmes bornés à deux dimensions, six mécanismes dont trois réservés inédits. Deux impulsions indépendantes de simulation, l'une observée, la seconde définissant une vraie norme de réponse future. L'objectif est une mesure de réponse finie indépendante, pas une classification automatique du chaos. Les fenêtres 64/128/256 et horizons 16/64/192 donnent neuf combinaisons; les 29 champs restent distincts, masques et catégorie spectrale conservés. Les quatre classes historiques et les regroupements H8 littéraux utilisent les mêmes champs, C1 et C4 H8 sont des mesures explicites de réponse et confinement; C7/C8 transversaux. Les sous-familles typées et interactions de noyaux sont des représentations, pas des dimensions moyennes.
+
+Fenêtre principale 128 → horizon 64 : MSE rich Ridge 0,74954→0,736947 +29 (gain 0,012593; IC [−0,101950 ; 0,137672], Holm 0,8504). Rich RBF 0,467460→0,479163 qual29 (dégradation). Noyau de groupes H4 : 0,455837, meilleur placebo sélectionné sur CAL 0,472839 (gain 0,017003; IC [−0,007406 ; 0,056573], Holm 0,71895). Les groupes H4 battent descriptivement 16/16 partitions aléatoires de mêmes effectifs; la famille typée atteint 0,445178. Ces résultats ne franchissent pas les portes et ne démontrent pas de privilège universel des classes. Il y a différence de capacité entre noyaux globaux et interactions de groupes; la comparaison avec partitions de même cardinalité est plus informative. Sur les mécanismes inédits, gain Ridge 0,12182, intervalle traversant zéro.
+
+C7 teste un bruit gaussien de différence sans impulsion, 2/64 faux rejets, Wilson supérieur 10,7 %, seule porte passée. C8 distingue rang déclaré 2 et réellement 1 sous alias; aucune causalité certifiée. Pré-HELD, correction identifiée R0a d'un statut Levina–Bickel emboîté et de l'ordre explicite des champs pour le rejeu; fit et seuils gelés, aucune correction de résultats après consultation. Une autre arithmétique scalaire mathématiquement équivalente peut diverger sur certains itinéraires non linéaires; au long horizon h192, des écarts numériques sont importants (voir rapports local et V; 5/72 groupes présentent un écart >1e−8 dans observables ou cibles). La restitution du même calcul vectorisé reproduit les données conservées; ni portabilité bit-à-bit entre algorithmes ni chaos certifié.
+
+## C. Calibration de chaque ancre sur une vérité géométrique externe
+
+Nuages de dimension vraie 2 à 6, familles et tailles de réserve nouvelles, taille physique L distinguée du nombre de points n. Les réponses locales de systèmes contrôlés sont simulées séparément et appariées à une **même** géométrie. Calibrer chacun des quatre estimateurs direct nuage (TwoNN et Levina–Bickel, native et F3) sur un estimand géométrique connu, et non mélanger Higuchi, entropie, PCA, etc. Les quatre calibrations ont pente positive formée sur DEV seulement. Les 29 champs des impulsions ont leurs propres unités et statut.
+
+- F3 Levina–Bickel MAE géométrique brute 0,361528 → calibrée 0,213989, réduction 0,147538, IC [0,091927 ; 0,202891], Holm 0,0008. Unique porte de gain métrologique parmi les quatre estimateurs; les trois autres, les seuils absolus et la proximité conjointe ne passent pas.
+- Sur 64 vues de dimension vraie 4, les quatre ancres calibrées se trouvent simultanément dans ±0,25 dans 12/64. Individuellement 37 à 41/64. Cette dimension n'est pas une preuve de criticité physique.
+- Aucun des quatre contrastes T(r4,ln n) versus d et variables de taille déjà observées ne donne une amélioration; r2, r8 et référence libre, ainsi que les cartes linéaire/racine/saturation/constante, sont conservés. Le seuil libre choisi sur DEV atteint la frontière 9 pour les ancres n/log : aucune référence universelle émergente.
+- Paire à même nuage, même d, labels de stabilité locale opposés. Un classifieur de la géométrie seule est mathématiquement limité à 50 % d'erreurs dans ce modèle, Brier 0,25 au mieux. Les réponses riches indépendantes font 0,055194, +29 0,071574 (dégradation). MaxLyapunov brut positif aux fenêtres 128/192 dans toutes les 80 réponses stables et 80 instables; la stabilité locale d'origine ne se confond pas avec la divergence finie observée.
+- C7 nul sans impulsion, 9/200 faux rejets (4,5 %, Wilson supérieur ~8,33 %), spécifique à ce bruit connu. C8 épreuve d'un calibrant indépendant connu : 80/80 propres acceptés, 0/80 alias. Ce résultat de conception ne garantit pas la détection de toute erreur de calibration.
+
+La [note mathématique](C_calibration/THEORY_NOTE.md) distingue la liberté de normalisation et la calibration physique externe. Avec des transformations affines par ancre libres, toute référence commune peut être obtenue par reparamétrage; l'égalité d'étiquettes numériques est donc non identifiée. Une échelle externe fixée rend la comparaison dimensionnelle testable, mais ne transforme pas une mesure de géométrie en mesure de dynamique. Les identités structurelles sont séparées des gains expérimentaux.
+
+## D. Banc physique indépendant de S78, structure à trois étages
+
+[Source primaire de Figueiredo et al. (2009)](https://doi.org/10.2172/961604), MAT miroir public épinglé et haché, 170 enregistrements sur 17 états (10 par état). Un capteur de force et quatre accéléromètres; états 1–9 de référence/variations de masse et raideur, 10–17 de configurations de jeu de butée destinées à introduire le contact non linéaire; la présence matérielle de la butée ne suffit pas à définir la cible. La cible est l'identification du mécanisme connu par configuration. Une seule installation, 10 états DEV / 7 réservés, conclusions descriptives de faisabilité, pas 170 installations indépendantes.
+
+Conflit documentaire : cadence primaire 320 Hz, miroir README 2 000 Hz, pas de champ dt dans MAT. R0 interrompu avant fit; R0a conserve seulement indices d'échantillons et fréquences en cycles/échantillon, pas de durée physique prétendue. Miroir non comparé octet par octet à l'intégralité des données originales. Empreinte et provenance publiées, aucun signal brut ou document PDF tiers redistribué. Il s'agit d'un rejeu historique, pas d'une perturbation pilotée par S79.
+
+À même acquisition force+acc1+acc4, Brier rich 0,157630→+29 0,156650, mêmes 14 erreurs/70. Gain 0,000980, IC apparié par état [−0,01711 ; 0,01660], sous seuil 0,01. Les fenêtres courte et longue dégradent également. Plan équilibré : 0,219767→0,221316; choix adaptatif deux capteurs 0,209780→0,219362. Le meilleur plan choisi sur DEV rich (acc3) et +29 (acc4) change de capteur, 0,244819→0,156650 : gain **confondu par acquisition**, pas preuve de l'apport propre des champs. Adaptatif rich améliore le meilleur fixe DEV mais ne dépasse pas le plan fixé à l'avance acc1+4. Sous alias de duplication exact, Brier 0,15763→0,54131 simple et 0,15665→0,54472 enrichi (40/70 erreurs); c'est un témoin construit, non détecteur universel. C7 enveloppe empirique healthy à fenêtre 256, faux rejets 2/40 rich, 4/40 +29, non garantie d'échangeabilité.
+
+## Traçabilité et décision
+
+Checkpoints des protocoles, calibrations, coefficients et transformations DEV/CAL archivés à distance dans le dépôt privé avant la réserve, relus exactement : A commit `9e03ba88a8a2046dbd1fa1c3463b9d9e5263fa21`; B `2390e40baa28e30b02f798fe9b0f240b28898bda`; C/D `5561852cb09746f422fe7a87fb98a7bf01b520e2`. Les unités de réplication sont les groupes ou configurations, pas les milliers de champs ou préfixes. Les [ZIP séparés](ASSETS.md) contiennent protocoles, scripts, données synthétiques et sorties dérivées, manifestes et audits; le rejeu brut du banc physique requiert la source externe. Les erreurs et limites sont explicitement conservées.
+
+**Aucune adoption générale du monolithe, des classes ou de la formule.** S79 confirme un effet local de représentation qui dépend du comparateur et des capteurs; elle ne confirme ni supériorité propre du TLog, ni ordre C1–C8, ni seuil 4 commun comme diagnostic physique. La calibration externe améliore un estimateur de dimension, ce qui justifie d'étudier cette métrologie indépendamment, pas de remplacer la formule originale. La voie scientifique suivante est de départager la valeur de l'observable et celle de la représentation avec une validation indépendante et une règle d'arrêt explicite.

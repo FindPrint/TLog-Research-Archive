@@ -1,0 +1,41 @@
+{
+  "worker_counts": [
+    2,
+    1
+  ],
+  "files": {
+    "dev/groups.json": {
+      "sha256": "05efd9c5273fb0d907c07eecfcc92414db770c473b10cd5d0a20e18f34a4f627",
+      "exact": true
+    },
+    "dev/fit.json": {
+      "sha256": "2a633a6557af6e038d5d8a0b981cb0029febaa3bb61043c09375fcd4d7091189",
+      "exact": true
+    },
+    "held/groups.json": {
+      "sha256": "79db140a4372b970887f64041fac203804b0834a0155b9207bc275e657eefbb0",
+      "exact": true
+    },
+    "held/summary.json": {
+      "sha256": "8b5771707781d0a283709db1ef5acdf93304774e556f19eaa8418d6b4366fab2",
+      "exact": true
+    },
+    "held/geometry.json": {
+      "sha256": "053110dea2e60083b06495668da067e077e82b39a3fdbb564cdadcfb08947252",
+      "exact": true
+    },
+    "held/predictions.json": {
+      "sha256": "b18f45cbbe8c2370883933cbf96195cc3056540b62a8dadae52b6ba16ec3a8ab",
+      "exact": true
+    },
+    "held/losses.json": {
+      "sha256": "562156af23ed833b1b3ba6415a2fe39dadb377dc80106b87d90474a1d9d75340",
+      "exact": true
+    },
+    "held/null.json": {
+      "sha256": "d124c2afbae7c884eb74b1c823674bec68e4885a9dfa15c8f5ed51dcaa1c2abf",
+      "exact": true
+    }
+  },
+  "audit_replay_exact": true
+}

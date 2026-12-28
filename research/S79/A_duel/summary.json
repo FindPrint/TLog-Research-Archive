@@ -1,0 +1,837 @@
+{
+  "C7": {
+    "False": {
+      "CLASSICAL": {
+        "reject": 0,
+        "testable": 24
+      },
+      "FACTORIAL": {
+        "reject": 0,
+        "testable": 24
+      },
+      "JOINT": {
+        "reject": 0,
+        "testable": 24
+      },
+      "RANDOM_BALANCED": {
+        "reject": 0,
+        "testable": 24
+      },
+      "REPEAT": {
+        "reject": 0,
+        "testable": 0
+      }
+    },
+    "True": {
+      "CLASSICAL": {
+        "reject": 3,
+        "testable": 24
+      },
+      "FACTORIAL": {
+        "reject": 3,
+        "testable": 24
+      },
+      "JOINT": {
+        "reject": 3,
+        "testable": 24
+      },
+      "RANDOM_BALANCED": {
+        "reject": 3,
+        "testable": 24
+      },
+      "REPEAT": {
+        "reject": 0,
+        "testable": 0
+      }
+    }
+  },
+  "C8": {
+    "False": {
+      "CLASSICAL": {
+        "actual_full": 143,
+        "declared_full": 143,
+        "mismatch": 0
+      },
+      "FACTORIAL": {
+        "actual_full": 144,
+        "declared_full": 144,
+        "mismatch": 0
+      },
+      "JOINT": {
+        "actual_full": 140,
+        "declared_full": 140,
+        "mismatch": 0
+      },
+      "RANDOM_BALANCED": {
+        "actual_full": 144,
+        "declared_full": 144,
+        "mismatch": 0
+      },
+      "REPEAT": {
+        "actual_full": 0,
+        "declared_full": 0,
+        "mismatch": 0
+      }
+    },
+    "True": {
+      "CLASSICAL": {
+        "actual_full": 0,
+        "declared_full": 142,
+        "mismatch": 144
+      },
+      "FACTORIAL": {
+        "actual_full": 0,
+        "declared_full": 144,
+        "mismatch": 144
+      },
+      "JOINT": {
+        "actual_full": 0,
+        "declared_full": 143,
+        "mismatch": 144
+      },
+      "RANDOM_BALANCED": {
+        "actual_full": 0,
+        "declared_full": 144,
+        "mismatch": 144
+      },
+      "REPEAT": {
+        "actual_full": 0,
+        "declared_full": 0,
+        "mismatch": 0
+      }
+    }
+  },
+  "complete_factorial": {
+    "False": {
+      "CLASSICAL": 143,
+      "FACTORIAL": 144,
+      "JOINT": 140,
+      "RANDOM_BALANCED": 144,
+      "REPEAT": 0
+    },
+    "True": {
+      "CLASSICAL": 142,
+      "FACTORIAL": 144,
+      "JOINT": 143,
+      "RANDOM_BALANCED": 144,
+      "REPEAT": 0
+    }
+  },
+  "fit_sha": "c6db5a5b30d424a7d8204b5ef1846a78595e781416ae27400b7bcf617a1e84ce",
+  "groups": 144,
+  "held_sha": "1f5529935eefbbea7f0f94ef4eb504bfd517a178c8a1a16e89617652c3d6ca61",
+  "independent_audit": {
+    "checks": 145584,
+    "complete_factorial_episodes_identical_enriched_p": 1144,
+    "held_groups": 144,
+    "independent_near_tie_decisions": 0,
+    "max_independent_descriptor_error": 0.0,
+    "max_independent_probability_error": 0.0,
+    "max_independent_raw_power_error": 9.769962616701378e-14,
+    "max_independent_utility_error": 7.55510237704371e-13,
+    "negative_stored_utilities": 0,
+    "passed": true
+  },
+  "interpretation": "Four local gates; the 29 fields help rich representation, not strongest BASIC. No distinct adaptive advantage; no universal claim.",
+  "passed": 4,
+  "policy_episodes": 1440,
+  "predictions_sha": "389682308c208d075c89b9ba98612308134d11d500fe3e6946f0a41594b6f0cb",
+  "prefix_invariance_checks": 4320,
+  "preheld_audit": {
+    "CAL_predictions_exact": 17760,
+    "checks": 148,
+    "max_gradient": 4.149273270267692e-06,
+    "max_probability_difference": 0.0
+  },
+  "preheld_sha": "ef809b7e29201b367f836a4d6fb06eca15812093cb65133d49ac3f68fc6236f6",
+  "primary_gates": [
+    {
+      "ci95": [
+        -0.04980159332592904,
+        -0.012310976676275379
+      ],
+      "gain": -0.02974142965860085,
+      "holm_p": 0.99975,
+      "left": [
+        "JOINT",
+        "BASIC"
+      ],
+      "n": 144,
+      "name": "G1",
+      "p": 0.99975,
+      "pass": false,
+      "right": [
+        "JOINT",
+        "BASIC29"
+      ],
+      "subset": "clean_all"
+    },
+    {
+      "ci95": [
+        0.007025443804524003,
+        0.045616296508463335
+      ],
+      "gain": 0.02524215987303928,
+      "holm_p": 0.023700000000000002,
+      "left": [
+        "JOINT",
+        "RICH"
+      ],
+      "n": 144,
+      "name": "G2",
+      "p": 0.00395,
+      "pass": true,
+      "right": [
+        "JOINT",
+        "RICH29"
+      ],
+      "subset": "clean_all"
+    },
+    {
+      "ci95": [
+        0.007296902502229071,
+        0.04521144180927012
+      ],
+      "gain": 0.024930409339463135,
+      "holm_p": 0.028249999999999997,
+      "left": [
+        "FACTORIAL",
+        "RICH"
+      ],
+      "n": 144,
+      "name": "G3",
+      "p": 0.0057,
+      "pass": true,
+      "right": [
+        "FACTORIAL",
+        "RICH29"
+      ],
+      "subset": "clean_all"
+    },
+    {
+      "ci95": [
+        0.006665122150846957,
+        0.04401792711296564
+      ],
+      "gain": 0.024671762253604786,
+      "holm_p": 0.028249999999999997,
+      "left": [
+        "CLASSICAL",
+        "RICH"
+      ],
+      "n": 144,
+      "name": "G4",
+      "p": 0.00565,
+      "pass": true,
+      "right": [
+        "CLASSICAL",
+        "RICH29"
+      ],
+      "subset": "clean_all"
+    },
+    {
+      "ci95": [
+        -0.00027242496617325664,
+        0.004511391441498869
+      ],
+      "gain": 0.0014556031189998221,
+      "holm_p": 0.4897,
+      "left": [
+        "FACTORIAL",
+        "RICH29"
+      ],
+      "n": 144,
+      "name": "G5",
+      "p": 0.24485,
+      "pass": false,
+      "right": [
+        "JOINT",
+        "RICH29"
+      ],
+      "subset": "clean_all"
+    },
+    {
+      "ci95": [
+        -0.0001384422796228085,
+        0.005381502519847177
+      ],
+      "gain": 0.001934418137860217,
+      "holm_p": 0.36795,
+      "left": [
+        "CLASSICAL",
+        "RICH29"
+      ],
+      "n": 144,
+      "name": "G6",
+      "p": 0.12265,
+      "pass": false,
+      "right": [
+        "JOINT",
+        "RICH29"
+      ],
+      "subset": "clean_all"
+    },
+    {
+      "ci95": [
+        0.022325053259691943,
+        0.09562663676936775
+      ],
+      "gain": 0.05754932317086799,
+      "holm_p": 0.00875,
+      "left": [
+        "JOINT",
+        "RICH"
+      ],
+      "n": 72,
+      "name": "G7",
+      "p": 0.00125,
+      "pass": true,
+      "right": [
+        "JOINT",
+        "RICH29"
+      ],
+      "subset": "clean_OOD"
+    }
+  ],
+  "recordings": 5760,
+  "replay": {
+    "exact": true,
+    "fit_sha": "c6db5a5b30d424a7d8204b5ef1846a78595e781416ae27400b7bcf617a1e84ce",
+    "held_sha": "1f5529935eefbbea7f0f94ef4eb504bfd517a178c8a1a16e89617652c3d6ca61",
+    "rows": [
+      0,
+      1,
+      24,
+      25,
+      96,
+      97,
+      192,
+      193,
+      240,
+      241,
+      286,
+      287
+    ]
+  },
+  "status": "NO_GENERAL_ADOPTION",
+  "summary_scores": {
+    "alias_all": {
+      "CLASSICAL": {
+        "BASIC": {
+          "brier": 0.1403416009776416,
+          "coverage": 0.7430555555555556,
+          "errors": 21,
+          "n": 144,
+          "risk": 0.14953271028037382,
+          "risk50": 0.18055555555555555
+        },
+        "BASIC29": {
+          "brier": 0.16876051684255047,
+          "coverage": 0.7083333333333334,
+          "errors": 28,
+          "n": 144,
+          "risk": 0.17647058823529413,
+          "risk50": 0.19444444444444445
+        },
+        "RICH": {
+          "brier": 0.2505466315837556,
+          "coverage": 0.6805555555555556,
+          "errors": 40,
+          "n": 144,
+          "risk": 0.23469387755102042,
+          "risk50": 0.2638888888888889
+        },
+        "RICH29": {
+          "brier": 0.2132031607013276,
+          "coverage": 0.6527777777777778,
+          "errors": 37,
+          "n": 144,
+          "risk": 0.23404255319148937,
+          "risk50": 0.2638888888888889
+        }
+      },
+      "FACTORIAL": {
+        "BASIC": {
+          "brier": 0.13809514510917797,
+          "coverage": 0.7430555555555556,
+          "errors": 21,
+          "n": 144,
+          "risk": 0.14953271028037382,
+          "risk50": 0.18055555555555555
+        },
+        "BASIC29": {
+          "brier": 0.16833327349690297,
+          "coverage": 0.7083333333333334,
+          "errors": 28,
+          "n": 144,
+          "risk": 0.17647058823529413,
+          "risk50": 0.19444444444444445
+        },
+        "RICH": {
+          "brier": 0.2505165145125525,
+          "coverage": 0.6805555555555556,
+          "errors": 40,
+          "n": 144,
+          "risk": 0.23469387755102042,
+          "risk50": 0.2638888888888889
+        },
+        "RICH29": {
+          "brier": 0.21315474161558415,
+          "coverage": 0.6527777777777778,
+          "errors": 37,
+          "n": 144,
+          "risk": 0.23404255319148937,
+          "risk50": 0.2638888888888889
+        }
+      },
+      "JOINT": {
+        "BASIC": {
+          "brier": 0.13808499679369904,
+          "coverage": 0.7430555555555556,
+          "errors": 21,
+          "n": 144,
+          "risk": 0.14953271028037382,
+          "risk50": 0.18055555555555555
+        },
+        "BASIC29": {
+          "brier": 0.16836450239380024,
+          "coverage": 0.7013888888888888,
+          "errors": 28,
+          "n": 144,
+          "risk": 0.1782178217821782,
+          "risk50": 0.19444444444444445
+        },
+        "RICH": {
+          "brier": 0.2505596692804265,
+          "coverage": 0.6805555555555556,
+          "errors": 40,
+          "n": 144,
+          "risk": 0.23469387755102042,
+          "risk50": 0.2638888888888889
+        },
+        "RICH29": {
+          "brier": 0.21323447625604838,
+          "coverage": 0.6527777777777778,
+          "errors": 37,
+          "n": 144,
+          "risk": 0.23404255319148937,
+          "risk50": 0.2638888888888889
+        }
+      },
+      "RANDOM_BALANCED": {
+        "BASIC": {
+          "brier": 0.13809514510917797,
+          "coverage": 0.7430555555555556,
+          "errors": 21,
+          "n": 144,
+          "risk": 0.14953271028037382,
+          "risk50": 0.18055555555555555
+        },
+        "BASIC29": {
+          "brier": 0.16833327349690297,
+          "coverage": 0.7083333333333334,
+          "errors": 28,
+          "n": 144,
+          "risk": 0.17647058823529413,
+          "risk50": 0.19444444444444445
+        },
+        "RICH": {
+          "brier": 0.2505165145125525,
+          "coverage": 0.6805555555555556,
+          "errors": 40,
+          "n": 144,
+          "risk": 0.23469387755102042,
+          "risk50": 0.2638888888888889
+        },
+        "RICH29": {
+          "brier": 0.21315474161558415,
+          "coverage": 0.6527777777777778,
+          "errors": 37,
+          "n": 144,
+          "risk": 0.23404255319148937,
+          "risk50": 0.2638888888888889
+        }
+      },
+      "REPEAT": {
+        "BASIC": {
+          "brier": 0.11112502832839904,
+          "coverage": 0.8055555555555556,
+          "errors": 20,
+          "n": 144,
+          "risk": 0.11206896551724138,
+          "risk50": 0.013888888888888888
+        },
+        "BASIC29": {
+          "brier": 0.15056722438438813,
+          "coverage": 0.7569444444444444,
+          "errors": 30,
+          "n": 144,
+          "risk": 0.1559633027522936,
+          "risk50": 0.06944444444444445
+        },
+        "RICH": {
+          "brier": 0.18734199583627484,
+          "coverage": 0.7013888888888888,
+          "errors": 36,
+          "n": 144,
+          "risk": 0.18811881188118812,
+          "risk50": 0.16666666666666666
+        },
+        "RICH29": {
+          "brier": 0.178585887714238,
+          "coverage": 0.7708333333333334,
+          "errors": 32,
+          "n": 144,
+          "risk": 0.18018018018018017,
+          "risk50": 0.1527777777777778
+        }
+      }
+    },
+    "clean_OOD": {
+      "CLASSICAL": {
+        "BASIC": {
+          "brier": 0.0447776135283326,
+          "coverage": 0.6944444444444444,
+          "errors": 2,
+          "n": 72,
+          "risk": 0.04,
+          "risk50": 0.05555555555555555
+        },
+        "BASIC29": {
+          "brier": 0.07775818099988696,
+          "coverage": 0.6388888888888888,
+          "errors": 9,
+          "n": 72,
+          "risk": 0.021739130434782608,
+          "risk50": 0.027777777777777776
+        },
+        "RICH": {
+          "brier": 0.15627912585158826,
+          "coverage": 0.5694444444444444,
+          "errors": 16,
+          "n": 72,
+          "risk": 0.024390243902439025,
+          "risk50": 0.0
+        },
+        "RICH29": {
+          "brier": 0.0985406068574245,
+          "coverage": 0.5277777777777778,
+          "errors": 13,
+          "n": 72,
+          "risk": 0.0,
+          "risk50": 0.0
+        }
+      },
+      "FACTORIAL": {
+        "BASIC": {
+          "brier": 0.0447776135283326,
+          "coverage": 0.6944444444444444,
+          "errors": 2,
+          "n": 72,
+          "risk": 0.04,
+          "risk50": 0.05555555555555555
+        },
+        "BASIC29": {
+          "brier": 0.07775818099988696,
+          "coverage": 0.6388888888888888,
+          "errors": 9,
+          "n": 72,
+          "risk": 0.021739130434782608,
+          "risk50": 0.027777777777777776
+        },
+        "RICH": {
+          "brier": 0.15627912585158826,
+          "coverage": 0.5694444444444444,
+          "errors": 16,
+          "n": 72,
+          "risk": 0.024390243902439025,
+          "risk50": 0.0
+        },
+        "RICH29": {
+          "brier": 0.0985406068574245,
+          "coverage": 0.5277777777777778,
+          "errors": 13,
+          "n": 72,
+          "risk": 0.0,
+          "risk50": 0.0
+        }
+      },
+      "JOINT": {
+        "BASIC": {
+          "brier": 0.04479198589992175,
+          "coverage": 0.6944444444444444,
+          "errors": 2,
+          "n": 72,
+          "risk": 0.04,
+          "risk50": 0.05555555555555555
+        },
+        "BASIC29": {
+          "brier": 0.07844887305211122,
+          "coverage": 0.6388888888888888,
+          "errors": 9,
+          "n": 72,
+          "risk": 0.021739130434782608,
+          "risk50": 0.027777777777777776
+        },
+        "RICH": {
+          "brier": 0.1563668145875381,
+          "coverage": 0.5694444444444444,
+          "errors": 16,
+          "n": 72,
+          "risk": 0.024390243902439025,
+          "risk50": 0.0
+        },
+        "RICH29": {
+          "brier": 0.09881749141667011,
+          "coverage": 0.5277777777777778,
+          "errors": 13,
+          "n": 72,
+          "risk": 0.0,
+          "risk50": 0.0
+        }
+      },
+      "RANDOM_BALANCED": {
+        "BASIC": {
+          "brier": 0.0447776135283326,
+          "coverage": 0.6944444444444444,
+          "errors": 2,
+          "n": 72,
+          "risk": 0.04,
+          "risk50": 0.05555555555555555
+        },
+        "BASIC29": {
+          "brier": 0.07775818099988696,
+          "coverage": 0.6388888888888888,
+          "errors": 9,
+          "n": 72,
+          "risk": 0.021739130434782608,
+          "risk50": 0.027777777777777776
+        },
+        "RICH": {
+          "brier": 0.15627912585158826,
+          "coverage": 0.5694444444444444,
+          "errors": 16,
+          "n": 72,
+          "risk": 0.024390243902439025,
+          "risk50": 0.0
+        },
+        "RICH29": {
+          "brier": 0.0985406068574245,
+          "coverage": 0.5277777777777778,
+          "errors": 13,
+          "n": 72,
+          "risk": 0.0,
+          "risk50": 0.0
+        }
+      },
+      "REPEAT": {
+        "BASIC": {
+          "brier": 0.06239958829637008,
+          "coverage": 0.8611111111111112,
+          "errors": 4,
+          "n": 72,
+          "risk": 0.03225806451612903,
+          "risk50": 0.0
+        },
+        "BASIC29": {
+          "brier": 0.12012910717841595,
+          "coverage": 0.8055555555555556,
+          "errors": 11,
+          "n": 72,
+          "risk": 0.10344827586206896,
+          "risk50": 0.05555555555555555
+        },
+        "RICH": {
+          "brier": 0.22813151383856656,
+          "coverage": 0.7083333333333334,
+          "errors": 20,
+          "n": 72,
+          "risk": 0.21568627450980393,
+          "risk50": 0.25
+        },
+        "RICH29": {
+          "brier": 0.19803821959825443,
+          "coverage": 0.8472222222222222,
+          "errors": 17,
+          "n": 72,
+          "risk": 0.19672131147540983,
+          "risk50": 0.25
+        }
+      }
+    },
+    "clean_all": {
+      "CLASSICAL": {
+        "BASIC": {
+          "brier": 0.04349465958427644,
+          "coverage": 0.5625,
+          "errors": 5,
+          "n": 144,
+          "risk": 0.024691358024691357,
+          "risk50": 0.027777777777777776
+        },
+        "BASIC29": {
+          "brier": 0.07369942229476406,
+          "coverage": 0.5277777777777778,
+          "errors": 17,
+          "n": 144,
+          "risk": 0.013157894736842105,
+          "risk50": 0.013888888888888888
+        },
+        "RICH": {
+          "brier": 0.09673035872345115,
+          "coverage": 0.5069444444444444,
+          "errors": 20,
+          "n": 144,
+          "risk": 0.0136986301369863,
+          "risk50": 0.013888888888888888
+        },
+        "RICH29": {
+          "brier": 0.07205859646984637,
+          "coverage": 0.4444444444444444,
+          "errors": 17,
+          "n": 144,
+          "risk": 0.0,
+          "risk50": 0.0
+        }
+      },
+      "FACTORIAL": {
+        "BASIC": {
+          "brier": 0.04357292183371282,
+          "coverage": 0.5625,
+          "errors": 5,
+          "n": 144,
+          "risk": 0.024691358024691357,
+          "risk50": 0.027777777777777776
+        },
+        "BASIC29": {
+          "brier": 0.0731695066807368,
+          "coverage": 0.5277777777777778,
+          "errors": 17,
+          "n": 144,
+          "risk": 0.013157894736842105,
+          "risk50": 0.013888888888888888
+        },
+        "RICH": {
+          "brier": 0.09651019079044909,
+          "coverage": 0.5069444444444444,
+          "errors": 20,
+          "n": 144,
+          "risk": 0.0136986301369863,
+          "risk50": 0.013888888888888888
+        },
+        "RICH29": {
+          "brier": 0.07157978145098597,
+          "coverage": 0.4444444444444444,
+          "errors": 17,
+          "n": 144,
+          "risk": 0.0,
+          "risk50": 0.0
+        }
+      },
+      "JOINT": {
+        "BASIC": {
+          "brier": 0.04306236256366432,
+          "coverage": 0.5625,
+          "errors": 5,
+          "n": 144,
+          "risk": 0.024691358024691357,
+          "risk50": 0.027777777777777776
+        },
+        "BASIC29": {
+          "brier": 0.07280379222226518,
+          "coverage": 0.5277777777777778,
+          "errors": 17,
+          "n": 144,
+          "risk": 0.013157894736842105,
+          "risk50": 0.013888888888888888
+        },
+        "RICH": {
+          "brier": 0.09536633820502544,
+          "coverage": 0.5069444444444444,
+          "errors": 19,
+          "n": 144,
+          "risk": 0.0136986301369863,
+          "risk50": 0.013888888888888888
+        },
+        "RICH29": {
+          "brier": 0.07012417833198614,
+          "coverage": 0.4444444444444444,
+          "errors": 17,
+          "n": 144,
+          "risk": 0.0,
+          "risk50": 0.0
+        }
+      },
+      "RANDOM_BALANCED": {
+        "BASIC": {
+          "brier": 0.04357292183371282,
+          "coverage": 0.5625,
+          "errors": 5,
+          "n": 144,
+          "risk": 0.024691358024691357,
+          "risk50": 0.027777777777777776
+        },
+        "BASIC29": {
+          "brier": 0.0731695066807368,
+          "coverage": 0.5277777777777778,
+          "errors": 17,
+          "n": 144,
+          "risk": 0.013157894736842105,
+          "risk50": 0.013888888888888888
+        },
+        "RICH": {
+          "brier": 0.09651019079044909,
+          "coverage": 0.5069444444444444,
+          "errors": 20,
+          "n": 144,
+          "risk": 0.0136986301369863,
+          "risk50": 0.013888888888888888
+        },
+        "RICH29": {
+          "brier": 0.07157978145098597,
+          "coverage": 0.4444444444444444,
+          "errors": 17,
+          "n": 144,
+          "risk": 0.0,
+          "risk50": 0.0
+        }
+      },
+      "REPEAT": {
+        "BASIC": {
+          "brier": 0.11112502832839904,
+          "coverage": 0.8055555555555556,
+          "errors": 20,
+          "n": 144,
+          "risk": 0.11206896551724138,
+          "risk50": 0.013888888888888888
+        },
+        "BASIC29": {
+          "brier": 0.15056722438438813,
+          "coverage": 0.7569444444444444,
+          "errors": 30,
+          "n": 144,
+          "risk": 0.1559633027522936,
+          "risk50": 0.06944444444444445
+        },
+        "RICH": {
+          "brier": 0.18734199583627484,
+          "coverage": 0.7013888888888888,
+          "errors": 36,
+          "n": 144,
+          "risk": 0.18811881188118812,
+          "risk50": 0.16666666666666666
+        },
+        "RICH29": {
+          "brier": 0.178585887714238,
+          "coverage": 0.7708333333333334,
+          "errors": 32,
+          "n": 144,
+          "risk": 0.18018018018018017,
+          "risk50": 0.1527777777777778
+        }
+      }
+    }
+  },
+  "total": 7,
+  "unique_batteries": 2021
+}

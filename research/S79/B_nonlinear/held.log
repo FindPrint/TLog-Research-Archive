@@ -1,0 +1,7 @@
+HELD 12
+HELD 24
+HELD 36
+HELD 48
+HELD 60
+HELD 72
+{"gates": [{"n": 72, "gain": 0.012593314467578894, "ci": [-0.10194966304514252, 0.13767173886754536], "p": 0.4252, "gate": "G1", "baseline": "base_ridge", "candidate": "raw29_ridge", "holm": 0.8504, "pass": false}, {"n": 72, "gain": -0.011702487272204532, "ci": [-0.06308365736847885, 0.02924161484471256], "p": 0.69005, "gate": "G2", "baseline": "base_rbf", "candidate": "qual29_rbf", "holm": 0.8504, "pass": false}, {"n": 72, "gain": 0.023326020871526108, "ci": [-0.007355475669515727, 0.0657446950266044], "p": 0.1356, "gate": "G3", "baseline": "qual29_rbf", "candidate": "H4_kernel", "holm": 0.6595, "pass": false}, {"n": 72, "gain": 0.017002595927960752, "ci": [-0.007406093975642925, 0.05657278705897389], "p": 0.23965, "gate": "G4", "baseline": "random_3", "candidate": "H4_kernel", "holm": 0.71895, "pass": false}, {"n": 36, "gain": 0.12181995470158943, "ci": [-0.03244074448886048, 0.33466018121261293], "p": 0.1319, "gate": "G5", "baseline": "base_ridge", "candidate": "raw29_ridge", "holm": 0.6595, "pass": false}, {"gate": "G6", "n": 64, "false": 2, "rate": 0.03125, "wilson_upper": 0.10697291770958012, "pass": true}], "adoption": false}

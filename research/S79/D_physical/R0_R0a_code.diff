@@ -1,0 +1,20 @@
+--- s79d_R0.py	2026-12-28 07:57:28.475178232 -0500
++++ s79d.py	2026-12-28 07:57:28.514944417 -0500
+@@ -37,12 +37,12 @@
+  y=z[6:]
+  coef=np.linalg.solve(X.T@X+.1*np.eye(6),X.T@y)
+  a+=coef.tolist()+[float(np.log(np.mean((y-X@coef)**2)+1e-12))]
+- # Welch autos and cross spectra, 8 common frequency bands, raw units.
+- fr,px=signal.welch(xc,fs=320,nperseg=min(n,64),noverlap=min(n,64)//2)
+- _,pf=signal.welch(fc,fs=320,nperseg=min(n,64),noverlap=min(n,64)//2)
+- _,cr=signal.csd(fc,xc,fs=320,nperseg=min(n,64),noverlap=min(n,64)//2)
++ # Welch autos and cross spectra, 8 common frequency bands, normalized frequency, raw amplitude units.
++ fr,px=signal.welch(xc,fs=1.0,nperseg=min(n,64),noverlap=min(n,64)//2)
++ _,pf=signal.welch(fc,fs=1.0,nperseg=min(n,64),noverlap=min(n,64)//2)
++ _,cr=signal.csd(fc,xc,fs=1.0,nperseg=min(n,64),noverlap=min(n,64)//2)
+  for lo in range(0,160,20):
+-  j=(fr>=lo)&(fr<lo+20)
++  j=(fr>=lo/320)&(fr<(lo+20)/320)
+   X=float(np.sum(px[j]));F=float(np.sum(pf[j]));C=np.sum(cr[j])
+   H=C/(F+1e-20)
+   coh=(abs(C)**2)/(X*F+1e-30)

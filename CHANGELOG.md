@@ -1,3 +1,10 @@
+# Historique — état actuel S79
+
+## S79 — contribution des 29 estimateurs (28 décembre 2026)
+
+- A : 4/7 portes, +29 améliore trois représentations riches également enrichies mais le simple reste meilleur; B : 1/6, seul le nul nommé C7 satisfait; C : 5/17 dont un gain de calibration géométrique F3 Levina–Bickel, convergence commune à 4 non démontrée; D : faisabilité sur 17 états (170 enregistrements), gain +29 non démontré à acquisitions identiques. Aucun critère global d'adoption, V3.2.5 et théorie intactes.
+- [Rapport](research/S79/README_S79.md), [preuves](research/S79/ASSETS.md). Monolithe et théorie intacts.
+
 # Historique — état actuel S78
 
 ## S78 — conception expérimentale active (28 décembre 2026)
