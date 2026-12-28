@@ -1,0 +1,19 @@
+{
+ "campaign":"S76-B","version":"R0","frozen_design":"Before DEV/REF; HELD forbidden until remote actual fit backup readback",
+ "source_sha256":"e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+ "namespaces":{"DEV":7610211,"REF":7610212,"HELD":7610213},
+ "groups":{"DEV":64,"REF":32,"HELD":64},"windows":[64,128,256],"horizons":[32,96,192],"cutoff":256,
+ "mechanism_bits":["free_walk_vs_bounded_return","linear_vs_saturating_driver","future_map_switch","slow_vs_fast_return","three_vs_one_mode","initial_expanding_tent_vs_contraction"],
+ "axis_targets":["free_walk","saturating_driver","switch_occurred_by_horizon","slow_return","three_modes","expanding_map_at_horizon"],
+ "note":"Full 2^6 factorial per split on independent mixed latent dynamics. A genuine scheduled contraction-to-expanding skew-tent switch or cessation takes place after cutoff; C3 and C6 change according to future timing. Other axes controlled proxies, not forecasts of time-varying latent states. C6 phase labels known from exact maps with slopes magnitude >1 or .62 (periodic forced contraction). Future tangent rates and independently perturbed latent return ratios reported, never predictors. No claim of physical causality in observational interactions.",
+ "quality_profiles":["clean","quantized","gapped","noisy"],"quality_assignment":"Seeded balanced independent random permutation per split; labels unaffected",
+ "declared_quantization":0.2,
+ "references":"16 clean IID Gaussian and 16 clean AR(1) phi=.8 unit variance; empirical ranks at matching clean length/cadence only, not p-values or evidence of a valid null for arbitrary mixed signals. Other quality strata C7 unavailable; C8 tracks qualified field and known instrument support. A further exact IID permutation-rank diagnostic is scoped to IID REF only, not a claim of FPR calibration.",
+ "ridge_lambda":4.0,"scale_floor":"max(64*spacing(max(1,maxabs)),1e-10*max(1,maxabs)); nonfinite impute DEV median, preserve missing mask, clip standardized coordinates at +/-12",
+ "grouping":"Literal H7/H8 old C1->C2; old C2->C3; old C3->C5; old C4->C6. C1 and C4 independently defined latent physical properties outside historical 29. C7 and C8 separable. Never average dimension anchors.",
+ "pseudo_partitions":16,"primary_orientation":{"window":128,"horizon":96},
+ "primary_gates":["C6 family vs SIMPLE future C6 Brier gain >=.01","RAW29 vs DROP6 future C6 Brier gain >=.01","RAW29 vs SIMPLE joint six axes Brier gain >=.01","H7 family penalty vs RAW29 joint six axes gain >=.005","H8 C7+C8 representation vs RAW29 future C6 gain >=.01","C8 metrology selection vs same H8 confidence and same realized coverage: Brier gain >=.01, error not higher, coverage >=.5"],
+ "uncertainty":"Whole independent group paired mean differences, fixed 4000 bootstrap draws and 19999 sign-flip draws, Holm across six primary contrasts. CI lower>0, Holm p<=.05 and minimum specified gain. Sign flips are paired exchangeability-based diagnostics, no causal/randomized trial claim. Eight other orientations and interactions descriptive.",
+ "interaction_plan":"All 15 pairs and 20 triple factorial contrasts of 29 fields and availability separately, at three windows; conditional available contrasts may be selection-biased. Also six-axis model losses at primary orientation by pair/triple. No p-value multiplicity claim for descriptive atlas.",
+ "replay":"Eight fixed groups (4 DEV,4 HELD), 24 batteries exact, recompute all held predictions/results with frozen coefficients. DEV fit exact re-run, no HELD fit. Audit temporal cutoff, truth/interactions, raw feature order, fit predictions, complete missing states."
+}

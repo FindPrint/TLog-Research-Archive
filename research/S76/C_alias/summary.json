@@ -1,0 +1,201 @@
+{
+  "exact_null_tail": 0.038462916804804625,
+  "exact_power_clean": 0.9999999999999963,
+  "gates": {
+    "G1_complementary": true,
+    "G2_redundant_refused": true,
+    "G3_buffer_detected": true,
+    "G4_context_shift_counterexample": true,
+    "G5_noisy_refused": true
+  },
+  "interpretation": "analytic/synthetic, G4 counterexample not performance",
+  "metrics": {
+    "D/buffered": {
+      "challenge_pass": 0,
+      "cond_ci": null,
+      "cond_rej": null,
+      "coverage": 0.0,
+      "design_power": 0.9999999999999963,
+      "n": 512,
+      "op_ci": [
+        0.0,
+        0.007446975722882736
+      ],
+      "op_rej": 0.0,
+      "qualified": 0,
+      "qualified_rejected": 0,
+      "raw_rejected": 512,
+      "refused": 512
+    },
+    "D/complementary": {
+      "challenge_pass": 493,
+      "cond_ci": [
+        0.9922682401951476,
+        1.0
+      ],
+      "cond_rej": 1.0,
+      "coverage": 0.962890625,
+      "design_power": 0.9999999999999963,
+      "n": 512,
+      "op_ci": [
+        0.9427707550251679,
+        0.976116224481382
+      ],
+      "op_rej": 0.962890625,
+      "qualified": 493,
+      "qualified_rejected": 493,
+      "raw_rejected": 512,
+      "refused": 19
+    },
+    "D/noisy": {
+      "challenge_pass": 0,
+      "cond_ci": null,
+      "cond_rej": null,
+      "coverage": 0.0,
+      "design_power": 0.15327588494237146,
+      "n": 512,
+      "op_ci": [
+        0.0,
+        0.007446975722882736
+      ],
+      "op_rej": 0.0,
+      "qualified": 0,
+      "qualified_rejected": 0,
+      "raw_rejected": 82,
+      "refused": 512
+    },
+    "D/redundant": {
+      "challenge_pass": 0,
+      "cond_ci": null,
+      "cond_rej": null,
+      "coverage": 0.0,
+      "design_power": 0.9999999999999963,
+      "n": 512,
+      "op_ci": [
+        0.0,
+        0.007446975722882736
+      ],
+      "op_rej": 0.0,
+      "qualified": 0,
+      "qualified_rejected": 0,
+      "raw_rejected": 24,
+      "refused": 512
+    },
+    "D/shifted_context": {
+      "challenge_pass": 493,
+      "cond_ci": [
+        0.9922682401951476,
+        1.0
+      ],
+      "cond_rej": 1.0,
+      "coverage": 0.962890625,
+      "design_power": 0.9999999999999963,
+      "n": 512,
+      "op_ci": [
+        0.9427707550251679,
+        0.976116224481382
+      ],
+      "op_rej": 0.962890625,
+      "qualified": 493,
+      "qualified_rejected": 493,
+      "raw_rejected": 512,
+      "refused": 19
+    },
+    "R/buffered": {
+      "challenge_pass": 0,
+      "cond_ci": null,
+      "cond_rej": null,
+      "coverage": 0.0,
+      "design_power": 0.9999999999999963,
+      "n": 512,
+      "op_ci": [
+        0.0,
+        0.007446975722882736
+      ],
+      "op_rej": 0.0,
+      "qualified": 0,
+      "qualified_rejected": 0,
+      "raw_rejected": 512,
+      "refused": 512
+    },
+    "R/complementary": {
+      "challenge_pass": 493,
+      "cond_ci": [
+        0.018523723985031423,
+        0.049589470314454806
+      ],
+      "cond_rej": 0.030425963488843813,
+      "coverage": 0.962890625,
+      "design_power": 0.9999999999999963,
+      "n": 512,
+      "op_ci": [
+        0.017833270017133897,
+        0.04777110947198617
+      ],
+      "op_rej": 0.029296875,
+      "qualified": 493,
+      "qualified_rejected": 15,
+      "raw_rejected": 16,
+      "refused": 19
+    },
+    "R/noisy": {
+      "challenge_pass": 0,
+      "cond_ci": null,
+      "cond_rej": null,
+      "coverage": 0.0,
+      "design_power": 0.15327588494237146,
+      "n": 512,
+      "op_ci": [
+        0.0,
+        0.007446975722882736
+      ],
+      "op_rej": 0.0,
+      "qualified": 0,
+      "qualified_rejected": 0,
+      "raw_rejected": 25,
+      "refused": 512
+    },
+    "R/redundant": {
+      "challenge_pass": 0,
+      "cond_ci": null,
+      "cond_rej": null,
+      "coverage": 0.0,
+      "design_power": 0.9999999999999963,
+      "n": 512,
+      "op_ci": [
+        0.0,
+        0.007446975722882736
+      ],
+      "op_rej": 0.0,
+      "qualified": 0,
+      "qualified_rejected": 0,
+      "raw_rejected": 24,
+      "refused": 512
+    },
+    "R/shifted_context": {
+      "challenge_pass": 493,
+      "cond_ci": [
+        0.9922682401951476,
+        1.0
+      ],
+      "cond_rej": 1.0,
+      "coverage": 0.962890625,
+      "design_power": 0.9999999999999963,
+      "n": 512,
+      "op_ci": [
+        0.9427707550251679,
+        0.976116224481382
+      ],
+      "op_rej": 0.962890625,
+      "qualified": 493,
+      "qualified_rejected": 493,
+      "raw_rejected": 512,
+      "refused": 19
+    }
+  },
+  "n_pass": 5,
+  "paired_independent_group_count": 512,
+  "reading_budget_per_view": 152,
+  "threshold": 39,
+  "views": 5120
+}

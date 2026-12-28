@@ -1,0 +1,23 @@
+{
+  "campaign":"S76-A","version":"R0","source_sha256":"e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+  "namespaces":{"DEV":7610117,"REF":7610118,"HELD":7610119},
+  "groups":{"DEV":48,"REF":16,"HELD":48},"windows":[64,128,256],"horizons":[32,96,256],"cutoff":256,
+  "mechanisms_DEV":["skew_left","beta_map","rotation_DEV","nonnormal_DEV","AR_DEV","nonlinear_stochastic_DEV"],
+  "mechanisms_HELD":["chebyshev3","skew_right","rotation_HELD","nonnormal_HELD","AR_HELD","nonlinear_stochastic_HELD"],
+  "truth":"known deterministic generator: expanding skew tent, beta transformation, and Chebyshev T3 almost everywhere have positive asymptotic exponent; rotation neutral and nonnormal stable map negative. Stochastic families are not deterministic chaos by construction, no deterministic Lyapunov truth assigned. Exact future finite-horizon Jacobian expansion is separate label for deterministic cases, no claim that expansion implies chaos. Numeric observed map iterates carry finite precision.",
+  "sensor_views":["clean","contaminated"],"sensor_contract":"paired same physical time slots and readings, independent declared noise, contamination colored sensor noise with quantization, effect size in data units, declared calibration known; no new independent physical measure from C8. Simple features use identical raw observations. Sensors are digitally idealized, not physical experiment.",
+  "ref_families":["stationary_AR_0.7","stationary_sine"],"refs_per_family":8,"null_rank":"named empirical ranks per field and same sensor view + window; only descriptive (8 refs/family), not calibrated hypothesis tests or universal nuls",
+  "historical_families":"C1 historical->H8 C2; C2->H8 C3; C3->H8 C5; C4->H8 C6. C1 confinement and C4 response require additional domain observables. C6 grouping does not imply all 11 fields measure chaos.",
+  "fit":"Ridge fixed lambda=8, robust DEV median/scale with numerical floor, missing/status columns, clip standardized active columns at ±12. Sensor views paired, both enter fitting; whole independent group is score/uncertainty unit. No tuning on HELD.",
+  "primary_window":128,
+  "gates":[
+    "RAW29 vs SIMPLE Brier gain >=.01",
+    "RAW29 vs DROP_C6 on same input Brier gain >=.005",
+    "C6_RANK vs C6 Brier gain >=.01 (representation, not new info)",
+    "H8 same predictions selection by C8 known quality vs confidence at equal 50% coverage; Brier gain >=.01 and error rate no worse"
+  ],
+  "gates_direction":"Gates compare left named model gain versus right as described, except DROP_C6: RAW29 must outperform DROP_C6.",
+  "uncertainty":"paired group bootstrap 4000, one-sided sign-flip 19999, Holm across four gates; each gate gain threshold, CI lower>0, Holm p<=.05; gate 4 equal coverage and no worse classification error. Selection by top confidence uses entire unlabeled held batch, not a prospective threshold; bootstrap masks held fixed. All other horizons, per-family scores, individual fields and direct physical reference descriptive.",
+  "replay":"6 group replays (3 DEV,3 HELD) ×6 batteries, exact DEV refit, all HELD predictions and results byte exact. Preserve data, field status, fit, models and warnings separately. Source code not embedded.",
+  "scope":"Synthetic controlled truth; no universal validation or physical experiment. Chaos target is intrinsic generator property (not future learned label); finite expansion targets future horizons R=32/96/256 based on exact tangent dynamics. No HELD before actual private fit checkpoint readback."
+}

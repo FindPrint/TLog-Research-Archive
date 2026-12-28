@@ -1,0 +1,89 @@
+{
+  "campaign_replay_receipt": {
+    "battery_replays": 36,
+    "exact": true,
+    "group_replays": 6,
+    "predictions_exact": true,
+    "results_exact": true
+  },
+  "checkpoints": {
+    "S76_A_PREHELD.zip": "27a5be7d565a61ecfdb077b983db98df6efd38775d172b32a2ec92184cdd9caa",
+    "S76_A_PREHELD_FULL.zip": "4905dfe61129fe1889783958af1bbe946491ff96a2ed88cc894fffa66e9a97df"
+  },
+  "checks": 7264,
+  "dev_refit_receipt": {
+    "exact": true,
+    "fit_sha": "3ebcdeec77e44fda2e7932323b11be3e8612f994e2f5c679e39338430ac6736d",
+    "held_used": false
+  },
+  "fit_sha256": "3ebcdeec77e44fda2e7932323b11be3e8612f994e2f5c679e39338430ac6736d",
+  "gates": [
+    {
+      "ci95": [
+        -0.035628117384471726,
+        0.034921909655242576
+      ],
+      "gain": -0.0008676486570127276,
+      "holm_p": 1,
+      "min_gain": 0.01,
+      "p": 0.5175,
+      "pass": false
+    },
+    {
+      "ci95": [
+        -0.01616503870827795,
+        0.014855374257563097
+      ],
+      "gain": -0.0003443758742068158,
+      "holm_p": 1,
+      "min_gain": 0.005,
+      "p": 0.51635,
+      "pass": false
+    },
+    {
+      "ci95": [
+        -0.002518637389941444,
+        0.024944958155052127
+      ],
+      "gain": 0.010629526945359924,
+      "holm_p": 0.2764,
+      "min_gain": 0.01,
+      "p": 0.0691,
+      "pass": false
+    },
+    {
+      "ci95": [
+        -0.15295037839587164,
+        -0.05181812467074841
+      ],
+      "gain": -0.10117916994845921,
+      "holm_p": 1,
+      "min_gain": 0.01,
+      "p": 0.99985,
+      "pass": false
+    }
+  ],
+  "held_refit": false,
+  "interaction_audit": null,
+  "max_abs_prediction_delta": 6.661338147750939e-16,
+  "max_dev_kkt": 1.7497114868092467e-13,
+  "models_checked": 366,
+  "predictions_checked": 70272,
+  "schema_counts": {
+    "128": 423,
+    "256": 422,
+    "64": 423
+  },
+  "scope": "A primary intrinsic generator class, not forecast; finite tangent rate target secondary. Ideal-map asymptotic lambda distinguished from finite float orbit. Equal-realized-coverage comparator uses unlabeled held batch; bootstrap masks fixed; not prospective operating threshold.",
+  "selection": {
+    "accepted": 48,
+    "coverage": 0.5,
+    "errors_confidence": 1,
+    "errors_metrology": 11,
+    "risks": [
+      0.020833333333333332,
+      0.22916666666666666
+    ]
+  },
+  "status": "PASS"
+}

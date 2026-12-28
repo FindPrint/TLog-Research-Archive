@@ -1,0 +1,32 @@
+{
+  "campaign": "S76-D — geometry of product Cantor measures, tangent growth and reference 4",
+  "version": "R0",
+  "source_sha256": "e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+  "seed_namespace": 76041071,
+  "strata": [[4,0.5],[4,0.73],[4,0.8],[6,0.5],[6,0.73],[6,0.8],[8,0.5],[8,0.73],[8,0.8],[10,0.5],[10,0.73],[10,0.8]],
+  "groups_per_stratum": 6,
+  "symbolic_depth": 24,
+  "description": "Independent ternary digit streams with independent Bernoulli p per coordinate. Infinite ideal product Cantor measure has exact D0,D1,D2; finite 24-digit metric approximation itself has finite support, never assigned that infinite dimension as literal small-scale geometry. Path states use overlapping ternary windows of the same streams, exact symbolic shift T(x)=3x mod 1 on infinite ideal Cantor measure. T^q for q=1,2,4 preserves this measure and has tangent multiplier 3^q off exceptional endpoints. q as sampling cadence of T and q as actual map T^q are observationally aliased without physical time declaration. Identity map preserves ensemble, has zero expansion, but never gives ensemble geometry from a single fixed trajectory. IID paths with independent states are stochastic, not assigned deterministic Lyapunov labels.",
+  "iid_views": {"base": [256,1.0], "n_half":[128,1.0], "n_double":[512,1.0], "unit_half":[256,0.5], "unit_double":[256,2.0]},
+  "path_views": {"base":[256,512,1.0], "n_half":[128,512,1.0], "n_double":[512,512,1.0], "w_half":[256,256,1.0], "w_double":[256,1024,1.0], "unit_half":[256,512,0.5], "unit_double":[256,512,2.0], "q1_same_n":[256,256,1.0], "q4_same_n":[256,1024,1.0]},
+  "delay_m_tau": [[8,2],[4,2],[16,2],[8,1],[8,4]],
+  "partition_depths": [1,2,3,4,5],
+  "battery_strata_k": [6,8,10],
+  "battery_p": [0.5,0.73,0.8],
+  "battery_group": 0,
+  "battery_views": ["q1_same_n","q4_same_n","identity","iid_unordered"],
+  "reference_r": [2,4,8],
+  "sign_band": 0.25,
+  "functions": ["d_minus_r","tlog_n","tsqrt_n","tlinear_n"],
+  "primary_gates_per_estimator": {
+     "monofractal_iid_base_ref4": "At p=.5 only all k strata >=80% correct category and >=90% availability (missing counts incorrect); these local neighbor estimators are not guaranteed to estimate Dq for a fractal, this is a descriptive engineering test.",
+     "iid_n_stability_ref4": "All (k,p) strata under n_half and n_double have >=90% paired availability and <=10% category flip relative base; does not require equality of values.",
+     "direct_path_rate_ordering_ref4": "At common n, rank estimate for q4 strictly above q1, ties half; aggregate paired concordance >=80% with >=90% paired availability. This intentionally tests whether geometry d or T can read the known tangent-rate ordering, not an estimator's intrinsic accuracy requirement.",
+     "delay_stability_ref4": "For each m/tau alternate versus m8/tau2 and each (k,p) stratum, >=90% paired availability and <=10% category flip."
+  },
+  "analytical_partition": "Known true cylinder partition, counts from observed iid product points at ternary levels ell=1..5, report entropy / (ell ln 3) separately per D0 sample occupancy,D1 plug-in Shannon, D2 unbiased pair collision probability -ln(P) / (ell ln3); zero collision undefined (not dimension zero). No fit or threshold adaptation. The finite sample cannot exceed log(n)/(ell ln3) for occupancy and Shannon; D2 unbiased pair log may exceed that bound, do not impose.",
+  "tangent_reference": "Flip a deep digit of the shared symbol sequence, leave all others unchanged; measure exact integer numerator differences before and after 0,1,2,4 shifts; assert integer ratio=3^q and report log rate, plus identity witness 0. This independently corroborates local tangent multiplier, not a finite-time chaos certificate under arbitrary observation.",
+  "held_separation": "Pilot group ID 99 independent and disjoint held IDs 0..5. No fit/calibration. No HELD generated before remote backup of actual protocol and code. Source digest checked.",
+  "replay": "Complete independent local rerun workers2->3; compare JSON bytewise including all estimator support and native batteries. Separate auditor recomputes analytic formulas, scores/counts, frozen criterion gates and identities, no source import.",
+  "interpretation": "Descriptive finite synthetic falsification, no new physical regime or validated universal threshold. n labels count, w original integer sampling span [0,w), same path nested. Views within group not independent. q1/q4 same n alias changes both sampling cadence and span; no inference of physical map from observation. At fixed n all size factors positive imply exact paired ranking equivalence. Unit scaling powers of 2 a numerical invariance test only."
+}

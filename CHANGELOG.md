@@ -1,3 +1,10 @@
+# Historique — état actuel S76
+
+## S76 — chaos, métrologie et fractales (27 décembre 2026)
+
+- A 0/4 : gain C6+rangs non confirmé, MaxLyapunov positif même sous bruit et non-chaos. B 0/6 : prédiction de phase extensive future, aucun gain général. C : alias exact chaos/reset sur A seule; canal complémentaire détecte 493/512, 15/512 faux rejets; défaut hors challenge donne 493/512 fausses attributions. D 0/8 : dimensions multifractales d'un même système se trouvent des deux côtés de 4, taux tangent indépendant de la dimension. Aucun détecteur ni nouvelle classe adoptés.
+- [Rapport](research/S76/README_S76.md), [preuves](research/S76/ASSETS.md). Monolithe et théorie intacts.
+
 # Historique — état actuel S75
 
 ## S75 — nuls, métrologie et qualification (27 décembre 2026)
