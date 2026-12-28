@@ -1,0 +1,126 @@
+# TLog / UNIVERSAL_LOG — research laboratory
+**One active tool: V3.2.5 software candidate (S68, R3 technical fix). Latest scientific campaign: S81. [Documentation consolidation: S67](docs/s67/README.md).**
+
+[Français](README.md) · [Version history](docs/MONOLITHES.md) · [Experiment index](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## Get started
+
+[Human-readable S81 quickstart](research/S81/E_human/GUIDE_EN.md). Distinguish the active tool and technical candidates.
+
+## Choose what to download
+
+| Purpose | Direct link |
+|---|---|
+| Standalone Python tool (~780 kB) | [V3.2.5 .py](TLog_V3_2_5_Universel_Candidate.py) |
+| Optional starter kit (247 kB) | [Published standalone ZIP](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.5-candidate/TLog_V3_2_5_Candidate_Standalone.zip) · [SHA-256](docs/s68/ASSETS_S68.sha256) |
+| User guide (French) | [V3.2.5 guide](docs/current/GUIDE_V3_2_5_FR.md) |
+| Theory (French) | [Original](theory/TLog_Theorie_Originale.txt) · [V2.4](theory/TLog_Theorie_V24.txt) · [H8 candidate (C1–C8, not adopted, FR)](theory/TLog_Theorie_C1_C8_H8_Candidate_S75.txt) |
+| Complete S66 public historical snapshot | [S66 release](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) · [Pinned ZIP](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/efae97b02e8db79891c33d49a8e00188cff0c6e1) |
+| Results and limits (French) | [S81 report](research/S81/README_S81.md) · [S81 evidence](research/S81/ASSETS.md) · [S80 report](research/S80/README_S80.md) · [S80 evidence](research/S80/ASSETS.md) · [S79 report](research/S79/README_S79.md) · [S79 evidence](research/S79/ASSETS.md) · [S78 report](research/S78/README_S78.md) · [S78 evidence](research/S78/ASSETS.md) · [S77 report](research/S77/README_S77.md) · [S77 evidence](research/S77/ASSETS.md) · [S76 report](research/S76/README_S76.md) · [S76 evidence](research/S76/ASSETS.md) · [S75 report](research/S75/README_S75.md) · [S75 evidence](research/S75/ASSETS.md) · [S74 report](research/S74/README_S74.md) · [S74 evidence](research/S74/ASSETS.md) · [S73 report](research/S73/README_S73.md) · [S73 evidence](research/S73/ASSETS.md) · [S72 report](research/S72/README_S72.md) · [S72 evidence](research/S72/ASSETS.md) · [S71 report](research/S71/README_S71.md) · [S71 evidence](research/S71/ASSETS.md) · [S70 report](research/S70/README_S70.md) · [S70 evidence](research/S70/ASSETS.md) · [S69 report](research/S69/README_S69.md) · [S69 evidence](research/S69/ASSETS.md) · [S66 report](research/S66/README_S66.md) · [S01–S66 synthesis](docs/s67/SYNTHESIS_S01_S66_FR.md) |
+| Replay an experiment | [Index](experiments/INDEX.csv) · [Reproduction](docs/REPRODUCTION.md) · [Data availability](DATA_AVAILABILITY.md) |
+
+No need to clone the full archive. The .py runs directly with Python 3.10+, NumPy and SciPy installed. The optional starter ZIP is not a dependency or a second engine. Older monoliths are historical references.
+
+```sh
+python -m pip install numpy scipy
+python TLog_V3_2_5_Universel_Candidate.py --verify
+python TLog_V3_2_5_Universel_Candidate.py --selftest-unified
+python TLog_V3_2_5_Universel_Candidate.py --help-all
+```
+Tool SHA-256: `e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc`. The original theory texts and formula remain unmodified.
+
+
+**S68 is a software fix, not a new scientific campaign.** Unresolved resolution is refused; raw support cannot invent a cutpoint; blank CSV rows and identical DEV/HELD are checked; Exact4 has an exact-rational decision within a bounded budget and explicit approximate/underflow status beyond it. [Technical report (FR)](docs/s68/README.md) · [Independent R3 audit (FR)](docs/s68/REPORT_R3_FR.md). [Historical V3.2.4](archive/monoliths/TLog_V3_2_4_Universel_Candidate.py) remains unchanged; its [original release](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.4-candidate) remains available.
+
+## S81 — conditional contract, images and human audit
+
+A 2/4 structural documentation checks, C8 risk worsens and C7 null fails; B 4/4 conditional simulated dispersion r4/r5, envelope transfer not guaranteed; C 4/10 sim camera complementary observation gains, deterministic image and +29 no confirmed gain; D/E human audit, three CLI fixes in standalone V3.2.7 candidate and French/English guides. No scientific adoption; active monolith and theory preserved.
+
+[Report](research/S81/README_S81.md) · [Evidence](research/S81/ASSETS.md). Active monolith and original theory preserved.
+
+## S80 — metrology and logarithmic tension foundations
+
+A 2/8 (coverage/order invariance), accuracy gain below margin; B 0/4, conditional logarithmic identity retained; C 0/7, calibrated disagreement no superiority; D 11/11 contrasts and mixed controls in stipulated quartic RG model, sextic favors 3, no universal law. E standalone technical V3.2.6 candidate not active; F DEV-only visualization prototype. V3.2.5 and original theory unchanged.
+
+[Report](research/S80/README_S80.md) · [Evidence](research/S80/ASSETS.md). Active monolith and original theory unchanged.
+
+## S79 — unique contribution of the 29 estimators
+
+A: 4/7 gates, +29 improves three equally enriched rich representations but the simple comparator remains better; B: 1/6, only the named C7 null gate passes; C: 5/17, one geometric F3 Levina–Bickel calibration improvement, shared reference-4 convergence not confirmed; D: physical feasibility across 17 configurations (170 recordings), no +29 gain demonstrated at identical acquisitions. No general adoption; V3.2.5 and theory unchanged.
+
+[Report](research/S79/README_S79.md) · [Evidence](research/S79/ASSETS.md). Monolith and theory unchanged.
+
+## S78 — active experimental design
+
+A: feasibility on 72 physical impacts (216 traces), local 17.79% +29 gain in sensor-only allocation at 4096 points, not replicated across windows (two held configurations). B: 2/5 gates; joint +29 Brier 0.08254→0.02116, adaptive selection not confirmed vs factorial/classical, sensor alias degrades. C: exact counterexample, 9.5% vs 45.5% error depending on calibration. D: 1/9 structural gate, no reference-4 gain. No general adoption; V3.2.5 and theory unchanged.
+
+[Report](research/S78/README_S78.md) · [Evidence](research/S78/ASSETS.md). Monolith and theory unchanged.
+
+## S77 — controlled perturbation response
+
+A 0/5, perturbed acquisition and +29 submargin, unconfirmed gains; post-HELD R1 reporting repair only, frozen predictions unchanged. B 0/6 + 0/3, terminal expansion rare/non-estimable at primary horizon. C 6/6 mixed checks: only joint complementary excitation and sensing identify all three known systems; miscalibration misses 512/512 instabilities. D 1/6 structural: same equilibrium, distinct response. No adoption; preserve C1/C4/C6 distinction, V3.2.5 and H8 unchanged.
+
+[Report](research/S77/README_S77.md) · [Evidence](research/S77/ASSETS.md). Monolith and theory unchanged.
+
+## S76 — chaos, observability and fractals
+
+A 0/4: C6+null-rank direction remains unconfirmed, MaxLyapunov positive even under noise/nonchaos. B 0/6: future expanding phase prediction, no general improvement. C: exact chaos/reset observation alias, complementary sensor detects 493/512 with 15/512 false rejections; calibration context shift yields 493/512 false attributions. D 0/8: same multifractal system has dimensions on both sides of 4, independently varying tangent rates. No detector or new physical class adopted.
+
+[Report](research/S76/README_S76.md) · [Evidence](research/S76/ASSETS.md). Monolith and theory unchanged.
+
+## S75 — null hypotheses and observability
+
+H8 separates named null hypotheses C7 from observability C8. A: identical H7/H8 decisions, 16.67% coverage, stratum-wise false-alert gate fails; B 0/4, 29 fields do not outperform simple features, local descriptive C6 result; C 4/5, miscalibration and non-identifiability counterexamples; D 0/6, same dimension 4 with different dynamics. No adoption or universally justified reference 4. The six dynamic rubrics remain non-exclusive hypotheses.
+
+[Report](research/S75/README_S75.md) · [Evidence](research/S75/ASSETS.md). Monolith and theory unchanged.
+
+## S74 — seven measurement rubrics and falsification
+
+Literal H4/H5/H7 renaming is exactly equivalent at identical input and weights. A 0/4 gates, exact confinement/chaos observation alias; B 1/8 gate for slowing ET, not transition; C-R0 invalidated by column-order defect, C-R1 2/4 on a fresh reserve (acquisition, not H7 specificity). D 29-field metrology registry and 754 analytical checks. H8 null/metrology split is proposed, not tested. No universal threshold, physical class or monolith adoption.
+
+[Report](research/S74/README_S74.md) · [Evidence](research/S74/ASSETS.md). Monolith and theory unchanged.
+
+## S73 — observability and complementary acquisition
+
+Complementary acquisition can resolve exact aliasing (M), and improves local scores in models A/C; A fails false-alert precision and C only passes 2/4 reference-4 criteria. B passes 0/4 prospective gates despite local descriptive gains on chaos/complexity. D persistence wins 141/144 comparisons with one unconfirmed local Ridge exception. No universal gain, new class or threshold 4 established.
+
+[Report](research/S73/README_S73.md) · [Evidence](research/S73/ASSETS.md). Monolith and theory unchanged.
+
+## S72 — nonlinear pathways and transitions
+
+Controlled pathways exhibit detours, bypasses and censored passages: A and B do not establish a universal linear order. A passes 0/8 gates (336 main and 36 alias batteries); B passes 0/4, directed pairs and triples do not outperform simple axes, and H5's .000004891 gain over H4 is below its .005 margin. C passes 0/4; changing cadence can erase or reverse an observed orientation, while triplet dependencies may be invisible pairwise. D's three prospective composites are non-estimable (no h64 passage in DEV); 0/8 equivalence tests at known control transitions support reference 4. No new regime, imposed order, universal chaos/complexity class or reference is established. Original C4 remains intact; null is a qualification, not a phase.
+
+[Report (FR)](research/S72/README_S72.md) · [Analytical witnesses](research/S72/S72_EXACT_WITNESSES.json) · [Planned evidence](research/S72/ASSETS.md). Original C4, V3.2.5, theory and historical tests unchanged.
+
+## S71 — complexity, chaos, criticality and qualification
+
+The 29 fields show two local prespecified gains in S71-A for constructed bounded chaos and divergence (ExtraTrees), not an autonomous chaos class or T_log-specific benefit. S71-B-R1 passes 0/4 gates; structural complexity, information rate, criticality and chaos do not automatically form an exclusive order. S71-C finds a local H5 gain of .002392 over H4, below the .005 margin, without global false-positive qualification. S71-D-R1 passes 2/10 local method equivalence gates, not accuracy/calibration; reference 4 is not universal. H5 partitions differ, the original C4 remains intact, and a null/qualification is not a regime. B-R1's audit notes that squared block weights 4 vs 5 do not isolate topology alone. Recovery limitations after the cloud interruption are explicit.
+
+[Report (FR)](research/S71/README_S71.md) · [Recovery provenance](research/S71/RECOVERY_INDEX_FR.md) · [Published evidence](research/S71/ASSETS.md) · [Audit notes (FR)](research/S71/AUDIT_NOTES_FR.md). Original C4, V3.2.5, theory and historical tests unchanged.
+
+## S70 — rotation, oscillations and dynamic families
+
+The synthetic rotational banks distinguish confinement, finite amplification, rotation and transitions. A passes 2/8 gates for recognition of finite expansion, not future forecasting; B passes 0/3 criticality gates, C establishes neither class nor direction specificity, D passes 0/4 prospective gates, and E passes 0/12. E shows that 36/48 globally bounded systems amplify at a finite horizon in the declared metric, and identical observations can precede different confinement outcomes. The 29 fields, typed estimand families and C1–C4 are investigated separately with availability, additions/removals and orientations; no new physical class, causality or universal reference 4 is established.
+
+[Report and limits (FR)](research/S70/README_S70.md) · [Published evidence](research/S70/ASSETS.md). V3.2.5, theory and historical tests unchanged.
+
+## S69 — decisive test
+
+The main D test passes none of its three prespecified gates: separated 29-field representations do not beat Katz, complementary AB acquisition does not beat the best equal-budget fixed sensor B256, and reference 4/logarithm fails the required gain. The geometric and prospective tests expose support and sign sensitivity; E passes 0/4 gates, A cannot certify a 5% global false-positive rate. Recovery of four imposed laws in C (12/12 subcriteria) is a positive protocol control, not physical validation. Two constructed dynamics at D=4 have different exponents and LB signs opposite to the naive interpretation.
+
+[Report and limits (FR)](research/S69/README_S69.md) · [Published evidence](research/S69/ASSETS.md). V3.2.5, theory and historical tests unchanged.
+
+## Evidence and limitations
+TagPrint / FindPrint's project investigates `T_log(n,d)=(d−4)ln(n)`, calibrated estimator disagreement and observation qualification. Its four historical classes are saturation, criticality, divergence and null/reference. The 29 fields have heterogeneous estimands; their differences are not automatically independent information. At fixed d, n>1 cannot change the sign; at fixed n, the score is a transformation of d.
+
+Software tests, conditional analytical results, local gains and independent empirical replication are separate evidence levels. A universal reference 4, a new physical regime, causation and general superiority have not been established. S66 found a local geometric accuracy advantage for TwoNN but insufficient classification near 4; the dynamic reference test passed 0/139 prespecified gates. Temporal averages and extra measurements affect observations; neither is universally advantageous.
+
+**S67 is a consolidation, not a new experimental result.** [Scientific synthesis (FR)](docs/s67/SYNTHESIS_S01_S66_FR.md) · [Original S67 protocol, executed in S69-D (FR)](docs/s67/PROTOCOL_DECISIVE_FR.md) · [Repository map (FR)](docs/s67/REPOSITORY_MAP_FR.md).
+
+## Provenance
+The public selection is **partially replayable**, not exhaustively reproducible. Some historical inputs are absent or privately held; individual data are not automatically redistributable. Negative results, failures and provenance exceptions remain visible. S66 files were reconstructed after a cloud interruption and verified with explicitly qualified comparisons.
+[Manifest](MANIFEST_PUBLICATION.sha256) · [Attribution](ATTRIBUTIONS.md) · [Changelog](CHANGELOG.md) · [Historical S66 documentation](https://github.com/FindPrint/TLog-Research-Archive/blob/efae97b02e8db79891c33d49a8e00188cff0c6e1/README.en.md).
+
+Exploratory research, not peer-reviewed; no validated diagnostic, therapeutic or high-stakes use.
+
+**S67 layout:** one active tool, historical sources separate, 215 research ZIPs accessible at the pinned commit without duplicate uploads. [Evidence catalogue](research/INDEX.md) · [Implementation and limits](docs/s67/MIGRATION_IMPLEMENTATION_FR.md).

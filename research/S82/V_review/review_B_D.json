@@ -1,0 +1,380 @@
+{
+  "B": {
+    "gains": [
+      -0.06702422725007404,
+      0.608232487611344,
+      0.4283508352454923,
+      0.42945623003677524,
+      -0.16341171798718043,
+      0.03621949666947164
+    ],
+    "gates": [
+      false,
+      true,
+      false,
+      true,
+      false,
+      false,
+      true
+    ],
+    "holm": [
+      1,
+      0.0006000000000000001,
+      0.05,
+      0.0006000000000000001,
+      1,
+      0.20130000000000003
+    ],
+    "n_groups": 90,
+    "novel_torus_r4_gain": -0.27831692360466415,
+    "null_FP": 1,
+    "null_n": 64,
+    "null_upper": 0.08334101600094265
+  },
+  "D": {
+    "R0_signflip_unit_error": true,
+    "R1_G3_pass": false,
+    "R1_postheld_corrected_cells": [
+      {
+        "CI95": [
+          -0.031206153152369135,
+          0.025895560958723085
+        ],
+        "H": 64,
+        "W": 64,
+        "gain": -0.002648518753439562,
+        "holm_R0": 1,
+        "holm_normalized_R1": 1,
+        "method": "Ridge",
+        "min_family_gain": -3.5361133314397435,
+        "n": 160,
+        "p_R0": 0.4978,
+        "p_normalized_R1": 0.5658,
+        "pass_R0": false,
+        "pass_R1": false
+      },
+      {
+        "CI95": [
+          0.006377373764054606,
+          0.04469232146691922
+        ],
+        "H": 64,
+        "W": 64,
+        "gain": 0.025442053985965662,
+        "holm_R0": 1,
+        "holm_normalized_R1": 0.1122,
+        "method": "ExtraTrees",
+        "min_family_gain": -0.0233927489737641,
+        "n": 160,
+        "p_R0": 0.4908,
+        "p_normalized_R1": 0.0066,
+        "pass_R0": false,
+        "pass_R1": false
+      },
+      {
+        "CI95": [
+          -0.02452885207362881,
+          0.03269556117280289
+        ],
+        "H": 128,
+        "W": 64,
+        "gain": 0.0037132097483658978,
+        "holm_R0": 1,
+        "holm_normalized_R1": 1,
+        "method": "Ridge",
+        "min_family_gain": -5.458737146291678,
+        "n": 160,
+        "p_R0": 0.5035,
+        "p_normalized_R1": 0.4028,
+        "pass_R0": false,
+        "pass_R1": false
+      },
+      {
+        "CI95": [
+          -0.0011854261416533018,
+          0.046985515946278936
+        ],
+        "H": 128,
+        "W": 64,
+        "gain": 0.022435277871189464,
+        "holm_R0": 1,
+        "holm_normalized_R1": 0.4785,
+        "method": "ExtraTrees",
+        "min_family_gain": -0.09328792572021506,
+        "n": 160,
+        "p_R0": 0.4878,
+        "p_normalized_R1": 0.0319,
+        "pass_R0": false,
+        "pass_R1": false
+      },
+      {
+        "CI95": [
+          -0.018165656184977685,
+          0.04182560061379485
+        ],
+        "H": 256,
+        "W": 64,
+        "gain": 0.011720174794275978,
+        "holm_R0": 1,
+        "holm_normalized_R1": 1,
+        "method": "Ridge",
+        "min_family_gain": -8.874137324322197,
+        "n": 160,
+        "p_R0": 0.4912,
+        "p_normalized_R1": 0.2216,
+        "pass_R0": false,
+        "pass_R1": false
+      },
+      {
+        "CI95": [
+          0.01032512817237278,
+          0.08000814341248744
+        ],
+        "H": 256,
+        "W": 64,
+        "gain": 0.0442279386219248,
+        "holm_R0": 1,
+        "holm_normalized_R1": 0.10980000000000001,
+        "method": "ExtraTrees",
+        "min_family_gain": -0.13363448561283628,
+        "n": 160,
+        "p_R0": 0.4952,
+        "p_normalized_R1": 0.0061,
+        "pass_R0": false,
+        "pass_R1": false
+      },
+      {
+        "CI95": [
+          -0.09730466205872765,
+          -0.004349798344243701
+        ],
+        "H": 64,
+        "W": 128,
+        "gain": -0.05049133382239257,
+        "holm_R0": 1,
+        "holm_normalized_R1": 1,
+        "method": "Ridge",
+        "min_family_gain": -16.54821820152636,
+        "n": 160,
+        "p_R0": 0.5123,
+        "p_normalized_R1": 0.9779,
+        "pass_R0": false,
+        "pass_R1": false
+      },
+      {
+        "CI95": [
+          -0.0577578843001164,
+          0.00749459755154713
+        ],
+        "H": 64,
+        "W": 128,
+        "gain": -0.025311917522954253,
+        "holm_R0": 1,
+        "holm_normalized_R1": 1,
+        "method": "ExtraTrees",
+        "min_family_gain": -0.14145083626971458,
+        "n": 160,
+        "p_R0": 0.5046,
+        "p_normalized_R1": 0.9322,
+        "pass_R0": false,
+        "pass_R1": false
+      },
+      {
+        "CI95": [
+          -0.08866420885206878,
+          0.010858390307244786
+        ],
+        "H": 128,
+        "W": 128,
+        "gain": -0.037584771009820904,
+        "holm_R0": 1,
+        "holm_normalized_R1": 1,
+        "method": "Ridge",
+        "min_family_gain": -15.618450286143496,
+        "n": 160,
+        "p_R0": 0.5105,
+        "p_normalized_R1": 0.938,
+        "pass_R0": false,
+        "pass_R1": false
+      },
+      {
+        "CI95": [
+          -0.0562305278376911,
+          0.009368420954683522
+        ],
+        "H": 128,
+        "W": 128,
+        "gain": -0.0235509344089006,
+        "holm_R0": 1,
+        "holm_normalized_R1": 1,
+        "method": "ExtraTrees",
+        "min_family_gain": -0.34669898429112156,
+        "n": 160,
+        "p_R0": 0.5122,
+        "p_normalized_R1": 0.9238,
+        "pass_R0": false,
+        "pass_R1": false
+      },
+      {
+        "CI95": [
+          -0.06718930712526801,
+          0.019396984479442242
+        ],
+        "H": 256,
+        "W": 128,
+        "gain": -0.02396886332418494,
+        "holm_R0": 1,
+        "holm_normalized_R1": 1,
+        "method": "Ridge",
+        "min_family_gain": -9.151307048931422,
+        "n": 160,
+        "p_R0": 0.5025,
+        "p_normalized_R1": 0.8597,
+        "pass_R0": false,
+        "pass_R1": false
+      },
+      {
+        "CI95": [
+          -0.05102887458403117,
+          0.013685421274106343
+        ],
+        "H": 256,
+        "W": 128,
+        "gain": -0.019298980774341216,
+        "holm_R0": 1,
+        "holm_normalized_R1": 1,
+        "method": "ExtraTrees",
+        "min_family_gain": -0.31054372949861697,
+        "n": 160,
+        "p_R0": 0.5061,
+        "p_normalized_R1": 0.8734,
+        "pass_R0": false,
+        "pass_R1": false
+      },
+      {
+        "CI95": [
+          -0.039003951397658145,
+          0.09697199569106074
+        ],
+        "H": 64,
+        "W": 256,
+        "gain": 0.03079551326942422,
+        "holm_R0": 1,
+        "holm_normalized_R1": 1,
+        "method": "Ridge",
+        "min_family_gain": -25.772068285801254,
+        "n": 160,
+        "p_R0": 0.4946,
+        "p_normalized_R1": 0.1881,
+        "pass_R0": false,
+        "pass_R1": false
+      },
+      {
+        "CI95": [
+          0.005835114898262366,
+          0.06184691309809804
+        ],
+        "H": 64,
+        "W": 256,
+        "gain": 0.03430306283360322,
+        "holm_R0": 1,
+        "holm_normalized_R1": 0.1744,
+        "method": "ExtraTrees",
+        "min_family_gain": -0.10160038414852597,
+        "n": 160,
+        "p_R0": 0.4963,
+        "p_normalized_R1": 0.0109,
+        "pass_R0": false,
+        "pass_R1": false
+      },
+      {
+        "CI95": [
+          -0.04498746503384437,
+          0.08180091638408094
+        ],
+        "H": 128,
+        "W": 256,
+        "gain": 0.01604171700908457,
+        "holm_R0": 1,
+        "holm_normalized_R1": 1,
+        "method": "Ridge",
+        "min_family_gain": -22.591413566265377,
+        "n": 160,
+        "p_R0": 0.5012,
+        "p_normalized_R1": 0.3177,
+        "pass_R0": false,
+        "pass_R1": false
+      },
+      {
+        "CI95": [
+          -0.025621972817276156,
+          0.033572949215607516
+        ],
+        "H": 128,
+        "W": 256,
+        "gain": 0.0040535027329038605,
+        "holm_R0": 1,
+        "holm_normalized_R1": 1,
+        "method": "ExtraTrees",
+        "min_family_gain": -0.12384344780983617,
+        "n": 160,
+        "p_R0": 0.4941,
+        "p_normalized_R1": 0.3889,
+        "pass_R0": false,
+        "pass_R1": false
+      },
+      {
+        "CI95": [
+          -0.02019878915636998,
+          0.08593316078875783
+        ],
+        "H": 256,
+        "W": 256,
+        "gain": 0.034067942110363326,
+        "holm_R0": 1,
+        "holm_normalized_R1": 1,
+        "method": "Ridge",
+        "min_family_gain": -22.17563174392576,
+        "n": 160,
+        "p_R0": 0.5041,
+        "p_normalized_R1": 0.1094,
+        "pass_R0": false,
+        "pass_R1": false
+      },
+      {
+        "CI95": [
+          -0.02719521252537857,
+          0.026011969134749235
+        ],
+        "H": 256,
+        "W": 256,
+        "gain": -0.0010615454642115274,
+        "holm_R0": 1,
+        "holm_normalized_R1": 1,
+        "method": "ExtraTrees",
+        "min_family_gain": -0.11606541368008405,
+        "n": 160,
+        "p_R0": 0.5004,
+        "p_normalized_R1": 0.5308,
+        "pass_R0": false,
+        "pass_R1": false
+      }
+    ],
+    "aliases": 864,
+    "gates": {
+      "G1_nominal_stable": true,
+      "G2_new_interaction": false,
+      "G3_predictive": false,
+      "G4_C7": false,
+      "G5_C8": true,
+      "G6_alias": true
+    },
+    "hidden_bias_admitted": 37,
+    "hidden_bias_mae": 1.2505208202019609,
+    "max_predictive_gain": 0.0442279386219248,
+    "mixture_TP": 39,
+    "nominal_FP": 13
+  },
+  "assertions": 32768,
+  "pass_arithmetic": true
+}

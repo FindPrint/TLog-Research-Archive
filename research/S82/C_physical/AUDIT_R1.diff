@@ -1,0 +1,11 @@
+--- audit.py	2026-12-28 13:19:56.640598496 -0500
++++ audit_r1.py	2026-12-28 13:19:56.650390152 -0500
+@@ -31,7 +31,7 @@
+     yy,x=parse_alt(raw);distance=np.abs(x-source)
+     X=phase_calc(yy[:,500:],r['f_hz']); N=phase_calc(yy[:,:500],r['f_hz'])
+     s=float(np.median(np.abs(X)/np.maximum(np.abs(N),1e-100)))
+-    K=np.array([i/400 for i in range(10,581)])
++    K=np.array([i*.0025 for i in range(10,581)])
+     phi=np.angle(X)
+     d=phi[:,None]+distance[:,None]*K[None,:]
+     curve=np.hypot(np.mean(np.cos(d),axis=0),np.mean(np.sin(d),axis=0))

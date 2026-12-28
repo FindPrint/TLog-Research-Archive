@@ -1,6 +1,10 @@
+# Releases — S82
+
+[Preuves S82](../research/S82/ASSETS.md) : release prévue après vérification, tag `s82-dimensional-calibration-evidence`. Monolithe actif, candidate et théorie intacts. [Conservation du parent S81](s82/PRESERVATION_S81.json) · [ZIP S81](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/e987876690f0fee049b58c508a4b7662e0d5f00f).
+
 # Releases — S81
 
-[Preuves S81](../research/S81/ASSETS.md) : release prévue après vérification, tag `s81-conditional-contract-visual-human-audit`. Monolithe actif et texte original intacts. [Conservation du parent S80](s81/PRESERVATION_S80.json) · [ZIP S80](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/80e1bad8337377ca4e6b7f5929a16ac533dd0461).
+[Preuves S81](../research/S81/ASSETS.md) : release publiée et vérifiée, tag `s81-conditional-contract-visual-human-audit`. Monolithe actif et texte original intacts. [Conservation du parent S80](s81/PRESERVATION_S80.json) · [ZIP S80](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/80e1bad8337377ca4e6b7f5929a16ac533dd0461).
 
 # Releases — S80
 

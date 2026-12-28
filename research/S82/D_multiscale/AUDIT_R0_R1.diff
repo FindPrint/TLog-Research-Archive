@@ -1,0 +1,22 @@
+--- audit_outputs_R0.py	2026-12-28 13:22:32.764232124 -0500
++++ audit_outputs.py	2026-12-28 13:22:32.868075063 -0500
+@@ -97,16 +97,16 @@
+     ck(bool(nr==72 and c8['clean_available']/c8['clean_n']>=.95)==c8['pass'],'C8 gate')
+     equal_pred=0; equal_feat=0
+     for i in range(24):
+-        a=f'06-{i:04d}-future2';b=f'06-{i:04d}-future6'; ck(gm[a]['input_sha256']==gm[b]['input_sha256'],'alias sha')
++        gid_a=f'06-{i:04d}-future2';gid_b=f'06-{i:04d}-future6'; ck(gm[gid_a]['input_sha256']==gm[gid_b]['input_sha256'],'alias sha')
+         yes=True
+         for w in [64,128,256]:
+             for n,s in [(32,False),(64,False),(128,False),(64,True)]:
+-                aa={k:v for k,v in fi[(a,w,n,s)].items() if k!='id'}; bb={k:v for k,v in fi[(b,w,n,s)].items() if k!='id'}
++                aa={k:v for k,v in fi[(gid_a,w,n,s)].items() if k!='id'}; bb={k:v for k,v in fi[(gid_b,w,n,s)].items() if k!='id'}
+                 yes=yes and aa==bb
+             for h in [64,128,256]:
+                 for m in ['Ridge','ExtraTrees']:
+                     for rep in ['simple','enhanced']:
+-                        r1=pi[(a,w,h,m,rep)];r2=pi[(b,w,h,m,rep)]
++                        r1=pi[(gid_a,w,h,m,rep)];r2=pi[(gid_b,w,h,m,rep)]
+                         equal_pred+=int(r1['pred']==r2['pred'])
+                         ck(r1['true']==2 and r2['true']==6,'alias different truths')
+         equal_feat+=int(yes)
