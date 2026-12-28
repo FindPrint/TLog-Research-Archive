@@ -1,0 +1,23 @@
+# S83-V — Protocole de revue logicielle indépendante (avant réception de V3.3)
+
+Objet : vérification contradictoire de l'outil autonome et des nouvelles routes explicites, sans essai d'efficacité scientifique ni promotion de version. Parent gelé V3.2.7 candidate, SHA-256 c4e57f77765be01bc916511a8594363372b2fee77524cb815d8f1f5c23a5bdd7. Les deux routes envisagées sont `--detrend` et `--calibrate-flow`. Toute adaptation des noms de champs de sortie est documentée sans modifier les prédicats ou les jeux de données.
+
+## Architecture et non-régression
+- AST : comptage des définitions globales et recherche de doublons introduits; comparaison de toute ancienne fonction et classe, seul l'adaptateur d'interface/manifestage/tests/dispatch devant être modifié; aucun changement d'ancienne fonction scientifique. Registres historiques F1/F2/F3 identiques, aucune route existante remplacée, nouveau nom de route enregistré au plus une fois.
+- Comparaison exacte des deux chaînes théoriques embarquées; calcul indépendant du sceau de fichier canonique, vérification du manifeste des sections, et identité SHA brute avec l'artefact annoncé.
+- Copie en répertoire isolé d'un seul fichier, exécution CLI (PYTHONNOUSERSITE, pas de répertoire de campagne). `--verify`, `--capabilities`, `--help-all`, aides des routes, JSON strict sans NaN/Infinity ni doublons. Anciennes commandes sur déterministes : qualification native, batterie native/F3, géométrie directe, prospectif. Comparaison après retrait uniquement de métadonnées de version, fichier, durée clairement nommées.
+- Entrées inexistantes/malformées, alias entrée-sortie (nom identique, lien physique, lien symbolique), alias code-sortie. Réponse explicite, absence de traceback et d'écrasement.
+
+## Détrendage (jeux originaux de la revue)
+- Affine pur sur axe déclaré : pente connue et résidu nul selon tolérance numérique; affine + sinusoïde : vérifier point par point x = tendance + résidu, même support brut/transformé (pas de compaction ni d'invention de valeurs). Nuls fournis : même transformation/masque, pas de p-value mécanique.
+- Pour chaque fenêtre, comparaison de la régression analytique via sommes centrées en float64 sur le préfixe/fenêtre effectivement autorisé; vérifier que les résultats antérieurs sont identiques après suffixe très différent, y compris changement d'ordre de grandeur et d'étendue; les sorties rétrospectives conservent cette étiquette et ne sont pas présentées comme causales.
+- Déclaration méthode/ordre/axe/unité/clock vérifiable; irrégularité et trous : refus ou segmentation explicite selon contrat, jamais compaction; tester axe dupliqué, décroissant, trou de mesure, sortie de résolution, dépassement de représentation (notamment 2^53), n trop court, grand offset avec petite variance et nulls incompatibles.
+- Rejeu via CLI JSON et CSV (même fixture) et comparaison des valeurs; refus des données invalides/incomplètes, collision écriture, champs inattendus, valeurs IEEE non finies. Pas d'adoption automatique d'une métrique ou d'un nul.
+
+## Calibration conditionnelle du flot scalaire
+- Données déterministes positives calculées par solution analytique de du/dℓ = c(dc-D)u - a u², avec c=0,7, dc=3,4, a=0,35, D variable et u0 variable. Train et holdout groupes distincts; réserves de D et d'échelle; origine, unité, interaction et observables déclarées. Vérifier que les coefficients sont estimés librement, non imposés à 4, prédictions hors échantillon exactes au niveau du bruit numérique, référence et D présentés comme conditionnels au modèle.
+- Tester D unique, conception confondue (u proportionnel à D), groupes train/holdout en collision, couplages non positifs, nuls, b non croissant ou répété, unités/axes non déclarés, geometry_independent false, origine/interaction contradictoire, couplage masqué ou lissé déclaré non brut. Tester holdout délibérément incompatible; aucune qualification physique automatique ni choix arbitraire de D. Un refus explicite ou un état non estimable est préférable à une sortie forcée.
+- Test cible optionnelle et limite mathématique: deux d géométriques sans provenance/indépendance ne déclenchent aucune calibration physique; modèles et résultats gardés distincts, d_c libre n'est pas un nouvel estimand géométrique universel.
+- CLI strict UTF-8/JSON; adversaires: clés dupliquées, NaN/Infinity, données tronquées, alias, route inconnue, erreur explicite. Tester le mécanisme de seuils de garde choisi sans réajuster sur holdout.
+
+Tous les tests sont des contrôles logiciels et la candidate reste distincte. Les résultats négatifs sont conservés. L'exécution dans un environnement particulier n'établit pas une portabilité exhaustive ni une validité expérimentale des modèles.

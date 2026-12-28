@@ -1,0 +1,3542 @@
+{
+  "macro": {
+    "ols_residual": {
+      "BoxCounting": {
+        "class": "C1",
+        "quantity": "box_occupancy_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "CorrelationD2": {
+        "class": "C2",
+        "quantity": "finite_scale_correlation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "DFA_Dim": {
+        "class": "C1",
+        "quantity": "conditional_fGn_fBm_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "FisherInfo": {
+        "class": "C2",
+        "quantity": "histogram_fisher_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "GraphDimension": {
+        "class": "C3",
+        "quantity": "graph_neighborhood_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Higuchi": {
+        "class": "C1",
+        "quantity": "curve_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Hurst": {
+        "class": "C4",
+        "quantity": "conditional_memory_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "HurstRS_Raw": {
+        "class": "C4",
+        "quantity": "rescaled_range_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "InformationD1": {
+        "class": "C2",
+        "quantity": "local_log_mass_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Katz": {
+        "class": "C1",
+        "quantity": "curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LZ76_Witness": {
+        "class": "C3",
+        "quantity": "normalized_binary_dictionary_complexity",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LevinaBickel": {
+        "class": "C3",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LocalPCA": {
+        "class": "C3",
+        "quantity": "median_local_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MFA_Dim": {
+        "class": "C3",
+        "quantity": "partitioned_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MaxLyapunov": {
+        "class": "C4",
+        "quantity": "local_log_separation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "per_sample_step"
+      },
+      "MultifractalDeltaAlpha": {
+        "class": "C4",
+        "quantity": "mfdfa_width_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "PCAIntrinsic95": {
+        "class": "C3",
+        "quantity": "fractional_component_count_proxy_at_95pct",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "PermutationEntropy": {
+        "class": "C1",
+        "quantity": "normalized_ordinal_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Petrosian": {
+        "class": "C1",
+        "quantity": "sign_transition_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SampleEn": {
+        "class": "C4",
+        "quantity": "sample_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "nats"
+      },
+      "Sevcik": {
+        "class": "C1",
+        "quantity": "normalized_curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SingularityFmax": {
+        "class": "C4",
+        "quantity": "mfdfa_peak_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralBeta": {
+        "class": "C4",
+        "quantity": "spectral_slope_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimension": {
+        "class": "C4",
+        "quantity": "conditional_fBm_spectral_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 1,
+          "NON_ESTIMABLE": 107
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimensionBruteInfo": {
+        "class": "C4",
+        "quantity": "algebraic_spectral_transform_not_physical",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralR2": {
+        "class": "C4",
+        "quantity": "spectral_fit_quality",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralRegime": {
+        "class": "C4",
+        "quantity": "spectral_fit_category",
+        "statuses": {
+          "AVAILABLE_CATEGORY": 108
+        },
+        "unit": "categorical"
+      },
+      "TwoNN": {
+        "class": "C2",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "VisibilityGraph": {
+        "class": "C2",
+        "quantity": "clipped_degree_tail_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      }
+    },
+    "ols_trend": {
+      "BoxCounting": {
+        "class": "C1",
+        "quantity": "box_occupancy_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "CorrelationD2": {
+        "class": "C2",
+        "quantity": "finite_scale_correlation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "DFA_Dim": {
+        "class": "C1",
+        "quantity": "conditional_fGn_fBm_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "FisherInfo": {
+        "class": "C2",
+        "quantity": "histogram_fisher_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "GraphDimension": {
+        "class": "C3",
+        "quantity": "graph_neighborhood_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Higuchi": {
+        "class": "C1",
+        "quantity": "curve_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Hurst": {
+        "class": "C4",
+        "quantity": "conditional_memory_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "HurstRS_Raw": {
+        "class": "C4",
+        "quantity": "rescaled_range_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "InformationD1": {
+        "class": "C2",
+        "quantity": "local_log_mass_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Katz": {
+        "class": "C1",
+        "quantity": "curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LZ76_Witness": {
+        "class": "C3",
+        "quantity": "normalized_binary_dictionary_complexity",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LevinaBickel": {
+        "class": "C3",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LocalPCA": {
+        "class": "C3",
+        "quantity": "median_local_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MFA_Dim": {
+        "class": "C3",
+        "quantity": "partitioned_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MaxLyapunov": {
+        "class": "C4",
+        "quantity": "local_log_separation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "per_sample_step"
+      },
+      "MultifractalDeltaAlpha": {
+        "class": "C4",
+        "quantity": "mfdfa_width_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "PCAIntrinsic95": {
+        "class": "C3",
+        "quantity": "fractional_component_count_proxy_at_95pct",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "PermutationEntropy": {
+        "class": "C1",
+        "quantity": "normalized_ordinal_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Petrosian": {
+        "class": "C1",
+        "quantity": "sign_transition_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SampleEn": {
+        "class": "C4",
+        "quantity": "sample_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "nats"
+      },
+      "Sevcik": {
+        "class": "C1",
+        "quantity": "normalized_curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SingularityFmax": {
+        "class": "C4",
+        "quantity": "mfdfa_peak_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralBeta": {
+        "class": "C4",
+        "quantity": "spectral_slope_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimension": {
+        "class": "C4",
+        "quantity": "conditional_fBm_spectral_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 65,
+          "NON_ESTIMABLE": 43
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimensionBruteInfo": {
+        "class": "C4",
+        "quantity": "algebraic_spectral_transform_not_physical",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralR2": {
+        "class": "C4",
+        "quantity": "spectral_fit_quality",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralRegime": {
+        "class": "C4",
+        "quantity": "spectral_fit_category",
+        "statuses": {
+          "AVAILABLE_CATEGORY": 108
+        },
+        "unit": "categorical"
+      },
+      "TwoNN": {
+        "class": "C2",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "VisibilityGraph": {
+        "class": "C2",
+        "quantity": "clipped_degree_tail_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      }
+    },
+    "raw": {
+      "BoxCounting": {
+        "class": "C1",
+        "quantity": "box_occupancy_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "CorrelationD2": {
+        "class": "C2",
+        "quantity": "finite_scale_correlation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "DFA_Dim": {
+        "class": "C1",
+        "quantity": "conditional_fGn_fBm_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "FisherInfo": {
+        "class": "C2",
+        "quantity": "histogram_fisher_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "GraphDimension": {
+        "class": "C3",
+        "quantity": "graph_neighborhood_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Higuchi": {
+        "class": "C1",
+        "quantity": "curve_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Hurst": {
+        "class": "C4",
+        "quantity": "conditional_memory_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "HurstRS_Raw": {
+        "class": "C4",
+        "quantity": "rescaled_range_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "InformationD1": {
+        "class": "C2",
+        "quantity": "local_log_mass_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Katz": {
+        "class": "C1",
+        "quantity": "curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LZ76_Witness": {
+        "class": "C3",
+        "quantity": "normalized_binary_dictionary_complexity",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LevinaBickel": {
+        "class": "C3",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LocalPCA": {
+        "class": "C3",
+        "quantity": "median_local_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MFA_Dim": {
+        "class": "C3",
+        "quantity": "partitioned_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MaxLyapunov": {
+        "class": "C4",
+        "quantity": "local_log_separation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "per_sample_step"
+      },
+      "MultifractalDeltaAlpha": {
+        "class": "C4",
+        "quantity": "mfdfa_width_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "PCAIntrinsic95": {
+        "class": "C3",
+        "quantity": "fractional_component_count_proxy_at_95pct",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "PermutationEntropy": {
+        "class": "C1",
+        "quantity": "normalized_ordinal_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Petrosian": {
+        "class": "C1",
+        "quantity": "sign_transition_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SampleEn": {
+        "class": "C4",
+        "quantity": "sample_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "nats"
+      },
+      "Sevcik": {
+        "class": "C1",
+        "quantity": "normalized_curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SingularityFmax": {
+        "class": "C4",
+        "quantity": "mfdfa_peak_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralBeta": {
+        "class": "C4",
+        "quantity": "spectral_slope_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimension": {
+        "class": "C4",
+        "quantity": "conditional_fBm_spectral_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 2,
+          "NON_ESTIMABLE": 106
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimensionBruteInfo": {
+        "class": "C4",
+        "quantity": "algebraic_spectral_transform_not_physical",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralR2": {
+        "class": "C4",
+        "quantity": "spectral_fit_quality",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralRegime": {
+        "class": "C4",
+        "quantity": "spectral_fit_category",
+        "statuses": {
+          "AVAILABLE_CATEGORY": 108
+        },
+        "unit": "categorical"
+      },
+      "TwoNN": {
+        "class": "C2",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "VisibilityGraph": {
+        "class": "C2",
+        "quantity": "clipped_degree_tail_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      }
+    },
+    "robust_residual": {
+      "BoxCounting": {
+        "class": "C1",
+        "quantity": "box_occupancy_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "CorrelationD2": {
+        "class": "C2",
+        "quantity": "finite_scale_correlation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "DFA_Dim": {
+        "class": "C1",
+        "quantity": "conditional_fGn_fBm_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "FisherInfo": {
+        "class": "C2",
+        "quantity": "histogram_fisher_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "GraphDimension": {
+        "class": "C3",
+        "quantity": "graph_neighborhood_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Higuchi": {
+        "class": "C1",
+        "quantity": "curve_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Hurst": {
+        "class": "C4",
+        "quantity": "conditional_memory_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "HurstRS_Raw": {
+        "class": "C4",
+        "quantity": "rescaled_range_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "InformationD1": {
+        "class": "C2",
+        "quantity": "local_log_mass_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Katz": {
+        "class": "C1",
+        "quantity": "curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LZ76_Witness": {
+        "class": "C3",
+        "quantity": "normalized_binary_dictionary_complexity",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LevinaBickel": {
+        "class": "C3",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LocalPCA": {
+        "class": "C3",
+        "quantity": "median_local_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MFA_Dim": {
+        "class": "C3",
+        "quantity": "partitioned_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MaxLyapunov": {
+        "class": "C4",
+        "quantity": "local_log_separation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "per_sample_step"
+      },
+      "MultifractalDeltaAlpha": {
+        "class": "C4",
+        "quantity": "mfdfa_width_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "PCAIntrinsic95": {
+        "class": "C3",
+        "quantity": "fractional_component_count_proxy_at_95pct",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "PermutationEntropy": {
+        "class": "C1",
+        "quantity": "normalized_ordinal_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Petrosian": {
+        "class": "C1",
+        "quantity": "sign_transition_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SampleEn": {
+        "class": "C4",
+        "quantity": "sample_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "nats"
+      },
+      "Sevcik": {
+        "class": "C1",
+        "quantity": "normalized_curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SingularityFmax": {
+        "class": "C4",
+        "quantity": "mfdfa_peak_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralBeta": {
+        "class": "C4",
+        "quantity": "spectral_slope_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimension": {
+        "class": "C4",
+        "quantity": "conditional_fBm_spectral_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 1,
+          "NON_ESTIMABLE": 107
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimensionBruteInfo": {
+        "class": "C4",
+        "quantity": "algebraic_spectral_transform_not_physical",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralR2": {
+        "class": "C4",
+        "quantity": "spectral_fit_quality",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralRegime": {
+        "class": "C4",
+        "quantity": "spectral_fit_category",
+        "statuses": {
+          "AVAILABLE_CATEGORY": 108
+        },
+        "unit": "categorical"
+      },
+      "TwoNN": {
+        "class": "C2",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "VisibilityGraph": {
+        "class": "C2",
+        "quantity": "clipped_degree_tail_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      }
+    },
+    "robust_trend": {
+      "BoxCounting": {
+        "class": "C1",
+        "quantity": "box_occupancy_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "CorrelationD2": {
+        "class": "C2",
+        "quantity": "finite_scale_correlation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "DFA_Dim": {
+        "class": "C1",
+        "quantity": "conditional_fGn_fBm_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "FisherInfo": {
+        "class": "C2",
+        "quantity": "histogram_fisher_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "GraphDimension": {
+        "class": "C3",
+        "quantity": "graph_neighborhood_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Higuchi": {
+        "class": "C1",
+        "quantity": "curve_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Hurst": {
+        "class": "C4",
+        "quantity": "conditional_memory_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "HurstRS_Raw": {
+        "class": "C4",
+        "quantity": "rescaled_range_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "InformationD1": {
+        "class": "C2",
+        "quantity": "local_log_mass_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Katz": {
+        "class": "C1",
+        "quantity": "curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LZ76_Witness": {
+        "class": "C3",
+        "quantity": "normalized_binary_dictionary_complexity",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LevinaBickel": {
+        "class": "C3",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LocalPCA": {
+        "class": "C3",
+        "quantity": "median_local_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MFA_Dim": {
+        "class": "C3",
+        "quantity": "partitioned_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MaxLyapunov": {
+        "class": "C4",
+        "quantity": "local_log_separation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "per_sample_step"
+      },
+      "MultifractalDeltaAlpha": {
+        "class": "C4",
+        "quantity": "mfdfa_width_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "PCAIntrinsic95": {
+        "class": "C3",
+        "quantity": "fractional_component_count_proxy_at_95pct",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "PermutationEntropy": {
+        "class": "C1",
+        "quantity": "normalized_ordinal_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Petrosian": {
+        "class": "C1",
+        "quantity": "sign_transition_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SampleEn": {
+        "class": "C4",
+        "quantity": "sample_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "nats"
+      },
+      "Sevcik": {
+        "class": "C1",
+        "quantity": "normalized_curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SingularityFmax": {
+        "class": "C4",
+        "quantity": "mfdfa_peak_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralBeta": {
+        "class": "C4",
+        "quantity": "spectral_slope_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimension": {
+        "class": "C4",
+        "quantity": "conditional_fBm_spectral_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 82,
+          "NON_ESTIMABLE": 26
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimensionBruteInfo": {
+        "class": "C4",
+        "quantity": "algebraic_spectral_transform_not_physical",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralR2": {
+        "class": "C4",
+        "quantity": "spectral_fit_quality",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralRegime": {
+        "class": "C4",
+        "quantity": "spectral_fit_category",
+        "statuses": {
+          "AVAILABLE_CATEGORY": 108
+        },
+        "unit": "categorical"
+      },
+      "TwoNN": {
+        "class": "C2",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "VisibilityGraph": {
+        "class": "C2",
+        "quantity": "clipped_degree_tail_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      }
+    }
+  },
+  "meso": {
+    "ols_residual": {
+      "BoxCounting": {
+        "class": "C1",
+        "quantity": "box_occupancy_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "CorrelationD2": {
+        "class": "C2",
+        "quantity": "finite_scale_correlation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "DFA_Dim": {
+        "class": "C1",
+        "quantity": "conditional_fGn_fBm_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "FisherInfo": {
+        "class": "C2",
+        "quantity": "histogram_fisher_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "GraphDimension": {
+        "class": "C3",
+        "quantity": "graph_neighborhood_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Higuchi": {
+        "class": "C1",
+        "quantity": "curve_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Hurst": {
+        "class": "C4",
+        "quantity": "conditional_memory_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "HurstRS_Raw": {
+        "class": "C4",
+        "quantity": "rescaled_range_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "InformationD1": {
+        "class": "C2",
+        "quantity": "local_log_mass_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Katz": {
+        "class": "C1",
+        "quantity": "curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LZ76_Witness": {
+        "class": "C3",
+        "quantity": "normalized_binary_dictionary_complexity",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LevinaBickel": {
+        "class": "C3",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LocalPCA": {
+        "class": "C3",
+        "quantity": "median_local_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MFA_Dim": {
+        "class": "C3",
+        "quantity": "partitioned_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MaxLyapunov": {
+        "class": "C4",
+        "quantity": "local_log_separation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "per_sample_step"
+      },
+      "MultifractalDeltaAlpha": {
+        "class": "C4",
+        "quantity": "mfdfa_width_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "PCAIntrinsic95": {
+        "class": "C3",
+        "quantity": "fractional_component_count_proxy_at_95pct",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "PermutationEntropy": {
+        "class": "C1",
+        "quantity": "normalized_ordinal_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Petrosian": {
+        "class": "C1",
+        "quantity": "sign_transition_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SampleEn": {
+        "class": "C4",
+        "quantity": "sample_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "nats"
+      },
+      "Sevcik": {
+        "class": "C1",
+        "quantity": "normalized_curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SingularityFmax": {
+        "class": "C4",
+        "quantity": "mfdfa_peak_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralBeta": {
+        "class": "C4",
+        "quantity": "spectral_slope_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimension": {
+        "class": "C4",
+        "quantity": "conditional_fBm_spectral_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 5,
+          "NON_ESTIMABLE": 103
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimensionBruteInfo": {
+        "class": "C4",
+        "quantity": "algebraic_spectral_transform_not_physical",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralR2": {
+        "class": "C4",
+        "quantity": "spectral_fit_quality",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralRegime": {
+        "class": "C4",
+        "quantity": "spectral_fit_category",
+        "statuses": {
+          "AVAILABLE_CATEGORY": 108
+        },
+        "unit": "categorical"
+      },
+      "TwoNN": {
+        "class": "C2",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "VisibilityGraph": {
+        "class": "C2",
+        "quantity": "clipped_degree_tail_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      }
+    },
+    "ols_trend": {
+      "BoxCounting": {
+        "class": "C1",
+        "quantity": "box_occupancy_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "CorrelationD2": {
+        "class": "C2",
+        "quantity": "finite_scale_correlation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "DFA_Dim": {
+        "class": "C1",
+        "quantity": "conditional_fGn_fBm_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "FisherInfo": {
+        "class": "C2",
+        "quantity": "histogram_fisher_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "GraphDimension": {
+        "class": "C3",
+        "quantity": "graph_neighborhood_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Higuchi": {
+        "class": "C1",
+        "quantity": "curve_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Hurst": {
+        "class": "C4",
+        "quantity": "conditional_memory_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "HurstRS_Raw": {
+        "class": "C4",
+        "quantity": "rescaled_range_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "InformationD1": {
+        "class": "C2",
+        "quantity": "local_log_mass_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Katz": {
+        "class": "C1",
+        "quantity": "curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LZ76_Witness": {
+        "class": "C3",
+        "quantity": "normalized_binary_dictionary_complexity",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LevinaBickel": {
+        "class": "C3",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LocalPCA": {
+        "class": "C3",
+        "quantity": "median_local_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MFA_Dim": {
+        "class": "C3",
+        "quantity": "partitioned_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MaxLyapunov": {
+        "class": "C4",
+        "quantity": "local_log_separation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "per_sample_step"
+      },
+      "MultifractalDeltaAlpha": {
+        "class": "C4",
+        "quantity": "mfdfa_width_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "PCAIntrinsic95": {
+        "class": "C3",
+        "quantity": "fractional_component_count_proxy_at_95pct",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "PermutationEntropy": {
+        "class": "C1",
+        "quantity": "normalized_ordinal_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Petrosian": {
+        "class": "C1",
+        "quantity": "sign_transition_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SampleEn": {
+        "class": "C4",
+        "quantity": "sample_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "nats"
+      },
+      "Sevcik": {
+        "class": "C1",
+        "quantity": "normalized_curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SingularityFmax": {
+        "class": "C4",
+        "quantity": "mfdfa_peak_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralBeta": {
+        "class": "C4",
+        "quantity": "spectral_slope_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimension": {
+        "class": "C4",
+        "quantity": "conditional_fBm_spectral_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 64,
+          "NON_ESTIMABLE": 44
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimensionBruteInfo": {
+        "class": "C4",
+        "quantity": "algebraic_spectral_transform_not_physical",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralR2": {
+        "class": "C4",
+        "quantity": "spectral_fit_quality",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralRegime": {
+        "class": "C4",
+        "quantity": "spectral_fit_category",
+        "statuses": {
+          "AVAILABLE_CATEGORY": 108
+        },
+        "unit": "categorical"
+      },
+      "TwoNN": {
+        "class": "C2",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "VisibilityGraph": {
+        "class": "C2",
+        "quantity": "clipped_degree_tail_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      }
+    },
+    "raw": {
+      "BoxCounting": {
+        "class": "C1",
+        "quantity": "box_occupancy_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "CorrelationD2": {
+        "class": "C2",
+        "quantity": "finite_scale_correlation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "DFA_Dim": {
+        "class": "C1",
+        "quantity": "conditional_fGn_fBm_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "FisherInfo": {
+        "class": "C2",
+        "quantity": "histogram_fisher_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "GraphDimension": {
+        "class": "C3",
+        "quantity": "graph_neighborhood_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Higuchi": {
+        "class": "C1",
+        "quantity": "curve_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Hurst": {
+        "class": "C4",
+        "quantity": "conditional_memory_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "HurstRS_Raw": {
+        "class": "C4",
+        "quantity": "rescaled_range_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "InformationD1": {
+        "class": "C2",
+        "quantity": "local_log_mass_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Katz": {
+        "class": "C1",
+        "quantity": "curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LZ76_Witness": {
+        "class": "C3",
+        "quantity": "normalized_binary_dictionary_complexity",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LevinaBickel": {
+        "class": "C3",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LocalPCA": {
+        "class": "C3",
+        "quantity": "median_local_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MFA_Dim": {
+        "class": "C3",
+        "quantity": "partitioned_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MaxLyapunov": {
+        "class": "C4",
+        "quantity": "local_log_separation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "per_sample_step"
+      },
+      "MultifractalDeltaAlpha": {
+        "class": "C4",
+        "quantity": "mfdfa_width_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "PCAIntrinsic95": {
+        "class": "C3",
+        "quantity": "fractional_component_count_proxy_at_95pct",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "PermutationEntropy": {
+        "class": "C1",
+        "quantity": "normalized_ordinal_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Petrosian": {
+        "class": "C1",
+        "quantity": "sign_transition_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SampleEn": {
+        "class": "C4",
+        "quantity": "sample_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "nats"
+      },
+      "Sevcik": {
+        "class": "C1",
+        "quantity": "normalized_curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SingularityFmax": {
+        "class": "C4",
+        "quantity": "mfdfa_peak_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralBeta": {
+        "class": "C4",
+        "quantity": "spectral_slope_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimension": {
+        "class": "C4",
+        "quantity": "conditional_fBm_spectral_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 2,
+          "NON_ESTIMABLE": 106
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimensionBruteInfo": {
+        "class": "C4",
+        "quantity": "algebraic_spectral_transform_not_physical",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralR2": {
+        "class": "C4",
+        "quantity": "spectral_fit_quality",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralRegime": {
+        "class": "C4",
+        "quantity": "spectral_fit_category",
+        "statuses": {
+          "AVAILABLE_CATEGORY": 108
+        },
+        "unit": "categorical"
+      },
+      "TwoNN": {
+        "class": "C2",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "VisibilityGraph": {
+        "class": "C2",
+        "quantity": "clipped_degree_tail_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      }
+    },
+    "robust_residual": {
+      "BoxCounting": {
+        "class": "C1",
+        "quantity": "box_occupancy_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "CorrelationD2": {
+        "class": "C2",
+        "quantity": "finite_scale_correlation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "DFA_Dim": {
+        "class": "C1",
+        "quantity": "conditional_fGn_fBm_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "FisherInfo": {
+        "class": "C2",
+        "quantity": "histogram_fisher_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "GraphDimension": {
+        "class": "C3",
+        "quantity": "graph_neighborhood_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Higuchi": {
+        "class": "C1",
+        "quantity": "curve_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Hurst": {
+        "class": "C4",
+        "quantity": "conditional_memory_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "HurstRS_Raw": {
+        "class": "C4",
+        "quantity": "rescaled_range_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "InformationD1": {
+        "class": "C2",
+        "quantity": "local_log_mass_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Katz": {
+        "class": "C1",
+        "quantity": "curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LZ76_Witness": {
+        "class": "C3",
+        "quantity": "normalized_binary_dictionary_complexity",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LevinaBickel": {
+        "class": "C3",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LocalPCA": {
+        "class": "C3",
+        "quantity": "median_local_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MFA_Dim": {
+        "class": "C3",
+        "quantity": "partitioned_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MaxLyapunov": {
+        "class": "C4",
+        "quantity": "local_log_separation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "per_sample_step"
+      },
+      "MultifractalDeltaAlpha": {
+        "class": "C4",
+        "quantity": "mfdfa_width_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "PCAIntrinsic95": {
+        "class": "C3",
+        "quantity": "fractional_component_count_proxy_at_95pct",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "PermutationEntropy": {
+        "class": "C1",
+        "quantity": "normalized_ordinal_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Petrosian": {
+        "class": "C1",
+        "quantity": "sign_transition_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SampleEn": {
+        "class": "C4",
+        "quantity": "sample_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "nats"
+      },
+      "Sevcik": {
+        "class": "C1",
+        "quantity": "normalized_curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SingularityFmax": {
+        "class": "C4",
+        "quantity": "mfdfa_peak_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralBeta": {
+        "class": "C4",
+        "quantity": "spectral_slope_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimension": {
+        "class": "C4",
+        "quantity": "conditional_fBm_spectral_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 5,
+          "NON_ESTIMABLE": 103
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimensionBruteInfo": {
+        "class": "C4",
+        "quantity": "algebraic_spectral_transform_not_physical",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralR2": {
+        "class": "C4",
+        "quantity": "spectral_fit_quality",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralRegime": {
+        "class": "C4",
+        "quantity": "spectral_fit_category",
+        "statuses": {
+          "AVAILABLE_CATEGORY": 108
+        },
+        "unit": "categorical"
+      },
+      "TwoNN": {
+        "class": "C2",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "VisibilityGraph": {
+        "class": "C2",
+        "quantity": "clipped_degree_tail_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      }
+    },
+    "robust_trend": {
+      "BoxCounting": {
+        "class": "C1",
+        "quantity": "box_occupancy_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "CorrelationD2": {
+        "class": "C2",
+        "quantity": "finite_scale_correlation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "DFA_Dim": {
+        "class": "C1",
+        "quantity": "conditional_fGn_fBm_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "FisherInfo": {
+        "class": "C2",
+        "quantity": "histogram_fisher_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "GraphDimension": {
+        "class": "C3",
+        "quantity": "graph_neighborhood_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Higuchi": {
+        "class": "C1",
+        "quantity": "curve_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Hurst": {
+        "class": "C4",
+        "quantity": "conditional_memory_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "HurstRS_Raw": {
+        "class": "C4",
+        "quantity": "rescaled_range_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "InformationD1": {
+        "class": "C2",
+        "quantity": "local_log_mass_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Katz": {
+        "class": "C1",
+        "quantity": "curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LZ76_Witness": {
+        "class": "C3",
+        "quantity": "normalized_binary_dictionary_complexity",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LevinaBickel": {
+        "class": "C3",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LocalPCA": {
+        "class": "C3",
+        "quantity": "median_local_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MFA_Dim": {
+        "class": "C3",
+        "quantity": "partitioned_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MaxLyapunov": {
+        "class": "C4",
+        "quantity": "local_log_separation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "per_sample_step"
+      },
+      "MultifractalDeltaAlpha": {
+        "class": "C4",
+        "quantity": "mfdfa_width_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "PCAIntrinsic95": {
+        "class": "C3",
+        "quantity": "fractional_component_count_proxy_at_95pct",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "PermutationEntropy": {
+        "class": "C1",
+        "quantity": "normalized_ordinal_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Petrosian": {
+        "class": "C1",
+        "quantity": "sign_transition_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SampleEn": {
+        "class": "C4",
+        "quantity": "sample_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "nats"
+      },
+      "Sevcik": {
+        "class": "C1",
+        "quantity": "normalized_curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SingularityFmax": {
+        "class": "C4",
+        "quantity": "mfdfa_peak_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralBeta": {
+        "class": "C4",
+        "quantity": "spectral_slope_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimension": {
+        "class": "C4",
+        "quantity": "conditional_fBm_spectral_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 72,
+          "NON_ESTIMABLE": 36
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimensionBruteInfo": {
+        "class": "C4",
+        "quantity": "algebraic_spectral_transform_not_physical",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralR2": {
+        "class": "C4",
+        "quantity": "spectral_fit_quality",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralRegime": {
+        "class": "C4",
+        "quantity": "spectral_fit_category",
+        "statuses": {
+          "AVAILABLE_CATEGORY": 108
+        },
+        "unit": "categorical"
+      },
+      "TwoNN": {
+        "class": "C2",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "VisibilityGraph": {
+        "class": "C2",
+        "quantity": "clipped_degree_tail_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      }
+    }
+  },
+  "micro": {
+    "ols_residual": {
+      "BoxCounting": {
+        "class": "C1",
+        "quantity": "box_occupancy_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "CorrelationD2": {
+        "class": "C2",
+        "quantity": "finite_scale_correlation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "DFA_Dim": {
+        "class": "C1",
+        "quantity": "conditional_fGn_fBm_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "FisherInfo": {
+        "class": "C2",
+        "quantity": "histogram_fisher_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "GraphDimension": {
+        "class": "C3",
+        "quantity": "graph_neighborhood_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Higuchi": {
+        "class": "C1",
+        "quantity": "curve_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Hurst": {
+        "class": "C4",
+        "quantity": "conditional_memory_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "HurstRS_Raw": {
+        "class": "C4",
+        "quantity": "rescaled_range_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "InformationD1": {
+        "class": "C2",
+        "quantity": "local_log_mass_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Katz": {
+        "class": "C1",
+        "quantity": "curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LZ76_Witness": {
+        "class": "C3",
+        "quantity": "normalized_binary_dictionary_complexity",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LevinaBickel": {
+        "class": "C3",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LocalPCA": {
+        "class": "C3",
+        "quantity": "median_local_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MFA_Dim": {
+        "class": "C3",
+        "quantity": "partitioned_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MaxLyapunov": {
+        "class": "C4",
+        "quantity": "local_log_separation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "per_sample_step"
+      },
+      "MultifractalDeltaAlpha": {
+        "class": "C4",
+        "quantity": "mfdfa_width_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "PCAIntrinsic95": {
+        "class": "C3",
+        "quantity": "fractional_component_count_proxy_at_95pct",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "PermutationEntropy": {
+        "class": "C1",
+        "quantity": "normalized_ordinal_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Petrosian": {
+        "class": "C1",
+        "quantity": "sign_transition_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SampleEn": {
+        "class": "C4",
+        "quantity": "sample_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "nats"
+      },
+      "Sevcik": {
+        "class": "C1",
+        "quantity": "normalized_curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SingularityFmax": {
+        "class": "C4",
+        "quantity": "mfdfa_peak_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralBeta": {
+        "class": "C4",
+        "quantity": "spectral_slope_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimension": {
+        "class": "C4",
+        "quantity": "conditional_fBm_spectral_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 6,
+          "NON_ESTIMABLE": 102
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimensionBruteInfo": {
+        "class": "C4",
+        "quantity": "algebraic_spectral_transform_not_physical",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralR2": {
+        "class": "C4",
+        "quantity": "spectral_fit_quality",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralRegime": {
+        "class": "C4",
+        "quantity": "spectral_fit_category",
+        "statuses": {
+          "AVAILABLE_CATEGORY": 108
+        },
+        "unit": "categorical"
+      },
+      "TwoNN": {
+        "class": "C2",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "VisibilityGraph": {
+        "class": "C2",
+        "quantity": "clipped_degree_tail_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      }
+    },
+    "ols_trend": {
+      "BoxCounting": {
+        "class": "C1",
+        "quantity": "box_occupancy_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "CorrelationD2": {
+        "class": "C2",
+        "quantity": "finite_scale_correlation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "DFA_Dim": {
+        "class": "C1",
+        "quantity": "conditional_fGn_fBm_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "FisherInfo": {
+        "class": "C2",
+        "quantity": "histogram_fisher_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "GraphDimension": {
+        "class": "C3",
+        "quantity": "graph_neighborhood_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Higuchi": {
+        "class": "C1",
+        "quantity": "curve_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Hurst": {
+        "class": "C4",
+        "quantity": "conditional_memory_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "HurstRS_Raw": {
+        "class": "C4",
+        "quantity": "rescaled_range_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "InformationD1": {
+        "class": "C2",
+        "quantity": "local_log_mass_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Katz": {
+        "class": "C1",
+        "quantity": "curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LZ76_Witness": {
+        "class": "C3",
+        "quantity": "normalized_binary_dictionary_complexity",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LevinaBickel": {
+        "class": "C3",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LocalPCA": {
+        "class": "C3",
+        "quantity": "median_local_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 89,
+          "NON_ESTIMABLE": 19
+        },
+        "unit": "components"
+      },
+      "MFA_Dim": {
+        "class": "C3",
+        "quantity": "partitioned_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 63,
+          "NON_ESTIMABLE": 45
+        },
+        "unit": "components"
+      },
+      "MaxLyapunov": {
+        "class": "C4",
+        "quantity": "local_log_separation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 80,
+          "NON_ESTIMABLE": 28
+        },
+        "unit": "per_sample_step"
+      },
+      "MultifractalDeltaAlpha": {
+        "class": "C4",
+        "quantity": "mfdfa_width_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "PCAIntrinsic95": {
+        "class": "C3",
+        "quantity": "fractional_component_count_proxy_at_95pct",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "PermutationEntropy": {
+        "class": "C1",
+        "quantity": "normalized_ordinal_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Petrosian": {
+        "class": "C1",
+        "quantity": "sign_transition_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SampleEn": {
+        "class": "C4",
+        "quantity": "sample_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "nats"
+      },
+      "Sevcik": {
+        "class": "C1",
+        "quantity": "normalized_curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SingularityFmax": {
+        "class": "C4",
+        "quantity": "mfdfa_peak_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralBeta": {
+        "class": "C4",
+        "quantity": "spectral_slope_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimension": {
+        "class": "C4",
+        "quantity": "conditional_fBm_spectral_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 69,
+          "NON_ESTIMABLE": 39
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimensionBruteInfo": {
+        "class": "C4",
+        "quantity": "algebraic_spectral_transform_not_physical",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralR2": {
+        "class": "C4",
+        "quantity": "spectral_fit_quality",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralRegime": {
+        "class": "C4",
+        "quantity": "spectral_fit_category",
+        "statuses": {
+          "AVAILABLE_CATEGORY": 108
+        },
+        "unit": "categorical"
+      },
+      "TwoNN": {
+        "class": "C2",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "VisibilityGraph": {
+        "class": "C2",
+        "quantity": "clipped_degree_tail_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      }
+    },
+    "raw": {
+      "BoxCounting": {
+        "class": "C1",
+        "quantity": "box_occupancy_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "CorrelationD2": {
+        "class": "C2",
+        "quantity": "finite_scale_correlation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "DFA_Dim": {
+        "class": "C1",
+        "quantity": "conditional_fGn_fBm_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "FisherInfo": {
+        "class": "C2",
+        "quantity": "histogram_fisher_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "GraphDimension": {
+        "class": "C3",
+        "quantity": "graph_neighborhood_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Higuchi": {
+        "class": "C1",
+        "quantity": "curve_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Hurst": {
+        "class": "C4",
+        "quantity": "conditional_memory_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "HurstRS_Raw": {
+        "class": "C4",
+        "quantity": "rescaled_range_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "InformationD1": {
+        "class": "C2",
+        "quantity": "local_log_mass_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Katz": {
+        "class": "C1",
+        "quantity": "curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LZ76_Witness": {
+        "class": "C3",
+        "quantity": "normalized_binary_dictionary_complexity",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LevinaBickel": {
+        "class": "C3",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LocalPCA": {
+        "class": "C3",
+        "quantity": "median_local_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 103,
+          "NON_ESTIMABLE": 5
+        },
+        "unit": "components"
+      },
+      "MFA_Dim": {
+        "class": "C3",
+        "quantity": "partitioned_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 103,
+          "NON_ESTIMABLE": 5
+        },
+        "unit": "components"
+      },
+      "MaxLyapunov": {
+        "class": "C4",
+        "quantity": "local_log_separation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 103,
+          "NON_ESTIMABLE": 5
+        },
+        "unit": "per_sample_step"
+      },
+      "MultifractalDeltaAlpha": {
+        "class": "C4",
+        "quantity": "mfdfa_width_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "PCAIntrinsic95": {
+        "class": "C3",
+        "quantity": "fractional_component_count_proxy_at_95pct",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "PermutationEntropy": {
+        "class": "C1",
+        "quantity": "normalized_ordinal_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Petrosian": {
+        "class": "C1",
+        "quantity": "sign_transition_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SampleEn": {
+        "class": "C4",
+        "quantity": "sample_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "nats"
+      },
+      "Sevcik": {
+        "class": "C1",
+        "quantity": "normalized_curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SingularityFmax": {
+        "class": "C4",
+        "quantity": "mfdfa_peak_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralBeta": {
+        "class": "C4",
+        "quantity": "spectral_slope_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimension": {
+        "class": "C4",
+        "quantity": "conditional_fBm_spectral_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 5,
+          "NON_ESTIMABLE": 103
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimensionBruteInfo": {
+        "class": "C4",
+        "quantity": "algebraic_spectral_transform_not_physical",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralR2": {
+        "class": "C4",
+        "quantity": "spectral_fit_quality",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralRegime": {
+        "class": "C4",
+        "quantity": "spectral_fit_category",
+        "statuses": {
+          "AVAILABLE_CATEGORY": 108
+        },
+        "unit": "categorical"
+      },
+      "TwoNN": {
+        "class": "C2",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "VisibilityGraph": {
+        "class": "C2",
+        "quantity": "clipped_degree_tail_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      }
+    },
+    "robust_residual": {
+      "BoxCounting": {
+        "class": "C1",
+        "quantity": "box_occupancy_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "CorrelationD2": {
+        "class": "C2",
+        "quantity": "finite_scale_correlation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "DFA_Dim": {
+        "class": "C1",
+        "quantity": "conditional_fGn_fBm_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "FisherInfo": {
+        "class": "C2",
+        "quantity": "histogram_fisher_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "GraphDimension": {
+        "class": "C3",
+        "quantity": "graph_neighborhood_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Higuchi": {
+        "class": "C1",
+        "quantity": "curve_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Hurst": {
+        "class": "C4",
+        "quantity": "conditional_memory_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "HurstRS_Raw": {
+        "class": "C4",
+        "quantity": "rescaled_range_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "InformationD1": {
+        "class": "C2",
+        "quantity": "local_log_mass_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Katz": {
+        "class": "C1",
+        "quantity": "curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LZ76_Witness": {
+        "class": "C3",
+        "quantity": "normalized_binary_dictionary_complexity",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LevinaBickel": {
+        "class": "C3",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LocalPCA": {
+        "class": "C3",
+        "quantity": "median_local_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MFA_Dim": {
+        "class": "C3",
+        "quantity": "partitioned_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "MaxLyapunov": {
+        "class": "C4",
+        "quantity": "local_log_separation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "per_sample_step"
+      },
+      "MultifractalDeltaAlpha": {
+        "class": "C4",
+        "quantity": "mfdfa_width_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "PCAIntrinsic95": {
+        "class": "C3",
+        "quantity": "fractional_component_count_proxy_at_95pct",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "PermutationEntropy": {
+        "class": "C1",
+        "quantity": "normalized_ordinal_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Petrosian": {
+        "class": "C1",
+        "quantity": "sign_transition_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SampleEn": {
+        "class": "C4",
+        "quantity": "sample_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "nats"
+      },
+      "Sevcik": {
+        "class": "C1",
+        "quantity": "normalized_curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SingularityFmax": {
+        "class": "C4",
+        "quantity": "mfdfa_peak_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralBeta": {
+        "class": "C4",
+        "quantity": "spectral_slope_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimension": {
+        "class": "C4",
+        "quantity": "conditional_fBm_spectral_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 5,
+          "NON_ESTIMABLE": 103
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimensionBruteInfo": {
+        "class": "C4",
+        "quantity": "algebraic_spectral_transform_not_physical",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralR2": {
+        "class": "C4",
+        "quantity": "spectral_fit_quality",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralRegime": {
+        "class": "C4",
+        "quantity": "spectral_fit_category",
+        "statuses": {
+          "AVAILABLE_CATEGORY": 108
+        },
+        "unit": "categorical"
+      },
+      "TwoNN": {
+        "class": "C2",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "VisibilityGraph": {
+        "class": "C2",
+        "quantity": "clipped_degree_tail_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      }
+    },
+    "robust_trend": {
+      "BoxCounting": {
+        "class": "C1",
+        "quantity": "box_occupancy_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "CorrelationD2": {
+        "class": "C2",
+        "quantity": "finite_scale_correlation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "DFA_Dim": {
+        "class": "C1",
+        "quantity": "conditional_fGn_fBm_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "FisherInfo": {
+        "class": "C2",
+        "quantity": "histogram_fisher_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "GraphDimension": {
+        "class": "C3",
+        "quantity": "graph_neighborhood_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Higuchi": {
+        "class": "C1",
+        "quantity": "curve_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Hurst": {
+        "class": "C4",
+        "quantity": "conditional_memory_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "HurstRS_Raw": {
+        "class": "C4",
+        "quantity": "rescaled_range_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "InformationD1": {
+        "class": "C2",
+        "quantity": "local_log_mass_scaling_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Katz": {
+        "class": "C1",
+        "quantity": "curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LZ76_Witness": {
+        "class": "C3",
+        "quantity": "normalized_binary_dictionary_complexity",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LevinaBickel": {
+        "class": "C3",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "LocalPCA": {
+        "class": "C3",
+        "quantity": "median_local_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 89,
+          "NON_ESTIMABLE": 19
+        },
+        "unit": "components"
+      },
+      "MFA_Dim": {
+        "class": "C3",
+        "quantity": "partitioned_component_count",
+        "statuses": {
+          "AVAILABLE_POINT": 70,
+          "NON_ESTIMABLE": 38
+        },
+        "unit": "components"
+      },
+      "MaxLyapunov": {
+        "class": "C4",
+        "quantity": "local_log_separation_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 79,
+          "NON_ESTIMABLE": 29
+        },
+        "unit": "per_sample_step"
+      },
+      "MultifractalDeltaAlpha": {
+        "class": "C4",
+        "quantity": "mfdfa_width_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "PCAIntrinsic95": {
+        "class": "C3",
+        "quantity": "fractional_component_count_proxy_at_95pct",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "components"
+      },
+      "PermutationEntropy": {
+        "class": "C1",
+        "quantity": "normalized_ordinal_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "Petrosian": {
+        "class": "C1",
+        "quantity": "sign_transition_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SampleEn": {
+        "class": "C4",
+        "quantity": "sample_entropy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "nats"
+      },
+      "Sevcik": {
+        "class": "C1",
+        "quantity": "normalized_curve_geometry_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SingularityFmax": {
+        "class": "C4",
+        "quantity": "mfdfa_peak_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralBeta": {
+        "class": "C4",
+        "quantity": "spectral_slope_exponent",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimension": {
+        "class": "C4",
+        "quantity": "conditional_fBm_spectral_dimension_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 74,
+          "NON_ESTIMABLE": 34
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralDimensionBruteInfo": {
+        "class": "C4",
+        "quantity": "algebraic_spectral_transform_not_physical",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralR2": {
+        "class": "C4",
+        "quantity": "spectral_fit_quality",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "SpectralRegime": {
+        "class": "C4",
+        "quantity": "spectral_fit_category",
+        "statuses": {
+          "AVAILABLE_CATEGORY": 108
+        },
+        "unit": "categorical"
+      },
+      "TwoNN": {
+        "class": "C2",
+        "quantity": "conditional_local_intrinsic_dimension",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      },
+      "VisibilityGraph": {
+        "class": "C2",
+        "quantity": "clipped_degree_tail_slope_proxy",
+        "statuses": {
+          "AVAILABLE_POINT": 108
+        },
+        "unit": "dimensionless"
+      }
+    }
+  }
+}

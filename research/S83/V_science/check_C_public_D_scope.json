@@ -1,0 +1,31 @@
+{
+  "C": {
+    "actual_label_figure_absent": true,
+    "asset": "S83_C_Milling_Detrend_Public.zip",
+    "bytes": 2810560,
+    "entries": 28,
+    "hashes": 27,
+    "json_without_direct_vb_mm": 11,
+    "projection_members": [
+      "dev/measurements.public.json",
+      "dev/predictions.public.json",
+      "held/measurements.public.json",
+      "held/predictions.public.json"
+    ],
+    "raw_sources_absent": true,
+    "sha256": "666f641ba2e5959a787c9aa0ba6692abc48eb95f04bf04ed27e0fc974205c71b"
+  },
+  "D": {
+    "candidate_bytes": 855901,
+    "candidate_sha256": "84c16c692388d04fad579948d0175fc4196bce2de90a50ff9f64230eda9bfbb3",
+    "no_scientific_adoption_claim": true,
+    "old_functions_preserved": 328,
+    "old_functions_total": 331,
+    "opt_in_routes": [
+      "--detrend",
+      "--calibrate-flow"
+    ],
+    "section_count": 24,
+    "validated_technical_file_identity_only": true
+  }
+}

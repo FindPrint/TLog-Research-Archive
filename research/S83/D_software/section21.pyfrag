@@ -1,0 +1,754 @@
+# === BEGIN TLOG 21 PRETRAITEMENT_QUALIFIE ===
+"""Controlled preprocessing: preserve measurement, fit and residual separately.
+
+This is an opt-in descriptive transformation, not a classifier, a physical
+model or a default stage of F1/F2/F3. A fit can remove a real signal. The same
+explicit policy can be replayed on a supplied null; that does not calibrate a
+hypothesis test. Causal here refers only to the calculation's past support.
+"""
+
+
+def _v33_text(value, name):
+    """Require an explicit nonempty declaration; no physical verification."""
+    if not isinstance(value, str) or not value.strip() or len(value) > 1024:
+        raise ValueError(name + ": nonempty text declaration required")
+    return value.strip()
+
+
+def _v33_real(value, name, *, lo=None, hi=None):
+    if isinstance(value, (bool, np.bool_)) or not isinstance(
+        value, (int, float, np.integer, np.floating)
+    ):
+        raise ValueError(name + ": finite real number required")
+    try:
+        result = float(value)
+    except (OverflowError, ValueError):
+        raise ValueError(name + ": finite real number required") from None
+    if not math.isfinite(result):
+        raise ValueError(name + ": finite real number required")
+    if (lo is not None and result < lo) or (hi is not None and result > hi):
+        raise ValueError(name + ": outside declared numerical bounds")
+    return result
+
+
+def _v33_int(value, name, lo, hi):
+    if isinstance(value, (bool, np.bool_)) or not isinstance(value, (int, np.integer)):
+        raise ValueError(name + ": integer required")
+    value = int(value)
+    if not lo <= value <= hi:
+        raise ValueError(name + ": outside allowed bounds")
+    return value
+
+
+def _v33_raw_vector(values):
+    """Decode a numeric vector without sorting or dropping rows.
+
+    Missing None is a retained NaN slot. Integer or extended-float input
+    which cannot be represented in binary64 is refused rather than rounded.
+    Source decimal precision of ordinary decoded real values is not certified.
+    """
+    array = np.asarray(values, dtype=object)
+    if array.ndim != 1 or not 1 <= len(array) <= 100_000:
+        raise ValueError("values: nonempty 1-D series (max 100000 slots) required")
+    out = np.empty(len(array), dtype=np.float64)
+    for i, value in enumerate(array):
+        if value is None:
+            out[i] = np.nan
+            continue
+        if isinstance(value, (bool, np.bool_)) or not isinstance(
+            value, (int, float, np.integer, np.floating)
+        ):
+            raise ValueError(f"values[{i}]: numeric or null required")
+        try:
+            x = float(value)
+        except (OverflowError, ValueError):
+            raise ValueError(f"values[{i}]: binary64 conversion refused") from None
+        if isinstance(value, (int, np.integer)) and (
+            not math.isfinite(x) or int(x) != int(value)
+        ):
+            raise ValueError(f"values[{i}]: lossy integer conversion refused")
+        if isinstance(value, np.floating) and value.dtype.itemsize > 8:
+            if np.isfinite(value) and (
+                not math.isfinite(x) or value.dtype.type(x) != value
+            ):
+                raise ValueError(f"values[{i}]: lossy extended precision refused")
+        out[i] = x
+    return out
+
+
+def _v33_axis_vector(axis, n):
+    """Use exact decimal-origin subtraction, retain invalid slots.
+
+    This is intentionally a row-local conversion. Appending an invalid time
+    slot does not alter previous valid relative coordinates. A decoded
+    binary float may already have lost source precision; never repair it.
+    """
+    from decimal import Decimal, InvalidOperation, localcontext
+
+    tokens = np.asarray(axis, dtype=object)
+    if tokens.shape != (n,):
+        raise ValueError("axis: one coordinate per original slot required")
+    exact = []
+    for value in tokens:
+        try:
+            if isinstance(value, (bool, np.bool_)) or value is None or not isinstance(
+                value, (str, int, float, np.integer, np.floating)
+            ):
+                raise ValueError()
+            token = str(value).strip()
+            if not token or len(token) > 128:
+                raise ValueError()
+            d = Decimal(token)
+            if (
+                not d.is_finite()
+                or abs(d.adjusted()) > 300
+                or abs(d.as_tuple().exponent) > 300
+            ):
+                raise ValueError()
+        except (InvalidOperation, ValueError, TypeError):
+            d = None
+        exact.append(d)
+    origin = exact[0]
+    coords = np.full(n, np.nan)
+    if origin is not None:
+        with localcontext() as ctx:
+            ctx.prec = 1000
+            for i, d in enumerate(exact):
+                if d is not None:
+                    x = float(d - origin)
+                    coords[i] = x if math.isfinite(x) else np.nan
+    return coords, exact, str(origin) if origin is not None else None
+
+
+def _v33_axis_transition(previous, current, previous_exact, current_exact,
+                         expected_step, gap_limit, tolerance):
+    """Return status of a step using only its two adjacent slots."""
+    if not np.isfinite(previous) or not np.isfinite(current):
+        return "AXIS_SLOT_INVALID"
+    if previous_exact is None or current_exact is None or current_exact <= previous_exact:
+        return "AXIS_DUPLICATE_OR_REVERSED"
+    step = current - previous
+    if not math.isfinite(step) or step <= 0.0:
+        return "AXIS_PRECISION_LOSS"
+    if expected_step is not None and abs(step - expected_step) > tolerance * expected_step:
+        return "AXIS_STEP_MISMATCH"
+    if gap_limit is not None and step > gap_limit:
+        return "AXIS_GAP_LIMIT_EXCEEDED"
+    return "CONTIGUOUS"
+
+
+def _v33_affine_model(x, y, resolution):
+    """Stable affine least squares in scaled, anchored differences.
+
+    The fit never sees a prediction target or future rows. Exact constants
+    are valid transformations with zero residual, not available dimensions.
+    Nonrepresentable differences and unresolved nonconstant spans abstain.
+    """
+    if len(x) < 2 or not np.isfinite(x).all() or not np.isfinite(y).all():
+        return None, "REFUSED_FIT_SUPPORT"
+    with np.errstate(over="ignore", invalid="ignore", under="ignore"):
+        dx = x - x[-1]
+        dy = y - y[-1]
+    if not np.isfinite(dx).all() or not np.isfinite(dy).all():
+        return None, "REFUSED_NONREPRESENTABLE_SPAN"
+    xs = float(np.max(np.abs(dx)))
+    ys = float(np.max(np.abs(dy)))
+    if xs <= 0:
+        return None, "REFUSED_AXIS_SPAN"
+    model = {
+        "x_anchor": float(x[-1]), "y_anchor": float(y[-1]),
+        "x_scale": xs, "y_scale": ys,
+        "x_mean": 0.0, "y_mean": 0.0, "beta": 0.0,
+    }
+    if ys == 0:
+        return model, "AVAILABLE_CONSTANT_FIT"
+    rc = v25_resolution_contract(y, resolution)
+    if rc["span"] is None:
+        return None, "REFUSED_NONREPRESENTABLE_SPAN"
+    if rc["unresolved"]:
+        return None, "REFUSED_UNRESOLVED_INPUT_VARIATION"
+    xx, yy = dx / xs, dy / ys
+    xm, ym = float(np.mean(xx)), float(np.mean(yy))
+    xc = xx - xm
+    den = float(np.dot(xc, xc))
+    if den <= np.finfo(float).eps or not math.isfinite(den):
+        return None, "REFUSED_AXIS_CONDITION"
+    beta = float(np.dot(xc, yy - ym) / den)
+    if not math.isfinite(beta):
+        return None, "REFUSED_AFFINE_COEFFICIENT"
+    model.update(x_mean=xm, y_mean=ym, beta=beta)
+    return model, "AVAILABLE_AFFINE_FIT"
+
+
+def _v33_affine_value(model, coordinate, raw_value):
+    """Return trend, anchored offset and residual (not a refit)."""
+    anchor = model["y_anchor"]
+    with np.errstate(over="ignore", invalid="ignore", under="ignore", divide="ignore"):
+        q = (float(coordinate) - model["x_anchor"]) / model["x_scale"]
+        delta = model["y_scale"] * (
+            model["y_mean"] + model["beta"] * (q - model["x_mean"])
+        )
+        fitted = anchor + delta
+        residual = (float(raw_value) - anchor) - delta
+    if not all(math.isfinite(v) for v in (fitted, delta, residual)):
+        return None
+    return float(fitted), float(delta), float(residual)
+
+
+def _v33_slots(mask):
+    # Preserve original contiguous index runs; no interpolation or compaction.
+    runs = []
+    for i, good in enumerate(mask):
+        if good:
+            if runs and runs[-1][1] == i:
+                runs[-1][1] = i + 1
+            else:
+                runs.append([i, i + 1])
+    return runs
+
+
+def _v33_array_json(a):
+    return [float(x) if math.isfinite(float(x)) else None for x in a]
+
+
+def _v33_battery_set(raw, trend, residual, available, *, backend, resolution,
+                     axis_kind, expected_step, clock_provenance):
+    """All three inputs use ONE common contiguous source-slot slice.
+
+    Estimator-specific internal supports and categorical fields remain their
+    native meanings; identical external support does not imply identical
+    internal support, effective size or physical comparability.
+    """
+    runs = _v33_slots(available)
+    out = {
+        "status": "NON_ESTIMABLE_COMMON_SUPPORT",
+        "common_source_runs_half_open": runs,
+        "common_source_slice": None,
+        "common_count": 0,
+        "representations": {},
+        "classes_aggregated": False,
+        "physical_qualification": "NOT_ESTABLISHED",
+        "support_policy": "no combining separated runs; no arbitrary segment selection",
+    }
+    if len(runs) != 1:
+        if runs:
+            out["status"] = "REFUSED_DISCONTIGUOUS_COMMON_SUPPORT"
+        return out
+    start, stop = runs[0]
+    if stop - start > 4096:
+        out["status"] = "REFUSED_BATTERY_WORK_BUDGET"
+        return out
+    opts = dict(backend=backend, resolution=resolution)
+    if axis_kind == "time":
+        opts.update(order="ordered_time", dt=expected_step,
+                    clock_provenance=clock_provenance)
+    else:
+        # Time is not a synonym for ordered scale or ordinal index.
+        opts.update(order="undeclared")
+    out["common_source_slice"] = [start, stop]
+    out["common_count"] = stop - start
+    out["status"] = "AVAILABLE_DESCRIPTIVE_SET"
+    for name, arr in (("raw", raw), ("trend", trend), ("residual", residual)):
+        report = s57_qualified_battery(arr[start:stop], **opts)
+        out["representations"][name] = report
+    if not all(v["status"] == "AVAILABLE_DESCRIPTIVE" for v in out["representations"].values()):
+        out["status"] = "PARTIAL_OR_REFUSED_REPRESENTATION"
+    return out
+
+
+def detrend_series(
+    values, axis, *, method, axis_kind, axis_unit, value_unit, order,
+    min_support, window=None, expected_step=None, gap_limit=None,
+    axis_tolerance=1e-6, resolution=None, clock_provenance=None,
+    battery=False, backend="native",
+):
+    """Preserve raw, fitted trend, and residual on original row slots.
+
+    retrospective_affine: whole contiguous series; never prospective.
+    causal_rolling_affine / causal_prefix_affine: fit prior slots only
+    (strictly less than the current index), never bridge a missing row or
+    rejected axis step. A causal-series summary/battery is descriptive
+    over its declared report support, not a historical sequence of decisions.
+
+    Numeric calculations are binary64. The optional battery applies the same
+    common contiguous input slice to all three representations, not a
+    physical equivalence test. No detrending is applied by other entrypoints.
+    """
+    if method not in (
+        "retrospective_affine", "causal_rolling_affine", "causal_prefix_affine",
+    ):
+        raise ValueError("method: explicit supported affine method required")
+    if axis_kind not in ("time", "index", "scale") or order != "ordered":
+        raise ValueError("declared ordered time/index/scale axis required")
+    axis_unit = _v33_text(axis_unit, "axis_unit")
+    value_unit = _v33_text(value_unit, "value_unit")
+    if clock_provenance is not None:
+        clock_provenance = _v33_text(clock_provenance, "clock_provenance")
+    if axis_kind == "time" and (clock_provenance is None or expected_step is None):
+        raise ValueError("time requires declared clock provenance and regular expected_step")
+    if type(battery) is not bool or backend not in ("native", "f3"):
+        raise ValueError("battery must be boolean and backend native/f3")
+    minimum = _v33_int(min_support, "min_support", 3, 100_000)
+    if method == "causal_rolling_affine":
+        window = _v33_int(window, "window", minimum, 100_000)
+    elif window is not None:
+        raise ValueError("window applies only to causal_rolling_affine")
+    if expected_step is not None:
+        expected_step = _v33_real(expected_step, "expected_step", lo=np.nextafter(0.0, 1.0))
+    if gap_limit is not None:
+        gap_limit = _v33_real(gap_limit, "gap_limit", lo=np.nextafter(0.0, 1.0))
+    if expected_step is None and gap_limit is None:
+        raise ValueError("declare expected_step and/or gap_limit; no inferred cadence")
+    tolerance = _v33_real(axis_tolerance, "axis_tolerance", lo=0.0, hi=0.1)
+    if resolution is not None:
+        resolution = _v33_real(resolution, "resolution", lo=0.0)
+    raw = _v33_raw_vector(values)
+    n = len(raw)
+    if method != "retrospective_affine":
+        work = n * min(n, window if window is not None else n)
+        if work > 20_000_000:
+            raise ValueError("causal affine work budget exceeded; choose shorter declared window")
+    coords, exact, origin = _v33_axis_vector(axis, n)
+    finite = np.isfinite(raw) & np.isfinite(coords)
+    transitions = ["FIRST_SLOT"] + [
+        _v33_axis_transition(
+            coords[i-1], coords[i], exact[i-1], exact[i],
+            expected_step, gap_limit, tolerance,
+        )
+        for i in range(1, n)
+    ]
+    trend = np.full(n, np.nan)
+    residual = np.full(n, np.nan)
+    anchor = np.full(n, np.nan)
+    offset = np.full(n, np.nan)
+    fit_bounds = [None] * n
+    row_status = ["NOT_EVALUATED"] * n
+    retrospective = method == "retrospective_affine"
+
+    def evaluate(i, model, status, start, stop):
+        result = _v33_affine_value(model, coords[i], raw[i])
+        if result is None:
+            row_status[i] = "REFUSED_NONREPRESENTABLE_FITTED_VALUE"
+            return
+        trend[i], offset[i], residual[i] = result
+        anchor[i] = model["y_anchor"]
+        fit_bounds[i] = [start, stop]
+        row_status[i] = status
+
+    if retrospective:
+        if n < minimum:
+            row_status = ["REFUSED_INSUFFICIENT_SUPPORT"] * n
+        elif not finite.all() or any(t != "CONTIGUOUS" for t in transitions[1:]):
+            row_status = ["REFUSED_RETROSPECTIVE_DISCONTINUITY"] * n
+        else:
+            model, status = _v33_affine_model(coords, raw, resolution)
+            if model is None:
+                row_status = [status] * n
+            else:
+                for i in range(n):
+                    evaluate(i, model, status, 0, n)
+    else:
+        run_start = 0
+        for i in range(n):
+            if not finite[i]:
+                row_status[i] = "REFUSED_MISSING_OR_INVALID_SLOT"
+                run_start = i + 1
+                continue
+            if i > run_start and transitions[i] != "CONTIGUOUS":
+                # A strictly increasing declared gap starts a new history.
+                # A duplicate, reversal or collapsed coordinate is itself invalid.
+                if transitions[i] in ("AXIS_STEP_MISMATCH", "AXIS_GAP_LIMIT_EXCEEDED"):
+                    row_status[i] = "WARMUP_AXIS_BOUNDARY"
+                    run_start = i
+                else:
+                    row_status[i] = "REFUSED_INVALID_AXIS_STEP"
+                    run_start = i + 1
+                continue
+            start = max(run_start, i - window) if window is not None else run_start
+            if i - start < minimum:
+                row_status[i] = "WARMUP_PAST_SUPPORT"
+                continue
+            model, status = _v33_affine_model(coords[start:i], raw[start:i], resolution)
+            if model is None:
+                row_status[i] = status
+                continue
+            evaluate(i, model, status, start, i)
+    available = np.isfinite(trend) & np.isfinite(residual)
+    with np.errstate(over="ignore", invalid="ignore"):
+        delta_raw = raw[available] - anchor[available]
+        reconstruction = offset[available] + residual[available]
+        err = np.abs(reconstruction - delta_raw)
+    finite_error = err[np.isfinite(err)]
+    exact_roundtrip = int(np.count_nonzero(reconstruction == delta_raw))
+    out = {
+        "schema": "tlog-detrend-result-v1",
+        "status": (
+            "AVAILABLE_TRANSFORM" if available.all()
+            else "PARTIAL_TRANSFORM" if available.any()
+            else "NON_ESTIMABLE_TRANSFORM"
+        ),
+        "candidate": VERSION,
+        "physical_qualification": "NOT_ESTABLISHED",
+        "causal_inference": "NOT_ESTABLISHED",
+        "prediction_validated": False,
+        "method": method,
+        "fit_support_policy": (
+            "RETROSPECTIVE_FULL_SUPPORT_NEVER_PROSPECTIVE" if retrospective
+            else "STRICTLY_PAST_ONLY_CURRENT_VALUE_NOT_IN_FIT"
+        ),
+        "config": {
+            "method": method, "axis_kind": axis_kind, "axis_unit": axis_unit,
+            "value_unit": value_unit, "order": order,
+            "min_support": minimum, "window": window,
+            "expected_step": expected_step, "gap_limit": gap_limit,
+            "axis_tolerance": tolerance, "resolution": resolution,
+            "clock_provenance": clock_provenance, "battery": battery,
+            "backend": backend,
+        },
+        "axis": {
+            "coordinates_relative_to_exact_origin": _v33_array_json(coords),
+            "origin_exact_decoded": origin,
+            "kind": axis_kind, "unit": axis_unit,
+            "slot_transitions": transitions,
+            "order_declared_not_physically_verified": True,
+        },
+        "n_original": n,
+        "raw_binary64_sha256": hashlib.sha256(
+            np.ascontiguousarray(raw, dtype="<f8").tobytes()
+        ).hexdigest(),
+        "raw": _v33_array_json(raw),
+        "raw_state": [
+            "FINITE" if math.isfinite(x) else
+            "NAN_OR_MISSING" if math.isnan(x) else
+            "POSITIVE_INFINITY" if x > 0 else "NEGATIVE_INFINITY"
+            for x in raw
+        ],
+        "raw_encoding": "decoded binary64; nonfinite slots represented by null plus raw_state",
+        "trend": _v33_array_json(trend),
+        "trend_anchor": _v33_array_json(anchor),
+        "trend_offset_from_anchor": _v33_array_json(offset),
+        "residual": _v33_array_json(residual),
+        "decomposition": {
+            "identity": "raw - trend_anchor = trend_offset_from_anchor + residual (up to rounding)",
+            "absolute_trend_rounding": "trend is anchor+offset rounded to binary64; residual calculated in anchored coordinates",
+            "available_exact_delta_roundtrips": exact_roundtrip,
+            "max_finite_delta_reconstruction_error": float(np.max(finite_error)) if len(finite_error) else None,
+            "nonfinite_reconstruction_errors": int(np.count_nonzero(~np.isfinite(err))),
+        },
+        "available_mask": available.tolist(),
+        "fit_source_indices_half_open": fit_bounds,
+        "row_status": row_status,
+        "common_source_runs_half_open": _v33_slots(available),
+        "n_available": int(available.sum()),
+        "n_independent": None,
+        "battery": None,
+        "warnings": [
+            "A fitted trend may remove a real transition or persistent physical signal.",
+            "The causal residual may return to zero after a real level change as history adapts.",
+            "Retrospective affine fitting depends on future rows relative to earlier indices.",
+            "Residual covariance/energy is transformed; compare nulls with the same policy and support.",
+            "Source decimal precision, physical calibration and estimator independence are not established.",
+        ],
+    }
+    if battery:
+        out["battery"] = _v33_battery_set(
+            raw, trend, residual, available, backend=backend, resolution=resolution,
+            axis_kind=axis_kind, expected_step=expected_step,
+            clock_provenance=clock_provenance,
+        )
+    return out
+
+
+def detrend_request(request):
+    """Strict JSON-request facade, including optional user-supplied null series.
+
+    Transform every null with exactly the observed policy, and expose
+    mismatched support. This is not an automatic null-model generator, test
+    or p-value. No null is selected or dropped to improve agreement.
+    """
+    if not isinstance(request, dict) or request.get("schema") != "tlog-detrend-v1":
+        raise ValueError("schema tlog-detrend-v1 required")
+    required = {
+        "schema", "values", "axis", "method", "axis_kind", "axis_unit",
+        "value_unit", "order", "min_support",
+    }
+    optional = {
+        "window", "expected_step", "gap_limit", "axis_tolerance", "resolution",
+        "clock_provenance", "battery", "backend", "null_series",
+    }
+    if not required <= set(request) or set(request) - (required | optional):
+        raise ValueError("missing or unknown detrend-request fields")
+    options = {k: v for k, v in request.items() if k not in ("schema", "values", "axis", "null_series")}
+    nulls = request.get("null_series", [])
+    if not isinstance(nulls, list) or len(nulls) > 32:
+        raise ValueError("null_series: list of at most 32 explicit vectors required")
+    n = len(request["values"])
+    if (len(nulls)+1) * n > 200_000:
+        raise ValueError("combined observed/null work budget exceeded")
+    if options.get("method") != "retrospective_affine":
+        w = options.get("window")
+        if not isinstance(w, int) or isinstance(w, bool):
+            w = n
+        if (len(nulls)+1) * n * min(n, w) > 20_000_000:
+            raise ValueError("combined causal affine work budget exceeded")
+    if options.get("battery") and len(nulls) > 6:
+        raise ValueError("null battery work budget exceeded")
+    out = detrend_series(request["values"], request["axis"], **options)
+    reports = []
+    for values in nulls:
+        if not isinstance(values, (list, tuple, np.ndarray)) or len(values) != n:
+            raise ValueError("each null must retain exactly the observed source-slot count")
+        transformed = detrend_series(values, request["axis"], **options)
+        same = transformed["available_mask"] == out["available_mask"]
+        reports.append({
+            "same_transform_policy": transformed["config"] == out["config"],
+            "same_common_slot_mask": same,
+            "comparison_qualification": (
+                "SAME_TRANSFORM_AND_NONEMPTY_EXTERNAL_SUPPORT_ONLY"
+                if same and out["n_available"] else
+                "REFUSED_SUPPORT_NOT_COMPARABLE"
+            ),
+            "result": transformed,
+        })
+    out["null_replays"] = reports
+    out["null_testing"] = "NOT_CALIBRATED_NO_P_VALUE"
+    return out
+
+
+def _v33_json_object(path):
+    """Strict input JSON: duplicate keys and nonstandard NaN/Infinity refused."""
+    def pairs(items):
+        out = {}
+        for key, value in items:
+            if key in out:
+                raise ValueError("duplicate JSON key: " + str(key))
+            out[key] = value
+        return out
+
+    def bad_constant(token):
+        raise ValueError("nonstandard JSON numeric token: " + token)
+
+    from decimal import Decimal
+    def real_token(token):
+        # Refuse overflow/underflow rather than silently manufacturing zero.
+        # Exact axis coordinates should be supplied as decimal strings.
+        if len(token) > 128:
+            raise ValueError("JSON numeric token too long")
+        decoded = float(token)
+        if not math.isfinite(decoded) or (decoded == 0 and Decimal(token) != 0):
+            raise ValueError("JSON number not representable as nonzero finite binary64")
+        return decoded
+    source = pathlib.Path(path)
+    if source.stat().st_size > 64 * 1024 * 1024:
+        raise ValueError("JSON input exceeds 64 MiB")
+    return json.loads(source.read_text(encoding="utf-8-sig"),
+                      object_pairs_hook=pairs, parse_constant=bad_constant,
+                      parse_float=real_token)
+
+
+def _v33_series_csv(path, column, axis_column):
+    """Read exactly two selected CSV columns, retaining all original row slots."""
+    from decimal import Decimal, InvalidOperation
+    import re
+
+    if column == axis_column:
+        raise ValueError("distinct value and axis columns required")
+    source = pathlib.Path(path)
+    if source.stat().st_size > 64 * 1024 * 1024:
+        raise ValueError("CSV input exceeds 64 MiB")
+    values, axis = [], []
+    missing = {"", "na", "n/a", "nan", "null", "none"}
+    with source.open(encoding="utf-8-sig", newline="") as fp:
+        reader = csv.reader(fp, strict=True)
+        header = [x.strip() for x in next(reader, [])]
+        if not header or any(not x for x in header) or len(header) != len(set(header)):
+            raise ValueError("CSV unique nonempty header required")
+        if column not in header or axis_column not in header:
+            raise ValueError("selected CSV columns not found")
+        j, k = header.index(column), header.index(axis_column)
+        for row in reader:
+            if len(values) >= 100_000:
+                raise ValueError("CSV series exceeds 100000 rows")
+            if not row:
+                row = [""] * len(header)
+            if len(row) != len(header):
+                raise ValueError("CSV row width differs from header")
+            v = row[j].strip()
+            if v.lower() in missing:
+                values.append(None)
+            else:
+                try:
+                    if len(v) > 128:
+                        raise ValueError()
+                    dec = Decimal(v)
+                    number = float(dec)
+                    if dec.is_finite() and not math.isfinite(number):
+                        raise ValueError()
+                    if dec.is_finite() and re.fullmatch(r"[+-]?[0-9]+",v) and Decimal(number) != dec:
+                        raise ValueError()
+                    if dec.is_finite() and number == 0.0 and dec != 0:
+                        raise ValueError()
+                except (InvalidOperation, ValueError, OverflowError):
+                    raise ValueError(f"CSV row {reader.line_num}: value not representable") from None
+                values.append(number)
+            token = row[k].strip()
+            axis.append(None if token.lower() in missing else token)
+    return values, axis
+
+
+def _v33_input_sha(path):
+    p = pathlib.Path(path)
+    if p.stat().st_size > 64 * 1024 * 1024:
+        raise ValueError("input exceeds 64 MiB")
+    digest = hashlib.sha256()
+    with p.open("rb") as fp:
+        for block in iter(lambda:fp.read(1024*1024), b""):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def _v33_write_json(result, output, input_path):
+    """Strict JSON; new routes never clobber an existing output.
+
+    Publish a fully written temporary file by an atomic no-overwrite hard
+    link in the destination directory. If unsupported, fail safely rather
+    than fall back to a replacement. Historical routes retain their policy.
+    """
+    import os
+    import tempfile
+
+    payload = json.dumps(clean_json(result), ensure_ascii=False,
+                         allow_nan=False, indent=2, sort_keys=True)+"\n"
+    if output is None:
+        print(payload,end="")
+        return
+    target=pathlib.Path(output)
+    s46_protect_paths(None,[input_path],[target])
+    if target.exists() or target.is_symlink():
+        raise ValueError("output already exists; choose a new output filename")
+    temporary=None
+    try:
+        with tempfile.NamedTemporaryFile(
+            mode="w",encoding="utf-8",dir=target.parent,prefix=".tlog-v33-",
+            delete=False
+        ) as fp:
+            temporary=fp.name
+            fp.write(payload)
+            fp.flush()
+            os.fsync(fp.fileno())
+        os.link(temporary,target)  # exclusive creation; fails if target appears
+    finally:
+        if temporary is not None:
+            os.unlink(temporary)
+
+
+def _v33_detrend_cli(argv):
+    p = argparse.ArgumentParser(
+        description="TLog: detrending opt-in / décomposition brute-tendance-résidu qualifiée",
+        epilog="JSON schema tlog-detrend-v1, or CSV with declared columns/axis/method. No physical verdict.",
+        allow_abbrev=False,
+    )
+    p.add_argument("--input", required=True)
+    p.add_argument("--output")
+    p.add_argument("--column")
+    p.add_argument("--axis-column")
+    p.add_argument("--method", choices=(
+        "retrospective_affine", "causal_rolling_affine", "causal_prefix_affine",
+    ))
+    p.add_argument("--axis-kind", choices=("time", "index", "scale"))
+    p.add_argument("--axis-unit")
+    p.add_argument("--value-unit")
+    p.add_argument("--order", choices=("ordered",))
+    p.add_argument("--min-support", type=int)
+    p.add_argument("--window", type=int)
+    p.add_argument("--expected-step", type=float)
+    p.add_argument("--gap-limit", type=float)
+    p.add_argument("--axis-tolerance", type=float)
+    p.add_argument("--resolution", type=float)
+    p.add_argument("--clock-provenance")
+    p.add_argument("--battery", action="store_true", default=None)
+    p.add_argument("--backend", choices=("native", "f3"))
+    q = p.parse_args(argv)
+    try:
+        s46_protect_paths(p, [q.input], [q.output])
+        opts = {k: v for k, v in vars(q).items()
+                if k not in ("input", "output", "column", "axis_column") and v is not None}
+        suffix = pathlib.Path(q.input).suffix.lower()
+        before = _v33_input_sha(q.input)
+        if suffix == ".json":
+            if opts or q.column is not None or q.axis_column is not None:
+                raise ValueError("JSON carries all transform parameters; no CLI override")
+            result = detrend_request(_v33_json_object(q.input))
+        elif suffix == ".csv":
+            if not q.column or not q.axis_column:
+                raise ValueError("CSV requires explicit value and axis columns")
+            values, axis = _v33_series_csv(q.input, q.column, q.axis_column)
+            result = detrend_series(values, axis, **opts)
+            result["selected_columns"] = {"values": q.column, "axis": q.axis_column}
+        else:
+            raise ValueError("explicit CSV or JSON input required")
+        if before != _v33_input_sha(q.input):
+            raise ValueError("input changed during read/computation")
+        result["raw_file_sha256"] = before
+        _v33_write_json(result, q.output, q.input)
+        return 0
+    except (ValueError, TypeError, OverflowError, OSError, RuntimeError, csv.Error) as exc:
+        p.error(str(exc))
+
+
+def _v33_detrend_selftest():
+    rng = np.random.default_rng(83021)
+    x = np.arange(96.0)
+    y = 30 + 0.04*x + rng.normal(size=len(x))
+    common = dict(axis_kind="time", axis_unit="s", value_unit="V", order="ordered",
+                  min_support=8, expected_step=1, clock_provenance="declared fixture")
+    def apply(y_, x_=x, method="causal_rolling_affine", **extra):
+        opts = dict(common)
+        opts.update(window=12 if method == "causal_rolling_affine" else None)
+        opts.update(extra)
+        return detrend_series(y_, x_, method=method, **opts)
+    a = apply(y)
+    b = apply(np.r_[y, 100.0, np.nan], np.r_[x, 96.0, 97.0])
+    c = apply(y + np.r_[np.zeros(95), 700])
+    retrospective = apply(y, method="retrospective_affine")
+    retro_suffix = apply(np.r_[y, 100.0], np.r_[x, 96.0], method="retrospective_affine")
+    const = apply(np.full(96, 9.0))
+    gap = apply(np.r_[y[:30], np.nan, y[31:]])
+    ramp = apply(2 + 3*x, method="retrospective_affine")
+    offset_axis = [str(10**19 + i) for i in range(len(x))]
+    large = apply(y, offset_axis)
+    near = apply(1e15 + 0.125 * (np.arange(len(x)) % 2))
+    battery_report = apply(y, battery=True)
+    null = detrend_request({
+        "schema": "tlog-detrend-v1", "values": y.tolist(), "axis": x.tolist(),
+        "method": "causal_rolling_affine", "window": 12, **common,
+        "null_series": [y[::-1].tolist(), np.r_[y[:30], np.nan, y[31:]].tolist()],
+    })
+    interval = battery_report["battery"]["common_source_slice"]
+    fields = battery_report["battery"]["representations"]
+    checks = {
+        "raw_preserved": a["raw"] == y.tolist(),
+        "prefix_trajectory": all(a[k] == b[k][:len(y)] for k in
+                                 ("trend", "residual", "row_status", "available_mask", "fit_source_indices_half_open")),
+        "target_not_in_fit": a["trend"] == c["trend"],
+        "causal_fit_bounds": all(v is None or v[1] == i for i,v in enumerate(a["fit_source_indices_half_open"])),
+        "retro_is_not_prospective": retrospective["trend"] != retro_suffix["trend"][:len(y)]
+                                      and "NEVER_PROSPECTIVE" in retrospective["fit_support_policy"],
+        "constant_is_safe": const["residual"][8:] == [0.0]*88,
+        "gap_slots_preserved": gap["n_original"] == 96 and not any(gap["available_mask"][30:39]),
+        "ramp_removed_not_physics": max(abs(z) for z in ramp["residual"]) < 1e-10,
+        "exact_decimal_axis": large["trend"] == a["trend"],
+        "unresolved_input_refused": near["n_available"] == 0,
+        "same_external_battery_support": interval == [8,96] and all(
+            v["n_raw"] == 88 and len(v["fields"]) == 29 for v in fields.values()),
+        "null_replay_support": null["null_replays"][0]["same_common_slot_mask"]
+                            and not null["null_replays"][1]["same_common_slot_mask"],
+        "no_null_p_value": null["null_testing"] == "NOT_CALIBRATED_NO_P_VALUE",
+        "no_physical_certification": a["physical_qualification"] == "NOT_ESTABLISHED",
+    }
+    return {"tests": checks, "passed": sum(checks.values()),
+            "total": len(checks), "all_passed": all(checks.values()),
+            "scope": "software_contracts_only"}
+
+
+# === END TLOG 21 PRETRAITEMENT_QUALIFIE ===

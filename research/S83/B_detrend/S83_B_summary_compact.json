@@ -1,0 +1,1182 @@
+{
+  "alias": {
+    "exact_feature_prediction": 24,
+    "pairs": 24
+  },
+  "alias_predicted_views": 16512,
+  "attenuation": {
+    "INST_level": {
+      "median_abs_slope": {
+        "ols_residual": 0.004353723402633342,
+        "ols_trend": 0.005001872761267137,
+        "raw": 0.0064460620992478545,
+        "robust_residual": 0.003055963275558903,
+        "robust_trend": 0.004878827046994024
+      },
+      "n": 8
+    },
+    "INST_trend": {
+      "median_abs_slope": {
+        "ols_residual": 0.0013361339559060125,
+        "ols_trend": 0.10068393628055558,
+        "raw": 0.09798737790232415,
+        "robust_residual": 0.0015306196823544418,
+        "robust_trend": 0.10147236223500157
+      },
+      "n": 8
+    },
+    "PH_level": {
+      "median_abs_slope": {
+        "ols_residual": 0.005196875420932701,
+        "ols_trend": 0.008253423876228603,
+        "raw": 0.004015917091594996,
+        "robust_residual": 0.0029813961640571245,
+        "robust_trend": 0.006839347317180004
+      },
+      "n": 8
+    },
+    "PH_trend": {
+      "median_abs_slope": {
+        "ols_residual": 0.004635650277006521,
+        "ols_trend": 0.06667465034376174,
+        "raw": 0.07138446830696069,
+        "robust_residual": 0.005162155900564362,
+        "robust_trend": 0.06643297170950535
+      },
+      "n": 8
+    }
+  },
+  "audit_main": {
+    "assertions": 222044,
+    "group_count": 216,
+    "max_abs_difference": 5.329070518200751e-15,
+    "predictions": 44064,
+    "status": "PASS"
+  },
+  "audit_supplement": {
+    "assertions": 5225,
+    "held_predictions": 1944,
+    "max_abs_difference": 5.551115123125783e-16,
+    "models": 18,
+    "status": "PASS"
+  },
+  "gate6_operating": {
+    "artifact_trend_fpr_raw": 0.125,
+    "artifact_trend_fpr_robust": 0.0,
+    "coverage": 1.0,
+    "passed": true,
+    "physical_tpr_raw": 0.3,
+    "physical_tpr_robust": 0.4,
+    "robust_global_fpr": 0.10294117647058823,
+    "robust_global_fpr_upper": 0.19757911309365633
+  },
+  "gate7_null": {
+    "by_type": {
+      "AR": {
+        "false_alerts": 3,
+        "n": 21
+      },
+      "IID": {
+        "false_alerts": 2,
+        "n": 22
+      },
+      "harmonic": {
+        "false_alerts": 0,
+        "n": 21
+      }
+    },
+    "coverage": 1.0,
+    "false_alerts": 5,
+    "n": 64,
+    "passed": false,
+    "wilson95_upper": 0.17019537354162903
+  },
+  "gates": [
+    {
+      "ci95": [
+        -0.017087801652529943,
+        0.08304047927045333
+      ],
+      "coverage": 1.0,
+      "gain": 0.03435404747627466,
+      "holm_p": 0.4395,
+      "margin": 0.01,
+      "n": 108,
+      "p": 0.0879,
+      "pass_preholm": false,
+      "passed": false,
+      "subgroups": {}
+    },
+    {
+      "ci95": [
+        -0.05953088145954777,
+        0.05664441496281115
+      ],
+      "coverage": 1.0,
+      "gain": -0.0017793167168767858,
+      "holm_p": 1.0,
+      "margin": 0.01,
+      "n": 108,
+      "p": 0.5219,
+      "pass_preholm": false,
+      "passed": false,
+      "subgroups": {
+        "PH_trend": -0.18178339260632617
+      }
+    },
+    {
+      "ci95": [
+        -0.12976172717036322,
+        0.16995762341920145
+      ],
+      "coverage": 1.0,
+      "gain": 0.013983991945019487,
+      "holm_p": 1.0,
+      "margin": 0.01,
+      "n": 16,
+      "p": 0.4359,
+      "pass_preholm": false,
+      "passed": false,
+      "subgroups": {
+        "PH_level": -0.06312022248405497,
+        "PH_trend": 0.09108820637409394
+      }
+    },
+    {
+      "ci95": [
+        -0.10086588766778377,
+        0.013431447097215422
+      ],
+      "coverage": 1.0,
+      "gain": -0.042881734870574284,
+      "holm_p": 1.0,
+      "margin": 0.01,
+      "n": 108,
+      "p": 0.9225,
+      "pass_preholm": false,
+      "passed": false,
+      "subgroups": {
+        "PH_level": -0.1403747570320074,
+        "PH_trend": -0.09069518623223222
+      }
+    },
+    {
+      "ci95": [
+        -0.09985901768492485,
+        0.007738940577636514
+      ],
+      "coverage": 1.0,
+      "gain": -0.04611808189955427,
+      "holm_p": 1.0,
+      "margin": 0.01,
+      "n": 108,
+      "p": 0.9467,
+      "pass_preholm": false,
+      "passed": false,
+      "subgroups": {}
+    }
+  ],
+  "groups": {
+    "aliases_pairs": 24,
+    "cal_negative": 48,
+    "dev": 108,
+    "held": 108,
+    "nul_cal": 48,
+    "nul_dev": 24,
+    "nul_held": 64
+  },
+  "held_predictions": 44064,
+  "models": 408,
+  "nine_horizon_pair_gain": {
+    "macro": {
+      "macro": -0.015944813780367884,
+      "meso": -0.031258189469242026,
+      "micro": -0.010533804784727568
+    },
+    "meso": {
+      "macro": -0.0462458226809441,
+      "meso": -0.04288173487057431,
+      "micro": -0.03411029037460708
+    },
+    "micro": {
+      "macro": 0.001762013583951505,
+      "meso": -0.0627131264787415,
+      "micro": 0.003545510916853817
+    }
+  },
+  "primary_models": {
+    "ols_pair/29": {
+      "INST_trend/occurred": {
+        "Brier": 0.23868067434337287,
+        "FP": 1,
+        "FPR": 0.125,
+        "TP": 0,
+        "TPR": null,
+        "n": 8,
+        "negatives": 8,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.47088818221285345
+      },
+      "PH_level/occurred": {
+        "Brier": 0.43682328076007143,
+        "FP": 0,
+        "FPR": null,
+        "TP": 4,
+        "TPR": 0.5,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "PH_trend/occurred": {
+        "Brier": 0.45491203395036167,
+        "FP": 0,
+        "FPR": null,
+        "TP": 3,
+        "TPR": 0.375,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "all": {
+        "Brier": 0.2543805970727916,
+        "FP": 7,
+        "FPR": 0.10294117647058823,
+        "TP": 15,
+        "TPR": 0.375,
+        "n": 108,
+        "negatives": 68,
+        "positives": 40,
+        "wilson95_FPR_upper": 0.19757911309365633
+      },
+      "negative": {
+        "Brier": 0.1938861860138484,
+        "FP": 7,
+        "FPR": 0.10294117647058823,
+        "TP": 0,
+        "TPR": null,
+        "n": 68,
+        "negatives": 68,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.19757911309365633
+      },
+      "physical_occurred": {
+        "Brier": 0.357221095872995,
+        "FP": 0,
+        "FPR": null,
+        "TP": 15,
+        "TPR": 0.375,
+        "n": 40,
+        "negatives": 0,
+        "positives": 40,
+        "wilson95_FPR_upper": null
+      }
+    },
+    "ols_residual/29": {
+      "INST_trend/occurred": {
+        "Brier": 0.07950565348463942,
+        "FP": 0,
+        "FPR": 0.0,
+        "TP": 0,
+        "TPR": null,
+        "n": 8,
+        "negatives": 8,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.32440756488388023
+      },
+      "PH_level/occurred": {
+        "Brier": 0.42527985012192493,
+        "FP": 0,
+        "FPR": null,
+        "TP": 1,
+        "TPR": 0.125,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "PH_trend/occurred": {
+        "Brier": 0.4569817270615413,
+        "FP": 0,
+        "FPR": null,
+        "TP": 2,
+        "TPR": 0.25,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "all": {
+        "Brier": 0.19622869144405972,
+        "FP": 6,
+        "FPR": 0.08823529411764706,
+        "TP": 18,
+        "TPR": 0.45,
+        "n": 108,
+        "negatives": 68,
+        "positives": 40,
+        "wilson95_FPR_upper": 0.1794376912314511
+      },
+      "negative": {
+        "Brier": 0.1254593968738521,
+        "FP": 6,
+        "FPR": 0.08823529411764706,
+        "TP": 0,
+        "TPR": null,
+        "n": 68,
+        "negatives": 68,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.1794376912314511
+      },
+      "physical_occurred": {
+        "Brier": 0.3165364922134126,
+        "FP": 0,
+        "FPR": null,
+        "TP": 18,
+        "TPR": 0.45,
+        "n": 40,
+        "negatives": 0,
+        "positives": 40,
+        "wilson95_FPR_upper": null
+      }
+    },
+    "ols_trend/29": {
+      "INST_trend/occurred": {
+        "Brier": 0.1372842121702341,
+        "FP": 0,
+        "FPR": 0.0,
+        "TP": 0,
+        "TPR": null,
+        "n": 8,
+        "negatives": 8,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.32440756488388023
+      },
+      "PH_level/occurred": {
+        "Brier": 0.33172509148526536,
+        "FP": 0,
+        "FPR": null,
+        "TP": 1,
+        "TPR": 0.125,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "PH_trend/occurred": {
+        "Brier": 0.5202518240903157,
+        "FP": 0,
+        "FPR": null,
+        "TP": 1,
+        "TPR": 0.125,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "all": {
+        "Brier": 0.30013859265136705,
+        "FP": 5,
+        "FPR": 0.07352941176470588,
+        "TP": 3,
+        "TPR": 0.075,
+        "n": 108,
+        "negatives": 68,
+        "positives": 40,
+        "wilson95_FPR_upper": 0.16085188395717748
+      },
+      "negative": {
+        "Brier": 0.1796832527302225,
+        "FP": 5,
+        "FPR": 0.07352941176470588,
+        "TP": 0,
+        "TPR": null,
+        "n": 68,
+        "negatives": 68,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.16085188395717748
+      },
+      "physical_occurred": {
+        "Brier": 0.504912670517313,
+        "FP": 0,
+        "FPR": null,
+        "TP": 3,
+        "TPR": 0.075,
+        "n": 40,
+        "negatives": 0,
+        "positives": 40,
+        "wilson95_FPR_upper": null
+      }
+    },
+    "raw/29": {
+      "INST_trend/occurred": {
+        "Brier": 0.13169763983010904,
+        "FP": 1,
+        "FPR": 0.125,
+        "TP": 0,
+        "TPR": null,
+        "n": 8,
+        "negatives": 8,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.47088818221285345
+      },
+      "PH_level/occurred": {
+        "Brier": 0.43266639203538165,
+        "FP": 0,
+        "FPR": null,
+        "TP": 0,
+        "TPR": 0.0,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "PH_trend/occurred": {
+        "Brier": 0.31880946188036363,
+        "FP": 0,
+        "FPR": null,
+        "TP": 2,
+        "TPR": 0.25,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "all": {
+        "Brier": 0.20826251517323727,
+        "FP": 7,
+        "FPR": 0.10294117647058823,
+        "TP": 12,
+        "TPR": 0.3,
+        "n": 108,
+        "negatives": 68,
+        "positives": 40,
+        "wilson95_FPR_upper": 0.19757911309365633
+      },
+      "negative": {
+        "Brier": 0.15368200945988833,
+        "FP": 7,
+        "FPR": 0.10294117647058823,
+        "TP": 0,
+        "TPR": null,
+        "n": 68,
+        "negatives": 68,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.19757911309365633
+      },
+      "physical_occurred": {
+        "Brier": 0.30104937488593064,
+        "FP": 0,
+        "FPR": null,
+        "TP": 12,
+        "TPR": 0.3,
+        "n": 40,
+        "negatives": 0,
+        "positives": 40,
+        "wilson95_FPR_upper": null
+      }
+    },
+    "raw/H4/all": {
+      "INST_trend/occurred": {
+        "Brier": 0.13169763983010904,
+        "FP": 1,
+        "FPR": 0.125,
+        "TP": 0,
+        "TPR": null,
+        "n": 8,
+        "negatives": 8,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.47088818221285345
+      },
+      "PH_level/occurred": {
+        "Brier": 0.43266639203538165,
+        "FP": 0,
+        "FPR": null,
+        "TP": 0,
+        "TPR": 0.0,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "PH_trend/occurred": {
+        "Brier": 0.31880946188036363,
+        "FP": 0,
+        "FPR": null,
+        "TP": 2,
+        "TPR": 0.25,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "all": {
+        "Brier": 0.20826251517323727,
+        "FP": 7,
+        "FPR": 0.10294117647058823,
+        "TP": 12,
+        "TPR": 0.3,
+        "n": 108,
+        "negatives": 68,
+        "positives": 40,
+        "wilson95_FPR_upper": 0.19757911309365633
+      },
+      "negative": {
+        "Brier": 0.15368200945988833,
+        "FP": 7,
+        "FPR": 0.10294117647058823,
+        "TP": 0,
+        "TPR": null,
+        "n": 68,
+        "negatives": 68,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.19757911309365633
+      },
+      "physical_occurred": {
+        "Brier": 0.30104937488593064,
+        "FP": 0,
+        "FPR": null,
+        "TP": 12,
+        "TPR": 0.3,
+        "n": 40,
+        "negatives": 0,
+        "positives": 40,
+        "wilson95_FPR_upper": null
+      }
+    },
+    "raw/H8/all": {
+      "INST_trend/occurred": {
+        "Brier": 0.17322297920346874,
+        "FP": 0,
+        "FPR": 0.0,
+        "TP": 0,
+        "TPR": null,
+        "n": 8,
+        "negatives": 8,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.32440756488388023
+      },
+      "PH_level/occurred": {
+        "Brier": 0.444012919402921,
+        "FP": 0,
+        "FPR": null,
+        "TP": 0,
+        "TPR": 0.0,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "PH_trend/occurred": {
+        "Brier": 0.3265979688770594,
+        "FP": 0,
+        "FPR": null,
+        "TP": 2,
+        "TPR": 0.25,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "all": {
+        "Brier": 0.20716862316587387,
+        "FP": 5,
+        "FPR": 0.07352941176470588,
+        "TP": 11,
+        "TPR": 0.275,
+        "n": 108,
+        "negatives": 68,
+        "positives": 40,
+        "wilson95_FPR_upper": 0.16085188395717748
+      },
+      "negative": {
+        "Brier": 0.157203492007977,
+        "FP": 5,
+        "FPR": 0.07352941176470588,
+        "TP": 0,
+        "TPR": null,
+        "n": 68,
+        "negatives": 68,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.16085188395717748
+      },
+      "physical_occurred": {
+        "Brier": 0.2921093461342987,
+        "FP": 0,
+        "FPR": null,
+        "TP": 11,
+        "TPR": 0.275,
+        "n": 40,
+        "negatives": 0,
+        "positives": 40,
+        "wilson95_FPR_upper": null
+      }
+    },
+    "raw/simple": {
+      "INST_trend/occurred": {
+        "Brier": 0.38018207464830356,
+        "FP": 3,
+        "FPR": 0.375,
+        "TP": 0,
+        "TPR": null,
+        "n": 8,
+        "negatives": 8,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.6942576053973727
+      },
+      "PH_level/occurred": {
+        "Brier": 0.3630464567661217,
+        "FP": 0,
+        "FPR": null,
+        "TP": 1,
+        "TPR": 0.125,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "PH_trend/occurred": {
+        "Brier": 0.22012794296192983,
+        "FP": 0,
+        "FPR": null,
+        "TP": 4,
+        "TPR": 0.5,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "all": {
+        "Brier": 0.24261656264951198,
+        "FP": 10,
+        "FPR": 0.14705882352941177,
+        "TP": 6,
+        "TPR": 0.15,
+        "n": 108,
+        "negatives": 68,
+        "positives": 40,
+        "wilson95_FPR_upper": 0.2499739425330877
+      },
+      "negative": {
+        "Brier": 0.1716453586978765,
+        "FP": 10,
+        "FPR": 0.14705882352941177,
+        "TP": 0,
+        "TPR": null,
+        "n": 68,
+        "negatives": 68,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.2499739425330877
+      },
+      "physical_occurred": {
+        "Brier": 0.36326760936729224,
+        "FP": 0,
+        "FPR": null,
+        "TP": 6,
+        "TPR": 0.15,
+        "n": 40,
+        "negatives": 0,
+        "positives": 40,
+        "wilson95_FPR_upper": null
+      }
+    },
+    "raw_robust/29": {
+      "INST_trend/occurred": {
+        "Brier": 0.1402884419305031,
+        "FP": 0,
+        "FPR": 0.0,
+        "TP": 0,
+        "TPR": null,
+        "n": 8,
+        "negatives": 8,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.32440756488388023
+      },
+      "PH_level/occurred": {
+        "Brier": 0.46781195591996577,
+        "FP": 0,
+        "FPR": null,
+        "TP": 2,
+        "TPR": 0.25,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "PH_trend/occurred": {
+        "Brier": 0.4366705665470395,
+        "FP": 0,
+        "FPR": null,
+        "TP": 1,
+        "TPR": 0.125,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "all": {
+        "Brier": 0.24371378550655595,
+        "FP": 6,
+        "FPR": 0.08823529411764706,
+        "TP": 11,
+        "TPR": 0.275,
+        "n": 108,
+        "negatives": 68,
+        "positives": 40,
+        "wilson95_FPR_upper": 0.1794376912314511
+      },
+      "negative": {
+        "Brier": 0.17651852685624508,
+        "FP": 6,
+        "FPR": 0.08823529411764706,
+        "TP": 0,
+        "TPR": null,
+        "n": 68,
+        "negatives": 68,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.1794376912314511
+      },
+      "physical_occurred": {
+        "Brier": 0.3579457252120843,
+        "FP": 0,
+        "FPR": null,
+        "TP": 11,
+        "TPR": 0.275,
+        "n": 40,
+        "negatives": 0,
+        "positives": 40,
+        "wilson95_FPR_upper": null
+      }
+    },
+    "robust_pair/29": {
+      "INST_trend/occurred": {
+        "Brier": 0.241980737638484,
+        "FP": 1,
+        "FPR": 0.125,
+        "TP": 0,
+        "TPR": null,
+        "n": 8,
+        "negatives": 8,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.47088818221285345
+      },
+      "PH_level/occurred": {
+        "Brier": 0.573041149067389,
+        "FP": 0,
+        "FPR": null,
+        "TP": 2,
+        "TPR": 0.25,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "PH_trend/occurred": {
+        "Brier": 0.4095046481125959,
+        "FP": 0,
+        "FPR": null,
+        "TP": 2,
+        "TPR": 0.25,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "all": {
+        "Brier": 0.2511442500438116,
+        "FP": 8,
+        "FPR": 0.11764705882352941,
+        "TP": 13,
+        "TPR": 0.325,
+        "n": 108,
+        "negatives": 68,
+        "positives": 40,
+        "wilson95_FPR_upper": 0.215349037197917
+      },
+      "negative": {
+        "Brier": 0.17428983541879778,
+        "FP": 8,
+        "FPR": 0.11764705882352941,
+        "TP": 0,
+        "TPR": null,
+        "n": 68,
+        "negatives": 68,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.215349037197917
+      },
+      "physical_occurred": {
+        "Brier": 0.38179675490633513,
+        "FP": 0,
+        "FPR": null,
+        "TP": 13,
+        "TPR": 0.325,
+        "n": 40,
+        "negatives": 0,
+        "positives": 40,
+        "wilson95_FPR_upper": null
+      }
+    },
+    "robust_pair/H4/all": {
+      "INST_trend/occurred": {
+        "Brier": 0.24198073755981775,
+        "FP": 1,
+        "FPR": 0.125,
+        "TP": 0,
+        "TPR": null,
+        "n": 8,
+        "negatives": 8,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.47088818221285345
+      },
+      "PH_level/occurred": {
+        "Brier": 0.5730411491127929,
+        "FP": 0,
+        "FPR": null,
+        "TP": 2,
+        "TPR": 0.25,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "PH_trend/occurred": {
+        "Brier": 0.40950464811600373,
+        "FP": 0,
+        "FPR": null,
+        "TP": 2,
+        "TPR": 0.25,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "all": {
+        "Brier": 0.2511442500563118,
+        "FP": 8,
+        "FPR": 0.11764705882352941,
+        "TP": 13,
+        "TPR": 0.325,
+        "n": 108,
+        "negatives": 68,
+        "positives": 40,
+        "wilson95_FPR_upper": 0.215349037197917
+      },
+      "negative": {
+        "Brier": 0.1742898354155023,
+        "FP": 8,
+        "FPR": 0.11764705882352941,
+        "TP": 0,
+        "TPR": null,
+        "n": 68,
+        "negatives": 68,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.215349037197917
+      },
+      "physical_occurred": {
+        "Brier": 0.3817967549456881,
+        "FP": 0,
+        "FPR": null,
+        "TP": 13,
+        "TPR": 0.325,
+        "n": 40,
+        "negatives": 0,
+        "positives": 40,
+        "wilson95_FPR_upper": null
+      }
+    },
+    "robust_pair/H8/all": {
+      "INST_trend/occurred": {
+        "Brier": 0.22971410617273108,
+        "FP": 1,
+        "FPR": 0.125,
+        "TP": 0,
+        "TPR": null,
+        "n": 8,
+        "negatives": 8,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.47088818221285345
+      },
+      "PH_level/occurred": {
+        "Brier": 0.5980993537683493,
+        "FP": 0,
+        "FPR": null,
+        "TP": 2,
+        "TPR": 0.25,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "PH_trend/occurred": {
+        "Brier": 0.41747678752063744,
+        "FP": 0,
+        "FPR": null,
+        "TP": 2,
+        "TPR": 0.25,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "all": {
+        "Brier": 0.25408493505644736,
+        "FP": 9,
+        "FPR": 0.1323529411764706,
+        "TP": 16,
+        "TPR": 0.4,
+        "n": 108,
+        "negatives": 68,
+        "positives": 40,
+        "wilson95_FPR_upper": 0.23280059745657733
+      },
+      "negative": {
+        "Brier": 0.17401978630120046,
+        "FP": 9,
+        "FPR": 0.1323529411764706,
+        "TP": 0,
+        "TPR": null,
+        "n": 68,
+        "negatives": 68,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.23280059745657733
+      },
+      "physical_occurred": {
+        "Brier": 0.39019568794036713,
+        "FP": 0,
+        "FPR": null,
+        "TP": 16,
+        "TPR": 0.4,
+        "n": 40,
+        "negatives": 0,
+        "positives": 40,
+        "wilson95_FPR_upper": null
+      }
+    },
+    "robust_residual/29": {
+      "INST_trend/occurred": {
+        "Brier": 0.0761547860959327,
+        "FP": 0,
+        "FPR": 0.0,
+        "TP": 0,
+        "TPR": null,
+        "n": 8,
+        "negatives": 8,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.32440756488388023
+      },
+      "PH_level/occurred": {
+        "Brier": 0.5099209265833341,
+        "FP": 0,
+        "FPR": null,
+        "TP": 1,
+        "TPR": 0.125,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "PH_trend/occurred": {
+        "Brier": 0.5005928544866898,
+        "FP": 0,
+        "FPR": null,
+        "TP": 1,
+        "TPR": 0.125,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "all": {
+        "Brier": 0.2100418318901141,
+        "FP": 7,
+        "FPR": 0.10294117647058823,
+        "TP": 16,
+        "TPR": 0.4,
+        "n": 108,
+        "negatives": 68,
+        "positives": 40,
+        "wilson95_FPR_upper": 0.19757911309365633
+      },
+      "negative": {
+        "Brier": 0.13907085445006598,
+        "FP": 7,
+        "FPR": 0.10294117647058823,
+        "TP": 0,
+        "TPR": null,
+        "n": 68,
+        "negatives": 68,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.19757911309365633
+      },
+      "physical_occurred": {
+        "Brier": 0.3306924935381958,
+        "FP": 0,
+        "FPR": null,
+        "TP": 16,
+        "TPR": 0.4,
+        "n": 40,
+        "negatives": 0,
+        "positives": 40,
+        "wilson95_FPR_upper": null
+      }
+    },
+    "robust_trend/29": {
+      "INST_trend/occurred": {
+        "Brier": 0.30064818087588474,
+        "FP": 2,
+        "FPR": 0.25,
+        "TP": 0,
+        "TPR": null,
+        "n": 8,
+        "negatives": 8,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.5907245696898311
+      },
+      "PH_level/occurred": {
+        "Brier": 0.3521686310561374,
+        "FP": 0,
+        "FPR": null,
+        "TP": 2,
+        "TPR": 0.25,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "PH_trend/occurred": {
+        "Brier": 0.4076169710122204,
+        "FP": 0,
+        "FPR": null,
+        "TP": 2,
+        "TPR": 0.25,
+        "n": 8,
+        "negatives": 0,
+        "positives": 8,
+        "wilson95_FPR_upper": null
+      },
+      "all": {
+        "Brier": 0.2901203962245053,
+        "FP": 9,
+        "FPR": 0.1323529411764706,
+        "TP": 4,
+        "TPR": 0.1,
+        "n": 108,
+        "negatives": 68,
+        "positives": 40,
+        "wilson95_FPR_upper": 0.23280059745657733
+      },
+      "negative": {
+        "Brier": 0.20149321472291812,
+        "FP": 9,
+        "FPR": 0.1323529411764706,
+        "TP": 0,
+        "TPR": null,
+        "n": 68,
+        "negatives": 68,
+        "positives": 0,
+        "wilson95_FPR_upper": 0.23280059745657733
+      },
+      "physical_occurred": {
+        "Brier": 0.4407866047772034,
+        "FP": 0,
+        "FPR": null,
+        "TP": 4,
+        "TPR": 0.1,
+        "n": 40,
+        "negatives": 0,
+        "positives": 40,
+        "wilson95_FPR_upper": null
+      }
+    }
+  },
+  "qualified_batteries": 5760,
+  "replays": {
+    "all_byte_exact": true,
+    "aux_dev": 3,
+    "aux_held": 3,
+    "main_dev": 6,
+    "main_held": 6
+  },
+  "status": "SYNTHETIC_CONDITIONAL_ONLY_NO_SCIENTIFIC_ADOPTION",
+  "structural_refused_batteries": 6,
+  "warmup_auxiliary": {
+    "artifact_trend_occurred_FP": {
+      "FP": 2,
+      "n": 8
+    },
+    "batteries": 696,
+    "held_predictions": 1944,
+    "models": 18,
+    "physical_trend_occurred_Brier": 0.21726654672935822,
+    "scores": {
+      "macro/macro/29": {
+        "Brier": 0.22991342884233607
+      },
+      "macro/macro/simple": {
+        "Brier": 0.2509466207213884
+      },
+      "macro/meso/29": {
+        "Brier": 0.17707251159989892
+      },
+      "macro/meso/simple": {
+        "Brier": 0.2431652082704037
+      },
+      "macro/micro/29": {
+        "Brier": 0.13498160696187636
+      },
+      "macro/micro/simple": {
+        "Brier": 0.15443325354299317
+      },
+      "meso/macro/29": {
+        "Brier": 0.20318452241510074
+      },
+      "meso/macro/simple": {
+        "Brier": 0.2520914185350962
+      },
+      "meso/meso/29": {
+        "Brier": 0.16869009708775876,
+        "FP": 6,
+        "FPR": 0.08823529411764706,
+        "TP": 17,
+        "TPR": 0.425,
+        "negatives": 68,
+        "positives": 40
+      },
+      "meso/meso/simple": {
+        "Brier": 0.24290533227813607,
+        "FP": 9,
+        "FPR": 0.1323529411764706,
+        "TP": 8,
+        "TPR": 0.2,
+        "negatives": 68,
+        "positives": 40
+      },
+      "meso/micro/29": {
+        "Brier": 0.12224128509145107
+      },
+      "meso/micro/simple": {
+        "Brier": 0.16105123899519516
+      },
+      "micro/macro/29": {
+        "Brier": 0.2874216346226211
+      },
+      "micro/macro/simple": {
+        "Brier": 0.26056683708255585
+      },
+      "micro/meso/29": {
+        "Brier": 0.2360494132040738
+      },
+      "micro/meso/simple": {
+        "Brier": 0.24608310429342592
+      },
+      "micro/micro/29": {
+        "Brier": 0.16773821169599626
+      },
+      "micro/micro/simple": {
+        "Brier": 0.1934250489110903
+      }
+    },
+    "status": "SEPARATE_PREHELD_SENSITIVITY_NO_GATE"
+  }
+}

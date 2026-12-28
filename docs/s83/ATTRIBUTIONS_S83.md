@@ -1,0 +1,3 @@
+# S83 — source instrumentale complémentaire
+
+Agogino, A. et Goebel, K. (2007), BEST Lab UC Berkeley et NASA Ames, *Milling Data Set*. [NASA Open Data](https://data.nasa.gov/dataset/milling-wear) et [archive officielle](https://data.nasa.gov/docs/legacy/mill.zip). Attribution au dépôt NASA et aux donateurs originaux, conditions propres à la contribution non établies de façon explicite. Les fichiers bruts tiers et les séquences exactes de références VB ne figurent pas dans la publication publique S83. Rejeu en récupérant l’archive officielle et en vérifiant les empreintes. [Provenance détaillée](../../research/S83/C_physical/SOURCES.md) · [registre complémentaire](../../data/SOURCES_S83.csv). Le registre et les attributions historiques S66/S67 restent exacts.

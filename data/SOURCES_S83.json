@@ -1,0 +1,22 @@
+[
+  {
+    "id": "s83_nasa_milling",
+    "campaigns": "S83-C",
+    "title": "Milling Data Set",
+    "attribution": "A. Agogino and K. Goebel (2007), BEST Lab UC Berkeley; NASA Ames Prognostics Data Repository",
+    "primary_url": "https://data.nasa.gov/dataset/milling-wear",
+    "doi": "",
+    "used_source": "NASA Prognostics Data Repository official mill.zip",
+    "version": "NASA official legacy mill.zip; Agogino & Goebel 2007",
+    "license": "Contribution-specific redistribution terms not conclusively established",
+    "license_evidence": "NASA catalogue and source documentation; data contributed by UC Berkeley, do not presume US government work",
+    "access": "PUBLIC_SOURCE_ORIGIN",
+    "redistribution_category": "INSTRUMENTAL_RAW_AND_VB_NON_REPUBLISHED",
+    "checksums": "SHA-256 official archive verified; see S83-C SOURCES and SOURCE_HASHES",
+    "public_archive": "S83_C_Milling_Detrend_Public.zip",
+    "reproduction_reference": "research/S83/C_physical/REPORT_S83_C.md",
+    "notes": "16 cases of same machine; separate inserts case-level DEV/HELD, not external-domain replication; independent wear VB measurements irregular and missing retained.",
+    "direct_download_url": "https://data.nasa.gov/docs/legacy/mill.zip",
+    "sha256": "de9c8685cb0e07b4f39459dc282b49192a3ad660e9577ff99b68dc9994e35d27"
+  }
+]

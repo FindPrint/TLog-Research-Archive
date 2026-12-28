@@ -1,0 +1,460 @@
+# === BEGIN TLOG 22 CALIBRATION_CONDITIONNELLE_DU_FLOT ===
+"""Experimental conditional calibration of a declared scalar coupling.
+
+This API is intentionally independent of detrending and T_log. Only raw
+positive coupling measurements with explicitly declared physical length ratios,
+interaction and independent dimension anchors are eligible. It must not be
+fed residuals, normalized TLog scores or a coupling reconstructed from d.
+A successful numerical fit is not physical certification.
+"""
+
+
+def _v33_flow_contract(raw):
+    required = {
+        "axis_kind", "axis_unit", "coupling_unit", "coupling_source",
+        "measurement_representation", "geometry_source", "geometry_independent",
+        "interaction", "split_provenance", "bounds", "max_condition",
+        "max_holdout_group_log_mae", "max_holdout_D_mae",
+        "min_holdout_inverse_coverage",
+    }
+    if not isinstance(raw, dict) or set(raw) != required:
+        raise ValueError("flow contract: missing or unknown fields")
+    if raw["axis_kind"] != "length_ratio" or raw["axis_unit"] != "dimensionless":
+        raise ValueError("flow requires declared dimensionless physical length ratios b")
+    if raw["measurement_representation"] != "raw_positive_coupling":
+        raise ValueError("flow calibration requires the raw positive measured coupling, never a residual or TLog-derived score")
+    if raw["geometry_independent"] is not True:
+        raise ValueError("external independent dimension anchors must be explicitly declared")
+    out = {key: _v33_text(raw[key], key) for key in (
+        "coupling_unit", "coupling_source", "geometry_source", "interaction", "split_provenance",
+    )}
+    out.update(
+        axis_kind=raw["axis_kind"], axis_unit=raw["axis_unit"],
+        measurement_representation=raw["measurement_representation"],
+        geometry_independent=True,
+        max_condition=_v33_real(raw["max_condition"], "max_condition", lo=1, hi=1e10),
+        max_holdout_group_log_mae=_v33_real(
+            raw["max_holdout_group_log_mae"], "max_holdout_group_log_mae", lo=np.nextafter(0.0,1.0),hi=10),
+        max_holdout_D_mae=_v33_real(
+            raw["max_holdout_D_mae"], "max_holdout_D_mae", lo=np.nextafter(0.0,1.0),hi=1000),
+        min_holdout_inverse_coverage=_v33_real(
+            raw["min_holdout_inverse_coverage"], "min_holdout_inverse_coverage",lo=np.nextafter(0.0,1.0),hi=1),
+    )
+    if not isinstance(raw["bounds"], dict) or set(raw["bounds"]) != {"c", "dc", "a"}:
+        raise ValueError("explicit finite c, dc, a bounds required; no implicit reference 4")
+    bounds = {}
+    for name in ("c", "dc", "a"):
+        v = raw["bounds"][name]
+        if not isinstance(v, (tuple, list)) or len(v) != 2:
+            raise ValueError("each bound must contain lower and upper limits")
+        lo = _v33_real(v[0], name + "_lower", lo=0, hi=1e6)
+        hi = _v33_real(v[1], name + "_upper", lo=0, hi=1e6)
+        if hi <= lo or (name == "c" and lo <= 0):
+            raise ValueError("strict nondegenerate bounds and strictly positive c lower bound required")
+        bounds[name] = [lo, hi]
+    out["bounds"] = bounds
+    return out
+
+
+def _v33_flow_row(row, *, anchor):
+    """Schema validation only. Observations are never sorted or normalized."""
+    required = {"group", "b", "u", "D"} if anchor else {
+        "group", "b", "u", "d_geometry", "geometry_estimand", "geometry_source",
+    }
+    if not isinstance(row, dict) or set(row) != required:
+        raise ValueError("flow group: missing or unknown fields")
+    result = {"group": _v33_text(row["group"], "group")}
+    b = _v33_raw_vector(row["b"])
+    u = _v33_raw_vector(row["u"])
+    if (
+        b.shape != u.shape or len(b) < 4 or len(b) > 1024
+        or not np.isfinite(b).all() or not np.isfinite(u).all()
+        or np.any(u <= 0) or b[0] != 1.0 or np.any(np.diff(b) <= 0)
+    ):
+        raise ValueError("flow group: 4..1024 matched samples, positive raw coupling, b=1 then strictly increasing finite ratios required")
+    # Distinct b values must still be distinct under log, and not collapse at
+    # source precision. The given curve is not itself a dimension anchor.
+    ell = np.log(b)
+    if not np.all(np.diff(ell) > 0):
+        raise ValueError("flow group: logarithmic scale resolution lost")
+    ylog = np.log(u)
+    if np.ptp(ylog) <= 32 * np.finfo(float).eps * max(1., float(np.max(abs(ylog)))):
+        raise ValueError("flow group: constant or unresolved coupling; no informative flow fit")
+    result.update(b=b, u=u, ell=ell, ylog=ylog)
+    if anchor:
+        result["D"] = _v33_real(row["D"], "external D", lo=np.nextafter(0.,1.),hi=1000)
+    else:
+        result["d_geometry"] = _v33_real(
+            row["d_geometry"], "independently reported d_geometry",lo=np.nextafter(0.,1.),hi=1000)
+        result["geometry_estimand"] = _v33_text(row["geometry_estimand"],"geometry_estimand")
+        result["geometry_source"] = _v33_text(row["geometry_source"],"target geometry_source")
+    # Duplicate declared identities and bit-identical acquisition curves are
+    # refused across splits. This does not verify statistical independence.
+    result["acquisition_sha256"] = hashlib.sha256(
+        np.ascontiguousarray(np.c_[b,u], dtype="<f8").tobytes()
+    ).hexdigest()
+    return result
+
+
+def _v33_flow_log_prediction(ell, u0, D, params):
+    """Exact integrated scalar law in logarithmic coordinates.
+
+    du/dln b = c(dc-D)u - a u² ; k=c(dc-D).
+    u(ell)^-1 = exp(-k ell)/u0 + a * (1-exp(-k ell))/k.
+    The k=0 limit uses ell. The initial observation is an anchor, not a
+    target, and its measurement noise is not modelled here.
+    """
+    c, dc, a = map(float, params)
+    k = c * (dc - D)
+    t = ell[1:]
+    x = k * t
+    if not np.isfinite(x).all() or np.any(np.abs(x) > 500):
+        raise ValueError("flow scale-coefficient product outside numerical contract")
+    with np.errstate(over="ignore", invalid="ignore", divide="ignore", under="ignore"):
+        # Stable integral phi = ell * (-expm1(-x)/x), including small |x|.
+        ratio = np.ones_like(x)
+        np.divide(-np.expm1(-x), x, out=ratio, where=x != 0)
+        phi_log = np.log(t) + np.log(ratio)
+        base = -x - math.log(u0)
+        if a == 0:
+            pred = -base
+        else:
+            pred = -np.logaddexp(base, math.log(a) + phi_log)
+    if not np.isfinite(pred).all():
+        raise ValueError("nonrepresentable integrated flow prediction")
+    return np.r_[math.log(u0), pred]
+
+
+def _v33_flow_fit(train, contract):
+    """Fit on TRAIN only in normalized parameter coordinates.
+
+    Every group's squared residual has unit total weight independent of the
+    number of scale samples. The fit and its numerical diagnostics are not
+    recalculated from holdout or target observations.
+    """
+    from scipy.optimize import least_squares
+
+    lower = np.array([contract["bounds"][k][0] for k in ("c", "dc", "a")])
+    upper = np.array([contract["bounds"][k][1] for k in ("c", "dc", "a")])
+    width = upper - lower
+    d = np.array([row["D"] for row in train])
+    levels, counts = np.unique(d, return_counts=True)
+    if len(levels) < 3 or any(counts < 2):
+        return {"status": "NON_IDENTIFIABLE_INSUFFICIENT_EXTERNAL_DIMENSION_LEVELS",
+                "level_counts": {str(float(x)):int(y) for x,y in zip(levels,counts)}}
+    # Bound entire training solver domain; no extrapolation from absurd
+    # parameter/scale combinations or dependence on the holdout.
+    max_delta = max(abs(upper[1]-min(d)),abs(lower[1]-max(d)))
+    max_logb = max(float(row["ell"][-1]) for row in train)
+    if upper[0] * max_delta * max_logb > 500:
+        return {"status": "REFUSED_NUMERICAL_DOMAIN_BOUNDS"}
+    def unpack(theta):
+        return lower + width*theta
+    def residual(theta):
+        params = unpack(theta)
+        parts = [
+            (_v33_flow_log_prediction(r["ell"],float(r["u"][0]),r["D"],params)[1:]
+             -r["ylog"][1:])/math.sqrt(len(r["u"])-1)
+            for r in train
+        ]
+        return np.concatenate(parts)
+    candidates = []
+    for initial in ([.5,.5,.5],[.5,.25,.35],[.5,.75,.65]):
+        fit = least_squares(residual, initial, bounds=(np.zeros(3),np.ones(3)),
+                            max_nfev=1500, ftol=1e-10, xtol=1e-10, gtol=1e-10)
+        if fit.success and np.isfinite(fit.x).all() and np.isfinite(fit.cost):
+            candidates.append(fit)
+    if not candidates:
+        return {"status": "NON_ESTIMABLE_FIT_FAILURE"}
+    best = min(candidates,key=lambda f:float(f.cost))
+    params = unpack(best.x)
+    singular = np.linalg.svd(best.jac,compute_uv=False)
+    rank = int(np.count_nonzero(
+        singular>np.finfo(float).eps*max(best.jac.shape)*singular[0]
+    ))
+    condition = float(singular[0]/singular[-1]) if singular[-1]>0 else math.inf
+    boundary = bool(np.any(best.x < 1e-5) or np.any(best.x > 1-1e-5) or np.any(best.active_mask))
+    status = "AVAILABLE_TRAIN_FIT_CONDITIONAL"
+    if rank < 3 or not math.isfinite(condition) or condition > contract["max_condition"]:
+        status = "NON_IDENTIFIABLE_RANK_OR_CONDITION"
+    elif boundary:
+        status = "REFUSED_FIT_PARAMETER_BOUNDARY"
+    return {
+        "status":status,
+        "params":{"c":float(params[0]),"dc":float(params[1]),"a":float(params[2])},
+        "level_counts":{str(float(x)):int(y) for x,y in zip(levels,counts)},
+        "optimizer_successful_starts":len(candidates),
+        "normalized_jacobian_singular_values":[float(x) for x in singular],
+        "normalized_jacobian_rank":rank,
+        "normalized_jacobian_condition":_finite(condition),
+        "normalized_jacobian_definition":"parameter coordinates normalized by declared bound widths",
+        "parameter_boundary":boundary,
+        "train_group_mean_squared_log_error":float(2*best.cost/len(train)),
+        "train_dimension_interval":[float(min(d)),float(max(d))],
+        "train_initial_coupling_interval":[
+            min(float(r["u"][0]) for r in train),max(float(r["u"][0]) for r in train)
+        ],
+        "train_max_length_ratio":max(float(r["b"][-1]) for r in train),
+        "fit_on":"TRAIN_ONLY",
+    }
+
+
+def _v33_flow_supported(row, fitted, *, anchor):
+    dlo,dhi = fitted["train_dimension_interval"]
+    ulo,uhi = fitted["train_initial_coupling_interval"]
+    if not ulo <= float(row["u"][0]) <= uhi:
+        return "REFUSED_OUTSIDE_TRAIN_INITIAL_COUPLING"
+    if row["b"][-1] > fitted["train_max_length_ratio"]:
+        return "REFUSED_OUTSIDE_TRAIN_LENGTH_RATIO"
+    if anchor and not dlo <= row["D"] <= dhi:
+        return "REFUSED_OUTSIDE_TRAIN_DIMENSION"
+    return "SUPPORTED_DECLARED_RANGE_ONLY"
+
+
+def _v33_flow_inverse(row, fitted):
+    """Infer D from held/target coupling only, never use reported geometry.
+
+    A boundary or flat inverse is refused. This is an inverse of the declared
+    scalar law, not an automatically discovered physical dimension.
+    """
+    from scipy.optimize import minimize_scalar
+
+    dlo,dhi = fitted["train_dimension_interval"]
+    p = [fitted["params"][k] for k in ("c","dc","a")]
+    ell,u,y = row["ell"],float(row["u"][0]),row["ylog"][1:]
+    def loss(d):
+        diff = _v33_flow_log_prediction(ell,u,float(d),p)[1:]-y
+        return float(np.mean(diff**2))
+    sol = minimize_scalar(loss,method="bounded",bounds=(dlo,dhi),
+                          options={"xatol":1e-8,"maxiter":200})
+    if not sol.success or not math.isfinite(sol.fun):
+        return {"status":"NON_ESTIMABLE_INVERSE_SOLVER","D_dyn":None}
+    eps = max(1e-7, 1e-6*(dhi-dlo))
+    estimate=float(sol.x)
+    if min(estimate-dlo,dhi-estimate) <= eps:
+        return {"status":"REFUSED_INVERSE_BOUNDARY","D_dyn":None}
+    y1=_v33_flow_log_prediction(ell,u,estimate+eps,p)[1:]
+    y0=_v33_flow_log_prediction(ell,u,estimate-eps,p)[1:]
+    sensitivity=float(np.sqrt(np.mean(((y1-y0)/(2*eps))**2)))
+    if not math.isfinite(sensitivity) or sensitivity <= 1e-6:
+        return {"status":"NON_IDENTIFIABLE_INVERSE_SENSITIVITY","D_dyn":None}
+    return {"status":"AVAILABLE_CONDITIONAL_INVERSE","D_dyn":estimate,
+            "inverse_log_rmse":float(math.sqrt(sol.fun)),
+            "inverse_log_mae":float(np.mean(abs(_v33_flow_log_prediction(ell,u,estimate,p)[1:]-y))),
+            "numerical_inverse_sensitivity_rms_per_D":sensitivity,
+            "uncertainty":"NOT_CALIBRATED_NO_PHYSICAL_CERTIFICATION"}
+
+
+def calibrate_scalar_flow(request):
+    """Experimental scalar-flow calibration and held-out qualification.
+
+    A coherent declared interaction, length-ratio axis, units, external D
+    anchors and disjoint groups are mandatory. Parameters c, d_c and a fit
+    only TRAIN. Unknown target D_dyn can be estimated under the frozen scalar
+    law only when the holdout meets the caller's explicit predictive limits.
+    Target d_geometry is recorded separately and never inserted into the fit.
+    The T_log original formula and d_ref=4 default are not changed.
+    """
+    if not isinstance(request,dict) or request.get("schema")!="tlog-flow-calibration-v1":
+        raise ValueError("schema tlog-flow-calibration-v1 required")
+    required={"schema","contract","train","holdout"}
+    if not required<=set(request) or set(request)-(required|{"targets"}):
+        raise ValueError("flow request: missing or unknown fields")
+    contract=_v33_flow_contract(request["contract"])
+    splits={}
+    for key in ("train","holdout","targets"):
+        rs=request.get(key,[])
+        if not isinstance(rs,list) or len(rs)>256:
+            raise ValueError("flow groups: list, maximum 256 per split")
+        splits[key]=[_v33_flow_row(r,anchor=key!="targets") for r in rs]
+    allrows=sum(splits.values(),[])
+    if sum(len(r["u"]) for r in allrows)>50_000:
+        raise ValueError("flow group work budget exceeded")
+    ids=[r["group"] for r in allrows]
+    hashes=[r["acquisition_sha256"] for r in allrows]
+    if len(ids)!=len(set(ids)) or len(hashes)!=len(set(hashes)):
+        raise ValueError("duplicate group identity or acquisition across train/holdout/targets")
+    train,held,targets=(splits[k] for k in ("train","holdout","targets"))
+    out={
+        "schema":"tlog-flow-calibration-result-v1",
+        "candidate":VERSION,
+        "status":"NON_ESTIMABLE_CONTRACT",
+        "physical_qualification":"NOT_ESTABLISHED",
+        "universal_physical_law_established":False,
+        "physical_dimension_certified":False,
+        "formula_original":"T_log=(d-4)*ln(n); unchanged",
+        "model":"du/dln(b)=c*(dc-D)*u-a*u^2; scalar conditional model",
+        "parameters_units":{"c":"dimensionless","dc":"dimensionless reference",
+                            "a":"inverse of declared coupling_unit"},
+        "contract":contract,
+        "independence":"DECLARED_ONLY_NOT_VERIFIED",
+        "input_counts":{k:len(v) for k,v in splits.items()},
+        "same_declared_geometry_and_coupling_source":contract["geometry_source"]==contract["coupling_source"],
+        "acquisition_hashes":{k:[r["acquisition_sha256"] for r in v] for k,v in splits.items()},
+        "fit":None,
+        "holdout":None,
+        "targets":[],
+        "limitations":[
+            "The scalar law is a conditional model, not a universal calibration formula.",
+            "Independent D anchors and an externally declared interaction are required; metadata do not establish their physical validity. Identical source labels are not proof of measurement independence.",
+            "No uncertainty interval is calibrated; the initial measured coupling is treated as an anchor, not an error model.",
+            "Multiple couplings, hidden bias, crossovers and omitted terms can invalidate the model even if an internal fit is good.",
+            "Raw positive coupling is required; residuals, TLog-derived scores and automatic substitutions are not admissible.",
+            "D_declared, D_dyn, d_geometry and fitted dc are distinct quantities; no conflation or averaging.",
+        ],
+    }
+    if len(train)<6:
+        out["status"]="NON_IDENTIFIABLE_INSUFFICIENT_EXTERNAL_GROUPS"
+        return out
+    fitted=_v33_flow_fit(train,contract)
+    out["fit"]=fitted
+    if fitted["status"]!="AVAILABLE_TRAIN_FIT_CONDITIONAL":
+        out["status"]=fitted["status"]
+        return out
+    if len(held)<3 or len({r["D"] for r in held})<2:
+        out["status"]="REFUSED_INSUFFICIENT_INDEPENDENT_DECLARED_HOLDOUT"
+        return out
+    p=[fitted["params"][k] for k in ("c","dc","a")]
+    observed=[]
+    for r in held:
+        status=_v33_flow_supported(r,fitted,anchor=True)
+        entry={"group":r["group"],"D_declared":r["D"],"support_status":status,
+               "group_log_mae":None,"constant_log_mae":None,
+               "inverse":{"status":"REFUSED_SUPPORT","D_dyn":None}}
+        if status=="SUPPORTED_DECLARED_RANGE_ONLY":
+            pred=_v33_flow_log_prediction(r["ell"],float(r["u"][0]),r["D"],p)
+            entry["group_log_mae"]=float(np.mean(abs(pred[1:]-r["ylog"][1:])))
+            entry["constant_log_mae"]=float(np.mean(abs(r["ylog"][0]-r["ylog"][1:])))
+            entry["inverse"]=_v33_flow_inverse(r,fitted)
+        observed.append(entry)
+    forward=[r["group_log_mae"] for r in observed if r["group_log_mae"] is not None]
+    inv=[abs(r["D_declared"]-r["inverse"]["D_dyn"]) for r in observed
+         if r["inverse"]["D_dyn"] is not None]
+    coverage=len(inv)/len(held)
+    failures=[]
+    if len(forward)!=len(held):
+        failures.append("HOLDOUT_OUTSIDE_TRAIN_SUPPORT")
+    if len(forward)!=len(held) or max(forward)>contract["max_holdout_group_log_mae"]:
+        failures.append("HOLDOUT_GROUP_LOG_MAE_GATE")
+    if coverage<contract["min_holdout_inverse_coverage"]:
+        failures.append("HOLDOUT_INVERSE_COVERAGE_GATE")
+    if not inv or float(np.mean(inv))>contract["max_holdout_D_mae"]:
+        failures.append("HOLDOUT_INVERSE_DIMENSION_MAE_GATE")
+    out["holdout"]={
+        "status":"PASSED_DECLARED_NUMERICAL_LIMITS" if not failures else "REFUSED_DECLARED_HOLDOUT_LIMITS",
+        "groups_total":len(held),"groups_forward_available":len(forward),
+        "group_mean_log_mae":float(np.mean(forward)) if forward else None,
+        "max_group_log_mae":max(forward) if forward else None,
+        "group_mean_constant_log_mae":float(np.mean([r["constant_log_mae"] for r in observed if r["constant_log_mae"] is not None])) if forward else None,
+        "inverse_available":len(inv),"inverse_coverage":coverage,
+        "inverse_D_mae":float(np.mean(inv)) if inv else None,
+        "groups":observed,
+        "failed_gates":failures,
+        "fit_influenced_by_holdout":False,
+    }
+    passed=not failures
+    out["status"]="AVAILABLE_CONDITIONAL_PREDICTIVE_CALIBRATION" if passed else "REFUSED_HOLDOUT"
+    for r in targets:
+        status=_v33_flow_supported(r,fitted,anchor=False)
+        entry={"group":r["group"],"d_geometry":r["d_geometry"],
+               "geometry_estimand":r["geometry_estimand"],"geometry_source":r["geometry_source"],
+               "D_declared":None,"dc_fit":fitted["params"]["dc"],
+               "same_declared_geometry_and_coupling_source":r["geometry_source"]==contract["coupling_source"],
+               "D_dyn":None,"support_status":status,
+               "status":"REFUSED_HOLDOUT" if not passed else status,
+               "physical_qualification":"NOT_ESTABLISHED"}
+        if passed and status=="SUPPORTED_DECLARED_RANGE_ONLY":
+            inverse=_v33_flow_inverse(r,fitted)
+            entry.update(inverse)
+            if inverse["D_dyn"] is not None:
+                mae=inverse["inverse_log_mae"]
+                # Apply the same declared log-MAE discrepancy limit as holdout.
+                if mae > contract["max_holdout_group_log_mae"]:
+                    entry.update(status="REFUSED_TARGET_FLOW_MODEL_DISCREPANCY",D_dyn=None)
+        out["targets"].append(entry)
+    return out
+
+
+def _v33_flow_cli(argv):
+    p=argparse.ArgumentParser(
+        description="TLog: conditional scalar-flow calibration / étalonnage expérimental conditionnel",
+        epilog="JSON schema tlog-flow-calibration-v1 required; raw positive measured coupling only, TRAIN/HOLDOUT declared independently.",
+        allow_abbrev=False,
+    )
+    p.add_argument("--input",required=True,help="explicit JSON request")
+    p.add_argument("--output")
+    q=p.parse_args(argv)
+    try:
+        s46_protect_paths(p,[q.input],[q.output])
+        if pathlib.Path(q.input).suffix.lower()!=".json":
+            raise ValueError("flow calibration requires explicit JSON contract")
+        before=_v33_input_sha(q.input)
+        result=calibrate_scalar_flow(_v33_json_object(q.input))
+        if before!=_v33_input_sha(q.input):
+            raise ValueError("input changed during read/computation")
+        result["raw_file_sha256"]=before
+        _v33_write_json(result,q.output,q.input)
+        return 0
+    except (ValueError,TypeError,OverflowError,OSError,RuntimeError,ArithmeticError) as exc:
+        p.error(str(exc))
+
+
+def _v33_flow_selftest():
+    # Software-only exact closed-law witness; not a scientific dataset.
+    b=np.array([1.,1.2,1.7,2.5,4.])
+    p=[.72,3.4,.45]
+    def row(group,D,u0):
+        ell=np.log(b);k=p[0]*(p[1]-D)
+        phi=ell if k==0 else -np.expm1(-k*ell)/k
+        u=1/(np.exp(-k*ell)/u0+p[2]*phi)
+        return {"group":group,"D":D,"b":b.tolist(),"u":u.tolist()}
+    train=[row(f"T{j}{i}",D,u) for j,D in enumerate((2.,3.,4.,5.))
+           for i,u in enumerate((.10,.25))]
+    held=[row(f"H{j}",D,.14+.02*j) for j,D in enumerate((2.5,3.5,4.5))]
+    target=row("Q",3.2,.17);target.pop("D")
+    target.update(d_geometry=3.1,geometry_estimand="declared independent local proxy",geometry_source="fixture")
+    contract={
+        "axis_kind":"length_ratio","axis_unit":"dimensionless","coupling_unit":"dimensionless",
+        "coupling_source":"fixture raw independently measured", "measurement_representation":"raw_positive_coupling",
+        "geometry_source":"fixture external anchors","geometry_independent":True,"interaction":"fixture scalar law",
+        "split_provenance":"separate fixture groups",
+        "bounds":{"c":[.1,2.],"dc":[1.,8.],"a":[0.,2.]},
+        "max_condition":1e6,"max_holdout_group_log_mae":1e-5,
+        "max_holdout_D_mae":1e-5,"min_holdout_inverse_coverage":1.,
+    }
+    req={"schema":"tlog-flow-calibration-v1","contract":contract,"train":train,
+         "holdout":held,"targets":[target]}
+    good=calibrate_scalar_flow(req)
+    badheld=[dict(r,u=[float(v*(1+0.25*i)) for i,v in enumerate(r["u"])]) for r in held]
+    bad=calibrate_scalar_flow(dict(req,holdout=badheld))
+    deficient=calibrate_scalar_flow(dict(req,train=train[:4]))
+    checks={
+        "exact_known_scalar_fit":good["status"]=="AVAILABLE_CONDITIONAL_PREDICTIVE_CALIBRATION"
+                              and max(abs(good["fit"]["params"][k]-v) for k,v in zip(("c","dc","a"),p))<1e-5,
+        "target_dimension_separate":good["targets"][0]["d_geometry"]==3.1
+                             and good["targets"][0]["D_dyn"] is not None
+                             and abs(good["targets"][0]["D_dyn"]-3.2)<1e-5,
+        "holdout_no_refit":good["fit"]==bad["fit"] and bad["status"]=="REFUSED_HOLDOUT"
+                       and bad["targets"][0]["D_dyn"] is None,
+        "insufficient_dimensional_anchors":deficient["status"]=="NON_IDENTIFIABLE_INSUFFICIENT_EXTERNAL_GROUPS",
+        "not_physical":good["physical_qualification"]=="NOT_ESTABLISHED"
+                    and not good["physical_dimension_certified"],
+        "theory_reference_preserved":tension_formula(3.,100)==-math.log(100.),
+    }
+    for name,changed in (
+        ("residual_refused",dict(req,contract=dict(contract,measurement_representation="residual"))),
+        ("undeclared_geometry_refused",dict(req,contract=dict(contract,geometry_independent=False))),
+        ("duplicate_group_refused",dict(req,holdout=[train[0]]+held)),
+        ("constant_group_refused",dict(req,holdout=[dict(held[0],u=[1.]*len(b))]+held[1:])),
+    ):
+        try:
+            calibrate_scalar_flow(changed)
+        except ValueError:
+            checks[name]=True
+        else:
+            checks[name]=False
+    return {"tests":checks,"passed":sum(checks.values()),"total":len(checks),
+            "all_passed":all(checks.values()),"scope":"software_contracts_only"}
+
+
+# === END TLOG 22 CALIBRATION_CONDITIONNELLE_DU_FLOT ===

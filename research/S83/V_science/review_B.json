@@ -1,0 +1,156 @@
+{
+  "assertions": 5119,
+  "main": {
+    "alias_pairs": 24,
+    "gates": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "groups": 108,
+    "macro_orientations": 9,
+    "models": 408,
+    "null": {
+      "false_alerts": 5,
+      "n": 64,
+      "wilson95_upper": 0.17019537354162903
+    },
+    "operational": {
+      "raw": {
+        "fp": 7,
+        "fpr": 0.10294117647058823,
+        "inst_FP": 1,
+        "inst_fpr": 0.125,
+        "inst_n": 8,
+        "neg_n": 68,
+        "pos_n": 40,
+        "tp": 12,
+        "tpr": 0.3,
+        "upper": 0.19757911309365633
+      },
+      "robust_residual": {
+        "fp": 7,
+        "fpr": 0.10294117647058823,
+        "inst_FP": 0,
+        "inst_fpr": 0.0,
+        "inst_n": 8,
+        "neg_n": 68,
+        "pos_n": 40,
+        "tp": 16,
+        "tpr": 0.4,
+        "upper": 0.19757911309365633
+      }
+    },
+    "paired": [
+      {
+        "ci95": [
+          -0.017087801652529943,
+          0.08304047927045333
+        ],
+        "code_prepass": false,
+        "gain": 0.03435404747627466,
+        "n": 108,
+        "p": 0.0879,
+        "p_holm": 0.4395,
+        "pass": false,
+        "prepass": false,
+        "subgroups": {}
+      },
+      {
+        "ci95": [
+          -0.05953088145954777,
+          0.05664441496281115
+        ],
+        "code_prepass": false,
+        "gain": -0.0017793167168767858,
+        "n": 108,
+        "p": 0.5219,
+        "p_holm": 1.0,
+        "pass": false,
+        "prepass": false,
+        "subgroups": {
+          "PH_trend": -0.18178339260632617
+        }
+      },
+      {
+        "ci95": [
+          -0.12976172717036322,
+          0.16995762341920145
+        ],
+        "code_prepass": false,
+        "gain": 0.013983991945019487,
+        "n": 16,
+        "p": 0.4359,
+        "p_holm": 1.0,
+        "pass": false,
+        "prepass": false,
+        "subgroups": {
+          "PH_level": -0.06312022248405497,
+          "PH_trend": 0.09108820637409394
+        }
+      },
+      {
+        "ci95": [
+          -0.10086588766778377,
+          0.013431447097215422
+        ],
+        "code_prepass": false,
+        "gain": -0.042881734870574284,
+        "n": 108,
+        "p": 0.9225,
+        "p_holm": 1.0,
+        "pass": false,
+        "prepass": false,
+        "subgroups": {
+          "PH_level": -0.1403747570320074,
+          "PH_trend": -0.09069518623223222
+        }
+      },
+      {
+        "ci95": [
+          -0.09985901768492485,
+          0.007738940577636514
+        ],
+        "code_prepass": false,
+        "gain": -0.04611808189955427,
+        "n": 108,
+        "p": 0.9467,
+        "p_holm": 1.0,
+        "pass": false,
+        "prepass": false,
+        "subgroups": {}
+      }
+    ],
+    "predictions": 44064
+  },
+  "status": "PASS",
+  "warmup": {
+    "groups": 108,
+    "meso": {
+      "meso/meso/29": {
+        "Brier": 0.16869009708775876,
+        "FP": 6,
+        "FPR": 0.08823529411764706,
+        "TP": 17,
+        "TPR": 0.425,
+        "negatives": 68,
+        "positives": 40
+      },
+      "meso/meso/simple": {
+        "Brier": 0.24290533227813607,
+        "FP": 9,
+        "FPR": 0.1323529411764706,
+        "TP": 8,
+        "TPR": 0.2,
+        "negatives": 68,
+        "positives": 40
+      }
+    },
+    "models": 18,
+    "scope": "descriptive only; frozen separately before HELD; no primary gate altered"
+  }
+}

@@ -1,0 +1,12 @@
+usage: TLog_V3_3_0_Universel_Candidate.py [-h] --input INPUT [--output OUTPUT]
+
+TLog: conditional scalar-flow calibration / étalonnage expérimental
+conditionnel
+
+options:
+  -h, --help       show this help message and exit
+  --input INPUT    explicit JSON request
+  --output OUTPUT
+
+JSON schema tlog-flow-calibration-v1 required; raw positive measured coupling
+only, TRAIN/HOLDOUT declared independently.

@@ -1,0 +1,213 @@
+{
+  "acquisition_hashes": {
+    "holdout": [
+      "12156b3b83c1e1ad8e3fabf3659f8ecf27c6ddd42448724acb0f92010947a8ff",
+      "1c2d18bff58cf04927d8e58faf8ed4784e174d7be39484f0660bbbd498301617",
+      "89aa0ed4b959dd65e953b4b32ceea0dc8fe87ab85d32b563182e94018a8b21e2",
+      "6e52e5223b241ad36b196217b39a9bed0c5d8ca8588514bf4f51bf33e3d7bf45"
+    ],
+    "targets": [
+      "2e7c2fc314a3999db018aa29023e5f1ee953142b2733b10f57a80aab509d0e0d"
+    ],
+    "train": [
+      "383d02886a8d17559e650dffb24d395cb9cf413fa96430901463a74cfb2345c1",
+      "7de24d7d5aa968a5019a3034ec0c24430584945ac954263a18542e1f2a39737e",
+      "3632086c01423b687a462d09e81c28cd7c2b3951c8fe99b59c9fe4d006b4a787",
+      "652927f74eab8616f302fac14cf10179c6dcfb32964a93482449d8630e455356",
+      "65a3d7d80520f8ab32cf334674fa01ea386d55d5cc363324dfd2023c655bc4c5",
+      "4e0ec050ea8e306460b18616e4257805d15d2b3c7bc81e675e88fce3ae19995c",
+      "7d98205114e77feaac294735e247e63c99d22f1bd1ba80c979c250e7cc653232",
+      "f09e61c162fe0fe50cd6dbfcb5e7d7773af79322b4dc1f3e747dea7a4dfe7d46",
+      "f74673351190273ac2fc9f346d94591da6826f53eacf4933ca5a70c26b5a6cff",
+      "9f1cea102ef873d4253d4c2407da5a73dc9d3fe07fcf990c997a0029432d4870"
+    ]
+  },
+  "candidate": "3.3.0-candidate-s83",
+  "contract": {
+    "axis_kind": "length_ratio",
+    "axis_unit": "dimensionless",
+    "bounds": {
+      "a": [
+        0.0,
+        2.0
+      ],
+      "c": [
+        0.1,
+        2.0
+      ],
+      "dc": [
+        1.0,
+        8.0
+      ]
+    },
+    "coupling_source": "fixture raw instrument",
+    "coupling_unit": "arb",
+    "geometry_independent": true,
+    "geometry_source": "fixture known external dimension",
+    "interaction": "fixture scalar ODE",
+    "max_condition": 1000000.0,
+    "max_holdout_D_mae": 1e-05,
+    "max_holdout_group_log_mae": 1e-06,
+    "measurement_representation": "raw_positive_coupling",
+    "min_holdout_inverse_coverage": 1.0,
+    "split_provenance": "disjoint simulations"
+  },
+  "fit": {
+    "fit_on": "TRAIN_ONLY",
+    "level_counts": {
+      "2.0": 2,
+      "3.0": 2,
+      "4.0": 2,
+      "5.0": 2,
+      "6.0": 2
+    },
+    "normalized_jacobian_condition": 24.796820765189132,
+    "normalized_jacobian_definition": "parameter coordinates normalized by declared bound widths",
+    "normalized_jacobian_rank": 3,
+    "normalized_jacobian_singular_values": [
+      14.115026987492605,
+      7.539566452492536,
+      0.5692272860764434
+    ],
+    "optimizer_successful_starts": 3,
+    "parameter_boundary": false,
+    "params": {
+      "a": 0.38999999999987583,
+      "c": 0.6799999999997934,
+      "dc": 3.620000000000727
+    },
+    "status": "AVAILABLE_TRAIN_FIT_CONDITIONAL",
+    "train_dimension_interval": [
+      2.0,
+      6.0
+    ],
+    "train_group_mean_squared_log_error": 4.269881650761126e-25,
+    "train_initial_coupling_interval": [
+      0.08,
+      0.25
+    ],
+    "train_max_length_ratio": 4.5
+  },
+  "formula_original": "T_log=(d-4)*ln(n); unchanged",
+  "holdout": {
+    "failed_gates": [],
+    "fit_influenced_by_holdout": false,
+    "group_mean_constant_log_mae": 0.5632976780832052,
+    "group_mean_log_mae": 4.810596365700803e-13,
+    "groups": [
+      {
+        "D_declared": 2.6,
+        "constant_log_mae": 0.5105372457716623,
+        "group": "h0",
+        "group_log_mae": 3.164135620181696e-13,
+        "inverse": {
+          "D_dyn": 2.600000010608644,
+          "inverse_log_mae": 5.635140243320791e-09,
+          "inverse_log_rmse": 6.517388193278796e-09,
+          "numerical_inverse_sensitivity_rms_per_D": 0.6143246628636514,
+          "status": "AVAILABLE_CONDITIONAL_INVERSE",
+          "uncertainty": "NOT_CALIBRATED_NO_PHYSICAL_CERTIFICATION"
+        },
+        "support_status": "SUPPORTED_DECLARED_RANGE_ONLY"
+      },
+      {
+        "D_declared": 3.6,
+        "constant_log_mae": 0.032515230383106,
+        "group": "h1",
+        "group_log_mae": 8.347766922156552e-13,
+        "inverse": {
+          "D_dyn": 3.600000024400738,
+          "inverse_log_mae": 1.3164360823658683e-08,
+          "inverse_log_rmse": 1.5286489341831424e-08,
+          "numerical_inverse_sensitivity_rms_per_D": 0.62650466428731,
+          "status": "AVAILABLE_CONDITIONAL_INVERSE",
+          "uncertainty": "NOT_CALIBRATED_NO_PHYSICAL_CERTIFICATION"
+        },
+        "support_status": "SUPPORTED_DECLARED_RANGE_ONLY"
+      },
+      {
+        "D_declared": 4.6,
+        "constant_log_mae": 0.5799718376533594,
+        "group": "h2",
+        "group_log_mae": 4.042322032660195e-13,
+        "inverse": {
+          "D_dyn": 4.600000004910471,
+          "inverse_log_mae": 2.6742772440968565e-09,
+          "inverse_log_rmse": 3.1121347783315708e-09,
+          "numerical_inverse_sensitivity_rms_per_D": 0.6338484225310995,
+          "status": "AVAILABLE_CONDITIONAL_INVERSE",
+          "uncertainty": "NOT_CALIBRATED_NO_PHYSICAL_CERTIFICATION"
+        },
+        "support_status": "SUPPORTED_DECLARED_RANGE_ONLY"
+      },
+      {
+        "D_declared": 5.6,
+        "constant_log_mae": 1.1301663985246932,
+        "group": "h3",
+        "group_log_mae": 3.68816088780477e-13,
+        "inverse": {
+          "D_dyn": 5.5999999993483,
+          "inverse_log_mae": 3.572757090175571e-10,
+          "inverse_log_rmse": 4.159778488954532e-10,
+          "numerical_inverse_sensitivity_rms_per_D": 0.6382617815318764,
+          "status": "AVAILABLE_CONDITIONAL_INVERSE",
+          "uncertainty": "NOT_CALIBRATED_NO_PHYSICAL_CERTIFICATION"
+        },
+        "support_status": "SUPPORTED_DECLARED_RANGE_ONLY"
+      }
+    ],
+    "groups_forward_available": 4,
+    "groups_total": 4,
+    "inverse_D_mae": 1.0142888196007505e-08,
+    "inverse_available": 4,
+    "inverse_coverage": 1.0,
+    "max_group_log_mae": 8.347766922156552e-13,
+    "status": "PASSED_DECLARED_NUMERICAL_LIMITS"
+  },
+  "independence": "DECLARED_ONLY_NOT_VERIFIED",
+  "input_counts": {
+    "holdout": 4,
+    "targets": 1,
+    "train": 10
+  },
+  "limitations": [
+    "The scalar law is a conditional model, not a universal calibration formula.",
+    "Independent D anchors and an externally declared interaction are required; metadata do not establish their physical validity. Identical source labels are not proof of measurement independence.",
+    "No uncertainty interval is calibrated; the initial measured coupling is treated as an anchor, not an error model.",
+    "Multiple couplings, hidden bias, crossovers and omitted terms can invalidate the model even if an internal fit is good.",
+    "Raw positive coupling is required; residuals, TLog-derived scores and automatic substitutions are not admissible.",
+    "D_declared, D_dyn, d_geometry and fitted dc are distinct quantities; no conflation or averaging."
+  ],
+  "model": "du/dln(b)=c*(dc-D)*u-a*u^2; scalar conditional model",
+  "parameters_units": {
+    "a": "inverse of declared coupling_unit",
+    "c": "dimensionless",
+    "dc": "dimensionless reference"
+  },
+  "physical_dimension_certified": false,
+  "physical_qualification": "NOT_ESTABLISHED",
+  "raw_file_sha256": "4e0220e22d483b0ebaead02b2f5a6e728d8aa473f238eb12d9f9c8f940d69899",
+  "same_declared_geometry_and_coupling_source": false,
+  "schema": "tlog-flow-calibration-result-v1",
+  "status": "AVAILABLE_CONDITIONAL_PREDICTIVE_CALIBRATION",
+  "targets": [
+    {
+      "D_declared": null,
+      "D_dyn": 3.299999995459922,
+      "d_geometry": 3.18,
+      "dc_fit": 3.620000000000727,
+      "geometry_estimand": "independent intrinsic proxy",
+      "geometry_source": "fixture independent",
+      "group": "target",
+      "inverse_log_mae": 2.419934974629001e-09,
+      "inverse_log_rmse": 2.8041563250194024e-09,
+      "numerical_inverse_sensitivity_rms_per_D": 0.6176143090175014,
+      "physical_qualification": "NOT_ESTABLISHED",
+      "same_declared_geometry_and_coupling_source": false,
+      "status": "AVAILABLE_CONDITIONAL_INVERSE",
+      "support_status": "SUPPORTED_DECLARED_RANGE_ONLY",
+      "uncertainty": "NOT_CALIBRATED_NO_PHYSICAL_CERTIFICATION"
+    }
+  ],
+  "universal_physical_law_established": false
+}
