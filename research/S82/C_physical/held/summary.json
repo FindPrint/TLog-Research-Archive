@@ -1,0 +1,204 @@
+{
+  "criteria_descriptive_only": [],
+  "eligible_freq_points": 79,
+  "eligible_shots": 11,
+  "gain_vs_p4_by_group": {
+    "free_power": {
+      "3": 0.8161725046157634,
+      "4": 0.8364879305493307,
+      "5": null
+    },
+    "p1": {
+      "3": -0.44656558785962014,
+      "4": -0.5894852196550082,
+      "5": null
+    },
+    "p2": {
+      "3": 0.7591577375950165,
+      "4": 0.7769978716086038,
+      "5": null
+    },
+    "p3": {
+      "3": 0.26525096838984497,
+      "4": 0.2824091185373875,
+      "5": null
+    },
+    "p4": {
+      "3": 0.0,
+      "4": 0.0,
+      "5": null
+    },
+    "p5": {
+      "3": -0.16037818206754234,
+      "4": -0.17015917555114937,
+      "5": null
+    },
+    "p8": {
+      "3": -0.4012556421259126,
+      "4": -0.42539793887786986,
+      "5": null
+    },
+    "quadratic": {
+      "3": 0.814073416278719,
+      "4": 0.8357436669120044,
+      "5": null
+    }
+  },
+  "group_mae": {
+    "free_power": {
+      "3": {
+        "admissible": true,
+        "mae": 0.018549132178499426,
+        "shot_n": 5
+      },
+      "4": {
+        "admissible": true,
+        "mae": 0.016216747179935827,
+        "shot_n": 5
+      },
+      "5": {
+        "admissible": false,
+        "mae": null,
+        "shot_n": 1
+      }
+    },
+    "p1": {
+      "3": {
+        "admissible": true,
+        "mae": 0.1459658482426223,
+        "shot_n": 5
+      },
+      "4": {
+        "admissible": true,
+        "mae": 0.15764145142304975,
+        "shot_n": 5
+      },
+      "5": {
+        "admissible": false,
+        "mae": null,
+        "shot_n": 1
+      }
+    },
+    "p2": {
+      "3": {
+        "admissible": true,
+        "mae": 0.02430221306220314,
+        "shot_n": 5
+      },
+      "4": {
+        "admissible": true,
+        "mae": 0.022116833019484826,
+        "shot_n": 5
+      },
+      "5": {
+        "admissible": false,
+        "mae": null,
+        "shot_n": 1
+      }
+    },
+    "p3": {
+      "3": {
+        "admissible": true,
+        "mae": 0.07413992600439859,
+        "shot_n": 5
+      },
+      "4": {
+        "admissible": true,
+        "mae": 0.07116899652974729,
+        "shot_n": 5
+      },
+      "5": {
+        "admissible": false,
+        "mae": null,
+        "shot_n": 1
+      }
+    },
+    "p4": {
+      "3": {
+        "admissible": true,
+        "mae": 0.10090510203453515,
+        "shot_n": 5
+      },
+      "4": {
+        "admissible": true,
+        "mae": 0.09917767681870313,
+        "shot_n": 5
+      },
+      "5": {
+        "admissible": false,
+        "mae": null,
+        "shot_n": 1
+      }
+    },
+    "p5": {
+      "3": {
+        "admissible": true,
+        "mae": 0.11708807886017376,
+        "shot_n": 5
+      },
+      "4": {
+        "admissible": true,
+        "mae": 0.11605366853925199,
+        "shot_n": 5
+      },
+      "5": {
+        "admissible": false,
+        "mae": null,
+        "shot_n": 1
+      }
+    },
+    "p8": {
+      "3": {
+        "admissible": true,
+        "mae": 0.14139384354518328,
+        "shot_n": 5
+      },
+      "4": {
+        "admissible": true,
+        "mae": 0.14136765612007493,
+        "shot_n": 5
+      },
+      "5": {
+        "admissible": false,
+        "mae": null,
+        "shot_n": 1
+      }
+    },
+    "quadratic": {
+      "3": {
+        "admissible": true,
+        "mae": 0.018760940901328405,
+        "shot_n": 5
+      },
+      "4": {
+        "admissible": true,
+        "mae": 0.016290561518426484,
+        "shot_n": 5
+      },
+      "5": {
+        "admissible": false,
+        "mae": null,
+        "shot_n": 1
+      }
+    }
+  },
+  "groups_total": 3,
+  "mae": {
+    "free_power": null,
+    "p1": null,
+    "p2": null,
+    "p3": null,
+    "p4": null,
+    "p5": null,
+    "p8": null,
+    "quadratic": null
+  },
+  "measured_freq_points": 180,
+  "reasons": {
+    "SNR": 97,
+    "ambiguous_peak": 13,
+    "boundary": 12,
+    "coherence": 42
+  },
+  "shots_total": 15
+}

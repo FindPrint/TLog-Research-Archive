@@ -1,0 +1,329 @@
+{
+  "flow_mae_meso": {
+    "canonical3": {
+      "2": 1.3297590958787358,
+      "3": 0.41839978034462627,
+      "4": 0.8322327773933087,
+      "5": 1.6702409041212645,
+      "8": 4.670240904121264,
+      "declared_D_oracle_free": 0.014118765988255335,
+      "family_mean": 1.0002463129597006,
+      "free": 0.41778474367470286
+    },
+    "canonical4": {
+      "2": 2.287568066711902,
+      "3": 1.287568066711902,
+      "4": 0.3704678293989861,
+      "5": 0.7988186646444784,
+      "8": 3.7124319332880975,
+      "declared_D_oracle_free": 0.012701056565917,
+      "family_mean": 1.003238038116063,
+      "free": 0.3695366942950685
+    },
+    "canonical5": {
+      "2": 3.259060500023262,
+      "3": 2.259060500023262,
+      "4": 1.2590605000232622,
+      "5": 0.3845298140169823,
+      "8": 2.740939499976738,
+      "declared_D_oracle_free": 0.014712302271442764,
+      "family_mean": 0.9946055284634993,
+      "free": 0.3860709787354597
+    },
+    "disconnected": {
+      "2": 2.7957003834357574,
+      "3": 2.4154675308284856,
+      "4": 2.1807278337820906,
+      "5": 2.0073492697432282,
+      "8": 3.5752775544651163,
+      "declared_D_oracle_free": 1.8317620637037177,
+      "family_mean": 1.3873176192592735,
+      "free": 2.0650469530684323
+    },
+    "nonlinear4": {
+      "2": 2.136925232381562,
+      "3": 1.136925232381562,
+      "4": 0.41306288388762735,
+      "5": 1.000451623256759,
+      "8": 3.8630747676184374,
+      "declared_D_oracle_free": 0.12595925015948012,
+      "family_mean": 0.8943332753577111,
+      "free": 0.4542870585826737
+    }
+  },
+  "gate7_null": {
+    "coverage": 1.0,
+    "eligible": 64,
+    "false_alerts": 1,
+    "n": 64,
+    "null": "iid Gaussian only",
+    "passed": true,
+    "wilson95_upper": 0.08334101600094267
+  },
+  "gates": [
+    {
+      "ci95": [
+        -0.10032977674809995,
+        -0.032829755411670686
+      ],
+      "coverage": 1.0,
+      "eligible": 90,
+      "gain": -0.06702422725007404,
+      "holm_p": 1.0,
+      "margin": 0.05,
+      "n": 90,
+      "p": 1.0,
+      "pass_preholm": false,
+      "passed": false,
+      "subgroups": {
+        "novel_torus": -0.18489589272441798,
+        "same_geometry": -0.008088394512902079
+      }
+    },
+    {
+      "ci95": [
+        0.47969534815689774,
+        0.7243525301239405
+      ],
+      "coverage": 1.0,
+      "eligible": 54,
+      "gain": 0.6082324876113441,
+      "holm_p": 0.0006000000000000001,
+      "margin": 0.1,
+      "n": 54,
+      "p": 0.0001,
+      "pass_preholm": true,
+      "passed": true,
+      "subgroups": {
+        "novel_torus": 0.15044943274130393,
+        "same_geometry": 0.8371240150463639
+      }
+    },
+    {
+      "ci95": [
+        0.10464062750309677,
+        0.7264662919497124
+      ],
+      "coverage": 1.0,
+      "eligible": 18,
+      "gain": 0.4283508352454922,
+      "holm_p": 0.05,
+      "margin": 0.1,
+      "n": 18,
+      "p": 0.0125,
+      "pass_preholm": false,
+      "passed": false,
+      "subgroups": {
+        "novel_torus": -0.27831692360466415,
+        "same_geometry": 0.7816847146705707
+      }
+    },
+    {
+      "ci95": [
+        0.2810139214046492,
+        0.5689773340134987
+      ],
+      "coverage": 1.0,
+      "eligible": 54,
+      "gain": 0.42945623003677524,
+      "holm_p": 0.0006000000000000001,
+      "margin": 0.1,
+      "n": 54,
+      "p": 0.0001,
+      "pass_preholm": true,
+      "passed": true,
+      "subgroups": {}
+    },
+    {
+      "ci95": [
+        -0.25577679624098826,
+        -0.0769513576789336
+      ],
+      "coverage": 1.0,
+      "eligible": 90,
+      "gain": -0.16341171798718043,
+      "holm_p": 1.0,
+      "margin": 0.03,
+      "n": 90,
+      "p": 0.9993,
+      "pass_preholm": false,
+      "passed": false,
+      "subgroups": {
+        "novel_torus": -0.17510496547681897,
+        "same_geometry": -0.15756509424236112
+      }
+    },
+    {
+      "ci95": [
+        -0.010083525274659848,
+        0.08519252449694423
+      ],
+      "coverage": 1.0,
+      "eligible": 90,
+      "gain": 0.036219496669471635,
+      "holm_p": 0.20130000000000003,
+      "margin": 0.03,
+      "n": 90,
+      "p": 0.0671,
+      "pass_preholm": false,
+      "passed": false,
+      "subgroups": {
+        "novel_torus": -0.030945853402890303,
+        "same_geometry": 0.0698021717056526
+      }
+    }
+  ],
+  "geometric_support_sign_inversions": {
+    "f3_LevinaBickel": {
+      "2": {
+        "changed_sign": 0,
+        "n": 90
+      },
+      "3": {
+        "changed_sign": 8,
+        "n": 90
+      },
+      "4": {
+        "changed_sign": 1,
+        "n": 90
+      },
+      "5": {
+        "changed_sign": 0,
+        "n": 90
+      },
+      "8": {
+        "changed_sign": 0,
+        "n": 90
+      }
+    },
+    "f3_TwoNN": {
+      "2": {
+        "changed_sign": 0,
+        "n": 90
+      },
+      "3": {
+        "changed_sign": 22,
+        "n": 90
+      },
+      "4": {
+        "changed_sign": 0,
+        "n": 90
+      },
+      "5": {
+        "changed_sign": 12,
+        "n": 90
+      },
+      "8": {
+        "changed_sign": 0,
+        "n": 90
+      }
+    },
+    "native_LevinaBickel": {
+      "2": {
+        "changed_sign": 0,
+        "n": 90
+      },
+      "3": {
+        "changed_sign": 8,
+        "n": 90
+      },
+      "4": {
+        "changed_sign": 0,
+        "n": 90
+      },
+      "5": {
+        "changed_sign": 7,
+        "n": 90
+      },
+      "8": {
+        "changed_sign": 0,
+        "n": 90
+      }
+    },
+    "native_TwoNN": {
+      "2": {
+        "changed_sign": 0,
+        "n": 90
+      },
+      "3": {
+        "changed_sign": 19,
+        "n": 90
+      },
+      "4": {
+        "changed_sign": 0,
+        "n": 90
+      },
+      "5": {
+        "changed_sign": 13,
+        "n": 90
+      },
+      "8": {
+        "changed_sign": 0,
+        "n": 90
+      }
+    }
+  },
+  "geometry_selected_mae": {
+    "macro": {
+      "calibrated": 0.32823161748395563,
+      "raw": 0.26120739023388156
+    },
+    "meso": {
+      "calibrated": 0.40067006943622074,
+      "raw": 0.3370595627287915
+    },
+    "micro": {
+      "calibrated": 0.5642778442085462,
+      "raw": 0.46927407776595853
+    }
+  },
+  "groups": {
+    "dev": 90,
+    "direct_cloud_acquisitions": 540,
+    "held": 90,
+    "null_cal": 64,
+    "null_dev": 32,
+    "null_held": 64,
+    "total_qualified_batteries": 1020
+  },
+  "models": 212,
+  "nine_horizons_gain_29": {
+    "macro": {
+      "macro": -0.1870835059392817,
+      "meso": -0.1695093807864545,
+      "micro": -0.1485290657352366
+    },
+    "meso": {
+      "macro": -0.17813926975972405,
+      "meso": -0.16364812174346188,
+      "micro": -0.14402380984926655
+    },
+    "micro": {
+      "macro": -0.18383283417097207,
+      "meso": -0.1607697490308586,
+      "micro": -0.1612970393446349
+    }
+  },
+  "predictions": 19080,
+  "reference_free_dev": {
+    "canonical3": 3.00184511000977,
+    "canonical4": 4.002793405311753,
+    "canonical5": 4.994955465228184,
+    "disconnected": 4.520563963211463,
+    "nonlinear4": 3.7505064030297666
+  },
+  "ridge_primary_mae": {
+    "H4/all": 0.8905740721730899,
+    "H8/all": 0.8543545755036184,
+    "base": 0.9147847996098851,
+    "geo": 0.7271623541859097,
+    "geo+29": 0.8905740721730901
+  },
+  "selected_geometry": {
+    "macro": "native_LevinaBickel",
+    "meso": "native_LevinaBickel",
+    "micro": "f3_LevinaBickel"
+  },
+  "status": "SYNTHETIC_CONDITIONAL_ONLY_NO_ADOPTION",
+  "typed_groups": 23
+}

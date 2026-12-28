@@ -1,3 +1,10 @@
+# Historique — état actuel S82
+
+## S82 — calibration dimensionnelle (28 décembre 2026)
+
+- A 5/6 (modèle conforme seulement; nuls constants admis), B 3/7 (29 champs et H8 non confirmés), C aucun critère global sur données instrumentales, D 3/6 (transfert et prédiction échouent, permutation R0 corrigée séparément R1), E 9/9 identités analytiques. Aucune adoption de calibration physique; V3.2.5 active et V3.2.7 candidate intactes.
+- [Rapport](research/S82/README_S82.md), [preuves](research/S82/ASSETS.md).
+
 # Historique — état actuel S81
 
 ## S81 — contrat conditionnel, images et audit humain (28 décembre 2026)

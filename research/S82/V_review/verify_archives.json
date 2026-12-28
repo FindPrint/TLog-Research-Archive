@@ -1,0 +1,65 @@
+{
+  "R0_to_R1": {
+    "all_original_entries_preserved": 35,
+    "mapping": {
+      "MANIFEST.sha256": "MANIFEST_R0.sha256",
+      "REPLAY.md": "REPLAY_R0.md",
+      "REPORT_S82_D.md": "REPORT_S82_D_R0.md"
+    },
+    "original_zip_entries": 35,
+    "original_zip_sha256": "9be10e7f198e125ff2e96d4551e93928234dc87976b776caa9d9a79bbefdf961",
+    "original_zip_verified": true,
+    "r0_manifest_sha256": "e055f452e60ddf6e5bd8442ce0a574c2183bf3d2b1896dc5af8ff487d00cd891",
+    "r0_payload_hashes_preserved": 34
+  },
+  "archives": {
+    "A": {
+      "bytes": 306473,
+      "crc": "PASS",
+      "entries": 18,
+      "manifest": "PASS",
+      "path": "A/S82_A_ScalarFlow_Calibration_Public.zip",
+      "payload_hashes": 17,
+      "sha256": "a06260d44f219fa8408465dec96ebe8f7dfbe7b4359182a2b9077e137e5ef8d5"
+    },
+    "B": {
+      "bytes": 2421717,
+      "crc": "PASS",
+      "entries": 31,
+      "manifest": "PASS",
+      "path": "B/S82_B_Geometry_Flow_Public.zip",
+      "payload_hashes": 30,
+      "sha256": "77e617905b1e7d332d77b7aae303309681998b66921d029cb6731b4a12a5d4a8"
+    },
+    "C": {
+      "bytes": 209338,
+      "crc": "PASS",
+      "entries": 26,
+      "manifest": "PASS",
+      "path": "C/S82_C_Physical_Dispersion_Public.zip",
+      "payload_hashes": 25,
+      "sha256": "6190d614d1bbddfd8401734cf830dfdf03c0be347149a7c1305e0c936bab27ef"
+    },
+    "D": {
+      "bytes": 4155540,
+      "crc": "PASS",
+      "entries": 41,
+      "manifest": "PASS",
+      "path": "D/S82_D_Multiscale_Observation_Public_R1.zip",
+      "payload_hashes": 40,
+      "sha256": "720e753ea34ece8f2309860dab6b2171924378f4e6e4f9d9996238c630ce6a68"
+    },
+    "E": {
+      "bytes": 7394,
+      "crc": "PASS",
+      "entries": 7,
+      "manifest": "PASS",
+      "path": "S82_E_Identifiability_Analytic.zip",
+      "payload_hashes": 6,
+      "sha256": "48869ec047cd1bb25cccb065a88e7d9a83847560beb61c7f28e86748a0bb4dcb"
+    }
+  },
+  "public_archives": 5,
+  "total_entries": 123,
+  "total_payload_hashes": 118
+}

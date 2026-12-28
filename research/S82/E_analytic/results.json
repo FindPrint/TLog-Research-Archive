@@ -1,0 +1,35 @@
+{
+  "status": "ANALYTIC_CONTROL_ONLY",
+  "checks_passed": 9,
+  "design_rank": 3,
+  "one_dimension_rank": 2,
+  "perfect_confounding_rank": 2,
+  "recovered_r": "7/2",
+  "original_true_r": "7/2",
+  "references_aliased_with_offset": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "8"
+  ],
+  "omitted_coupling_apparent_r": "86/21",
+  "marginal_t_obs": 0.31457603806515544,
+  "near_confounding": [
+    {
+      "max_perturbation_y": "1/100",
+      "inferred_r": "21/5",
+      "error_r": "7/10"
+    },
+    {
+      "max_perturbation_y": "1/10000",
+      "inferred_r": "21/5",
+      "error_r": "7/10"
+    },
+    {
+      "max_perturbation_y": "1/100000000",
+      "inferred_r": "21/5",
+      "error_r": "7/10"
+    }
+  ]
+}

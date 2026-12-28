@@ -1,0 +1,7 @@
+# Note d'interprétation après ouverture S82-A
+
+Cette note est postérieure à la lecture du banc A. Elle n'introduit aucune nouvelle porte, aucun recalibrage, ni modification des résultats.
+
+Le refus insuffisant sous couplage constant s'explique déjà dans la forme normale elle-même. Pour c>0, a>0, u(t)=u0>0 et D=r−a*u0/c, la dérivée est exactement nulle : c(r−D)u0−a*u0²=0. Le même signal constant est compatible avec un instrument immobile ou un couplage dynamique au point fixe. Une méthode dépendant exclusivement des échantillons de u ne peut départager ces deux mécanismes à loi d'observation identique. L'inverse retourne une dimension numérique plausible dans le modèle, sans certifier que ce mécanisme est actif. Ce n'est pas simplement un mauvais choix de seuil.
+
+Piste à préenregistrer séparément : imposer un contrat d'intervention ou de mesure complémentaire. Une perturbation contrôlée de u0, plusieurs échelles réellement indépendantes et un observateur géométrique étalonné peuvent accroître l'information sur le mécanisme. Il faudra tester des réponses identiques dues à un contexte caché et un instrument saturé, des couplages non scalaires et des interactions fausses. Le refus pour absence d'excitation doit être évalué en termes de couverture, risque sélectif et fausses non-détections; il ne doit pas simplement éliminer tous les échecs. Une observation constante est une mesure utile (par exemple équilibre local), non une preuve d'absence de dynamique.

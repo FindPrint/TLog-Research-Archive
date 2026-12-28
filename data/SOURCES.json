@@ -698,5 +698,25 @@
     "notes": "18 participants; 6 DEV/12 HELD. Walking vs standing differs from S55 activity tasks; same research team as HARTH, not same study; no participant-level inference disseminated. Rounded milliseconds continuity amendment and all failures retained.",
     "direct_download_url": "https://archive.ics.uci.edu/static/public/780/har70.zip",
     "sha256": "5db89b85c1a4f494f51fcc6661eb2ad41dd7efbc4799c776e794c56fb439e5c3"
+  },
+  {
+    "id": "s82_masw_wellington",
+    "campaigns": "S82-C",
+    "title": "Dynamic Characterization of Wellington, New Zealand",
+    "attribution": "Cox & Vantassel (2018); Vantassel & Cox (2022)",
+    "primary_url": "https://doi.org/10.17603/DS24M6J",
+    "doi": "10.17603/DS24M6J",
+    "used_source": "swprocess examples MASW, 30 SEG2 files",
+    "version": "8909a93dd21c59b2b1c39ac66fb9e2799f38e621",
+    "license": "ODC-BY 1.0 (data repository); GPLv3+ (swprocess code)",
+    "license_evidence": "https://api.datacite.org/dois/10.17603/DS24M6J; S82-V independent review",
+    "access": "PUBLIC_SOURCE_ORIGIN",
+    "redistribution_category": "INSTRUMENTAL_RAW_NON_REPUBLISHED",
+    "checksums": "30 Git blob and SHA-256 verified; see SOURCES.json in S82 archive",
+    "public_archive": "S82_C_Physical_Dispersion_Public.zip",
+    "reproduction_reference": "research/S82/C_physical/REPORT_S82_C.md",
+    "notes": "One site, 6 configurations, 15 DEV and 15 HELD shots; no calibration of D or dc; p is dispersion exponent, 2 of 3 held configs admissible.",
+    "direct_download_url": "https://github.com/jpvantassel/swprocess/tree/8909a93dd21c59b2b1c39ac66fb9e2799f38e621",
+    "sha256": ""
   }
 ]

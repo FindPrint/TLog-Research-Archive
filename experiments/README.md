@@ -1,4 +1,7 @@
-# Index des expériences — S81 / Experiment index
+# Index des expériences — S82 / Experiment index
+
+### S82 : calibration dimensionnelle
+A 5/6 (modèle conforme seulement; nuls constants admis), B 3/7 (29 champs et H8 non confirmés), C aucun critère global sur données instrumentales, D 3/6 (transfert et prédiction échouent, permutation R0 corrigée séparément R1), E 9/9 identités analytiques. Aucune adoption de calibration physique; V3.2.5 active et V3.2.7 candidate intactes. [Rapport](../research/S82/README_S82.md) · [Archives](../research/S82/ASSETS.md).
 
 Ce catalogue indexe les **fichiers effectivement accessibles dans la sélection publique**, et non tous les fichiers de la recherche privée. Les membres ZIP ci-dessous ne constituent pas des liens GitHub autonomes : ouvrir l'archive, puis chercher le chemin intérieur. Les rapports cumulés documentent d'autres résultats et trajectoires que la sélection physique. Les autres dépôts P/PDAC, Collatz, V8 etc. ne sont pas déclarés présents dans cette archive.
 

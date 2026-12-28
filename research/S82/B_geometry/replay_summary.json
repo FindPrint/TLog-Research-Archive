@@ -1,0 +1,72 @@
+{
+  "dev": [
+    {
+      "file": "dev_groups.json.gz",
+      "sha256": "7539dce5f4e839a516f62f510ecc6ae8cbbd8d57f62ae104943d729604e3180a",
+      "size": 503585,
+      "equal_bytes": true
+    },
+    {
+      "file": "dev_inventory.json",
+      "sha256": "dde31bdee858cf1d432da14976d9f98db319bded6c209314bb2625200d29a2be",
+      "size": 18221,
+      "equal_bytes": true
+    },
+    {
+      "file": "fit.json",
+      "sha256": "ba2ffe633afb6297bd877b0d3c97fb37f1967ce2793742dc72c9735898ccf92b",
+      "size": 831566,
+      "equal_bytes": true
+    },
+    {
+      "file": "null_cal.json.gz",
+      "sha256": "881412613ad635ecdf7b45e737902784895835cbe8b228f89deca80bcdd066a4",
+      "size": 48653,
+      "equal_bytes": true
+    },
+    {
+      "file": "null_dev.json.gz",
+      "sha256": "361aba2c6f570cc5e96664b859426725095a77aaa4399a03e53d2141509866c5",
+      "size": 24921,
+      "equal_bytes": true
+    }
+  ],
+  "held": [
+    {
+      "file": "held_groups.json.gz",
+      "sha256": "dd16fd5d48cd71d5772bd5b7b4410116519f4b3bb31268c77a62f6b02305728f",
+      "size": 502759,
+      "equal_bytes": true
+    },
+    {
+      "file": "held_inventory.json",
+      "sha256": "d8488262bdf9b778ed970f50b53f57e1d8bff8b3784567a88b5c555f4d72defe",
+      "size": 18209,
+      "equal_bytes": true
+    },
+    {
+      "file": "null_decisions.json.gz",
+      "sha256": "0cbb8fd2ec9591054063bd40f4bf38816d7fdc3de0e13bb01dabbaf5420d67b4",
+      "size": 3452,
+      "equal_bytes": true
+    },
+    {
+      "file": "null_held.json.gz",
+      "sha256": "41020e1c88d58240af43904fab8bbd955a5e71d335ba7460594e14f588832479",
+      "size": 48595,
+      "equal_bytes": true
+    },
+    {
+      "file": "predictions.json.gz",
+      "sha256": "32c83b3af71f72670eed9c9a0b39f400392d00d33c25e8b1388baf36f2d909d7",
+      "size": 243754,
+      "equal_bytes": true
+    },
+    {
+      "file": "summary.json",
+      "sha256": "2a00c6160ae5fbe3b4ffe2f95f84d1472c9aab8f45d5928f8bbd8bbe8b4d05ea",
+      "size": 288785,
+      "equal_bytes": true
+    }
+  ]
+}

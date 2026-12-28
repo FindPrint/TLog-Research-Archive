@@ -1,0 +1,7 @@
+# Sélection légère de ce volet
+
+[Archive intégrale du volet](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s82-dimensional-calibration-evidence/S82_E_Identifiability_Analytic.zip).
+
+Les fichiers ci-dessous restent dans le ZIP, avec toutes les empreintes. Les chemins de reproduction dans le rapport sont relatifs à **l’archive extraite**, pas à cette sélection Git légère. Rejouer en copie, non dans le dépôt actif.
+
+- Aucun fichier de preuve exclu du HEAD.

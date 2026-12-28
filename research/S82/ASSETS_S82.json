@@ -1,0 +1,228 @@
+{
+  "tag": "s82-dimensional-calibration-evidence",
+  "assets": [
+    {
+      "name": "S82_A_ScalarFlow_Calibration_Public.zip",
+      "bytes": 306473,
+      "sha256": "a06260d44f219fa8408465dec96ebe8f7dfbe7b4359182a2b9077e137e5ef8d5",
+      "entries": 18,
+      "payload_hashes": 17,
+      "manifest_member": "MANIFEST.sha256"
+    },
+    {
+      "name": "S82_B_Geometry_Flow_Public.zip",
+      "bytes": 2421717,
+      "sha256": "77e617905b1e7d332d77b7aae303309681998b66921d029cb6731b4a12a5d4a8",
+      "entries": 31,
+      "payload_hashes": 30,
+      "manifest_member": "MANIFEST.sha256"
+    },
+    {
+      "name": "S82_C_Physical_Dispersion_Public.zip",
+      "bytes": 209338,
+      "sha256": "6190d614d1bbddfd8401734cf830dfdf03c0be347149a7c1305e0c936bab27ef",
+      "entries": 26,
+      "payload_hashes": 25,
+      "manifest_member": "MANIFEST.sha256"
+    },
+    {
+      "name": "S82_D_Multiscale_Observation_Public_R1.zip",
+      "bytes": 4155540,
+      "sha256": "720e753ea34ece8f2309860dab6b2171924378f4e6e4f9d9996238c630ce6a68",
+      "entries": 41,
+      "payload_hashes": 40,
+      "manifest_member": "MANIFEST.sha256"
+    },
+    {
+      "name": "S82_E_Identifiability_Analytic.zip",
+      "bytes": 7394,
+      "sha256": "48869ec047cd1bb25cccb065a88e7d9a83847560beb61c7f28e86748a0bb4dcb",
+      "entries": 7,
+      "payload_hashes": 6,
+      "manifest_member": "MANIFEST.sha256"
+    },
+    {
+      "name": "S82_V_Independent_Review_Public.zip",
+      "bytes": 24405,
+      "sha256": "4206f539957cc1d59bf16b7a0cdd8dbc0928348c69170a8fc698ac60d436412f",
+      "entries": 10,
+      "payload_hashes": 9,
+      "manifest_member": "MANIFEST.sha256"
+    }
+  ],
+  "selection": {
+    "A_scalar": {
+      "asset": "S82_A_ScalarFlow_Calibration_Public.zip",
+      "copied": [
+        "AUDIT.json",
+        "MANIFEST.sha256",
+        "PRE_DEV.sha256",
+        "PRE_HELD.sha256",
+        "PROTOCOL.md",
+        "README_S82_A.md",
+        "REPLAY.json",
+        "audit.py",
+        "calibration.svg",
+        "dev/cal_groups.json",
+        "dev/dev_groups.json",
+        "dev/fit.json",
+        "environment.json",
+        "held/summary.json",
+        "plot.py",
+        "run.py"
+      ],
+      "release_only": [
+        "held/held_groups.json",
+        "held/predictions.json"
+      ]
+    },
+    "B_geometry": {
+      "asset": "S82_B_Geometry_Flow_Public.zip",
+      "copied": [
+        "MANIFEST.sha256",
+        "PROTOCOL.md",
+        "run.py",
+        "audit.py",
+        "plot.py",
+        "REPORT.md",
+        "PRE_DEV.sha256",
+        "PREHELD.sha256",
+        "dev.log",
+        "held.log",
+        "audit.log",
+        "environment.json",
+        "replay_summary.json",
+        "S82_B_summary_compact.json",
+        "field_add_retract.csv",
+        "family_add_retract_pairs.csv",
+        "S82_B_summary.svg",
+        "dev/dev_inventory.json",
+        "held/held_inventory.json"
+      ],
+      "release_only": [
+        "S82_B_PREHELD.zip",
+        "all_model_mae.csv",
+        "S82_B_summary.png",
+        "dev/dev_groups.json.gz",
+        "dev/fit.json",
+        "dev/null_cal.json.gz",
+        "dev/null_dev.json.gz",
+        "held/held_groups.json.gz",
+        "held/null_decisions.json.gz",
+        "held/null_held.json.gz",
+        "held/predictions.json.gz",
+        "held/summary.json"
+      ]
+    },
+    "C_physical": {
+      "asset": "S82_C_Physical_Dispersion_Public.zip",
+      "copied": [
+        "PROTOCOL_S82C.md",
+        "SOURCES.json",
+        "SOURCES.md",
+        "SOURCE_DOC_SHA256.txt",
+        "FROZEN_PREDEV.sha256",
+        "FIT_FROZEN.sha256",
+        "AUDIT_R1.sha256",
+        "AUDIT_R1.md",
+        "AUDIT_R1.diff",
+        "run.py",
+        "audit.py",
+        "audit_r1.py",
+        "plot.py",
+        "dev/fit.json",
+        "dev/readings.json",
+        "dev/summary.json",
+        "held/readings.json",
+        "held/summary.json",
+        "audit.json",
+        "replay_verification.json",
+        "environment.json",
+        "REPORT_S82_C.md",
+        "MANIFEST.sha256"
+      ],
+      "release_only": [
+        "dev/predictions.json",
+        "held/predictions.json",
+        "dispersion_held.png"
+      ]
+    },
+    "D_multiscale": {
+      "asset": "S82_D_Multiscale_Observation_Public_R1.zip",
+      "copied": [
+        "AUDIT_R0_R1.diff",
+        "CORRECTION_R1.md",
+        "MANIFEST.sha256",
+        "MANIFEST_R0.sha256",
+        "PRE_DEV.sha256",
+        "PRE_HELD.sha256",
+        "PROTOCOL.md",
+        "REPLAY.md",
+        "REPLAY_R0.md",
+        "REPORT_S82_D.md",
+        "REPORT_S82_D_R0.md",
+        "audit.json",
+        "audit_outputs.py",
+        "audit_outputs_R0.py",
+        "dev/fit.json",
+        "dev.log",
+        "dev_replay.log",
+        "environment.json",
+        "held/groups.json",
+        "held/stress.json",
+        "held/summary.json",
+        "held.log",
+        "held_replay.log",
+        "plot.py",
+        "replay.log",
+        "run_s82d.py",
+        "selftest.log",
+        "signp_diagnostic_R1.json",
+        "signp_diagnostic_R1.py",
+        "visuals/C7_support.svg",
+        "visuals/alias_multiscale.svg",
+        "visuals/dimension_measurement.svg",
+        "visuals/orientations_mae.svg"
+      ],
+      "release_only": [
+        "S82_D_PRE_HELD.zip",
+        "dev/models.pkl",
+        "held/features.json.gz",
+        "held/predictions.json.gz",
+        "visuals/C7_support.png",
+        "visuals/alias_multiscale.png",
+        "visuals/dimension_measurement.png",
+        "visuals/orientations_mae.png"
+      ]
+    },
+    "E_analytic": {
+      "asset": "S82_E_Identifiability_Analytic.zip",
+      "copied": [
+        "PROTOCOL.md",
+        "exact_witnesses.py",
+        "PRE_RUN.sha256",
+        "results.json",
+        "replay.json",
+        "REPORT.md",
+        "MANIFEST.sha256"
+      ],
+      "release_only": []
+    },
+    "V_review": {
+      "asset": "S82_V_Independent_Review_Public.zip",
+      "copied": [
+        "MANIFEST.sha256",
+        "C_source_rights_datacite.json",
+        "D_R1_crosscheck.json",
+        "REVIEW_C_E_B_D.md",
+        "review_B_D.json",
+        "review_B_D.py",
+        "review_C_E.json",
+        "review_C_E.py",
+        "verify_archives.json",
+        "verify_archives.py"
+      ],
+      "release_only": []
+    }
+  }
+}
