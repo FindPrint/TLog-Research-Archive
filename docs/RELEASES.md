@@ -1,3 +1,7 @@
+# Releases — S77
+
+[Preuves S77](../research/S77/ASSETS.md) : release prévue après vérification, tag `s77-controlled-response-evidence`. Monolithe et théorie intacts. [Conservation du parent S76](s77/PRESERVATION_S76.json) · [ZIP S76](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/cee14ec7401efb2139bb3e23cb3829dfe0e87161).
+
 # Releases — S76
 
 [Preuves S76](../research/S76/ASSETS.md) : release prévue après vérification, tag `s76-chaos-observability-evidence`. Monolithe et théorie intacts. [Conservation du parent S75](s76/PRESERVATION_S75.json) · [ZIP S75](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/20c6d3056b95e08a12bcb8b653e07e8222ee0ea8).

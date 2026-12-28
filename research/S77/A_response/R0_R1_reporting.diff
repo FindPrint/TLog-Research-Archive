@@ -1,0 +1,11 @@
+--- s77a.py	2026-12-27 21:41:55.876728797 -0500
++++ s77a_R1_reporting.py	2026-12-27 21:54:43.763700739 -0500
+@@ -308,7 +308,7 @@
+         ix=[i for i,g in enumerate(bank) if g["family"]==f]
+         family_counts[f]={"n":len(ix),"targets":[np.sum(Y[ix],0).tolist()],"asymptotic_exponent":[bank[i]["asymptotic_exponent"] for i in ix]}
+         for v in V:
+-            vv=[bank[i]["views"][v]["windows"][w]["qualified"]["fields"]["MaxLyapunov"]["value"] for i in ix]
++            vv=[bank[i]["views"][v]["windows"]["96"]["qualified"]["fields"]["MaxLyapunov"]["value"] for i in ix]
+             family_counts[f][v]={"n_available":sum(isinstance(x,(float,int)) for x in vv),"positive":sum(isinstance(x,(float,int)) and x>0 for x in vv)}
+     for j,h in enumerate(H):
+         tangent=np.array([g["future_tangent_log"][j] for g in bank]);finite=Y[:,j,2]

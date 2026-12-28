@@ -1,0 +1,107 @@
+{
+  "brier_lag_simple_hard": 0.24305555555555555,
+  "brier_passive": 0.0295077389959712,
+  "brier_pulse": 0.019785759106993747,
+  "estimator_views": 1584,
+  "gates": {
+    "G1_static_identity": true,
+    "G2_pulse_gain": false,
+    "G3_TwoNN_rank": false,
+    "G4_LB_rank": false,
+    "G5_TwoNN_stability": false,
+    "G6_LB_stability": false
+  },
+  "gates_pass": 1,
+  "groups": 72,
+  "max_response_error": 2.1316282072803006e-14,
+  "model_views": 144,
+  "native_batteries": 36,
+  "ordering_equal_checks": 1728,
+  "pulse_gain": 0.009721979888977451,
+  "pulse_gain_ci": [
+    0.0013196680282420094,
+    0.01982068499571249
+  ],
+  "ranking": {
+    "LevinaBickel": {
+      "concordance": 0.7083333333333334,
+      "n_groups": 72,
+      "score": 51.0,
+      "valid_pairs": 72
+    },
+    "TwoNN": {
+      "concordance": 0.5833333333333334,
+      "n_groups": 72,
+      "score": 42.0,
+      "valid_pairs": 72
+    }
+  },
+  "stability": {
+    "LevinaBickel": {
+      "all_controls_same_fraction": 0.22916666666666666,
+      "available": {
+        "m_double": 144,
+        "m_half": 144,
+        "n_double": 144,
+        "n_half": 144,
+        "tau_double": 144,
+        "tau_half": 144,
+        "unit_double": 0,
+        "unit_half": 0,
+        "w_double": 144,
+        "w_half": 144
+      },
+      "changed": {
+        "m_double": 16,
+        "m_half": 99,
+        "n_double": 10,
+        "n_half": 9,
+        "tau_double": 27,
+        "tau_half": 9,
+        "unit_double": 0,
+        "unit_half": 0,
+        "w_double": 9,
+        "w_half": 19
+      },
+      "n_mechanism_views": 144
+    },
+    "TwoNN": {
+      "all_controls_same_fraction": 0.16666666666666666,
+      "available": {
+        "m_double": 144,
+        "m_half": 144,
+        "n_double": 144,
+        "n_half": 144,
+        "tau_double": 144,
+        "tau_half": 144,
+        "unit_double": 0,
+        "unit_half": 0,
+        "w_double": 144,
+        "w_half": 144
+      },
+      "changed": {
+        "m_double": 18,
+        "m_half": 84,
+        "n_double": 27,
+        "n_half": 26,
+        "tau_double": 22,
+        "tau_half": 18,
+        "unit_double": 0,
+        "unit_half": 0,
+        "w_double": 20,
+        "w_half": 41
+      },
+      "n_mechanism_views": 144
+    }
+  },
+  "unit_scaling": {
+    "LevinaBickel": {
+      "max_diff": 0.0,
+      "n_comparisons": 288
+    },
+    "TwoNN": {
+      "max_diff": 0.0,
+      "n_comparisons": 288
+    }
+  }
+}

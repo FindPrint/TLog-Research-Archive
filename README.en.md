@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — research laboratory
-**One active tool: V3.2.5 software candidate (S68, R3 technical fix). Latest scientific campaign: S76. [Documentation consolidation: S67](docs/s67/README.md).**
+**One active tool: V3.2.5 software candidate (S68, R3 technical fix). Latest scientific campaign: S77. [Documentation consolidation: S67](docs/s67/README.md).**
 
 [Français](README.md) · [Version history](docs/MONOLITHES.md) · [Experiment index](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
 
@@ -12,7 +12,7 @@
 | User guide (French) | [V3.2.5 guide](docs/current/GUIDE_V3_2_5_FR.md) |
 | Theory (French) | [Original](theory/TLog_Theorie_Originale.txt) · [V2.4](theory/TLog_Theorie_V24.txt) · [H8 candidate (C1–C8, not adopted, FR)](theory/TLog_Theorie_C1_C8_H8_Candidate_S75.txt) |
 | Complete S66 public historical snapshot | [S66 release](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) · [Pinned ZIP](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/efae97b02e8db79891c33d49a8e00188cff0c6e1) |
-| Results and limits (French) | [S76 report](research/S76/README_S76.md) · [S76 evidence](research/S76/ASSETS.md) · [S75 report](research/S75/README_S75.md) · [S75 evidence](research/S75/ASSETS.md) · [S74 report](research/S74/README_S74.md) · [S74 evidence](research/S74/ASSETS.md) · [S73 report](research/S73/README_S73.md) · [S73 evidence](research/S73/ASSETS.md) · [S72 report](research/S72/README_S72.md) · [S72 evidence](research/S72/ASSETS.md) · [S71 report](research/S71/README_S71.md) · [S71 evidence](research/S71/ASSETS.md) · [S70 report](research/S70/README_S70.md) · [S70 evidence](research/S70/ASSETS.md) · [S69 report](research/S69/README_S69.md) · [S69 evidence](research/S69/ASSETS.md) · [S66 report](research/S66/README_S66.md) · [S01–S66 synthesis](docs/s67/SYNTHESIS_S01_S66_FR.md) |
+| Results and limits (French) | [S77 report](research/S77/README_S77.md) · [S77 evidence](research/S77/ASSETS.md) · [S76 report](research/S76/README_S76.md) · [S76 evidence](research/S76/ASSETS.md) · [S75 report](research/S75/README_S75.md) · [S75 evidence](research/S75/ASSETS.md) · [S74 report](research/S74/README_S74.md) · [S74 evidence](research/S74/ASSETS.md) · [S73 report](research/S73/README_S73.md) · [S73 evidence](research/S73/ASSETS.md) · [S72 report](research/S72/README_S72.md) · [S72 evidence](research/S72/ASSETS.md) · [S71 report](research/S71/README_S71.md) · [S71 evidence](research/S71/ASSETS.md) · [S70 report](research/S70/README_S70.md) · [S70 evidence](research/S70/ASSETS.md) · [S69 report](research/S69/README_S69.md) · [S69 evidence](research/S69/ASSETS.md) · [S66 report](research/S66/README_S66.md) · [S01–S66 synthesis](docs/s67/SYNTHESIS_S01_S66_FR.md) |
 | Replay an experiment | [Index](experiments/INDEX.csv) · [Reproduction](docs/REPRODUCTION.md) · [Data availability](DATA_AVAILABILITY.md) |
 
 No need to clone the full archive. The .py runs directly with Python 3.10+, NumPy and SciPy installed. The optional starter ZIP is not a dependency or a second engine. Older monoliths are historical references.
@@ -27,6 +27,12 @@ Tool SHA-256: `e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc`
 
 
 **S68 is a software fix, not a new scientific campaign.** Unresolved resolution is refused; raw support cannot invent a cutpoint; blank CSV rows and identical DEV/HELD are checked; Exact4 has an exact-rational decision within a bounded budget and explicit approximate/underflow status beyond it. [Technical report (FR)](docs/s68/README.md) · [Independent R3 audit (FR)](docs/s68/REPORT_R3_FR.md). [Historical V3.2.4](archive/monoliths/TLog_V3_2_4_Universel_Candidate.py) remains unchanged; its [original release](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.4-candidate) remains available.
+
+## S77 — controlled perturbation response
+
+A 0/5, perturbed acquisition and +29 submargin, unconfirmed gains; post-HELD R1 reporting repair only, frozen predictions unchanged. B 0/6 + 0/3, terminal expansion rare/non-estimable at primary horizon. C 6/6 mixed checks: only joint complementary excitation and sensing identify all three known systems; miscalibration misses 512/512 instabilities. D 1/6 structural: same equilibrium, distinct response. No adoption; preserve C1/C4/C6 distinction, V3.2.5 and H8 unchanged.
+
+[Report](research/S77/README_S77.md) · [Evidence](research/S77/ASSETS.md). Monolith and theory unchanged.
 
 ## S76 — chaos, observability and fractals
 

@@ -1,0 +1,7 @@
+{
+"status":"Pre-HELD supplemental frozen amendment R0a; distinct from six original gates. DEV feasibility showed 0 endpoint expansion positives at primary h64 and h128; no change to original target, thresholds, inputs, seeds or gates. Binary discrimination may be unestimable; continuous log endpoint gain is still a meaningful physical proxy.",
+"target":"log(max(endpoint_gain,1e-8)) where endpoint_gain is Euclidean delta endpoint / randomized intervention amplitude. Floor numerical only, not a new threshold; count floors. No averaged dimensions.",
+"models":"Use exactly the same saved DEV preprocessor and feature columns of SIMPLE, RAW29, DROP6, RED_PROBE, COMP_PROBE and COMP_PROBE29, fixed ridge lambda=8. Separate continuous fits. No HELD labels for fit/selection. No probability clipping for continuous predictions.",
+"primary":"w128/h64, mean squared error in natural-log gain units. 3 descriptive/supplemental gates: RAW29 vs SIMPLE, RAW29 vs DROP6, COMP_PROBE vs RED_PROBE, min gain .05 each, 4000 paired whole-group bootstrap and 19999 sign-flips, require positive CI lower and Holm p <=.05 across 3. Not original confirmatory gates, motivated by DEV support.",
+"secondary":"All nine horizon/window MSE and MAE; floor counts; all prefit and code/protocol hashes included in saved remote checkpoint."
+}

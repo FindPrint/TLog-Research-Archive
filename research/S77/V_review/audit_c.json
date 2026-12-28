@@ -1,0 +1,508 @@
+{
+  "assertions": 578153,
+  "distances": {
+    "DIR": {
+      "ST": 24.13048510460152,
+      "SU": 0.0,
+      "UT": 24.13048510460152
+    },
+    "JOINT": {
+      "ST": 24.13048510460152,
+      "SU": 21.62036159346138,
+      "UT": 32.39938806236031
+    },
+    "MISDECLARED": {
+      "ST": 24.13048510460152,
+      "SU": 21.62036159346138,
+      "UT": 32.39938806236031
+    },
+    "OBS": {
+      "ST": 0.0,
+      "SU": 0.0,
+      "UT": 0.0
+    },
+    "REP": {
+      "ST": 0.0,
+      "SU": 0.0,
+      "UT": 0.0
+    }
+  },
+  "gates": {
+    "G1_alias_full_distance": true,
+    "G2_named_null_joint": true,
+    "G3_joint_classification": true,
+    "G4_partial_design_refused": true,
+    "G5_miscalibration_counterexample": true,
+    "G6_transient_vs_stability": true
+  },
+  "metrics": {
+    "S/DIR": {
+      "correct": 0,
+      "correct_ci": [
+        0,
+        0.007446975722882736
+      ],
+      "decisions": {
+        "S": 0,
+        "T": 0,
+        "U": 0,
+        "refused": 512,
+        "undecided": 0
+      },
+      "estimable_T": 512,
+      "estimable_U": 0,
+      "n": 512,
+      "qualified": 0,
+      "raw_union": 8,
+      "raw_union_ci": [
+        0.007938224978408945,
+        0.030526032753133703
+      ],
+      "refused": 512,
+      "reject_T": 8,
+      "reject_T_ci": [
+        0.007938224978408945,
+        0.030526032753133703
+      ],
+      "reject_U": 0,
+      "reject_U_ci": null
+    },
+    "S/JOINT": {
+      "correct": 512,
+      "correct_ci": [
+        0.9925530242771171,
+        0.9999999999999999
+      ],
+      "decisions": {
+        "S": 512,
+        "T": 0,
+        "U": 0,
+        "refused": 0,
+        "undecided": 0
+      },
+      "estimable_T": 512,
+      "estimable_U": 512,
+      "n": 512,
+      "qualified": 512,
+      "raw_union": 23,
+      "raw_union_ci": [
+        0.030117718759024463,
+        0.06650394273875551
+      ],
+      "refused": 0,
+      "reject_T": 11,
+      "reject_T_ci": [
+        0.012038074956831063,
+        0.03805766352795905
+      ],
+      "reject_U": 12,
+      "reject_U_ci": [
+        0.013457118668315029,
+        0.04051578006755757
+      ]
+    },
+    "S/MISDECLARED": {
+      "correct": 512,
+      "correct_ci": [
+        0.9925530242771171,
+        0.9999999999999999
+      ],
+      "decisions": {
+        "S": 512,
+        "T": 0,
+        "U": 0,
+        "refused": 0,
+        "undecided": 0
+      },
+      "estimable_T": 512,
+      "estimable_U": 512,
+      "n": 512,
+      "qualified": 512,
+      "raw_union": 11,
+      "raw_union_ci": [
+        0.012038074956831063,
+        0.03805766352795905
+      ],
+      "refused": 0,
+      "reject_T": 11,
+      "reject_T_ci": [
+        0.012038074956831063,
+        0.03805766352795905
+      ],
+      "reject_U": 0,
+      "reject_U_ci": [
+        0,
+        0.007446975722882736
+      ]
+    },
+    "S/OBS": {
+      "correct": 0,
+      "correct_ci": [
+        0,
+        0.007446975722882736
+      ],
+      "decisions": {
+        "S": 0,
+        "T": 0,
+        "U": 0,
+        "refused": 512,
+        "undecided": 0
+      },
+      "estimable_T": 0,
+      "estimable_U": 0,
+      "n": 512,
+      "qualified": 0,
+      "raw_union": 0,
+      "raw_union_ci": [
+        0,
+        0.007446975722882736
+      ],
+      "refused": 512,
+      "reject_T": 0,
+      "reject_T_ci": null,
+      "reject_U": 0,
+      "reject_U_ci": null
+    },
+    "S/REP": {
+      "correct": 0,
+      "correct_ci": [
+        0,
+        0.007446975722882736
+      ],
+      "decisions": {
+        "S": 0,
+        "T": 0,
+        "U": 0,
+        "refused": 512,
+        "undecided": 0
+      },
+      "estimable_T": 0,
+      "estimable_U": 0,
+      "n": 512,
+      "qualified": 0,
+      "raw_union": 0,
+      "raw_union_ci": [
+        0,
+        0.007446975722882736
+      ],
+      "refused": 512,
+      "reject_T": 0,
+      "reject_T_ci": null,
+      "reject_U": 0,
+      "reject_U_ci": null
+    },
+    "T/DIR": {
+      "correct": 0,
+      "correct_ci": [
+        0,
+        0.007446975722882736
+      ],
+      "decisions": {
+        "S": 0,
+        "T": 0,
+        "U": 0,
+        "refused": 512,
+        "undecided": 0
+      },
+      "estimable_T": 512,
+      "estimable_U": 0,
+      "n": 512,
+      "qualified": 0,
+      "raw_union": 512,
+      "raw_union_ci": [
+        0.9925530242771171,
+        0.9999999999999999
+      ],
+      "refused": 512,
+      "reject_T": 512,
+      "reject_T_ci": [
+        0.9925530242771171,
+        0.9999999999999999
+      ],
+      "reject_U": 0,
+      "reject_U_ci": null
+    },
+    "T/JOINT": {
+      "correct": 512,
+      "correct_ci": [
+        0.9925530242771171,
+        0.9999999999999999
+      ],
+      "decisions": {
+        "S": 0,
+        "T": 512,
+        "U": 0,
+        "refused": 0,
+        "undecided": 0
+      },
+      "estimable_T": 512,
+      "estimable_U": 512,
+      "n": 512,
+      "qualified": 512,
+      "raw_union": 512,
+      "raw_union_ci": [
+        0.9925530242771171,
+        0.9999999999999999
+      ],
+      "refused": 0,
+      "reject_T": 512,
+      "reject_T_ci": [
+        0.9925530242771171,
+        0.9999999999999999
+      ],
+      "reject_U": 12,
+      "reject_U_ci": [
+        0.013457118668315029,
+        0.04051578006755757
+      ]
+    },
+    "T/MISDECLARED": {
+      "correct": 512,
+      "correct_ci": [
+        0.9925530242771171,
+        0.9999999999999999
+      ],
+      "decisions": {
+        "S": 0,
+        "T": 512,
+        "U": 0,
+        "refused": 0,
+        "undecided": 0
+      },
+      "estimable_T": 512,
+      "estimable_U": 512,
+      "n": 512,
+      "qualified": 512,
+      "raw_union": 512,
+      "raw_union_ci": [
+        0.9925530242771171,
+        0.9999999999999999
+      ],
+      "refused": 0,
+      "reject_T": 512,
+      "reject_T_ci": [
+        0.9925530242771171,
+        0.9999999999999999
+      ],
+      "reject_U": 512,
+      "reject_U_ci": [
+        0.9925530242771171,
+        0.9999999999999999
+      ]
+    },
+    "T/OBS": {
+      "correct": 0,
+      "correct_ci": [
+        0,
+        0.007446975722882736
+      ],
+      "decisions": {
+        "S": 0,
+        "T": 0,
+        "U": 0,
+        "refused": 512,
+        "undecided": 0
+      },
+      "estimable_T": 0,
+      "estimable_U": 0,
+      "n": 512,
+      "qualified": 0,
+      "raw_union": 0,
+      "raw_union_ci": [
+        0,
+        0.007446975722882736
+      ],
+      "refused": 512,
+      "reject_T": 0,
+      "reject_T_ci": null,
+      "reject_U": 0,
+      "reject_U_ci": null
+    },
+    "T/REP": {
+      "correct": 0,
+      "correct_ci": [
+        0,
+        0.007446975722882736
+      ],
+      "decisions": {
+        "S": 0,
+        "T": 0,
+        "U": 0,
+        "refused": 512,
+        "undecided": 0
+      },
+      "estimable_T": 0,
+      "estimable_U": 0,
+      "n": 512,
+      "qualified": 0,
+      "raw_union": 0,
+      "raw_union_ci": [
+        0,
+        0.007446975722882736
+      ],
+      "refused": 512,
+      "reject_T": 0,
+      "reject_T_ci": null,
+      "reject_U": 0,
+      "reject_U_ci": null
+    },
+    "U/DIR": {
+      "correct": 0,
+      "correct_ci": [
+        0,
+        0.007446975722882736
+      ],
+      "decisions": {
+        "S": 0,
+        "T": 0,
+        "U": 0,
+        "refused": 512,
+        "undecided": 0
+      },
+      "estimable_T": 512,
+      "estimable_U": 0,
+      "n": 512,
+      "qualified": 0,
+      "raw_union": 8,
+      "raw_union_ci": [
+        0.007938224978408945,
+        0.030526032753133703
+      ],
+      "refused": 512,
+      "reject_T": 8,
+      "reject_T_ci": [
+        0.007938224978408945,
+        0.030526032753133703
+      ],
+      "reject_U": 0,
+      "reject_U_ci": null
+    },
+    "U/JOINT": {
+      "correct": 512,
+      "correct_ci": [
+        0.9925530242771171,
+        0.9999999999999999
+      ],
+      "decisions": {
+        "S": 0,
+        "T": 0,
+        "U": 512,
+        "refused": 0,
+        "undecided": 0
+      },
+      "estimable_T": 512,
+      "estimable_U": 512,
+      "n": 512,
+      "qualified": 512,
+      "raw_union": 512,
+      "raw_union_ci": [
+        0.9925530242771171,
+        0.9999999999999999
+      ],
+      "refused": 0,
+      "reject_T": 11,
+      "reject_T_ci": [
+        0.012038074956831063,
+        0.03805766352795905
+      ],
+      "reject_U": 512,
+      "reject_U_ci": [
+        0.9925530242771171,
+        0.9999999999999999
+      ]
+    },
+    "U/MISDECLARED": {
+      "correct": 0,
+      "correct_ci": [
+        0,
+        0.007446975722882736
+      ],
+      "decisions": {
+        "S": 512,
+        "T": 0,
+        "U": 0,
+        "refused": 0,
+        "undecided": 0
+      },
+      "estimable_T": 512,
+      "estimable_U": 512,
+      "n": 512,
+      "qualified": 512,
+      "raw_union": 11,
+      "raw_union_ci": [
+        0.012038074956831063,
+        0.03805766352795905
+      ],
+      "refused": 0,
+      "reject_T": 11,
+      "reject_T_ci": [
+        0.012038074956831063,
+        0.03805766352795905
+      ],
+      "reject_U": 0,
+      "reject_U_ci": [
+        0,
+        0.007446975722882736
+      ]
+    },
+    "U/OBS": {
+      "correct": 0,
+      "correct_ci": [
+        0,
+        0.007446975722882736
+      ],
+      "decisions": {
+        "S": 0,
+        "T": 0,
+        "U": 0,
+        "refused": 512,
+        "undecided": 0
+      },
+      "estimable_T": 0,
+      "estimable_U": 0,
+      "n": 512,
+      "qualified": 0,
+      "raw_union": 0,
+      "raw_union_ci": [
+        0,
+        0.007446975722882736
+      ],
+      "refused": 512,
+      "reject_T": 0,
+      "reject_T_ci": null,
+      "reject_U": 0,
+      "reject_U_ci": null
+    },
+    "U/REP": {
+      "correct": 0,
+      "correct_ci": [
+        0,
+        0.007446975722882736
+      ],
+      "decisions": {
+        "S": 0,
+        "T": 0,
+        "U": 0,
+        "refused": 512,
+        "undecided": 0
+      },
+      "estimable_T": 0,
+      "estimable_U": 0,
+      "n": 512,
+      "qualified": 0,
+      "raw_union": 0,
+      "raw_union_ci": [
+        0,
+        0.007446975722882736
+      ],
+      "refused": 512,
+      "reject_T": 0,
+      "reject_T_ci": null,
+      "reject_U": 0,
+      "reject_U_ci": null
+    }
+  },
+  "rows": 7680,
+  "scope": "Known model templates and covariance; no estimator/class law or general physical attribution. DIR partially tests S vs T but cannot identify all 3; declaration failure deliberately misspecified. No chaos tested.",
+  "transient_peak": 2.1945999360171267
+}

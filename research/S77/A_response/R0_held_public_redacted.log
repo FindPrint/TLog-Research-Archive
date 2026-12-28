@@ -1,0 +1,12 @@
+# Redaction only: absolute workspace path removed. Exact original held.log retained privately.
+Traceback (most recent call last):
+  File "s77a.py", line 338, in <module>
+    if __name__=="__main__":run()
+                            ^^^^^
+  File "s77a.py", line 328, in run
+    b=make_bank("HELD",args.workers);save("HELD.json",b);p=collect_predictions(b,load("fit.json"));save("predictions.json",p);save("results.json",results(b,p))
+                                                                                                                                                  ^^^^^^^^^^^^
+  File "s77a.py", line 311, in results
+    vv=[bank[i]["views"][v]["windows"][w]["qualified"]["fields"]["MaxLyapunov"]["value"] for i in ix]
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+KeyError: 192
