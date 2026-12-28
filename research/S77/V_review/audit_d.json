@@ -1,0 +1,13 @@
+{
+  "assertions": 137727,
+  "gates": {
+    "G1_static_identity": true,
+    "G2_pulse_gain": false,
+    "G3_TwoNN_rank": false,
+    "G4_LB_rank": false,
+    "G5_TwoNN_stability": false,
+    "G6_LB_stability": false
+  },
+  "max_analytic_response_error_subsampled": 2.042810365310288e-14,
+  "scope": "Only two projected Gaussian lattice modes, common static distribution; all rates positive and physical OU stable. Estimator numbers checked as serialized outputs, not independent estimator implementation. Stability denominator is 144 mechanism views nested in 72 paired groups."
+}

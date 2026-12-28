@@ -1,0 +1,17 @@
+{
+"campaign":"S77-B","version":"R0","source_sha256":"e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+"namespaces":{"DEV":7710219,"REF":7710221,"HELD":7710223},"groups":{"DEV":64,"REF":32,"HELD":64},
+"windows":[64,128,256],"horizons":[16,64,128],"dt":0.15,"cutoff":256,
+"factors":["weak_vs_strong_cubic_confinement","linear_vs_tanh_coupling","single_well_vs_bistable","fast_vs_slow_auxiliary_relaxation","one_vs_three_drive_modes","weak_vs_strong_feedback"],
+"targets":["finite_envelope_exit","sublinear_dose_response","threshold_crossing_relative_to_twin","endpoint_recovery","both_coordinates_respond","endpoint_expansion"],
+"primary":"w128/h64 joint 6 targets except C6 ablation on endpoint expansion only",
+"intervention":"Pulse t=256 with amplitude .45 or .9, one of four signed coordinate unit vectors, group-randomization independent of factorial design. Control/one-dose/two-dose twin trajectories start from identical prehistory and receive same subsequent drive/noise. Independent oracle targets based on latent trajectory responses; finite outcomes, not labels of universal physical regimes. No post-pulse state predictor in baseline. Probe arms both use four additional measurements of control and one-dose at t=257: two noisy A-projections vs A and orthogonal y; same time, budget and twin assumptions. Prediction after t257 of outcomes at horizons >=16. Target C2 uses twice-dose twin inaccessible to predictors. Additional intervention and known challenge cost not a real-world experiment.",
+"quality_profiles":["clean","quantized","gapped","noisy"],"resolution":0.2,
+"reference":"16 clean IID and 16 clean AR phi=.8 reference series, per matching window and clean quality only, empirical ranks not p-values. Quantized/gapped/noisy C7 fields unavailable. Metadata known to C8.",
+"ridge_lambda":8.0,"preprocess":"DEV-only finite median, std, floor max(64*ulp, 1e-10*max magnitude); missing impute median and masks, +/-12 active scaled coordinates. Fixed model clipping probability to [1e-6,1-1e-6]. No HELD fit.",
+"families":"Historical classes C1→H8 C2, C2→C3, C3→C5, C4→C6. New physical C1/C4 separately defined oracle; no anchor averaging or relabeling actual code. Weighted family penalty and 16 pseudo partitions descriptive.",
+"gates":["RAW29 vs SIMPLE joint Brier gain >=.01","RAW29 vs DROP6 endpoint-expansion Brier gain >=.01","H8 vs RAW29 joint Brier gain >=.01","COMP_PROBE vs RED_PROBE joint Brier gain >=.01","COMP_PROBE29 vs COMP_PROBE joint Brier gain >=.01","C8 selection vs identical H8 prediction confidence at same realized coverage: Brier gain >=.01, no greater error rate, coverage>=.5"],
+"uncertainty":"4000 group bootstrap draws, 19999 paired sign flip draws, Holm adjustment 6 gates, require positive lower CI and Holm <=.05. Last contrast uses held batch confidence rank matched to coverage, not prospectively fixed confidence threshold. Conditions are synthetic and do not prove causal generation or physical classification.",
+"atlas":"All 15 pair and 20 triple balanced factorial contrasts in HELD for each numeric 29 field, availability (including categorical), each window; conditional available contrasts may be selection-biased; report separately, descriptive only.",
+"replay":"Four DEV and four HELD groups (3 windows each), predictions/results replay exact and DEV refit exact. All fit and code/protocol hashed and stored before HELD."
+}

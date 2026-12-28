@@ -1,3 +1,10 @@
+# Historique — état actuel S77
+
+## S77 — perturbations contrôlées (27 décembre 2026)
+
+- A 0/5, acquisition perturbée et +29 gains sous marges non confirmés; comptage descriptif réparé R1 sans toucher aux prédictions gelées. B 0/6 + 0/3, expansion terminale rare/non estimable au primaire. C 6/6 contrôles mixtes : seule excitation et mesure simultanément complémentaires identifient les trois modèles; erreur de calibration masque 512/512 instabilités. D 1/6 structurelle : même équilibre, différentes réponses. Pas d'adoption, C1/C4/C6 distincts, V3.2.5 et H8 inchangés.
+- [Rapport](research/S77/README_S77.md), [preuves](research/S77/ASSETS.md). Monolithe et théorie intacts.
+
 # Historique — état actuel S76
 
 ## S76 — chaos, métrologie et fractales (27 décembre 2026)

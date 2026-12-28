@@ -1,0 +1,24 @@
+{
+  "all_exact": true,
+  "files": {
+    "audit": {
+      "equal": true,
+      "held_sha256": "3ef8935760e90b4c3179ae8e1ad7bf729dae6586f46237aa92cd2a26542762b2",
+      "replay_sha256": "3ef8935760e90b4c3179ae8e1ad7bf729dae6586f46237aa92cd2a26542762b2"
+    },
+    "groups.json": {
+      "equal": true,
+      "held_sha256": "55f49970e336cbfdae5287cc06c70fb2b09c6fc8b93ab3364a4871cc4f3127ec",
+      "replay_sha256": "55f49970e336cbfdae5287cc06c70fb2b09c6fc8b93ab3364a4871cc4f3127ec"
+    },
+    "summary.json": {
+      "equal": true,
+      "held_sha256": "307abe2dbfed0a77b8b591c355db447bb9359211b72d9ac73f7af8c2bdd4d771",
+      "replay_sha256": "307abe2dbfed0a77b8b591c355db447bb9359211b72d9ac73f7af8c2bdd4d771"
+    }
+  },
+  "workers": [
+    2,
+    3
+  ]
+}

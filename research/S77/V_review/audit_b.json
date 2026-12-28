@@ -1,0 +1,60 @@
+{
+  "assertions": 464876,
+  "models": 207,
+  "max_DEV_normal_equation_residual": 1.3429257705865894e-12,
+  "binary_gates_pass": 0,
+  "continuous_gates_pass": 0,
+  "DEV_target_counts": [
+    [
+      24,
+      5,
+      10,
+      35,
+      17,
+      1
+    ],
+    [
+      28,
+      6,
+      11,
+      63,
+      18,
+      0
+    ],
+    [
+      28,
+      6,
+      11,
+      64,
+      18,
+      0
+    ]
+  ],
+  "HELD_target_counts": [
+    [
+      27,
+      8,
+      11,
+      33,
+      14,
+      1
+    ],
+    [
+      28,
+      8,
+      11,
+      62,
+      14,
+      0
+    ],
+    [
+      28,
+      8,
+      11,
+      64,
+      14,
+      0
+    ]
+  ],
+  "scope": "Separate supplemental continuous fit. Primary h64 endpoint expansion has no DEV positives; binary discrimination nonestimable, despite numerical score. No HELD refit. Verifies serialized feature and fit behavior, not independent estimator implementation."
+}

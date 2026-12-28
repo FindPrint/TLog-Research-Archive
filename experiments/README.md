@@ -1,4 +1,4 @@
-# Index des expériences — S76 / Experiment index
+# Index des expériences — S77 / Experiment index
 
 Ce catalogue indexe les **fichiers effectivement accessibles dans la sélection publique**, et non tous les fichiers de la recherche privée. Les membres ZIP ci-dessous ne constituent pas des liens GitHub autonomes : ouvrir l'archive, puis chercher le chemin intérieur. Les rapports cumulés documentent d'autres résultats et trajectoires que la sélection physique. Les autres dépôts P/PDAC, Collatz, V8 etc. ne sont pas déclarés présents dans cette archive.
 
@@ -342,3 +342,7 @@ Les renommages H4/H5/H7 sont exactement équivalents à entrées et poids identi
 ### S76
 
 [Rapport](../research/S76/README_S76.md) · [Archives](../research/S76/ASSETS.md). A 0/4 : gain C6+rangs non confirmé, MaxLyapunov positif même sous bruit et non-chaos. B 0/6 : prédiction de phase extensive future, aucun gain général. C : alias exact chaos/reset sur A seule; canal complémentaire détecte 493/512, 15/512 faux rejets; défaut hors challenge donne 493/512 fausses attributions. D 0/8 : dimensions multifractales d'un même système se trouvent des deux côtés de 4, taux tangent indépendant de la dimension. Aucun détecteur ni nouvelle classe adoptés.
+
+### S77
+
+[Rapport](../research/S77/README_S77.md) · [Archives](../research/S77/ASSETS.md). A 0/5, acquisition perturbée et +29 gains sous marges non confirmés; comptage descriptif réparé R1 sans toucher aux prédictions gelées. B 0/6 + 0/3, expansion terminale rare/non estimable au primaire. C 6/6 contrôles mixtes : seule excitation et mesure simultanément complémentaires identifient les trois modèles; erreur de calibration masque 512/512 instabilités. D 1/6 structurelle : même équilibre, différentes réponses. Pas d'adoption, C1/C4/C6 distincts, V3.2.5 et H8 inchangés.

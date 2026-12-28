@@ -1,0 +1,96 @@
+{
+  "assertions": 338714,
+  "models": 396,
+  "DEV_max_normal_equation_residual": 8.715250743307479e-14,
+  "gates_pass": 0,
+  "gates": [
+    {
+      "gain": 0.009096324190314092,
+      "ci95": [
+        -0.005718261374666759,
+        0.02416696587609448
+      ],
+      "p": 0.1233,
+      "holm_p": 0.6165,
+      "passed": false
+    },
+    {
+      "gain": 0.008224297231288194,
+      "ci95": [
+        -0.007849590489270327,
+        0.026863163196368015
+      ],
+      "p": 0.1766,
+      "holm_p": 0.7064,
+      "passed": false
+    },
+    {
+      "gain": 0.009713441729721444,
+      "ci95": [
+        -0.01976265346834728,
+        0.04288035510402358
+      ],
+      "p": 0.28345,
+      "holm_p": 0.8503499999999999,
+      "passed": false
+    },
+    {
+      "gain": -0.0158676830322943,
+      "ci95": [
+        -0.03297796922682438,
+        -0.0004345004011770187
+      ],
+      "p": 0.9676,
+      "holm_p": 1.0,
+      "passed": false
+    },
+    {
+      "gain": -0.036731207082409296,
+      "ci95": [
+        -0.08502360521165872,
+        0.009990615396969755
+      ],
+      "p": 0.9294,
+      "holm_p": 1.0,
+      "passed": false
+    }
+  ],
+  "serialized_report_checked": true,
+  "R1_reporting_only_exact_line_change": true,
+  "R0_predictions_and_bank_hashes_verified": true,
+  "DEV_target_counts": [
+    [
+      0,
+      4,
+      14
+    ],
+    [
+      3,
+      9,
+      19
+    ],
+    [
+      12,
+      16,
+      20
+    ]
+  ],
+  "HELD_target_counts": [
+    [
+      0,
+      3,
+      10
+    ],
+    [
+      1,
+      8,
+      18
+    ],
+    [
+      8,
+      16,
+      20
+    ]
+  ],
+  "scope": "Finite escape, return and paired expansion operational outcomes; not chaos or universal regimes. h16 DEV escape absent, h64 rare. C8 batch equal coverage masks not prospective threshold. No HELD refit."
+}
