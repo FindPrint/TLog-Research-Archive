@@ -1,0 +1,256 @@
+{
+  "budget_three": 3,
+  "budget_two": 2,
+  "fixed_calibration_q": "1/10",
+  "gates": {
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": true,
+    "G5": true
+  },
+  "interpretation": "Exact deliberately constructed model, not empirical performance; contrast is conditional sensitivity, not a hypothesis-test p-value.",
+  "joint_target_conditional_contrast": {
+    "1/10": "81/100",
+    "1/2": "9/20",
+    "9/10": "9/100"
+  },
+  "matching_measurement_error": "1/20",
+  "oracle_inverted_cue": {
+    "brier": "3439/40000",
+    "brier_decimal": 0.085975,
+    "error": "19/200",
+    "error_decimal": 0.095,
+    "histories": 4,
+    "log_loss_nats": 0.3139558502316525,
+    "max_confidence": "181/200",
+    "min_confidence": "181/200"
+  },
+  "protocol_sha256": "16f07c53f9502dfce5ea77dcce8d71b403af18502d7353f21fca4056fe46339a",
+  "three_readings": {
+    "cal_fixed": {
+      "brier": "178639/1000000",
+      "brier_decimal": 0.178639,
+      "error": "11/40",
+      "error_decimal": 0.275,
+      "histories": 8,
+      "log_loss_nats": 0.5341252137954807,
+      "max_confidence": "869/1000",
+      "min_confidence": "581/1000"
+    },
+    "cal_joint": {
+      "brier": "113839/1000000",
+      "brier_decimal": 0.113839,
+      "error": "131/1000",
+      "error_decimal": 0.131,
+      "histories": 8,
+      "log_loss_nats": 0.38828325378716055,
+      "max_confidence": "869/1000",
+      "min_confidence": "869/1000"
+    },
+    "repeat": {
+      "brier": "319/1600",
+      "brier_decimal": 0.199375,
+      "error": "11/40",
+      "error_decimal": 0.275,
+      "histories": 8,
+      "log_loss_nats": 0.5881687773541908,
+      "max_confidence": "29/40",
+      "min_confidence": "29/40"
+    }
+  },
+  "two_readings": {
+    "fixed": {
+      "1/10": {
+        "brier": "6679/40000",
+        "brier_decimal": 0.166975,
+        "error": "11/40",
+        "error_decimal": 0.275,
+        "histories": 4,
+        "log_loss_nats": 0.5015237727498195,
+        "max_confidence": "181/200",
+        "min_confidence": "109/200"
+      },
+      "1/2": {
+        "brier": "9271/40000",
+        "brier_decimal": 0.231775,
+        "error": "11/40",
+        "error_decimal": 0.275,
+        "histories": 4,
+        "log_loss_nats": 0.6881450436246578,
+        "max_confidence": "181/200",
+        "min_confidence": "109/200"
+      },
+      "9/10": {
+        "brier": "11863/40000",
+        "brier_decimal": 0.296575,
+        "error": "11/40",
+        "error_decimal": 0.275,
+        "histories": 4,
+        "log_loss_nats": 0.8747663144994959,
+        "max_confidence": "181/200",
+        "min_confidence": "109/200"
+      }
+    },
+    "input_only": {
+      "1/10": {
+        "brier": "13439/80000",
+        "brier_decimal": 0.1679875,
+        "error": "119/400",
+        "error_decimal": 0.2975,
+        "histories": 4,
+        "log_loss_nats": 0.5035515153957989,
+        "max_confidence": "181/200",
+        "min_confidence": "1/2"
+      },
+      "1/2": {
+        "brier": "19271/80000",
+        "brier_decimal": 0.2408875,
+        "error": "31/80",
+        "error_decimal": 0.3875,
+        "histories": 4,
+        "log_loss_nats": 0.7064167400847435,
+        "max_confidence": "181/200",
+        "min_confidence": "1/2"
+      },
+      "9/10": {
+        "brier": "25103/80000",
+        "brier_decimal": 0.3137875,
+        "error": "191/400",
+        "error_decimal": 0.4775,
+        "histories": 4,
+        "log_loss_nats": 0.9092819647736883,
+        "max_confidence": "181/200",
+        "min_confidence": "1/2"
+      }
+    },
+    "joint": {
+      "1/10": {
+        "brier": "3439/40000",
+        "brier_decimal": 0.085975,
+        "error": "19/200",
+        "error_decimal": 0.095,
+        "histories": 4,
+        "log_loss_nats": 0.3139558502316525,
+        "max_confidence": "181/200",
+        "min_confidence": "181/200"
+      },
+      "1/2": {
+        "brier": "9271/40000",
+        "brier_decimal": 0.231775,
+        "error": "11/40",
+        "error_decimal": 0.275,
+        "histories": 4,
+        "log_loss_nats": 0.7196862996095418,
+        "max_confidence": "181/200",
+        "min_confidence": "181/200"
+      },
+      "9/10": {
+        "brier": "15103/40000",
+        "brier_decimal": 0.377575,
+        "error": "91/200",
+        "error_decimal": 0.455,
+        "histories": 4,
+        "log_loss_nats": 1.125416748987431,
+        "max_confidence": "181/200",
+        "min_confidence": "181/200"
+      }
+    },
+    "random4": {
+      "1/10": {
+        "brier": "16679/80000",
+        "brier_decimal": 0.2084875,
+        "error": "31/80",
+        "error_decimal": 0.3875,
+        "histories": 16,
+        "log_loss_nats": 0.5973354766548823,
+        "max_confidence": "181/200",
+        "min_confidence": "1/2"
+      },
+      "1/2": {
+        "brier": "19271/80000",
+        "brier_decimal": 0.2408875,
+        "error": "31/80",
+        "error_decimal": 0.3875,
+        "histories": 16,
+        "log_loss_nats": 0.6906461120923012,
+        "max_confidence": "181/200",
+        "min_confidence": "1/2"
+      },
+      "9/10": {
+        "brier": "21863/80000",
+        "brier_decimal": 0.2732875,
+        "error": "31/80",
+        "error_decimal": 0.3875,
+        "histories": 16,
+        "log_loss_nats": 0.7839567475297202,
+        "max_confidence": "181/200",
+        "min_confidence": "1/2"
+      }
+    },
+    "random_diag": {
+      "1/10": {
+        "brier": "6679/40000",
+        "brier_decimal": 0.166975,
+        "error": "11/40",
+        "error_decimal": 0.275,
+        "histories": 8,
+        "log_loss_nats": 0.5015237727498195,
+        "max_confidence": "181/200",
+        "min_confidence": "109/200"
+      },
+      "1/2": {
+        "brier": "9271/40000",
+        "brier_decimal": 0.231775,
+        "error": "11/40",
+        "error_decimal": 0.275,
+        "histories": 8,
+        "log_loss_nats": 0.6881450436246578,
+        "max_confidence": "181/200",
+        "min_confidence": "109/200"
+      },
+      "9/10": {
+        "brier": "11863/40000",
+        "brier_decimal": 0.296575,
+        "error": "11/40",
+        "error_decimal": 0.275,
+        "histories": 8,
+        "log_loss_nats": 0.8747663144994957,
+        "max_confidence": "181/200",
+        "min_confidence": "109/200"
+      }
+    },
+    "sensor_only": {
+      "1/10": {
+        "brier": "13439/80000",
+        "brier_decimal": 0.1679875,
+        "error": "119/400",
+        "error_decimal": 0.2975,
+        "histories": 4,
+        "log_loss_nats": 0.5035515153957989,
+        "max_confidence": "181/200",
+        "min_confidence": "1/2"
+      },
+      "1/2": {
+        "brier": "19271/80000",
+        "brier_decimal": 0.2408875,
+        "error": "31/80",
+        "error_decimal": 0.3875,
+        "histories": 4,
+        "log_loss_nats": 0.7064167400847435,
+        "max_confidence": "181/200",
+        "min_confidence": "1/2"
+      },
+      "9/10": {
+        "brier": "25103/80000",
+        "brier_decimal": 0.3137875,
+        "error": "191/400",
+        "error_decimal": 0.4775,
+        "histories": 4,
+        "log_loss_nats": 0.9092819647736883,
+        "max_confidence": "181/200",
+        "min_confidence": "1/2"
+      }
+    }
+  }
+}

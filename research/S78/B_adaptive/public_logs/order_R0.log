@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "order_sensitivity.py", line 54, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "order_sensitivity.py", line 44, in main
+    H=b.load("HELD.json");pp=[{p:{str(k):pred(features(r,p,k,T,Y),f["fits"][str(k)]) for k in (2,4)} for p in b.POL} for r in H]
+                                              ^^^^^^^^^^^^^^^^^^^
+  File "order_sensitivity.py", line 21, in features
+    assert np.allclose(np.array(x,float),np.array(v,float),rtol=1e-10,atol=1e-10,equal_nan=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

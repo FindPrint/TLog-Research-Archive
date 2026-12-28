@@ -1,3 +1,10 @@
+# Historique — état actuel S78
+
+## S78 — conception expérimentale active (28 décembre 2026)
+
+- A : faisabilité sur 72 impacts (216 traces), +29 gain local de 17,79 % sur le plan capteur seul à 4096 points, non reproduit aux fenêtres voisines (deux configurations réservées). B : 2/5 portes; Brier conjoint +29 0,08254→0,02116, adaptation vs factoriel/classique non confirmée, alias dégrade. C : contre-exemple exact, 9,5 % vs 45,5 % selon calibration. D : 1/9 structurelle, aucun gain référence 4. Aucune adoption générale; V3.2.5 et théorie intactes.
+- [Rapport](research/S78/README_S78.md), [preuves](research/S78/ASSETS.md). Monolithe et théorie intacts.
+
 # Historique — état actuel S77
 
 ## S77 — perturbations contrôlées (27 décembre 2026)

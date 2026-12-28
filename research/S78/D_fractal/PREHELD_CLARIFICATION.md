@@ -1,0 +1,5 @@
+# Clarifications before HELD
+- G7's near4 recall denominator is the exact geometric truth D=4 (as already coded before DEV): success when estimated d is within ±0.25 of 4. This is not a classifier specificity test. True D=3.8 and 4.2 are separate held strata; their errors and threshold behavior remain descriptive.
+- G8 is structural by construction, not an empirical gain: the same direct stationary cloud is shared by both mechanisms. Product fair-Bernoulli stationarity is exact since, conditional on every refresh mask, unchanged and independently refreshed bits are still jointly independent fair bits.
+- The pilot used DEV group 0 only, before model fitting. The final standardization used the pre-DEV protocol's MAD/std fallback where variation remains numerically resolved (including missing/categorical indicators). No HELD result was consulted.
+- Every pair of response traces is generated from independent RNG branches, not simultaneous physical trials. The direct cloud is a separate metrological control not used by the prediction models. Group pairs, not horizons or repeated windows, are the inference units. S78-D does not provide a deterministic chaos truth.

@@ -1,0 +1,196 @@
+{
+  "action_distinct_hist_both_conditions": {
+    "CLASSICAL": [
+      2,
+      1,
+      3,
+      282
+    ],
+    "EXCITATION_ONLY": [
+      10,
+      278,
+      0,
+      0
+    ],
+    "FIXED_FACTORIAL": [
+      0,
+      0,
+      0,
+      288
+    ],
+    "JOINT": [
+      0,
+      0,
+      1,
+      287
+    ],
+    "RANDOM_BALANCED": [
+      0,
+      0,
+      0,
+      288
+    ],
+    "REPEAT": [
+      288,
+      0,
+      0,
+      0
+    ],
+    "SENSOR_ONLY": [
+      12,
+      276,
+      0,
+      0
+    ]
+  },
+  "categories_observed": [
+    "nonqualified_spectrum",
+    "powerlaw_fbm"
+  ],
+  "checks": 66480,
+  "gates_passed": 2,
+  "group_seed_count": 144,
+  "maximum_independent_logodds_delta": 6.339462856885802e-07,
+  "maximum_independent_prediction_delta": 1.0293899954660901e-08,
+  "near_tie_decisions": [
+    {
+      "archived": 3,
+      "independent": 2,
+      "policy": "CLASSICAL",
+      "row": 32,
+      "step": 2,
+      "utility_gap": 0.0
+    },
+    {
+      "archived": 2,
+      "independent": 1,
+      "policy": "JOINT",
+      "row": 38,
+      "step": 2,
+      "utility_gap": 7.632783294297951e-17
+    },
+    {
+      "archived": 1,
+      "independent": 2,
+      "policy": "JOINT",
+      "row": 41,
+      "step": 2,
+      "utility_gap": 6.938893903907228e-18
+    },
+    {
+      "archived": 0,
+      "independent": 1,
+      "policy": "SENSOR_ONLY",
+      "row": 76,
+      "step": 3,
+      "utility_gap": 5.117979053846259e-12
+    },
+    {
+      "archived": 0,
+      "independent": 2,
+      "policy": "EXCITATION_ONLY",
+      "row": 84,
+      "step": 3,
+      "utility_gap": 2.916814166139696e-13
+    },
+    {
+      "archived": 0,
+      "independent": 2,
+      "policy": "EXCITATION_ONLY",
+      "row": 85,
+      "step": 3,
+      "utility_gap": 2.916814166139696e-13
+    },
+    {
+      "archived": 2,
+      "independent": 0,
+      "policy": "EXCITATION_ONLY",
+      "row": 86,
+      "step": 2,
+      "utility_gap": 4.706441256088372e-13
+    },
+    {
+      "archived": 2,
+      "independent": 0,
+      "policy": "EXCITATION_ONLY",
+      "row": 87,
+      "step": 2,
+      "utility_gap": 4.706441256088372e-13
+    },
+    {
+      "archived": 0,
+      "independent": 1,
+      "policy": "SENSOR_ONLY",
+      "row": 141,
+      "step": 2,
+      "utility_gap": 2.465860402125131e-13
+    },
+    {
+      "archived": 1,
+      "independent": 2,
+      "policy": "JOINT",
+      "row": 142,
+      "step": 2,
+      "utility_gap": 3.2751579226442118e-15
+    },
+    {
+      "archived": 1,
+      "independent": 2,
+      "policy": "JOINT",
+      "row": 172,
+      "step": 2,
+      "utility_gap": 6.938893903907228e-18
+    },
+    {
+      "archived": 0,
+      "independent": 1,
+      "policy": "SENSOR_ONLY",
+      "row": 176,
+      "step": 3,
+      "utility_gap": 2.3984183625784088e-11
+    },
+    {
+      "archived": 2,
+      "independent": 0,
+      "policy": "EXCITATION_ONLY",
+      "row": 178,
+      "step": 2,
+      "utility_gap": 1.110175491969702e-12
+    },
+    {
+      "archived": 2,
+      "independent": 0,
+      "policy": "EXCITATION_ONLY",
+      "row": 179,
+      "step": 2,
+      "utility_gap": 1.110175491969702e-12
+    },
+    {
+      "archived": 2,
+      "independent": 3,
+      "policy": "JOINT",
+      "row": 223,
+      "step": 2,
+      "utility_gap": 3.62307406298612e-13
+    },
+    {
+      "archived": 1,
+      "independent": 0,
+      "policy": "SENSOR_ONLY",
+      "row": 223,
+      "step": 2,
+      "utility_gap": 9.6663949064051e-13
+    },
+    {
+      "archived": 0,
+      "independent": 1,
+      "policy": "SENSOR_ONLY",
+      "row": 274,
+      "step": 3,
+      "utility_gap": 3.2421616456742615e-12
+    }
+  ],
+  "negative_roundoff_utilities": 444,
+  "order_sensitivity_predictions_verified": 4032,
+  "qualification": "Raw F3 features, not s57 fully typed qualifications. Recomputed scores from frozen fit, no HELD training. Declared ranks describe measured entries, not full state-space identifiability."
+}

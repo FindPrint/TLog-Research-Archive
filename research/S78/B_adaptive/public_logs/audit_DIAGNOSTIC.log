@@ -1,0 +1,12 @@
+score diff 41 JOINT 3 [(0, np.float64(0.0)), (1, np.float64(0.0)), (2, np.float64(0.03)), (3, np.float64(0.0))] [[0, -2.4786709524474132e-11], [1, -1.23508010692044e-11], [2, 0.029999999989423435], [3, -4.3110523887856144e-12]]
+score diff 46 CLASSICAL 2 [(0, np.float64(0.0)), (1, np.float64(0.03)), (2, np.float64(0.03)), (3, np.float64(0.0))] [[0, -5.1114340662467455e-11], [1, 0.03], [2, 0.02999999999999303], [3, -2.6364844951155007e-14]]
+score diff 46 CLASSICAL 3 [(0, np.float64(0.0)), (1, np.float64(0.0)), (2, np.float64(0.03)), (3, np.float64(0.0))] [[0, -5.1114340662467455e-11], [1, -5.014853803107748e-48], [2, 0.02999999999999303], [3, -2.6364844951155007e-14]]
+score diff 47 CLASSICAL 2 [(0, np.float64(0.0)), (1, np.float64(0.03)), (2, np.float64(0.03)), (3, np.float64(0.0))] [[0, -5.1114340662467455e-11], [1, 0.03], [2, 0.02999999999999303], [3, -2.6364844951155007e-14]]
+Traceback (most recent call last):
+  File "audit_DIAGNOSTIC.py", line 93, in <module>
+    a=basic(hist[:int(k)],policy);chk(near(a,q["x"][k]));chk(near([prediction(a,f["fits"][policy][k])],[pred[i][policy][k]]))
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "audit_DIAGNOSTIC.py", line 17, in chk
+    assert b;checks+=1
+           ^
+AssertionError
