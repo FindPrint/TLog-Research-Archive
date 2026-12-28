@@ -1,0 +1,81 @@
+{
+  "checkpoint_hashes": {
+    "S75_B_private_fit_checkpoint.zip": "a50ec7ac15cdf2b604fe485a8fa18c82bae1f52a770ba1aae3e6a5984085fd98",
+    "S75_B_private_full_checkpoint.zip": "c79cc735c227039dd4c1b7253f2e690f7c78f40e13261dccf631ee6cc09bcf0b"
+  },
+  "fields": 29,
+  "fit_sha256": "4fba799dde8232897a8ea1a5a2e313db48f1085421eba50a53a9485c2fc71f2a",
+  "held_refit": false,
+  "interpretation": "Group-based paired bootstrap perturbs the fixed selection masks computed on the reserved batch; it does not establish future operating thresholds or recompute the top-confidence selection within bootstrap resamples. Top-confidence matched coverage uses only predictions and number of qualified groups, not truth. Equal 84/192 risks are an exact tie, irrespective of floating reduction order.",
+  "keys_per_window": {
+    "128": 422,
+    "256": 422,
+    "64": 422
+  },
+  "local_checkpoints_verified": [
+    "S75_B_private_fit_checkpoint.zip",
+    "S75_B_private_full_checkpoint.zip"
+  ],
+  "matched_coverage": 0.5,
+  "matched_policy_errors": {
+    "confidence": 84,
+    "denominator": 192,
+    "metrology": 84
+  },
+  "matched_policy_risks": {
+    "confidence": 0.4375,
+    "metrology": 0.4375
+  },
+  "max_kkt": 2.382148027012948e-12,
+  "max_prediction_delta": 3.552713678800501e-15,
+  "models": 177,
+  "predictions": 203904,
+  "primary_gates": [
+    {
+      "ci95": [
+        -0.08516849473767005,
+        -0.03867499800976494
+      ],
+      "gain": -0.06201398466037741,
+      "holm_p": 1,
+      "min_gain": 0.01,
+      "p": 1.0,
+      "pass": false
+    },
+    {
+      "ci95": [
+        -0.0019487766348557933,
+        0.005582334719005951
+      ],
+      "gain": 0.0016858008489522751,
+      "holm_p": 0.7692,
+      "min_gain": 0.005,
+      "p": 0.1923,
+      "pass": false
+    },
+    {
+      "ci95": [
+        -0.026676095887977574,
+        0.01055218247865029
+      ],
+      "gain": -0.007742191517121041,
+      "holm_p": 1,
+      "min_gain": 0.01,
+      "p": 0.78375,
+      "pass": false
+    },
+    {
+      "ci95": [
+        -0.07290602382956247,
+        0.1183849005274053
+      ],
+      "gain": 0.020877799689327417,
+      "holm_p": 1,
+      "min_gain": 0.01,
+      "p": 0.34535,
+      "pass": false
+    }
+  ],
+  "primary_pseudo_equal_or_better": 8,
+  "status": "PASS_SERIALIZED_FIT_AND_SCORE"
+}

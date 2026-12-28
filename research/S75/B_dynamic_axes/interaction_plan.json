@@ -1,0 +1,7 @@
+{
+ "status":"Prespecified auxiliary descriptive analysis before inspecting DEV outputs or generating HELD; not a primary gate and does not alter original protocol.",
+ "estimand":"For each of 15 unordered pairs of latent factor bits, contrast (++ minus +- minus -+ plus --) separately per field and window, and on matched model loss. Cell counts and coverage always retained.",
+ "warning":"One independent group per 64 bit-pattern cell. Other factor levels crossed, instrument quality randomized. Contrasts describe this mixed generator; missingness and one observation per pattern limit inference. No physical transition or causal mechanism certified. Do not average heterogeneous raw fields.",
+ "availability":"For all 29 fields, binary availability contrast. Numeric values only conditional on availability; categorical fields store distributions per cell. Numeric comparison in its original unit, no pooling.",
+ "model":"All primary window128/h96 Brier losses for SIMPLE, RAW29, H7_GROUP, C7, C8, H8; calculate factor-by-factor interactions per target axis. These are descriptive; no multiple-testing significance claim."
+}

@@ -1,0 +1,30 @@
+{
+  "workers_first": 2,
+  "workers_replay": 3,
+  "exact_files": [
+    {
+      "file": "estimates.json",
+      "bytes": 5901461,
+      "sha256": "566b7f3799c14cb91f37b2afc9496c8ad99af01e25f8c7521a00d0dd8aaec902",
+      "exact": true
+    },
+    {
+      "file": "batteries.json",
+      "bytes": 2535856,
+      "sha256": "235739b002d3c55463af1daa0870e7a482c0c3a24448b3eccd0bc2b2344b3b3f",
+      "exact": true
+    },
+    {
+      "file": "physical_modes.json",
+      "bytes": 13502,
+      "sha256": "aeab091af17d2cbe5b4fea6251954a1b174f196f194b9ad4f15127a00c5109a7",
+      "exact": true
+    },
+    {
+      "file": "summary.json",
+      "bytes": 270238,
+      "sha256": "7e6e87508b64e6363525f261ba4c8027005720a2405cd2a1391f2150f7cefa89",
+      "exact": true
+    }
+  ]
+}

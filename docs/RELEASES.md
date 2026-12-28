@@ -1,3 +1,7 @@
+# Releases — S75
+
+[Preuves S75](../research/S75/ASSETS.md) : release prévue après vérification, tag `s75-null-observability-evidence`. Monolithe et théorie intacts. [Conservation du parent S74](s75/PRESERVATION_S74.json) · [ZIP S74](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/aaee875df4117f7be0525dfcfdc7aae53e3d93ea).
+
 # Releases — S74
 
 [Preuves S74](../research/S74/ASSETS.md) : release prévue après réussite des vérifications, tag `s74-h7-measurement-axes-evidence`. Le monolithe n’est pas modifié. [Conservation des 668 chemins S73](s74/PRESERVATION_S73.json), [baseline](s74/BASELINE_S73.sha256), contrôle séparé [verify_s74_preservation.py](../reproduce/verify_s74_preservation.py) et [ZIP S73](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/fcf75ded28faae0980fbd99b3ab23bb07e154c8e).
