@@ -1,0 +1,153 @@
+{
+  "baseline_sha": "0165f55e785885c918767c5fb1de9d397d46f2832e40a0f13d13eb947437b636",
+  "theories": {
+    "THEORY_ORIGINAL": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5",
+    "THEORY_V24": "faab22711c3cca45ac2f630422955b57f10b3d4522b8638a599e174a68afc146"
+  },
+  "v325_to_v326": {
+    "added": [
+      "_s80_received_float64",
+      "s80_f3_cloud_cli",
+      "s80_f3_cloud_detail",
+      "s80_unordered_geometry_selftest"
+    ],
+    "changed": [
+      "f3_compute_holographic_state",
+      "f3_twonn_dimension",
+      "s47_f3_levina_bickel_detail",
+      "v25_manifest",
+      "v30_capabilities"
+    ],
+    "removed": []
+  },
+  "static": {
+    "lines": 21014,
+    "total_functions": 427,
+    "top_level_functions": 331,
+    "duplicates_top_level": {},
+    "largest_functions": [
+      [
+        734,
+        "self_test",
+        9257,
+        0
+      ],
+      [
+        608,
+        "s46_loupe",
+        15751,
+        35
+      ],
+      [
+        586,
+        "s46_multiaxis",
+        13818,
+        20
+      ],
+      [
+        416,
+        "axe_externe",
+        7125,
+        22
+      ],
+      [
+        401,
+        "s10_ablation",
+        8400,
+        1
+      ],
+      [
+        361,
+        "qualify_observation",
+        2335,
+        15
+      ],
+      [
+        295,
+        "v25_main_core",
+        10028,
+        1
+      ],
+      [
+        291,
+        "_v25_legacy_scan",
+        6200,
+        15
+      ],
+      [
+        279,
+        "s8_discrete",
+        8119,
+        1
+      ],
+      [
+        274,
+        "observation_support_metadata",
+        2780,
+        6
+      ],
+      [
+        271,
+        "s46_loupe_view",
+        15348,
+        18
+      ],
+      [
+        265,
+        "s11_guard",
+        8803,
+        1
+      ],
+      [
+        252,
+        "s57_qualified_battery",
+        18468,
+        9
+      ],
+      [
+        239,
+        "s61_prospective_analyze",
+        20062,
+        20
+      ],
+      [
+        209,
+        "_v25_legacy_voie2",
+        5140,
+        9
+      ],
+      [
+        209,
+        "_s57_mf_pair",
+        19215,
+        2
+      ],
+      [
+        205,
+        "f3_joint",
+        12141,
+        5
+      ],
+      [
+        202,
+        "s46_feature_cli",
+        16994,
+        2
+      ],
+      [
+        197,
+        "s55_tension_spectrum",
+        17663,
+        12
+      ],
+      [
+        191,
+        "s46_loupe_relations",
+        15101,
+        12
+      ]
+    ],
+    "source_lines_over_120": 191
+  },
+  "limitations": "AST comparisons do not prove behavior or scientific validity; no reserved data consulted."
+}

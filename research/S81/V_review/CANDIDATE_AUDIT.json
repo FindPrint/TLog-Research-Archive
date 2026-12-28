@@ -1,0 +1,25 @@
+{
+  "audit_argument_position": "exact JSON and sidecar",
+  "battery_parity": "PASS",
+  "candidate_sha256": "c4e57f77765be01bc916511a8594363372b2fee77524cb815d8f1f5c23a5bdd7",
+  "changed_scientific_filter": [],
+  "checks": 11,
+  "cloud_bad": "refused with no traceback",
+  "cloud_parity": "PASS",
+  "f3_missing": "refused with no traceback",
+  "functions_added": [],
+  "functions_changed": [
+    "f3_main",
+    "main",
+    "s46_feature_cli",
+    "s80_f3_cloud_cli",
+    "v25_manifest",
+    "v30_native_main"
+  ],
+  "functions_removed": [],
+  "html_title": "current version",
+  "parent_sha256": "0165f55e785885c918767c5fb1de9d397d46f2832e40a0f13d13eb947437b636",
+  "report_hardlink": "refused; input intact",
+  "theories_identical": true,
+  "verify": "PASS"
+}

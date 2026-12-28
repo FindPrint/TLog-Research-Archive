@@ -1,0 +1,1269 @@
+{
+  "source_sha256": "0165f55e785885c918767c5fb1de9d397d46f2832e40a0f13d13eb947437b636",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "numpy": "2.3.5",
+  "results": [
+    {
+      "label": "--help",
+      "args": [
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 5614,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "TLog V3.2.6-candidate-s80 : --help-all ; --f3 --help ; --capabilities ; routes : --blackbox, --f3, --loupe, --multiaxis, --periodic-exploratory, --prospective, --qualified-battery, --qualified-growth,",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--help-all",
+      "args": [
+        "--help-all"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 716,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "TLog 3.2.6-candidate-s80\nF1/F2 : --help ; --mode voie1|voie2|axe|nuage ; --input ...\nF3 : --f3 --help ; --blackbox --help (alias)\nHistorique : --pipeline retir\u00e9; utiliser V3.2.1 archiv\u00e9e\nContrats/outi",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--version",
+      "args": [
+        "--version"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 20,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "3.2.6-candidate-s80\n",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--capabilities",
+      "args": [
+        "--capabilities"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 5036,
+      "stderr_bytes": 0,
+      "strict_json": true,
+      "stderr_head": "",
+      "stdout_head": "{\n  \"distribution\": \"3.2.6-candidate-s80\",\n  \"engines\": {\n    \"native\": {\n      \"origin\": \"S45 native V2.6.1 + correction PCA95 S46 + garde de qualification LB S47\",\n      \"entrypoints\": [\n        \"--",
+      "keys": [
+        "distribution",
+        "engines",
+        "archived_engine",
+        "shared",
+        "optional_native_tools",
+        "historical_blackbox_engines_not_ported",
+        "s55_exploratory",
+        "s57_qualification",
+        "s61_contract",
+        "s80_unordered_geometry",
+        "registered_routes",
+        "registered_extension_tests",
+        "scientific_campaigns"
+      ],
+      "statuses": {},
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--doctor",
+      "args": [
+        "--doctor"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 5883,
+      "stderr_bytes": 0,
+      "strict_json": true,
+      "stderr_head": "",
+      "stdout_head": "{\n  \"python\": \"3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]\",\n  \"modules\": {\n    \"numpy\": \"2.3.5\",\n    \"scipy\": \"1.17.0\"\n  },\n  \"core_required\": [\n    \"numpy\",\n    \"scipy\"\n  ],\n  \"archived_en",
+      "keys": [
+        "python",
+        "modules",
+        "core_required",
+        "archived_engine",
+        "note",
+        "distribution",
+        "f3_engine",
+        "f3_required",
+        "capabilities",
+        "portable_scope"
+      ],
+      "statuses": {},
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--verify",
+      "args": [
+        "--verify"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 13779,
+      "stderr_bytes": 0,
+      "strict_json": true,
+      "stderr_head": "",
+      "stdout_head": "{\n  \"version\": \"3.2.6-candidate-s80\",\n  \"distribution\": \"universal_modern_S80_candidate\",\n  \"experimental\": true,\n  \"monolith_sha256\": \"0165f55e785885c918767c5fb1de9d397d46f2832e40a0f13d13eb947437b636",
+      "keys": [
+        "version",
+        "distribution",
+        "experimental",
+        "monolith_sha256",
+        "full_source_seal",
+        "theory_verified",
+        "theory_texts",
+        "sections",
+        "sections_verified",
+        "extensions_static_sha256",
+        "extensions_static_verified",
+        "archived_legacy",
+        "registry",
+        "registry_verified",
+        "parent_sha256",
+        "s68_previous_parent_sha256",
+        "s62_previous_parent_sha256",
+        "s61_previous_parent_sha256",
+        "s60_previous_parent_sha256",
+        "s57_previous_parent_sha256",
+        "s55_previous_parent_sha256",
+        "s51_previous_parent_sha256",
+        "s55_audited_incoming_sha256",
+        "s47_parent_sha256",
+        "s51_metadata_only",
+        "earlier_native_parent_sha256",
+        "native_lb_model_conflict_patch_sha256",
+        "f3_lb_model_conflict_patch_sha256",
+        "pca95_technical_patch_sha256",
+        "f3_pca_technical_patch_sha256",
+        "source_engines",
+        "f3_registry_shared",
+        "capabilities",
+        "observation_qualification",
+        "boundary"
+      ],
+      "statuses": {},
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--selftest-fast",
+      "args": [
+        "--selftest-fast"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 1111,
+      "stderr_bytes": 0,
+      "strict_json": true,
+      "stderr_head": "",
+      "stdout_head": "{\n  \"version\": \"3.2.6-candidate-s80\",\n  \"tests\": {\n    \"integrity\": true,\n    \"battery_registry\": true,\n    \"unrepresentable_span_refusal\": true,\n    \"levina_equal_radii_abstain\": true,\n    \"levina_co",
+      "keys": [
+        "version",
+        "tests",
+        "all_passed",
+        "passed",
+        "total",
+        "archived_tests_not_executed"
+      ],
+      "statuses": {
+        "all_passed": true
+      },
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--f3 help",
+      "args": [
+        "--f3",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 1079,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] [--control CONTROL]\n                                          [--targets TARGETS] [--fast]\n                                          [--json] [--n-null N",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--blackbox help",
+      "args": [
+        "--blackbox",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 1079,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] [--control CONTROL]\n                                          [--targets TARGETS] [--fast]\n                                          [--json] [--n-null N",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--loupe help",
+      "args": [
+        "--loupe",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 4031,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT\n                                          [--columns COLUMNS]\n                                          [--output OUTPUT] [--seed SEED]\n   ",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--multiaxis help",
+      "args": [
+        "--multiaxis",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 1815,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT\n                                          [--columns COLUMNS]\n                                          [--output OUTPUT] [--seed SEED]\n   ",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--periodic-exploratory help",
+      "args": [
+        "--periodic-exploratory",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 888,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT --column COLUMN\n                                          [--timestamp-column TIMESTAMP_COLUMN]\n                                          [",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--prospective help",
+      "args": [
+        "--prospective",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 228,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT [--output OUTPUT]\n\nPrefix-local TLog analysis, no physical causal claim\n\noptions:\n  -h, --help       show this help message and exit\n  --in",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--qualified-battery help",
+      "args": [
+        "--qualified-battery",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 1077,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT --column COLUMN\n                                          [--output OUTPUT]\n                                          [--backend {native,f3",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--qualified-growth help",
+      "args": [
+        "--qualified-growth",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 1055,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT --column COLUMN\n                                          [--output OUTPUT]\n                                          [--backend {native,f3",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--s55-axis help",
+      "args": [
+        "--s55-axis",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 907,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT [--output OUTPUT]\n                                          [--n-null N_NULL]\n                                          [--exchangeability ",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--s55-spectrum help",
+      "args": [
+        "--s55-spectrum",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 1435,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT [--output OUTPUT]\n                                          [--n-null N_NULL]\n                                          [--exchangeability ",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--s57-multiflux help",
+      "args": [
+        "--s57-multiflux",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 234,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT [--output OUTPUT]\n\nTLog 3.2.6-candidate-s80: multi-flux support, no inference\n\noptions:\n  -h, --help       show this help message and exit\n",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--s80-f3-cloud help",
+      "args": [
+        "--s80-f3-cloud",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 758,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT --columns COLUMNS\n                                          --order {unordered}\n                                          [--max-points MAX",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--joint4 help",
+      "args": [
+        "--joint4",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 285,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT [--output OUTPUT]\n\n\u00c9valuation exp\u00e9rimentale hi\u00e9rarchique de quatre variables cat\u00e9gorielles sur\ncomptes train/test disjoints.\n\noptions:\n  -h",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--exact4 help",
+      "args": [
+        "--exact4",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 270,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT [--output OUTPUT]\n\nTest exact de quadruplet binaire, hypoth\u00e8se IID/alignement requis; pas\nd'inf\u00e9rence physique.\n\noptions:\n  -h, --help     ",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--observation-contract help",
+      "args": [
+        "--observation-contract",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 252,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT [--output OUTPUT]\n\nQualification d\u00e9clarative; pas une preuve d'ind\u00e9pendance ou de causalit\u00e9.\n\noptions:\n  -h, --help       show this help me",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--axis-contract help",
+      "args": [
+        "--axis-contract",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 252,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT [--output OUTPUT]\n\nQualification d\u00e9clarative; pas une preuve d'ind\u00e9pendance ou de causalit\u00e9.\n\noptions:\n  -h, --help       show this help me",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--s17-joint help",
+      "args": [
+        "--s17-joint",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 285,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT [--output OUTPUT]\n\n\u00c9valuation exp\u00e9rimentale hi\u00e9rarchique de quatre variables cat\u00e9gorielles sur\ncomptes train/test disjoints.\n\noptions:\n  -h",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--s18-exact4 help",
+      "args": [
+        "--s18-exact4",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 270,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT [--output OUTPUT]\n\nTest exact de quadruplet binaire, hypoth\u00e8se IID/alignement requis; pas\nd'inf\u00e9rence physique.\n\noptions:\n  -h, --help     ",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--s19-contract help",
+      "args": [
+        "--s19-contract",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 252,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT [--output OUTPUT]\n\nQualification d\u00e9clarative; pas une preuve d'ind\u00e9pendance ou de causalit\u00e9.\n\noptions:\n  -h, --help       show this help me",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--s19-axis help",
+      "args": [
+        "--s19-axis",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 252,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT [--output OUTPUT]\n\nQualification d\u00e9clarative; pas une preuve d'ind\u00e9pendance ou de causalit\u00e9.\n\noptions:\n  -h, --help       show this help me",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--s8-discrete help",
+      "args": [
+        "--s8-discrete",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 517,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] [--encoding {01,pm1}]\n                                          [--min-joint MIN_JOINT]\n                                          [--output OUTPUT] [--te",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--s10-ablation help",
+      "args": [
+        "--s10-ablation",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 306,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --output OUTPUT [--pair-only]\n                                          dev held\n\nAblations S10 descriptives, toutes orientations\n\npositional arguments:\n",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "--s11-guard help",
+      "args": [
+        "--s11-guard",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 374,
+      "stderr_bytes": 0,
+      "strict_json": false,
+      "stderr_head": "",
+      "stdout_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --output OUTPUT\n                                          [--resolution RESOLUTION] [--test]\n                                          [csv]\n\nS11 guarded",
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "qualify clean",
+      "args": [
+        "--input",
+        "<FIXTURE_DIR>/clean.csv",
+        "--column",
+        "x",
+        "--axis-kind",
+        "time",
+        "--axis-column",
+        "t",
+        "--axis-unit",
+        "s",
+        "--expected-step",
+        "1",
+        "--clock-provenance",
+        "fixture",
+        "--qualify"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 23223,
+      "stderr_bytes": 0,
+      "strict_json": true,
+      "stderr_head": "",
+      "stdout_head": "{\n  \"input_policy\": \"strict\",\n  \"mode\": \"voie2\",\n  \"source\": \"<FIXTURE_DIR>/clean.csv\",\n  \"raw_file_sha256\": \"819d81b65aedb6aa1d7cb6998458c29cf7476649ee7c64363fa68d47aae0847f\",\n  \"raw_file_b",
+      "keys": [
+        "input_policy",
+        "mode",
+        "source",
+        "raw_file_sha256",
+        "raw_file_bytes",
+        "status",
+        "issues",
+        "numeric_ready",
+        "rows",
+        "header",
+        "trace_policy",
+        "axis_contract",
+        "preflight",
+        "selected_array",
+        "columns",
+        "n_nominal",
+        "format",
+        "selected_columns",
+        "column_units",
+        "nonfinite_cells",
+        "n_finite_rows"
+      ],
+      "statuses": {
+        "status": "READY_DECLARED_REGULAR_TIME",
+        "numeric_ready": true
+      },
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "audit output first",
+      "args": [
+        "--audit-output",
+        "<FIXTURE_DIR>/audit.json",
+        "--input",
+        "<FIXTURE_DIR>/clean.csv",
+        "--column",
+        "x",
+        "--axis-kind",
+        "time",
+        "--axis-column",
+        "t",
+        "--axis-unit",
+        "s",
+        "--expected-step",
+        "1",
+        "--clock-provenance",
+        "fixture",
+        "--qualify"
+      ],
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr_bytes": 84,
+      "strict_json": false,
+      "stderr_head": "Commande de recherche/historique d\u00e9plac\u00e9e dans le dossier scientifique cumulatif.\n",
+      "stdout_head": "",
+      "parse_error": "Expecting value: line 1 column 1 (char 0)",
+      "expected_rc": 0,
+      "expected_rc_match": false
+    },
+    {
+      "label": "audit output last",
+      "args": [
+        "--input",
+        "<FIXTURE_DIR>/clean.csv",
+        "--column",
+        "x",
+        "--axis-kind",
+        "time",
+        "--axis-column",
+        "t",
+        "--axis-unit",
+        "s",
+        "--expected-step",
+        "1",
+        "--clock-provenance",
+        "fixture",
+        "--qualify",
+        "--audit-output",
+        "<FIXTURE_DIR>/audit2.json"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 23223,
+      "stderr_bytes": 0,
+      "strict_json": true,
+      "stderr_head": "",
+      "stdout_head": "{\n  \"input_policy\": \"strict\",\n  \"mode\": \"voie2\",\n  \"source\": \"<FIXTURE_DIR>/clean.csv\",\n  \"raw_file_sha256\": \"819d81b65aedb6aa1d7cb6998458c29cf7476649ee7c64363fa68d47aae0847f\",\n  \"raw_file_b",
+      "keys": [
+        "input_policy",
+        "mode",
+        "source",
+        "raw_file_sha256",
+        "raw_file_bytes",
+        "status",
+        "issues",
+        "numeric_ready",
+        "rows",
+        "header",
+        "trace_policy",
+        "axis_contract",
+        "preflight",
+        "selected_array",
+        "columns",
+        "n_nominal",
+        "format",
+        "selected_columns",
+        "column_units",
+        "nonfinite_cells",
+        "n_finite_rows"
+      ],
+      "statuses": {
+        "status": "READY_DECLARED_REGULAR_TIME",
+        "numeric_ready": true
+      },
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "gap qualify",
+      "args": [
+        "--input",
+        "<FIXTURE_DIR>/gap.csv",
+        "--column",
+        "x",
+        "--qualify"
+      ],
+      "returncode": 2,
+      "stdout_bytes": 3198,
+      "stderr_bytes": 0,
+      "strict_json": true,
+      "stderr_head": "",
+      "stdout_head": "{\n  \"input_policy\": \"strict\",\n  \"mode\": \"voie2\",\n  \"source\": \"<FIXTURE_DIR>/gap.csv\",\n  \"raw_file_sha256\": \"880925910a6b312c5dc86b273285300f839176f7b2039f556753a888a3312264\",\n  \"raw_file_byt",
+      "keys": [
+        "input_policy",
+        "mode",
+        "source",
+        "raw_file_sha256",
+        "raw_file_bytes",
+        "status",
+        "issues",
+        "numeric_ready",
+        "rows",
+        "header",
+        "trace_policy",
+        "axis_contract",
+        "preflight",
+        "selected_array",
+        "columns",
+        "n_nominal",
+        "format",
+        "selected_columns",
+        "column_units",
+        "nonfinite_cells",
+        "n_finite_rows"
+      ],
+      "statuses": {
+        "status": "REFUSED",
+        "numeric_ready": false
+      },
+      "expected_rc": 2,
+      "expected_rc_match": true
+    },
+    {
+      "label": "constant qualify",
+      "args": [
+        "--input",
+        "<FIXTURE_DIR>/constant.csv",
+        "--qualify"
+      ],
+      "returncode": 2,
+      "stdout_bytes": 15165,
+      "stderr_bytes": 0,
+      "strict_json": true,
+      "stderr_head": "",
+      "stdout_head": "{\n  \"input_policy\": \"strict\",\n  \"mode\": \"voie2\",\n  \"source\": \"<FIXTURE_DIR>/constant.csv\",\n  \"raw_file_sha256\": \"25f522d992e08fb5fb5def3e60542fc208958707a1a2ee28c174f0ef37483209\",\n  \"raw_fil",
+      "keys": [
+        "input_policy",
+        "mode",
+        "source",
+        "raw_file_sha256",
+        "raw_file_bytes",
+        "status",
+        "issues",
+        "numeric_ready",
+        "rows",
+        "header",
+        "trace_policy",
+        "axis_contract",
+        "preflight",
+        "selected_array",
+        "columns",
+        "n_nominal",
+        "format",
+        "selected_columns",
+        "column_units",
+        "nonfinite_cells",
+        "n_finite_rows"
+      ],
+      "statuses": {
+        "status": "REFUSED",
+        "numeric_ready": false
+      }
+    },
+    {
+      "label": "native voie1",
+      "args": [
+        "--input",
+        "<FIXTURE_DIR>/clean.csv",
+        "--column",
+        "x",
+        "--axis-kind",
+        "time",
+        "--axis-column",
+        "t",
+        "--axis-unit",
+        "s",
+        "--expected-step",
+        "1",
+        "--clock-provenance",
+        "fixture",
+        "--mode",
+        "voie1"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 1884,
+      "stderr_bytes": 0,
+      "strict_json": true,
+      "stderr_head": "",
+      "stdout_head": "{\n  \"mode\": \"voie1\",\n  \"version\": \"3.2.6-candidate-s80\",\n  \"status\": \"ok\",\n  \"n\": 96,\n  \"d_rapide\": 1.4581930852503793,\n  \"T_log_ref4\": -11.60169179439787,\n  \"regime\": \"saturation\",\n  \"validation\": \"a",
+      "keys": [
+        "mode",
+        "version",
+        "status",
+        "n",
+        "d_rapide",
+        "T_log_ref4",
+        "regime",
+        "validation",
+        "limite_aveuglement",
+        "estimateurs",
+        "exclusions_nommees",
+        "resolution_contract",
+        "decision_qualification"
+      ],
+      "statuses": {
+        "status": "ok"
+      },
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "native explicit input alias",
+      "args": [
+        "--input",
+        "<FIXTURE_DIR>/clean.csv",
+        "--column",
+        "x",
+        "--axis-kind",
+        "time",
+        "--axis-column",
+        "t",
+        "--axis-unit",
+        "s",
+        "--expected-step",
+        "1",
+        "--clock-provenance",
+        "fixture",
+        "--qualify",
+        "--output",
+        "<FIXTURE_DIR>/clean.csv"
+      ],
+      "returncode": 2,
+      "stdout_bytes": 0,
+      "stderr_bytes": 2887,
+      "strict_json": false,
+      "stderr_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] [--version] [--selftest]\n                                          [--mode {voie1,voie2,axe,nuage}]\n                                          [--input INPUT] [--column COLUMN]\n                                          [--input-policy {strict,legacy}]\n                                          [--qualify]\n                                          [--audit-output AUDIT_OUTPUT]\n                                          [--support-output SUPPORT_OUTPUT]\n                                          [--csv-header {auto,yes,no}]\n                                          [--axis-kind {time,index,external_control,point_cloud}]\n                                          [--axis-column AXIS_COLUMN]\n                                          [--axis-format {num",
+      "stdout_head": "",
+      "expected_rc": 2,
+      "expected_rc_match": true
+    },
+    {
+      "label": "native hardlink alias",
+      "args": [
+        "--input",
+        "<FIXTURE_DIR>/clean.csv",
+        "--column",
+        "x",
+        "--axis-kind",
+        "time",
+        "--axis-column",
+        "t",
+        "--axis-unit",
+        "s",
+        "--expected-step",
+        "1",
+        "--clock-provenance",
+        "fixture",
+        "--qualify",
+        "--output",
+        "<FIXTURE_DIR>/hard"
+      ],
+      "returncode": 2,
+      "stdout_bytes": 0,
+      "stderr_bytes": 2882,
+      "strict_json": false,
+      "stderr_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] [--version] [--selftest]\n                                          [--mode {voie1,voie2,axe,nuage}]\n                                          [--input INPUT] [--column COLUMN]\n                                          [--input-policy {strict,legacy}]\n                                          [--qualify]\n                                          [--audit-output AUDIT_OUTPUT]\n                                          [--support-output SUPPORT_OUTPUT]\n                                          [--csv-header {auto,yes,no}]\n                                          [--axis-kind {time,index,external_control,point_cloud}]\n                                          [--axis-column AXIS_COLUMN]\n                                          [--axis-format {num",
+      "stdout_head": "",
+      "expected_rc": 2,
+      "expected_rc_match": true
+    },
+    {
+      "label": "native symlink alias",
+      "args": [
+        "--input",
+        "<FIXTURE_DIR>/clean.csv",
+        "--column",
+        "x",
+        "--axis-kind",
+        "time",
+        "--axis-column",
+        "t",
+        "--axis-unit",
+        "s",
+        "--expected-step",
+        "1",
+        "--clock-provenance",
+        "fixture",
+        "--qualify",
+        "--output",
+        "<FIXTURE_DIR>/symlink"
+      ],
+      "returncode": 2,
+      "stdout_bytes": 0,
+      "stderr_bytes": 2862,
+      "strict_json": false,
+      "stderr_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] [--version] [--selftest]\n                                          [--mode {voie1,voie2,axe,nuage}]\n                                          [--input INPUT] [--column COLUMN]\n                                          [--input-policy {strict,legacy}]\n                                          [--qualify]\n                                          [--audit-output AUDIT_OUTPUT]\n                                          [--support-output SUPPORT_OUTPUT]\n                                          [--csv-header {auto,yes,no}]\n                                          [--axis-kind {time,index,external_control,point_cloud}]\n                                          [--axis-column AXIS_COLUMN]\n                                          [--axis-format {num",
+      "stdout_head": "",
+      "expected_rc": 2,
+      "expected_rc_match": true
+    },
+    {
+      "label": "output pair alias",
+      "args": [
+        "--input",
+        "<FIXTURE_DIR>/clean.csv",
+        "--column",
+        "x",
+        "--axis-kind",
+        "time",
+        "--axis-column",
+        "t",
+        "--axis-unit",
+        "s",
+        "--expected-step",
+        "1",
+        "--clock-provenance",
+        "fixture",
+        "--qualify",
+        "--output",
+        "<FIXTURE_DIR>/same",
+        "--audit-output",
+        "<FIXTURE_DIR>/same"
+      ],
+      "returncode": 2,
+      "stdout_bytes": 0,
+      "stderr_bytes": 2882,
+      "strict_json": false,
+      "stderr_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] [--version] [--selftest]\n                                          [--mode {voie1,voie2,axe,nuage}]\n                                          [--input INPUT] [--column COLUMN]\n                                          [--input-policy {strict,legacy}]\n                                          [--qualify]\n                                          [--audit-output AUDIT_OUTPUT]\n                                          [--support-output SUPPORT_OUTPUT]\n                                          [--csv-header {auto,yes,no}]\n                                          [--axis-kind {time,index,external_control,point_cloud}]\n                                          [--axis-column AXIS_COLUMN]\n                                          [--axis-format {num",
+      "stdout_head": "",
+      "expected_rc": 2,
+      "expected_rc_match": true
+    },
+    {
+      "label": "native absent input",
+      "args": [
+        "--input",
+        "<FIXTURE_DIR>/absent",
+        "--qualify"
+      ],
+      "returncode": 2,
+      "stdout_bytes": 600,
+      "stderr_bytes": 0,
+      "strict_json": true,
+      "stderr_head": "",
+      "stdout_head": "{\n  \"input_policy\": \"strict\",\n  \"mode\": \"voie2\",\n  \"source\": \"<FIXTURE_DIR>/absent\",\n  \"raw_file_sha256\": null,\n  \"raw_file_bytes\": null,\n  \"status\": \"REFUSED\",\n  \"issues\": [\n    \"INPUT_OR_M",
+      "keys": [
+        "input_policy",
+        "mode",
+        "source",
+        "raw_file_sha256",
+        "raw_file_bytes",
+        "status",
+        "issues",
+        "numeric_ready",
+        "rows",
+        "header",
+        "trace_policy",
+        "axis_contract",
+        "preflight",
+        "selected_array",
+        "error"
+      ],
+      "statuses": {
+        "status": "REFUSED",
+        "numeric_ready": false
+      }
+    },
+    {
+      "label": "F3 malformed CSV",
+      "args": [
+        "--f3",
+        "<FIXTURE_DIR>/malformed.csv",
+        "--json"
+      ],
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr_bytes": 815,
+      "strict_json": false,
+      "stderr_head": "Traceback (most recent call last):\n  File \"<MONOLITH>\", line 21014, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"<MONOLITH>\", line 13027, in main\n    return int(V30_ROUTES[args[0]](args[1:]))\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<MONOLITH>\", line 12813, in f3_main\n    a, c, names = f3_load_csv_file(\n                  ^^^^^^^^^^^^^^^^^\n  File \"<MONOLITH>\", line 12642, in f3_load_csv_file\n    r = list(csv.reader(f, strict=True))\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n_csv.Error: unexpect",
+      "stdout_head": "",
+      "expected_rc": 2,
+      "expected_rc_match": false
+    },
+    {
+      "label": "F3 missing CSV",
+      "args": [
+        "--f3",
+        "<FIXTURE_DIR>/absent",
+        "--json"
+      ],
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr_bytes": 901,
+      "strict_json": false,
+      "stderr_head": "Traceback (most recent call last):\n  File \"<MONOLITH>\", line 21014, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"<MONOLITH>\", line 13027, in main\n    return int(V30_ROUTES[args[0]](args[1:]))\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<MONOLITH>\", line 12813, in f3_main\n    a, c, names = f3_load_csv_file(\n                  ^^^^^^^^^^^^^^^^^\n  File \"<MONOLITH>\", line 12641, in f3_load_csv_file\n    with open(path, newline=\"\", encoding=\"utf-8-sig\") as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "stdout_head": "",
+      "expected_rc": 2,
+      "expected_rc_match": false
+    },
+    {
+      "label": "F3 clean",
+      "args": [
+        "--f3",
+        "<FIXTURE_DIR>/clean.csv",
+        "--targets",
+        "x",
+        "--fast",
+        "--n-null",
+        "2",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 1523151,
+      "stderr_bytes": 0,
+      "strict_json": true,
+      "stderr_head": "",
+      "stdout_head": "{\n  \"schema\": \"tlog_blackbox_v7_qualified\",\n  \"version\": \"7.1.0-candidate-s45\",\n  \"status\": \"EXPLORATORY_ONLY\",\n  \"channels\": {\n    \"x\": {\n      \"typed\": {\n        \"status\": \"OK\",\n        \"support\": {",
+      "keys": [
+        "schema",
+        "version",
+        "status",
+        "channels",
+        "typed",
+        "calibrated_29_matrix",
+        "diagnose_mtw_sensitivity",
+        "map_tdcnw_card",
+        "holographic_state",
+        "causal_early_warning",
+        "p_channels_bonferroni",
+        "conditional_rejection_global",
+        "verdict",
+        "inactive_historical_engines",
+        "limitations"
+      ],
+      "statuses": {
+        "status": "EXPLORATORY_ONLY"
+      },
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "F3 selftest",
+      "args": [
+        "--f3",
+        "--selftest"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 119,
+      "stderr_bytes": 130,
+      "strict_json": true,
+      "stderr_head": "registry: PASS\ngap: PASS\nconstant: PASS\nresolution: PASS\nunits: PASS\ndfa_order: PASS\nprefix: PASS\np_resolution: PASS\nmatrix: PASS\n",
+      "stdout_head": "{\n  \"version\": \"3.2.6-candidate-s80\",\n  \"backend_version\": \"7.1.0-candidate-s45\",\n  \"all_passed\": true,\n  \"total\": 9\n}\n",
+      "keys": [
+        "version",
+        "backend_version",
+        "all_passed",
+        "total"
+      ],
+      "statuses": {
+        "all_passed": true
+      },
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "F3 selftest report ignored",
+      "args": [
+        "--f3",
+        "--selftest",
+        "--report",
+        "<FIXTURE_DIR>/f3_selftest.html"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 119,
+      "stderr_bytes": 130,
+      "strict_json": true,
+      "stderr_head": "registry: PASS\ngap: PASS\nconstant: PASS\nresolution: PASS\nunits: PASS\ndfa_order: PASS\nprefix: PASS\np_resolution: PASS\nmatrix: PASS\n",
+      "stdout_head": "{\n  \"version\": \"3.2.6-candidate-s80\",\n  \"backend_version\": \"7.1.0-candidate-s45\",\n  \"all_passed\": true,\n  \"total\": 9\n}\n",
+      "keys": [
+        "version",
+        "backend_version",
+        "all_passed",
+        "total"
+      ],
+      "statuses": {
+        "all_passed": true
+      },
+      "expected_rc": 0,
+      "expected_rc_match": true,
+      "report_created": false
+    },
+    {
+      "label": "unordered cloud",
+      "args": [
+        "--s80-f3-cloud",
+        "--input",
+        "<FIXTURE_DIR>/cloud.npy",
+        "--columns",
+        "x1,x2,x3",
+        "--order",
+        "unordered"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 2069,
+      "stderr_bytes": 0,
+      "strict_json": true,
+      "stderr_head": "",
+      "stdout_head": "{\n  \"LevinaBickel\": {\n    \"ambient_dimension\": 3,\n    \"eligible_neighborhoods\": 64,\n    \"k\": 10,\n    \"median_sum_log_ratios\": 2.7289870890228993,\n    \"metric\": \"COLUMN_STANDARDIZED\",\n    \"model_confli",
+      "keys": [
+        "LevinaBickel",
+        "TwoNN",
+        "active_columns",
+        "ambient_input_dimension",
+        "calibration",
+        "columns",
+        "duplicate_rows_preserved",
+        "exchangeability",
+        "ingestion",
+        "max_points",
+        "metric",
+        "metric_dimension",
+        "model_validation",
+        "n_effective",
+        "n_effective_reason",
+        "n_nominal",
+        "n_retained",
+        "order",
+        "order_declared_by_caller",
+        "physical_qualification",
+        "physical_size",
+        "received_coordinate_dtype",
+        "retained_duplicate_rows",
+        "sampling_policy",
+        "sampling_seed",
+        "selected_columns",
+        "selected_multiset_sha256",
+        "selected_multiset_shape",
+        "source_decimal_precision",
+        "status",
+        "stride_raw_slots",
+        "subsampled",
+        "theiler"
+      ],
+      "statuses": {
+        "status": "AVAILABLE_DESCRIPTIVE",
+        "physical_qualification": "NOT_ESTABLISHED"
+      },
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "unordered malformed CSV",
+      "args": [
+        "--s80-f3-cloud",
+        "--input",
+        "<FIXTURE_DIR>/malformed.csv",
+        "--columns",
+        "x,y",
+        "--order",
+        "unordered"
+      ],
+      "returncode": 1,
+      "stdout_bytes": 0,
+      "stderr_bytes": 914,
+      "strict_json": false,
+      "stderr_head": "Traceback (most recent call last):\n  File \"<MONOLITH>\", line 21014, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"<MONOLITH>\", line 13027, in main\n    return int(V30_ROUTES[args[0]](args[1:]))\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<MONOLITH>\", line 20942, in s80_f3_cloud_cli\n    data, names, _, _, _, ingestion = s46_input_table(q.input, columns=q.columns)\n                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<MONOLITH>\", line 16823, in s46_input_table\n  ",
+      "stdout_head": "",
+      "expected_rc": 2,
+      "expected_rc_match": false
+    },
+    {
+      "label": "unordered cloud alias",
+      "args": [
+        "--s80-f3-cloud",
+        "--input",
+        "<FIXTURE_DIR>/cloud.npy",
+        "--columns",
+        "x1,x2",
+        "--order",
+        "unordered",
+        "--output",
+        "<FIXTURE_DIR>/cloud.npy"
+      ],
+      "returncode": 2,
+      "stdout_bytes": 0,
+      "stderr_bytes": 539,
+      "strict_json": false,
+      "stderr_head": "usage: TLog_V3_2_6_Universel_Candidate.py [-h] --input INPUT --columns COLUMNS\n                                          --order {unordered}\n                                          [--max-points MAX_POINTS]\n                                          [--seed SEED] [--k K]\n                                          [--theiler THEILER]\n                                          [--output OUTPUT]\nTLog_V3_2_6_Universel_Candidate.py: error: Entr\u00e9es et sorties distinctes requises (liens physiques inclus) : <FIXTURE_DIR>/cloud.npy\n",
+      "stdout_head": "",
+      "expected_rc": 2,
+      "expected_rc_match": true
+    },
+    {
+      "label": "qualified battery",
+      "args": [
+        "--qualified-battery",
+        "--input",
+        "<FIXTURE_DIR>/clean.csv",
+        "--column",
+        "x",
+        "--order",
+        "ordered_time",
+        "--dt",
+        "1",
+        "--clock-provenance",
+        "fixture",
+        "--backend",
+        "f3"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 50349,
+      "stderr_bytes": 0,
+      "strict_json": true,
+      "stderr_head": "",
+      "stdout_head": "{\n  \"backend\": \"f3\",\n  \"backend_preflight\": \"OK\",\n  \"classes_aggregated\": false,\n  \"fields\": {\n    \"BoxCounting\": {\n      \"class\": \"C1\",\n      \"dispersion_status\": \"NOT_ASSESSED_ACROSS_REPLICATES\",\n  ",
+      "keys": [
+        "backend",
+        "backend_preflight",
+        "classes_aggregated",
+        "fields",
+        "historical_values_preserved",
+        "ingestion",
+        "n_raw",
+        "physical_qualification",
+        "preflight",
+        "registry_count",
+        "schema",
+        "selected_column",
+        "status",
+        "time_contract",
+        "warnings"
+      ],
+      "statuses": {
+        "status": "AVAILABLE_DESCRIPTIVE",
+        "physical_qualification": "NOT_ESTABLISHED"
+      },
+      "expected_rc": 0,
+      "expected_rc_match": true
+    },
+    {
+      "label": "prospective",
+      "args": [
+        "--prospective",
+        "--input",
+        "<FIXTURE_DIR>/prefix.json"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 67324,
+      "stderr_bytes": 0,
+      "strict_json": true,
+      "stderr_head": "",
+      "stdout_head": "{\n  \"backend\": \"f3\",\n  \"causal_qualification\": \"NOT_ESTABLISHED\",\n  \"field_provenance\": {\n    \"BoxCounting\": {\n      \"analysis_scope_end_exclusive\": 48,\n      \"analysis_scope_start\": 0,\n      \"known_s",
+      "keys": [
+        "backend",
+        "causal_qualification",
+        "field_provenance",
+        "historical",
+        "physical_qualification",
+        "preflight",
+        "route",
+        "schema",
+        "scope",
+        "status",
+        "theiler",
+        "theiler_variants",
+        "time_contract"
+      ],
+      "statuses": {
+        "status": "AVAILABLE_DESCRIPTIVE",
+        "physical_qualification": "NOT_ESTABLISHED",
+        "causal_qualification": "NOT_ESTABLISHED"
+      },
+      "expected_rc": 0,
+      "expected_rc_match": true
+    }
+  ]
+}

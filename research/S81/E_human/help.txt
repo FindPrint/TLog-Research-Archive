@@ -1,0 +1,102 @@
+TLog V3.2.6-candidate-s80 : --help-all ; --f3 --help ; --capabilities ; routes : --blackbox, --f3, --loupe, --multiaxis, --periodic-exploratory, --prospective, --qualified-battery, --qualified-growth, --s55-axis, --s55-spectrum, --s57-multiflux, --s80-f3-cloud
+usage: TLog_V3_2_6_Universel_Candidate.py [-h] [--version] [--selftest]
+                                          [--mode {voie1,voie2,axe,nuage}]
+                                          [--input INPUT] [--column COLUMN]
+                                          [--input-policy {strict,legacy}]
+                                          [--qualify]
+                                          [--audit-output AUDIT_OUTPUT]
+                                          [--support-output SUPPORT_OUTPUT]
+                                          [--csv-header {auto,yes,no}]
+                                          [--axis-kind {time,index,external_control,point_cloud}]
+                                          [--axis-column AXIS_COLUMN]
+                                          [--axis-format {numeric,iso8601}]
+                                          [--axis-unit AXIS_UNIT]
+                                          [--clock-provenance CLOCK_PROVENANCE]
+                                          [--axis-tolerance AXIS_TOLERANCE]
+                                          [--gap-limit GAP_LIMIT]
+                                          [--expected-step EXPECTED_STEP]
+                                          [--column-units COLUMN_UNITS]
+                                          [--control CONTROL]
+                                          [--scan-mode {uniform,harmonic}]
+                                          [--null-mode {permute,circular_shift,block_permute,smooth_surrogate,smooth_surrogate_phase}]
+                                          [--compare-harmonic]
+                                          [--aggregation {mean,topk}]
+                                          [--topk TOPK] [--exhaustive]
+                                          [--detail-top DETAIL_TOP]
+                                          [--min-group-frac MIN_GROUP_FRAC]
+                                          [--density-correction {none,flag,inverse_density,uniformize}]
+                                          [--no-tie-safe] [--no-local-scan]
+                                          [--surrogate-residualize]
+                                          [--rotations] [--seed SEED]
+                                          [--bootstrap BOOTSTRAP]
+                                          [--iaaft IAAFT] [--nulls NULLS]
+                                          [--jobs JOBS] [--strict]
+                                          [--d2-method {A2,D}] [--no-stress]
+                                          [--resolution RESOLUTION]
+                                          [--bandwidth-frac BANDWIDTH_FRAC]
+                                          [--block-frac BLOCK_FRAC]
+                                          [--output OUTPUT]
+
+TLog V3.2.6-candidate-s80 — Monolithe Python unifié
+
+options:
+  -h, --help            show this help message and exit
+  --version
+  --selftest, --self-test
+  --mode {voie1,voie2,axe,nuage}
+  --input INPUT         Série (.npy/.csv/.json/.txt) ou CSV axe
+  --column COLUMN
+  --input-policy {strict,legacy}
+                        strict: contrat sans compaction. legacy: retiré;
+                        utiliser la source V3.2.1 archivée.
+  --qualify             Qualifier l'observation sans lancer l'analyse
+  --audit-output AUDIT_OUTPUT
+                        Rapport provenance/qualification JSON séparé
+  --support-output SUPPORT_OUTPUT
+                        Métadonnées support des 29 champs JSON (série 1D;
+                        batterie calculée séparément si nécessaire)
+  --csv-header {auto,yes,no}
+  --axis-kind {time,index,external_control,point_cloud}
+  --axis-column AXIS_COLUMN
+  --axis-format {numeric,iso8601}
+  --axis-unit AXIS_UNIT
+  --clock-provenance CLOCK_PROVENANCE
+  --axis-tolerance AXIS_TOLERANCE
+                        Tolérance relative de régularité temporelle
+  --gap-limit GAP_LIMIT
+                        Écart temporel maximal déclaré, unité axe
+  --expected-step EXPECTED_STEP
+                        Pas temporel attendu déclaré
+  --column-units COLUMN_UNITS
+                        Objet JSON de déclarations unité par colonne
+  --control CONTROL
+  --scan-mode {uniform,harmonic}
+  --null-mode {permute,circular_shift,block_permute,smooth_surrogate,smooth_surrogate_phase}
+  --compare-harmonic
+  --aggregation {mean,topk}
+                        Agrégation axe externe : mean (historique) ou topk
+  --topk TOPK
+  --exhaustive          Scan exhaustif de tous les seuils admissibles (exact)
+  --detail-top DETAIL_TOP
+  --min-group-frac MIN_GROUP_FRAC
+  --density-correction {none,flag,inverse_density,uniformize}
+                        Garde densité de grille du contrôle (V2.3)
+  --no-tie-safe         Autoriser les seuils au milieu d'un tie de contrôle
+                        (historique)
+  --no-local-scan       Désactiver le scan local adjacent multi-échelle (V2.3)
+  --surrogate-residualize
+                        Re-résidualiser les surrogates lisses avant scan
+  --rotations
+  --seed SEED
+  --bootstrap BOOTSTRAP
+  --iaaft IAAFT
+  --nulls NULLS
+  --jobs JOBS
+  --strict              Force B_iaaft >= 99 et B_boot >= 120
+  --d2-method {A2,D}
+  --no-stress
+  --resolution RESOLUTION
+                        Résolution instrumentale en unités du flux
+  --bandwidth-frac BANDWIDTH_FRAC
+  --block-frac BLOCK_FRAC
+  --output OUTPUT

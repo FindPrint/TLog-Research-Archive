@@ -1,0 +1,184 @@
+--- s81/root/TLog_V3_2_6_Universel_Candidate.py	2026-12-28 11:36:54.874674162 -0500
++++ s81/D/TLog_V3_2_7_Universel_Candidate.py	2026-12-28 11:42:52.809233808 -0500
+@@ -1,6 +1,6 @@
+ #!/usr/bin/env python3
+ # -*- coding: utf-8 -*-
+-"""TLog V3.2.6-candidate-s80 — outil universel moderne, statique et autonome.
++"""TLog V3.2.7-candidate-s81 — outil universel moderne, statique et autonome.
+ Auteur de la théorie : TagPrint / Zackary Drasse-Ménard.
+ Qualification observation et support en section 02A, CLI native stricte par défaut;
+ Gardes natives de support TwoNN et Levina–Bickel; contrats typés.
+@@ -14,12 +14,33 @@
+ S61 : calcul de séparation par moments centraux, contrat prospectif explicite et variantes Theiler opt-in.
+ S62 : support Theiler F3 D2 en slots originaux après sous-échantillonnage; séparation métrologique opt-in.
+ S80 : nuage F3 non ordonné opt-in ; cloud externe holographique refusé explicitement.
++S81 : ergonomie CLI, erreurs de lecture explicites, guide intégré ; paramètres scientifiques inchangés.
+ Aucun résultat de campagne embarqué. Candidature logicielle, non-validation physique.
++
++MODE D'EMPLOI — fichier unique, Python 3.10+ ; NumPy et SciPy requis.
++  python <ce_fichier.py> --help-all       Inventaire et premiers pas.
++  python <ce_fichier.py> --doctor         Environnement déclaré.
++  python <ce_fichier.py> --verify         Scellement, textes, registre.
++  python <ce_fichier.py> --input donnees.csv --column x --axis-kind index --qualify
++  Les routes F3 ou optionnelles (ex. --f3, --loupe) se placent en premier ;
++  utiliser leur propre --help. Déclarer l'axe, l'ordre et les unités physiques :
++  une ligne CSV ne constitue pas une mesure de temps vérifiée.
++
++CARTE DU CODE (repères BEGIN TLOG / END TLOG) :
++  01 théorie originale, formule et contrats ; 02/02A numérique et ingestion ;
++  03 registre des 29 champs ; 04 nuls et incertitude ; 05–06 voies natives/axes ;
++  07A outils expérimentaux ; 08 tests/CLI ; 09 F3, sémantique distincte ;
++  10 interface et routes ; 11–13 multi-axes, loupe, périodicité exploratoire ;
++  14–15 extensions ; 16–17 support et métrologie ; 18–19 causalité des calculs
++  de préfixe et qualification numérique (pas d'inférence causale) ;
++  20 géométrie F3 non ordonnée, opt-in. Les valeurs F1/F2/F3 ne sont pas
++  interchangeables. Les classes expérimentales élargies restent hors moteur.
++  Candidat technique distinct : aucune promotion ni étude physique implicite.
+ """
+ from __future__ import annotations
+ 
+ _TLOG_SECTION_SHA256 = {
+-    '01 THEORIE_ET_CONTRATS': '999aed6b684944e82113b7a88c9607ef8693490b8a3e0bc108b8fa017113b6bb',
++    '01 THEORIE_ET_CONTRATS': 'aed450786021ba1d65677b8666d41d36dd7bf0719756e6226ca01468f1a2f11f',
+     '02 NUMERIQUE_ET_PRETRAITEMENT': 'ad72777730386c785e20d1a4ad5a2ce5898ee4a648aad92fdd698456eaf306a3',
+     '02A QUALIFICATION_OBSERVATION_SUPPORT': '9ee0ed728bc60f4fe01c15dd4ee2ae95c8fd5cd8754905988a286513119e0bda',
+     '03 REGISTRE_ESTIMATEURS': '085e3d90aa703809eb45434cc9c4fe65c155f939756edb6e33ddb9d9051f99e0',
+@@ -27,19 +48,19 @@
+     '05 TRIANGULATION_VOIES': '8c7d2cd087799adb62a2c521d65f7c584997b5a18ebc338f0b87d0dfb309113a',
+     '06 AXES_MULTI_FLUX': '2b6bebfe4b09c57e557533f2f40b58cfb09b432b6f4571b42de55ca3bc92d83f',
+     '07A EXTENSIONS_EXPERIMENTALES': 'f5dcd454efeb73e1c7f0261117741751511a76e7376daa9df3b31a0ef5711004',
+-    '08 TESTS_LOGICIELS_ET_INTERFACE': '19f3b23498afab84a020f9154bf5a53fe93c6d1d7cbcd6cb7d54e44840382a5a',
+-    '09 VOIE_3_BLACKBOX_QUALIFIEE': 'c4c3f080dc443a1f289a4afed3654deb6a31e27b2383488dac935202ffc367c4',
+-    '10 INTERFACE_UNIFIEE': 'ee09e1e0ca41b7868abc87d1c94b9c1bba1385ccefdd0109ffa9d6089d03ef4b',
++    '08 TESTS_LOGICIELS_ET_INTERFACE': '7f617e835f1382da35134837b5ef59038b798efa589a7861a3096a727e197a5f',
++    '09 VOIE_3_BLACKBOX_QUALIFIEE': '08f0381a72f14dbc7aa57a339dd9a727e0a117301e21edb7b8a9b75ffb963de4',
++    '10 INTERFACE_UNIFIEE': '49d2b94d53540fcf3ade3be5ee671f1d480e85d3cb1102bb31c9a990223cc86f',
+     '11 MULTI_AXES_CONTROLES': 'eb14246328eb59aef670661d5310b61757bd4156f31c767048c615b98ad8c124',
+     '12 LOUPE_MULTISCALAIRE': '1ee9438ea09c22636e8e099fa694fcf85b1f0bd6c6b23dcff350e6923df8ea34',
+     '13 NUL_PERIODIQUE_EXPLORATOIRE': 'd200116bfd9dc4c4fed73de240e3f4b8209c0aa3c96e16eddd94b30b92273359',
+-    '14 INTERFACE_EXTENSIONS_V30': '944e0b4fb2570102a57e3c51639a9836fd573a150a3c49e2c29dfb6af31266d5',
++    '14 INTERFACE_EXTENSIONS_V30': '39bf1d4ac582098c4ccfabf8e96cbf7a8be2f5f319486eb3a3bcb2ff160d3517',
+     '15 S55_QUALIFICATION_EXPLORATOIRE': '1cf9c70b8d0e39b85686b13ffe47de1d4ab3808848c850b1435a6fc06c4c2f3d',
+     '16 S57_QUALIFICATION_METROLOGIQUE': '2e7739851da246d492282baf297e46938c1c37146d13ef41c6fc72bfbf059bce',
+     '17 S57_SUPPORT_MULTI_FLUX': '335e781fdc0815071896410f2a390a733db1e6ef9590717048b02bdc2ba07769',
+     '18 S61_CONTRATS_PROSPECTIFS': '34e77acb110bb49a28c513bf2e7b5d64ac5fe7635c62d9d35e6866ce893cea59',
+     '19 S62_CONTRATS_METROLOGIQUES': '9b30e0dcb8c6945c0c10c90b1b199cbfe341a073a63e410f6ac8b70328036d0b',
+-    '20 S80_NUAGE_NON_ORDONNE': 'ee03c1af5ff4a95f9a46c83dcb58396685a3681fe3ea949baa3ef58a8c356ea7',
++    '20 S80_NUAGE_NON_ORDONNE': 'a51a677dff852ad4489a8ebbdfcb5fe4be8361d001cc3878f35ae72a19b642c6',
+ }
+ _TLOG_ARCHIVED_LEGACY_SLICE_SHA256 = (
+     '9ebde60aecd44472eea59863052e5b3495519516d7e859d53ca6dbe7e121d5f3'
+@@ -48,7 +69,7 @@
+     'a7883ac114aa59b8f3256b2f4598ab0e1abae945109bb774a9b911a64e64fcd2'
+ )
+ # fmt: off
+-_TLOG_SOURCE_SEAL_SHA256 = '62cf98687ed35e51f8389d782006901219797f0c27d277c1d901d3a94143a2f2'
++_TLOG_SOURCE_SEAL_SHA256 = '6e51200c2f442b81f5a3003fa013b823fed340e1552f7f9cdae8ba1e6538f7a3'
+ # fmt: on
+ 
+ # === BEGIN TLOG 01 THEORIE_ET_CONTRATS ===
+@@ -96,7 +117,8 @@
+ from scipy.spatial.distance import pdist
+ 
+ 
+-VERSION = "3.2.6-candidate-s80"
++VERSION = "3.2.7-candidate-s81"
++S81_PARENT_SHA256 = "0165f55e785885c918767c5fb1de9d397d46f2832e40a0f13d13eb947437b636"
+ S80_PARENT_SHA256 = "e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc"
+ S68_PARENT_SHA256 = "f89401dc3e894aa3c42a909b67e0fb75baa36d65d9d2024ffe09a8ec3fa70464"
+ S62_PARENT_SHA256 = (
+@@ -9149,7 +9171,7 @@
+     )
+     return {
+         "version": VERSION,
+-        "distribution": "universal_modern_S80_candidate",
++        "distribution": "universal_modern_S81_candidate",
+         "experimental": True,
+         "monolith_sha256": hashlib.sha256(here).hexdigest(),
+         "full_source_seal": full_seal,
+@@ -9175,7 +9197,8 @@
+             "verified": registry_verified,
+         },
+         "registry_verified": registry_verified,
+-        "parent_sha256": S80_PARENT_SHA256,
++        "parent_sha256": S81_PARENT_SHA256,
++        "s80_previous_parent_sha256": S80_PARENT_SHA256,
+         "s68_previous_parent_sha256": S68_PARENT_SHA256,
+         "s62_previous_parent_sha256": S62_PARENT_SHA256,
+         "s61_previous_parent_sha256": S61_PARENT_SHA256,
+@@ -10644,7 +10667,7 @@
+                     "--replay",
+                 )
+             )
+-            and args[0]
++            and args[0].partition("=")[0]
+             not in (
+                 "--selftest",
+                 "--self-test",
+@@ -10653,6 +10676,7 @@
+                 "--scan-mode",
+                 "--surrogate-residualize",
+                 "--support-output",
++                "--audit-output",
+             )
+         ):
+             raise SystemExit(
+@@ -12810,9 +12834,12 @@
+         c = None
+         names = ["henon_demo"]
+     elif q.input:
+-        a, c, names = f3_load_csv_file(
+-            q.input, q.control, q.targets.split(",") if q.targets else None
+-        )
++        try:
++            a, c, names = f3_load_csv_file(
++                q.input, q.control, q.targets.split(",") if q.targets else None
++            )
++        except (OSError, ValueError, TypeError, csv.Error) as exc:
++            p.error(f"Lecture CSV F3 impossible : {exc}")
+     else:
+         p.error("input or --demo required")
+     res = f3_sanitize_for_json(
+@@ -12821,7 +12848,7 @@
+     payload = json.dumps(res, ensure_ascii=False, allow_nan=False, indent=2)
+     if q.report:
+         pathlib.Path(q.report).write_text(
+-            "<html><meta charset='utf-8'><title>TLog V7.1</title><pre>"
++            f"<html><meta charset='utf-8'><title>TLog {VERSION} (F3)</title><pre>"
+             + html_lib.escape(payload)
+             + "</pre></html>",
+             encoding="utf-8",
+@@ -13073,6 +13100,15 @@
+                 "--verify ; --theory-original ; --theory ; --capabilities ; --doctor\n"
+                 "--selftest-fast (natif) ; --selftest-unified (natif rapide + F3 + extensions) ; "
+                 "--selftest-all (natif complet + rapide + F3 + extensions).\n"
++                "\nPremiers pas (remplacer NOM par le nom de votre colonne) :\n"
++                "1. --doctor : environnement, NumPy et SciPy requis.\n"
++                "2. --verify : intégrité du fichier, pas validation de la théorie.\n"
++                "3. --input donnees.csv --column NOM --axis-kind index --qualify : vérifier les données.\n"
++                "4. --qualified-battery --input donnees.csv --column NOM --order unordered : métadonnées des champs sans interprétation temporelle.\n"
++                "5. --s80-f3-cloud --input nuage.csv --columns x,y --order unordered : géométrie directe non ordonnée.\n"
++                "6. --loupe --help ; --multiaxis --help : analyses descriptives et options explicites.\n"
++                "Déclarez les axes physiques et leurs unités ; les indices ne sont pas des secondes.\n"
++                "Les sorties ne certifient ni régime, ni causalité. Les scores F1/F2/F3 ne sont pas interchangeables.\n"
+             ).encode("utf-8")
+         else:
+             o = v30_selftest(all_native=q.selftest_all)
+@@ -16993,7 +17029,7 @@
+ 
+ def s46_feature_cli(argv, mode):
+     ap = argparse.ArgumentParser(
+-        description="TLog V3.1.0 — "
++        description=f"TLog V{VERSION} — "
+         + (
+             "multi-axes descriptifs"
+             if mode == "multiaxis"
+@@ -20949,7 +20985,7 @@
+         out["ingestion"] = ingestion
+         s46_write_json(out, q.output, q.input)
+         return 0
+-    except (ValueError, TypeError, RuntimeError, OSError, OverflowError) as exc:
++    except (ValueError, TypeError, RuntimeError, OSError, OverflowError, _s46_csv.Error) as exc:
+         p.error(str(exc))
+ 
+ 

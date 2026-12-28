@@ -1,3 +1,10 @@
+# Historique — état actuel S81
+
+## S81 — contrat conditionnel, images et audit humain (28 décembre 2026)
+
+- A 2/4 contrôles documentaires, risque C8 dégradé et nul C7 insuffisant; B 4/4 conditionnels dans dispersion simulée r4/r5, extrapolation de l'enveloppe non garantie; C 4/10, observation caméra simulée complémentaire utile, cartes dérivées +29 sans gain confirmé; D/E audit humain, trois défauts CLI corrigés dans candidate autonome V3.2.7 et guides français/anglais. Aucune adoption scientifique; monolithe actif et théorie préservés.
+- [Rapport](research/S81/README_S81.md), [preuves](research/S81/ASSETS.md). Monolithe actif et textes originaux intacts.
+
 # Historique — état actuel S80
 
 ## S80 — métrologie, fondements mathématiques et référence 4 (28 décembre 2026)

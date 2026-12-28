@@ -1,0 +1,99 @@
+{
+  "A": {
+    "cal_null_groups": 32,
+    "dev_groups": 96,
+    "gates": {
+      "clean": true,
+      "invalid": true,
+      "null": false,
+      "risk": false
+    },
+    "held_groups": 128,
+    "max_gradient_mean_logloss": 8.359685560325782e-05,
+    "n_models": 9,
+    "null_held_groups": 64,
+    "prefit": {
+      "entries": [
+        "PROTOCOL.md",
+        "s81a.py",
+        "PRE_DEV.sha256",
+        "fit.json"
+      ],
+      "sha256": "eea0505a29ac84e64b7179a318cffea1ed30abaf77308747804393ee55d02329"
+    },
+    "primary": {
+      "accepted": 256,
+      "all_risk": 0.314453125,
+      "ci": [
+        -0.2540041292326155,
+        -0.16678160511363635
+      ],
+      "clean_risk": 0.1640625,
+      "confidence_risk": 0.13671875,
+      "gain": -0.2109375,
+      "hidden_risk": 0.53125,
+      "null_false_alerts": 10,
+      "null_groups": 64,
+      "null_wilson_upper": 0.26428061772548433,
+      "qualified_risk": 0.34765625,
+      "scenarios": {
+        "axis": {
+          "accepted": 0,
+          "errors": 23
+        },
+        "clean": {
+          "accepted": 128,
+          "errors": 21
+        },
+        "detectable_bias": {
+          "accepted": 0,
+          "errors": 68
+        },
+        "hidden_bias": {
+          "accepted": 128,
+          "errors": 68
+        },
+        "mechanism": {
+          "accepted": 0,
+          "errors": 36
+        },
+        "reference": {
+          "accepted": 0,
+          "errors": 46
+        },
+        "support": {
+          "accepted": 0,
+          "errors": 31
+        },
+        "unit": {
+          "accepted": 0,
+          "errors": 29
+        }
+      },
+      "total": 1024
+    },
+    "result_cells_checked": 9
+  },
+  "B": {
+    "dev_groups": 128,
+    "held_groups": 256,
+    "prediction_values_dev_checked": 2560,
+    "prediction_values_held_checked": 7680,
+    "prefit": {
+      "entries": [
+        "protocol.json",
+        "run.py",
+        "fitted_dev.json",
+        "dev_groups.json"
+      ],
+      "sha256": "c2488c655aac84f9fe1fee03647ff4b96191b8850a8f5263909c3d4891f16763"
+    },
+    "verified_gates": {
+      "dry_bending": true,
+      "dry_crossover": true,
+      "wet_bending": true,
+      "wet_crossover": true
+    }
+  },
+  "scope": "Post-GO only if explicit flag; otherwise DEV/CAL"
+}

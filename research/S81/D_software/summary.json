@@ -1,0 +1,181 @@
+{
+  "campaign": "S81-D",
+  "candidate_sha256": "c4e57f77765be01bc916511a8594363372b2fee77524cb815d8f1f5c23a5bdd7",
+  "parent_sha256": "0165f55e785885c918767c5fb1de9d397d46f2832e40a0f13d13eb947437b636",
+  "active_sha256": "e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+  "candidate_promoted": false,
+  "scientific_changes": false,
+  "held_scientific_data_consumed": false,
+  "environments": {
+    "A": {
+      "python": "3.12.16",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "blas": "OpenBLAS 0.3.30"
+    },
+    "B": {
+      "python": "3.13.5",
+      "numpy": "2.2.4",
+      "scipy": "1.15.3",
+      "blas": "Debian BLAS/LAPACK 3.12.1"
+    },
+    "scope": "single Linux x86-64 host, not independent hardware/OS"
+  },
+  "selftests": {
+    "selftest-unified-active": {
+      "all_passed": true,
+      "native": null,
+      "fast": 24,
+      "f3": 9,
+      "extension_suites": 10,
+      "extension_subtests_declared": 76
+    },
+    "selftest-all": {
+      "all_passed": true,
+      "native": 49,
+      "fast": 24,
+      "f3": 9,
+      "extension_suites": 11,
+      "extension_subtests_declared": 89
+    },
+    "selftest-all-py313": {
+      "all_passed": true,
+      "native": 49,
+      "fast": 24,
+      "f3": 9,
+      "extension_suites": 11,
+      "extension_subtests_declared": 89
+    },
+    "selftest-all-frozen": {
+      "all_passed": true,
+      "native": 49,
+      "fast": 24,
+      "f3": 9,
+      "extension_suites": 11,
+      "extension_subtests_declared": 89
+    },
+    "selftest-unified-frozen-py313": {
+      "all_passed": true,
+      "native": null,
+      "fast": 24,
+      "f3": 9,
+      "extension_suites": 11,
+      "extension_subtests_declared": 89
+    }
+  },
+  "verifies": {
+    "verify-parent": {
+      "sha256": "0165f55e785885c918767c5fb1de9d397d46f2832e40a0f13d13eb947437b636",
+      "sections": 21,
+      "theory": true,
+      "registry": true,
+      "sections_verified": true,
+      "full_seal": true
+    },
+    "verify-parent-py313": {
+      "sha256": "0165f55e785885c918767c5fb1de9d397d46f2832e40a0f13d13eb947437b636",
+      "sections": 21,
+      "theory": true,
+      "registry": true,
+      "sections_verified": true,
+      "full_seal": true
+    },
+    "verify-active": {
+      "sha256": "e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+      "sections": 20,
+      "theory": true,
+      "registry": true,
+      "sections_verified": true,
+      "full_seal": true
+    },
+    "verify-frozen": {
+      "sha256": "c4e57f77765be01bc916511a8594363372b2fee77524cb815d8f1f5c23a5bdd7",
+      "sections": 21,
+      "theory": true,
+      "registry": true,
+      "sections_verified": true,
+      "full_seal": true
+    },
+    "verify-frozen-py313": {
+      "sha256": "c4e57f77765be01bc916511a8594363372b2fee77524cb815d8f1f5c23a5bdd7",
+      "sections": 21,
+      "theory": true,
+      "registry": true,
+      "sections_verified": true,
+      "full_seal": true
+    }
+  },
+  "cli": {
+    "candidate": {
+      "passed": 27,
+      "total": 27,
+      "failed": []
+    },
+    "parent": {
+      "passed": 22,
+      "total": 27,
+      "failed": [
+        "audit_first",
+        "audit_first_equals",
+        "seed_first_equals",
+        "f3_missing",
+        "cloud_malformed"
+      ]
+    }
+  },
+  "parity": {
+    "functions_and_classes": 334,
+    "unchanged_function_ast": 328,
+    "changed": [
+      "v25_manifest",
+      "v30_native_main",
+      "f3_main",
+      "main",
+      "s46_feature_cli",
+      "s80_f3_cloud_cli"
+    ],
+    "checks": {
+      "identical_function_names": true,
+      "changed_only_interface_manifest": true,
+      "--theory_byte_exact": true,
+      "--theory-original_byte_exact": true,
+      "voie1_no_numeric_changes": true,
+      "voie2_no_numeric_changes": true,
+      "no_execution_on_import": true,
+      "parent_import_silent": true,
+      "candidate_import_silent": true
+    },
+    "summary": {
+      "voie1": {
+        "top_level_keys": 13,
+        "differences": [
+          "version"
+        ]
+      },
+      "voie2": {
+        "top_level_keys": 26,
+        "differences": [
+          "version"
+        ]
+      }
+    },
+    "all_passed": true
+  },
+  "visual": {
+    "no_opt_in_file": true,
+    "json_unchanged": true,
+    "escaped_user_text": true,
+    "alias_refused": true,
+    "html_bytes": 1986182,
+    "title": "TLog 3.2.7-candidate-s81 (F3)",
+    "status": "EXPLORATORY_ONLY",
+    "limitation": "Static escaped JSON, no interactive figure; not image-based prediction."
+  },
+  "limitations": [
+    "No Windows/macOS/ARM or independent AMD/Intel validation",
+    "F3 --selftest --report ignored (S81-E), pending",
+    "No compact visual export beyond escaped static HTML",
+    "No scientific adoption",
+    "No bitwise cross-environment equality claim"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "campaign":"S81-C prospective simulation",
+ "monolith_sha256":"0165f55e785885c918767c5fb1de9d397d46f2832e40a0f13d13eb947437b636",
+ "roles":{"DEV":{"seed":8110301,"n_per_family":64,"families":[0,1,2]},"CAL":{"seed":8110302,"n_per_family":64,"families":[0,1,2]},"HELD":{"seed":8110303,"n_per_family":64,"families":[3,4,5]}},
+ "target":"simulated latent spatially transverse mode activation, not phase, regime, causality or real imaging",
+ "observation":"first and only observation interval; 256 scalar count; no future target metadata or family supplied to classifier",
+ "arms":["numeric","derived","numeric_derived","numeric_tlog","numeric_camera","numeric_redundant"],
+ "models":["logistic","rff128_logistic"],
+ "windows":[64,128,256],
+ "gates":[["numeric","derived"],["numeric","numeric_derived"],["numeric","numeric_tlog"],["numeric_redundant","numeric_camera"],["numeric","numeric_camera"]],
+ "adoption":"both models, each paired Brier gain >=.01, lower two-sided 95% stratified bootstrap >0, Holm adjusted one-sided paired randomization <=.05; each held family gain positive; no gate implies universally useful detector",
+ "null":"CAL y=0 maximum across arms and models; conservative order statistic rank ceil((n+1)*.95); held null FPR and Wilson interval; no adjustment after reserve; null family transfer only",
+ "support":"train finite/variance qualification, CAL 99.5% quantile of row fraction outside expanded train support +/- 0.1 train range; separately report missing rate and risk/coverage without claiming regime",
+ "cost":"count of independently measured scalar values: NOT real camera cost; derived arms same 256 cap sensor, camera arm 128 temporal + 128 spatial pixels, redundant arm 128 temporal + 128 replicate prefix from independent sensor noise; no labels in maps",
+ "randomization_seed":8110399,"bootstrap_B":10000,"permutation_B":9999
+}

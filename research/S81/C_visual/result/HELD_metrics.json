@@ -1,0 +1,281 @@
+{
+  "c7": {
+    "false_alarms": 1,
+    "null_count": 96,
+    "positive_alert": 70,
+    "threshold": 0.9779549387567043,
+    "wilson95": [
+      0.0018411702168162486,
+      0.056666176227157854
+    ]
+  },
+  "frozen_sha": "e7bd7896c825439ee63487f8bf9bd2adc018bf07bc727f2a304c65763ded7022",
+  "gates": [
+    {
+      "base": "numeric",
+      "ci95": [
+        -0.07059348795329322,
+        0.004632329601598723
+      ],
+      "family_gains": {
+        "3": -0.09427793623794573,
+        "4": 0.02253545434075848,
+        "5": -0.025856720681493015
+      },
+      "gain": -0.03253306752622675,
+      "holm": 1,
+      "model": "logistic",
+      "other": "derived",
+      "p": 0.9486,
+      "passes": false
+    },
+    {
+      "base": "numeric",
+      "ci95": [
+        -0.004896285840165958,
+        0.06055033065301245
+      ],
+      "family_gains": {
+        "3": -0.005400057260903576,
+        "4": 0.026313833314363634,
+        "5": 0.0620737349630737
+      },
+      "gain": 0.02766250367217792,
+      "holm": 0.27349999999999997,
+      "model": "rff128_logistic",
+      "other": "derived",
+      "p": 0.0547,
+      "passes": false
+    },
+    {
+      "base": "numeric",
+      "ci95": [
+        -0.02519003319616423,
+        0.025457902723480582
+      ],
+      "family_gains": {
+        "3": -0.01992976156625878,
+        "4": 0.0015057801326766526,
+        "5": 0.015975487738698523
+      },
+      "gain": -0.0008161645649611982,
+      "holm": 1,
+      "model": "logistic",
+      "other": "numeric_derived",
+      "p": 0.5224,
+      "passes": false
+    },
+    {
+      "base": "numeric",
+      "ci95": [
+        -0.010159503550614042,
+        0.04478174735028644
+      ],
+      "family_gains": {
+        "3": -0.007807901901715892,
+        "4": 0.005029042493837698,
+        "5": 0.05561420663614556
+      },
+      "gain": 0.017611782409422457,
+      "holm": 0.4252,
+      "model": "rff128_logistic",
+      "other": "numeric_derived",
+      "p": 0.1063,
+      "passes": false
+    },
+    {
+      "base": "numeric",
+      "ci95": [
+        -0.001527374173948257,
+        0.058009203115542175
+      ],
+      "family_gains": {
+        "3": 0.04345005772191482,
+        "4": 0.044484616195877916,
+        "5": -0.0027401395979060076
+      },
+      "gain": 0.02839817810662891,
+      "holm": 0.21899999999999997,
+      "model": "logistic",
+      "other": "numeric_tlog",
+      "p": 0.0365,
+      "passes": false
+    },
+    {
+      "base": "numeric",
+      "ci95": [
+        -0.022558723789746587,
+        0.033890357360479344
+      ],
+      "family_gains": {
+        "3": 0.03261580396757838,
+        "4": -0.02959607913891813,
+        "5": 0.013327624307465431
+      },
+      "gain": 0.005449116378708554,
+      "holm": 1,
+      "model": "rff128_logistic",
+      "other": "numeric_tlog",
+      "p": 0.3415,
+      "passes": false
+    },
+    {
+      "base": "numeric_redundant",
+      "ci95": [
+        0.11899775612308283,
+        0.20029067906305664
+      ],
+      "family_gains": {
+        "3": 0.2927979493422396,
+        "4": 0.09309993784362337,
+        "5": 0.09007115840960814
+      },
+      "gain": 0.1586563485318237,
+      "holm": 0.001,
+      "model": "logistic",
+      "other": "numeric_camera",
+      "p": 0.0001,
+      "passes": true
+    },
+    {
+      "base": "numeric_redundant",
+      "ci95": [
+        0.062222160889742265,
+        0.1335857479454995
+      ],
+      "family_gains": {
+        "3": 0.14411339495811637,
+        "4": 0.11134790645593645,
+        "5": 0.03779664600816304
+      },
+      "gain": 0.09775264914073863,
+      "holm": 0.001,
+      "model": "rff128_logistic",
+      "other": "numeric_camera",
+      "p": 0.0001,
+      "passes": true
+    },
+    {
+      "base": "numeric",
+      "ci95": [
+        0.10318684617204921,
+        0.18312334209249875
+      ],
+      "family_gains": {
+        "3": 0.2147670750796609,
+        "4": 0.13659791439749472,
+        "5": 0.0759501504530927
+      },
+      "gain": 0.14243837997674944,
+      "holm": 0.001,
+      "model": "logistic",
+      "other": "numeric_camera",
+      "p": 0.0001,
+      "passes": true
+    },
+    {
+      "base": "numeric",
+      "ci95": [
+        0.060977715222445494,
+        0.13436878500927926
+      ],
+      "family_gains": {
+        "3": 0.13208413887639134,
+        "4": 0.08293112341813269,
+        "5": 0.07765768794085019
+      },
+      "gain": 0.09755765007845807,
+      "holm": 0.001,
+      "model": "rff128_logistic",
+      "other": "numeric_camera",
+      "p": 0.0001,
+      "passes": true
+    }
+  ],
+  "scores": [
+    {
+      "brier": 0.22712637828520546,
+      "coverage": 1.0,
+      "errors": 54,
+      "key": "derived/logistic",
+      "qualified_brier": 0.22712637828520546
+    },
+    {
+      "brier": 0.18697329507154703,
+      "coverage": 1.0,
+      "errors": 58,
+      "key": "derived/rff128_logistic",
+      "qualified_brier": 0.18697329507154703
+    },
+    {
+      "brier": 0.19459331075897876,
+      "coverage": 1.0,
+      "errors": 56,
+      "key": "numeric/logistic",
+      "qualified_brier": 0.19459331075897876
+    },
+    {
+      "brier": 0.21463579874372496,
+      "coverage": 1.0,
+      "errors": 64,
+      "key": "numeric/rff128_logistic",
+      "qualified_brier": 0.21463579874372496
+    },
+    {
+      "brier": 0.0521549307822293,
+      "coverage": 0.96875,
+      "errors": 15,
+      "key": "numeric_camera/logistic",
+      "qualified_brier": 0.05383457226963338
+    },
+    {
+      "brier": 0.11707814866526689,
+      "coverage": 0.96875,
+      "errors": 30,
+      "key": "numeric_camera/rff128_logistic",
+      "qualified_brier": 0.12015544650793732
+    },
+    {
+      "brier": 0.19540947532393993,
+      "coverage": 0.9947916666666666,
+      "errors": 46,
+      "key": "numeric_derived/logistic",
+      "qualified_brier": 0.19123775680303434
+    },
+    {
+      "brier": 0.19702401633430253,
+      "coverage": 0.9947916666666666,
+      "errors": 55,
+      "key": "numeric_derived/rff128_logistic",
+      "qualified_brier": 0.19796975315619839
+    },
+    {
+      "brier": 0.210811279314053,
+      "coverage": 1.0,
+      "errors": 57,
+      "key": "numeric_redundant/logistic",
+      "qualified_brier": 0.210811279314053
+    },
+    {
+      "brier": 0.21483079780600553,
+      "coverage": 1.0,
+      "errors": 66,
+      "key": "numeric_redundant/rff128_logistic",
+      "qualified_brier": 0.21483079780600553
+    },
+    {
+      "brier": 0.16619513265234984,
+      "coverage": 1.0,
+      "errors": 48,
+      "key": "numeric_tlog/logistic",
+      "qualified_brier": 0.16619513265234984
+    },
+    {
+      "brier": 0.2091866823650164,
+      "coverage": 1.0,
+      "errors": 63,
+      "key": "numeric_tlog/rff128_logistic",
+      "qualified_brier": 0.2091866823650164
+    }
+  ]
+}

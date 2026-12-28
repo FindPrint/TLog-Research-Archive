@@ -1,0 +1,85 @@
+{
+  "multiaxis": {
+    "returncode": 0,
+    "stderr": "",
+    "stdout_bytes": 27157,
+    "strict_json": true,
+    "keys": [
+      "ingestion",
+      "result",
+      "v3_route"
+    ],
+    "status": null,
+    "panel_keys": {
+      "ingestion": [
+        "metadata_columns",
+        "missing_cells",
+        "rows",
+        "source_format",
+        "timestamp_origin"
+      ],
+      "result": [
+        "axis_profiles",
+        "causality_policy_fr",
+        "classification_counts",
+        "columns",
+        "declared_context_count",
+        "declared_unit_count",
+        "edges",
+        "environment_name",
+        "n_rows",
+        "nodes",
+        "normalization",
+        "paths_descriptive",
+        "schema",
+        "scope"
+      ]
+    }
+  },
+  "loupe": {
+    "returncode": 0,
+    "stderr": "",
+    "stdout_bytes": 22522557,
+    "strict_json": true,
+    "keys": [
+      "ingestion",
+      "result",
+      "v3_route"
+    ],
+    "status": null,
+    "panel_keys": {
+      "ingestion": [
+        "metadata_columns",
+        "missing_cells",
+        "rows",
+        "source_format",
+        "timestamp_origin"
+      ],
+      "result": [
+        "aligned_relations",
+        "analysis",
+        "budget",
+        "columns",
+        "flux_contrasts",
+        "input",
+        "interpretation",
+        "multiplicity",
+        "n_fluxes",
+        "n_rows",
+        "n_sensitivity_declared",
+        "null",
+        "reference_values",
+        "registry",
+        "schema",
+        "seed",
+        "segment_contrasts",
+        "split_index",
+        "views",
+        "weights_declared",
+        "weights_relative_to_max",
+        "weights_scope",
+        "widths"
+      ]
+    }
+  }
+}

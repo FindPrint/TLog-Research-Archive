@@ -1,0 +1,83 @@
+3.13.5 2.2.4 1.15.3
+Build Dependencies:
+  blas:
+    detection method: pkgconfig
+    found: true
+    include directory: /usr/include/x86_64-linux-gnu
+    lib directory: /usr/lib/x86_64-linux-gnu
+    name: blas
+    openblas configuration: unknown
+    pc file directory: /usr/lib/x86_64-linux-gnu/pkgconfig
+    version: 3.12.1
+  lapack:
+    detection method: pkgconfig
+    found: true
+    include directory: /usr/include/x86_64-linux-gnu
+    lib directory: /usr/lib/x86_64-linux-gnu
+    name: lapack
+    openblas configuration: unknown
+    pc file directory: /usr/lib/x86_64-linux-gnu/pkgconfig
+    version: 3.12.1
+Compilers:
+  c:
+    args: -g, -O2, -Werror=implicit-function-declaration, -ffile-prefix-map=$BUILDDIR=.,
+      -fstack-protector-strong, -fstack-clash-protection, -Wformat, -Werror=format-security,
+      -fcf-protection, -Wdate-time, -D_FORTIFY_SOURCE=2
+    commands: cc
+    linker: ld.bfd
+    linker args: -Wl,-z,relro, -g, -O2, -Werror=implicit-function-declaration, -ffile-prefix-map=$BUILDDIR=.,
+      -fstack-protector-strong, -fstack-clash-protection, -Wformat, -Werror=format-security,
+      -fcf-protection, -Wdate-time, -D_FORTIFY_SOURCE=2
+    name: gcc
+    version: 14.2.0
+  c++:
+    args: -g, -O2, -ffile-prefix-map=$BUILDDIR=., -fstack-protector-strong, -fstack-clash-protection,
+      -Wformat, -Werror=format-security, -fcf-protection, -Wdate-time, -D_FORTIFY_SOURCE=2
+    commands: c++
+    linker: ld.bfd
+    linker args: -Wl,-z,relro, -g, -O2, -ffile-prefix-map=$BUILDDIR=., -fstack-protector-strong,
+      -fstack-clash-protection, -Wformat, -Werror=format-security, -fcf-protection,
+      -Wdate-time, -D_FORTIFY_SOURCE=2
+    name: gcc
+    version: 14.2.0
+  cython:
+    commands: cython
+    linker: cython
+    name: cython
+    version: 3.0.11
+Machine Information:
+  build:
+    cpu: x86_64
+    endian: little
+    family: x86_64
+    system: linux
+  host:
+    cpu: x86_64
+    endian: little
+    family: x86_64
+    system: linux
+SIMD Extensions:
+  baseline:
+  - SSE
+  - SSE2
+  - SSE3
+  found:
+  - SSSE3
+  - SSE41
+  - POPCNT
+  - SSE42
+  - AVX
+  - F16C
+  - FMA3
+  - AVX2
+  - AVX512F
+  - AVX512CD
+  - AVX512_SKX
+  - AVX512_CLX
+  - AVX512_CNL
+  - AVX512_ICL
+  not found:
+  - AVX512_KNL
+  - AVX512_KNM
+  - AVX512_SPR
+

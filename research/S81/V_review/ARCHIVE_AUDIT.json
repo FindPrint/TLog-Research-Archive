@@ -1,0 +1,68 @@
+{
+  "AB_checkpoint_local": {
+    "CRC": "PASS",
+    "bytes": 41319,
+    "entries": 3,
+    "exact_manifest": true,
+    "filename": "S81_AB_PREHELD.zip",
+    "payload_hashes": 2,
+    "sha256": "e6959fbf2759ecb571c767efca0b65110a7ce1b0844dbd5e4b1e4b227e0c5d66"
+  },
+  "C_checkpoint_local": {
+    "CRC": "PASS",
+    "bytes": 210765,
+    "entries": 9,
+    "exact_manifest": true,
+    "filename": "S81_C_PREHELD.zip",
+    "payload_hashes": 8,
+    "sha256": "7970ece155f5c2719910b989ad2755d8340ebbb0b9d4845af27778da383f808e"
+  },
+  "public": [
+    {
+      "CRC": "PASS",
+      "bytes": 366383,
+      "entries": 14,
+      "manifest": "SHA256SUMS.txt",
+      "name": "S81A_evidence.zip",
+      "payload_hashes": 13,
+      "sha256": "1ff3bb8fde29bb1876b23bd0162072255188da2aa2853553a8d259cf6cca8710"
+    },
+    {
+      "CRC": "PASS",
+      "bytes": 149552,
+      "entries": 14,
+      "manifest": "SHA256SUMS",
+      "name": "S81_B_physical_dispersion.zip",
+      "payload_hashes": 13,
+      "sha256": "bda20b51969cfe648edfb9fc90fa1618c7b7153a9b9f7b130bbf1126618ac03d"
+    },
+    {
+      "CRC": "PASS",
+      "bytes": 12579508,
+      "entries": 33,
+      "manifest": "MANIFEST.sha256",
+      "name": "S81_C_Visual_Representation_Complementary_Acquisition_Public.zip",
+      "payload_hashes": 32,
+      "sha256": "13b7c49a84de9cce0f8d877b1ec9aee0165b610de357450bfcb2c57ac22d92b0"
+    },
+    {
+      "CRC": "PASS",
+      "bytes": 321107,
+      "entries": 32,
+      "manifest": "S81_D/MANIFEST.sha256",
+      "name": "S81_D_software_technical_candidate.zip",
+      "payload_hashes": 31,
+      "sha256": "b4c8864416de09e855ecfe7a29e0c9217b8dfe4de12d6d07b4a707b7fe763343"
+    },
+    {
+      "CRC": "PASS",
+      "bytes": 44270,
+      "entries": 14,
+      "manifest": "MANIFEST.sha256",
+      "name": "S81_E_Audit_Humain.zip",
+      "payload_hashes": 13,
+      "sha256": "c565208482fef20cb0f136d09882af26a978dc4138002dfb469145b4ace38eb9"
+    }
+  ],
+  "scope": "Local bytes; remote publication chronology attested by coordinator, not independently accessed. Public archive only."
+}
