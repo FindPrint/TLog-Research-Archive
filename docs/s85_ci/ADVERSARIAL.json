@@ -1,0 +1,22 @@
+[
+  {
+    "case": "inherited_override",
+    "exit": 1,
+    "last_line": "RuntimeError: Inherited dispatch or preload override forbidden"
+  },
+  {
+    "case": "inside_history",
+    "exit": 1,
+    "last_line": "RuntimeError: New output outside immutable history required"
+  },
+  {
+    "case": "existing_output",
+    "exit": 1,
+    "last_line": "RuntimeError: New output outside immutable history required"
+  },
+  {
+    "case": "historical_identity_tamper",
+    "exit": 1,
+    "last_line": "RuntimeError: Historical input hash mismatch: reproduce/reproduce.py"
+  }
+]
