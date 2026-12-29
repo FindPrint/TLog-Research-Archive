@@ -1,0 +1,58 @@
+{
+  "dev": {
+    "empirical_ratio": 0.9656972415739834,
+    "expected_variance": [
+      1.275,
+      1.0639880952380953
+    ],
+    "in_interval": [
+      true,
+      true
+    ],
+    "max_abs_difference": 8.881784197001252e-16,
+    "rows_checked": 512,
+    "sample_variance": [
+      1.1992981356641388,
+      1.2418986862895154
+    ],
+    "sampling_95pct_interval_under_iid": [
+      [
+        1.0633071319944778,
+        1.5056252144845441
+      ],
+      [
+        0.8873302980579503,
+        1.2564449443936148
+      ]
+    ],
+    "theoretical_ratio": 1.1983216783216781
+  },
+  "held": {
+    "empirical_ratio": 0.8647465150149931,
+    "expected_variance": [
+      1.275,
+      1.0639880952380953
+    ],
+    "in_interval": [
+      false,
+      true
+    ],
+    "max_abs_difference": 4.440892098500626e-16,
+    "rows_checked": 512,
+    "sample_variance": [
+      0.9756802061505198,
+      1.1282846351032745
+    ],
+    "sampling_95pct_interval_under_iid": [
+      [
+        1.0633071319944778,
+        1.5056252144845441
+      ],
+      [
+        0.8873302980579503,
+        1.2564449443936148
+      ]
+    ],
+    "theoretical_ratio": 1.1983216783216781
+  }
+}

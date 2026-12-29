@@ -1,3 +1,7 @@
+# Releases — S84
+
+[Preuves S84](../research/S84/ASSETS.md), tag prévu `s84-observation-metrology-portability-evidence`. [Conservation S83](s84/PRESERVATION_S83.json). [S83 publiée](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s83-controlled-detrending-v33-evidence), 9/9 octet près, PR/main réussis; tag S45 échoué après une relance; ceci est reproduit et expliqué en S84-D.
+
 # Releases — S83
 
 [Archives et nouveau monolithe](../research/S83/ASSETS.md), release prévue après vérification tag `s83-controlled-detrending-v33-evidence`. [Conservation du parent S82](s83/PRESERVATION_S82.json) · [ZIP S82](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/15b868741a5ec74b476314c6fb6bfec7c2372e63).

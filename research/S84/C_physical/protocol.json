@@ -1,0 +1,19 @@
+{
+  "campaign":"S84-C",
+  "source":"Brooks, Pope & Marcolini (1989), Airfoil Self-Noise, UCI ML Repository DOI 10.24432/C5VW2C",
+  "source_archive_sha256":"5c7767ba53ad827d3f48ba1eb9434117f4892df8f10bc4c99e118a9e8a7ae07c",
+  "source_data_sha256":"74c75fd71783f1e6b71f8a622b993dc592897a97cd689c5090a07147a1b097b3",
+  "engine_sha256":"84c16c692388d04fad579948d0175fc4196bce2de90a50ff9f64230eda9bfbb3",
+  "unit_of_group":"complete experimental setting (angle deg, chord m, velocity m/s); no claim of independent instruments or campaigns",
+  "split":{"held_chords_m":[0.0508,0.3048],"internal_holdout":"among other chords and nonzero angles, hash rank first floor(0.25*N), by sorted SHA256('S84C-8413|'+gid); angle=0 always DEV except held chord","no_holdout_labels_before_backup":true},
+  "primary":{"target":"measured scaled sound pressure level in dB; no pressure ratio conversion","models":["ridge_poly2","extratrees"],"representations":["raw","st_chord","st_delta","placebo"],"comparisons":[["raw","st_delta"],["placebo","st_delta"]],"split_subsets":["HELD_SETTING","HELD_CHORD"],"gate":"group mean paired MAE improvement >=0.25 dB and 95% paired percentile interval lower > 0 and Holm p <=0.05 across 8 prespecified comparisons","bootstrap":20000,"permutation":50000,"seed":8414,"inference":"conditional on fixed train; group-level exchangeability not proven on same tunnel; descriptive holdout, not a causal or population result"},
+  "representations":{
+    "raw":"lf,angle,lc,lu,ld; lf=ln(f/1000Hz), lc=ln(c/0.1016m), lu=ln(U/39.6m/s), ld=ln(delta/0.01m)",
+    "st_chord":"lf+lc-lu, angle, lc, lu, ld-lc",
+    "st_delta":"lf+ld-lu, angle, lc, lu, ld-lc",
+    "placebo":"lf+ld+lu, angle, lc, lu, ld-lc; explicitly nonphysical sign control"
+  },
+  "models":{"ridge_poly2":{"StandardScaler":"DEV only and equal setting weights; powers <=2 with no bias","alpha":10.0},"extratrees":{"n_estimators":128,"min_samples_leaf":5,"max_features":1.0,"seed":8411,"n_jobs":1},"weights":"1/n setting rows; train weight normalized to mean 1; same weights all models"},
+  "secondary":["st_chord compared to raw, no inferential gate", "support: exact chord unseen and marginal min/max normalized feature support for each representation, all predictions retained", "matched physical-scale contrast at angle=0: actual chord ratio b=c/0.1016, compare reported dB differences to matched anchor (same speed,frequency) on other DEV chords; fit zero, slope*ln b, slope*(b-1), slope*(b^p-1)/p with p selected on DEV weighted MSE from -3..3 in 0.1 step; no claim D or physical coupling; HELD chord predictions grouped descriptively by speed and scale; only 4 speeds in one tunnel", "retrospective affine fit on log-frequency axis with max gap ln(2.01), no interpolation; use V3.3 native and F3 qualified batteries on raw whole curve (n minimum 20/40), no fake samples or concatenation; use explicit non-time support. No calibrated scalar-flow fit is legitimate: dB response, geometry lengths, no positive raw coupling or external independent D anchors."],
+  "final_only":"do not read HELD target labels before private frozen PREHELD readback and parent GO; no hyperparameter/feature/outlier selection from HELD; preserve all rows and nulls."
+}
