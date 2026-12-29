@@ -1,3 +1,7 @@
+# S86 — disponibilité
+
+A–D synthétiques ou modèles contrôlés, E analytique, S45 technique historique. Aucun jeu de données humain ou brut tiers redistribué. [Preuves et statut](research/S86/ASSETS.md).
+
 # S85 — disponibilité et droits
 
 A/B/C/E synthétiques ou analytiques. D yacht hydrodynamics [DOI](https://doi.org/10.24432/C5XG7R) CC BY 4.0, données originales externes non redistribuées, métriques dérivées non humaines. [Provenance](research/S85/D_physical/SOURCE.md) et [archives](research/S85/ASSETS.md).

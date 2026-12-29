@@ -1,0 +1,27 @@
+{
+  "architecture": "x86_64",
+  "exact": true,
+  "expected": {
+    "helpers.json": "a4c2d03a6f13a8ca0d10d2fe959cfeb3d42f6c01ccad6bf7d333de8bbb7c913a",
+    "ranks.json": "b46d478dd5262e445f5bd4a75df8d712a1aee639fa2485523dfcefb3e2981773",
+    "white_00.json": "1b9e769dd37b88efadfd44af74bdffb1bda6c72de0763fc16425e15fc36eaafc"
+  },
+  "historical_input_digests": {
+    "MANIFEST_PUBLICATION.sha256": "b2fcd4801fbedb941e397ad1baa1bd2c3d3034a3a7ae24db38401ce6e2bca199",
+    "reproduce/reproduce.py": "a35ca40f0a6eb79eb94d9ce50b7efd694facefb091c2a74d4f9bbda8a3b33fe8",
+    "reproduce/requirements-linux-x86_64-cp312.sha256.txt": "3f0c6cc5c2c4b8062ed7628b8bc9883bd766cc046c97ff148670006e4c6e17ab"
+  },
+  "historical_pin": "efae97b02e8db79891c33d49a8e00188cff0c6e1",
+  "historical_smoke_exit": 0,
+  "observed": {
+    "helpers.json": "a4c2d03a6f13a8ca0d10d2fe959cfeb3d42f6c01ccad6bf7d333de8bbb7c913a",
+    "ranks.json": "b46d478dd5262e445f5bd4a75df8d712a1aee639fa2485523dfcefb3e2981773",
+    "white_00.json": "1b9e769dd37b88efadfd44af74bdffb1bda6c72de0763fc16425e15fc36eaafc"
+  },
+  "passed": true,
+  "runtime_exit": 0,
+  "scope": "actual run only; no assertion that other CPUs or future jobs are qualified",
+  "status": "QUALIFIED_REFERENCE_EXACT",
+  "system": "Linux",
+  "test_reproduce_exit": 0
+}

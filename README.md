@@ -1,9 +1,15 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne scientifique : S85. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée sur cette branche : S86 (S85/S86 en attente de fusion). [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **Nouveau monolithe de travail V3.3.0 candidate :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S86 — atlas dimensionnel 1D–10D
+
+S86 : A 14/24, B 2/8, C 4/6, D acquisition complémentaire utile mais nul conservateur sans puissance, E 119 705 contrôles rationnels. Référence 4 conditionnelle au modèle quartique, non généralisée ; S45 complet exact sur hôte natif de référence.
+
+[Rapport S86](research/S86/README_S86.md) · [Carte dimensionnelle](docs/s86/CARTE_DIMENSIONNELLE_C1_C8.md) · [Preuves](research/S86/ASSETS.md). Le monolithe V3.3.0 reste gelé.
 
 ## S85 — organisation des régimes et estimateurs
 

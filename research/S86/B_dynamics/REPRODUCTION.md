@@ -1,0 +1,9 @@
+# Reproduction S86-B
+Le fichier moteur V3.3.0 candidat est externe à l'expérience; reproduire la structure `racine/s85/shared/TLog_V3_3_0_Universel_Candidate.py` et `racine/s86/B/run.py`. SHA-256 moteur : 84c16c692388d04fad579948d0175fc4196bce2de90a50ff9f64230eda9bfbb3. Aucun changement de moteur, ni publication de données réelles ou humaines.
+Environnement Linux x86-64, Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0, scikit-learn 1.8.0, Matplotlib 3.10.8. Deux workers, un thread BLAS. Des différences interplateformes peuvent affecter les flottants, la standardisation, les figures, et donc les empreintes.
+- Dans le paquet originel : `sha256sum -c PREHELD.sha256` puis `sha256sum -c MANIFEST.sha256`.
+- Dans une structure neuve avec seulement les deux scripts et le moteur de référence : `python run.py dev && MPLCONFIGDIR=/tmp/s86bmpl python audit.py dev`. Comparer DEV.json.gz, mapping.json et DEV_audit.json.
+- Rejeu historique uniquement : `python run.py held && MPLCONFIGDIR=/tmp/s86bmpl python audit.py held`. Comparer HELD.json.gz, result.json, gates.json, atlas.png et orientation.png. Le script lit les fichiers préexistants plutôt que de recalculer les acquisitions : repartir d'un dossier vierge pour vérifier le calcul intégral.
+- Les neuf mécanismes et les graines sont dans run.py; les labels ne sont jamais fournis aux estimateurs. Les modèles logistiques et la régression de dimension sont appris uniquement sur DEV, avec paramètres gelés avant HELD. Les figures sont dérivées, jamais des sources indépendantes.
+- Analyse de sensibilité POST-HELD : `python postheld_sensitivity.py` et comparer son JSON. Ceci ne modifie aucune porte pré-gelée. 
+- Audit des statuts et vérités matricielles : `python independent_checks.py`; son rapport JSON inclut 107 508 contrôles réussis et six incohérences déclarées (pas six succès).

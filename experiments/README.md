@@ -1,3 +1,9 @@
+# S86 — atlas dimensionnel 1D–10D
+
+S86 : A 14/24, B 2/8, C 4/6, D acquisition complémentaire utile mais nul conservateur sans puissance, E 119 705 contrôles rationnels. Référence 4 conditionnelle au modèle quartique, non généralisée ; S45 complet exact sur hôte natif de référence.
+
+[Rapport](../research/S86/README_S86.md) · [Archives et statut](../research/S86/ASSETS.md).
+
 # S85 — linéaire, non linéaire et mixte
 
 S85 : A 15/33 (gain capteur, pas dynamique/réponse), B 2/6 (organisation sans labels mais sensible à la cadence et sans gain prédictif), C 0/6 statistiques + alias 1/1, D 2/3 (réponse non linéaire réelle locale, D non estimable), E témoins exacts de non-identifiabilité. Aucun nouveau moteur ni loi physique adoptés.

@@ -1,3 +1,7 @@
+# Releases — S86
+
+[Preuves S86](../research/S86/ASSETS.md), tag prévu `s86-dimensional-atlas-evidence` uniquement après fusion vérifiée. La PR S85 reste en attente. [Conservation de la branche S85](s86/PRESERVATION_S85.json).
+
 # Releases — S85
 
 [Preuves S85](../research/S85/ASSETS.md), tag prévu `s85-linear-nonlinear-regime-organization-evidence`. [Conservation S84](s85/PRESERVATION_S84.json). [S84 publiée](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s84-observation-metrology-portability-evidence), 5/5 octet près, PR/main/tag verts.
