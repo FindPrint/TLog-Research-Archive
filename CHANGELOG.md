@@ -1,3 +1,9 @@
+# S89 — 29 décembre 2026
+
+S89 : A 1/6 et 2/6 sur deux corpus de mouvement (chronologie utile localement, ordre latent ne retrouve pas le temps) ; B 5/9 surtout métrologie ; C 5/6 + structure (nul global non qualifié) ; D gain F3 local sur un témoin sans référence universelle. V3.3.1 candidate technique : contrat conjoint, rapports agrégés, 223/223 tests intégrés, non promue. Théorie et moteur scientifique gelés.
+
+[Rapport](research/S89/README_S89.md). Moteur gelé des expériences et théorie inchangés.
+
 # S88 — 29 décembre 2026
 
 S88 : lecture conjointe axe/cible/contrôle/flux ; A 0/6 au transfert de lignée et 1/6 (couverture) sur FUCCI. B 0/24, une réserve non estimable et une autre non comparable en temps physique. C 5/6 + témoins structurels, avec échec du nul de branche. D 8/8 contrôles synthétiques, sans garantie de transfert ni causalité. Monolithe et hypothèse 4 inchangés.

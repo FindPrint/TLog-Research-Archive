@@ -1,0 +1,34 @@
+{
+  "candidate_bytes": 879166,
+  "candidate_lines": 22715,
+  "candidate_sha256": "d95968f81a00e131637c7fe67a3114dbab33e7675578b62410f9eb4218ccb95c",
+  "new_functions": [
+    "_s89_budget_counts",
+    "_s89_counts_projection",
+    "_s89_joint_request",
+    "_s89_joint_selftest",
+    "_s89_joint_support",
+    "_s89_joint_target_relation"
+  ],
+  "old_functions": 359,
+  "old_functions_changed": [
+    "main",
+    "s57_multiflux_cli",
+    "s57_multiflux_contract",
+    "v25_manifest",
+    "v30_capabilities"
+  ],
+  "old_functions_unchanged": 354,
+  "old_section_hashes_preserved": 19,
+  "parent_sha256": "84c16c692388d04fad579948d0175fc4196bce2de90a50ff9f64230eda9bfbb3",
+  "sections": 24,
+  "sections_changed": [
+    "01 THEORIE_ET_CONTRATS",
+    "08 TESTS_LOGICIELS_ET_INTERFACE",
+    "10 INTERFACE_UNIFIEE",
+    "17 S57_SUPPORT_MULTI_FLUX",
+    "23 TABLE_UNIQUE_DES_INTERFACES"
+  ],
+  "source_seal": "49c9ae1c86108fbc4dd05ce4e30542c1348178939feccb439da75196aad613a4",
+  "theory_text_assignments_and_registry_unchanged": true
+}

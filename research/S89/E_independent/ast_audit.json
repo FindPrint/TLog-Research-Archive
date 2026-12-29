@@ -1,0 +1,28 @@
+{
+  "identical_theory_registry_constants": [
+    "THEORY_ORIGINAL",
+    "THEORY_V24",
+    "THEORY_SHA256_PROVIDED",
+    "THEORY_SHA256_V14_REF",
+    "_V26_TYPED_FIELDS",
+    "V25_BATTERY_CLASSES"
+  ],
+  "before_defs": 362,
+  "after_defs": 368,
+  "removed": [],
+  "changed": [
+    "main",
+    "s57_multiflux_cli",
+    "s57_multiflux_contract",
+    "v25_manifest",
+    "v30_capabilities"
+  ],
+  "added": [
+    "_s89_budget_counts",
+    "_s89_counts_projection",
+    "_s89_joint_request",
+    "_s89_joint_selftest",
+    "_s89_joint_support",
+    "_s89_joint_target_relation"
+  ]
+}

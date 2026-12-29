@@ -1,0 +1,250 @@
+# S88 — 29 décembre 2026
+
+S88 : lecture conjointe axe/cible/contrôle/flux ; A 0/6 au transfert de lignée et 1/6 (couverture) sur FUCCI. B 0/24, une réserve non estimable et une autre non comparable en temps physique. C 5/6 + témoins structurels, avec échec du nul de branche. D 8/8 contrôles synthétiques, sans garantie de transfert ni causalité. Monolithe et hypothèse 4 inchangés.
+
+[Rapport](research/S88/README_S88.md). Monolithe et théorie inchangés.
+
+# S87 — 29 décembre 2026
+
+S87 : A 0/6 (prédiction RR externe), B 0/12 descriptif et 2/12 prospectif contre un modèle local mais battus par la prévalence DEV seule, C 4/6 (ordre latent conditionnel à une ancre, pas une horloge). Le transversal peut porter une information géométrique ; pas de diagnostic, de gain universel, de démonstration de 4 ni de nouveau monolithe.
+
+[Rapport](research/S87/README_S87.md). Aucune modification du monolithe ni des textes théoriques.
+
+# S86 — 29 décembre 2026 (fusion vérifiée)
+
+S86 : A 14/24, B 2/8, C 4/6, D acquisition complémentaire utile mais nul conservateur sans puissance, E 119 705 contrôles rationnels. Référence 4 conditionnelle au modèle quartique, non généralisée ; S45 complet exact sur hôte natif de référence.
+
+[Rapport](research/S86/README_S86.md). Les textes et moteurs sont intacts.
+
+# S85 — 29 décembre 2026
+
+S85 : A 15/33 (gain capteur, pas dynamique/réponse), B 2/6 (organisation sans labels mais sensible à la cadence et sans gain prédictif), C 0/6 statistiques + alias 1/1, D 2/3 (réponse non linéaire réelle locale, D non estimable), E témoins exacts de non-identifiabilité. Aucun nouveau moteur ni loi physique adoptés.
+
+[Rapport](research/S85/README_S85.md) · [Carte](docs/s85/CARTE_LECTURE_C1_C8.md). S84 publiée et contrôles PR/main/tag réussis.
+
+# S84 — 29 décembre 2026
+
+S84 : A 2/7 (aucun gain Brier, nullité globale et gain opérationnel local), B 3/7 (support apparié, perte sur sauts), C 0/8 (D non estimable), D cause S45 reproduite exactement sur dispatch distinct, 154/154 CLI et 16/16 tests adversariaux. Aucun nouveau monolithe ni loi physique adoptés.
+
+[Rapport](research/S84/README_S84.md). S83 release vérifiée; contrôle S45 du tag échoué deux fois, cause étudiée séparément en S84-D.
+
+# Historique — état actuel S83
+
+## S83 — détrendage et V3.3.0 candidate, 28 décembre 2026
+
+- A 6/7 (intervention et capteur complémentaire utiles en simulation, biais commun non identifiable), B 1/7 (détrendage local non généralisé, brut complet meilleur à acquisition égale), C 1/6 (signal brut sur mesures NASA, aucun gain de détrendage), E 8/8 témoins. D V3.3.0 autonome, 195/195 tests intégrés et revue indépendante 128/128, registres de commandes consolidés. Nouveaux modules opt-in seulement ; V3.2.5 active, théorie et anciens moteurs préservés.
+- [Rapport](research/S83/README_S83.md), [preuves et code](research/S83/ASSETS.md).
+
+# Historique — état actuel S82
+
+## S82 — calibration dimensionnelle (28 décembre 2026)
+
+- A 5/6 (modèle conforme seulement; nuls constants admis), B 3/7 (29 champs et H8 non confirmés), C aucun critère global sur données instrumentales, D 3/6 (transfert et prédiction échouent, permutation R0 corrigée séparément R1), E 9/9 identités analytiques. Aucune adoption de calibration physique; V3.2.5 active et V3.2.7 candidate intactes.
+- [Rapport](research/S82/README_S82.md), [preuves](research/S82/ASSETS.md).
+
+# Historique — état actuel S81
+
+## S81 — contrat conditionnel, images et audit humain (28 décembre 2026)
+
+- A 2/4 contrôles documentaires, risque C8 dégradé et nul C7 insuffisant; B 4/4 conditionnels dans dispersion simulée r4/r5, extrapolation de l'enveloppe non garantie; C 4/10, observation caméra simulée complémentaire utile, cartes dérivées +29 sans gain confirmé; D/E audit humain, trois défauts CLI corrigés dans candidate autonome V3.2.7 et guides français/anglais. Aucune adoption scientifique; monolithe actif et théorie préservés.
+- [Rapport](research/S81/README_S81.md), [preuves](research/S81/ASSETS.md). Monolithe actif et textes originaux intacts.
+
+# Historique — état actuel S80
+
+## S80 — métrologie, fondements mathématiques et référence 4 (28 décembre 2026)
+
+- A 2/8 (couverture/invariance), gain de précision sous marge; B 0/4, identité logarithmique conditionnelle préservée; C 0/7, désaccord calibré non supérieur; D 11/11 contrastes et contrôles mixtes réussis dans le modèle quartique RG stipulé, sextique favorise 3, pas de loi universelle. E candidate autonome V3.2.6 technique distincte, non active; F prototype visuel DEV seulement. V3.2.5 et théorie originales intactes.
+- [Rapport](research/S80/README_S80.md), [preuves](research/S80/ASSETS.md). Monolithe actif et textes originaux intacts.
+
+# Historique — état actuel S79
+
+## S79 — contribution des 29 estimateurs (28 décembre 2026)
+
+- A : 4/7 portes, +29 améliore trois représentations riches également enrichies mais le simple reste meilleur; B : 1/6, seul le nul nommé C7 satisfait; C : 5/17 dont un gain de calibration géométrique F3 Levina–Bickel, convergence commune à 4 non démontrée; D : faisabilité sur 17 états (170 enregistrements), gain +29 non démontré à acquisitions identiques. Aucun critère global d'adoption, V3.2.5 et théorie intactes.
+- [Rapport](research/S79/README_S79.md), [preuves](research/S79/ASSETS.md). Monolithe et théorie intacts.
+
+# Historique — état actuel S78
+
+## S78 — conception expérimentale active (28 décembre 2026)
+
+- A : faisabilité sur 72 impacts (216 traces), +29 gain local de 17,79 % sur le plan capteur seul à 4096 points, non reproduit aux fenêtres voisines (deux configurations réservées). B : 2/5 portes; Brier conjoint +29 0,08254→0,02116, adaptation vs factoriel/classique non confirmée, alias dégrade. C : contre-exemple exact, 9,5 % vs 45,5 % selon calibration. D : 1/9 structurelle, aucun gain référence 4. Aucune adoption générale; V3.2.5 et théorie intactes.
+- [Rapport](research/S78/README_S78.md), [preuves](research/S78/ASSETS.md). Monolithe et théorie intacts.
+
+# Historique — état actuel S77
+
+## S77 — perturbations contrôlées (27 décembre 2026)
+
+- A 0/5, acquisition perturbée et +29 gains sous marges non confirmés; comptage descriptif réparé R1 sans toucher aux prédictions gelées. B 0/6 + 0/3, expansion terminale rare/non estimable au primaire. C 6/6 contrôles mixtes : seule excitation et mesure simultanément complémentaires identifient les trois modèles; erreur de calibration masque 512/512 instabilités. D 1/6 structurelle : même équilibre, différentes réponses. Pas d'adoption, C1/C4/C6 distincts, V3.2.5 et H8 inchangés.
+- [Rapport](research/S77/README_S77.md), [preuves](research/S77/ASSETS.md). Monolithe et théorie intacts.
+
+# Historique — état actuel S76
+
+## S76 — chaos, métrologie et fractales (27 décembre 2026)
+
+- A 0/4 : gain C6+rangs non confirmé, MaxLyapunov positif même sous bruit et non-chaos. B 0/6 : prédiction de phase extensive future, aucun gain général. C : alias exact chaos/reset sur A seule; canal complémentaire détecte 493/512, 15/512 faux rejets; défaut hors challenge donne 493/512 fausses attributions. D 0/8 : dimensions multifractales d'un même système se trouvent des deux côtés de 4, taux tangent indépendant de la dimension. Aucun détecteur ni nouvelle classe adoptés.
+- [Rapport](research/S76/README_S76.md), [preuves](research/S76/ASSETS.md). Monolithe et théorie intacts.
+
+# Historique — état actuel S75
+
+## S75 — nuls, métrologie et qualification (27 décembre 2026)
+
+- H8 dissocie les nuls nommés C7 et l'observabilité C8. A : décisions H7/H8 exactement identiques, couverture 16,67 %, fausses alertes par strate échouées ; B 0/4, 29 champs non supérieurs au simple, C6 local descriptif ; C 4/5, calibration fausse et non-identifiabilité démontrées ; D 0/6, même dimension 4 et dynamiques distinctes. Aucune adoption, référence 4 non universellement justifiée. Les six rubriques dynamiques restent des hypothèses non exclusives.
+- [Rapport](research/S75/README_S75.md), [preuves](research/S75/ASSETS.md). Monolithe et théorie intacts.
+
+# Historique — état actuel S74
+
+## S74 — carte H7, qualification et observables complémentaires (27 décembre 2026)
+
+- Les renommages H4/H5/H7 sont exactement équivalents à entrées et poids identiques. A 0/4 portes, alias confinement/chaos démontré ; B 1/8 porte (ralentissement ET, non transition) ; C-R0 invalidé par défaut d'ordre des colonnes, C-R1 2/4 sur réserve fraîche (acquisition, non spécificité H7). D 29 champs cartographiés et 754 contrôles analytiques. Proposition H8 nul/métrologie séparée non testée. Aucune nouvelle classe, référence universelle ni adoption du monolithe.
+- [Rapport](research/S74/README_S74.md), [preuves](research/S74/ASSETS.md). V3.2.5 R3 et théorie inchangées.
+
+## S73 — observabilité et acquisition complémentaire (27 décembre 2026)
+
+- L'acquisition complémentaire peut lever un alias exact (M) et réduit les erreurs dans les modèles A/C ; A échoue néanmoins sur la précision FPR et C ne confirme que 2/4 critères de référence 4. B : 0/4 portes prospectives, malgré des gains auxiliaires locaux sur chaos/complexité. D : persistance supérieure dans 141/144 comparaisons, une exception Ridge locale non confirmée. Aucun gain universel, nouvelle classe ou seuil 4 établi.
+- [Rapport](research/S73/README_S73.md), [preuves](research/S73/ASSETS.md). V3.2.5 R3 et théorie inchangées.
+
+## S72 — chemins non linéaires, transitions, cadence et contexte (27 décembre 2026)
+- Les chemins contrôlés comportent des détours, contournements et passages censurés : A et B ne démontrent pas de hiérarchie linéaire universelle. A 0/8 portes, 336 batteries principales +36 alias; B 0/4, les graphes dirigés et triplets ne surpassent pas les axes simples, H5 gagne seulement .000004891 contre H4 (marge .005). C 0/4 portes; des cadences différentes effacent ou inversent une orientation et les interactions de triplets peuvent rester invisibles par paire. D trois composites prospectifs non estimables (aucun passage h64 en DEV), et 0/8 équivalences à 4 autour des véritables transitions du contrôle. Aucun nouveau régime, ordre imposé, chaos/complexité ou référence universelle ne sont établis. C4 originale reste intacte; nul est une qualification, non une phase.
+- [Rapport S72](research/S72/README_S72.md); C4 originale, V3.2.5 R3, théorie et tests historiques intacts.
+
+# Historique — état actuel S71
+
+## S71 — complexité, chaos, criticité et nuls (27 décembre 2026)
+- Les 29 champs produisent deux gains confirmatoires locaux dans S71-A pour chaos borné et divergence construite (ExtraTrees), mais aucune classe de chaos autonome ni spécificité T_log démontrée. S71-B-R1 passe 0/4 portes; complexité structurale, débit d'information, criticité et chaos ne forment pas automatiquement un ordre exclusif. S71-C retrouve un gain local H5 de .002392 sur H4, sous sa marge .005 et sans qualification globale du taux de fausses alertes. S71-D-R1 passe 2/10 portes d'équivalence méthodologique locale, pas la précision/calibration; référence 4 non universelle. Les partitions H5 sont différentes, la C4 originelle reste intacte, et nul/qualification n'est pas une phase. L'audit B-R1 précise que les poids quadratiques 4 vs5 ne comparent pas uniquement la topologie. Les limites de récupération après incident sont explicites.
+- [Rapport S71](research/S71/README_S71.md) et [provenance des reprises](research/S71/RECOVERY_INDEX_FR.md); C4 originale, V3.2.5 R3, théorie et tests historiques intacts.
+
+# Historique — état actuel S70
+
+## S70 — rotation, criticité et familles dynamiques (27 décembre 2026)
+- Les banques rotatives synthétiques distinguent confinement, amplification finie, rotation et transition. A valide 2/8 portes sur la reconnaissance d'expansion finie, pas une anticipation du futur; B 0/3 portes de criticité, C ne démontre pas la spécificité des classes ni des directions, D 0/4 portes prospectives et E 0/12. Le banc analytique E montre que 36/48 systèmes bornés amplifient à horizon fini dans la métrique déclarée, et des observations identiques peuvent précéder des confinements différents. Les 29 champs, familles d'estimands et C1–C4 sont étudiés séparément, avec statuts, ajouts/retraits et orientations; aucune nouvelle classe, causalité ou universalité de la référence 4 n'est validée.
+- [Rapport et preuves S70](research/S70/README_S70.md); V3.2.5 R3, théorie et tests historiques intacts.
+
+# Historique — état actuel S69
+
+## S69 — recherche et falsification (27 décembre 2026)
+- Le test principal D échoue à ses trois portes préétablies (0/3) : les 29 champs séparés ne battent pas Katz, l'acquisition complémentaire AB ne bat pas le meilleur capteur fixe B256 à budget égal, et la référence 4/logarithme ne valide pas le gain attendu. Les bancs géométriques et prospectifs confirment les limites de support et du signe; E passe 0/4 portes, A ne certifie pas un taux global de fausses alertes de 5 %. La récupération des quatre lois imposées dans C (12/12 sous-critères) est un contrôle positif du protocole, non une validation physique. Les deux géométries dynamiques construites à D=4 ont des exposants distincts et des signes LB opposés à l'interprétation naïve.
+- [Rapport et preuves S69](research/S69/README_S69.md); V3.2.5 R3, théorie et tests historiques intacts.
+
+# Historique — état actuel S68
+## S68 — V3.2.5 candidate logicielle (27 décembre 2026)
+- Correctifs de résolution non qualifiée, support brut des seuils, import CSV et qualification DEV/HELD.
+- Exact4 : sélection exacte des queues, décision rationnelle bornée, qualification de la masse approximative et du sous-flux. Aucun changement de la formule ni registre.
+- [Rapport technique et contre-audit](docs/s68/README.md). V3.2.4 archivée à l’octet, [commit S67](https://github.com/FindPrint/TLog-Research-Archive/commit/374d81d54ec10747a372d11ef1330cddd9d3e1a7). À cette étape, S66 restait la dernière campagne scientifique; S67 synthèse inchangée.
+
+# Historique — état actuel S67
+## S67 — consolidation documentaire et distribution (27 décembre 2026)
+- V3.2.4 candidate logicielle inchangée, distribuée séparément : [Release](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.4-candidate).
+- S66 reste la dernière campagne scientifique. [Archive historique S66](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/archive-s66-2026-12-27) au commit efae97b.
+- Synthèse scientifique, carte des lignées, proposition de test décisif non exécutée. Aucune adoption scientifique ni suppression de preuve.
+## Dernière campagne : S66
+[Rapport complet](research/S66/README_S66.md). Calibration géométrique, observation, dynamique et contrôle de la moyenne; reconstitution documentée et CI réussie.
+## Historique des entrées antérieures (conservé)
+Les entrées suivantes gardent leur texte et leur ordre historique; ce n'est pas un classement des versions opérationnelles.
+
+# S55-R1 — 26 décembre 2026
+
+[Campagne S55 et restauration documentée](research/S55/README_S55.md) ; [audit V4.4.2](research/S55/README_AUDIT_V442_FR.md). Candidate V3.2.0-S55A récupérée exactement, 107/107 tests historiques de S55 et 65/65 contrôles indépendants d’origine ; voir les preuves R1 et leurs différences. Deux routes exploratoires, aucune adoption physique.
+
+# S54 — 26 décembre 2026
+
+[Campagne S54](research/S54/README_S54.md) : falsification spécifique de C4, contextes/acquisition et WISDM, Ising et portabilité. V3.1.0 et théorie inchangées ; aucune adoption générale. Tests historiques non assouplis.
+
+# S53 — 25–26 décembre 2026
+
+[Campagne S53](research/S53/README_S53.md) : résultats négatifs et améliorations locales, aucune modification des monolithes, diagnostic numérique du rejeu historique S45, profil candidat séparé.
+
+# S52 — 25 décembre 2026
+
+[Campagne S52](research/S52/README_S52.md) : qualification métrologique, géométrie des contradictions, mesure complémentaire, Ising et audit physique indépendant, contextes/ruptures, validation réelle. Aucun changement de V3.1.0 ni de V3.0.1 ; résultats négatifs, incident de rejeu flottant et défaut de référence du gap conservés. Les lots de sauvegarde scellés ont un inventaire détaché explicite, vérifié sans affaiblir les anciennes règles.
+
+# S51-R1 — 25 décembre 2026, reprise des preuves
+
+261/262 pièces originales récupérées à l’octet près. La télémétrie des scans natifs est régénérée séparément ; résultats scientifiques inchangés. Voir [rapport S51](research/S51/README_S51.md).
+
+# S51 — 25 décembre 2026
+
+[Campagne S51](research/S51/README_S51.md) : métrologie, invariances, abstention, falsification multi-budgets, Ising, BUT PPG. V3.1.0 candidate de métadonnées D1 uniquement; 101 tests logiciels; aucune adoption scientifique générale.
+
+# S50 — 25 décembre 2026
+
+[Campagne S50](research/S50/README_S50.md) : falsification des contrastes, qualification de C4, abstention et ruptures. Aucun changement du monolithe V3.0.1.
+
+# S49 — 25 décembre 2026
+
+[Campagne S49](research/S49/README_S49.md) : contradictions dynamiques, qualification de l’information et validation externe. Aucune modification opérationnelle du monolithe V3.0.1.
+
+# S48 — 25 décembre 2026
+
+[Campagne S48](research/S48/README_S48.md) : C4, loupe, contextes, mesures réelles, ruptures, Ising, portabilité. V3.0.1 reste intact, aucun changement de version du moteur.
+
+# S47 — 24 décembre 2026
+
+V3.0.1 candidate unique : qualification du conflit de voisinage LB, tests intégrés et audit indépendant passés; campagnes de segmentation, contexte, C4, géométrie, Ising et nuls séparées. Aucune adoption scientifique générale. Le contrôle CI historique S45 reste strict; collecte diagnostic proposée. [Rapport](research/S47/README_S47.md).
+
+# S46 — 24 décembre 2026
+
+V3.0 candidate unique (F1/F2/F3, multi-axes, loupe), deux réparations PCA, qualification d’entrées/sorties, résultats positifs et négatifs indépendants. Aucune adoption d’une loi universelle. Les onze sources antérieures et la théorie ne changent pas.
+
+# Journal des jalons / Milestones
+
+Ce journal documentaire n'est pas une publication de nouvelle version des moteurs, ni une réanalyse des données. Les historiques détaillés et conditions d'expérience restent la référence.
+
+| Jalon | Documentation primaire |
+|---|---|
+| S45-PUBLIC | Refonte de navigation, index machine-lisible et distinction des niveaux de preuve ; aucune modification des moteurs |
+| S45 | [Information conditionnelle, relations, gardes numériques](research/S45/README_S45.md) ; Universel V2.6.1 et Blackbox V7.1 candidates |
+| S44 | [Géométrie des réponses et consolidation](research/S44/README_S44.md) ; Universel V2.6 et Blackbox V7 candidates |
+| S43 | [Audit des 29 champs et C4](research/S43/README_S43.md) ; Universel V2.5.5 candidate et originales supplémentaires |
+| S42 | [Qualification des contradictions](research/S42/README_S42.md) |
+| S41 | [Calibration, faux positifs, identifiabilité](research/S41/README_S41.md) |
+| S40 | [Audit Voie 3 corrigée](research/S40/README_S40.md) ; Blackbox R2 |
+| S39 | [Audit Blackbox original](research/S39/AUDIT_VOIE3_FR.md), [notes cumulatives](research/S39/TLog_Recherche_Notes_Cumulatives_S39_Public.md) |
+| S38 | [Atlas des invariances](research/S38/TLog_Recherche_Notes_Cumulatives_S38.md) |
+| S01–S37 | [Historique et archives d'audit](experiments/README.md) ; [notes S37](research/S37/TLog_Recherche_Notes_Cumulatives_S37.md) |
+| F01–F13 | [Synthèse historique dans les notes cumulatives S45](research/S45/TLog_Recherche_Notes_Cumulatives_S45_Public.md) ; disponibilité des fichiers de campagne d'origine non établie |
+
+Les [instructions historiques avant refonte](provenance/S66/navigation/docs/historique/README.md) sont conservées textuellement.
+
+# S56 — 26 décembre 2026, métrologie multiscalaire
+
+V3.2.0 candidate et V3.1.0 référence préservées à l’octet près; 107/107 nouveaux tests complets de V3.2.0. Qualification de croissance locale, falsification instrument/latent, acquisition complémentaire, étude indépendante HAR70+, Ising classique/quantique et témoin analytique. Pas de nouveau détecteur adopté ni de nouvelle classe. [Rapport](research/S56/README_S56.md).
+
+# S57 — 26 décembre 2026, V3.2.1 candidate
+
+Qualification de 29 champs, distinction native/F3, support exact multi-flux, paliers numériques et garde de support. 134/134 tests et 5 220/5 220 champs bruts exacts. Pas de modification des textes théoriques ni de validation physique générale. [Rapport](research/S57/README_S57.md).
+
+# S58 — 26 décembre 2026, qualification et information observable
+
+A 0/4, B 0/4, C 2/12 (acquisition complémentaire fixe seulement), D 0/8. Pas de nouveau détecteur ni nouvelle version. Reprise du cloud auditée. [Rapport](research/S58/README_S58.md).
+
+# S59 — 26 décembre 2026, fondation conditionnelle et dimensions
+
+Le lien canonique conditionnel et les contrôles géométriques sont documentés; les limites de la référence 4 dans les données observées, les tests physiques et les résultats négatifs sont conservés. Pas de nouvelle version du monolithe. [Rapport](research/S59/README_S59.md).
+
+# S60 — 26 décembre 2026, refonte technique et audit scientifique
+
+V3.2.2 (725797 octets) : legacy archivé, déminification et stdout JSON strict. 132/132 tests actifs et parité 135/135 ; audit indépendant. Couplage physique, Theiler, support temporel, Cohen-d et comparateurs ciblés testés séparément; aucune adoption physique. [Rapport](research/S60/README_S60.md).
+
+# S61 — 26 décembre 2026, sécurité numérique et contrat prospectif
+
+V3.2.3 : moments centraux fusionnables, fenêtre Theiler optionnelle et cutoff explicite, 144/144 tests actifs, audit indépendant. Les représentations intra-niveau et le couplage physique sont étudiés séparément. [Rapport](research/S61/README_S61.md).
+
+# S62 — 26 décembre 2026
+
+V3.2.4 : correction Theiler F3 D2 en slots originaux et séparation métrologique opt-in. 158/158 tests logiciels; ni nouveau détecteur ni changement de théorie. [Rapport](research/S62/README_S62.md).
+
+## S63-P — 26 décembre 2026
+
+Pilote exploratoire court/moyen/long et deux orientations de mesure, 180 groupes, 1080 batteries, 132 modèles, aucune modification de V3.2.4. [Rapport](research/S63/README_S63_PILOT.md).
+
+## S64 — 26 décembre 2026, tomographie temporelle
+
+Six volets expérimentaux distincts, 13 990 contrôles logiciels du prototype séparé, nouvelles données physiques simulées et réelles. V3.2.4 inchangée, aucune adoption scientifique. [Rapport](research/S64/README_S64.md).
+
+## S65 — 27 décembre 2026, acquisition hydraulique complémentaire
+
+Expériences ciblées à horizons différents, benchmark physique SKAB et témoin analytique. V3.2.4 inchangée. [Rapport](research/S65/README_S65.md).
+
+## S66 — 27 décembre 2026
+
+Dimension géométrique, observation, dynamique et moyenne temporelle. Reconstitution documentée après interruption cloud. [Rapport](research/S66/README_S66.md). Monolithe V3.2.4 inchangé.

@@ -1,9 +1,17 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S88. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S89. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
-**Nouveau monolithe de travail V3.3.0 candidate :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
+**V3.3.1 candidate technique (S89) :** [TLog_V3_3_1_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s89-joint-observation-metrology-evidence/TLog_V3_3_1_Universel_Candidate.py) · interface conjointe optionnelle, pas une validation physique. [Audit](research/S89/README_S89.md).
+
+**Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S89 — qualification des interactions conjointes et métrologie
+
+S89 : A 1/6 et 2/6 sur deux corpus de mouvement (chronologie utile localement, ordre latent ne retrouve pas le temps) ; B 5/9 surtout métrologie ; C 5/6 + structure (nul global non qualifié) ; D gain F3 local sur un témoin sans référence universelle. V3.3.1 candidate technique : contrat conjoint, rapports agrégés, 223/223 tests intégrés, non promue. Théorie et moteur scientifique gelés.
+
+[Rapport S89](research/S89/README_S89.md) · [Archives](research/S89/ASSETS.md).
 
 ## S88 — relations conjointes et transversal cellulaire
 

@@ -1,3 +1,7 @@
+# État S89 — lignées et usages
+
+V3.2.5-S68 demeure la candidate active. V3.3.0 reste référence de calcul des expériences S89. V3.3.1 est une candidate technique de travail autonome, non promue. [TLog_V3_3_1_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s89-joint-observation-metrology-evidence/TLog_V3_3_1_Universel_Candidate.py) SHA-256 `d95968f81a00e131637c7fe67a3114dbab33e7675578b62410f9eb4218ccb95c`. [Rapport](../research/S89/README_S89.md).
+
 # Versions et usages — S67
 **Une seule candidate moderne active : V3.2.5-S68**, [monolithe](../TLog_V3_2_5_Universel_Candidate.py) · [release prévue](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/v3.2.5-candidate) · [guide](current/GUIDE_V3_2_5_FR.md). SHA-256 e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc. Correctifs techniques documentés dans [S68](s68/README.md); S66 reste le dernier test scientifique, S67 consolidation. Aucune adoption physique.
 
