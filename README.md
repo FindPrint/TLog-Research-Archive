@@ -1,9 +1,15 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée sur cette branche : S86 (S85/S86 en attente de fusion). [Consolidation documentaire : S67](docs/s67/README.md).**
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S87. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **Nouveau monolithe de travail V3.3.0 candidate :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S87 — transversal et longitudinal (ECG)
+
+S87 : A 0/6 (prédiction RR externe), B 0/12 descriptif et 2/12 prospectif contre un modèle local mais battus par la prévalence DEV seule, C 4/6 (ordre latent conditionnel à une ancre, pas une horloge). Le transversal peut porter une information géométrique ; pas de diagnostic, de gain universel, de démonstration de 4 ni de nouveau monolithe.
+
+[Rapport S87](research/S87/README_S87.md) · [Archives](research/S87/ASSETS.md) · [Carte 1D–10D](research/S87/C_identifiability/CARTE_PSEUDOTEMPS_S87_C.png).
 
 ## S86 — atlas dimensionnel 1D–10D
 

@@ -1,6 +1,10 @@
+# Releases — S87
+
+[Preuves S87](../research/S87/ASSETS.md) · [Release S87](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s87-transverse-longitudinal-ecg-evidence) après réussite des contrôles et fusion. [Conservation S86](s87/PRESERVATION_S86.json).
+
 # Releases — S86
 
-[Preuves S86](../research/S86/ASSETS.md), tag prévu `s86-dimensional-atlas-evidence` uniquement après fusion vérifiée. La PR S85 reste en attente. [Conservation de la branche S85](s86/PRESERVATION_S85.json).
+[Preuves S86](../research/S86/ASSETS.md), [Release S86 publiée](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s86-dimensional-atlas-evidence) et [S85 publiée](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s85-linear-nonlinear-regime-organization-evidence), contrôles PR/main/tag réussis. [Conservation de la branche S85](s86/PRESERVATION_S85.json).
 
 # Releases — S85
 

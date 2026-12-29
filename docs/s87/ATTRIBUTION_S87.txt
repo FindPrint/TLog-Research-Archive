@@ -1,0 +1,16 @@
+Sources et attribution des données (bases publiques, ODC-BY 1.0):
+https://opendatacommons.org/licenses/by/1-0/
+
+LTAFDB: George Moody et Steven Swiryn, Long Term AF Database, v1.0.0.
+https://doi.org/10.13026/C2QG6Q
+https://physionet.org/content/ltafdb/1.0.0/
+Petrutiu S, Sahakian AV, Swiryn S. Europace 9:466-470 (2007).
+Annotations de référence atr : MEDICALgorithmics Ltd, Varsovie, coordination Michal Tadeusiak.
+
+AFDB: George Moody et Roger Mark, MIT-BIH Atrial Fibrillation Database, v1.0.0.
+https://doi.org/10.13026/C2MW2D
+https://physionet.org/content/afdb/1.0.0/
+Moody GB, Mark RG. Computers in Cardiology 10:227-230 (1983).
+
+PhysioNet : Pollard T et al., Nature Health (2026), doi:10.1038/s44360-026-00096-z.
+Conversion S87 : intervalles RR calculés à partir des positions des battements détectés .qrs; annotations de rythme .atr distinctes. Les autres marqueurs .qrs n'entrent pas dans les prédicteurs. Les bases originales et leurs éventuelles limitations restent décrites sur PhysioNet. Les CSV ne constituent pas des données ECG brutes.
