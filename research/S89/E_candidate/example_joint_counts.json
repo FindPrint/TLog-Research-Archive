@@ -1,0 +1,108 @@
+{
+  "fluxes": [
+    {
+      "name": "A",
+      "group": "demo",
+      "unit": "m",
+      "sample_ids": [
+        "row-1",
+        "row-2",
+        "row-3",
+        "row-4"
+      ],
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "acquisition_id": "acq1",
+      "acquired_count": 4
+    },
+    {
+      "name": "C",
+      "group": "demo",
+      "unit": "s",
+      "sample_ids": [
+        "row-1",
+        "row-2",
+        "row-3",
+        "row-4"
+      ],
+      "values": [
+        2,
+        5,
+        null,
+        4
+      ],
+      "acquisition_id": "acq2",
+      "acquired_count": 4
+    },
+    {
+      "name": "F",
+      "group": "demo",
+      "unit": "V",
+      "sample_ids": [
+        "row-1",
+        "row-2",
+        "row-3",
+        "row-4"
+      ],
+      "values": [
+        1,
+        4,
+        2,
+        7
+      ],
+      "acquisition_id": "acq3",
+      "acquired_count": 4
+    },
+    {
+      "name": "Y",
+      "group": "demo",
+      "unit": "Pa",
+      "sample_ids": [
+        "row-1",
+        "row-2",
+        "row-3",
+        "row-4"
+      ],
+      "values": [
+        9,
+        4,
+        6,
+        3
+      ],
+      "acquisition_id": "acq4",
+      "acquired_count": 4
+    }
+  ],
+  "pairs": [],
+  "joint_sets": [
+    {
+      "name": "all_roles_min3",
+      "axis": "A",
+      "target": "Y",
+      "controls": [
+        "C"
+      ],
+      "fluxes": [
+        "F"
+      ],
+      "min_common_valid": 3
+    },
+    {
+      "name": "all_roles_min4",
+      "axis": "A",
+      "target": "Y",
+      "controls": [
+        "C"
+      ],
+      "fluxes": [
+        "F"
+      ],
+      "min_common_valid": 4
+    }
+  ],
+  "report_scope": "counts_only"
+}

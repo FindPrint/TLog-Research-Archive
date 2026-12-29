@@ -1,0 +1,42 @@
+{
+  "assertions": {
+    "aggregate_cli_count": 1,
+    "aggregate_cli_nonindependence": 1,
+    "aggregate_cli_redaction": 12,
+    "input_preserved": 1,
+    "joint_cli_pair_trap": 1,
+    "legacy_cli_byte_equivalence": 1,
+    "legacy_random_api_byte_equivalence": 128,
+    "ordinary_29_fields": 24,
+    "ordinary_battery_byte_equivalence": 24,
+    "random_flux_order": 128,
+    "random_missing": 1716,
+    "random_row_slots": 2200,
+    "random_support": 768,
+    "resource_budget": 1,
+    "source_parent_preserved": 1,
+    "standalone_no_source_modification": 1,
+    "strict_cli_error_no_stdout": 6,
+    "strict_cli_exit": 11,
+    "strict_cli_output_no_stdout": 1,
+    "strict_cli_stderr": 4,
+    "strict_cli_stdout": 4,
+    "strict_file_json": 1,
+    "tension_formula": 28,
+    "theory_registry": 4
+  },
+  "assertions_total": 5067,
+  "candidate_sha256": "d95968f81a00e131637c7fe67a3114dbab33e7675578b62410f9eb4218ccb95c",
+  "details": {
+    "pair_trap_cli": {
+      "joint_common": 0,
+      "pair_common": [
+        60
+      ],
+      "pair_count": 20
+    }
+  },
+  "parent_sha256": "84c16c692388d04fad579948d0175fc4196bce2de90a50ff9f64230eda9bfbb3",
+  "scope": "software contracts, no scientific validity claimed",
+  "status": "PASS"
+}
