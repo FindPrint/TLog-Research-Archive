@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S91. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S92. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **V3.4.0 candidate technique (S91) :** [TLog_V3_4_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s91-h8-response-architecture-evidence/TLog_V3_4_0_Universel_Candidate.py) · Correction technique vérifiée, pas une validation physique. [Audit](research/S91/README_S91.md).
 
@@ -10,6 +10,12 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S92 — signatures multiflux et multi-échelles
+
+S92 étudie simultanément axe, cible, contrôles et flux, signatures séparées des 29 estimateurs et C1–C8 aux trois échelles. A 4/7 localement avec rétroaction instable; B 0/4 et C3 piste descriptive; C 0/15 faute d’événements suffisants; D 0/18 références et succès local d’une réponse mesurée indépendamment. Audit E 75 contrôles et prototype descriptif externe. V3.4.0 gelée, aucune nouvelle promotion; F témoins exacts.
+
+[Rapport S92](research/S92/README_S92.md) · [Archives](research/S92/ASSETS.md).
 
 ## S91 — architecture H8 et métrologie des réponses
 

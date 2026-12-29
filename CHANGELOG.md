@@ -1,3 +1,9 @@
+# S92 — 29 décembre 2026
+
+S92 étudie simultanément axe, cible, contrôles et flux, signatures séparées des 29 estimateurs et C1–C8 aux trois échelles. A 4/7 localement avec rétroaction instable; B 0/4 et C3 piste descriptive; C 0/15 faute d’événements suffisants; D 0/18 références et succès local d’une réponse mesurée indépendamment. Audit E 75 contrôles et prototype descriptif externe. V3.4.0 gelée, aucune nouvelle promotion; F témoins exacts.
+
+[Rapport](research/S92/README_S92.md). Moteur gelé des expériences et théorie inchangés.
+
 # S91 — 29 décembre 2026
 
 V3.4.0 candidate recentre le parcours H8 sur les 29 estimateurs, C7 nuls et C8 observabilité; C1/C4 n’inventent aucune mesure externe. A 0/7 portes, B 0/4, C 2/6 sur chacun des dispositifs, D transferts hors modèle échoués malgré 24 comparaisons relatives favorables. Pas de validation universelle ni changement du monolithe scientifique gelé. Les deux textes théoriques et originaux sont préservés.

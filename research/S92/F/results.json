@@ -1,0 +1,691 @@
+{
+  "assertions": 15056,
+  "cases": {
+    "oriented": {
+      "X": "1/4",
+      "Y": "1/4",
+      "difference": "0",
+      "duplicate_X": "1/4",
+      "pair": "0",
+      "sum": "1/4",
+      "truth": "0100"
+    },
+    "xor": {
+      "X": "1/2",
+      "Y": "1/2",
+      "difference": "0",
+      "duplicate_X": "1/2",
+      "pair": "0",
+      "sum": "0",
+      "truth": "0110"
+    }
+  },
+  "causal_twin": {
+    "cases": 34,
+    "details": [
+      {
+        "do_x": 0,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "0",
+        "prob_y1_A": "0",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 1,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "0",
+        "prob_y1_A": "1",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 0,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "1/16",
+        "prob_y1_A": "1/16",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 1,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "1/16",
+        "prob_y1_A": "15/16",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 0,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "1/8",
+        "prob_y1_A": "1/8",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 1,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "1/8",
+        "prob_y1_A": "7/8",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 0,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "3/16",
+        "prob_y1_A": "3/16",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 1,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "3/16",
+        "prob_y1_A": "13/16",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 0,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "1/4",
+        "prob_y1_A": "1/4",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 1,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "1/4",
+        "prob_y1_A": "3/4",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 0,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "5/16",
+        "prob_y1_A": "5/16",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 1,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "5/16",
+        "prob_y1_A": "11/16",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 0,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "3/8",
+        "prob_y1_A": "3/8",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 1,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "3/8",
+        "prob_y1_A": "5/8",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 0,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "7/16",
+        "prob_y1_A": "7/16",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 1,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "7/16",
+        "prob_y1_A": "9/16",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 0,
+        "interventional_equal": true,
+        "observable_equal": true,
+        "p": "1/2",
+        "prob_y1_A": "1/2",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 1,
+        "interventional_equal": true,
+        "observable_equal": true,
+        "p": "1/2",
+        "prob_y1_A": "1/2",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 0,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "9/16",
+        "prob_y1_A": "9/16",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 1,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "9/16",
+        "prob_y1_A": "7/16",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 0,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "5/8",
+        "prob_y1_A": "5/8",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 1,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "5/8",
+        "prob_y1_A": "3/8",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 0,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "11/16",
+        "prob_y1_A": "11/16",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 1,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "11/16",
+        "prob_y1_A": "5/16",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 0,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "3/4",
+        "prob_y1_A": "3/4",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 1,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "3/4",
+        "prob_y1_A": "1/4",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 0,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "13/16",
+        "prob_y1_A": "13/16",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 1,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "13/16",
+        "prob_y1_A": "3/16",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 0,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "7/8",
+        "prob_y1_A": "7/8",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 1,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "7/8",
+        "prob_y1_A": "1/8",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 0,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "15/16",
+        "prob_y1_A": "15/16",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 1,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "15/16",
+        "prob_y1_A": "1/16",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 0,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "1",
+        "prob_y1_A": "1",
+        "prob_y1_B": "1/2"
+      },
+      {
+        "do_x": 1,
+        "interventional_equal": false,
+        "observable_equal": true,
+        "p": "1",
+        "prob_y1_A": "0",
+        "prob_y1_B": "1/2"
+      }
+    ],
+    "distinct": 32
+  },
+  "collider": {
+    "condition_Z0": "perfect concordance",
+    "condition_Z1": "perfect opposition",
+    "unconditional_XY_independent": true
+  },
+  "context_null": {
+    "conditional_assignments": 1,
+    "conditional_p": "1",
+    "global_assignments": 12870,
+    "global_extreme": 2,
+    "global_p": "1/6435",
+    "observed_stat": "1",
+    "reason": "all observations fixed within context"
+  },
+  "truth_tables": [
+    {
+      "X": "0",
+      "Y": "0",
+      "difference": "0",
+      "duplicate_X": "0",
+      "pair": "0",
+      "sum": "0",
+      "truth": "0000"
+    },
+    {
+      "X": "1/4",
+      "Y": "1/4",
+      "difference": "1/4",
+      "duplicate_X": "1/4",
+      "pair": "0",
+      "sum": "0",
+      "truth": "0001"
+    },
+    {
+      "X": "1/4",
+      "Y": "1/4",
+      "difference": "0",
+      "duplicate_X": "1/4",
+      "pair": "0",
+      "sum": "1/4",
+      "truth": "0010"
+    },
+    {
+      "X": "0",
+      "Y": "1/2",
+      "difference": "1/4",
+      "duplicate_X": "0",
+      "pair": "0",
+      "sum": "1/4",
+      "truth": "0011"
+    },
+    {
+      "X": "1/4",
+      "Y": "1/4",
+      "difference": "0",
+      "duplicate_X": "1/4",
+      "pair": "0",
+      "sum": "1/4",
+      "truth": "0100"
+    },
+    {
+      "X": "1/2",
+      "Y": "0",
+      "difference": "1/4",
+      "duplicate_X": "1/2",
+      "pair": "0",
+      "sum": "1/4",
+      "truth": "0101"
+    },
+    {
+      "X": "1/2",
+      "Y": "1/2",
+      "difference": "0",
+      "duplicate_X": "1/2",
+      "pair": "0",
+      "sum": "0",
+      "truth": "0110"
+    },
+    {
+      "X": "1/4",
+      "Y": "1/4",
+      "difference": "1/4",
+      "duplicate_X": "1/4",
+      "pair": "0",
+      "sum": "0",
+      "truth": "0111"
+    },
+    {
+      "X": "1/4",
+      "Y": "1/4",
+      "difference": "1/4",
+      "duplicate_X": "1/4",
+      "pair": "0",
+      "sum": "0",
+      "truth": "1000"
+    },
+    {
+      "X": "1/2",
+      "Y": "1/2",
+      "difference": "0",
+      "duplicate_X": "1/2",
+      "pair": "0",
+      "sum": "0",
+      "truth": "1001"
+    },
+    {
+      "X": "1/2",
+      "Y": "0",
+      "difference": "1/4",
+      "duplicate_X": "1/2",
+      "pair": "0",
+      "sum": "1/4",
+      "truth": "1010"
+    },
+    {
+      "X": "1/4",
+      "Y": "1/4",
+      "difference": "0",
+      "duplicate_X": "1/4",
+      "pair": "0",
+      "sum": "1/4",
+      "truth": "1011"
+    },
+    {
+      "X": "0",
+      "Y": "1/2",
+      "difference": "1/4",
+      "duplicate_X": "0",
+      "pair": "0",
+      "sum": "1/4",
+      "truth": "1100"
+    },
+    {
+      "X": "1/4",
+      "Y": "1/4",
+      "difference": "0",
+      "duplicate_X": "1/4",
+      "pair": "0",
+      "sum": "1/4",
+      "truth": "1101"
+    },
+    {
+      "X": "1/4",
+      "Y": "1/4",
+      "difference": "1/4",
+      "duplicate_X": "1/4",
+      "pair": "0",
+      "sum": "0",
+      "truth": "1110"
+    },
+    {
+      "X": "0",
+      "Y": "0",
+      "difference": "0",
+      "duplicate_X": "0",
+      "pair": "0",
+      "sum": "0",
+      "truth": "1111"
+    }
+  ],
+  "window_latency": {
+    "all_ordered_pairs": {
+      "a_before": 842,
+      "b_before": 842,
+      "equal": 80
+    },
+    "grid": [
+      {
+        "lag": 0,
+        "q": "1/8",
+        "w": 8
+      },
+      {
+        "lag": 1,
+        "q": "1/4",
+        "w": 8
+      },
+      {
+        "lag": 2,
+        "q": "3/8",
+        "w": 8
+      },
+      {
+        "lag": 3,
+        "q": "1/2",
+        "w": 8
+      },
+      {
+        "lag": 4,
+        "q": "5/8",
+        "w": 8
+      },
+      {
+        "lag": 5,
+        "q": "3/4",
+        "w": 8
+      },
+      {
+        "lag": 6,
+        "q": "7/8",
+        "w": 8
+      },
+      {
+        "lag": 1,
+        "q": "1/8",
+        "w": 16
+      },
+      {
+        "lag": 3,
+        "q": "1/4",
+        "w": 16
+      },
+      {
+        "lag": 5,
+        "q": "3/8",
+        "w": 16
+      },
+      {
+        "lag": 7,
+        "q": "1/2",
+        "w": 16
+      },
+      {
+        "lag": 9,
+        "q": "5/8",
+        "w": 16
+      },
+      {
+        "lag": 11,
+        "q": "3/4",
+        "w": 16
+      },
+      {
+        "lag": 13,
+        "q": "7/8",
+        "w": 16
+      },
+      {
+        "lag": 3,
+        "q": "1/8",
+        "w": 32
+      },
+      {
+        "lag": 7,
+        "q": "1/4",
+        "w": 32
+      },
+      {
+        "lag": 11,
+        "q": "3/8",
+        "w": 32
+      },
+      {
+        "lag": 15,
+        "q": "1/2",
+        "w": 32
+      },
+      {
+        "lag": 19,
+        "q": "5/8",
+        "w": 32
+      },
+      {
+        "lag": 23,
+        "q": "3/4",
+        "w": 32
+      },
+      {
+        "lag": 27,
+        "q": "7/8",
+        "w": 32
+      },
+      {
+        "lag": 7,
+        "q": "1/8",
+        "w": 64
+      },
+      {
+        "lag": 15,
+        "q": "1/4",
+        "w": 64
+      },
+      {
+        "lag": 23,
+        "q": "3/8",
+        "w": 64
+      },
+      {
+        "lag": 31,
+        "q": "1/2",
+        "w": 64
+      },
+      {
+        "lag": 39,
+        "q": "5/8",
+        "w": 64
+      },
+      {
+        "lag": 47,
+        "q": "3/4",
+        "w": 64
+      },
+      {
+        "lag": 55,
+        "q": "7/8",
+        "w": 64
+      },
+      {
+        "lag": 15,
+        "q": "1/8",
+        "w": 128
+      },
+      {
+        "lag": 31,
+        "q": "1/4",
+        "w": 128
+      },
+      {
+        "lag": 47,
+        "q": "3/8",
+        "w": 128
+      },
+      {
+        "lag": 63,
+        "q": "1/2",
+        "w": 128
+      },
+      {
+        "lag": 79,
+        "q": "5/8",
+        "w": 128
+      },
+      {
+        "lag": 95,
+        "q": "3/4",
+        "w": 128
+      },
+      {
+        "lag": 111,
+        "q": "7/8",
+        "w": 128
+      },
+      {
+        "lag": 31,
+        "q": "1/8",
+        "w": 256
+      },
+      {
+        "lag": 63,
+        "q": "1/4",
+        "w": 256
+      },
+      {
+        "lag": 95,
+        "q": "3/8",
+        "w": 256
+      },
+      {
+        "lag": 127,
+        "q": "1/2",
+        "w": 256
+      },
+      {
+        "lag": 159,
+        "q": "5/8",
+        "w": 256
+      },
+      {
+        "lag": 191,
+        "q": "3/4",
+        "w": 256
+      },
+      {
+        "lag": 223,
+        "q": "7/8",
+        "w": 256
+      }
+    ],
+    "same_threshold": {
+      "a_before": 105,
+      "b_before": 105,
+      "equal": 42
+    },
+    "short_vs_long": {
+      "a_before": 659,
+      "b_before": 57,
+      "equal": 19
+    },
+    "true_simultaneous": true
+  }
+}

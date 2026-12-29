@@ -1,0 +1,398 @@
+{
+  "fixtures": {
+    "clock_mismatch": {
+      "joint_count": null,
+      "joint_status": "REFUSED_NO_QUALIFIED_ALIGNMENT",
+      "null_status": "NOT_EVALUATED_UNQUALIFIED_ALIGNMENT",
+      "roles": {},
+      "windows": []
+    },
+    "external_mask_mismatch": {
+      "joint_count": 64,
+      "joint_status": "AVAILABLE_JOINT_SUPPORT_ONLY",
+      "null_status": "REFUSED_EXTERNAL_JOINT_REFERENCE",
+      "roles": {
+        "x": {
+          "H8_reports": [],
+          "absent": 0,
+          "missing": 0,
+          "offgrid": 0,
+          "valid": 64
+        },
+        "y": {
+          "H8_reports": [],
+          "absent": 0,
+          "missing": 0,
+          "offgrid": 0,
+          "valid": 64
+        }
+      },
+      "windows": [
+        {
+          "joint_comparison_status": "COMPLETE_GRID_DESCRIPTIVE_SUPPORT_ONLY",
+          "n_grid_slots": 32,
+          "n_joint_grid_valid": 32,
+          "name": "micro",
+          "no_interpolation_or_compaction": true,
+          "role_integrity_status": "DECLARED_ROLES_ONLY_LINEAGE_NOT_VERIFIED",
+          "start": 0,
+          "stop": 32
+        }
+      ]
+    },
+    "four": {
+      "joint_count": 64,
+      "joint_status": "AVAILABLE_JOINT_SUPPORT_ONLY",
+      "null_status": "NOT_REQUESTED",
+      "roles": {
+        "axis_signal": {
+          "H8_reports": [
+            {
+              "available_fields": 0,
+              "name": "micro",
+              "rank_count": 0,
+              "status": "REFUSED_PREFLIGHT"
+            },
+            {
+              "available_fields": 13,
+              "name": "meso",
+              "rank_count": 0,
+              "status": "AVAILABLE_DESCRIPTIVE"
+            },
+            {
+              "available_fields": 17,
+              "name": "macro",
+              "rank_count": 0,
+              "status": "AVAILABLE_DESCRIPTIVE"
+            }
+          ],
+          "absent": 0,
+          "missing": 0,
+          "offgrid": 32,
+          "valid": 32
+        },
+        "control": {
+          "H8_reports": [
+            {
+              "available_fields": 0,
+              "name": "micro",
+              "rank_count": 0,
+              "status": "REFUSED_PREFLIGHT"
+            },
+            {
+              "available_fields": 13,
+              "name": "meso",
+              "rank_count": 0,
+              "status": "AVAILABLE_DESCRIPTIVE"
+            },
+            {
+              "available_fields": 17,
+              "name": "macro",
+              "rank_count": 0,
+              "status": "AVAILABLE_DESCRIPTIVE"
+            }
+          ],
+          "absent": 0,
+          "missing": 0,
+          "offgrid": 32,
+          "valid": 32
+        },
+        "x": {
+          "H8_reports": [
+            {
+              "available_fields": 0,
+              "name": "micro",
+              "rank_count": 0,
+              "status": "REFUSED_PREFLIGHT"
+            },
+            {
+              "available_fields": 13,
+              "name": "meso",
+              "rank_count": 0,
+              "status": "AVAILABLE_DESCRIPTIVE"
+            },
+            {
+              "available_fields": 17,
+              "name": "macro",
+              "rank_count": 0,
+              "status": "AVAILABLE_DESCRIPTIVE"
+            }
+          ],
+          "absent": 0,
+          "missing": 0,
+          "offgrid": 32,
+          "valid": 32
+        },
+        "y": {
+          "H8_reports": [
+            {
+              "available_fields": 0,
+              "name": "micro",
+              "rank_count": 0,
+              "status": "REFUSED_PREFLIGHT"
+            },
+            {
+              "available_fields": 14,
+              "name": "meso",
+              "rank_count": 0,
+              "status": "AVAILABLE_DESCRIPTIVE"
+            },
+            {
+              "available_fields": 18,
+              "name": "macro",
+              "rank_count": 0,
+              "status": "AVAILABLE_DESCRIPTIVE"
+            }
+          ],
+          "absent": 0,
+          "missing": 0,
+          "offgrid": 32,
+          "valid": 32
+        }
+      },
+      "windows": [
+        {
+          "joint_comparison_status": "COMPLETE_GRID_DESCRIPTIVE_SUPPORT_ONLY",
+          "n_grid_slots": 16,
+          "n_joint_grid_valid": 16,
+          "name": "micro",
+          "no_interpolation_or_compaction": true,
+          "role_integrity_status": "DECLARED_ROLES_ONLY_LINEAGE_NOT_VERIFIED",
+          "start": 0,
+          "stop": 16
+        },
+        {
+          "joint_comparison_status": "COMPLETE_GRID_DESCRIPTIVE_SUPPORT_ONLY",
+          "n_grid_slots": 24,
+          "n_joint_grid_valid": 24,
+          "name": "meso",
+          "no_interpolation_or_compaction": true,
+          "role_integrity_status": "DECLARED_ROLES_ONLY_LINEAGE_NOT_VERIFIED",
+          "start": 0,
+          "stop": 24
+        },
+        {
+          "joint_comparison_status": "COMPLETE_GRID_DESCRIPTIVE_SUPPORT_ONLY",
+          "n_grid_slots": 32,
+          "n_joint_grid_valid": 32,
+          "name": "macro",
+          "no_interpolation_or_compaction": true,
+          "role_integrity_status": "DECLARED_ROLES_ONLY_LINEAGE_NOT_VERIFIED",
+          "start": 0,
+          "stop": 32
+        }
+      ]
+    },
+    "three": {
+      "joint_count": 32,
+      "joint_status": "AVAILABLE_JOINT_SUPPORT_ONLY",
+      "null_status": "NOT_REQUESTED",
+      "roles": {
+        "c": {
+          "H8_reports": [
+            {
+              "available_fields": 0,
+              "name": "micro",
+              "rank_count": 0,
+              "status": "REFUSED_PREFLIGHT"
+            },
+            {
+              "available_fields": 0,
+              "name": "meso",
+              "rank_count": 0,
+              "status": "REFUSED_PREFLIGHT"
+            },
+            {
+              "available_fields": 0,
+              "name": "macro",
+              "rank_count": 0,
+              "status": "REFUSED_PREFLIGHT"
+            }
+          ],
+          "absent": 32,
+          "missing": 0,
+          "offgrid": 0,
+          "valid": 32
+        },
+        "x": {
+          "H8_reports": [
+            {
+              "available_fields": 0,
+              "name": "micro",
+              "rank_count": 0,
+              "status": "REFUSED_PREFLIGHT"
+            },
+            {
+              "available_fields": 22,
+              "name": "meso",
+              "rank_count": 0,
+              "status": "AVAILABLE_DESCRIPTIVE"
+            },
+            {
+              "available_fields": 26,
+              "name": "macro",
+              "rank_count": 0,
+              "status": "AVAILABLE_DESCRIPTIVE"
+            }
+          ],
+          "absent": 0,
+          "missing": 0,
+          "offgrid": 0,
+          "valid": 64
+        },
+        "y": {
+          "H8_reports": [
+            {
+              "available_fields": 0,
+              "name": "micro",
+              "rank_count": 0,
+              "status": "REFUSED_PREFLIGHT"
+            },
+            {
+              "available_fields": 0,
+              "name": "meso",
+              "rank_count": 0,
+              "status": "REFUSED_PREFLIGHT"
+            },
+            {
+              "available_fields": 0,
+              "name": "macro",
+              "rank_count": 0,
+              "status": "REFUSED_PREFLIGHT"
+            }
+          ],
+          "absent": 0,
+          "missing": 1,
+          "offgrid": 0,
+          "valid": 63
+        }
+      },
+      "windows": [
+        {
+          "joint_comparison_status": "REFUSED_INCOMPLETE_COMMON_GRID",
+          "n_grid_slots": 32,
+          "n_joint_grid_valid": 16,
+          "name": "micro",
+          "no_interpolation_or_compaction": true,
+          "role_integrity_status": "DECLARED_ROLES_ONLY_LINEAGE_NOT_VERIFIED",
+          "start": 0,
+          "stop": 32
+        },
+        {
+          "joint_comparison_status": "REFUSED_INCOMPLETE_COMMON_GRID",
+          "n_grid_slots": 48,
+          "n_joint_grid_valid": 24,
+          "name": "meso",
+          "no_interpolation_or_compaction": true,
+          "role_integrity_status": "DECLARED_ROLES_ONLY_LINEAGE_NOT_VERIFIED",
+          "start": 0,
+          "stop": 48
+        },
+        {
+          "joint_comparison_status": "REFUSED_INCOMPLETE_COMMON_GRID",
+          "n_grid_slots": 64,
+          "n_joint_grid_valid": 32,
+          "name": "macro",
+          "no_interpolation_or_compaction": true,
+          "role_integrity_status": "DECLARED_ROLES_ONLY_LINEAGE_NOT_VERIFIED",
+          "start": 0,
+          "stop": 64
+        }
+      ]
+    },
+    "two": {
+      "joint_count": 64,
+      "joint_status": "AVAILABLE_JOINT_SUPPORT_ONLY",
+      "null_status": "ALIGNED_DECLARED_EXTERNAL_REFERENCE_NOT_INDEPENDENCE_PROOF",
+      "roles": {
+        "x": {
+          "H8_reports": [
+            {
+              "available_fields": 16,
+              "name": "micro",
+              "rank_count": 15,
+              "status": "AVAILABLE_DESCRIPTIVE"
+            },
+            {
+              "available_fields": 24,
+              "name": "meso",
+              "rank_count": 23,
+              "status": "AVAILABLE_DESCRIPTIVE"
+            },
+            {
+              "available_fields": 28,
+              "name": "macro",
+              "rank_count": 25,
+              "status": "AVAILABLE_DESCRIPTIVE"
+            }
+          ],
+          "absent": 0,
+          "missing": 0,
+          "offgrid": 0,
+          "valid": 64
+        },
+        "y": {
+          "H8_reports": [
+            {
+              "available_fields": 16,
+              "name": "micro",
+              "rank_count": 15,
+              "status": "AVAILABLE_DESCRIPTIVE"
+            },
+            {
+              "available_fields": 23,
+              "name": "meso",
+              "rank_count": 22,
+              "status": "AVAILABLE_DESCRIPTIVE"
+            },
+            {
+              "available_fields": 28,
+              "name": "macro",
+              "rank_count": 26,
+              "status": "AVAILABLE_DESCRIPTIVE"
+            }
+          ],
+          "absent": 0,
+          "missing": 0,
+          "offgrid": 0,
+          "valid": 64
+        }
+      },
+      "windows": [
+        {
+          "joint_comparison_status": "COMPLETE_GRID_DESCRIPTIVE_SUPPORT_ONLY",
+          "n_grid_slots": 32,
+          "n_joint_grid_valid": 32,
+          "name": "micro",
+          "no_interpolation_or_compaction": true,
+          "role_integrity_status": "DECLARED_ROLES_ONLY_LINEAGE_NOT_VERIFIED",
+          "start": 0,
+          "stop": 32
+        },
+        {
+          "joint_comparison_status": "COMPLETE_GRID_DESCRIPTIVE_SUPPORT_ONLY",
+          "n_grid_slots": 48,
+          "n_joint_grid_valid": 48,
+          "name": "meso",
+          "no_interpolation_or_compaction": true,
+          "role_integrity_status": "DECLARED_ROLES_ONLY_LINEAGE_NOT_VERIFIED",
+          "start": 0,
+          "stop": 48
+        },
+        {
+          "joint_comparison_status": "COMPLETE_GRID_DESCRIPTIVE_SUPPORT_ONLY",
+          "n_grid_slots": 64,
+          "n_joint_grid_valid": 64,
+          "name": "macro",
+          "no_interpolation_or_compaction": true,
+          "role_integrity_status": "DECLARED_ROLES_ONLY_LINEAGE_NOT_VERIFIED",
+          "start": 0,
+          "stop": 64
+        }
+      ]
+    }
+  },
+  "primary_assertions": 60,
+  "source_sha256": "e2c0f1ebe919289b0b6181ff8053d2b48c5aff1886beab94c251ea8d2e64666e",
+  "status": "PASS"
+}
