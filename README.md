@@ -1,13 +1,21 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S90. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S91. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
-**V3.3.2 candidate technique (S90) :** [TLog_V3_3_2_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s90-transition-observability-evidence/TLog_V3_3_2_Universel_Candidate.py) · Correction technique vérifiée, pas une validation physique. [Audit](research/S90/README_S90.md).
+**V3.4.0 candidate technique (S91) :** [TLog_V3_4_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s91-h8-response-architecture-evidence/TLog_V3_4_0_Universel_Candidate.py) · Correction technique vérifiée, pas une validation physique. [Audit](research/S91/README_S91.md).
+
+**Monolithe de recherche V3.3.2 gelé :** [TLog_V3_3_2_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s90-transition-observability-evidence/TLog_V3_3_2_Universel_Candidate.py) · Correction technique vérifiée, pas une validation physique. [Audit](research/S90/README_S90.md).
 
 **Monolithe de recherche V3.3.1 gelé :** [TLog_V3_3_1_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s89-joint-observation-metrology-evidence/TLog_V3_3_1_Universel_Candidate.py) · interface conjointe optionnelle, pas une validation physique. [Audit](research/S89/README_S89.md).
 
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S91 — architecture H8 et métrologie des réponses
+
+V3.4.0 candidate recentre le parcours H8 sur les 29 estimateurs, C7 nuls et C8 observabilité; C1/C4 n’inventent aucune mesure externe. A 0/7 portes, B 0/4, C 2/6 sur chacun des dispositifs, D transferts hors modèle échoués malgré 24 comparaisons relatives favorables. Pas de validation universelle ni changement du monolithe scientifique gelé. Les deux textes théoriques et originaux sont préservés.
+
+[Rapport S91](research/S91/README_S91.md) · [Archives](research/S91/ASSETS.md).
 
 ## S90 — transitions réelles et observabilité
 
