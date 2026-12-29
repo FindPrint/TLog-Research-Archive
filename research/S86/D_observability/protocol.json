@@ -1,0 +1,34 @@
+{
+  "campaign": "S86-D",
+  "engine_sha": "84c16c692388d04fad579948d0175fc4196bce2de90a50ff9f64230eda9bfbb3",
+  "truth": "Synthetic controlled trajectory with ambient latent coordinate count D=1..10, all coordinates independent noisy processes; this is declared model ambient D not asserted fractal/intrinsic dimension. First coordinate y*(A*u+epsilon); nuisance other D-1 independent AR coordinates. Reference x=abs(first)+0.2*nuisance. Redundant second sensor x affine plus noise; complementary sensor signed first coordinate plus independent noise. Exact pair alias for reference and redundant under same seed. Time axis declared and same duration, known u is design input, not extra sensor.",
+  "families_dev": [
+    "sine",
+    "square"
+  ],
+  "families_held": [
+    "chirp",
+    "pulse"
+  ],
+  "seeds": {
+    "dev": 86101,
+    "cal": 86201,
+    "held": 86301,
+    "bootstrap": 86401
+  },
+  "groups": "12 independently seeded worlds per family,D for DEV/HELD; 24 per family,D for CAL and HELD null for each named null. Paired labels share worlds; uncertainty over worlds only.",
+  "scales": [
+    32,
+    64,
+    128
+  ],
+  "observation_budget": "two measurements at each of n evenly spaced times on interval [0,1]; all arms use the same times and count 2*n. Each horizon is a different acquisition density, not a physical spatial scale; score per horizon as well as max across three matched but separately simulated temporal densities. Known sign/gain affine correction predeclared; hidden sign reversal undetectable; explicit unsupported transform/gaps refused. Acquisition densities are separately simulated, not nested traces. An additional exact 33-point equal-duration cadence witness contrasts even positions with odd interior positions.",
+  "baseline": "score Pearson correlation against controlled input for each second sensor; direct sign decision, no estimator fitting. Calibration C7 separately per arm, max absolute score over three separately matched n, upper empirical order statistic at 95% (ceil(.95*(N+1))). Selective coverage thresholds locked DEV quantiles [.0,.15,.25,.5] of max confidence and then evaluate held. Tie sign positive. C8 refuses declared unknown orientation/gap; undisclosed bias tested separately. Oracle minimum at coverage c = max(0, kept\u2212number_correct)/kept.",
+  "nulls": [
+    "independent_ar",
+    "random_phase"
+  ],
+  "null_cal": "calibrate separately by named null using DEV family supports; conservative union threshold max of two. Also report cross-nulls and held FPR Wilson CI; no null rejection is called class/regime.",
+  "primary_gates": "Complementary vs redundant balanced error gain >=0.10 AND paired bootstrap lower CI>0; union C7 complementary false positive Wilson upper<=.10 for each held null; exact alias true across D/scales; declared C8 guard all unsupported; hidden sign bias separate no guaranteed detection. 20000 group bootstrap.",
+  "diagnostic29": "Select rep index 0 in first family of phase for each D; n64; both labels, both arms (duplicate/signed second channels), native/f3 s57_qualified_battery with order=ordered_time, dt=1/63 and synthetic clock declaration; count statuses and compare complete typed 29 vectors across pairs; no fitting to 29. H8 role map conceptual; no classification from these descriptors."
+}

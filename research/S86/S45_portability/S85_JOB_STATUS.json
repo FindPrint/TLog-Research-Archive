@@ -1,0 +1,395 @@
+{
+  "run": 52537776878,
+  "jobs": [
+    {
+      "id": 162547381826,
+      "run_id": 52537776878,
+      "name": "verify",
+      "head_sha": "e86b72ff8cba75ac5dd87b6cb8c021796498c491",
+      "conclusion": "failure",
+      "status": "completed",
+      "html_url": "https://github.com/FindPrint/TLog-Research-Archive/actions/runs/52537776878/job/162547381826",
+      "started_at": "2026-12-29T14:08:21Z",
+      "completed_at": "2026-12-29T14:11:59Z",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Checkout current lightweight HEAD",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Checkout immutable S66 history",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Checkout immutable S67 lightweight parent",
+          "conclusion": "success"
+        },
+        {
+          "number": 5,
+          "name": "Verify previous S67 commit pin",
+          "conclusion": "success"
+        },
+        {
+          "number": 6,
+          "name": "Verify historical commit pin",
+          "conclusion": "success"
+        },
+        {
+          "number": 7,
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "number": 8,
+          "name": "Run python -O tests/test_reproduce.py",
+          "conclusion": "success"
+        },
+        {
+          "number": 9,
+          "name": "Run python reproduce/reproduce.py verify",
+          "conclusion": "success"
+        },
+        {
+          "number": 10,
+          "name": "Verify lightweight manifest and adversarial contracts",
+          "conclusion": "success"
+        },
+        {
+          "number": 11,
+          "name": "Verify S68 lightweight manifest, preservation and adversarial contracts",
+          "conclusion": "success"
+        },
+        {
+          "number": 12,
+          "name": "Run python -m pip install --require-hashes -r reproduce/requirements-linux-x86_64-cp312.sha256.txt",
+          "conclusion": "success"
+        },
+        {
+          "number": 13,
+          "name": "Run python -m pip check",
+          "conclusion": "success"
+        },
+        {
+          "number": 14,
+          "name": "Record numerical runtime",
+          "conclusion": "success"
+        },
+        {
+          "number": 15,
+          "name": "Exact S45 history replay",
+          "conclusion": "failure"
+        },
+        {
+          "number": 16,
+          "name": "Collect diagnostic evidence on failures (synthetic data only)",
+          "conclusion": "success"
+        },
+        {
+          "number": 29,
+          "name": "Post Run actions/setup-python@v5",
+          "conclusion": "skipped"
+        },
+        {
+          "number": 30,
+          "name": "Post Checkout immutable S67 lightweight parent",
+          "conclusion": "success"
+        },
+        {
+          "number": 31,
+          "name": "Post Checkout immutable S66 history",
+          "conclusion": "success"
+        },
+        {
+          "number": 32,
+          "name": "Post Checkout current lightweight HEAD",
+          "conclusion": "success"
+        },
+        {
+          "number": 33,
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 162551209234,
+      "run_id": 52537776878,
+      "name": "verify",
+      "head_sha": "e86b72ff8cba75ac5dd87b6cb8c021796498c491",
+      "conclusion": "failure",
+      "status": "completed",
+      "html_url": "https://github.com/FindPrint/TLog-Research-Archive/actions/runs/52537776878/job/162551209234",
+      "started_at": "2026-12-29T14:14:27Z",
+      "completed_at": "2026-12-29T14:17:37Z",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Checkout current lightweight HEAD",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Checkout immutable S66 history",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Checkout immutable S67 lightweight parent",
+          "conclusion": "success"
+        },
+        {
+          "number": 5,
+          "name": "Verify previous S67 commit pin",
+          "conclusion": "success"
+        },
+        {
+          "number": 6,
+          "name": "Verify historical commit pin",
+          "conclusion": "success"
+        },
+        {
+          "number": 7,
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "number": 8,
+          "name": "Run python -O tests/test_reproduce.py",
+          "conclusion": "success"
+        },
+        {
+          "number": 9,
+          "name": "Run python reproduce/reproduce.py verify",
+          "conclusion": "success"
+        },
+        {
+          "number": 10,
+          "name": "Verify lightweight manifest and adversarial contracts",
+          "conclusion": "success"
+        },
+        {
+          "number": 11,
+          "name": "Verify S68 lightweight manifest, preservation and adversarial contracts",
+          "conclusion": "success"
+        },
+        {
+          "number": 12,
+          "name": "Run python -m pip install --require-hashes -r reproduce/requirements-linux-x86_64-cp312.sha256.txt",
+          "conclusion": "success"
+        },
+        {
+          "number": 13,
+          "name": "Run python -m pip check",
+          "conclusion": "success"
+        },
+        {
+          "number": 14,
+          "name": "Record numerical runtime",
+          "conclusion": "success"
+        },
+        {
+          "number": 15,
+          "name": "Exact S45 history replay",
+          "conclusion": "failure"
+        },
+        {
+          "number": 16,
+          "name": "Collect diagnostic evidence on failures (synthetic data only)",
+          "conclusion": "success"
+        },
+        {
+          "number": 29,
+          "name": "Post Run actions/setup-python@v5",
+          "conclusion": "skipped"
+        },
+        {
+          "number": 30,
+          "name": "Post Checkout immutable S67 lightweight parent",
+          "conclusion": "success"
+        },
+        {
+          "number": 31,
+          "name": "Post Checkout immutable S66 history",
+          "conclusion": "success"
+        },
+        {
+          "number": 32,
+          "name": "Post Checkout current lightweight HEAD",
+          "conclusion": "success"
+        },
+        {
+          "number": 33,
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 162551213347,
+      "run_id": 52537776878,
+      "name": "verify-current-monolith",
+      "head_sha": "e86b72ff8cba75ac5dd87b6cb8c021796498c491",
+      "conclusion": "success",
+      "status": "completed",
+      "html_url": "https://github.com/FindPrint/TLog-Research-Archive/actions/runs/52537776878/job/162551213347",
+      "started_at": "2026-12-29T14:08:20Z",
+      "completed_at": "2026-12-29T14:11:21Z",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Checkout current lightweight HEAD",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Checkout immutable S66 history",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Checkout immutable S67 lightweight parent",
+          "conclusion": "success"
+        },
+        {
+          "number": 5,
+          "name": "Verify previous S67 commit pin",
+          "conclusion": "success"
+        },
+        {
+          "number": 6,
+          "name": "Verify historical commit pin",
+          "conclusion": "success"
+        },
+        {
+          "number": 7,
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "number": 8,
+          "name": "Run python -m pip install --require-hashes -r reproduce/requirements-linux-x86_64-cp312.sha256.txt",
+          "conclusion": "success"
+        },
+        {
+          "number": 9,
+          "name": "Run python -m pip check",
+          "conclusion": "success"
+        },
+        {
+          "number": 10,
+          "name": "Run python TLog_V3_0_Universel.py --verify",
+          "conclusion": "success"
+        },
+        {
+          "number": 11,
+          "name": "Run python TLog_V3_0_1_Universel.py --verify",
+          "conclusion": "success"
+        },
+        {
+          "number": 12,
+          "name": "Run python TLog_V3_0_1_Universel.py --selftest-unified --output \"${RUNNER_TEMP}/tlog-v301-tests.json\"",
+          "conclusion": "success"
+        },
+        {
+          "number": 13,
+          "name": "Run python TLog_V3_1_0_Universel_Candidate.py --verify",
+          "conclusion": "success"
+        },
+        {
+          "number": 14,
+          "name": "Run python TLog_V3_1_0_Universel_Candidate.py --selftest-unified --output \"${RUNNER_TEMP}/tlog-v31-tests.json\"",
+          "conclusion": "success"
+        },
+        {
+          "number": 15,
+          "name": "V3.2.2 manifest and strict JSON software contract",
+          "conclusion": "success"
+        },
+        {
+          "number": 16,
+          "name": "V3.2.3 manifest and strict JSON software contract",
+          "conclusion": "success"
+        },
+        {
+          "number": 17,
+          "name": "V3.2.4 manifest and strict JSON software contract",
+          "conclusion": "success"
+        },
+        {
+          "number": 18,
+          "name": "Verify current lightweight HEAD and exact dependency lock",
+          "conclusion": "success"
+        },
+        {
+          "number": 19,
+          "name": "Active V3.2.4 standalone manifest and strict JSON software contract",
+          "conclusion": "success"
+        },
+        {
+          "number": 20,
+          "name": "Verify S68 current lightweight HEAD and exact dependency lock",
+          "conclusion": "success"
+        },
+        {
+          "number": 21,
+          "name": "Active V3.2.5 R3 standalone manifest and strict JSON software contract",
+          "conclusion": "success"
+        },
+        {
+          "number": 22,
+          "name": "Focused V3.2.5 R3 synthetic exact4 contracts",
+          "conclusion": "success"
+        },
+        {
+          "number": 41,
+          "name": "Post Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "number": 42,
+          "name": "Post Checkout immutable S67 lightweight parent",
+          "conclusion": "success"
+        },
+        {
+          "number": 43,
+          "name": "Post Checkout immutable S66 history",
+          "conclusion": "success"
+        },
+        {
+          "number": 44,
+          "name": "Post Checkout current lightweight HEAD",
+          "conclusion": "success"
+        },
+        {
+          "number": 45,
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "logs_downloaded": false,
+  "artifact_ids": [
+    18150852977,
+    18152845702
+  ],
+  "artifact_access": "Browser download timeout; public job logs API returned 403, requires admin rights. No content assumed."
+}

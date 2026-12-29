@@ -1,0 +1,49 @@
+{
+  "coverage": "historical fast bank and one historical synthetic trajectory; not entire public smoke",
+  "files": [
+    {
+      "changed_leaves_or_structures": 0,
+      "diagnostic_numeric_qualified": true,
+      "diff_groups": {},
+      "max_absolute_continuous_difference": 0.0,
+      "name": "helpers.json",
+      "reference_sha256": "a4c2d03a6f13a8ca0d10d2fe959cfeb3d42f6c01ccad6bf7d333de8bbb7c913a",
+      "replayed_sha256": "a4c2d03a6f13a8ca0d10d2fe959cfeb3d42f6c01ccad6bf7d333de8bbb7c913a",
+      "scope": "posthoc typed numeric diagnostic only; historical exact replay status separate",
+      "strict_byte_exact": true,
+      "unqualified_differences": 0,
+      "unqualified_examples": [],
+      "visited_nodes": 6074
+    },
+    {
+      "changed_leaves_or_structures": 0,
+      "diagnostic_numeric_qualified": true,
+      "diff_groups": {},
+      "max_absolute_continuous_difference": 0.0,
+      "name": "ranks.json",
+      "reference_sha256": "b46d478dd5262e445f5bd4a75df8d712a1aee639fa2485523dfcefb3e2981773",
+      "replayed_sha256": "b46d478dd5262e445f5bd4a75df8d712a1aee639fa2485523dfcefb3e2981773",
+      "scope": "posthoc typed numeric diagnostic only; historical exact replay status separate",
+      "strict_byte_exact": true,
+      "unqualified_differences": 0,
+      "unqualified_examples": [],
+      "visited_nodes": 32835
+    },
+    {
+      "changed_leaves_or_structures": 0,
+      "diagnostic_numeric_qualified": true,
+      "diff_groups": {},
+      "max_absolute_continuous_difference": 0.0,
+      "name": "white_00.json",
+      "reference_sha256": "1b9e769dd37b88efadfd44af74bdffb1bda6c72de0763fc16425e15fc36eaafc",
+      "replayed_sha256": "1b9e769dd37b88efadfd44af74bdffb1bda6c72de0763fc16425e15fc36eaafc",
+      "scope": "posthoc typed numeric diagnostic only; historical exact replay status separate",
+      "strict_byte_exact": true,
+      "unqualified_differences": 0,
+      "unqualified_examples": [],
+      "visited_nodes": 2929
+    }
+  ],
+  "profile": "native",
+  "strict_all_three_exact": true
+}

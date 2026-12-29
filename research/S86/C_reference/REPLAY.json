@@ -1,0 +1,27 @@
+{
+  "jobs_original": 2,
+  "jobs_replay": 1,
+  "files": {
+    "dev/fit.json": {
+      "sha256_original": "280d45c7679fb517818242f946e3652e90be1753f5a92b2d5ad6496e92c0eec7",
+      "sha256_replay": "280d45c7679fb517818242f946e3652e90be1753f5a92b2d5ad6496e92c0eec7",
+      "exact": true
+    },
+    "dev/groups.json.gz": {
+      "sha256_original": "2d608a32191163c8d37bd843aa4382def586cc16768b62c95206a8cd76410867",
+      "sha256_replay": "2d608a32191163c8d37bd843aa4382def586cc16768b62c95206a8cd76410867",
+      "exact": true
+    },
+    "held/groups.json.gz": {
+      "sha256_original": "03375dcbdb958aa921ce69b93b4e3e5495e7e23dd1583f16300a0b8411d93d49",
+      "sha256_replay": "03375dcbdb958aa921ce69b93b4e3e5495e7e23dd1583f16300a0b8411d93d49",
+      "exact": true
+    },
+    "held/summary.json": {
+      "sha256_original": "a9532094f485c6c1c831c44da53e04a8173b141ecd4cb5e498e43d364360fbd7",
+      "sha256_replay": "a9532094f485c6c1c831c44da53e04a8173b141ecd4cb5e498e43d364360fbd7",
+      "exact": true
+    }
+  },
+  "all_exact": true
+}

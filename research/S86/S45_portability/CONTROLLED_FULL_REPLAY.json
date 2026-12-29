@@ -1,0 +1,25 @@
+{
+  "S85_artifact_bytes_accessible": false,
+  "S85_failure_step_verified": true,
+  "controlled_avx2_complete_smoke_exit": 1,
+  "controlled_avx2_failure": "Synthetic bank differs: helpers.json",
+  "controlled_profile_supported_flags": true,
+  "controlled_sha": {
+    "helpers.json": "51ba2739684a0f16930e9c57861e60bd9dc8bf0883c88dc66a8c1ebbd7503104",
+    "ranks.json": "b46d478dd5262e445f5bd4a75df8d712a1aee639fa2485523dfcefb3e2981773"
+  },
+  "native_complete_smoke_exit": 0,
+  "native_reference_sha": {
+    "helpers.json": "a4c2d03a6f13a8ca0d10d2fe959cfeb3d42f6c01ccad6bf7d333de8bbb7c913a",
+    "ranks.json": "b46d478dd5262e445f5bd4a75df8d712a1aee639fa2485523dfcefb3e2981773"
+  },
+  "s83_CI_attempt1_SHA": {
+    "helpers.json": "51ba2739684a0f16930e9c57861e60bd9dc8bf0883c88dc66a8c1ebbd7503104",
+    "ranks.json": "b46d478dd5262e445f5bd4a75df8d712a1aee639fa2485523dfcefb3e2981773"
+  },
+  "s83_CI_attempt2_SHA": {
+    "helpers.json": "51ba2739684a0f16930e9c57861e60bd9dc8bf0883c88dc66a8c1ebbd7503104",
+    "ranks.json": "b46d478dd5262e445f5bd4a75df8d712a1aee639fa2485523dfcefb3e2981773"
+  },
+  "white_00_controlled": "not executed by historical smoke after mismatch"
+}
