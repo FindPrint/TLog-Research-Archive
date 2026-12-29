@@ -68,20 +68,25 @@ jobs:
           python -m pip freeze > "${RUNNER_TEMP}/tlog-s45-diagnostic/packages.txt"
           python -c "import numpy, scipy; numpy.show_config(); numpy.show_runtime(); scipy.show_config()" > "${RUNNER_TEMP}/tlog-s45-diagnostic/numerical_runtime.txt"
           lscpu > "${RUNNER_TEMP}/tlog-s45-diagnostic/cpu.txt"
-      - name: Exact S45 history replay
-        run: python reproduce/reproduce.py smoke --work-dir "${RUNNER_TEMP}/tlog-s45-smoke"
-      - name: Collect diagnostic evidence on failures (synthetic data only)
-        if: failure()
+      - name: S45 two-profile gate fail-closed unit contracts
+        run: python -O ../head/reproduce/test_s45_ci.py
+      - name: Original S45 exact history and independently pinned exact AVX2 profile
+        run: python ../head/reproduce/verify_s45_ci.py --history . --out "${RUNNER_TEMP}/tlog-s45-qualified"
+      - name: Retain both exact replay outcomes (synthetic data only)
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: S45-exact-replay-diagnostic-${{ github.run_attempt }}
+          name: S45-two-profile-evidence-${{ github.run_attempt }}
           if-no-files-found: warn
           retention-days: 14
           path: |
             ${{ runner.temp }}/tlog-s45-diagnostic/
-            ${{ runner.temp }}/tlog-s45-smoke/smoke_new/helpers.json
-            ${{ runner.temp }}/tlog-s45-smoke/smoke_new/ranks.json
-            ${{ runner.temp }}/tlog-s45-smoke/smoke_new/white_00.json
+            ${{ runner.temp }}/tlog-s45-qualified/ci_result.json
+            ${{ runner.temp }}/tlog-s45-qualified/historical.log
+            ${{ runner.temp }}/tlog-s45-qualified/avx2.log
+            ${{ runner.temp }}/tlog-s45-qualified/historical/smoke_new/*.json
+            ${{ runner.temp }}/tlog-s45-qualified/avx2/qualification.json
+            ${{ runner.temp }}/tlog-s45-qualified/avx2/work/smoke_new/*.json
   verify-current-monolith:
     runs-on: ubuntu-24.04
     timeout-minutes: 15

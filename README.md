@@ -1,9 +1,15 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne scientifique : S84. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne scientifique : S85. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **Nouveau monolithe de travail V3.3.0 candidate :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S85 — organisation des régimes et estimateurs
+
+S85 : A 15/33 (gain capteur, pas dynamique/réponse), B 2/6 (organisation sans labels mais sensible à la cadence et sans gain prédictif), C 0/6 statistiques + alias 1/1, D 2/3 (réponse non linéaire réelle locale, D non estimable), E témoins exacts de non-identifiabilité. Aucun nouveau moteur ni loi physique adoptés.
+
+[Rapport S85](research/S85/README_S85.md) · [Preuves S85](research/S85/ASSETS.md) · [Carte C1–C8](docs/s85/CARTE_LECTURE_C1_C8.md). V3.3.0 reste intacte.
 
 ## S84 — métrologie de l’observation et portabilité
 

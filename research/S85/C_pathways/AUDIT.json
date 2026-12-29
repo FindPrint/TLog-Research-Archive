@@ -1,0 +1,19 @@
+{
+  "checks": "PASS",
+  "gate_bootstrap_and_permutations": 5,
+  "field_records": 57072,
+  "held_missing": {
+    "MaxLyapunov": 192,
+    "SpectralDimension": 544,
+    "GraphDimension": 8,
+    "LocalPCA": 12,
+    "MFA_Dim": 23,
+    "DFA_Dim": 7,
+    "Hurst": 7
+  },
+  "independent_predictions": 26688,
+  "max_probability_delta": 5.551115123125783e-16,
+  "scores_recomputed": 278,
+  "null_ranks": 64,
+  "alias_pairs": 12
+}

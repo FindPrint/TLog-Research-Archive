@@ -1,0 +1,204 @@
+{
+  "criteria": [
+    {
+      "criterion": "gain",
+      "mode": "red",
+      "pass": false,
+      "target": "Dynamique D"
+    },
+    {
+      "criterion": "FPR",
+      "mode": "red",
+      "pass": true,
+      "target": "Dynamique D"
+    },
+    {
+      "criterion": "TPR",
+      "mode": "red",
+      "pass": false,
+      "target": "Dynamique D"
+    },
+    {
+      "criterion": "couverture",
+      "mode": "red",
+      "pass": false,
+      "target": "Dynamique D"
+    },
+    {
+      "criterion": "risque",
+      "mode": "red",
+      "pass": false,
+      "target": "Dynamique D"
+    },
+    {
+      "criterion": "gain",
+      "mode": "red",
+      "pass": false,
+      "target": "R\u00e9ponse P"
+    },
+    {
+      "criterion": "FPR",
+      "mode": "red",
+      "pass": true,
+      "target": "R\u00e9ponse P"
+    },
+    {
+      "criterion": "TPR",
+      "mode": "red",
+      "pass": false,
+      "target": "R\u00e9ponse P"
+    },
+    {
+      "criterion": "couverture",
+      "mode": "red",
+      "pass": true,
+      "target": "R\u00e9ponse P"
+    },
+    {
+      "criterion": "risque",
+      "mode": "red",
+      "pass": false,
+      "target": "R\u00e9ponse P"
+    },
+    {
+      "criterion": "gain",
+      "mode": "red",
+      "pass": false,
+      "target": "Capteur S"
+    },
+    {
+      "criterion": "FPR",
+      "mode": "red",
+      "pass": true,
+      "target": "Capteur S"
+    },
+    {
+      "criterion": "TPR",
+      "mode": "red",
+      "pass": true,
+      "target": "Capteur S"
+    },
+    {
+      "criterion": "couverture",
+      "mode": "red",
+      "pass": true,
+      "target": "Capteur S"
+    },
+    {
+      "criterion": "risque",
+      "mode": "red",
+      "pass": true,
+      "target": "Capteur S"
+    },
+    {
+      "criterion": "gain",
+      "mode": "comp",
+      "pass": false,
+      "target": "Dynamique D"
+    },
+    {
+      "criterion": "FPR",
+      "mode": "comp",
+      "pass": true,
+      "target": "Dynamique D"
+    },
+    {
+      "criterion": "TPR",
+      "mode": "comp",
+      "pass": false,
+      "target": "Dynamique D"
+    },
+    {
+      "criterion": "couverture",
+      "mode": "comp",
+      "pass": false,
+      "target": "Dynamique D"
+    },
+    {
+      "criterion": "risque",
+      "mode": "comp",
+      "pass": false,
+      "target": "Dynamique D"
+    },
+    {
+      "criterion": "gain",
+      "mode": "comp",
+      "pass": false,
+      "target": "R\u00e9ponse P"
+    },
+    {
+      "criterion": "FPR",
+      "mode": "comp",
+      "pass": false,
+      "target": "R\u00e9ponse P"
+    },
+    {
+      "criterion": "TPR",
+      "mode": "comp",
+      "pass": false,
+      "target": "R\u00e9ponse P"
+    },
+    {
+      "criterion": "couverture",
+      "mode": "comp",
+      "pass": true,
+      "target": "R\u00e9ponse P"
+    },
+    {
+      "criterion": "risque",
+      "mode": "comp",
+      "pass": false,
+      "target": "R\u00e9ponse P"
+    },
+    {
+      "criterion": "gain",
+      "mode": "comp",
+      "pass": true,
+      "target": "Capteur S"
+    },
+    {
+      "criterion": "FPR",
+      "mode": "comp",
+      "pass": true,
+      "target": "Capteur S"
+    },
+    {
+      "criterion": "TPR",
+      "mode": "comp",
+      "pass": true,
+      "target": "Capteur S"
+    },
+    {
+      "criterion": "couverture",
+      "mode": "comp",
+      "pass": true,
+      "target": "Capteur S"
+    },
+    {
+      "criterion": "risque",
+      "mode": "comp",
+      "pass": true,
+      "target": "Capteur S"
+    },
+    {
+      "criterion": "gain +29",
+      "mode": "comp/red",
+      "pass": false,
+      "target": "Dynamique D"
+    },
+    {
+      "criterion": "gain +29",
+      "mode": "comp/red",
+      "pass": false,
+      "target": "R\u00e9ponse P"
+    },
+    {
+      "criterion": "gain +29",
+      "mode": "comp/red",
+      "pass": true,
+      "target": "Capteur S"
+    }
+  ],
+  "passed": 15,
+  "total": 33
+}

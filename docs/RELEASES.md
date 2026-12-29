@@ -1,3 +1,7 @@
+# Releases — S85
+
+[Preuves S85](../research/S85/ASSETS.md), tag prévu `s85-linear-nonlinear-regime-organization-evidence`. [Conservation S84](s85/PRESERVATION_S84.json). [S84 publiée](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s84-observation-metrology-portability-evidence), 5/5 octet près, PR/main/tag verts.
+
 # Releases — S84
 
 [Preuves S84](../research/S84/ASSETS.md), tag prévu `s84-observation-metrology-portability-evidence`. [Conservation S83](s84/PRESERVATION_S83.json). [S83 publiée](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s83-controlled-detrending-v33-evidence), 9/9 octet près, PR/main réussis; tag S45 échoué après une relance; ceci est reproduit et expliqué en S84-D.

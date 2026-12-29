@@ -1,0 +1,15 @@
+{
+  "source": "S86 controlled full smoke, independent S84 hashes",
+  "classified": "HISTORICAL_NOT_BYTE_EXACT_KNOWN_AVX2",
+  "observed": {
+    "helpers.json": "51ba2739684a0f16930e9c57861e60bd9dc8bf0883c88dc66a8c1ebbd7503104",
+    "ranks.json": "b46d478dd5262e445f5bd4a75df8d712a1aee639fa2485523dfcefb3e2981773"
+  },
+  "early": {
+    "S45/root/c4_exact.json": "8370d0ab62fd1d5be0bd31a6365bc67c425096d7d563a58e9939690403b167dc",
+    "S45/relations/analytic_contract.json": "506d56153133bb2829695b62482781aa8078f7c9f90e7d53b5ac71c4bb03ef50",
+    "S45/blackbox/saved_panels_replay.json": "1b90af141ccc35fb770671743b81a2aacb2d25fbe82931008ede4c8d0bbd4b16"
+  },
+  "native_exit": 1,
+  "historical_exact": false
+}
