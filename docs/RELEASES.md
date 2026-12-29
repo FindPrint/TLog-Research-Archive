@@ -1,3 +1,7 @@
+# Releases — S88
+
+[Preuves S88](../research/S88/ASSETS.md) · [Release S88](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s88-joint-transverse-cellular-evidence) après fusion et contrôles. [Conservation S87](s88/PRESERVATION_S87.json).
+
 # Releases — S87
 
 [Preuves S87](../research/S87/ASSETS.md) · [Release S87](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s87-transverse-longitudinal-ecg-evidence) après réussite des contrôles et fusion. [Conservation S86](s87/PRESERVATION_S86.json).

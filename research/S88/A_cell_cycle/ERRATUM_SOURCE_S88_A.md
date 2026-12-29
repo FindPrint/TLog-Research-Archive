@@ -1,0 +1,4 @@
+# Erratum documentaire — S88-A, taille du ZIP source
+La taille exacte du fichier ZIP externe téléchargé au lien officiel https://cellcycle.renci.org/download/ est **271 998 octets**, avec SHA-256 `472db627d5a951743dae615df3aa2fda94965299a123755149ce1f90ab25ce02`. La valeur 271 780 octets indiquée dans SOURCE.md correspond à la somme des tailles non compressées des deux membres (models.zip : 11 972 octets ; datasets.zip : 259 808 octets), et non à la taille du fichier ZIP externe. Le fichier datasets.zip extrait mesure 259 808 octets, SHA-256 `f9631f92541414d331e95fa76c30ae7b56330a45821b27bf0d90f570aad123ef`.
+
+Les deux archives passent le contrôle CRC et leurs empreintes restent conformes. La note SOURCE.md originale du pré-gel et les archives S88-A sont préservées sans modification. Cet erratum documentaire ne modifie ni données, ni critères, ni calculs, ni conclusions. Aucun autre écart n'a été relevé dans les tailles et empreintes des ZIP source contrôlés.

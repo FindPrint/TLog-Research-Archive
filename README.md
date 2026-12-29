@@ -1,9 +1,15 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S87. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S88. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **Nouveau monolithe de travail V3.3.0 candidate :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S88 — relations conjointes et transversal cellulaire
+
+S88 : lecture conjointe axe/cible/contrôle/flux ; A 0/6 au transfert de lignée et 1/6 (couverture) sur FUCCI. B 0/24, une réserve non estimable et une autre non comparable en temps physique. C 5/6 + témoins structurels, avec échec du nul de branche. D 8/8 contrôles synthétiques, sans garantie de transfert ni causalité. Monolithe et hypothèse 4 inchangés.
+
+[Rapport S88](research/S88/README_S88.md) · [Archives](research/S88/ASSETS.md).
 
 ## S87 — transversal et longitudinal (ECG)
 

@@ -1,3 +1,9 @@
+# S88 — 29 décembre 2026
+
+S88 : lecture conjointe axe/cible/contrôle/flux ; A 0/6 au transfert de lignée et 1/6 (couverture) sur FUCCI. B 0/24, une réserve non estimable et une autre non comparable en temps physique. C 5/6 + témoins structurels, avec échec du nul de branche. D 8/8 contrôles synthétiques, sans garantie de transfert ni causalité. Monolithe et hypothèse 4 inchangés.
+
+[Rapport](research/S88/README_S88.md). Monolithe et théorie inchangés.
+
 # S87 — 29 décembre 2026
 
 S87 : A 0/6 (prédiction RR externe), B 0/12 descriptif et 2/12 prospectif contre un modèle local mais battus par la prévalence DEV seule, C 4/6 (ordre latent conditionnel à une ancre, pas une horloge). Le transversal peut porter une information géométrique ; pas de diagnostic, de gain universel, de démonstration de 4 ni de nouveau monolithe.

@@ -1,0 +1,169 @@
+{
+  "axe_externe": {
+    "controle_jamais_analyse": true,
+    "copies_exactes_par_groupe": [
+      [
+        "control"
+      ],
+      [
+        "f1"
+      ],
+      [
+        "target"
+      ]
+    ],
+    "max_separation": null,
+    "max_separation_reelle": null,
+    "n_admissible": 1,
+    "p_empirique_sup": 1.0,
+    "score_mean_abs_at_t0": 0.0,
+    "score_topk_at_t0": 0.0,
+    "verdict": "NON"
+  },
+  "axe_scope": "fixed factorial software fixture, permutation p not inferential; other columns treated as measured fluxes, not a predictive target contract",
+  "keys": [
+    "aggregation",
+    "bandwidth_frac_physical",
+    "block_frac_physical",
+    "boundary_control",
+    "candidate_edge_flag",
+    "controle_jamais_analyse",
+    "copies_exactes_par_groupe",
+    "density_correction",
+    "density_correction_applied",
+    "drop_pm_0p05",
+    "edge_flag",
+    "edge_side",
+    "evaluable",
+    "exhaustive",
+    "grid_diagnostics",
+    "grouping",
+    "maxsep_reel",
+    "n_admissible",
+    "n_candidates",
+    "non_evaluable_reason",
+    "nul_exploratoire",
+    "null_mode",
+    "p_empirique_sup",
+    "plateau_flag",
+    "poids_evidence",
+    "post_control_min",
+    "pre_control_max",
+    "profile_metrics",
+    "residualize_real_and_null",
+    "s61_numeric_audit",
+    "scan_mode",
+    "score_mean_abs_at_t0",
+    "score_topk_at_t0",
+    "sign_summary",
+    "split_idx",
+    "stats",
+    "t0_control",
+    "t0_mass_pct",
+    "t0_pct",
+    "tie_safe",
+    "top_fluxes",
+    "topk",
+    "verdict",
+    "width90",
+    "width95"
+  ],
+  "s55_pairs": [
+    {
+      "axis": "axis",
+      "dispersion": 0.0,
+      "location": 0.0,
+      "status": "DESCRIPTIVE_ONLY_NULL_NOT_REQUESTED",
+      "target": "control",
+      "temporal": "NONE"
+    },
+    {
+      "axis": "axis",
+      "dispersion": 0.0,
+      "location": 0.0,
+      "status": "DESCRIPTIVE_ONLY_NULL_NOT_REQUESTED",
+      "target": "f1",
+      "temporal": "NONE"
+    },
+    {
+      "axis": "axis",
+      "dispersion": 0.0,
+      "location": 0.0,
+      "status": "DESCRIPTIVE_ONLY_NULL_NOT_REQUESTED",
+      "target": "target",
+      "temporal": "NONE"
+    },
+    {
+      "axis": "control",
+      "dispersion": 0.0,
+      "location": 0.0,
+      "status": "DESCRIPTIVE_ONLY_NULL_NOT_REQUESTED",
+      "target": "axis",
+      "temporal": "NONE"
+    },
+    {
+      "axis": "control",
+      "dispersion": 0.0,
+      "location": 0.0,
+      "status": "DESCRIPTIVE_ONLY_NULL_NOT_REQUESTED",
+      "target": "f1",
+      "temporal": "NONE"
+    },
+    {
+      "axis": "control",
+      "dispersion": 0.0,
+      "location": 0.0,
+      "status": "DESCRIPTIVE_ONLY_NULL_NOT_REQUESTED",
+      "target": "target",
+      "temporal": "NONE"
+    },
+    {
+      "axis": "f1",
+      "dispersion": 0.0,
+      "location": 0.0,
+      "status": "DESCRIPTIVE_ONLY_NULL_NOT_REQUESTED",
+      "target": "axis",
+      "temporal": "NONE"
+    },
+    {
+      "axis": "f1",
+      "dispersion": 0.0,
+      "location": 0.0,
+      "status": "DESCRIPTIVE_ONLY_NULL_NOT_REQUESTED",
+      "target": "control",
+      "temporal": "NONE"
+    },
+    {
+      "axis": "f1",
+      "dispersion": 0.0,
+      "location": 0.0,
+      "status": "DESCRIPTIVE_ONLY_NULL_NOT_REQUESTED",
+      "target": "target",
+      "temporal": "NONE"
+    },
+    {
+      "axis": "target",
+      "dispersion": 0.0,
+      "location": 0.0,
+      "status": "DESCRIPTIVE_ONLY_NULL_NOT_REQUESTED",
+      "target": "axis",
+      "temporal": "NONE"
+    },
+    {
+      "axis": "target",
+      "dispersion": 0.0,
+      "location": 0.0,
+      "status": "DESCRIPTIVE_ONLY_NULL_NOT_REQUESTED",
+      "target": "control",
+      "temporal": "NONE"
+    },
+    {
+      "axis": "target",
+      "dispersion": 0.0,
+      "location": 0.0,
+      "status": "DESCRIPTIVE_ONLY_NULL_NOT_REQUESTED",
+      "target": "f1",
+      "temporal": "NONE"
+    }
+  ]
+}
