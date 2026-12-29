@@ -1,4 +1,10 @@
-# S86 — 29 décembre 2026 (branche en attente de fusion)
+# S87 — 29 décembre 2026
+
+S87 : A 0/6 (prédiction RR externe), B 0/12 descriptif et 2/12 prospectif contre un modèle local mais battus par la prévalence DEV seule, C 4/6 (ordre latent conditionnel à une ancre, pas une horloge). Le transversal peut porter une information géométrique ; pas de diagnostic, de gain universel, de démonstration de 4 ni de nouveau monolithe.
+
+[Rapport](research/S87/README_S87.md). Aucune modification du monolithe ni des textes théoriques.
+
+# S86 — 29 décembre 2026 (fusion vérifiée)
 
 S86 : A 14/24, B 2/8, C 4/6, D acquisition complémentaire utile mais nul conservateur sans puissance, E 119 705 contrôles rationnels. Référence 4 conditionnelle au modèle quartique, non généralisée ; S45 complet exact sur hôte natif de référence.
 

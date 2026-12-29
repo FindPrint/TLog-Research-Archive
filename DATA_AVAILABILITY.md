@@ -1,3 +1,7 @@
+# S87 — disponibilité et droits
+
+LTAFDB et AFDB, PhysioNet 1.0.0, ODC BY 1.0 : données sources originales et CSV ECG individuels **non redistribués dans le dépôt public**. Code, recettes, métriques agrégées et simulation C publiables. [Sources](data/SOURCES_S87.csv) · [Attribution](docs/s87/ATTRIBUTION_S87.txt) · [Archives](research/S87/ASSETS.md).
+
 # S86 — disponibilité
 
 A–D synthétiques ou modèles contrôlés, E analytique, S45 technique historique. Aucun jeu de données humain ou brut tiers redistribué. [Preuves et statut](research/S86/ASSETS.md).

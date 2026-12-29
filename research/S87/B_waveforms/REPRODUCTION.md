@@ -1,0 +1,10 @@
+# Reproduction S87-B
+Recherche non clinique. Arborescence : `racine/s85/shared/TLog_V3_3_0_Universel_Candidate.py` moteur de SHA exact 84c16c692388d04fad579948d0175fc4196bce2de90a50ff9f64230eda9bfbb3; `racine/s87/preparation` fichiers de métadonnées d'origine, .hea et .atr, fichiers RECORDS, SHA256SUMS, EVENTS.csv et EXPORT_SHA256.txt (créés avec le préparateur `prepare_ecg_csv.py` de S87); `racine/s87/B` scripts. Les .dat ne sont pas redistribués; `acquire.py` les récupère au miroir officiel S3 et vérifie SHA-256 de chaque fichier entier.
+Environnement Linux x86-64, Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0, scikit-learn 1.8.0, Matplotlib 3.10.8; WFDB 4.3.0 dans environnement distinct pour contrôle de décodage. Deux workers, BLAS un thread. Aucun besoin de transmettre des fichiers privés au dépôt public.
+## Ordre
+1. Avec le préparateur dont la source est dans S87 : générer les métadonnées et références .atr vérifiées, sans lire de réserves pour ajuster le modèle.
+2. `python acquire.py LTAFDB`, `python run.py dev`, puis `PYTHONPATH=[wfdb4.3.0] python verify_decoder.py LTAFDB`, `python checks.py LTAFDB`.
+3. Comparer le gel de protocole/DEV/modèles au manifeste PREHELD privé; seuls les extraits agrégés sont publics. **Cette procédure est un rejeu historique**, pas une nouvelle réserve prospective.
+4. `python acquire.py AFDB`, `python run.py held`, `PYTHONPATH=[wfdb4.3.0] python verify_decoder.py AFDB`, `python checks.py AFDB`, `MPLCONFIGDIR=/tmp/s87b-mpl python plot_public.py`. Les fonctions build réutilisent les fichiers préexistants; repartir d'un dossier sans JSON générés pour une réplication intégrale.
+5. Comparer result_public.json aux agrégats publiés, et les empreintes privées à leurs originaux si autorisé. Le code ne réapprend pas les coefficients sur AFDB.
+Les repères sont strictement passés; les intervalles RR et les références .atr n'apparaissent dans aucun vecteur de caractéristiques. Deux dérivations ne garantissent pas l'indépendance des observations. Le résultat public ne fournit ni données/predictions individuelles ni coefficients appris. Les CSV exacts privés sont séparés.
