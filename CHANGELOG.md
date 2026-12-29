@@ -1,3 +1,9 @@
+# S85 — 29 décembre 2026
+
+S85 : A 15/33 (gain capteur, pas dynamique/réponse), B 2/6 (organisation sans labels mais sensible à la cadence et sans gain prédictif), C 0/6 statistiques + alias 1/1, D 2/3 (réponse non linéaire réelle locale, D non estimable), E témoins exacts de non-identifiabilité. Aucun nouveau moteur ni loi physique adoptés.
+
+[Rapport](research/S85/README_S85.md) · [Carte](docs/s85/CARTE_LECTURE_C1_C8.md). S84 publiée et contrôles PR/main/tag réussis.
+
 # S84 — 29 décembre 2026
 
 S84 : A 2/7 (aucun gain Brier, nullité globale et gain opérationnel local), B 3/7 (support apparié, perte sur sauts), C 0/8 (D non estimable), D cause S45 reproduite exactement sur dispatch distinct, 154/154 CLI et 16/16 tests adversariaux. Aucun nouveau monolithe ni loi physique adoptés.

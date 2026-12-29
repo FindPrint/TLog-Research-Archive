@@ -1,3 +1,7 @@
+# S85 — disponibilité et droits
+
+A/B/C/E synthétiques ou analytiques. D yacht hydrodynamics [DOI](https://doi.org/10.24432/C5XG7R) CC BY 4.0, données originales externes non redistribuées, métriques dérivées non humaines. [Provenance](research/S85/D_physical/SOURCE.md) et [archives](research/S85/ASSETS.md).
+
 # S84 — disponibilité et droits
 
 A et B : simulations; C : [Airfoil Self-Noise](https://doi.org/10.24432/C5VW2C), CC BY 4.0, source originale non redistribuée, métriques expérimentales dérivées non humaines; D : extraits de diagnostics synthétiques et recettes, originaux bruts privés. [S84 archives](research/S84/ASSETS.md) et [provenance](research/S84/C_physical/SOURCE.md). Les données tierces privées restent exclues.

@@ -1,0 +1,156 @@
+{
+  "finite_time_jacobian_sensor_factor": {
+    "observed": "16387/54525952",
+    "physical": "1/256",
+    "ratio": "16387/212992"
+  },
+  "linear_state_nonlinear_sensor": {
+    "a": "1/2",
+    "exact_observations_alias_nonlinear_state_identity_sensor": true,
+    "observed_ratios": [
+      "1/5",
+      "5/16",
+      "17/40",
+      "65/136",
+      "257/520",
+      "1025/2056",
+      "4097/8200",
+      "16385/32776"
+    ],
+    "observed_y": [
+      "10",
+      "2",
+      "5/8",
+      "17/64",
+      "65/512",
+      "257/4096",
+      "1025/32768",
+      "4097/262144",
+      "16385/2097152"
+    ],
+    "two_secant_slopes": [
+      "11/64",
+      "23/88"
+    ],
+    "x": [
+      "2",
+      "1",
+      "1/2",
+      "1/4",
+      "1/8",
+      "1/16",
+      "1/32",
+      "1/64",
+      "1/128"
+    ]
+  },
+  "nonlinear_dynamics_with_linear_input_response": {
+    "observed": [
+      "9/16",
+      "11/16",
+      "13/16"
+    ],
+    "second_difference": "0",
+    "state": "3/4",
+    "u": "1/8"
+  },
+  "nonlinear_state_hidden_by_nonlinear_sensor": {
+    "all_ratios": "1/2",
+    "observed_x": [
+      "2",
+      "1",
+      "1/2",
+      "1/4",
+      "1/8",
+      "1/16",
+      "1/32",
+      "1/64",
+      "1/128"
+    ]
+  },
+  "qualified_independent_coordinate_response": {
+    "a": "1/2",
+    "increments": [
+      "0",
+      "1/4",
+      "1/2"
+    ],
+    "known_q": "1/2"
+  },
+  "response_linear_dynamics_vs_sensor": {
+    "baseline": "2",
+    "observed_second_difference": "15/4",
+    "physical_second_difference": "0",
+    "step": "1/2"
+  },
+  "scope": "analytic counterexamples; no estimator run, no physical validation",
+  "two_unknown_channels_do_not_identify_coordinate": {
+    "measurements": [
+      [
+        "10",
+        "6"
+      ],
+      [
+        "2",
+        "2"
+      ],
+      [
+        "5/8",
+        "3/4"
+      ],
+      [
+        "17/64",
+        "5/16"
+      ],
+      [
+        "65/512",
+        "9/64"
+      ],
+      [
+        "257/4096",
+        "17/256"
+      ],
+      [
+        "1025/32768",
+        "33/1024"
+      ],
+      [
+        "4097/262144",
+        "65/4096"
+      ],
+      [
+        "16385/2097152",
+        "129/16384"
+      ]
+    ],
+    "scope": "coordinate reparameterization exact; calibrated independent geometry or physical perturbation needed"
+  },
+  "unbounded_state_bounded_measurement": {
+    "boundary_not_reached": true,
+    "x": [
+      "1",
+      "2",
+      "4",
+      "8",
+      "16",
+      "32",
+      "64",
+      "128",
+      "256",
+      "512"
+    ],
+    "y": [
+      "1/2",
+      "2/3",
+      "4/5",
+      "8/9",
+      "16/17",
+      "32/33",
+      "64/65",
+      "128/129",
+      "256/257",
+      "512/513"
+    ],
+    "y_dynamics": "2*y/(1+y)"
+  }
+}

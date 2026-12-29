@@ -1,0 +1,47 @@
+{
+  "jobs_original": 2,
+  "jobs_replay": 1,
+  "files": {
+    "dev/dev.json.gz": {
+      "sha256_original": "5ab9a82ac32f1474efdf0f6f391944ee5ba511e7fa26b1fe94fc8665b21eaf7c",
+      "sha256_replay": "5ab9a82ac32f1474efdf0f6f391944ee5ba511e7fa26b1fe94fc8665b21eaf7c",
+      "exact": true
+    },
+    "dev/fit.json.gz": {
+      "sha256_original": "d598b601eabbea9280185dbd9627cf030a448aed43f7056d813b84483cc3498a",
+      "sha256_replay": "d598b601eabbea9280185dbd9627cf030a448aed43f7056d813b84483cc3498a",
+      "exact": true
+    },
+    "dev/nullcal.json.gz": {
+      "sha256_original": "0d522668beeae08641b486bbf7b73ed0ae15e328e2f397eb7bf2578abb7566f1",
+      "sha256_replay": "0d522668beeae08641b486bbf7b73ed0ae15e328e2f397eb7bf2578abb7566f1",
+      "exact": true
+    },
+    "dev/nulldev.json.gz": {
+      "sha256_original": "f23141678581e98aab3a514fa2234f2308f2d0c613ca6a91cebded936115c202",
+      "sha256_replay": "f23141678581e98aab3a514fa2234f2308f2d0c613ca6a91cebded936115c202",
+      "exact": true
+    },
+    "held/held.json.gz": {
+      "sha256_original": "ed91b4ec5398133673290e98c7c5c24f88a54ff598f22abac1b6ee7fa367708e",
+      "sha256_replay": "ed91b4ec5398133673290e98c7c5c24f88a54ff598f22abac1b6ee7fa367708e",
+      "exact": true
+    },
+    "held/nullheld.json.gz": {
+      "sha256_original": "a1e44de2693aafda401e97056f2a3b4b80b3dd8c3616111d5af133ff4ff60628",
+      "sha256_replay": "a1e44de2693aafda401e97056f2a3b4b80b3dd8c3616111d5af133ff4ff60628",
+      "exact": true
+    },
+    "held/predictions.json.gz": {
+      "sha256_original": "f6940dc6329acd7be38d0fdcad73c6f330cbea68f9ee96384d27e232972be53a",
+      "sha256_replay": "f6940dc6329acd7be38d0fdcad73c6f330cbea68f9ee96384d27e232972be53a",
+      "exact": true
+    },
+    "held/summary.json": {
+      "sha256_original": "d897347dcb818e805bc8f485908debde8c6cfdfacd7b60e51cd86447687cd625",
+      "sha256_replay": "d897347dcb818e805bc8f485908debde8c6cfdfacd7b60e51cd86447687cd625",
+      "exact": true
+    }
+  },
+  "all_exact": true
+}

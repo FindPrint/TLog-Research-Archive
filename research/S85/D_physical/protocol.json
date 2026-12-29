@@ -1,0 +1,14 @@
+{
+ "campaign":"S85-D",
+ "source_zip_sha":"aa52b68f88c4bb552187a53ef4c5753fa178f6a36035a3771c5bc04e078487ac",
+ "source_data_sha":"00dfecc0fc01ddd4c90b558a3ac11b246df8ebcfea130724223475a9a67f0ea1",
+ "engine_sha":"84c16c692388d04fad579948d0175fc4196bce2de90a50ff9f64230eda9bfbb3",
+ "split":"22 groups by exact five shape descriptors, SHA256 sorted with S85D-8519|, first 8 HELD, remaining 14 DEV; no response parsed for held until GO.",
+ "model":"Ridge alpha=1 fixed; standardized 5 geometry terms, one control transform, their 5 interactions; quadratic adds q2 and five geometry interactions. Log and power and linear same feature count. Power selected from p in [0.5,1.5,2,3,4,5] by leave-one-geometry-out DEV MAE; standardization fit training only; no post-holdout refit.",
+ "models":["linear","log","power","quadratic"],
+ "axis":"Fn/0.125 (dimensionless forcing); ranges low indices 0..3, middle 4..8, high 9..13; not physical scale/time.",
+ "tasks":"Unassisted full held curve. Assisted: same four low-forcing response observations for every frozen predictor, mean additive residual correction only, score other ten. Mean residual is bias calibration, not mean estimator/anchor/dimension.",
+ "criterion":"Paired group MAE gain over linear; 5% relative gain AND group bootstrap 95% lower absolute gain >0 AND Bonferroni-adjusted exact sign-flip p<=0.05 across three comparisons on unassisted full held curve; assisted and subranges exploratory. 20000 paired group bootstrap draws seed 8517; no multiple rows treated as independent.",
+ "qualification":"Actual V3.3 qualified native/f3 each on full 14-point response versus control curve, order undeclared; all 29 fields remain subject to min length; no temporal/physical TLog/class interpretation.",
+ "publication":"Only source citation/checksums, model parameters, aggregated outputs and scripts. No raw responses or raw inputs redistributed; held group labels represented by hash."
+}
