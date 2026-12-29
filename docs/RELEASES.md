@@ -1,3 +1,7 @@
+# Releases — S92
+
+[Preuves S92](../research/S92/ASSETS.md) · [Release S92](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s92-multiflux-signature-evidence) après fusion et contrôles. [Conservation S91](s92/PRESERVATION_S91.json).
+
 # Releases — S91
 
 [Preuves S91](../research/S91/ASSETS.md) · [Release S91](https://github.com/FindPrint/TLog-Research-Archive/releases/tag/s91-h8-response-architecture-evidence) après fusion et contrôles. [Conservation S90](s91/PRESERVATION_S90.json).

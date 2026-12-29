@@ -1,3 +1,7 @@
+# État S92 — monolithe gelé
+
+V3.4.0 candidate R2 (S91) demeure la référence scientifique S92, sans nouvelle promotion. V3.2.5-S68 reste la référence historique active. [Audit S92](../research/S92/README_S92.md).
+
 # État S91 — lignées et usages
 
 V3.2.5-S68 demeure la candidate active. V3.3.2 reste référence de calcul des expériences S91. V3.4.0 est une candidate technique de travail autonome, non promue. [TLog_V3_4_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s91-h8-response-architecture-evidence/TLog_V3_4_0_Universel_Candidate.py) SHA-256 `e2c0f1ebe919289b0b6181ff8053d2b48c5aff1886beab94c251ea8d2e64666e`. [Rapport](../research/S91/README_S91.md).
