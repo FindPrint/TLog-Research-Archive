@@ -1,0 +1,39 @@
+{
+  "campaign_commit": "49e97abbc461cd795a5aab1a02d0a3e814739c07",
+  "history_commit": "efae97b02e8db79891c33d49a8e00188cff0c6e1",
+  "main_run": {
+    "id": 52379328592,
+    "strict_result": "success; actual numerical runtime not available because artifact only uploaded on failure",
+    "verify_job_id": 162015503296
+  },
+  "public_projection": "Only synthetic JSON outputs, selected numerical runtime metadata, sanitized excerpts and selected frozen legacy source/reference files. No raw diagnostic ZIPs or full logs, user identities, hostnames, credentials or environment-local paths.",
+  "source_archive": {
+    "content_hashes": 110,
+    "entries": 111,
+    "name": "Campagne_S45_Blackbox_public.zip",
+    "sha256": "2d99916f8c2bd85b29cbc65eb155a9f27171ff01b063e3919053ff1937f11608"
+  },
+  "tag_run": {
+    "artifacts": {
+      "attempt1": {
+        "artifact_id": 18144634956,
+        "bytes": 34763,
+        "sha256": "8e009003b91c02011aea5bb701b27aba5d1b9b594a57704cd1de8dfd59e7e374"
+      },
+      "attempt2": {
+        "artifact_id": 18145836649,
+        "bytes": 34763,
+        "sha256": "2a9c801618f68530e0aaafb0624da55c6ab16bb7a0a707da6ad766caa3c26221"
+      }
+    },
+    "id": 52522768007,
+    "strict_result": [
+      "failure helpers.json",
+      "failure helpers.json"
+    ],
+    "verify_jobs": [
+      162496106581,
+      162498306015
+    ]
+  }
+}

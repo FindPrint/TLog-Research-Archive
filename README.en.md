@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — research laboratory
-**One active tool: V3.2.5 software candidate (S68, R3 technical fix). Latest scientific campaign: S83. [Documentation consolidation: S67](docs/s67/README.md).**
+
+**S84 — observation metrology and numerical portability.** A 2/7, B 3/7, C 0/8: no scientific adoption. D reproduced the exact S45 dispatch-dependent differences and verified 154/154 V3.3 CLI assertions. [S84 report (FR)](research/S84/README_S84.md) · [Evidence](research/S84/ASSETS.md). The V3.3.0 tool remains frozen.
+**One active tool: V3.2.5 software candidate (S68, R3 technical fix). Latest scientific campaign: S84. [Documentation consolidation: S67](docs/s67/README.md).**
 
 **New working monolith V3.3.0 candidate:** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 

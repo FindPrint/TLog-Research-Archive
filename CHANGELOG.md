@@ -1,3 +1,9 @@
+# S84 — 29 décembre 2026
+
+S84 : A 2/7 (aucun gain Brier, nullité globale et gain opérationnel local), B 3/7 (support apparié, perte sur sauts), C 0/8 (D non estimable), D cause S45 reproduite exactement sur dispatch distinct, 154/154 CLI et 16/16 tests adversariaux. Aucun nouveau monolithe ni loi physique adoptés.
+
+[Rapport](research/S84/README_S84.md). S83 release vérifiée; contrôle S45 du tag échoué deux fois, cause étudiée séparément en S84-D.
+
 # Historique — état actuel S83
 
 ## S83 — détrendage et V3.3.0 candidate, 28 décembre 2026

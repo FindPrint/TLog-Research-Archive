@@ -1,9 +1,15 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne scientifique : S83. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne scientifique : S84. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **Nouveau monolithe de travail V3.3.0 candidate :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S84 — métrologie de l’observation et portabilité
+
+S84 : A 2/7 (aucun gain Brier, nullité globale et gain opérationnel local), B 3/7 (support apparié, perte sur sauts), C 0/8 (D non estimable), D cause S45 reproduite exactement sur dispatch distinct, 154/154 CLI et 16/16 tests adversariaux. Aucun nouveau monolithe ni loi physique adoptés.
+
+[Rapport S84](research/S84/README_S84.md) · [Preuves S84](research/S84/ASSETS.md). S83 est publiée et ses 9 fichiers relus à l’octet près.
 
 ## Pour commencer simplement
 

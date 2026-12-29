@@ -1,3 +1,7 @@
+# S84 — disponibilité et droits
+
+A et B : simulations; C : [Airfoil Self-Noise](https://doi.org/10.24432/C5VW2C), CC BY 4.0, source originale non redistribuée, métriques expérimentales dérivées non humaines; D : extraits de diagnostics synthétiques et recettes, originaux bruts privés. [S84 archives](research/S84/ASSETS.md) et [provenance](research/S84/C_physical/SOURCE.md). Les données tierces privées restent exclues.
+
 # Disponibilité des données et reproductibilité — état S83
 
 ## S83 — sources, logiciel et limites

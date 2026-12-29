@@ -1,0 +1,23 @@
+{
+  "all_passed": true,
+  "passed": 16,
+  "tests": {
+    "helper_flag_change": true,
+    "helper_gain_change": true,
+    "helper_material_change": true,
+    "helper_missing_row": true,
+    "helper_null_change": true,
+    "helper_numeric_roundoff": true,
+    "helper_rank_change": true,
+    "helper_type_change": true,
+    "trace_input_hash": true,
+    "trace_model_qualification": true,
+    "trace_n_eff_material": true,
+    "trace_near4_crossing": true,
+    "trace_p_change_tiny": true,
+    "trace_rejection_flip": true,
+    "trace_rho_small_drift": true,
+    "trace_zero_crossing": true
+  },
+  "total": 16
+}

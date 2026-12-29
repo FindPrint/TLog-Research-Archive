@@ -1,0 +1,293 @@
+{
+  "action": "Keep historical gate and V3.3.0 unchanged. Optional separately labelled typed diagnostic; qualify exact native runner and preserve both successes and failures. Check full fitting history for C7/C8, not mask alone.",
+  "campaign": "S84-D",
+  "cli_assertions": 154,
+  "cli_invocations": 31,
+  "cli_replay_exact_sha256": "ec2569be72085f80d0cb0503f9a583bb415d31a309f938282b2a300b7b77f6fc",
+  "cli_total": 154,
+  "comparator_adversarial_passed": 16,
+  "comparator_adversarial_tests": 16,
+  "historical_main_run": 52379328592,
+  "historical_tag_run": 52522768007,
+  "historical_tag_strict_success": false,
+  "monolith_modified": false,
+  "monolith_sha256": "84c16c692388d04fad579948d0175fc4196bce2de90a50ff9f64230eda9bfbb3",
+  "null_same_mask_different_history": {
+    "mask": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "null_fit": [
+      null,
+      null,
+      null,
+      null,
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ]
+    ],
+    "observed_fit": [
+      null,
+      null,
+      null,
+      null,
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ]
+    ],
+    "qualification": "SAME_TRANSFORM_AND_NONEMPTY_EXTERNAL_SUPPORT_ONLY"
+  },
+  "physical_universal_calibration_established": false,
+  "profiles": {
+    "coreonly": {
+      "diagnostic_all_three_qualified": true,
+      "files": [
+        {
+          "changed_leaves_or_structures": 686,
+          "max_absolute_continuous_difference": 1.141309269314661e-13,
+          "name": "helpers.json",
+          "replayed_sha256": "85d65f3e8e6908795574252851bd865a1425d83efb7ef6c3431db63e76bebcb8",
+          "strict_byte_exact": false,
+          "unqualified_differences": 0
+        },
+        {
+          "changed_leaves_or_structures": 0,
+          "max_absolute_continuous_difference": 0.0,
+          "name": "ranks.json",
+          "replayed_sha256": "b46d478dd5262e445f5bd4a75df8d712a1aee639fa2485523dfcefb3e2981773",
+          "strict_byte_exact": true,
+          "unqualified_differences": 0
+        },
+        {
+          "changed_leaves_or_structures": 636,
+          "max_absolute_continuous_difference": 1.4210854715202004e-14,
+          "name": "white_00.json",
+          "replayed_sha256": "ce3c8d976644d0de84e4f99d26ba0007ad0b94f29a0ed40d0d5c76b788042c0d",
+          "strict_byte_exact": false,
+          "unqualified_differences": 0
+        }
+      ],
+      "runtime": {
+        "CPU": "AuthenticAMD AMD EPYC 9V74 80-Core Processor",
+        "observed_blas_threads": 1,
+        "observed_openblas_architecture": "Haswell",
+        "observed_openblas_version": "0.3.30",
+        "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "simd_found": [
+          "SSSE3",
+          "SSE41",
+          "POPCNT",
+          "SSE42",
+          "AVX",
+          "F16C",
+          "FMA3",
+          "AVX2",
+          "AVX512F",
+          "AVX512CD",
+          "AVX512_SKX",
+          "AVX512_CLX",
+          "AVX512_CNL",
+          "AVX512_ICL"
+        ]
+      },
+      "strict_all_three_exact": false
+    },
+    "default": {
+      "diagnostic_all_three_qualified": true,
+      "files": [
+        {
+          "changed_leaves_or_structures": 0,
+          "max_absolute_continuous_difference": 0.0,
+          "name": "helpers.json",
+          "replayed_sha256": "a4c2d03a6f13a8ca0d10d2fe959cfeb3d42f6c01ccad6bf7d333de8bbb7c913a",
+          "strict_byte_exact": true,
+          "unqualified_differences": 0
+        },
+        {
+          "changed_leaves_or_structures": 0,
+          "max_absolute_continuous_difference": 0.0,
+          "name": "ranks.json",
+          "replayed_sha256": "b46d478dd5262e445f5bd4a75df8d712a1aee639fa2485523dfcefb3e2981773",
+          "strict_byte_exact": true,
+          "unqualified_differences": 0
+        },
+        {
+          "changed_leaves_or_structures": 0,
+          "max_absolute_continuous_difference": 0.0,
+          "name": "white_00.json",
+          "replayed_sha256": "1b9e769dd37b88efadfd44af74bdffb1bda6c72de0763fc16425e15fc36eaafc",
+          "strict_byte_exact": true,
+          "unqualified_differences": 0
+        }
+      ],
+      "runtime": {
+        "CPU": "AuthenticAMD AMD EPYC 9V74 80-Core Processor",
+        "observed_blas_threads": 1,
+        "observed_openblas_architecture": "SkylakeX",
+        "observed_openblas_version": "0.3.30",
+        "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "simd_found": [
+          "SSSE3",
+          "SSE41",
+          "POPCNT",
+          "SSE42",
+          "AVX",
+          "F16C",
+          "FMA3",
+          "AVX2",
+          "AVX512F",
+          "AVX512CD",
+          "AVX512_SKX",
+          "AVX512_CLX",
+          "AVX512_CNL",
+          "AVX512_ICL"
+        ]
+      },
+      "strict_all_three_exact": true
+    },
+    "matchCI": {
+      "diagnostic_all_three_qualified": true,
+      "files": [
+        {
+          "changed_leaves_or_structures": 686,
+          "max_absolute_continuous_difference": 1.141309269314661e-13,
+          "name": "helpers.json",
+          "replayed_sha256": "51ba2739684a0f16930e9c57861e60bd9dc8bf0883c88dc66a8c1ebbd7503104",
+          "strict_byte_exact": false,
+          "unqualified_differences": 0
+        },
+        {
+          "changed_leaves_or_structures": 0,
+          "max_absolute_continuous_difference": 0.0,
+          "name": "ranks.json",
+          "replayed_sha256": "b46d478dd5262e445f5bd4a75df8d712a1aee639fa2485523dfcefb3e2981773",
+          "strict_byte_exact": true,
+          "unqualified_differences": 0
+        },
+        {
+          "changed_leaves_or_structures": 656,
+          "max_absolute_continuous_difference": 1.4210854715202004e-14,
+          "name": "white_00.json",
+          "replayed_sha256": "6a51ad85147d709296917be9cc6e23feceb45a9307958b9ec0776998d4d5d7d5",
+          "strict_byte_exact": false,
+          "unqualified_differences": 0
+        }
+      ],
+      "runtime": {
+        "CPU": "AuthenticAMD AMD EPYC 9V74 80-Core Processor",
+        "observed_blas_threads": 1,
+        "observed_openblas_architecture": "Haswell",
+        "observed_openblas_version": "0.3.30",
+        "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "simd_found": [
+          "SSSE3",
+          "SSE41",
+          "POPCNT",
+          "SSE42",
+          "AVX",
+          "F16C",
+          "FMA3",
+          "AVX2"
+        ]
+      },
+      "strict_all_three_exact": false
+    },
+    "simdonly": {
+      "diagnostic_all_three_qualified": true,
+      "files": [
+        {
+          "changed_leaves_or_structures": 10,
+          "max_absolute_continuous_difference": 1.7763568394002505e-15,
+          "name": "helpers.json",
+          "replayed_sha256": "d23793b0d1fd336a35524497e024c815435b9ff643514ac390ed086a2c944085",
+          "strict_byte_exact": false,
+          "unqualified_differences": 0
+        },
+        {
+          "changed_leaves_or_structures": 0,
+          "max_absolute_continuous_difference": 0.0,
+          "name": "ranks.json",
+          "replayed_sha256": "b46d478dd5262e445f5bd4a75df8d712a1aee639fa2485523dfcefb3e2981773",
+          "strict_byte_exact": true,
+          "unqualified_differences": 0
+        },
+        {
+          "changed_leaves_or_structures": 76,
+          "max_absolute_continuous_difference": 6.217248937900877e-15,
+          "name": "white_00.json",
+          "replayed_sha256": "4fc980b0055d934b76e27de67fc60676346e53928a12324db6be6c1a1136165b",
+          "strict_byte_exact": false,
+          "unqualified_differences": 0
+        }
+      ],
+      "runtime": {
+        "CPU": "AuthenticAMD AMD EPYC 9V74 80-Core Processor",
+        "observed_blas_threads": 1,
+        "observed_openblas_architecture": "SkylakeX",
+        "observed_openblas_version": "0.3.30",
+        "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "simd_found": [
+          "SSSE3",
+          "SSE41",
+          "POPCNT",
+          "SSE42",
+          "AVX",
+          "F16C",
+          "FMA3",
+          "AVX2"
+        ]
+      },
+      "strict_all_three_exact": false
+    }
+  },
+  "same_hardware_native_reproduces_strict": true,
+  "same_hardware_restricted_dispatch_reproduces_two_CI_files_exact": true,
+  "scientific_adoption": false,
+  "scope": "software and historical portability diagnostics only",
+  "tag_attempts_failed": 2,
+  "tag_helpers_changes": 686,
+  "tag_helpers_max_abs": 1.141309269314661e-13,
+  "tag_ranks_exact": true,
+  "tag_white_00_available": false
+}

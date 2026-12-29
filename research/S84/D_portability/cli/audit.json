@@ -1,0 +1,409 @@
+{
+  "all_passed": true,
+  "checks": {
+    "alias_target_preserved": true,
+    "aliased_output_input_immutable": true,
+    "aliased_output_refused": true,
+    "battery_disconnected_refusal": true,
+    "current_excluded_from_fit": true,
+    "current_mutation_file_hash": true,
+    "current_mutation_input_immutable": true,
+    "current_mutation_physical_not_certified": true,
+    "current_mutation_strict_json": true,
+    "duplicate_axis_file_hash": true,
+    "duplicate_axis_input_immutable": true,
+    "duplicate_axis_physical_not_certified": true,
+    "duplicate_axis_strict_json": true,
+    "duplicate_key_input_immutable": true,
+    "duplicate_key_refused": true,
+    "duplicate_refused_and_reset": true,
+    "exact_decimal_axis": true,
+    "existing_output_input_immutable": true,
+    "existing_output_preserved": true,
+    "existing_output_refused": true,
+    "explicit_external_only_no_pvalue": true,
+    "explicit_static_routes": true,
+    "fit_immutable_held": true,
+    "flow_duplicate_curve_input_immutable": true,
+    "flow_duplicate_curve_refused": true,
+    "flow_duplicate_identity_input_immutable": true,
+    "flow_duplicate_identity_refused": true,
+    "flow_fit_known_parameters": true,
+    "flow_held_mutation_file_hash": true,
+    "flow_held_mutation_input_immutable": true,
+    "flow_held_mutation_physical_not_certified": true,
+    "flow_held_mutation_strict_json": true,
+    "flow_known_file_hash": true,
+    "flow_known_input_immutable": true,
+    "flow_known_physical_not_certified": true,
+    "flow_known_strict_json": true,
+    "flow_missing_levels_file_hash": true,
+    "flow_missing_levels_input_immutable": true,
+    "flow_missing_levels_physical_not_certified": true,
+    "flow_missing_levels_strict_json": true,
+    "flow_no_independent_input_immutable": true,
+    "flow_no_independent_refused": true,
+    "flow_out_of_support_file_hash": true,
+    "flow_out_of_support_input_immutable": true,
+    "flow_out_of_support_physical_not_certified": true,
+    "flow_out_of_support_strict_json": true,
+    "flow_relabel_axis_input_immutable": true,
+    "flow_relabel_axis_refused": true,
+    "flow_residual_input_immutable": true,
+    "flow_residual_refused": true,
+    "flow_target_geometry_mutation_file_hash": true,
+    "flow_target_geometry_mutation_input_immutable": true,
+    "flow_target_geometry_mutation_physical_not_certified": true,
+    "flow_target_geometry_mutation_strict_json": true,
+    "flow_unsorted_input_immutable": true,
+    "flow_unsorted_refused": true,
+    "fresh_output_exact_as_stdout": true,
+    "fresh_output_file_hash": true,
+    "fresh_output_input_immutable": true,
+    "fresh_output_physical_not_certified": true,
+    "fresh_output_strict_json": true,
+    "frozen_integrity": true,
+    "gap_reset_clock": true,
+    "gap_reset_missing": true,
+    "gap_support_12": true,
+    "gap_support_13": true,
+    "gap_support_14": true,
+    "gap_support_18": true,
+    "gap_support_19": true,
+    "gap_support_20": true,
+    "gap_support_21": true,
+    "gap_support_22": true,
+    "gap_support_23": true,
+    "gap_support_24": true,
+    "gap_support_3": true,
+    "gap_support_4": true,
+    "gap_support_5": true,
+    "gap_support_6": true,
+    "gap_support_7": true,
+    "gaps_file_hash": true,
+    "gaps_input_immutable": true,
+    "gaps_physical_not_certified": true,
+    "gaps_strict_json": true,
+    "geometry_not_used_in_inverse": true,
+    "insufficient_external_levels_refused": true,
+    "json_override_input_immutable": true,
+    "json_override_refused": true,
+    "lossy_integer_input_immutable": true,
+    "lossy_integer_refused": true,
+    "nan_rejected_input_immutable": true,
+    "nan_rejected_refused": true,
+    "null_same_mask_file_hash": true,
+    "null_same_mask_input_immutable": true,
+    "null_same_mask_physical_not_certified": true,
+    "null_same_mask_strict_json": true,
+    "outside_u0_refused": true,
+    "past_prefix_exact": true,
+    "rational_ols_10": true,
+    "rational_ols_11": true,
+    "rational_ols_12": true,
+    "rational_ols_13": true,
+    "rational_ols_14": true,
+    "rational_ols_15": true,
+    "rational_ols_16": true,
+    "rational_ols_17": true,
+    "rational_ols_18": true,
+    "rational_ols_19": true,
+    "rational_ols_20": true,
+    "rational_ols_21": true,
+    "rational_ols_22": true,
+    "rational_ols_23": true,
+    "rational_ols_24": true,
+    "rational_ols_3": true,
+    "rational_ols_4": true,
+    "rational_ols_5": true,
+    "rational_ols_6": true,
+    "rational_ols_7": true,
+    "rational_ols_8": true,
+    "rational_ols_9": true,
+    "reference4_unchanged": true,
+    "regular_exact_file_hash": true,
+    "regular_exact_input_immutable": true,
+    "regular_exact_physical_not_certified": true,
+    "regular_exact_strict_json": true,
+    "retro_file_hash": true,
+    "retro_gap_file_hash": true,
+    "retro_gap_input_immutable": true,
+    "retro_gap_physical_not_certified": true,
+    "retro_gap_refusal": true,
+    "retro_gap_strict_json": true,
+    "retro_input_immutable": true,
+    "retro_not_predictive": true,
+    "retro_physical_not_certified": true,
+    "retro_strict_json": true,
+    "retro_suffix_file_hash": true,
+    "retro_suffix_input_immutable": true,
+    "retro_suffix_physical_not_certified": true,
+    "retro_suffix_strict_json": true,
+    "same_input_output_input_immutable": true,
+    "same_input_output_refused": true,
+    "same_mask_not_same_history_witness": true,
+    "strict_past_bounds_all": true,
+    "suffix_file_hash": true,
+    "suffix_input_immutable": true,
+    "suffix_physical_not_certified": true,
+    "suffix_strict_json": true,
+    "target_D_separate": true,
+    "time_no_clock_input_immutable": true,
+    "time_no_clock_refused": true,
+    "unique_top_definitions": true,
+    "unknown_field_input_immutable": true,
+    "unknown_field_refused": true,
+    "unordered_axis_input_immutable": true,
+    "unordered_axis_refused": true
+  },
+  "cli_calls": 31,
+  "flow_known_fit": {
+    "fit_on": "TRAIN_ONLY",
+    "level_counts": {
+      "2.0": 2,
+      "3.0": 2,
+      "4.0": 2,
+      "5.0": 2
+    },
+    "normalized_jacobian_condition": 23.891496617861186,
+    "normalized_jacobian_definition": "parameter coordinates normalized by declared bound widths",
+    "normalized_jacobian_rank": 3,
+    "normalized_jacobian_singular_values": [
+      14.207379131139167,
+      6.208266790628634,
+      0.5946625847004405
+    ],
+    "optimizer_successful_starts": 3,
+    "parameter_boundary": false,
+    "params": {
+      "a": 0.27999999999999936,
+      "c": 0.69,
+      "dc": 3.5499999999999994
+    },
+    "status": "AVAILABLE_TRAIN_FIT_CONDITIONAL",
+    "train_dimension_interval": [
+      2.0,
+      5.0
+    ],
+    "train_group_mean_squared_log_error": 4.378120246078283e-32,
+    "train_initial_coupling_interval": [
+      0.1,
+      0.25
+    ],
+    "train_max_length_ratio": 5.0
+  },
+  "flow_known_target": {
+    "D_declared": null,
+    "D_dyn": 3.1999999764981517,
+    "d_geometry": 3.8,
+    "dc_fit": 3.5499999999999994,
+    "geometry_estimand": "separately stipulated proxy",
+    "geometry_source": "independent fixture",
+    "group": "TARGET",
+    "inverse_log_mae": 1.4893898869772215e-08,
+    "inverse_log_rmse": 1.6851664583528065e-08,
+    "numerical_inverse_sensitivity_rms_per_D": 0.7170357144562682,
+    "physical_qualification": "NOT_ESTABLISHED",
+    "same_declared_geometry_and_coupling_source": false,
+    "status": "AVAILABLE_CONDITIONAL_INVERSE",
+    "support_status": "SUPPORTED_DECLARED_RANGE_ONLY",
+    "uncertainty": "NOT_CALIBRATED_NO_PHYSICAL_CERTIFICATION"
+  },
+  "passed": 154,
+  "results": {
+    "aliased_output": {
+      "expected_refusal": true,
+      "refused": true,
+      "returncode": 2
+    },
+    "current_mutation": {
+      "status": "PARTIAL_TRANSFORM"
+    },
+    "duplicate_axis": {
+      "status": "PARTIAL_TRANSFORM"
+    },
+    "duplicate_key": {
+      "expected_refusal": true,
+      "refused": true,
+      "returncode": 2
+    },
+    "existing_output": {
+      "expected_refusal": true,
+      "refused": true,
+      "returncode": 2
+    },
+    "flow_duplicate_curve": {
+      "expected_refusal": true,
+      "refused": true,
+      "returncode": 2
+    },
+    "flow_duplicate_identity": {
+      "expected_refusal": true,
+      "refused": true,
+      "returncode": 2
+    },
+    "flow_held_mutation": {
+      "status": "REFUSED_HOLDOUT"
+    },
+    "flow_known": {
+      "status": "AVAILABLE_CONDITIONAL_PREDICTIVE_CALIBRATION"
+    },
+    "flow_missing_levels": {
+      "status": "NON_IDENTIFIABLE_INSUFFICIENT_EXTERNAL_GROUPS"
+    },
+    "flow_no_independent": {
+      "expected_refusal": true,
+      "refused": true,
+      "returncode": 2
+    },
+    "flow_out_of_support": {
+      "status": "AVAILABLE_CONDITIONAL_PREDICTIVE_CALIBRATION"
+    },
+    "flow_relabel_axis": {
+      "expected_refusal": true,
+      "refused": true,
+      "returncode": 2
+    },
+    "flow_residual": {
+      "expected_refusal": true,
+      "refused": true,
+      "returncode": 2
+    },
+    "flow_target_geometry_mutation": {
+      "status": "AVAILABLE_CONDITIONAL_PREDICTIVE_CALIBRATION"
+    },
+    "flow_unsorted": {
+      "expected_refusal": true,
+      "refused": true,
+      "returncode": 2
+    },
+    "fresh_output": {
+      "status": "PARTIAL_TRANSFORM"
+    },
+    "gaps": {
+      "status": "PARTIAL_TRANSFORM"
+    },
+    "json_override": {
+      "expected_refusal": true,
+      "refused": true,
+      "returncode": 2
+    },
+    "lossy_integer": {
+      "expected_refusal": true,
+      "refused": true,
+      "returncode": 2
+    },
+    "nan_rejected": {
+      "expected_refusal": true,
+      "refused": true,
+      "returncode": 2
+    },
+    "null_same_mask": {
+      "status": "PARTIAL_TRANSFORM"
+    },
+    "regular_exact": {
+      "status": "PARTIAL_TRANSFORM"
+    },
+    "retro": {
+      "status": "AVAILABLE_TRANSFORM"
+    },
+    "retro_gap": {
+      "status": "NON_ESTIMABLE_TRANSFORM"
+    },
+    "retro_suffix": {
+      "status": "AVAILABLE_TRANSFORM"
+    },
+    "same_external_fit_history": {
+      "mask": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "null_fit": [
+        null,
+        null,
+        null,
+        null,
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ]
+      ],
+      "observed_fit": [
+        null,
+        null,
+        null,
+        null,
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "qualification": "SAME_TRANSFORM_AND_NONEMPTY_EXTERNAL_SUPPORT_ONLY"
+    },
+    "same_input_output": {
+      "expected_refusal": true,
+      "refused": true,
+      "returncode": 2
+    },
+    "suffix": {
+      "status": "PARTIAL_TRANSFORM"
+    },
+    "time_no_clock": {
+      "expected_refusal": true,
+      "refused": true,
+      "returncode": 2
+    },
+    "unknown_field": {
+      "expected_refusal": true,
+      "refused": true,
+      "returncode": 2
+    },
+    "unordered_axis": {
+      "expected_refusal": true,
+      "refused": true,
+      "returncode": 2
+    }
+  },
+  "scope": "software-only synthetic contracts, no physical certification",
+  "tested_candidate_sha256": "84c16c692388d04fad579948d0175fc4196bce2de90a50ff9f64230eda9bfbb3",
+  "total": 154
+}

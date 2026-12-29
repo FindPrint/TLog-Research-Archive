@@ -1,3 +1,9 @@
+# S84 — observation, nuls, échelles et portabilité
+
+S84 : A 2/7 (aucun gain Brier, nullité globale et gain opérationnel local), B 3/7 (support apparié, perte sur sauts), C 0/8 (D non estimable), D cause S45 reproduite exactement sur dispatch distinct, 154/154 CLI et 16/16 tests adversariaux. Aucun nouveau monolithe ni loi physique adoptés.
+
+[Rapport](../research/S84/README_S84.md) · [Archives](../research/S84/ASSETS.md).
+
 # Index des expériences — S83 / Experiment index
 
 ## S83 — campagne détrendage et V3.3.0 candidate
