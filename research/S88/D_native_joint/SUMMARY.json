@@ -1,0 +1,77 @@
+{
+  "freeze_sha": "5ae2e3d222e978169540567d7610557e50e7bc26fedc849b4a131c6877314d2b",
+  "gates": {
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": true,
+    "G5": true,
+    "G6": true,
+    "G7": true,
+    "G8": true
+  },
+  "n_groups": 256,
+  "passes": 8,
+  "summary": {
+    "flip_transfer": {
+      "CI95": [
+        -1.7890469510780942,
+        -1.7579711049033122
+      ],
+      "conditional_median_gain4": -1.7763357560962811,
+      "fraction": 1.0,
+      "groups": 64,
+      "joint_median_gain4": -1.7763357560960866,
+      "reject": 64,
+      "wilson": [
+        0.9433739770288436,
+        1
+      ]
+    },
+    "lower3": {
+      "CI95": [
+        -7.058763267697721e-05,
+        8.900606077927309e-05
+      ],
+      "conditional_median_gain4": 9.180349256621145e-06,
+      "fraction": 0.046875,
+      "groups": 64,
+      "joint_median_gain4": 9.180338884640094e-06,
+      "reject": 3,
+      "wilson": [
+        0.016068725432185196,
+        0.12899860788542522
+      ]
+    },
+    "null": {
+      "CI95": [
+        -0.0006985493837390333,
+        -8.497126747575301e-05
+      ],
+      "conditional_median_gain4": -0.0003908590989833982,
+      "fraction": 0.015625,
+      "groups": 64,
+      "joint_median_gain4": -0.0003908590988346283,
+      "reject": 1,
+      "wilson": [
+        0.0027634707504014047,
+        0.08334298900290629
+      ]
+    },
+    "parity4": {
+      "CI95": [
+        0.4623228135613612,
+        0.49535307766143954
+      ],
+      "conditional_median_gain4": 0.48542170585683747,
+      "fraction": 1.0,
+      "groups": 64,
+      "joint_median_gain4": 0.4854217058606438,
+      "reject": 64,
+      "wilson": [
+        0.9433739770288436,
+        1
+      ]
+    }
+  }
+}

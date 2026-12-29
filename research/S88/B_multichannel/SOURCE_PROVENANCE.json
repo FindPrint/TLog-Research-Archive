@@ -1,0 +1,21 @@
+{
+  "ctc_conditions": "https://celltrackingchallenge.net/datasets/ public non-CTC science needs permission; no scientific CTC readout used",
+  "doi": "10.6019/S-BIAD3686",
+  "failed_primary": [
+    "https://zenodo.org/api/records/14987478 HTTP 403",
+    "https://zenodo.org/api/records/14987364 HTTP 403",
+    "https://zenodo.org/api/records/20186357 HTTP 403",
+    "https://datadryad.org/dataset/doi:10.5068/D1RP49 login required"
+  ],
+  "file_list": "https://www.ebi.ac.uk/biostudies/files/S-BIAD3686/FileList_Confocal.json",
+  "filelist_sha256": "f8f7bb85437f7e266cf6f6dd2abcf08a190efd179d186c7640db89230670e465",
+  "license": "CC BY 4.0",
+  "metadata_api": "https://www.ebi.ac.uk/biostudies/api/v1/studies/S-BIAD3686",
+  "metadata_sha256": "6561431170ff7160f1abd0a3a8bf297984924029849e1f96b26993ab1c8b151c",
+  "primary_paper": "https://doi.org/10.1038/s41467-026-76144-9",
+  "selected_paths": {
+    "DEV": "Main_1_RAW/Panel_f/Main_1_RAW_Panel_f.nd2",
+    "HELD": "Main_2_RAW/Panel_a/Main_2_RAW_Panel_a.nd2",
+    "HELD2": "Sup_4_RAW/Sup_4_RAW.nd2"
+  }
+}

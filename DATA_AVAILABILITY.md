@@ -1,3 +1,7 @@
+# S88 — disponibilité et droits
+
+Sources biologiques avec attribution et conditions distinctes; pas de copie de données individuelles dans le dépôt. [Sources](data/SOURCES_S88.csv) · [Rapport](research/S88/README_S88.md) · [Archives](research/S88/ASSETS.md).
+
 # S87 — disponibilité et droits
 
 LTAFDB et AFDB, PhysioNet 1.0.0, ODC BY 1.0 : données sources originales et CSV ECG individuels **non redistribués dans le dépôt public**. Code, recettes, métriques agrégées et simulation C publiables. [Sources](data/SOURCES_S87.csv) · [Attribution](docs/s87/ATTRIBUTION_S87.txt) · [Archives](research/S87/ASSETS.md).
