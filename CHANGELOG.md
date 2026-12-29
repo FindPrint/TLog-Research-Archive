@@ -1,3 +1,9 @@
+# S91 — 29 décembre 2026
+
+V3.4.0 candidate recentre le parcours H8 sur les 29 estimateurs, C7 nuls et C8 observabilité; C1/C4 n’inventent aucune mesure externe. A 0/7 portes, B 0/4, C 2/6 sur chacun des dispositifs, D transferts hors modèle échoués malgré 24 comparaisons relatives favorables. Pas de validation universelle ni changement du monolithe scientifique gelé. Les deux textes théoriques et originaux sont préservés.
+
+[Rapport](research/S91/README_S91.md). Moteur gelé des expériences et théorie inchangés.
+
 # S90 — 29 décembre 2026
 
 S90 : deux cohortes physiologiques sans gain Brier confirmé (4/9 et 2/9 portes) ; B 2/9, C 4/8 + témoin, D 0/6 face au comparateur renforcé. G : gain local du mélange de 12 champs, mais 32,3 % de fausses alertes ; H : 38/48 ordres réels, 24/24 ordres artificiels en simultané, aucune cascade universelle. Correction technique V3.3.2 (235/235 tests intégrés) ; théorie, 29 estimateurs et référence 4 inchangés.

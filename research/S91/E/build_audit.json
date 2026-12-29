@@ -1,0 +1,37 @@
+{
+  "bytes": 923184,
+  "candidate_sha256": "4a5ba460efe534a235a22a07103a40fddd5d076e7657396c3020bb3da6b7fa7e",
+  "lines": 23470,
+  "new_functions": [
+    "_h8_axis_support",
+    "_h8_battery",
+    "_h8_direct",
+    "_h8_keys",
+    "_h8_null_family",
+    "_h8_references",
+    "_h8_representation",
+    "_h8_window_report",
+    "h8_analyze",
+    "h8_cli",
+    "h8_registry",
+    "h8_selftest"
+  ],
+  "old_functions": 368,
+  "old_functions_changed": [
+    "main",
+    "v25_manifest",
+    "v30_capabilities"
+  ],
+  "old_functions_unchanged": 365,
+  "old_sections_preserved": 20,
+  "parent_sha256": "ccda07cbc78637621b950ec934563ef2325b8850c7bf436bfdd15c3888ace225",
+  "sections": 25,
+  "sections_changed": [
+    "01 THEORIE_ET_CONTRATS",
+    "08 TESTS_LOGICIELS_ET_INTERFACE",
+    "10 INTERFACE_UNIFIEE",
+    "23 TABLE_UNIQUE_DES_INTERFACES"
+  ],
+  "source_seal": "2508993b4fc75ba7af3a88b866e63061173f558b618e42aae3fad822d38b6388",
+  "theory_registry_assignments_unchanged": true
+}
