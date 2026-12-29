@@ -1,0 +1,29 @@
+{
+  "aliases": {
+    "classification_bayes_error": "1/2",
+    "observable_equal": 240,
+    "world_pairs": 240
+  },
+  "assertions": 21788,
+  "context": {
+    "collider_conditional": [
+      "-1/4",
+      "1/4"
+    ],
+    "collider_marginal": "0",
+    "shared_conditional": [
+      "0",
+      "0"
+    ],
+    "shared_marginal": "4/25"
+  },
+  "equal_cost": {
+    "duplicate": "1/2",
+    "independent_gain_probe": "1/10"
+  },
+  "oracle_abstention_cases": 3080,
+  "time_orientation": {
+    "equal_unordered_pairs": 30,
+    "opposite_endpoint_orientation": 30
+  }
+}

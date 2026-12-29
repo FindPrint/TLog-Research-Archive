@@ -1,0 +1,31 @@
+{
+  "bytes": 889703,
+  "candidate_sha256": "ccda07cbc78637621b950ec934563ef2325b8850c7bf436bfdd15c3888ace225",
+  "lines": 22914,
+  "new_functions": [
+    "_s90_axis_exact",
+    "_s90_axis_metadata",
+    "_s90_axis_selftest"
+  ],
+  "old_functions": 365,
+  "old_functions_changed": [
+    "main",
+    "s19_axis_contract",
+    "s19_contract_cli",
+    "v25_manifest",
+    "v30_capabilities"
+  ],
+  "old_functions_unchanged": 360,
+  "old_sections_preserved": 19,
+  "parent_sha256": "d95968f81a00e131637c7fe67a3114dbab33e7675578b62410f9eb4218ccb95c",
+  "sections": 24,
+  "sections_changed": [
+    "01 THEORIE_ET_CONTRATS",
+    "07A EXTENSIONS_EXPERIMENTALES",
+    "08 TESTS_LOGICIELS_ET_INTERFACE",
+    "10 INTERFACE_UNIFIEE",
+    "23 TABLE_UNIQUE_DES_INTERFACES"
+  ],
+  "source_seal": "1c85f752c07e4b41aec9356abe893481b0926549dd763a80b0e50670d0801090",
+  "theory_registry_assignments_unchanged": true
+}

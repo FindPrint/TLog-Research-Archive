@@ -1,0 +1,2533 @@
+{
+  "flow": {
+    "coupled": {
+      "N": 75,
+      "RMSE": {
+        "LB": 1.2568314555273845,
+        "common": 0.3170723744370282,
+        "linear": 6.907312303464052,
+        "log": 0.028096363637650692,
+        "quartic_transfer": 0.5049225860222326,
+        "r2": 3.2873813699092067,
+        "r3": 1.3637730065670883,
+        "r4": 0.02821035080332617,
+        "r5": 0.7639376388182655,
+        "r8": 5.391919691995253,
+        "root": 3.1805643633530396,
+        "saturation": 3.442744315403851,
+        "scalar": 0.16424807526482757
+      },
+      "duels": {
+        "LB": {
+          "CI95_MSE_gain": [
+            0.7056684234299938,
+            2.631931695384397
+          ],
+          "gain": 0.9776450823902549,
+          "pass": true
+        },
+        "common": {
+          "CI95_MSE_gain": [
+            0.05923940940548401,
+            0.15326294532876963
+          ],
+          "gain": 0.9113881690653856,
+          "pass": true
+        },
+        "linear": {
+          "CI95_MSE_gain": [
+            15.472785966423556,
+            88.45463034938155
+          ],
+          "gain": 0.9959323739244337,
+          "pass": true
+        },
+        "quartic_transfer": {
+          "CI95_MSE_gain": [
+            0.16480127300297437,
+            0.34606581798036273
+          ],
+          "gain": 0.9443551062767995,
+          "pass": true
+        },
+        "r2": {
+          "CI95_MSE_gain": [
+            9.231691194221883,
+            12.169506668980777
+          ],
+          "gain": 0.9914532691902349,
+          "pass": true
+        },
+        "r3": {
+          "CI95_MSE_gain": [
+            1.4871394507370475,
+            2.2217311819331202
+          ],
+          "gain": 0.9793980644122182,
+          "pass": true
+        },
+        "r4": {
+          "CI95_MSE_gain": [
+            -1.812860773304749e-05,
+            3.382560017732337e-05
+          ],
+          "gain": 0.00404061496683128,
+          "pass": false
+        },
+        "r5": {
+          "CI95_MSE_gain": [
+            0.33258535807342826,
+            0.9016719093394125
+          ],
+          "gain": 0.9632216529072806,
+          "pass": true
+        },
+        "r8": {
+          "CI95_MSE_gain": [
+            18.989611626442027,
+            38.93946794129791
+          ],
+          "gain": 0.9947891724575643,
+          "pass": true
+        },
+        "root": {
+          "CI95_MSE_gain": [
+            3.938212753026734,
+            17.19053929683854
+          ],
+          "gain": 0.9911662332756471,
+          "pass": true
+        },
+        "saturation": {
+          "CI95_MSE_gain": [
+            5.546287476986679,
+            18.97236383670244
+          ],
+          "gain": 0.9918389630295984,
+          "pass": true
+        },
+        "scalar": {
+          "CI95_MSE_gain": [
+            0.014992376700129366,
+            0.03922490859881271
+          ],
+          "gain": 0.8289394649383309,
+          "pass": true
+        }
+      },
+      "frozen_gamma": 0.5850368326565277,
+      "frozen_r": 3.9964371627799706,
+      "groups": 15
+    },
+    "nonlinear_cross": {
+      "N": 75,
+      "RMSE": {
+        "LB": 1.0549772846375398,
+        "common": 0.5760782674832119,
+        "linear": 7.3918021012579915,
+        "log": 0.19456511170689475,
+        "quartic_transfer": 0.2555115833213174,
+        "r2": 3.5444283830494685,
+        "r3": 1.6365439220695548,
+        "r4": 0.19274988705660015,
+        "r5": 0.7990268474484838,
+        "r8": 5.148449687157045,
+        "root": 3.167761001742086,
+        "saturation": 3.285472444518897,
+        "scalar": 0.2954393709858177,
+        "squared_transfer": 0.023516424182271334
+      },
+      "duels": {
+        "LB": {
+          "CI95_MSE_gain": [
+            0.4736402720672246,
+            1.7988963055066334
+          ],
+          "gain": 0.8155741222677209,
+          "pass": true
+        },
+        "common": {
+          "CI95_MSE_gain": [
+            0.19243647101563052,
+            0.40128989988457614
+          ],
+          "gain": 0.6622592402992102,
+          "pass": true
+        },
+        "linear": {
+          "CI95_MSE_gain": [
+            16.601866942125135,
+            99.13557667968038
+          ],
+          "gain": 0.9736782574747527,
+          "pass": true
+        },
+        "quartic_transfer": {
+          "CI95_MSE_gain": [
+            -0.0060967665193017466,
+            0.06750024294026079
+          ],
+          "gain": 0.23852723552567756,
+          "pass": false
+        },
+        "r2": {
+          "CI95_MSE_gain": [
+            10.372925412367431,
+            14.369721226996797
+          ],
+          "gain": 0.9451067730307758,
+          "pass": true
+        },
+        "r3": {
+          "CI95_MSE_gain": [
+            2.046131355042796,
+            3.177070895210811
+          ],
+          "gain": 0.8811121968172722,
+          "pass": true
+        },
+        "r4": {
+          "CI95_MSE_gain": [
+            -0.0010446257531769054,
+            -0.00037049994951912326
+          ],
+          "gain": -0.009417513431598357,
+          "pass": false
+        },
+        "r5": {
+          "CI95_MSE_gain": [
+            0.2770763546396581,
+            0.9718512480781842
+          ],
+          "gain": 0.7564974039005128,
+          "pass": true
+        },
+        "r8": {
+          "CI95_MSE_gain": [
+            17.436263314723515,
+            35.126815413377216
+          ],
+          "gain": 0.9622089903700054,
+          "pass": true
+        },
+        "root": {
+          "CI95_MSE_gain": [
+            3.4581214161384657,
+            17.501048556180795
+          ],
+          "gain": 0.9385796114037974,
+          "pass": true
+        },
+        "saturation": {
+          "CI95_MSE_gain": [
+            5.006317528577167,
+            17.275431384359152
+          ],
+          "gain": 0.9407801724128033,
+          "pass": true
+        },
+        "scalar": {
+          "CI95_MSE_gain": [
+            0.009713903861808001,
+            0.0933103446021621
+          ],
+          "gain": 0.3414381060395817,
+          "pass": true
+        },
+        "squared_transfer": {
+          "CI95_MSE_gain": [
+            -0.047649129570269746,
+            -0.026724487527328693
+          ],
+          "gain": -7.27358403636784,
+          "pass": false
+        }
+      },
+      "frozen_gamma": 0.5850368326565277,
+      "frozen_r": 3.9964371627799706,
+      "groups": 15
+    },
+    "quartic": {
+      "N": 75,
+      "RMSE": {
+        "LB": 1.3457658470052447,
+        "common": 0.7530681436787677,
+        "linear": 7.477515491722436,
+        "log": 0.02633726527070382,
+        "quartic_transfer": 0.02633726527070382,
+        "r2": 3.7671110307093345,
+        "r3": 1.8365286184150256,
+        "r4": 0.02577279555997554,
+        "r5": 0.9333023325015567,
+        "r8": 5.180497441126032,
+        "root": 2.859821951406474,
+        "saturation": 3.380141640756194,
+        "scalar": 0.0258626731378402
+      },
+      "duels": {
+        "LB": {
+          "CI95_MSE_gain": [
+            0.6327973022702863,
+            3.2328048761909685
+          ],
+          "gain": 0.9804295336151437,
+          "pass": true
+        },
+        "common": {
+          "CI95_MSE_gain": [
+            0.43868590046135986,
+            0.6762898870750295
+          ],
+          "gain": 0.9650267170484131,
+          "pass": true
+        },
+        "linear": {
+          "CI95_MSE_gain": [
+            13.476835559438529,
+            101.4403628760795
+          ],
+          "gain": 0.9964778053218534,
+          "pass": true
+        },
+        "quartic_transfer": {
+          "CI95_MSE_gain": [
+            0.0,
+            0.0
+          ],
+          "gain": 0.0,
+          "pass": false
+        },
+        "r2": {
+          "CI95_MSE_gain": [
+            12.039310872258687,
+            16.10059011167689
+          ],
+          "gain": 0.9930086304714665,
+          "pass": true
+        },
+        "r3": {
+          "CI95_MSE_gain": [
+            2.698592102397338,
+            3.9560776960653423
+          ],
+          "gain": 0.9856592132534077,
+          "pass": true
+        },
+        "r4": {
+          "CI95_MSE_gain": [
+            -0.00010797859480238682,
+            5.668940413796495e-05
+          ],
+          "gain": -0.02190176496044871,
+          "pass": false
+        },
+        "r5": {
+          "CI95_MSE_gain": [
+            0.5022740522881569,
+            1.2836039958955165
+          ],
+          "gain": 0.9717805641821217,
+          "pass": true
+        },
+        "r8": {
+          "CI95_MSE_gain": [
+            17.39568271834527,
+            36.33584844438471
+          ],
+          "gain": 0.9949160740701034,
+          "pass": true
+        },
+        "root": {
+          "CI95_MSE_gain": [
+            3.559819609274841,
+            13.47704610313336
+          ],
+          "gain": 0.9907905926598853,
+          "pass": true
+        },
+        "saturation": {
+          "CI95_MSE_gain": [
+            5.201600249003686,
+            18.612885068372446
+          ],
+          "gain": 0.9922082362013647,
+          "pass": true
+        },
+        "scalar": {
+          "CI95_MSE_gain": [
+            -7.975127532257232e-05,
+            3.274606571805941e-05
+          ],
+          "gain": -0.01835046711274524,
+          "pass": false
+        }
+      },
+      "frozen_gamma": 0.009056828867854203,
+      "frozen_r": 4.006131560316314,
+      "groups": 15
+    },
+    "sextic": {
+      "N": 75,
+      "RMSE": {
+        "LB": 1.3786848912246479,
+        "common": 1.0846110369027187,
+        "linear": 8.549775782911068,
+        "log": 0.022624704563694756,
+        "quartic_transfer": 1.8407875497987223,
+        "r2": 1.93367675616011,
+        "r3": 0.02157331942828488,
+        "r4": 0.8941793511612305,
+        "r5": 2.5210034330960602,
+        "r8": 7.080026879854251,
+        "root": 3.573124815392631,
+        "saturation": 3.8575125657500884,
+        "scalar": 0.021983311473162008
+      },
+      "duels": {
+        "LB": {
+          "CI95_MSE_gain": [
+            0.8286964736201258,
+            3.17381911399904
+          ],
+          "gain": 0.9835896478537617,
+          "pass": true
+        },
+        "common": {
+          "CI95_MSE_gain": [
+            0.9515746115083741,
+            1.371574724233292
+          ],
+          "gain": 0.9791402596931862,
+          "pass": true
+        },
+        "linear": {
+          "CI95_MSE_gain": [
+            26.17138092260201,
+            125.44019932465297
+          ],
+          "gain": 0.997353766328128,
+          "pass": true
+        },
+        "quartic_transfer": {
+          "CI95_MSE_gain": [
+            2.689976410471316,
+            3.98118250224882
+          ],
+          "gain": 0.9877092255615437,
+          "pass": true
+        },
+        "r2": {
+          "CI95_MSE_gain": [
+            3.334360664764987,
+            4.079981628748309
+          ],
+          "gain": 0.988299644968261,
+          "pass": true
+        },
+        "r3": {
+          "CI95_MSE_gain": [
+            -0.00010236834177298434,
+            1.74633511540642e-06
+          ],
+          "gain": -0.048735436329348625,
+          "pass": false
+        },
+        "r4": {
+          "CI95_MSE_gain": [
+            0.4788417411689344,
+            1.1520695095703182
+          ],
+          "gain": 0.9746978002407313,
+          "pass": true
+        },
+        "r5": {
+          "CI95_MSE_gain": [
+            4.69831128569791,
+            7.995178618083843
+          ],
+          "gain": 0.9910255161628602,
+          "pass": true
+        },
+        "r8": {
+          "CI95_MSE_gain": [
+            34.08228231052855,
+            65.84966750986862
+          ],
+          "gain": 0.9968044323916239,
+          "pass": true
+        },
+        "root": {
+          "CI95_MSE_gain": [
+            5.890312182946008,
+            20.803767195142463
+          ],
+          "gain": 0.9936680900520939,
+          "pass": true
+        },
+        "saturation": {
+          "CI95_MSE_gain": [
+            7.403605509752611,
+            23.299714585462894
+          ],
+          "gain": 0.9941348980261078,
+          "pass": true
+        },
+        "scalar": {
+          "CI95_MSE_gain": [
+            -6.642690623138487e-05,
+            8.442189242003219e-06
+          ],
+          "gain": -0.029176363684596973,
+          "pass": false
+        }
+      },
+      "frozen_gamma": 0.011718019267456761,
+      "frozen_r": 3.0058554233848764,
+      "groups": 15
+    }
+  },
+  "geometry": {
+    "256": {
+      "LB": {
+        "MAE": 0.8799701688687673,
+        "N": 15,
+        "mean_by_D": {
+          "10": 7.956563503992605,
+          "2": 2.0035609796836558,
+          "4": 3.6945482664659646,
+          "6": 5.414466106890394,
+          "8": 6.591151397416101
+        }
+      },
+      "TwoNN": {
+        "MAE": 0.8943473335399593,
+        "N": 15,
+        "mean_by_D": {
+          "10": 8.069080633643063,
+          "2": 1.9270136913519582,
+          "4": 3.856289465555544,
+          "6": 5.285013194700382,
+          "8": 6.440856566271958
+        }
+      }
+    },
+    "512": {
+      "LB": {
+        "MAE": 0.8299527857851519,
+        "N": 15,
+        "mean_by_D": {
+          "10": 8.125839165060738,
+          "2": 2.0349754117738477,
+          "4": 3.7269191056933657,
+          "6": 5.294474098896264,
+          "8": 6.742343265454475
+        }
+      },
+      "TwoNN": {
+        "MAE": 0.7345861689035525,
+        "N": 15,
+        "mean_by_D": {
+          "10": 8.215279944306028,
+          "2": 1.9320249889375394,
+          "4": 3.8834304218464086,
+          "6": 5.388437037886587,
+          "8": 6.913831743471763
+        }
+      }
+    }
+  },
+  "signature": {
+    "32": {
+      "N": 60,
+      "declared_circle_rule": {
+        "N": 30,
+        "accuracy": 1.0,
+        "scope": "ONLY declared circle subset, threshold .8 fixed"
+      },
+      "groups": 10,
+      "label_counts": {
+        "chaotic_circle": 10,
+        "confinement": 20,
+        "expansion": 10,
+        "rot_minus": 10,
+        "rot_plus": 10
+      },
+      "qualification": {
+        "f3": {
+          "REFUSED_PREFLIGHT": 60
+        },
+        "native": {
+          "AVAILABLE_DESCRIPTIVE": 60
+        }
+      },
+      "results": {
+        "f3": {
+          "accuracy": null,
+          "status": "NOT_ESTIMABLE"
+        },
+        "f3:joint": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 20,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            }
+          },
+          "features": 13,
+          "selected": "ridge",
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "f3:joint-no-C1": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 20,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            }
+          },
+          "features": 13,
+          "selected": "ridge",
+          "vs_full_F3_joint": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0
+          },
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "f3:joint-no-C2": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 20,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            }
+          },
+          "features": 13,
+          "selected": "ridge",
+          "vs_full_F3_joint": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0
+          },
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "f3:joint-no-C3": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 20,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            }
+          },
+          "features": 13,
+          "selected": "ridge",
+          "vs_full_F3_joint": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0
+          },
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "f3:joint-no-C4": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 20,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            }
+          },
+          "features": 13,
+          "selected": "ridge",
+          "vs_full_F3_joint": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0
+          },
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "native": {
+          "accuracy": 0.7333333333333333,
+          "circle_accuracy": 0.4666666666666667,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 3,
+              "confinement": 7,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 20,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 6,
+              "rot_plus": 4,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 5,
+              "rot_plus": 5,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            }
+          },
+          "features": 23,
+          "selected": "ridge",
+          "vs_simple": {
+            "CI95": [
+              -0.35,
+              -0.18333333333333335
+            ],
+            "gain": -0.2666666666666666,
+            "pass": false
+          }
+        },
+        "native:joint": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 20,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            }
+          },
+          "features": 36,
+          "selected": "ridge",
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "simple": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 20,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            }
+          },
+          "features": 13,
+          "selected": "ridge"
+        }
+      }
+    },
+    "64": {
+      "N": 60,
+      "declared_circle_rule": {
+        "N": 30,
+        "accuracy": 1.0,
+        "scope": "ONLY declared circle subset, threshold .8 fixed"
+      },
+      "groups": 10,
+      "label_counts": {
+        "chaotic_circle": 10,
+        "confinement": 15,
+        "expansion": 10,
+        "rot_minus": 10,
+        "rot_plus": 10,
+        "transition": 5
+      },
+      "qualification": {
+        "f3": {
+          "AVAILABLE_DESCRIPTIVE": 60
+        },
+        "native": {
+          "AVAILABLE_DESCRIPTIVE": 60
+        }
+      },
+      "results": {
+        "f3": {
+          "accuracy": 0.8333333333333334,
+          "circle_accuracy": 0.6666666666666666,
+          "confidence_08": {
+            "N": 60,
+            "kept": 11,
+            "risk": 0.0
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 9,
+              "confinement": 1,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 15,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 5,
+              "rot_plus": 5,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 4,
+              "rot_plus": 6,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 5
+            }
+          },
+          "features": 36,
+          "selected": "trees",
+          "vs_simple": {
+            "CI95": [
+              -0.2333333333333333,
+              -0.09999999999999999
+            ],
+            "gain": -0.16666666666666669,
+            "pass": false
+          }
+        },
+        "f3:joint": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 15,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 5
+            }
+          },
+          "features": 49,
+          "selected": "ridge",
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "f3:joint-no-C1": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 51,
+            "risk": 0.0
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 15,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 5
+            }
+          },
+          "features": 41,
+          "selected": "trees",
+          "vs_full_F3_joint": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0
+          },
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "f3:joint-no-C2": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 58,
+            "risk": 0.0
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 15,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 5
+            }
+          },
+          "features": 43,
+          "selected": "trees",
+          "vs_full_F3_joint": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0
+          },
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "f3:joint-no-C3": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 2,
+            "risk": 0.0
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 15,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 5
+            }
+          },
+          "features": 40,
+          "selected": "ridge",
+          "vs_full_F3_joint": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0
+          },
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "f3:joint-no-C4": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 51,
+            "risk": 0.0
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 15,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 5
+            }
+          },
+          "features": 36,
+          "selected": "trees",
+          "vs_full_F3_joint": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0
+          },
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "native": {
+          "accuracy": 0.75,
+          "circle_accuracy": 0.6666666666666666,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 4,
+              "confinement": 10,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 1,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 5
+            }
+          },
+          "features": 38,
+          "selected": "ridge",
+          "vs_simple": {
+            "CI95": [
+              -0.3333333333333333,
+              -0.16666666666666669
+            ],
+            "gain": -0.25,
+            "pass": false
+          }
+        },
+        "native:joint": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 47,
+            "risk": 0.0
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 15,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 5
+            }
+          },
+          "features": 51,
+          "selected": "trees",
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "simple": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 15,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 5
+            }
+          },
+          "features": 13,
+          "selected": "ridge"
+        }
+      }
+    },
+    "96": {
+      "N": 60,
+      "declared_circle_rule": {
+        "N": 30,
+        "accuracy": 1.0,
+        "scope": "ONLY declared circle subset, threshold .8 fixed"
+      },
+      "groups": 10,
+      "label_counts": {
+        "chaotic_circle": 10,
+        "confinement": 10,
+        "expansion": 10,
+        "rot_minus": 10,
+        "rot_plus": 10,
+        "transition": 10
+      },
+      "qualification": {
+        "f3": {
+          "AVAILABLE_DESCRIPTIVE": 60
+        },
+        "native": {
+          "AVAILABLE_DESCRIPTIVE": 60
+        }
+      },
+      "results": {
+        "f3": {
+          "accuracy": 0.65,
+          "circle_accuracy": 0.3,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 1,
+              "confinement": 9,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 10,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 5,
+              "rot_plus": 5,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 7,
+              "rot_plus": 3,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 10
+            }
+          },
+          "features": 33,
+          "null_high_confidence": {
+            "N": 10,
+            "count": 0,
+            "note": "pseudo confidence, all null labels unknown, no operational alert"
+          },
+          "selected": "ridge",
+          "vs_simple": {
+            "CI95": [
+              -0.4166666666666667,
+              -0.2833333333333333
+            ],
+            "gain": -0.35,
+            "pass": false
+          }
+        },
+        "f3:joint": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 10,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 10
+            }
+          },
+          "features": 46,
+          "null_high_confidence": {
+            "N": 10,
+            "count": 0,
+            "note": "pseudo confidence, all null labels unknown, no operational alert"
+          },
+          "selected": "ridge",
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "f3:joint-no-C1": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 10,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 10
+            }
+          },
+          "features": 39,
+          "null_high_confidence": {
+            "N": 10,
+            "count": 0,
+            "note": "pseudo confidence, all null labels unknown, no operational alert"
+          },
+          "selected": "ridge",
+          "vs_full_F3_joint": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0
+          },
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "f3:joint-no-C2": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 10,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 10
+            }
+          },
+          "features": 40,
+          "null_high_confidence": {
+            "N": 10,
+            "count": 0,
+            "note": "pseudo confidence, all null labels unknown, no operational alert"
+          },
+          "selected": "ridge",
+          "vs_full_F3_joint": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0
+          },
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "f3:joint-no-C3": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 10,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 10
+            }
+          },
+          "features": 39,
+          "null_high_confidence": {
+            "N": 10,
+            "count": 0,
+            "note": "pseudo confidence, all null labels unknown, no operational alert"
+          },
+          "selected": "ridge",
+          "vs_full_F3_joint": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0
+          },
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "f3:joint-no-C4": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 10,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 10
+            }
+          },
+          "features": 33,
+          "null_high_confidence": {
+            "N": 10,
+            "count": 0,
+            "note": "pseudo confidence, all null labels unknown, no operational alert"
+          },
+          "selected": "ridge",
+          "vs_full_F3_joint": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0
+          },
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "native": {
+          "accuracy": 0.75,
+          "circle_accuracy": 0.6,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 9,
+              "confinement": 1,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 3,
+              "confinement": 7,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 7,
+              "rot_plus": 3,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 8,
+              "rot_plus": 2,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 10
+            }
+          },
+          "features": 36,
+          "null_high_confidence": {
+            "N": 10,
+            "count": 0,
+            "note": "pseudo confidence, all null labels unknown, no operational alert"
+          },
+          "selected": "ridge",
+          "vs_simple": {
+            "CI95": [
+              -0.33333333333333337,
+              -0.16666666666666666
+            ],
+            "gain": -0.25,
+            "pass": false
+          }
+        },
+        "native:joint": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 10,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 10
+            }
+          },
+          "features": 49,
+          "null_high_confidence": {
+            "N": 10,
+            "count": 0,
+            "note": "pseudo confidence, all null labels unknown, no operational alert"
+          },
+          "selected": "ridge",
+          "vs_simple": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "gain": 0.0,
+            "pass": false
+          }
+        },
+        "simple": {
+          "accuracy": 1.0,
+          "circle_accuracy": 1.0,
+          "confidence_08": {
+            "N": 60,
+            "kept": 0,
+            "risk": null
+          },
+          "confusion": {
+            "chaotic_circle": {
+              "chaotic_circle": 10,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "confinement": {
+              "chaotic_circle": 0,
+              "confinement": 10,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "expansion": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 10,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_minus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 10,
+              "rot_plus": 0,
+              "transition": 0
+            },
+            "rot_plus": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 10,
+              "transition": 0
+            },
+            "transition": {
+              "chaotic_circle": 0,
+              "confinement": 0,
+              "expansion": 0,
+              "rot_minus": 0,
+              "rot_plus": 0,
+              "transition": 10
+            }
+          },
+          "features": 13,
+          "null_high_confidence": {
+            "N": 10,
+            "count": 0,
+            "note": "pseudo confidence, all null labels unknown, no operational alert"
+          },
+          "selected": "ridge"
+        }
+      }
+    }
+  },
+  "witness": {
+    "circle_support": "ideal uniform; integer lattice modular maps approximate support; no physical chaos proof",
+    "prefix_truth": "transition mechanism labeled confinement until observed change",
+    "rotation_reversal_before_after": [
+      0.14,
+      -0.14
+    ],
+    "unit_restoration_max": 2.220446049250313e-16
+  }
+}

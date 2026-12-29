@@ -1,0 +1,416 @@
+{
+  "version": "3.3.2-candidate-s90",
+  "distribution": "universal_modern_S90_candidate",
+  "experimental": true,
+  "monolith_sha256": "ccda07cbc78637621b950ec934563ef2325b8850c7bf436bfdd15c3888ace225",
+  "full_source_seal": {
+    "verified": true,
+    "expected": "1c85f752c07e4b41aec9356abe893481b0926549dd763a80b0e50670d0801090",
+    "canonical_sha256": "1c85f752c07e4b41aec9356abe893481b0926549dd763a80b0e50670d0801090",
+    "canonicalization": "only _TLOG_SOURCE_SEAL_SHA256's 64 ASCII hex digits zeroed",
+    "authenticity": "EXTERNAL_RAW_SHA256_REQUIRED"
+  },
+  "theory_verified": true,
+  "theory_texts": {
+    "theorie.txt": {
+      "bytes": 18050,
+      "sha256": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5",
+      "verified": true
+    },
+    "theorie24.txt": {
+      "bytes": 19862,
+      "sha256": "faab22711c3cca45ac2f630422955b57f10b3d4522b8638a599e174a68afc146",
+      "verified": true
+    }
+  },
+  "sections": {
+    "01 THEORIE_ET_CONTRATS": {
+      "bytes": 41507,
+      "sha256": "d6064201f24e43fdc50ce31ef74793fcf375fcc1649b4dc96da2a49c37ecac07",
+      "verified": true
+    },
+    "02 NUMERIQUE_ET_PRETRAITEMENT": {
+      "bytes": 14059,
+      "sha256": "ad72777730386c785e20d1a4ad5a2ce5898ee4a648aad92fdd698456eaf306a3",
+      "verified": true
+    },
+    "02A QUALIFICATION_OBSERVATION_SUPPORT": {
+      "bytes": 71298,
+      "sha256": "9ee0ed728bc60f4fe01c15dd4ee2ae95c8fd5cd8754905988a286513119e0bda",
+      "verified": true
+    },
+    "03 REGISTRE_ESTIMATEURS": {
+      "bytes": 51304,
+      "sha256": "085e3d90aa703809eb45434cc9c4fe65c155f939756edb6e33ddb9d9051f99e0",
+      "verified": true
+    },
+    "04 NULS_INCERTITUDE_C4": {
+      "bytes": 14619,
+      "sha256": "1812a3fa34c56fd804217554c4a6bdaaba090328f0cdabd37ac91921b53e195c",
+      "verified": true
+    },
+    "05 TRIANGULATION_VOIES": {
+      "bytes": 24195,
+      "sha256": "8c7d2cd087799adb62a2c521d65f7c584997b5a18ebc338f0b87d0dfb309113a",
+      "verified": true
+    },
+    "06 AXES_MULTI_FLUX": {
+      "bytes": 76715,
+      "sha256": "2b6bebfe4b09c57e557533f2f40b58cfb09b432b6f4571b42de55ca3bc92d83f",
+      "verified": true
+    },
+    "07A EXTENSIONS_EXPERIMENTALES": {
+      "bytes": 62323,
+      "sha256": "4162ba719a784c93fdf7e15b4a34bdb45f9b9b71748a7c2d905f635ee007682d",
+      "verified": true
+    },
+    "08 TESTS_LOGICIELS_ET_INTERFACE": {
+      "bytes": 57743,
+      "sha256": "2f0e8dee4bdc29992678fe514e13c79ef2bb1c535a0564b2655e48a5aadce417",
+      "verified": true
+    },
+    "09 VOIE_3_BLACKBOX_QUALIFIEE": {
+      "bytes": 72416,
+      "sha256": "08f0381a72f14dbc7aa57a339dd9a727e0a117301e21edb7b8a9b75ffb963de4",
+      "verified": true
+    },
+    "10 INTERFACE_UNIFIEE": {
+      "bytes": 13369,
+      "sha256": "dc66875f0b2f7294a265b101462eeae251972a90df90f5718539f7c5d1612ea1",
+      "verified": true
+    },
+    "11 MULTI_AXES_CONTROLES": {
+      "bytes": 52110,
+      "sha256": "eb14246328eb59aef670661d5310b61757bd4156f31c767048c615b98ad8c124",
+      "verified": true
+    },
+    "12 LOUPE_MULTISCALAIRE": {
+      "bytes": 74374,
+      "sha256": "1ee9438ea09c22636e8e099fa694fcf85b1f0bd6c6b23dcff350e6923df8ea34",
+      "verified": true
+    },
+    "13 NUL_PERIODIQUE_EXPLORATOIRE": {
+      "bytes": 12715,
+      "sha256": "d200116bfd9dc4c4fed73de240e3f4b8209c0aa3c96e16eddd94b30b92273359",
+      "verified": true
+    },
+    "14 INTERFACE_EXTENSIONS_V30": {
+      "bytes": 23800,
+      "sha256": "829cd8b6e3e85e13cd875206ad57814682e659688e35b51434124b27ac12d763",
+      "verified": true
+    },
+    "15 S55_QUALIFICATION_EXPLORATOIRE": {
+      "bytes": 23697,
+      "sha256": "df2dbef62a58d7cc0a3eb59e19ed21827269f29fceafb4bd09a69b6afa8794d6",
+      "verified": true
+    },
+    "16 S57_QUALIFICATION_METROLOGIQUE": {
+      "bytes": 25220,
+      "sha256": "71ffc5fb95fa2030f392c23b9e4010a7a9320bd480130bd6b28067cf805eb61f",
+      "verified": true
+    },
+    "17 S57_SUPPORT_MULTI_FLUX": {
+      "bytes": 55343,
+      "sha256": "213a4b7cd0318963630fa0d7c9d8b588b747509cb336f8a6f71fce5f65e9e30f",
+      "verified": true
+    },
+    "18 S61_CONTRATS_PROSPECTIFS": {
+      "bytes": 26676,
+      "sha256": "3364d9394343708a9351fef1e9a021a6850e12a8ed4813a76e1705603dd8ecd0",
+      "verified": true
+    },
+    "19 S62_CONTRATS_METROLOGIQUES": {
+      "bytes": 15656,
+      "sha256": "d51ed768ae99343a639e4a493943306b1ff667e368391e9494ba63efc775ddea",
+      "verified": true
+    },
+    "20 S80_NUAGE_NON_ORDONNE": {
+      "bytes": 11785,
+      "sha256": "aa0451f5a8e368e6ee74a88e2f12d4d3cd8cf7fad7c36386550b2e799ddfff49",
+      "verified": true
+    },
+    "21 PRETRAITEMENT_QUALIFIE": {
+      "bytes": 33850,
+      "sha256": "092605bf8893bd2bed6b947c281500356bdfa4c03029010683b7a12ae4304341",
+      "verified": true
+    },
+    "22 CALIBRATION_CONDITIONNELLE_DU_FLOT": {
+      "bytes": 24132,
+      "sha256": "672f30dbf505a2055818e4325f29aa3ec11712ae2c0d9d67ca6ef1822c47ff45",
+      "verified": true
+    },
+    "23 TABLE_UNIQUE_DES_INTERFACES": {
+      "bytes": 1813,
+      "sha256": "0334341c5755e3410b046d15cfd7cb44af483acb422458a28794ff0e6dd68fbb",
+      "verified": true
+    }
+  },
+  "sections_verified": true,
+  "extensions_static_sha256": "4162ba719a784c93fdf7e15b4a34bdb45f9b9b71748a7c2d905f635ee007682d",
+  "extensions_static_verified": true,
+  "archived_legacy": {
+    "status": "NOT_EMBEDDED_NOT_EXECUTED",
+    "absent_verified": true,
+    "parent_full_source_sha256": "db90cdfc0da8e4d132cb40b00271ddf22e85cd9f530232c7c840bae57f7355f3",
+    "parent_section_sha256": "9ebde60aecd44472eea59863052e5b3495519516d7e859d53ca6dbe7e121d5f3",
+    "archive_verification": "EXTERNAL_HASH_REQUIRED",
+    "migration": "Use exact archived V3.2.1 for historical --pipeline"
+  },
+  "registry": {
+    "class_fields": {
+      "C1": [
+        "Higuchi",
+        "Katz",
+        "Petrosian",
+        "Sevcik",
+        "BoxCounting",
+        "DFA_Dim",
+        "PermutationEntropy"
+      ],
+      "C2": [
+        "CorrelationD2",
+        "InformationD1",
+        "TwoNN",
+        "VisibilityGraph",
+        "FisherInfo"
+      ],
+      "C3": [
+        "LevinaBickel",
+        "PCAIntrinsic95",
+        "LocalPCA",
+        "GraphDimension",
+        "MFA_Dim",
+        "LZ76_Witness"
+      ],
+      "C4": [
+        "SpectralBeta",
+        "SpectralR2",
+        "SpectralDimension",
+        "SpectralDimensionBruteInfo",
+        "SpectralRegime",
+        "Hurst",
+        "HurstRS_Raw",
+        "SampleEn",
+        "MaxLyapunov",
+        "MultifractalDeltaAlpha",
+        "SingularityFmax"
+      ]
+    },
+    "field_count": 29,
+    "categorical_fields": [
+      "SpectralRegime"
+    ],
+    "sha256": "a7883ac114aa59b8f3256b2f4598ab0e1abae945109bb774a9b911a64e64fcd2",
+    "verified": true
+  },
+  "registry_verified": true,
+  "parent_sha256": "d95968f81a00e131637c7fe67a3114dbab33e7675578b62410f9eb4218ccb95c",
+  "s89_previous_parent_sha256": "84c16c692388d04fad579948d0175fc4196bce2de90a50ff9f64230eda9bfbb3",
+  "s83_previous_parent_sha256": "c4e57f77765be01bc916511a8594363372b2fee77524cb815d8f1f5c23a5bdd7",
+  "s81_previous_parent_sha256": "0165f55e785885c918767c5fb1de9d397d46f2832e40a0f13d13eb947437b636",
+  "s80_previous_parent_sha256": "e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+  "s68_previous_parent_sha256": "f89401dc3e894aa3c42a909b67e0fb75baa36d65d9d2024ffe09a8ec3fa70464",
+  "s62_previous_parent_sha256": "9ec18a92d349564de3065a18d0adb519c89044d1452d3119454abc12249e35f3",
+  "s61_previous_parent_sha256": "0f1f7248aca79b75fc073f31088e861f8ae20a8568a38c63a0ac3a16d40abb50",
+  "s60_previous_parent_sha256": "db90cdfc0da8e4d132cb40b00271ddf22e85cd9f530232c7c840bae57f7355f3",
+  "s57_previous_parent_sha256": "eb8ed3c75e3b2fece07d8496664777f43e527691641a96f63d765aed28b97bbf",
+  "s55_previous_parent_sha256": "d147db35c3ae44609d1c4682f2b4e6dade9c9ac4eb30ce4386dd6f1b9473369f",
+  "s51_previous_parent_sha256": "b7b772cbad8f68dec6f6cea23a675117759b92fedacded211bfd1636ae209e2c",
+  "s55_audited_incoming_sha256": "357faf54220aa23e2df7cd39c7d0b8450417b5480a92149329f1bc4ac7e8b98e",
+  "s47_parent_sha256": "c8f2169e5b5c3f1e3625e4b251e9def2dc8ec82387f9ee764641f2fc4716b9df",
+  "s51_metadata_only": "native InformationD1 support; numeric values, classes and anchors unchanged; no physical qualification",
+  "earlier_native_parent_sha256": "7357aebb361c8d5f1c2c0c31ac6ee44e0fdfb3b137f1cdb3dac2be8680b29e92",
+  "native_lb_model_conflict_patch_sha256": "450b9bd2fef48590253be0b404f8a55a3de0cfb03773429384a835dd706bfced",
+  "f3_lb_model_conflict_patch_sha256": "2375752c888ff331d00e61a988b1e17082d5b6b325dc1439de620e078ad10cfe",
+  "pca95_technical_patch_sha256": "c9e1cf74a86451a9253e9cf0e06a01d4afa41a003bcd437ce03683638fd568b2",
+  "f3_pca_technical_patch_sha256": "ab424e4a32e32a2f8af2dd935c90bb40df10eb64a436f9becc5efa5ad8a39ec2",
+  "source_engines": {
+    "native_v2_6_1": "7357aebb361c8d5f1c2c0c31ac6ee44e0fdfb3b137f1cdb3dac2be8680b29e92",
+    "blackbox_v7_1": "942aa3a1cd36bc2860f5a9dcb48c8a1cbc8e457fd184acd50555f734cfac03f4"
+  },
+  "f3_registry_shared": true,
+  "capabilities": {
+    "distribution": "3.3.2-candidate-s90",
+    "engines": {
+      "native": {
+        "origin": "S45 native V2.6.1 + correction PCA95 S46 + garde de qualification LB S47",
+        "entrypoints": [
+          "--mode voie1",
+          "--mode voie2",
+          "--mode nuage",
+          "--mode axe"
+        ],
+        "functions": [
+          "voie1",
+          "voie2_series",
+          "voie2_cloud",
+          "axe_externe",
+          "estimator_battery"
+        ],
+        "meaning": "historical theory/qualification and native measurement engine; physical regime not established"
+      },
+      "f3": {
+        "origin": "7.1.0-candidate-s45",
+        "technical_patch": "S46 PCA95 fractionnaire/PR + garde de qualification LB S47, colonnes standardisées",
+        "entrypoints": [
+          "--f3",
+          "--blackbox"
+        ],
+        "functions": [
+          "f3_compute_29_estimators",
+          "f3_compute_29_typed",
+          "f3_calibrated_29_matrix",
+          "f3_map_tdcnw_card",
+          "f3_diagnose_mtw_sensitivity",
+          "f3_compute_holographic_state",
+          "f3_causal_early_warning",
+          "f3_analyze"
+        ],
+        "meaning": "exploratory descriptive scores, marginal model-null rejection and prefix warning; no causal or physical verdict",
+        "preserved_contracts": [
+          "gap/constant/nonrepresentable input refusals",
+          "finite Monte Carlo p-resolution",
+          "near-tie conservative ranks",
+          "prefix invariance",
+          "within-panel maxT and cross-channel Bonferroni"
+        ]
+      }
+    },
+    "archived_engine": {
+      "status": "NOT_EMBEDDED",
+      "retired_cli": [
+        "--pipeline",
+        "--input-policy legacy"
+      ],
+      "migration": "Exact archived V3.2.1, not loaded by this file"
+    },
+    "shared": {
+      "registry": "V25_BATTERY_CLASSES / V25_BATTERY_NAMES",
+      "formula": "tension_formula(d, n, ref=4.0)",
+      "theory": "THEORY_ORIGINAL and THEORY_V24, exact source bytes",
+      "measurement_semantics": "Native and F3 fields use the same inventory but not identical implementation, support, or qualifications. Cross-engine numeric agreement is not assumed."
+    },
+    "optional_native_tools": [
+      "--joint4",
+      "--exact4",
+      "--observation-contract",
+      "--axis-contract",
+      "--s17-joint",
+      "--s18-exact4",
+      "--s19-contract",
+      "--s19-axis",
+      "--s8-discrete",
+      "--s10-ablation",
+      "--s11-guard"
+    ],
+    "historical_blackbox_engines_not_ported": {
+      "openworld_novelty": "outlier novelty is not evidence of new physics",
+      "cross_system_contagion": "cross-channel lag does not identify causation",
+      "ghost_predictability": "incremental predictive features require independent held-out tests",
+      "variable_attribution": "historical module not in qualified V7.1",
+      "multiscale_pyramid": "historical module not in qualified V7.1; new loupe is separate if available",
+      "map_universality": "historical compare/clustering did not establish universality; --compare refused",
+      "information_chaos_decomposition": "historical assignment not a validated chaos measure"
+    },
+    "s55_exploratory": {
+      "entrypoints": [
+        "--s55-spectrum",
+        "--s55-axis"
+      ],
+      "meaning": "descriptive native cloud lenses, tie-safe split association with explicit IID only; no regime/causal adoption"
+    },
+    "s57_qualification": {
+      "entrypoints": [
+        "--qualified-battery",
+        "--qualified-growth",
+        "--s57-multiflux"
+      ],
+      "meaning": "Opt-in measurement and support qualification; no new physical detector",
+      "joint_support": "Declared roles, exact all-role complete-case support only; no automatic context search or predictive fitting",
+      "counts_only": "Opt-in aggregate report with pseudonyms, no raw keys or values; not anonymous by guarantee"
+    },
+    "s90_relative_axis_support": {
+      "entrypoints": [
+        "--s19-axis"
+      ],
+      "meaning": "Exact integer/decimal relative coordinate differences; decoded float precision only; reject nonrepresentable metadata",
+      "qualification": "NUMERICAL_ONLY_CALLER_COMMON_COORDINATE_SYSTEM_REQUIRED",
+      "unit_conversion": "NOT_PERFORMED",
+      "physical_and_causal_qualification": "NOT_ESTABLISHED"
+    },
+    "s61_contract": {
+      "prospective": "Explicit exclusive source-slot cutoff before any numeric conversion or preprocessing; retrospective mode remains separate.",
+      "theiler": "Optional explicit sample or declared-time exclusion; isolated exploratory field variants, never injected into historical aggregate verdicts.",
+      "separation": "Mergeable central moments; unchanged historical floor and zero-sentinel aggregation policy, explicit numerical status and observed/null provenance.",
+      "physical_qualification": "NOT_ESTABLISHED",
+      "causal_qualification": "NOT_ESTABLISHED"
+    },
+    "s80_unordered_geometry": {
+      "entrypoints": [
+        "--s80-f3-cloud"
+      ],
+      "functions": [
+        "s80_f3_cloud_detail"
+      ],
+      "meaning": "Explicit unordered, canonical multiset, no temporal exclusion; descriptive only; S68 chronological F3 preserved"
+    },
+    "controlled_preprocessing": {
+      "entrypoints": [
+        "--detrend"
+      ],
+      "functions": [
+        "detrend_series",
+        "detrend_request"
+      ],
+      "meaning": "explicit optional affine trend/residual with original slots, past-only or retrospective; no physical diagnosis",
+      "nulls": "user-supplied transforms only; no calibrated p-value"
+    },
+    "conditional_flow_calibration": {
+      "entrypoints": [
+        "--calibrate-flow"
+      ],
+      "functions": [
+        "calibrate_scalar_flow"
+      ],
+      "meaning": "positive measured coupling and independently declared D anchors; train-only fit plus held-out declared criteria; not a universal law",
+      "physical_qualification": "NOT_ESTABLISHED",
+      "automatic_chaining": false
+    },
+    "registered_routes": [
+      "--blackbox",
+      "--calibrate-flow",
+      "--detrend",
+      "--f3",
+      "--loupe",
+      "--multiaxis",
+      "--periodic-exploratory",
+      "--prospective",
+      "--qualified-battery",
+      "--qualified-growth",
+      "--s55-axis",
+      "--s55-spectrum",
+      "--s57-multiflux",
+      "--s80-f3-cloud"
+    ],
+    "registered_extension_tests": [
+      "S46_integration",
+      "S47_LB_model_guard",
+      "S51_D1_grid_metadata",
+      "S55_additive_contract",
+      "S57_multiflux",
+      "S57_qualification",
+      "S61_prospective",
+      "S61_stable_separation",
+      "S62_D2_original_slots",
+      "S62_qualified_separation",
+      "S80_unordered_geometry",
+      "S89_declared_joint_support",
+      "S90_relative_axis_support",
+      "V33_conditional_flow_calibration",
+      "V33_controlled_preprocessing"
+    ],
+    "scientific_campaigns": "separate archives only; no campaign payload or results integrated"
+  },
+  "observation_qualification": "Strict native CLI only; programmatic native loaders unchanged; metadata and support separate",
+  "boundary": "One formatted modern source; 07B archived, not loaded. S61 separation/prospectivity and S62 corrected F3 D2 support; opt-in qualified separation; native/F3 remain distinct; S80 unordered cloud opt-in; scientific campaigns separate."
+}

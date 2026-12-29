@@ -1,0 +1,81 @@
+{
+  "campaign": "S90-D",
+  "engine_sha": "d95968f81a00e131637c7fe67a3114dbab33e7675578b62410f9eb4218ccb95c",
+  "seeds": {
+    "dev": 90141,
+    "held": 90341,
+    "bootstrap": 90441
+  },
+  "split": {
+    "dev_D": [
+      1,
+      3,
+      5,
+      7,
+      9
+    ],
+    "held_D": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "world_reps": 2,
+    "horizons": [
+      32,
+      64,
+      96
+    ],
+    "mechanisms": [
+      "rot_minus",
+      "rot_plus",
+      "expansion",
+      "confinement",
+      "chaotic_circle",
+      "transition"
+    ],
+    "support": "Ambient product model D declared; observable only first coordinate; other coordinates independent nuisance generated but unobserved. D affects group and latent state, not observable marginal by construction. Each world uses shared seed for label-paired signals; all prefixes use a single 96-point trajectory, matching measurements and chronology. D and family labels excluded from predictors."
+  },
+  "mechanisms": {
+    "DEV": "uniform signed modular rotations with delta .14/.19; pure exp growth; stable affine AR OU; expanding map k2 mod prime; transition contraction then exponential growth at index 48/72.",
+    "HELD": "positive time-varying modular increments .12-.19 with sign, unseen k3 modular expansion (ideal chaos); monotone power-like growth; confined nonlinear bounded recurrence; transition nonlinear confinement then power growth at index 44/68. Before or at first changed sample define label confinement if no changepoint has been observed; after first changed sample transition. No future trajectory label assigned to prefixes."
+  },
+  "signature": {
+    "features": "Simple trained features: circular increment concentration/signed direction, lag1, robust trend, monotonicity, range, variance, first/last quartile slopes, variance ratio, nonlinear lag map residual and linear AR residual, split scan. F3/native s57 qualified on declared synthetic clock; retain numeric fields and categorical spectral one-hot per DEV support, missing masks. Standardize training only, omit columns with std<=1e-9*max(1,maxabs), impute train mean. Never manufacture dimension average.",
+    "comparators": "Ridge multiclass linear scores and ExtraTrees trained; select strongest SIMPLE by leave-D-rep-group-out DEV accuracy per horizon, then lock family. For signature modes use BOTH model families; choose best per mode using same grouped DEV CV. Modes simple, native, f3, simple+native, simple+f3, and simple+F3 minus each distinct historical C1..C4. If F3 denied n32, pure F3 NON_ESTIMABLE rather than chance; joint F3 no fields equivalent to simple. All tree predictions serialized as node values and coefficients, no refit on HELD. A separate declared circle-mechanism rule, concentration>.8 then direction sign else expanding-circle, is evaluated only on the circle subset, not used to choose held models. Ablations also report paired change relative to full F3 joint, no gate. Pseudo-confidence threshold .8 applied to known classes with risk/coverage, not calibrated probability.",
+    "gates": "Per horizon, primary joint F3 vs strongest simple and joint native vs strongest simple. Gain>=5 pp and paired group bootstrap 95% lower gain>0, significance descriptive without multiplicity adjustment. Group units D\u00d7rep (six mechanisms within a group); 20000 resamples. Circle subset signed rotations/chaotic circle reported separately to test same ideal support. Null stress: independent random permutation and iid uniform; do not score new mechanisms as valid labels, report fraction high-confidence (>=.8 pseudo confidence) and no-label refusal; no automatic model null acceptance claimed. Null stress uses 10 separate macro sequences per phase (one permutation and one iid per D); this sample is too small for a detector false-alarm guarantee."
+  },
+  "invariances": "Exact prefix truncation; positive affine change (units) on selected circle trajectories changes raw wrap interpretation because circle period must change; compare calibrated unit restoration to original. Dynamics under time reversal not invariant for signed rotation; verify ideal rotation sign flips. No causal physical claim. Unit restoration and direction reversal are mathematical witness controls on a DEV trajectory, not universal estimator-invariance validation.",
+  "flow": {
+    "families_dev": {
+      "quartic": 4,
+      "sextic": 3,
+      "coupled": 4
+    },
+    "families_held": {
+      "quartic": 4,
+      "sextic": 3,
+      "coupled": 4,
+      "nonlinear_cross": 4
+    },
+    "b_dev": [
+      1.25,
+      2,
+      4,
+      8,
+      16
+    ],
+    "b_held": [
+      1.5,
+      3,
+      6,
+      12,
+      24
+    ],
+    "code": "u'=((r-D)-gamma*v^p)u-a*u\u00b2, v'=-lambda*v-beta*u*v. a=.25, gamma=.6 in coupled, gamma=0 otherwise except nonlinear_cross with p=2. lambda=.35 DEV, .5 HELD; beta=.07 DEV, .15 HELD. u0,v0 independent positive. Integrate solve_ivp with tight tolerance; measure positive v independently on 25 equally spaced log-scale positions from 0 to target; multiplicative noise .01. T_obs=-ln(u/u0) endpoint noise .025. Same observations across predictors; conditional models can use measured v; scalar ignores v. Calibration fit r and gamma only DEV (bounds r[1,8], gamma[0,2]), alternative time transforms log, linear, root, saturation anchored at b=2; fixed r2,3,4,5,8 with gamma fitted; use measured v sampled path on declared transformed axis, no target u input. Held new nonlinear_cross transferred coupled linear-v model; alternative v\u00b2 with same frozen gamma marked hypothesis, no refit.",
+    "geometry": "Independent uniform cube clouds n256/512 sampled separately from flow, native LB and TwoNN. Replace D by LB n512 as adversarial test. D unseen all HELD. n_cloud is not physical scale size. Three independently seeded world replicates per D (15 per phase), each mechanism measured at five sizes (75 endpoints per family).",
+    "metrics": "RMSE over endpoint observed log-ratio; paired MSE bootstrap group D\u00d7rep; log conditional vs each size transform/scalar/geometry/common/transfer with gate 5% RMSE and positive CI lower. Correct generator log expected, not physical validation."
+  },
+  "replay": "Full run.py regeneration is available. Measured audit includes exact flow regeneration, frozen-feature model fitting and decision replay, and independent complete battery regeneration for first D/rep0, all six mechanisms and horizons, both backends; disclose if all battery rows are not fully regenerated."
+}

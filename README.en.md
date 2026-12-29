@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — research laboratory
 
+**S90 — transition and observability evidence.** [Report](research/S90/README_S90.md) · [Evidence](research/S90/ASSETS.md). No universal physical or clinical validation.
+
 **S89 — joint observation and metrology evidence.** [Report](research/S89/README_S89.md) · [Evidence](research/S89/ASSETS.md). No universal physical or clinical validation.
 
 **S88 — joint cross-sectional and cellular evidence.** [Report](research/S88/README_S88.md) · [Evidence](research/S88/ASSETS.md). No universal physical or clinical validation.
@@ -11,7 +13,7 @@
 **S85 — linear, nonlinear and mixed dynamics, estimator organization.** A local sensor gain; B stable aggregated unsupervised partition but cadence-dependent and not predictive; C no statistical adoption; D real local nonlinear response, D not estimable; E exact counterexamples. [Report (FR)](research/S85/README_S85.md) · [Evidence](research/S85/ASSETS.md). V3.3.0 frozen.
 
 **S84 — observation metrology and numerical portability.** A 2/7, B 3/7, C 0/8: no scientific adoption. D reproduced the exact S45 dispatch-dependent differences and verified 154/154 V3.3 CLI assertions. [S84 report (FR)](research/S84/README_S84.md) · [Evidence](research/S84/ASSETS.md). The V3.3.0 tool remains frozen.
-**One active tool: V3.2.5 software candidate (S68, R3 technical fix). Latest completed research: S89. [Documentation consolidation: S67](docs/s67/README.md).**
+**One active tool: V3.2.5 software candidate (S68, R3 technical fix). Latest completed research: S90. [Documentation consolidation: S67](docs/s67/README.md).**
 
 **New working monolith V3.3.0 candidate:** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
