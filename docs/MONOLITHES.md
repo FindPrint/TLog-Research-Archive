@@ -1,3 +1,7 @@
+# État S90 — lignées et usages
+
+V3.2.5-S68 demeure la candidate active. V3.3.1 reste référence de calcul des expériences S90. V3.3.2 est une candidate technique de travail autonome, non promue. [TLog_V3_3_2_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s90-transition-observability-evidence/TLog_V3_3_2_Universel_Candidate.py) SHA-256 `ccda07cbc78637621b950ec934563ef2325b8850c7bf436bfdd15c3888ace225`. [Rapport](../research/S90/README_S90.md).
+
 # État S89 — lignées et usages
 
 V3.2.5-S68 demeure la candidate active. V3.3.0 reste référence de calcul des expériences S89. V3.3.1 est une candidate technique de travail autonome, non promue. [TLog_V3_3_1_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s89-joint-observation-metrology-evidence/TLog_V3_3_1_Universel_Candidate.py) SHA-256 `d95968f81a00e131637c7fe67a3114dbab33e7675578b62410f9eb4218ccb95c`. [Rapport](../research/S89/README_S89.md).

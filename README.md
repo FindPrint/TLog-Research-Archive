@@ -1,11 +1,19 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S89. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S90. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
-**V3.3.1 candidate technique (S89) :** [TLog_V3_3_1_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s89-joint-observation-metrology-evidence/TLog_V3_3_1_Universel_Candidate.py) · interface conjointe optionnelle, pas une validation physique. [Audit](research/S89/README_S89.md).
+**V3.3.2 candidate technique (S90) :** [TLog_V3_3_2_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s90-transition-observability-evidence/TLog_V3_3_2_Universel_Candidate.py) · Correction technique vérifiée, pas une validation physique. [Audit](research/S90/README_S90.md).
+
+**Monolithe de recherche V3.3.1 gelé :** [TLog_V3_3_1_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s89-joint-observation-metrology-evidence/TLog_V3_3_1_Universel_Candidate.py) · interface conjointe optionnelle, pas une validation physique. [Audit](research/S89/README_S89.md).
 
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S90 — transitions réelles et observabilité
+
+S90 : deux cohortes physiologiques sans gain Brier confirmé (4/9 et 2/9 portes) ; B 2/9, C 4/8 + témoin, D 0/6 face au comparateur renforcé. G : gain local du mélange de 12 champs, mais 32,3 % de fausses alertes ; H : 38/48 ordres réels, 24/24 ordres artificiels en simultané, aucune cascade universelle. Correction technique V3.3.2 (235/235 tests intégrés) ; théorie, 29 estimateurs et référence 4 inchangés.
+
+[Rapport S90](research/S90/README_S90.md) · [Archives](research/S90/ASSETS.md).
 
 ## S89 — qualification des interactions conjointes et métrologie
 

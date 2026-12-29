@@ -1,3 +1,9 @@
+# S90 — 29 décembre 2026
+
+S90 : deux cohortes physiologiques sans gain Brier confirmé (4/9 et 2/9 portes) ; B 2/9, C 4/8 + témoin, D 0/6 face au comparateur renforcé. G : gain local du mélange de 12 champs, mais 32,3 % de fausses alertes ; H : 38/48 ordres réels, 24/24 ordres artificiels en simultané, aucune cascade universelle. Correction technique V3.3.2 (235/235 tests intégrés) ; théorie, 29 estimateurs et référence 4 inchangés.
+
+[Rapport](research/S90/README_S90.md). Moteur gelé des expériences et théorie inchangés.
+
 # S89 — 29 décembre 2026
 
 S89 : A 1/6 et 2/6 sur deux corpus de mouvement (chronologie utile localement, ordre latent ne retrouve pas le temps) ; B 5/9 surtout métrologie ; C 5/6 + structure (nul global non qualifié) ; D gain F3 local sur un témoin sans référence universelle. V3.3.1 candidate technique : contrat conjoint, rapports agrégés, 223/223 tests intégrés, non promue. Théorie et moteur scientifique gelés.
