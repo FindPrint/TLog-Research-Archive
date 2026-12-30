@@ -1,0 +1,208 @@
+def _h8_scale_definition(contract, windows):
+    """Validate an opt-in declaration before any expensive H8 battery."""
+    declared = {
+        "schema", "scale_definition", "scale_unit", "scale_relation",
+        "quantity", "quantity_unit", "reference_unit", "provenance",
+        "reference_provenance", "points",
+    }
+    _h8_keys(contract, declared, set(), "scale_contract")
+    if contract["schema"] != "tlog-h8-scale-v1":
+        raise ValueError("scale_contract: schema tlog-h8-scale-v1 required")
+    out = {k: _v33_text(contract[k], k)
+           for k in declared - {"schema", "points"}}
+    if out["scale_relation"] not in ("independent_declared", "observed_axis_span"):
+        raise ValueError("scale_relation: independent_declared or observed_axis_span required")
+    points = contract["points"]
+    if not isinstance(points, list) or not 2 <= len(points) <= 3:
+        raise ValueError("scale points: two to three declared windows required")
+    seen = []
+    parsed = []
+    for point in points:
+        _h8_keys(point, {"window", "b", "observed", "reference",
+                         "available_at_exclusive"}, set(), "scale point")
+        name = _v33_text(point["window"], "scale point window")
+        seen.append(name)
+        # Keep external values opaque until the entire declared past-support
+        # contract is qualified. No suffix or future external point is used.
+        available = _v33_int(point["available_at_exclusive"],
+                             "available_at_exclusive", 1, 100_000)
+        parsed.append({**point, "window": name,
+                       "available_at_exclusive": available})
+    if len(seen) != len(set(seen)) or set(seen) != {w["name"] for w in windows}:
+        raise ValueError("scale points must name all declared windows exactly once")
+    return {"schema": "tlog-h8-scale-v1", **out, "points": parsed}
+
+
+def _h8_scale_contract(definition, report):
+    """Qualify a declared external Q/reference path on explicit scale support.
+
+    This is a numerical observation contract, not a dimension estimator or a
+    new null. Q and its reference are supplied externally; none of the 29
+    fields, calibrated d_c, or sample sizes is substituted into the path.
+    """
+    from fractions import Fraction
+
+    points = definition["points"]
+    out = {
+        "schema": "tlog-h8-scale-result-v1",
+        "status": "REFUSED",
+        "declarations": {k: v for k, v in definition.items()
+                         if k != "points"},
+        "observation_support": [],
+        "reasons": [],
+        "segments": [],
+        "log_ratio_at_points": [],
+        "net": None,
+        "positive_mass": None,
+        "negative_mass": None,
+        "absolute_variation": None,
+        "C7": {"status": "NOT_CALIBRATED_EXTERNAL_SCALE_PATH",
+               "historical_window_field_nulls_apply": False,
+               "p_value": None},
+        "C8": {"qualification": "DECLARED_NUMERICAL_ONLY",
+               "external_availability_verified": False,
+               "independence_verified": False,
+               "physical_scale_verified": False,
+               "physical_quantity_verified": False,
+               "unit_conversion_performed": False,
+               "uncertainty_calibrated": False},
+        "reference_4_unchanged": True,
+        "automatic_dimension_construction": False,
+        "class_aggregation": "NONE",
+        "physical_qualification": "NOT_ESTABLISHED",
+        "causal_inference": "NOT_ESTABLISHED",
+        "prediction_validated": False,
+    }
+    obs = report["observation_contract"]
+    cutoff = report["cutoff_exclusive"]
+    window_map = {w["name"]: w for w in report["windows"]}
+    reasons = out["reasons"]
+    if obs["order"] != "ordered" or obs["axis_kind"] not in ("time", "scale"):
+        reasons.append("NO_QUALIFIED_ORDERED_TIME_OR_SCALE_AXIS")
+    if obs["expected_step"] is None:
+        reasons.append("NO_DECLARED_CADENCE")
+    if definition["quantity_unit"] != definition["reference_unit"]:
+        reasons.append("OBSERVED_REFERENCE_UNIT_MISMATCH")
+    scale_axis_match = definition["scale_unit"] == obs["axis_unit"]
+    out["scale_unit_matches_axis_unit"] = scale_axis_match
+    if definition["scale_relation"] == "observed_axis_span" and not scale_axis_match:
+        reasons.append("AXIS_SPAN_UNIT_MISMATCH")
+    previous = None
+    for point in points:
+        w = window_map[point["window"]]
+        a, b = w["source_window"]
+        raw = w["representations"]["raw"]
+        s = w["support"]
+        available = point["available_at_exclusive"]
+        item = {
+            "window": w["name"],
+            "source_window_half_open": [a, b],
+            "n_slots": b-a, "n_finite": s["n_finite"],
+            "n_used_external": raw["n_used_external"],
+            "observed_axis_span": s["duration"],
+            "observed_axis_span_definition": "LAST_MINUS_FIRST_NOT_N_TIMES_STEP",
+            "axis_unit": obs["axis_unit"],
+            "declared_expected_step": obs["expected_step"],
+            "max_gap": s["max_gap"],
+            "axis_regular": s["regular"],
+            "available_at_exclusive": available,
+            "b_declared": None,
+            "b_over_b0": None,
+        }
+        out["observation_support"].append(item)
+        if s["status"] == "REFUSED" or not s.get("increasing") or not s["regular"]:
+            reasons.append(w["name"] + ":AXIS_SUPPORT_REFUSED_OR_IRREGULAR")
+        if (s["n_finite"] != b-a or raw["source_slice"] != [a,b]
+                or raw["n_used_external"] != b-a):
+            reasons.append(w["name"] + ":PARTIAL_MISSING_OR_CROPPED_SUPPORT")
+        if raw["status"] != "AVAILABLE_DESCRIPTIVE":
+            reasons.append(w["name"] + ":RAW_PREFLIGHT_REFUSED")
+        if available < b or available > cutoff:
+            reasons.append(w["name"] + ":EXTERNAL_AVAILABILITY_OUTSIDE_DECLARED_PAST")
+        if previous is not None and not (a < previous[0] and b == previous[1]):
+            reasons.append(w["name"] + ":WINDOWS_NOT_STRICTLY_NESTED_COMMON_END")
+        previous = (a,b)
+    if reasons:
+        return out
+
+    # Exact representability for decoded integers; retain missing/nonpositive
+    # declarations as refusals instead of treating zero as neutral tension.
+    tuples = []
+    for point, item in zip(points, out["observation_support"]):
+        scalars = _v33_raw_vector([point[k] for k in ("b","observed","reference")])
+        if not np.all(np.isfinite(scalars) & (scalars > 0)):
+            reasons.append(point["window"] + ":NONPOSITIVE_MISSING_OR_NONFINITE_SCALE_POINT")
+            continue
+        b, q, reference = map(float, scalars)
+        item["b_declared"] = b
+        if definition["scale_relation"] == "observed_axis_span" and b != item["observed_axis_span"]:
+            reasons.append(point["window"] + ":DECLARED_B_DIFFERS_FROM_AXIS_SPAN")
+        tuples.append((b,q,reference))
+    if reasons:
+        return out
+    b, q, r = np.asarray(tuples, dtype=float).T
+    if not np.all(b[1:] > b[:-1]):
+        reasons.append("B_NOT_STRICTLY_INCREASING_IN_DECLARED_ORDER")
+        return out
+    log_b = np.log(b)
+    widths = np.diff(log_b)
+    if not np.all(np.isfinite(widths) & (widths > 0)):
+        reasons.append("LOG_SCALE_RESOLUTION_COLLAPSE")
+        return out
+    with np.errstate(over="ignore", under="ignore", invalid="ignore"):
+        b_rel = b / b[0]
+    if not np.all(np.isfinite(b_rel)) or not np.all(b_rel[1:] > b_rel[:-1]):
+        reasons.append("SCALE_RATIO_NONREPRESENTABLE")
+        return out
+
+    # Reuse the historical scale_tension primitive and fail closed if
+    # binary64 subtraction destroys the sign of any known exact decoded
+    # ratio contrast. Real physical precision is a different uncertainty.
+    historical = scale_tension(b,q,r)
+    raw_ratios = historical["log_ratio"]
+    exact_ratios = [Fraction.from_float(float(x))/Fraction.from_float(float(y))
+                    for x,y in zip(q,r)]
+    # Identical decoded rational ratios are exactly ties. Use the first
+    # primitive log value for each equality class, eliminating spurious
+    # local signs from log(q)-log(reference) rounding on exact ties only.
+    canonical = {}
+    ratios = [canonical.setdefault(e, v) for e,v in zip(exact_ratios,raw_ratios)]
+    changed_ties = sum(x != y for x,y in zip(ratios,raw_ratios))
+    changes = np.diff(ratios)
+    slopes = (changes/widths).tolist() if changed_ties else historical["local"]
+    net = float(ratios[-1] - ratios[0])
+    if not (np.isfinite(ratios).all() and np.isfinite(changes).all()
+            and np.isfinite(slopes).all() and math.isfinite(net)):
+        reasons.append("SCALE_PATH_NONREPRESENTABLE")
+        return out
+    sign = lambda x: int(x > 0)-int(x < 0)
+    if (any(sign(v) != sign(e-1) for v,e in zip(ratios, exact_ratios))
+            or any(sign(v) != sign(e2-e1)
+                   for v,e1,e2 in zip(changes,exact_ratios,exact_ratios[1:]))
+            or sign(net) != sign(exact_ratios[-1]-exact_ratios[0])):
+        reasons.append("LOG_RATIO_SIGN_RESOLUTION_COLLAPSE")
+        return out
+
+    for item, relative, observed, reference in zip(out["observation_support"], b_rel,q,r):
+        item["b_over_b0"] = float(relative)
+        item["q_declared"] = float(observed)
+        item["reference_declared"] = float(reference)
+    out["exact_decoded_ratio_ties_canonicalized"] = changed_ties
+    out["log_ratio_at_points"] = list(ratios)
+    out["segments"] = [
+        {"from_window": points[i]["window"], "to_window": points[i+1]["window"],
+         "delta_log_b": float(widths[i]), "delta_log_ratio": float(delta),
+         "local_log_slope": float(slopes[i]),
+         "sign": "positive" if delta > 0 else "negative" if delta < 0 else "zero"}
+        for i,delta in enumerate(changes)
+    ]
+    out["net"] = net
+    # Negative mass is signed, not absolute; sign cancellation remains visible.
+    out["positive_mass"] = math.fsum(max(float(x),0.0) for x in changes)
+    out["negative_mass"] = math.fsum(min(float(x),0.0) for x in changes)
+    out["absolute_variation"] = out["positive_mass"] - out["negative_mass"]
+    out["status"] = "AVAILABLE_DECLARED_SCALE_PATH_NOT_PHYSICAL"
+    out["definition"] = "Q/reference externally declared; integration over delta_log_b; no T_log or estimator substitution"
+    return out
+
+

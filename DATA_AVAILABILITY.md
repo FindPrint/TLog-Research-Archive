@@ -1,3 +1,7 @@
+# S94 — disponibilité
+
+Simulations et audit de faisabilité de source hydraulique uniquement. Données tierces brutes non redistribuées, pas de données humaines. [Rapport](research/S94/README_S94.md) · [Archives](research/S94/ASSETS.md).
+
 # S93 — disponibilité
 
 Simulations et témoins mathématiques uniquement, aucune donnée humaine. Rejeux ciblés documentés, gels locaux avant réserve. [Rapport](research/S93/README_S93.md) · [Archives](research/S93/ASSETS.md).

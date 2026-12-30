@@ -1,0 +1,69 @@
+def _h8_scale_selftest():
+    """Small deterministic software fixtures, no scientific model acceptance."""
+    import copy
+
+    req = {
+        "schema": "tlog-h8-v1", "values": np.random.default_rng(94).normal(size=128).tolist(),
+        "axis": [2**53+i for i in range(128)], "axis_kind": "time",
+        "axis_unit": "s", "value_unit": "V", "source": "S94 software fixture",
+        "order": "ordered", "backend": "f3", "expected_step": 1,
+        "clock_provenance": "declared fixture clock", "cutoff": 128,
+        "windows": [{"name": name, "start": start, "stop": 128}
+                    for name,start in (("micro",64),("meso",32),("macro",0))],
+        "scale_contract": {
+            "schema": "tlog-h8-scale-v1", "scale_definition": "external fixture length",
+            "scale_unit": "m", "scale_relation": "independent_declared",
+            "quantity": "external fixture Q", "quantity_unit": "V", "reference_unit": "V",
+            "provenance": "fixture Q; not a field",
+            "reference_provenance": "fixture reference",
+            "points": [{"window": name, "b": b, "observed": q, "reference": 4,
+                        "available_at_exclusive": 128}
+                       for name,b,q in (("micro",1,4),("meso",2,8),("macro",4,4))],
+        },
+    }
+    report = h8_analyze(req)
+    actual = report["scale_contract"]
+    definition = req["scale_contract"]
+    checks = {
+        "three_ordered_external_points": actual["status"].startswith("AVAILABLE"),
+        "zero_net_nonzero_variation": (actual["net"] == 0 and actual["positive_mass"] > 0
+              and actual["negative_mass"] < 0 and actual["absolute_variation"] > 0),
+        "exact_large_timestamp_span": [x["observed_axis_span"] for x in actual["observation_support"]] == [63,95,127],
+        "support_count_distinct_from_b": [x["n_slots"] for x in actual["observation_support"]] == [64,96,128]
+                 and [x["b_declared"] for x in actual["observation_support"]] == [1,2,4],
+        "no_automatic_references": actual["reference_4_unchanged"] and not actual["automatic_dimension_construction"]
+                   and report["references"]["historical_reference"]["value"] == 4,
+        "all_fields_preserved": all(len(w["representations"]["raw"]["fields"]) == 29 for w in report["windows"]),
+        "c7_c8_scope": actual["C7"]["p_value"] is None and not actual["C8"]["physical_scale_verified"],
+    }
+    def run_def(d, r=report):
+        return _h8_scale_contract(_h8_scale_definition(d,req["windows"]),r)
+    future = copy.deepcopy(definition)
+    future["points"][1].update(available_at_exclusive=129,observed="not to be read")
+    checks["future_refused_without_value_decoding"] = run_def(future)["status"] == "REFUSED"
+    badunit = {**definition,"reference_unit":"v"}
+    checks["unit_case_sensitive"] = "OBSERVED_REFERENCE_UNIT_MISMATCH" in run_def(badunit)["reasons"]
+    incomplete = copy.deepcopy(report)
+    incomplete["windows"][0]["support"]["n_finite"] -= 1
+    checks["incomplete_refused"] = run_def(definition,incomplete)["status"] == "REFUSED"
+    reversed_b = copy.deepcopy(definition)
+    reversed_b["points"][1]["b"] = .5
+    checks["scale_order_refused"] = "B_NOT_STRICTLY_INCREASING_IN_DECLARED_ORDER" in run_def(reversed_b)["reasons"]
+    zero = copy.deepcopy(definition)
+    zero["points"][1]["observed"] = 0
+    checks["zero_external_refused"] = run_def(zero)["net"] is None
+    # Common physical unit/span relation has an explicit numerical witness.
+    span = {**copy.deepcopy(definition),"scale_unit":"s","scale_relation":"observed_axis_span"}
+    for p,v in zip(span["points"],(63,95,127)):
+        p["b"] = v
+    checks["axis_span_declared"] = run_def(span)["status"].startswith("AVAILABLE")
+    span["points"][0]["b"] += 1
+    checks["axis_span_wrong_refused"] = run_def(span)["status"] == "REFUSED"
+    exact_tie = copy.deepcopy(definition)
+    for p,(q,r) in zip(exact_tie["points"],((3,2),(6,4),(9,6))):
+        p.update(observed=q,reference=r)
+    tie = run_def(exact_tie)
+    checks["exact_equal_ratios_zero_variation"] = tie["status"].startswith("AVAILABLE") and tie["absolute_variation"] == 0
+    return {"tests": checks, "passed": sum(checks.values()), "total": len(checks),
+            "all_passed": all(checks.values()), "scope": "software_contracts_only"}
+

@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S93. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S94. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+
+**V3.4.1 candidate technique (S94, non promue) :** [Fichier .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s94-signed-scale-contract-evidence/TLog_V3_4_1_Universel_Candidate.py) · [Guide](research/S94/A/GUIDE_V341_FR.md) · [Rapport S94](research/S94/README_S94.md).
 
 **V3.4.0 candidate technique (S91) :** [TLog_V3_4_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s91-h8-response-architecture-evidence/TLog_V3_4_0_Universel_Candidate.py) · Correction technique vérifiée, pas une validation physique. [Audit](research/S91/README_S91.md).
 
@@ -10,6 +12,12 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S94 — trajectoires signées et contrat d’échelle
+
+S94 : V3.4.1 candidate technique (257 tests intégrés, 1581 assertions externes, 69 du contre-audit racine). B : 1/6 porte technique et orientation conservée; C : 0/56 contrastes, résolution relative C8 descriptive; D : 0/4, C3 non confirmé contre groupes appariés; E : trois ensembles réels seulement, pas de validation externe. Moteur scientifique V3.4.0 gelé et théorie intacte.
+
+[Rapport S94](research/S94/README_S94.md) · [Archives](research/S94/ASSETS.md).
 
 ## S93 — W : fenêtre, pondération et support
 
@@ -80,6 +88,7 @@ S84 : A 2/7 (aucun gain Brier, nullité globale et gain opérationnel local), B 
 | Besoin | Accès direct |
 |---|---|
 | Monolithe autonome .py (~780 ko) | [V3.2.5 .py](TLog_V3_2_5_Universel_Candidate.py) |
+| Candidate technique V3.4.1 (S94, non promue) | [Fichier .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s94-signed-scale-contract-evidence/TLog_V3_4_1_Universel_Candidate.py) · [Guide](research/S94/A/GUIDE_V341_FR.md) |
 | Candidate H8 V3.4.0 (S91, non promue) | [Fichier .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s91-h8-response-architecture-evidence/TLog_V3_4_0_Universel_Candidate.py) · [Guide](research/S91/E/GUIDE_V340_FR.md) |
 | Kit léger facultatif (247 ko) | [ZIP autonome publié](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.5-candidate/TLog_V3_2_5_Candidate_Standalone.zip) · [SHA-256](docs/s68/ASSETS_S68.sha256) |
 | Guide du monolithe | [GUIDE V3.2.5](docs/current/GUIDE_V3_2_5_FR.md) |
