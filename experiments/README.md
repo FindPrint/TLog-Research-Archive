@@ -1,3 +1,7 @@
+# S96 — Identifiabilité transversale
+
+L'acquisition complémentaire distingue les mécanismes synthétiques sous support qualifié, sans supériorité générale des 29 champs. Le pilote EEG ne franchit aucune porte. Les limites d'identifiabilité et les biais cachés restent explicites ; V3.4.2 et la théorie restent inchangées. [Rapport](../research/S96/README_S96.md) · [Archives](../research/S96/ASSETS.md). Données individuelles EEG non redistribuées.
+
 # S95 — H8 multiflux, résolution et acquisition complémentaire
 
 S95 : V3.4.2 candidate technique (274 tests intégrés, 418 assertions S95, 1 581 régressions S94, 1 326 du contre-audit). A : 11/24 contrastes locaux, huit comparaisons à coût égal favorables au complémentaire, transversal joint meilleur sans restitution du temps, C7 échoue ; B : 4/5 portes, borne de résolution conditionnelle mais couverture insuffisante ; C : 2/10, bénéfice local ET du capteur complémentaire, pilote matériel non confirmé ; E : 29 180 assertions mathématiques exactes. Théorie et référence 4 intactes, aucune promotion physique.
