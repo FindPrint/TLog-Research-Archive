@@ -1,0 +1,13 @@
+{
+  "architecture": "x86_64",
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "scipy": "1.17.0",
+  "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "threads": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "0"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "alias": {
+    "errors": [
+      0,
+      0.2
+    ],
+    "latent_slopes": [
+      1,
+      0.8
+    ],
+    "observed": [
+      -2.0,
+      -1.0,
+      0.0,
+      1.0,
+      2.0
+    ],
+    "q_iqr": 0.5,
+    "u": [
+      -2.0,
+      -1.0,
+      0.0,
+      1.0,
+      2.0
+    ]
+  },
+  "bound_random_checks": 4096,
+  "max_bound_excess": -1.0987983204856894e-05,
+  "max_response_affine_error": 3.375077994860476e-14
+}

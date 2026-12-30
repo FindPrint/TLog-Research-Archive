@@ -1,0 +1,308 @@
+def h8_multiflux_analyze(request):
+    """Compose existing H8 and S57 contracts on an explicitly shared support.
+
+    No resampling, complete-case compression, joint estimator fit, cross-field
+    mean, automatic null, causal ordering, or inference of independent fluxes.
+    An observed axis *role* is distinct from the common coordinate vector.
+    All prefixes and nested windows are fixed before any H8 battery runs.
+    """
+    required = {"schema", "axis", "axis_kind", "axis_unit", "axis_provenance",
+                "order", "expected_step", "cutoff", "backend", "windows",
+                "roles", "members", "group"}
+    _h8_keys(request, required, {"axis_tolerance", "profile_pairs"}, "joint H8")
+    if request["schema"] != "tlog-h8-multiflux-v1":
+        raise ValueError("joint H8 schema tlog-h8-multiflux-v1 required")
+    kind, backend = request["axis_kind"], request["backend"]
+    if kind not in ("time", "scale") or request["order"] != "ordered" or backend not in ("native", "f3"):
+        raise ValueError("joint H8 requires declared ordered time or scale axis; native/f3 backend")
+    group = _v33_text(request["group"], "group")
+    unit = _v33_text(request["axis_unit"], "axis_unit")
+    provenance = _v33_text(request["axis_provenance"], "axis_provenance")
+    step = _v33_real(request["expected_step"], "expected_step", lo=np.nextafter(0., 1.))
+    tolerance = _v33_real(request.get("axis_tolerance", 1e-6), "axis_tolerance", lo=0, hi=.1)
+    if not isinstance(request["axis"], list):
+        raise ValueError("shared axis list required")
+    cutoff = _v33_int(request["cutoff"], "cutoff", 2, min(100000, len(request["axis"])))
+    axis = request["axis"][:cutoff]
+    axis_support = _h8_axis_support(axis, kind, "ordered", step, tolerance)
+    windows = request["windows"]
+    if not isinstance(windows, list) or not 1 <= len(windows) <= 3:
+        raise ValueError("one to three declared joint windows required")
+    previous = 0
+    order = {"micro": 0, "meso": 1, "macro": 2}
+    previous_order = -1
+    for w in windows:
+        _h8_keys(w, {"name", "start", "stop"}, set(), "joint window")
+        start = _v33_int(w["start"], "start", 0, cutoff-1)
+        stop = _v33_int(w["stop"], "stop", start+1, cutoff)
+        if (w["name"] not in order or order[w["name"]] <= previous_order or
+                stop != cutoff or not previous < stop-start <= 4096):
+            raise ValueError("joint windows: increasing named scale lengths, common end at cutoff, max 4096")
+        previous, previous_order = stop-start, order[w["name"]]
+    # A single all-role declaration, checked before looking at values.
+    roles = request["roles"]
+    _h8_keys(roles, {"axis", "target", "controls", "fluxes"}, set(), "joint roles")
+    if not isinstance(roles["controls"], list) or not isinstance(roles["fluxes"], list):
+        raise ValueError("controls and fluxes must be name lists")
+    ordered_roles = [("axis", roles["axis"]), ("target", roles["target"])]
+    ordered_roles += [("control", n) for n in roles["controls"]]
+    ordered_roles += [("flux", n) for n in roles["fluxes"]]
+    names = [_v33_text(n, "role name") for _, n in ordered_roles]
+    if (not 4 <= len(names) <= 8 or len(set(names)) != len(names) or
+            not roles["controls"] or not roles["fluxes"] or
+            names != [n for _, n in ordered_roles]):
+        raise ValueError("joint roles: distinct explicit names, at least one control and flux, max eight roles")
+    profile_pairs = request.get("profile_pairs", [])
+    if not isinstance(profile_pairs, list) or len(profile_pairs) > 128:
+        raise ValueError("profile_pairs: at most 128 explicit role-field orientations")
+    seen_pairs = set()
+    for pair in profile_pairs:
+        _h8_keys(pair, {"from_role", "from_field", "to_role", "to_field"}, set(), "profile pair")
+        a, f, b, g = (pair[k] for k in ("from_role", "from_field", "to_role", "to_field"))
+        if a not in names or b not in names or f not in V25_BATTERY_NAMES or g not in V25_BATTERY_NAMES or (a,f)==(b,g):
+            raise ValueError("profile pair: distinct known role-field endpoints required")
+        if (a,f,b,g) in seen_pairs:
+            raise ValueError("profile pair: repeated orientation")
+        seen_pairs.add((a,f,b,g))
+    raw_members = request["members"]
+    if not isinstance(raw_members, list) or len(raw_members) != len(names):
+        raise ValueError("one member for each declared role required")
+    members = {}
+    flags = []
+    diagnostics = []
+    input_slots = sum(w["stop"]-w["start"] for w in windows)
+    work_batteries, work_slots = 0, 0
+    axis_keys = None if any(x is None for x in axis) else [_s90_axis_exact(v, "shared axis") for v in axis]
+    for m in raw_members:
+        required_member = {"name", "values", "axis", "axis_unit", "axis_provenance",
+                           "value_unit", "source", "available_at_exclusive", "group"}
+        optional_member = {"resolution", "acquisition_id", "detrend", "nulls", "proxies",
+                           "direct_measures", "dimension_reference", "reference_model", "scale_contract"}
+        _h8_keys(m, required_member, optional_member, "joint member")
+        name = _v33_text(m["name"], "member name")
+        if name not in names or name in members or name != m["name"]:
+            raise ValueError("member names must exactly match distinct declared roles")
+        for key in ("values", "axis", "available_at_exclusive"):
+            if not isinstance(m[key], list) or len(m[key]) < cutoff:
+                raise ValueError("joint member prefix slots missing: " + key)
+        member_axis = m["axis"][:cutoff]
+        keys = None if any(v is None for v in member_axis) else [_s90_axis_exact(v, "member axis") for v in member_axis]
+        if _v33_text(m["group"], "member group") != group:
+            flags.append(name + ":GROUP_MISMATCH")
+        if (_v33_text(m["axis_unit"], "member axis unit") != unit or
+                _v33_text(m["axis_provenance"], "member axis provenance") != provenance):
+            flags.append(name + ":AXIS_DECLARATION_MISMATCH")
+        if keys is None or axis_keys is None or keys != axis_keys:
+            flags.append(name + ":EXACT_AXIS_PREFIX_MISMATCH")
+        # The availability vector is a *declared* source-slot clock, not a
+        # verified arrival timestamp. Validate metadata before reading values.
+        available = [_v33_int(v, "available_at_exclusive", i+1, 100000)
+                     for i, v in enumerate(m["available_at_exclusive"][:cutoff])]
+        future = [i for i, v in enumerate(available) if v > cutoff]
+        # Never decode or export future values. Retain those original slots.
+        future_set = set(future)
+        prefix = [None if i in future_set else v for i, v in enumerate(m["values"][:cutoff])]
+        vector = _v33_raw_vector(prefix)
+        missing = np.flatnonzero(~np.isfinite(vector)).tolist()
+        if future:
+            flags.append(name + ":FUTURE_VALUE_UNAVAILABLE")
+        if missing:
+            flags.append(name + ":INCOMPLETE_PREFIX_NO_COMPACTION")
+        value_unit = _v33_text(m["value_unit"], "value_unit")
+        source = _v33_text(m["source"], "source")
+        acquisition = (_v33_text(m["acquisition_id"], "acquisition_id")
+                       if "acquisition_id" in m else None)
+        # Each role uses the same H8 route with its own declared preprocessing,
+        # reference model and C7 families; no cross-role null assumed.
+        single = {"schema": "tlog-h8-v1", "values": prefix, "axis": axis,
+                  "axis_kind": kind, "axis_unit": unit, "order": "ordered",
+                  "expected_step": step, "axis_tolerance": tolerance,
+                  "clock_provenance": provenance if kind == "time" else None,
+                  "value_unit": value_unit, "source": source, "backend": backend,
+                  "windows": windows, "cutoff": cutoff}
+        for key in optional_member - {"acquisition_id"}:
+            if key in m:
+                single[key] = m[key]
+        nulls = single.get("nulls", [])
+        if not isinstance(nulls, list) or len(nulls) > 3:
+            raise ValueError("at most three declared role nulls")
+        draws = 1
+        for family in nulls:
+            if not isinstance(family, dict):
+                raise ValueError("role null family object required")
+            if family.get("model") == "external":
+                if not isinstance(family.get("series"), list):
+                    raise ValueError("external role null series list required")
+                draws += len(family["series"])
+            else:
+                draws += _v33_int(family.get("B"), "role null B", 1, 99)
+        reps = 1 if single.get("detrend") is None else 3
+        work_batteries += reps*draws*len(windows)
+        work_slots += reps*draws*input_slots
+        diagnostics.append({"name": name, "n_requested": cutoff, "missing_slots": missing,
+                            "future_slots": future, "acquisition_id": acquisition,
+                            "unit": value_unit, "source": source})
+        members[name] = single
+    if work_batteries > 192 or work_slots > 200000 or cutoff*len(names) > 100000:
+        raise ValueError("joint H8 total work budget exceeded")
+    result = {"schema": "tlog-h8-multiflux-result-v1", "candidate": VERSION,
+              "registry": h8_registry(), "roles": roles, "group": group, "cutoff_exclusive": cutoff,
+              "windows": windows, "support_axis": {**axis_support, "unit": unit,
+                  "provenance": provenance, "expected_step": step},
+              "member_diagnostics": diagnostics, "status": "REFUSED_JOINT_SUPPORT",
+              "reasons": flags + axis_support["reasons"], "joint_support": None,
+              "role_reports": {}, "signed_profiles": [], "orientation_profiles": [],
+              "all_role_sign_vectors": [], "explicit_cross_field_profiles": [], "alias_indicators": [],
+              "physical_qualification": "NOT_ESTABLISHED", "causal_inference": "NOT_ESTABLISHED",
+              "independent_information": "NOT_ESTABLISHED", "prediction_validated": False,
+              "class_aggregation": "NONE", "reference_4": "HYPOTHESIS_UNCHANGED",
+              "support_policy": "EXACT_COMPLETE_PREFIX_NO_INTERPOLATION_NO_COMPACTION",
+              "scope": "DECLARED_ROLE_DESCRIPTIVE_NOT_JOINT_MODEL_OR_TEMPORAL_CASCADE_PROOF"}
+    if result["reasons"]:
+        return result
+    # Use S57's exact keyed support and declared-role lineage checks. Encode
+    # canonical coordinates as group-scoped keys, independent of axis units;
+    # H8 above has separately qualified ordered geometry and cadence.
+    keys = [str(k) for k in axis_keys]
+    by_name = {d["name"]: d for d in diagnostics}
+    s57_members = [{"name": name,"values": members[name]["values"], "sample_ids": keys,
+                    "unit": members[name]["value_unit"], "group": group,
+                    "acquisition_id": by_name[name]["acquisition_id"]} for name in names]
+    contract = s57_multiflux_contract(s57_members, pairs=[],
+        joint_sets=[{"name": "H8 joint prefix", **roles, "min_common_valid": cutoff}])
+    joint = contract["joints"][0]
+    result["joint_support"] = {"support_key_semantics": "EXACT_CALLER_AXIS_COORDINATES_IN_DECLARED_UNIT",
+        "budget": contract["budget"], **joint}
+    if joint["support_status"] != "AVAILABLE_JOINT_SUPPORT_ONLY" or joint["common_valid_count"] != cutoff:
+        result["reasons"].append("S57_COMPLETE_SUPPORT_REFUSED")
+        return result
+    # S57's existing exact affine/copy indicator, applied to all unordered
+    # role pairs on the qualified prefix. This is not a proof of leakage.
+    for i, a in enumerate(names):
+        for b in names[i+1:]:
+            ida, idb = by_name[a]["acquisition_id"], by_name[b]["acquisition_id"]
+            result["alias_indicators"].append({"left_role": a, "right_role": b,
+                "status": _s89_joint_target_relation(members[b]["values"], members[a]["values"]),
+                "units_match": by_name[a]["unit"] == by_name[b]["unit"],
+                "same_declared_acquisition": ida is not None and ida == idb,
+                "independence_established": False})
+    for role, name in ordered_roles:
+        single = h8_analyze(members[name])
+        result["role_reports"][name] = {"role": role, "analysis": single}
+    # Joint multiplicity includes every declared numerical test across roles,
+    # even refused tests. Preserve individual H8 p_holm as per-role output.
+    tests = []
+    for member in result["role_reports"].values():
+        for window in member["analysis"]["windows"]:
+            for rep in window["representations"].values():
+                for family in rep["classes"]["C7"]["families"]:
+                    if family["p_value_meaning"] == "NO_RANK_TEST_DETERMINISTIC_OR_NONEXCHANGEABLE_REFERENCE":
+                        continue
+                    tests.extend(f for f in family["fields"].values() if f["status"] != "CATEGORY_NO_RANK_TEST")
+    tests.sort(key=lambda r: r["p_rank"] if r["p_rank"] is not None else 1.)
+    running = 0.
+    for i, row in enumerate(tests):
+        p = row["p_rank"]
+        running = max(running, min(1., (len(tests)-i)*(1. if p is None else p)))
+        row["p_holm_joint"] = None if p is None else running
+    result["C7_multiplicity"] = {"method": "HOLM_ALL_DECLARED_ROLE_WINDOW_REP_FIELD_NULL_TESTS",
+        "family_size": len(tests), "available": sum(r["p_rank"] is not None for r in tests),
+        "physical_test_calibration": "NOT_ESTABLISHED", "pair_profile_nulls": "NOT_CALIBRATED"}
+    result["C8"] = {"prefix": "DECLARED_NUMERICAL_SUPPORT", "physical_support": "NOT_ESTABLISHED",
+                    "independence_verified": False, "field_qualification": "SEE_EACH_ROLE_H8_REPORT"}
+    result["status"] = "AVAILABLE_JOINT_DESCRIPTIVE_ONLY"
+    _h8_joint_signed_profiles(result, names, profile_pairs)
+    return result
+
+
+def _h8_joint_signed_profiles(result, names, profile_pairs):
+    """Retain each typed field and directional sign across measured windows.
+
+    Changes of adaptive estimates are descriptive, not a stable estimand,
+    temporal lead, or physical trajectory. No subtraction across fields or
+    roles. Compare only signs after preserving the underlying values.
+    """
+    by_key = {}
+    for name in names:
+        windows = result["role_reports"][name]["analysis"]["windows"]
+        for i, left in enumerate(windows):
+            for right in windows[i+1:]:
+                for rep_name, a in left["representations"].items():
+                    if rep_name not in right["representations"]:
+                        continue
+                    b = right["representations"][rep_name]
+                    for field_name, u in a["fields"].items():
+                        v = b["fields"][field_name]
+                        key = (left["name"], right["name"], rep_name, field_name)
+                        x, y = u["value"], v["value"]
+                        available = all(f["status"].startswith("AVAILABLE") for f in (u,v))
+                        # Cropped representations are not the full declared
+                        # support; preserve values but do not compare signs.
+                        full = a["source_slice"] == left["source_window"] and b["source_slice"] == right["source_window"]
+                        delta = sign = None
+                        status = "NON_ESTIMABLE_OR_CROPPED_SUPPORT"
+                        if available and full:
+                            if u["kind"] == "categorical":
+                                status = "CATEGORY_CHANGE" if x != y else "CATEGORY_UNCHANGED"
+                            else:
+                                delta = float(y)-float(x)
+                                if math.isfinite(delta):
+                                    sign = (delta > 0) - (delta < 0)
+                                    status = "DESCRIPTIVE_SIGN_NOT_CALIBRATED"
+                                else:
+                                    delta = None
+                                    status = "NONREPRESENTABLE_DIFFERENCE"
+                        record = {"role_name": name, "from_window": key[0], "to_window": key[1],
+                                  "representation": rep_name, "field": field_name, "h8_class": u["h8_class"],
+                                  "unit": u["unit"], "values": [x,y], "statuses": [u["status"],v["status"]],
+                                  "delta": delta, "sign": sign, "status": status,
+                                  "fixed_internal_estimand_certified": False}
+                        result["signed_profiles"].append(record)
+                        by_key[(name,*key)] = record
+    # Full role vectors keep all available signs and explicit unavailable
+    # components, including cases not shared by any two roles. They are not
+    # a fused estimator, score, or inferred transition signature.
+    keys = list(dict.fromkeys(key[1:] for key in by_key))
+    for key in keys:
+        result["all_role_sign_vectors"].append({"from_window":key[0], "to_window":key[1],
+            "representation":key[2], "field":key[3], "role_names":names,
+            "signs":[by_key.get((name,*key),{}).get("sign") for name in names],
+            "statuses":[by_key.get((name,*key),{}).get("status", "REPRESENTATION_NOT_DECLARED") for name in names],
+            "classification": "NOT_PERFORMED"})
+    # Pair orientations retain each field's sign separately. Reversing an
+    # orientation reverses role order, never creates a causal interpretation.
+    for a in names:
+        for b in names:
+            if a == b:
+                continue
+            for (name,*key), u in by_key.items():
+                if name != a:
+                    continue
+                v = by_key.get((b,*key))
+                if v is None:
+                    continue
+                s, t = u["sign"], v["sign"]
+                result["orientation_profiles"].append({"from_role": a, "to_role": b,
+                    "from_window": key[0], "to_window": key[1], "representation": key[2],
+                    "field": key[3], "h8_class": u["h8_class"], "signs": [s,t],
+                    "status": ("NON_ESTIMABLE_OR_CATEGORICAL" if s is None or t is None else
+                        "SAME_SIGN" if s == t and s != 0 else "OPPOSITE_SIGNS" if s*t < 0 else
+                        "BOTH_ZERO" if s == t == 0 else "ONE_ZERO"),
+                    "direction_meaning": "ROLE_ORDER_ONLY_NOT_LEAD_OR_CAUSALITY"})
+
+
+    # Prespecified cross-field orientations, including within one role.
+    # Only sign patterns are compared; never amplitudes across estimands.
+    window_reps = list(dict.fromkeys(key[:3] for key in keys))
+    for pair in profile_pairs:
+        for left, right, rep in window_reps:
+            a = by_key.get((pair["from_role"],left,right,rep,pair["from_field"]),{})
+            b = by_key.get((pair["to_role"],left,right,rep,pair["to_field"]),{})
+            result["explicit_cross_field_profiles"].append({**pair, "from_window":left,
+                "to_window":right, "representation":rep,
+                "signs":[a.get("sign"),b.get("sign")], "h8_classes":[a.get("h8_class"),b.get("h8_class")],
+                "statuses":[a.get("status","REPRESENTATION_NOT_DECLARED"),b.get("status","REPRESENTATION_NOT_DECLARED")],
+                "amplitude_comparison": "NOT_PERFORMED", "joint_null_test": "NOT_PERFORMED",
+                "direction_meaning":"DECLARED_ENDPOINT_ORDER_NOT_LEAD_OR_CAUSALITY"})
+
+

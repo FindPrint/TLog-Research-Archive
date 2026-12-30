@@ -1,0 +1,16 @@
+--- run.py (frozen)
++++ run.py (R1 runtime only)
+@@ -182,11 +182,11 @@
+               hidden_bound_assumption=assess(p,bound_gate,target),
+               by_h={str(h):{s:assess(flat(rows,cond,h),cut_mask(flat(rows,cond,h),s,cuts[s]),target) for s in SCORES} for h in HS})
+         out['targets'][target]=tables
+-    t=out['targets']['sample_error']['ROUND'];f=t['fixed']['BOUND'];m=t['matched']
++    t=out['targets']['sample_error']['ROUND'];f=t['fixed']['BOUND'];matched_scores=t['matched']
+     out['gates']={'G1_math_rounding_contribution':all(v['rounding_only_violations']==0 for v in out['bound_checks'].values()),
+         'G2_finite_truth_round_only':out['bound_checks']['ROUND']['finite_truth_violations']==0,
+         'G3_frozen_bound_coverage_risk':bool(f['coverage']>=.60 and f['risk'] is not None and f['risk']<=.10),
+-        'G4_matched_bound_beats_Q_IQR':bool(m['Q_IQR']['risk'] is not None and m['BOUND']['risk'] is not None and m['Q_IQR']['risk']-m['BOUND']['risk']>=.02 and m['Q_IQR']['risk_difference_minus_BOUND_IC99'][0]>0),
++        'G4_matched_bound_beats_Q_IQR':bool(matched_scores['Q_IQR']['risk'] is not None and matched_scores['BOUND']['risk'] is not None and matched_scores['Q_IQR']['risk']-matched_scores['BOUND']['risk']>=.02 and matched_scores['Q_IQR']['risk_difference_minus_BOUND_IC99'][0]>0),
+         'G5_no_certification_nonround':all(out['targets']['sample_error'][c]['declared_bound_only']['accepted']==0 for c in CONDS if c!='ROUND')}
+     return out
+ def zip_preheld():

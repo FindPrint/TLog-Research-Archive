@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — research laboratory
 
+**S95 — H8 multistream, resolution and complementary sensing.** S95: V3.4.2 technical candidate and separate frozen V3.4.1 experiments. Local equal-cost complementary acquisition gains and useful joint unordered profiles; signed extra comparisons do not establish new information. Conditional quantization-only bound and inadequate held coverage; real hardware pilot insufficient. No universal physical qualification or promotion. [Report (FR)](research/S95/README_S95.md) · [Evidence](research/S95/ASSETS.md) · [Standalone V3.4.2](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py).
+
 **S94 — signed scale paths and observation contract.** S94: opt-in V3.4.1 software candidate, signed scale paths, resolution/response diagnostics and C3 matched group comparisons. No physical validation or scientific promotion. V3.4.0 frozen for experiments; historic active candidate unchanged. [Report (FR)](research/S94/README_S94.md) · [Evidence](research/S94/ASSETS.md) · [Standalone V3.4.1](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s94-signed-scale-contract-evidence/TLog_V3_4_1_Universel_Candidate.py).
 
 **S93 — W: scale, weights and observation support.** S93 compares observation windows and physical scale ratios, unsupervised geometric weights, observation support and logarithmic interval measures. No universal scalar weight validated; conditional mathematical identities do not establish the reference 4. V3.4.0 remains frozen. [Report (FR)](research/S93/README_S93.md) · [Evidence](research/S93/ASSETS.md).
@@ -21,7 +23,7 @@
 **S85 — linear, nonlinear and mixed dynamics, estimator organization.** A local sensor gain; B stable aggregated unsupervised partition but cadence-dependent and not predictive; C no statistical adoption; D real local nonlinear response, D not estimable; E exact counterexamples. [Report (FR)](research/S85/README_S85.md) · [Evidence](research/S85/ASSETS.md). V3.3.0 frozen.
 
 **S84 — observation metrology and numerical portability.** A 2/7, B 3/7, C 0/8: no scientific adoption. D reproduced the exact S45 dispatch-dependent differences and verified 154/154 V3.3 CLI assertions. [S84 report (FR)](research/S84/README_S84.md) · [Evidence](research/S84/ASSETS.md). The V3.3.0 tool remains frozen.
-**One active tool: V3.2.5 software candidate (S68, R3 technical fix). Latest completed research: S94. [Documentation consolidation: S67](docs/s67/README.md).**
+**One active tool: V3.2.5 software candidate (S68, R3 technical fix). Latest completed research: S95. [Documentation consolidation: S67](docs/s67/README.md).**
 
 **H8 research candidate V3.4.0 (S91, not promoted):** [Standalone .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s91-h8-response-architecture-evidence/TLog_V3_4_0_Universel_Candidate.py) · [Guide (FR)](research/S91/E/GUIDE_V340_FR.md) · [Audit](research/S91/README_S91.md).
 
@@ -38,6 +40,7 @@
 | Purpose | Direct link |
 |---|---|
 | Standalone Python tool (~780 kB) | [V3.2.5 .py](TLog_V3_2_5_Universel_Candidate.py) |
+| Technical candidate V3.4.2 (S95, not promoted) | [Direct .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py) · [Guide (FR)](research/S95/D/GUIDE_V342_FR.md) |
 | Technical candidate V3.4.1 (S94, not promoted) | [Direct .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s94-signed-scale-contract-evidence/TLog_V3_4_1_Universel_Candidate.py) · [Guide (FR)](research/S94/A/GUIDE_V341_FR.md) |
 | H8 research candidate V3.4.0 (S91, not promoted) | [Direct .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s91-h8-response-architecture-evidence/TLog_V3_4_0_Universel_Candidate.py) · [Guide (FR)](research/S91/E/GUIDE_V340_FR.md) |
 | Optional starter kit (247 kB) | [Published standalone ZIP](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.5-candidate/TLog_V3_2_5_Candidate_Standalone.zip) · [SHA-256](docs/s68/ASSETS_S68.sha256) |

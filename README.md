@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S94. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S95. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+
+**V3.4.2 candidate technique (S95, non promue) :** [Fichier .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py) · [Guide](research/S95/D/GUIDE_V342_FR.md) · [Rapport S95](research/S95/README_S95.md).
 
 **V3.4.1 candidate technique (S94, non promue) :** [Fichier .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s94-signed-scale-contract-evidence/TLog_V3_4_1_Universel_Candidate.py) · [Guide](research/S94/A/GUIDE_V341_FR.md) · [Rapport S94](research/S94/README_S94.md).
 
@@ -12,6 +14,12 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S95 — H8 multiflux, résolution et acquisition complémentaire
+
+S95 : V3.4.2 candidate technique (274 tests intégrés, 418 assertions S95, 1 581 régressions S94, 1 326 du contre-audit). A : 11/24 contrastes locaux, huit comparaisons à coût égal favorables au complémentaire, transversal joint meilleur sans restitution du temps, C7 échoue ; B : 4/5 portes, borne de résolution conditionnelle mais couverture insuffisante ; C : 2/10, bénéfice local ET du capteur complémentaire, pilote matériel non confirmé ; E : 29 180 assertions mathématiques exactes. Théorie et référence 4 intactes, aucune promotion physique.
+
+[Rapport S95](research/S95/README_S95.md) · [Archives](research/S95/ASSETS.md).
 
 ## S94 — trajectoires signées et contrat d’échelle
 
@@ -88,6 +96,7 @@ S84 : A 2/7 (aucun gain Brier, nullité globale et gain opérationnel local), B 
 | Besoin | Accès direct |
 |---|---|
 | Monolithe autonome .py (~780 ko) | [V3.2.5 .py](TLog_V3_2_5_Universel_Candidate.py) |
+| Candidate technique V3.4.2 (S95, non promue) | [Fichier .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py) · [Guide](research/S95/D/GUIDE_V342_FR.md) |
 | Candidate technique V3.4.1 (S94, non promue) | [Fichier .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s94-signed-scale-contract-evidence/TLog_V3_4_1_Universel_Candidate.py) · [Guide](research/S94/A/GUIDE_V341_FR.md) |
 | Candidate H8 V3.4.0 (S91, non promue) | [Fichier .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s91-h8-response-architecture-evidence/TLog_V3_4_0_Universel_Candidate.py) · [Guide](research/S91/E/GUIDE_V340_FR.md) |
 | Kit léger facultatif (247 ko) | [ZIP autonome publié](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.5-candidate/TLog_V3_2_5_Candidate_Standalone.zip) · [SHA-256](docs/s68/ASSETS_S68.sha256) |

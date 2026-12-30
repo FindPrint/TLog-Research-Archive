@@ -1,0 +1,37 @@
+{
+  "version": "3.4.2-candidate-s95",
+  "tests": {
+    "integrity": true,
+    "battery_registry": true,
+    "unrepresentable_span_refusal": true,
+    "levina_equal_radii_abstain": true,
+    "levina_continuous_support": true,
+    "levina_raw_units_1e-240": true,
+    "levina_raw_units_1e-12": true,
+    "levina_raw_units_1e+240": true,
+    "levina_duplicate_support_abstain": true,
+    "levina_unrepresentable_span": true,
+    "stationary_resolution": true,
+    "weak_resolvable": true,
+    "gap_rejected": true,
+    "scan_threshold_maxsep_copy_invariance": true,
+    "scan_threshold_local_copy_invariance": true,
+    "iaaft_marginal": true,
+    "twonn_near_regular_abstain": true,
+    "unit_invariance_sevcik": true,
+    "unit_invariance_box": true,
+    "unit_invariance_hurst_rs": true,
+    "unit_invariance_mfdfa": true,
+    "typed_fields": true,
+    "no_physical_claim": true,
+    "archived_engine_absent": true
+  },
+  "all_passed": true,
+  "passed": 24,
+  "total": 24,
+  "archived_tests_not_executed": [
+    "pipeline_no_empty_success",
+    "pipeline_gap_no_compaction",
+    "pipeline_prefix_fixture"
+  ]
+}

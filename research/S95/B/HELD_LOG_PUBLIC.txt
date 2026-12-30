@@ -1,0 +1,24 @@
+Chemins d’exécution locaux abrégés; contenu de calcul et exception inchangés. Original conservé dans sauvegarde privée.
+held 8
+held 16
+held 24
+held 32
+held 40
+held 48
+held 56
+held 64
+held 72
+held 80
+held 88
+held 96
+Traceback (most recent call last):
+  File "run.py", line 216, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "run.py", line 209, in main
+    rows=generate('held');write('held.json',rows);write('results.json',summarize(rows,cuts))
+                                                                       ^^^^^^^^^^^^^^^^^^^^
+  File "run.py", line 168, in summarize
+    out['support'][cond]={k:sum(r['fields'][k] is not None for r in rows if r['condition']==cond) for k in m.f3_ESTIMATOR_CLASSES_29}
+                                                                                                           ^
+UnboundLocalError: cannot access local variable 'm' where it is not associated with a value

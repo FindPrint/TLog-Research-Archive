@@ -1,3 +1,9 @@
+# S95 — H8 multiflux, résolution et acquisition complémentaire
+
+S95 : V3.4.2 candidate technique (274 tests intégrés, 418 assertions S95, 1 581 régressions S94, 1 326 du contre-audit). A : 11/24 contrastes locaux, huit comparaisons à coût égal favorables au complémentaire, transversal joint meilleur sans restitution du temps, C7 échoue ; B : 4/5 portes, borne de résolution conditionnelle mais couverture insuffisante ; C : 2/10, bénéfice local ET du capteur complémentaire, pilote matériel non confirmé ; E : 29 180 assertions mathématiques exactes. Théorie et référence 4 intactes, aucune promotion physique.
+
+[Rapport](../research/S95/README_S95.md) · [Archives](../research/S95/ASSETS.md).
+
 # S94 — trajectoire signée et contrat d’échelle
 
 S94 : V3.4.1 candidate technique (257 tests intégrés, 1581 assertions externes, 69 du contre-audit racine). B : 1/6 porte technique et orientation conservée; C : 0/56 contrastes, résolution relative C8 descriptive; D : 0/4, C3 non confirmé contre groupes appariés; E : trois ensembles réels seulement, pas de validation externe. Moteur scientifique V3.4.0 gelé et théorie intacte.

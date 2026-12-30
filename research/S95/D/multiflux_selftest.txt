@@ -1,0 +1,53 @@
+def _h8_multiflux_selftest():
+    """Deterministic synthetic software checks, not regime validation."""
+    import copy
+
+    rng = np.random.default_rng(95)
+    n = 96
+    axis = [2**53+i for i in range(n)]
+    target = rng.normal(size=n).tolist()
+    roles = {"axis":"a", "target":"y", "controls":["c"], "fluxes":["z"]}
+    member_values = {"a":rng.normal(size=n).tolist(), "y":target,
+                     "c":target.copy(), "z":rng.normal(size=n).tolist()}
+    req = {"schema":"tlog-h8-multiflux-v1", "axis":axis, "axis_kind":"time",
+           "axis_unit":"s", "axis_provenance":"fixture clock", "expected_step":1, "group":"fixture",
+           "order":"ordered", "backend":"f3", "cutoff":n, "roles":roles,
+           "profile_pairs":[{"from_role":"a","from_field":"Higuchi","to_role":"z","to_field":"TwoNN"}],
+           "windows":[{"name":"micro","start":48,"stop":n},
+                      {"name":"macro","start":0,"stop":n}],
+           "members":[{"name":name,"values":values,"axis":axis.copy(),
+              "axis_unit":"s","axis_provenance":"fixture clock", "source":"fixture", "group":"fixture",
+              "value_unit":"V", "available_at_exclusive":list(range(1,n+1))}
+                for name,values in member_values.items()]}
+    out = h8_analyze(req)
+    checks = {"joint_available":out["status"] == "AVAILABLE_JOINT_DESCRIPTIVE_ONLY",
+              "all_role_fields":all(len(w["representations"]["raw"]["fields"]) == 29
+                 for r in out["role_reports"].values() for w in r["analysis"]["windows"]),
+              "exact_axis_span":out["support_axis"]["duration"] == 95,
+              "all_slots":out["joint_support"]["common_valid_count"] == n,
+              "duplicate_reported":out["joint_support"]["role_integrity_status"] == "CAUTION_TARGET_COPY_CANDIDATE",
+              "one_signed_profile_per_field_role":len(out["signed_profiles"]) == 4*29,
+              "directed_orientation_count":len(out["orientation_profiles"]) == 4*3*29,
+              "explicit_cross_field":len(out["explicit_cross_field_profiles"]) == 1,
+              "all_role_alias_indicators":len(out["alias_indicators"]) == 6,
+              "full_role_vectors":len(out["all_role_sign_vectors"]) == 29 and all(len(v["signs"]) == 4 for v in out["all_role_sign_vectors"]),
+              "no_physical_claim":out["physical_qualification"] == "NOT_ESTABLISHED",
+              "reference_4_unchanged":all(r["analysis"]["references"]["historical_reference"]["value"] == 4
+                   for r in out["role_reports"].values())}
+    for key, change in (("future", lambda m:m["available_at_exclusive"].__setitem__(0,n+1)),
+                        ("missing",lambda m:m["values"].__setitem__(3,None)),
+                        ("duplicate",lambda m:m["axis"].__setitem__(3,m["axis"][2])),
+                        ("mismatch",lambda m:m.__setitem__("axis_provenance","other"))):
+        bad = copy.deepcopy(req)
+        change(bad["members"][1])
+        checks[key+"_refused"] = h8_analyze(bad)["status"] == "REFUSED_JOINT_SUPPORT"
+    suffix = copy.deepcopy(req)
+    suffix["axis"].append("not a coordinate")
+    for m in suffix["members"]:
+        m["values"].append("not a value")
+        m["axis"].append("not a coordinate")
+        m["available_at_exclusive"].append("not a slot")
+    checks["suffix_ignored_before_decode"] = h8_analyze(suffix) == out
+    return {"tests":checks,"passed":sum(checks.values()),"total":len(checks),
+            "all_passed":all(checks.values()),"scope":"software_contracts_only"}
+

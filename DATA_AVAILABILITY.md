@@ -1,3 +1,7 @@
+# S95 — disponibilité
+
+Simulations, audit mathématique et agrégats de sources physiques. Données tierces brutes non redistribuées. [Rapport](research/S95/README_S95.md) · [Archives](research/S95/ASSETS.md).
+
 # S94 — disponibilité
 
 Simulations et audit de faisabilité de source hydraulique uniquement. Données tierces brutes non redistribuées, pas de données humaines. [Rapport](research/S94/README_S94.md) · [Archives](research/S94/ASSETS.md).
