@@ -1,0 +1,29 @@
+# S93-A — Fenêtre w, nombre n, et flot d'échelle
+## Résultat exécuté (exploratoire, simulation)
+Le monolithe gelé V3.4.0 a été contrôlé par SHA-256 avant les deux étapes. Protocole, programme, données DEV et modèles figés localement avant HELD. Aucun gel distant avant HELD: cette réserve simulée est indépendante en graines, mais pas une réplication confirmatoire externe. 24 groupes DEV (360 batteries), 32 HELD (480), 3 états appariés par groupe, 5 supports uniques, **840 batteries natives F3 à 29 entrées** au total. Ce ne sont pas 840 réalisations indépendantes. Réplication exacte des 60 batteries HELD de 4 groupes, passage de deux à un processus.
+ 
+Une fenêtre est une durée ou une longueur déclarée. Écrire log(w) sans référence mélange unités et nombres; écrire log(w/w0) assure l'invariance aux changements conjoints d'unité. Ici w0=0,5, fixé à l'avance, w=1,2,4, n=96,192,384 à cadence fixe et n=96 à nombre fixe. Les images ou échelles calculées à partir du même signal ne constituent pas des acquisitions indépendantes.
+
+## Comparaison prédictive (Brier, plus bas est meilleur)
+| Plan / modèle | Simple | +29 brut | Tlog count | Tlog window | Intégrale descriptive |
+|---|---:|---:|---:|---:|---:|
+| cadence fixe, LR | .210873 | .216299 | .216299 | .216299 | .199974 |
+| cadence fixe, ET | .179762 | .187165 | .187165 | .187165 | .189100 |
+| n fixe, LR | .210839 | .216845 | .216845 | .216845 | .211442 |
+| n fixe, ET | .180179 | .187980 | .187980 | .187980 | .191586 |
+
+**Porte principale non franchie.** Le changement COUNT → WINDOW ne produit aucun gain dans ExtraTrees (écart exactement nul) et moins de 4e-16 en Brier LR, intervalles bootstrap groupés IC99% comprenant zéro. En effet, à chaque fenêtre, n et w sont constants à travers les groupes; la transformation affine positive des mêmes estimateurs est effacée par la standardisation colonne par colonne. Cela prouve une redondance dans CE protocole et rappelle qu'un remplacement de multiplicateur ne crée pas d'information indépendante. L'intégrale apporte un avantage local pour LR à cadence fixe (Brier .199974, soit −5,17% face au simple), mais non pour ExtraTrees ni à n fixe. Elle n'est donc pas qualifiée. Les 29 sont gardés séparément, y compris témoins et masques. L'intégrale descriptive intègre chaque proxy à travers ses horizons, jamais des grandeurs hétérogènes entre elles; son premier intervalle suppose la valeur micro constante depuis w0, hypothèse descriptive explicite, pas observée.
+
+Au seuil .5, méthode WINDOW à cadence fixe: LR 6/32 fausses alertes intactes, 7/32 artefacts, 10/32 vrais détectés; ET 2/32, 4/32, 7/32. Simple ET 0/32 intactes mais seulement 5/32 vraies. Aucun gain de portée générale ni preuve de causalité. Il s'agit d'une classification après changement latent synthétique (amplitude OU et temps de retour), avec artefact imitant les changements, pas une prévision. Les modèles simples restent les références robustes sur ce banc, malgré la petite amélioration LR de l'intégrale. 
+
+## Métrologie: séparer w, n et cadence
+À w=4 identique, modifier n=96→384 modifie **2482/2688** valeurs comparables (92,34%), et 116/1440 proxys dimensionnels franchissent ou atteignent/quittent la référence 4 (le signe peut passer par zéro). À n=96 identique, w=1→4 modifie **2519/2688** valeurs (93,71%), 169/1440 signes changent. En modifiant les deux, 2497/2696 et 82/1448. Les comparaisons sans support restent non-comparables. Exemple: CorrelationD2 19 puis 20 changements de signe, InformationD1 15 puis 16, LevinaBickel 0 puis 19, PCAIntrinsic95 74 puis 69 (composantes/proxy, pas une dimension physique). Les différences de cadence modifient aussi les lags physiques parce que tau=1 pas a été gelé; ce résultat documente la sensibilité de l'instrument, pas uniquement un effet du nombre d'échantillons.
+
+## Contrôle analytique de flot
+Sur Q(L)=exp(4s+a s+b s²/2) avec s=ln(L/L0), d_eff=4+a+b s, la vraie tension relative est intégrale de d_eff−4. Six cas, 18 identités numériques validées (tolérance 1e-12): intégrale=contraste de croissance du monolithe, additivité par segments, invariance à la multiplication de toutes les longueurs par 100. Deux systèmes à d_eff final 5 et 3 ont une tension cumulative nulle malgré l'amplitude terminale ±2,772589. Exemple supplémentaire, d_eff final 5: tension terminale +2,772589 mais intégrale −1,386294. Ainsi la trajectoire de d peut inverser la lecture du signe terminal. Cette identité découle de la définition de Q; aucune validation physique de 4. Une somme nulle peut cacher des contributions locales opposées; conserver trajectoire et cumul.
+
+## Décision
+Maintenir Tlog(n,d) et le monolithe intacts. Ajouter éventuellement une **lecture w explicitement identifiée** dans un futur contrat technique, avec w/w0, n brut, cadence, support, unité, et trajectoire locale/cumulative par estimateur; pas une nouvelle loi universelle ni un scalaire libre. Une mesure de durée temporelle ne peut être utilisée comme longueur physique RG sans preuve indépendante; ne pas fusionner ces objets. Aucune adoption scientifique à ce stade.
+
+## Rejeu
+Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0, scikit-learn 1.8.0. Placer ce dossier à côté du fichier gelé (chemin parent) et lancer `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python run.py dev --workers 2`. Le programme figé de la phase HELD écrit HELD.json puis rencontre un type NumPy entier non sérialisable dans RESULTS.json (aucune donnée ni prédiction perdue). Exécuter ensuite `python export_r1.py` (correction sérialisation uniquement, aucune modification du gel ni du calcul), puis `python run.py replay --workers 1`. Le fichier models.pkl est un artefact local de confiance et doit être régénéré par dev, pas chargé depuis une source externe. Le ZIP public ne le contient pas; empreinte conservée dans PREHELD.json à titre de trace. 

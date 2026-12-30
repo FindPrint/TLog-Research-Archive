@@ -1,0 +1,36 @@
+{
+ "id": "S93-B",
+ "version": "1.1 pre-HELD",
+ "design": "Exploratory controlled test, no independent physical validation. Two fluxes per view, equal 2x96x2 raw acquisition slots, duplicate affine versus complementary. Reuse matched first flux across paired panels. Primary binary label: simulated physical parameter change versus no physical change (including observation-only perturbation).",
+ "partition": {
+  "DEV": {
+   "seed": 930201,
+   "worlds": 64,
+   "mechanisms": [
+    "AR",
+    "variance"
+   ]
+  },
+  "CAL": {
+   "seed": 930202,
+   "worlds": 64,
+   "mechanisms": [
+    "AR",
+    "variance"
+   ]
+  },
+  "HELD": {
+   "seed": 930203,
+   "worlds": 96,
+   "mechanisms": [
+    "bounded_nonlinear",
+    "oscillator"
+   ]
+  }
+ },
+ "preprocessing": "Each 96-sample pre/post block through frozen V3.4.0 s57_qualified_battery F3; retain every signed pre/post field, numeric difference and availability; category separate. Differences robust-scaled on DEV, never inter-anchor averaging. Simple descriptors raw mean/log SD/lag1/mean absolute increment/log mean power, signed deltas. DEV median imputation and scale floor 1e-8*max(1,abs(median)), clip normalized values at +/-8; unresolved numeric slots set 0 and masks remain. Model training separately by panel.",
+ "weights": "Geometry: per-feature row redundancy r_i=sum_j abs(corr_ij), sqrt inverse r_i and normalize RMS1, positive weights only. Flux geometry: inverse effective duplication (abs corr of observed DEV changes), applied as block scales independently. H8 geometry: same redundancy formula restricted within H8 families (C2/C3/C5/C6), no cross-class average. Combined weights product normalized RMS1. Alternative PCA loading energy from first eigenvector squared (absolute sign), capped [0.25,4] and RMS1. Random controls 12 seeded within H8 classes and flux positions permutations of geometry weights; no target is used to derive any weight. Mask and simple features unweighted.",
+ "models": "LogisticRegression(C=1,solver=lbfgs,max_iter=1000) and ExtraTrees(128,min_samples_leaf=4,random_state=9302,n_jobs=1). Primary equal versus geometry LR Brier on HELD per panel, paired world bootstrap 95%; both panels must improve by >=0.01 and lower CI>0 to qualify. Secondary H8/flux, PCA, matched random, simple and mask only. C7 alert threshold CAL negative rank conservative 95th quantile using strict >; report FP and Wilson95 upper on HELD negatives; require <=5% and upper<=10% plus sensitivity >=50%. C8 exact affine duplication on paired slot grid, and explicit corrupted slot guards. Signed fields retained in CSV, all fit weights and predictions preserved.",
+ "no_adoption": "Zero claims of universal physical law. No hidden event truth in weights. No held re-fitting/selection. Deterministic representation cannot generate independent information. Nonlinear model weighting may be redundant or harm under shifts.",
+ "revision": "R0 archived, no HELD generated. Add flux-specific spectral effective rank scales (internal correlation matrix entropy) to test nontrivial asymmetric allocation; symmetric duplicate geometry retained as its own exact-null benchmark. No gates changed."
+}

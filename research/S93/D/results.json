@@ -1,0 +1,103 @@
+{
+  "checks": 4097,
+  "examples": {
+    "constant": {
+      "native": {
+        "cumulative": 0.0,
+        "local": [
+          0.0,
+          0.0
+        ],
+        "log_ratio": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          2.718281828459045,
+          7.38905609893065
+        ]
+      },
+      "signed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "opposed": {
+      "native": {
+        "cumulative": 0.0,
+        "local": [
+          -1.0,
+          1.0
+        ],
+        "log_ratio": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          2.718281828459045,
+          7.38905609893065
+        ]
+      },
+      "signed": [
+        0.0,
+        1.0,
+        -1.0,
+        2.0
+      ]
+    },
+    "reverse": {
+      "native": {
+        "cumulative": 0.0,
+        "local": [
+          1.0,
+          -1.0
+        ],
+        "log_ratio": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          2.718281828459045,
+          7.38905609893065
+        ]
+      },
+      "signed": [
+        0.0,
+        1.0,
+        -1.0,
+        2.0
+      ]
+    }
+  },
+  "groups": 512,
+  "max_absolute_errors": {
+    "identical_endpoint": 0,
+    "native_cumulative": 2.6645352591003757e-15,
+    "native_local": 8.548717289613705e-14,
+    "positive_plus_negative": 1.3322676295501878e-15,
+    "signed_decomposition": 1.7763568394002505e-15,
+    "split": 2.6645352591003757e-15,
+    "subdivide_native": 2.6645352591003757e-15,
+    "swap_actual_reference": 2.6645352591003757e-15,
+    "unit_change": 4.884981308350689e-15
+  },
+  "monolith_sha256": "e2c0f1ebe919289b0b6181ff8053d2b48c5aff1886beab94c251ea8d2e64666e",
+  "sample_count_formula_changes": 512,
+  "scope": "analytic constructions, no scientific validation of physical reference 4",
+  "signed_order": [
+    "net",
+    "positive",
+    "negative_signed",
+    "absolute"
+  ],
+  "unweighted_grid_changes": 512,
+  "unweighted_median_absolute_error": 0.5686658114796292
+}
