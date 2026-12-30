@@ -1,0 +1,32 @@
+{
+  "S67_checkout_instances_per_run": {
+    "after": 1,
+    "before": 2
+  },
+  "all_old_steps_equal_in_historical_job": true,
+  "candidate_test_verifier_adversarial": 12,
+  "candidate_tests_by_event": {
+    "pr_and_main": "225 unified checks",
+    "tag_or_manual": "225 unified and 274 full checks, overlap"
+  },
+  "historical_assertions_not_modified": true,
+  "history_checkout_instances_per_run": {
+    "after": 1,
+    "before": 2
+  },
+  "job_ids_unchanged": true,
+  "new_sha256": "f315160aff962ef34320241aaacdcbde53a8f21d5e52dc3e7e488d67254fe57a",
+  "old_distinct_steps": 29,
+  "old_sha256": "4d72fb589bc2e327a3792b77aa8bbd11c0953d7d2fda74f8df7baedad36f2620",
+  "old_step_instances": 37,
+  "permissions_unchanged": true,
+  "timing_baseline_seconds": {
+    "S95_PR_current": 174,
+    "S95_PR_history": 222,
+    "S95_queue": 8379,
+    "S96_PR_current": 160,
+    "S96_PR_history": 188
+  },
+  "workflow_push_after": "main and tags; PR retained; manual dispatch retained",
+  "workflow_push_before": "all branches and tags"
+}

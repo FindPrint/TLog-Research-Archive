@@ -1,0 +1,179 @@
+name: Public reproducibility (fast)
+on:
+  workflow_dispatch:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+      PYTHONHASHSEED: '0'
+      PYTHONDONTWRITEBYTECODE: '1'
+    defaults:
+      run:
+        working-directory: history
+    steps:
+      - name: Checkout current lightweight HEAD
+        uses: actions/checkout@v4
+        with:
+          path: head
+          persist-credentials: false
+      - name: Checkout immutable S66 history
+        uses: actions/checkout@v4
+        with:
+          repository: FindPrint/TLog-Research-Archive
+          ref: efae97b02e8db79891c33d49a8e00188cff0c6e1
+          path: history
+          persist-credentials: false
+      - name: Checkout immutable S67 lightweight parent
+        uses: actions/checkout@v4
+        with:
+          repository: FindPrint/TLog-Research-Archive
+          ref: 374d81d54ec10747a372d11ef1330cddd9d3e1a7
+          path: previous
+          persist-credentials: false
+      - name: Verify previous S67 commit pin
+        working-directory: previous
+        run: test "$(git rev-parse HEAD)" = 374d81d54ec10747a372d11ef1330cddd9d3e1a7
+      - name: Verify historical commit pin
+        run: test "$(git rev-parse HEAD)" = efae97b02e8db79891c33d49a8e00188cff0c6e1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -O tests/test_reproduce.py
+      - run: python reproduce/reproduce.py verify
+      - name: Verify lightweight manifest and adversarial contracts
+        working-directory: previous
+        run: |
+          python -O tests/test_lightweight_manifest.py
+          python reproduce/verify_lightweight.py --root . --history ../history
+      - name: Verify S68 lightweight manifest, preservation and adversarial contracts
+        working-directory: head
+        run: |
+          python -O tests/test_lightweight_manifest.py
+          python reproduce/verify_lightweight.py --root . --history ../history --previous ../previous
+      - run: python -m pip install --require-hashes -r reproduce/requirements-linux-x86_64-cp312.sha256.txt
+      - run: python -m pip check
+      - name: Record numerical runtime
+        run: |
+          mkdir -p "${RUNNER_TEMP}/tlog-s45-diagnostic"
+          python -VV > "${RUNNER_TEMP}/tlog-s45-diagnostic/python.txt"
+          python -m pip freeze > "${RUNNER_TEMP}/tlog-s45-diagnostic/packages.txt"
+          python -c "import numpy, scipy; numpy.show_config(); numpy.show_runtime(); scipy.show_config()" > "${RUNNER_TEMP}/tlog-s45-diagnostic/numerical_runtime.txt"
+          lscpu > "${RUNNER_TEMP}/tlog-s45-diagnostic/cpu.txt"
+      - name: S45 two-profile gate fail-closed unit contracts
+        run: python -O ../head/reproduce/test_s45_ci.py
+      - name: Original S45 exact history and independently pinned exact AVX2 profile
+        run: python ../head/reproduce/verify_s45_ci.py --history . --out "${RUNNER_TEMP}/tlog-s45-qualified"
+      - name: Retain both exact replay outcomes (synthetic data only)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: S45-two-profile-evidence-${{ github.run_attempt }}
+          if-no-files-found: warn
+          retention-days: 14
+          path: |
+            ${{ runner.temp }}/tlog-s45-diagnostic/
+            ${{ runner.temp }}/tlog-s45-qualified/ci_result.json
+            ${{ runner.temp }}/tlog-s45-qualified/historical.log
+            ${{ runner.temp }}/tlog-s45-qualified/avx2.log
+            ${{ runner.temp }}/tlog-s45-qualified/historical/smoke_new/*.json
+            ${{ runner.temp }}/tlog-s45-qualified/avx2/qualification.json
+            ${{ runner.temp }}/tlog-s45-qualified/avx2/work/smoke_new/*.json
+  verify-current-monolith:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+      PYTHONHASHSEED: '0'
+      PYTHONDONTWRITEBYTECODE: '1'
+    defaults:
+      run:
+        working-directory: history
+    steps:
+      - name: Checkout current lightweight HEAD
+        uses: actions/checkout@v4
+        with:
+          path: head
+          persist-credentials: false
+      - name: Checkout immutable S66 history
+        uses: actions/checkout@v4
+        with:
+          repository: FindPrint/TLog-Research-Archive
+          ref: efae97b02e8db79891c33d49a8e00188cff0c6e1
+          path: history
+          persist-credentials: false
+      - name: Checkout immutable S67 lightweight parent
+        uses: actions/checkout@v4
+        with:
+          repository: FindPrint/TLog-Research-Archive
+          ref: 374d81d54ec10747a372d11ef1330cddd9d3e1a7
+          path: previous
+          persist-credentials: false
+      - name: Verify previous S67 commit pin
+        working-directory: previous
+        run: test "$(git rev-parse HEAD)" = 374d81d54ec10747a372d11ef1330cddd9d3e1a7
+      - name: Verify historical commit pin
+        run: test "$(git rev-parse HEAD)" = efae97b02e8db79891c33d49a8e00188cff0c6e1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --require-hashes -r reproduce/requirements-linux-x86_64-cp312.sha256.txt
+      - run: python -m pip check
+      - run: python TLog_V3_0_Universel.py --verify
+      - run: python TLog_V3_0_1_Universel.py --verify
+      - run: python TLog_V3_0_1_Universel.py --selftest-unified --output "${RUNNER_TEMP}/tlog-v301-tests.json"
+      - run: python TLog_V3_1_0_Universel_Candidate.py --verify
+      - run: python TLog_V3_1_0_Universel_Candidate.py --selftest-unified --output "${RUNNER_TEMP}/tlog-v31-tests.json"
+      - name: V3.2.2 manifest and strict JSON software contract
+        run: |
+          python TLog_V3_2_2_Universel_Candidate.py --verify > "${RUNNER_TEMP}/v322-verify.json"
+          python TLog_V3_2_2_Universel_Candidate.py --selftest-unified > "${RUNNER_TEMP}/v322-unified.json"
+          python -c 'import json, os, pathlib; p=pathlib.Path(os.environ["RUNNER_TEMP"]); json.loads((p/"v322-verify.json").read_text()); r=json.loads((p/"v322-unified.json").read_text()); assert r["all_passed"] is True'
+      - name: V3.2.3 manifest and strict JSON software contract
+        run: |
+          python TLog_V3_2_3_Universel_Candidate.py --verify > "${RUNNER_TEMP}/v323-verify.json"
+          python TLog_V3_2_3_Universel_Candidate.py --selftest-unified > "${RUNNER_TEMP}/v323-unified.json"
+          python -c 'import json, os, pathlib; p=pathlib.Path(os.environ["RUNNER_TEMP"]); json.loads((p/"v323-verify.json").read_text()); r=json.loads((p/"v323-unified.json").read_text()); assert r["all_passed"] is True'
+      - name: V3.2.4 manifest and strict JSON software contract
+        run: |
+          python TLog_V3_2_4_Universel_Candidate.py --verify > "${RUNNER_TEMP}/v324-verify.json"
+          python TLog_V3_2_4_Universel_Candidate.py --selftest-unified > "${RUNNER_TEMP}/v324-unified.json"
+          python -c 'import json, os, pathlib; p=pathlib.Path(os.environ["RUNNER_TEMP"]); strict=lambda s: (_ for _ in ()).throw(ValueError(s)); v=json.loads((p/"v324-verify.json").read_text(),parse_constant=strict); assert v["theory_verified"] and v["sections_verified"] and v["registry_verified"] and v["full_source_seal"]["verified"]; r=json.loads((p/"v324-unified.json").read_text(),parse_constant=strict); assert r["all_passed"] is True'
+      - name: Verify current lightweight HEAD and exact dependency lock
+        working-directory: previous
+        run: |
+          python reproduce/verify_lightweight.py --root . --history ../history
+          cmp reproduce/requirements-linux-x86_64-cp312.sha256.txt ../history/reproduce/requirements-linux-x86_64-cp312.sha256.txt
+          python -m pip check
+      - name: Active V3.2.4 standalone manifest and strict JSON software contract
+        working-directory: previous
+        run: |
+          python TLog_V3_2_4_Universel_Candidate.py --verify > "${RUNNER_TEMP}/head-v324-verify.json"
+          python TLog_V3_2_4_Universel_Candidate.py --selftest-unified > "${RUNNER_TEMP}/head-v324-unified.json"
+          python -c 'import json, os, pathlib; p=pathlib.Path(os.environ["RUNNER_TEMP"]); strict=lambda s: (_ for _ in ()).throw(ValueError(s)); v=json.loads((p/"head-v324-verify.json").read_text(),parse_constant=strict); assert v["theory_verified"] and v["sections_verified"] and v["registry_verified"] and v["full_source_seal"]["verified"]; r=json.loads((p/"head-v324-unified.json").read_text(),parse_constant=strict); assert r["all_passed"] is True'
+      - name: Verify S68 current lightweight HEAD and exact dependency lock
+        working-directory: head
+        run: |
+          python reproduce/verify_lightweight.py --root . --history ../history --previous ../previous
+          cmp reproduce/requirements-linux-x86_64-cp312.sha256.txt ../history/reproduce/requirements-linux-x86_64-cp312.sha256.txt
+          python -m pip check
+      - name: Active V3.2.5 R3 standalone manifest and strict JSON software contract
+        working-directory: head
+        run: |
+          python TLog_V3_2_5_Universel_Candidate.py --verify > "${RUNNER_TEMP}/head-v325-verify.json"
+          python TLog_V3_2_5_Universel_Candidate.py --selftest-unified > "${RUNNER_TEMP}/head-v325-unified.json"
+          python -c 'import json, os, pathlib; p=pathlib.Path(os.environ["RUNNER_TEMP"]); strict=lambda s: (_ for _ in ()).throw(ValueError(s)); v=json.loads((p/"head-v325-verify.json").read_text(),parse_constant=strict); assert v["theory_verified"] and v["sections_verified"] and v["registry_verified"] and v["full_source_seal"]["verified"]; r=json.loads((p/"head-v325-unified.json").read_text(),parse_constant=strict); assert r["all_passed"] is True'
+      - name: Focused V3.2.5 R3 synthetic exact4 contracts
+        working-directory: head
+        run: python -O tests/test_s68_r3_contract.py
