@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S92. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S93. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **V3.4.0 candidate technique (S91) :** [TLog_V3_4_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s91-h8-response-architecture-evidence/TLog_V3_4_0_Universel_Candidate.py) · Correction technique vérifiée, pas une validation physique. [Audit](research/S91/README_S91.md).
 
@@ -10,6 +10,12 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S93 — W : fenêtre, pondération et support
+
+Les quatre bancs S93 distinguent fenêtre/rapport physique, pondération géométrique, support effectif et intégrale logarithmique. Aucun poids universel validé; un poids naturel Δln b est établi conditionnellement. V3.4.0 et théorie gelées.
+
+[Rapport S93](research/S93/README_S93.md) · [Archives](research/S93/ASSETS.md) · [Annexe W](theory/TLog_Annexe_w_Candidate_S93.md).
 
 ## S92 — signatures multiflux et multi-échelles
 
@@ -74,6 +80,7 @@ S84 : A 2/7 (aucun gain Brier, nullité globale et gain opérationnel local), B 
 | Besoin | Accès direct |
 |---|---|
 | Monolithe autonome .py (~780 ko) | [V3.2.5 .py](TLog_V3_2_5_Universel_Candidate.py) |
+| Candidate H8 V3.4.0 (S91, non promue) | [Fichier .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s91-h8-response-architecture-evidence/TLog_V3_4_0_Universel_Candidate.py) · [Guide](research/S91/E/GUIDE_V340_FR.md) |
 | Kit léger facultatif (247 ko) | [ZIP autonome publié](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.5-candidate/TLog_V3_2_5_Candidate_Standalone.zip) · [SHA-256](docs/s68/ASSETS_S68.sha256) |
 | Guide du monolithe | [GUIDE V3.2.5](docs/current/GUIDE_V3_2_5_FR.md) |
 | Théorie originale | [Texte original](theory/TLog_Theorie_Originale.txt) · [V2.4](theory/TLog_Theorie_V24.txt) · [Hypothèse H8 (C1–C8), texte distinct non adopté](theory/TLog_Theorie_C1_C8_H8_Candidate_S75.txt) |

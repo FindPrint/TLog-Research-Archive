@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — research laboratory
 
+**S93 — W: scale, weights and observation support.** S93 compares observation windows and physical scale ratios, unsupervised geometric weights, observation support and logarithmic interval measures. No universal scalar weight validated; conditional mathematical identities do not establish the reference 4. V3.4.0 remains frozen. [Report (FR)](research/S93/README_S93.md) · [Evidence](research/S93/ASSETS.md).
+
 **S92 — multiflux signatures and multiscale observability evidence.** [Report](research/S92/README_S92.md) · [Evidence](research/S92/ASSETS.md). No universal physical or clinical validation.
 
 **S91 — H8 architecture and response metrology evidence.** [Report](research/S91/README_S91.md) · [Evidence](research/S91/ASSETS.md). No universal physical or clinical validation.
@@ -17,9 +19,11 @@
 **S85 — linear, nonlinear and mixed dynamics, estimator organization.** A local sensor gain; B stable aggregated unsupervised partition but cadence-dependent and not predictive; C no statistical adoption; D real local nonlinear response, D not estimable; E exact counterexamples. [Report (FR)](research/S85/README_S85.md) · [Evidence](research/S85/ASSETS.md). V3.3.0 frozen.
 
 **S84 — observation metrology and numerical portability.** A 2/7, B 3/7, C 0/8: no scientific adoption. D reproduced the exact S45 dispatch-dependent differences and verified 154/154 V3.3 CLI assertions. [S84 report (FR)](research/S84/README_S84.md) · [Evidence](research/S84/ASSETS.md). The V3.3.0 tool remains frozen.
-**One active tool: V3.2.5 software candidate (S68, R3 technical fix). Latest completed research: S92. [Documentation consolidation: S67](docs/s67/README.md).**
+**One active tool: V3.2.5 software candidate (S68, R3 technical fix). Latest completed research: S93. [Documentation consolidation: S67](docs/s67/README.md).**
 
-**New working monolith V3.3.0 candidate:** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
+**H8 research candidate V3.4.0 (S91, not promoted):** [Standalone .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s91-h8-response-architecture-evidence/TLog_V3_4_0_Universel_Candidate.py) · [Guide (FR)](research/S91/E/GUIDE_V340_FR.md) · [Audit](research/S91/README_S91.md).
+
+**Frozen historical research candidate V3.3.0 (S83):** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [Français](README.md) · [Version history](docs/MONOLITHES.md) · [Experiment index](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
 
@@ -32,6 +36,7 @@
 | Purpose | Direct link |
 |---|---|
 | Standalone Python tool (~780 kB) | [V3.2.5 .py](TLog_V3_2_5_Universel_Candidate.py) |
+| H8 research candidate V3.4.0 (S91, not promoted) | [Direct .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s91-h8-response-architecture-evidence/TLog_V3_4_0_Universel_Candidate.py) · [Guide (FR)](research/S91/E/GUIDE_V340_FR.md) |
 | Optional starter kit (247 kB) | [Published standalone ZIP](https://github.com/FindPrint/TLog-Research-Archive/releases/download/v3.2.5-candidate/TLog_V3_2_5_Candidate_Standalone.zip) · [SHA-256](docs/s68/ASSETS_S68.sha256) |
 | User guide (French) | [V3.2.5 guide](docs/current/GUIDE_V3_2_5_FR.md) |
 | Theory (French) | [Original](theory/TLog_Theorie_Originale.txt) · [V2.4](theory/TLog_Theorie_V24.txt) · [H8 candidate (C1–C8, not adopted, FR)](theory/TLog_Theorie_C1_C8_H8_Candidate_S75.txt) |

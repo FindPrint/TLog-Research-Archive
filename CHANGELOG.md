@@ -1,3 +1,9 @@
+# S93 — 30 décembre 2026
+
+Les quatre bancs S93 distinguent fenêtre/rapport physique, pondération géométrique, support effectif et intégrale logarithmique. Aucun poids universel validé; un poids naturel Δln b est établi conditionnellement. V3.4.0 et théorie gelées.
+
+[Rapport](research/S93/README_S93.md). Moteur et théorie inchangés.
+
 # S92 — 29 décembre 2026
 
 S92 étudie simultanément axe, cible, contrôles et flux, signatures séparées des 29 estimateurs et C1–C8 aux trois échelles. A 4/7 localement avec rétroaction instable; B 0/4 et C3 piste descriptive; C 0/15 faute d’événements suffisants; D 0/18 références et succès local d’une réponse mesurée indépendamment. Audit E 75 contrôles et prototype descriptif externe. V3.4.0 gelée, aucune nouvelle promotion; F témoins exacts.

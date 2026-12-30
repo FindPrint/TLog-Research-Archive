@@ -1,3 +1,7 @@
+# S93 — disponibilité
+
+Simulations et témoins mathématiques uniquement, aucune donnée humaine. Rejeux ciblés documentés, gels locaux avant réserve. [Rapport](research/S93/README_S93.md) · [Archives](research/S93/ASSETS.md).
+
 # S92 — disponibilité et droits
 
 Sources réelles avec attribution et conditions distinctes; pas de copie de données individuelles dans le dépôt. [Sources](data/SOURCES_S92.csv) · [Rapport](research/S92/README_S92.md) · [Archives](research/S92/ASSETS.md).
