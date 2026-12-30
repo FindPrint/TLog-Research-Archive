@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "Brier": 60,
+    "coverage": 60,
+    "dimension_balance": 30,
+    "equal_redundant_fields": 300,
+    "equal_redundant_observations": 300,
+    "error": 60,
+    "exact_hidden_alias": 300,
+    "exact_hidden_fields": 300,
+    "freeze": 5,
+    "hidden_probability_exact_alias": 20,
+    "null_fp": 60,
+    "null_upper": 60,
+    "paired_truth": 150,
+    "parity_algebra": 1920,
+    "probability_exact_alias": 20,
+    "registry": 1200,
+    "replay_byte_exact": 3,
+    "risk": 60,
+    "slots": 1200,
+    "typed_contract": 34800,
+    "unavoidable_error_half": 20,
+    "world_count": 3
+  },
+  "total_assertions": 40931
+}

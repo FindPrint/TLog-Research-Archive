@@ -1,3 +1,7 @@
+# S96 — disponibilité
+
+L'acquisition complémentaire distingue les mécanismes synthétiques sous support qualifié, sans supériorité générale des 29 champs. Le pilote EEG ne franchit aucune porte. Les limites d'identifiabilité et les biais cachés restent explicites ; V3.4.2 et la théorie restent inchangées. [Rapport](research/S96/README_S96.md) · [Archives](research/S96/ASSETS.md). Données individuelles EEG non redistribuées.
+
 # S95 — disponibilité
 
 Simulations, audit mathématique et agrégats de sources physiques. Données tierces brutes non redistribuées. [Rapport](research/S95/README_S95.md) · [Archives](research/S95/ASSETS.md).
