@@ -1,0 +1,2 @@
+# Contrôle compagnon natif
+Fixé avant consultation HELD. Sur les mondes 0 et 1 de DEV et HELD, état PHYS_POS, rôles U/Y/C, fenêtres MICRO/MACRO (12 batteries par partition), recalculer les 29 mesures avec s57_qualified_battery backend natif, axe simulé ordonné et dt=1. Conserver les statuts et mesures F3 côte à côte; pas de substitution de moteur ni ajustement des prédicteurs. Comparaison descriptive de support et de désaccord, jamais classement physique. Pas d'extrapolation de ces 24 témoins aux populations.

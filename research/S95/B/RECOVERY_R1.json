@@ -1,0 +1,13 @@
+{
+  "criteria_changed": false,
+  "data_regenerated": false,
+  "frozen_file_SHA256": "449f006630bceb918a89631a0aa7cdd887dd4dd359a458f1c971ddd772834ccb",
+  "held_SHA256": "6e5d077e08323faf3e72562fb8882a92c921168cf051d63d9f32c503e31d7454",
+  "original_function_SHA256": "adfdfa62632dbf53c74fd7ed94d19adedce8713203d7117531fa3105a3e57851",
+  "repaired_function_SHA256": "490a74c6993add0337b7e9c563bb7b841349c1c75052b85c65ed564fbb834bc8",
+  "replacement": {
+    "local_variable": "matched_scores",
+    "occurrences": 6
+  },
+  "source_failure": "UnboundLocalError: local m=t[matched] shadows module m in summarize"
+}

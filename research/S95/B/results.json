@@ -1,0 +1,4189 @@
+{
+  "bound_checks": {
+    "CLIP": {
+      "declared_gate_eligible": false,
+      "finite_truth_violations": 126,
+      "n": 288,
+      "population_truth_violations": 128,
+      "rounding_only_violations": 0
+    },
+    "DRIFT": {
+      "declared_gate_eligible": false,
+      "finite_truth_violations": 108,
+      "n": 288,
+      "population_truth_violations": 109,
+      "rounding_only_violations": 0
+    },
+    "GAIN": {
+      "declared_gate_eligible": false,
+      "finite_truth_violations": 183,
+      "n": 288,
+      "population_truth_violations": 184,
+      "rounding_only_violations": 0
+    },
+    "NOISE": {
+      "declared_gate_eligible": false,
+      "finite_truth_violations": 17,
+      "n": 288,
+      "population_truth_violations": 24,
+      "rounding_only_violations": 0
+    },
+    "ROUND": {
+      "declared_gate_eligible": true,
+      "finite_truth_violations": 0,
+      "n": 288,
+      "population_truth_violations": 6,
+      "rounding_only_violations": 0
+    }
+  },
+  "controls": {
+    "alias": {
+      "errors": [
+        0,
+        0.2
+      ],
+      "latent_slopes": [
+        1,
+        0.8
+      ],
+      "observed": [
+        -2.0,
+        -1.0,
+        0.0,
+        1.0,
+        2.0
+      ],
+      "q_iqr": 0.5,
+      "u": [
+        -2.0,
+        -1.0,
+        0.0,
+        1.0,
+        2.0
+      ]
+    },
+    "bound_random_checks": 4096,
+    "max_bound_excess": -1.0987983204856894e-05,
+    "max_response_affine_error": 3.375077994860476e-14
+  },
+  "cuts_CAL": {
+    "BOUND": 0.175,
+    "EMP_SE": 0.026294604959953283,
+    "INV_IQR": 1.9365538246369425,
+    "Q": 0.1540421517050597,
+    "Q_IQR": 0.16000000000000006,
+    "Q_REF": 0.15,
+    "REP_IQR": 0.0,
+    "REP_REF": 0.0
+  },
+  "gates": {
+    "G1_math_rounding_contribution": true,
+    "G2_finite_truth_round_only": true,
+    "G3_frozen_bound_coverage_risk": false,
+    "G4_matched_bound_beats_Q_IQR": true,
+    "G5_no_certification_nonround": true
+  },
+  "support": {
+    "CLIP": {
+      "BoxCounting": 96,
+      "CorrelationD2": 96,
+      "DFA_Dim": 96,
+      "FisherInfo": 96,
+      "GraphDimension": 96,
+      "Higuchi": 96,
+      "Hurst": 96,
+      "HurstRS_Raw": 96,
+      "InformationD1": 96,
+      "Katz": 96,
+      "LZ76_Witness": 96,
+      "LevinaBickel": 67,
+      "LocalPCA": 96,
+      "MFA_Dim": 96,
+      "MaxLyapunov": 72,
+      "MultifractalDeltaAlpha": 96,
+      "PCAIntrinsic95": 96,
+      "PermutationEntropy": 96,
+      "Petrosian": 96,
+      "SampleEn": 96,
+      "Sevcik": 96,
+      "SingularityFmax": 96,
+      "SpectralBeta": 96,
+      "SpectralDimension": 0,
+      "SpectralDimensionBruteInfo": 96,
+      "SpectralR2": 96,
+      "SpectralRegime": 96,
+      "TwoNN": 60,
+      "VisibilityGraph": 96
+    },
+    "DRIFT": {
+      "BoxCounting": 96,
+      "CorrelationD2": 96,
+      "DFA_Dim": 96,
+      "FisherInfo": 96,
+      "GraphDimension": 96,
+      "Higuchi": 96,
+      "Hurst": 96,
+      "HurstRS_Raw": 96,
+      "InformationD1": 96,
+      "Katz": 96,
+      "LZ76_Witness": 96,
+      "LevinaBickel": 96,
+      "LocalPCA": 96,
+      "MFA_Dim": 96,
+      "MaxLyapunov": 96,
+      "MultifractalDeltaAlpha": 96,
+      "PCAIntrinsic95": 96,
+      "PermutationEntropy": 96,
+      "Petrosian": 96,
+      "SampleEn": 96,
+      "Sevcik": 96,
+      "SingularityFmax": 96,
+      "SpectralBeta": 96,
+      "SpectralDimension": 0,
+      "SpectralDimensionBruteInfo": 96,
+      "SpectralR2": 96,
+      "SpectralRegime": 96,
+      "TwoNN": 96,
+      "VisibilityGraph": 96
+    },
+    "GAIN": {
+      "BoxCounting": 96,
+      "CorrelationD2": 96,
+      "DFA_Dim": 96,
+      "FisherInfo": 96,
+      "GraphDimension": 96,
+      "Higuchi": 96,
+      "Hurst": 96,
+      "HurstRS_Raw": 96,
+      "InformationD1": 96,
+      "Katz": 96,
+      "LZ76_Witness": 96,
+      "LevinaBickel": 95,
+      "LocalPCA": 96,
+      "MFA_Dim": 96,
+      "MaxLyapunov": 95,
+      "MultifractalDeltaAlpha": 96,
+      "PCAIntrinsic95": 96,
+      "PermutationEntropy": 96,
+      "Petrosian": 96,
+      "SampleEn": 96,
+      "Sevcik": 96,
+      "SingularityFmax": 96,
+      "SpectralBeta": 96,
+      "SpectralDimension": 0,
+      "SpectralDimensionBruteInfo": 96,
+      "SpectralR2": 96,
+      "SpectralRegime": 96,
+      "TwoNN": 93,
+      "VisibilityGraph": 96
+    },
+    "NOISE": {
+      "BoxCounting": 96,
+      "CorrelationD2": 96,
+      "DFA_Dim": 96,
+      "FisherInfo": 96,
+      "GraphDimension": 96,
+      "Higuchi": 96,
+      "Hurst": 96,
+      "HurstRS_Raw": 96,
+      "InformationD1": 96,
+      "Katz": 96,
+      "LZ76_Witness": 96,
+      "LevinaBickel": 96,
+      "LocalPCA": 96,
+      "MFA_Dim": 96,
+      "MaxLyapunov": 96,
+      "MultifractalDeltaAlpha": 96,
+      "PCAIntrinsic95": 96,
+      "PermutationEntropy": 96,
+      "Petrosian": 96,
+      "SampleEn": 96,
+      "Sevcik": 96,
+      "SingularityFmax": 96,
+      "SpectralBeta": 96,
+      "SpectralDimension": 0,
+      "SpectralDimensionBruteInfo": 96,
+      "SpectralR2": 96,
+      "SpectralRegime": 96,
+      "TwoNN": 91,
+      "VisibilityGraph": 96
+    },
+    "ROUND": {
+      "BoxCounting": 96,
+      "CorrelationD2": 96,
+      "DFA_Dim": 96,
+      "FisherInfo": 96,
+      "GraphDimension": 96,
+      "Higuchi": 96,
+      "Hurst": 96,
+      "HurstRS_Raw": 96,
+      "InformationD1": 96,
+      "Katz": 96,
+      "LZ76_Witness": 96,
+      "LevinaBickel": 94,
+      "LocalPCA": 96,
+      "MFA_Dim": 96,
+      "MaxLyapunov": 95,
+      "MultifractalDeltaAlpha": 96,
+      "PCAIntrinsic95": 96,
+      "PermutationEntropy": 96,
+      "Petrosian": 96,
+      "SampleEn": 96,
+      "Sevcik": 96,
+      "SingularityFmax": 96,
+      "SpectralBeta": 96,
+      "SpectralDimension": 0,
+      "SpectralDimensionBruteInfo": 96,
+      "SpectralR2": 96,
+      "SpectralRegime": 96,
+      "TwoNN": 92,
+      "VisibilityGraph": 96
+    }
+  },
+  "targets": {
+    "population_error": {
+      "CLIP": {
+        "all": {
+          "accepted": 288,
+          "coverage": 1.0,
+          "fail": 164,
+          "mae": 0.5910565172803659,
+          "risk": 0.5694444444444444,
+          "total": 288
+        },
+        "by_h": {
+          "0.25": {
+            "BOUND": {
+              "accepted": 16,
+              "coverage": 0.16666666666666666,
+              "fail": 3,
+              "mae": 0.16843767609570226,
+              "risk": 0.1875,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 41,
+              "coverage": 0.4270833333333333,
+              "fail": 26,
+              "mae": 0.508717909750538,
+              "risk": 0.6341463414634146,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 60,
+              "coverage": 0.625,
+              "fail": 27,
+              "mae": 0.3542502982725976,
+              "risk": 0.45,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 18,
+              "mae": 0.257565115559151,
+              "risk": 0.36,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 37,
+              "coverage": 0.3854166666666667,
+              "fail": 11,
+              "mae": 0.22566409582077587,
+              "risk": 0.2972972972972973,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 10,
+              "mae": 0.2397789135847337,
+              "risk": 0.23255813953488372,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 4,
+              "coverage": 0.041666666666666664,
+              "fail": 2,
+              "mae": 0.34638736274497417,
+              "risk": 0.5,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 3,
+              "mae": 0.35624966255693613,
+              "risk": 0.6,
+              "total": 96
+            }
+          },
+          "0.5": {
+            "BOUND": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 22,
+              "mae": 0.6166741049683693,
+              "risk": 0.5116279069767442,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 80,
+              "coverage": 0.8333333333333334,
+              "fail": 44,
+              "mae": 0.6562258997050207,
+              "risk": 0.55,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 60,
+              "coverage": 0.625,
+              "fail": 35,
+              "mae": 0.6682993705183754,
+              "risk": 0.5833333333333334,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 26,
+              "mae": 0.5921730575070174,
+              "risk": 0.52,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 37,
+              "coverage": 0.3854166666666667,
+              "fail": 21,
+              "mae": 0.6915044481206493,
+              "risk": 0.5675675675675675,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 22,
+              "mae": 0.6166741049683693,
+              "risk": 0.5116279069767442,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 4,
+              "coverage": 0.041666666666666664,
+              "fail": 1,
+              "mae": 0.10257971508867587,
+              "risk": 0.25,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 2,
+              "mae": 0.1653063829967124,
+              "risk": 0.4,
+              "total": 96
+            }
+          },
+          "1.0": {
+            "BOUND": {
+              "accepted": 71,
+              "coverage": 0.7395833333333334,
+              "fail": 49,
+              "mae": 0.9872143317480029,
+              "risk": 0.6901408450704225,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 96,
+              "coverage": 1.0,
+              "fail": 67,
+              "mae": 0.8682596090045402,
+              "risk": 0.6979166666666666,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 60,
+              "coverage": 0.625,
+              "fail": 49,
+              "mae": 1.005460950031901,
+              "risk": 0.8166666666666667,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 34,
+              "mae": 0.9528938114801213,
+              "risk": 0.68,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 37,
+              "coverage": 0.3854166666666667,
+              "fail": 31,
+              "mae": 1.173395330293539,
+              "risk": 0.8378378378378378,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 31,
+              "mae": 1.0254368499949986,
+              "risk": 0.7209302325581395,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 4,
+              "coverage": 0.041666666666666664,
+              "fail": 3,
+              "mae": 0.2925136806530018,
+              "risk": 0.75,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 3,
+              "mae": 0.23856265646699976,
+              "risk": 0.6,
+              "total": 96
+            }
+          }
+        },
+        "declared_bound_only": {
+          "accepted": 0,
+          "coverage": 0.0,
+          "fail": 0,
+          "mae": null,
+          "risk": null,
+          "total": 288
+        },
+        "fixed": {
+          "BOUND": {
+            "accepted": 130,
+            "auc": 0.5169404012588512,
+            "coverage": 0.4513888888888889,
+            "fail": 74,
+            "mae": 0.7638785145021486,
+            "risk": 0.5692307692307692,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 217,
+            "auc": 0.26711250983477575,
+            "coverage": 0.7534722222222222,
+            "fail": 137,
+            "mae": 0.7221586577908276,
+            "risk": 0.631336405529954,
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 180,
+            "auc": 0.41523637458596807,
+            "coverage": 0.625,
+            "fail": 111,
+            "mae": 0.6760035396076247,
+            "risk": 0.6166666666666667,
+            "total": 288
+          },
+          "Q": {
+            "accepted": 150,
+            "auc": 0.5787765538945713,
+            "coverage": 0.5208333333333334,
+            "fail": 78,
+            "mae": 0.6008773281820965,
+            "risk": 0.52,
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 111,
+            "auc": 0.492773261065944,
+            "coverage": 0.3854166666666667,
+            "fail": 63,
+            "mae": 0.696854624744988,
+            "risk": 0.5675675675675675,
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 129,
+            "auc": 0.5742033831628639,
+            "coverage": 0.4479166666666667,
+            "fail": 63,
+            "mae": 0.6272966228493673,
+            "risk": 0.4883720930232558,
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 12,
+            "auc": 0.45596205962059616,
+            "coverage": 0.041666666666666664,
+            "fail": 6,
+            "mae": 0.24716025282888396,
+            "risk": 0.5,
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 15,
+            "auc": 0.578481510621558,
+            "coverage": 0.052083333333333336,
+            "fail": 8,
+            "mae": 0.25337290067354945,
+            "risk": 0.5333333333333333,
+            "total": 288
+          }
+        },
+        "hidden_bound_assumption": {
+          "accepted": 130,
+          "coverage": 0.4513888888888889,
+          "fail": 74,
+          "mae": 0.7638785145021486,
+          "risk": 0.5692307692307692,
+          "total": 288
+        },
+        "matched": {
+          "BOUND": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 91,
+            "mae": 0.6929762815989576,
+            "risk": 0.5290697674418605,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 134,
+            "mae": 0.8962295859480147,
+            "risk": 0.7790697674418605,
+            "risk_difference_minus_BOUND_IC99": [
+              0.15241532149582995,
+              0.35586734242553836
+            ],
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 104,
+            "mae": 0.6685310131531245,
+            "risk": 0.6046511627906976,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.025428087662778105,
+              0.1922506833837849
+            ],
+            "total": 288
+          },
+          "Q": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 89,
+            "mae": 0.5618307131263045,
+            "risk": 0.5174418604651163,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.0852137463415819,
+              0.06277526059043285
+            ],
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 95,
+            "mae": 0.7149939264934452,
+            "risk": 0.5523255813953488,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.032647973816971876,
+              0.08273148148610411
+            ],
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 92,
+            "mae": 0.6299081187588637,
+            "risk": 0.5348837209302325,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.03569344525422312,
+              0.049299922341063875
+            ],
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 103,
+            "mae": 0.715810739348749,
+            "risk": 0.5988372093023255,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.01979869805624259,
+              0.16295534664765401
+            ],
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 92,
+            "mae": 0.6132612270954249,
+            "risk": 0.5348837209302325,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.06935868120312687,
+              0.08388080987785734
+            ],
+            "total": 288
+          }
+        }
+      },
+      "DRIFT": {
+        "all": {
+          "accepted": 288,
+          "coverage": 1.0,
+          "fail": 112,
+          "mae": 0.16848703118325659,
+          "risk": 0.3888888888888889,
+          "total": 288
+        },
+        "by_h": {
+          "0.25": {
+            "BOUND": {
+              "accepted": 16,
+              "coverage": 0.16666666666666666,
+              "fail": 7,
+              "mae": 0.16217574796158402,
+              "risk": 0.4375,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 0,
+              "coverage": 0.0,
+              "fail": 0,
+              "mae": null,
+              "risk": null,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 69,
+              "coverage": 0.71875,
+              "fail": 53,
+              "mae": 0.3309273843256016,
+              "risk": 0.7681159420289855,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 30,
+              "mae": 0.24488050396687444,
+              "risk": 0.6,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 52,
+              "coverage": 0.5416666666666666,
+              "fail": 34,
+              "mae": 0.26302321196236433,
+              "risk": 0.6538461538461539,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 26,
+              "mae": 0.21925860380709483,
+              "risk": 0.6046511627906976,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 3,
+              "mae": 0.26024966255693616,
+              "risk": 0.6,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 3,
+              "mae": 0.26024966255693616,
+              "risk": 0.6,
+              "total": 96
+            }
+          },
+          "0.5": {
+            "BOUND": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 14,
+              "mae": 0.13395727248991987,
+              "risk": 0.32558139534883723,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 0,
+              "coverage": 0.0,
+              "fail": 0,
+              "mae": null,
+              "risk": null,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 69,
+              "coverage": 0.71875,
+              "fail": 27,
+              "mae": 0.13432654409206962,
+              "risk": 0.391304347826087,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 15,
+              "mae": 0.13062203813864204,
+              "risk": 0.3,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 52,
+              "coverage": 0.5416666666666666,
+              "fail": 18,
+              "mae": 0.12701423723167202,
+              "risk": 0.34615384615384615,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 14,
+              "mae": 0.13395727248991987,
+              "risk": 0.32558139534883723,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 1,
+              "mae": 0.116601645408727,
+              "risk": 0.2,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 1,
+              "mae": 0.116601645408727,
+              "risk": 0.2,
+              "total": 96
+            }
+          },
+          "1.0": {
+            "BOUND": {
+              "accepted": 71,
+              "coverage": 0.7395833333333334,
+              "fail": 4,
+              "mae": 0.06331127530860636,
+              "risk": 0.056338028169014086,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 6,
+              "coverage": 0.0625,
+              "fail": 0,
+              "mae": 0.0472844742807468,
+              "risk": 0.0,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 69,
+              "coverage": 0.71875,
+              "fail": 7,
+              "mae": 0.07443060510653113,
+              "risk": 0.10144927536231885,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 3,
+              "mae": 0.06403616513805531,
+              "risk": 0.06,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 52,
+              "coverage": 0.5416666666666666,
+              "fail": 3,
+              "mae": 0.0694954944976574,
+              "risk": 0.057692307692307696,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 2,
+              "mae": 0.06742058906935676,
+              "risk": 0.046511627906976744,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 2,
+              "mae": 0.11084336539959419,
+              "risk": 0.4,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 2,
+              "mae": 0.11084336539959419,
+              "risk": 0.4,
+              "total": 96
+            }
+          }
+        },
+        "declared_bound_only": {
+          "accepted": 0,
+          "coverage": 0.0,
+          "fail": 0,
+          "mae": null,
+          "risk": null,
+          "total": 288
+        },
+        "fixed": {
+          "BOUND": {
+            "accepted": 130,
+            "auc": 0.7308238636363636,
+            "coverage": 0.4513888888888889,
+            "fail": 25,
+            "mae": 0.09884673254894577,
+            "risk": 0.19230769230769232,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 6,
+            "auc": 0.8352780032467533,
+            "coverage": 0.020833333333333332,
+            "fail": 0,
+            "mae": 0.0472844742807468,
+            "risk": 0.0,
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 207,
+            "auc": 0.45236404220779225,
+            "coverage": 0.71875,
+            "fail": 87,
+            "mae": 0.1798948445080675,
+            "risk": 0.42028985507246375,
+            "total": 288
+          },
+          "Q": {
+            "accepted": 150,
+            "auc": 0.6010551948051948,
+            "coverage": 0.5208333333333334,
+            "fail": 48,
+            "mae": 0.14651290241452394,
+            "risk": 0.32,
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 156,
+            "auc": 0.5712256493506493,
+            "coverage": 0.5416666666666666,
+            "fail": 55,
+            "mae": 0.15317764789723126,
+            "risk": 0.3525641025641026,
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 129,
+            "auc": 0.5943587662337662,
+            "coverage": 0.4479166666666667,
+            "fail": 42,
+            "mae": 0.1402121551221238,
+            "risk": 0.32558139534883723,
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 15,
+            "auc": 0.5101968344155843,
+            "coverage": 0.052083333333333336,
+            "fail": 6,
+            "mae": 0.16256489112175246,
+            "risk": 0.4,
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 15,
+            "auc": 0.5521256087662338,
+            "coverage": 0.052083333333333336,
+            "fail": 6,
+            "mae": 0.16256489112175246,
+            "risk": 0.4,
+            "total": 288
+          }
+        },
+        "hidden_bound_assumption": {
+          "accepted": 130,
+          "coverage": 0.4513888888888889,
+          "fail": 25,
+          "mae": 0.09884673254894577,
+          "risk": 0.19230769230769232,
+          "total": 288
+        },
+        "matched": {
+          "BOUND": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 47,
+            "mae": 0.12129522283125915,
+            "risk": 0.27325581395348836,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 29,
+            "mae": 0.08582657162128739,
+            "risk": 0.1686046511627907,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.17851497963274238,
+              -0.03456622614618618
+            ],
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 71,
+            "mae": 0.17596713561425534,
+            "risk": 0.4127906976744186,
+            "risk_difference_minus_BOUND_IC99": [
+              0.06834511197737521,
+              0.20772086496955772
+            ],
+            "total": 288
+          },
+          "Q": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 58,
+            "mae": 0.14883577356357403,
+            "risk": 0.3372093023255814,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.004546353342285801,
+              0.13419914313722478
+            ],
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 62,
+            "mae": 0.1559489874481563,
+            "risk": 0.36046511627906974,
+            "risk_difference_minus_BOUND_IC99": [
+              0.0315614672517602,
+              0.1516155015111843
+            ],
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 58,
+            "mae": 0.14770730739457955,
+            "risk": 0.3372093023255814,
+            "risk_difference_minus_BOUND_IC99": [
+              0.02673726861635047,
+              0.11190146815307929
+            ],
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 67,
+            "mae": 0.16143124386197555,
+            "risk": 0.38953488372093026,
+            "risk_difference_minus_BOUND_IC99": [
+              0.045310229526970315,
+              0.19009882403936965
+            ],
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 60,
+            "mae": 0.1566685940262823,
+            "risk": 0.3488372093023256,
+            "risk_difference_minus_BOUND_IC99": [
+              0.005675638542221167,
+              0.14105424805275035
+            ],
+            "total": 288
+          }
+        }
+      },
+      "GAIN": {
+        "all": {
+          "accepted": 288,
+          "coverage": 1.0,
+          "fail": 224,
+          "mae": 0.3952925363418129,
+          "risk": 0.7777777777777778,
+          "total": 288
+        },
+        "by_h": {
+          "0.25": {
+            "BOUND": {
+              "accepted": 16,
+              "coverage": 0.16666666666666666,
+              "fail": 12,
+              "mae": 0.3220086856390725,
+              "risk": 0.75,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 26,
+              "coverage": 0.2708333333333333,
+              "fail": 21,
+              "mae": 0.47154810705683214,
+              "risk": 0.8076923076923077,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 68,
+              "coverage": 0.7083333333333334,
+              "fail": 52,
+              "mae": 0.458908519384044,
+              "risk": 0.7647058823529411,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 41,
+              "mae": 0.42216950590216434,
+              "risk": 0.82,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 49,
+              "coverage": 0.5104166666666666,
+              "fail": 43,
+              "mae": 0.5114656040641208,
+              "risk": 0.8775510204081632,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 32,
+              "mae": 0.378620884330788,
+              "risk": 0.7441860465116279,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 9,
+              "coverage": 0.09375,
+              "fail": 7,
+              "mae": 0.3538036228514195,
+              "risk": 0.7777777777777778,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 9,
+              "coverage": 0.09375,
+              "fail": 7,
+              "mae": 0.3538036228514195,
+              "risk": 0.7777777777777778,
+              "total": 96
+            }
+          },
+          "0.5": {
+            "BOUND": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 38,
+              "mae": 0.40147606120289175,
+              "risk": 0.8837209302325582,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 64,
+              "coverage": 0.6666666666666666,
+              "fail": 50,
+              "mae": 0.36720742993889166,
+              "risk": 0.78125,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 68,
+              "coverage": 0.7083333333333334,
+              "fail": 59,
+              "mae": 0.4438051010172584,
+              "risk": 0.8676470588235294,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 44,
+              "mae": 0.4077003100569911,
+              "risk": 0.88,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 49,
+              "coverage": 0.5104166666666666,
+              "fail": 48,
+              "mae": 0.5171224468086635,
+              "risk": 0.9795918367346939,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 38,
+              "mae": 0.40147606120289175,
+              "risk": 0.8837209302325582,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 9,
+              "coverage": 0.09375,
+              "fail": 5,
+              "mae": 0.20116684406011165,
+              "risk": 0.5555555555555556,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 9,
+              "coverage": 0.09375,
+              "fail": 5,
+              "mae": 0.20116684406011165,
+              "risk": 0.5555555555555556,
+              "total": 96
+            }
+          },
+          "1.0": {
+            "BOUND": {
+              "accepted": 71,
+              "coverage": 0.7395833333333334,
+              "fail": 56,
+              "mae": 0.40706675212662013,
+              "risk": 0.7887323943661971,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 90,
+              "coverage": 0.9375,
+              "fail": 67,
+              "mae": 0.37297952106927756,
+              "risk": 0.7444444444444445,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 68,
+              "coverage": 0.7083333333333334,
+              "fail": 53,
+              "mae": 0.4314426685159535,
+              "risk": 0.7794117647058824,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 38,
+              "mae": 0.3806136748880294,
+              "risk": 0.76,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 49,
+              "coverage": 0.5104166666666666,
+              "fail": 43,
+              "mae": 0.510701451940718,
+              "risk": 0.8775510204081632,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 33,
+              "mae": 0.40362239987126847,
+              "risk": 0.7674418604651163,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 9,
+              "coverage": 0.09375,
+              "fail": 6,
+              "mae": 0.19244789677610222,
+              "risk": 0.6666666666666666,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 9,
+              "coverage": 0.09375,
+              "fail": 6,
+              "mae": 0.19244789677610222,
+              "risk": 0.6666666666666666,
+              "total": 96
+            }
+          }
+        },
+        "declared_bound_only": {
+          "accepted": 0,
+          "coverage": 0.0,
+          "fail": 0,
+          "mae": null,
+          "risk": null,
+          "total": 288
+        },
+        "fixed": {
+          "BOUND": {
+            "accepted": 130,
+            "auc": 0.4553571428571429,
+            "coverage": 0.4513888888888889,
+            "fail": 106,
+            "mae": 0.39474883848415027,
+            "risk": 0.8153846153846154,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 180,
+            "auc": 0.5601981026785714,
+            "coverage": 0.625,
+            "fail": 138,
+            "mae": 0.38516490664334274,
+            "risk": 0.7666666666666667,
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 204,
+            "auc": 0.38720703125,
+            "coverage": 0.7083333333333334,
+            "fail": 164,
+            "mae": 0.4447187629724185,
+            "risk": 0.803921568627451,
+            "total": 288
+          },
+          "Q": {
+            "accepted": 150,
+            "auc": 0.4192243303571429,
+            "coverage": 0.5208333333333334,
+            "fail": 123,
+            "mae": 0.40349449694906164,
+            "risk": 0.82,
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 147,
+            "auc": 0.2741001674107143,
+            "coverage": 0.5104166666666666,
+            "fail": 134,
+            "mae": 0.513096500937834,
+            "risk": 0.9115646258503401,
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 129,
+            "auc": 0.4517647879464286,
+            "coverage": 0.4479166666666667,
+            "fail": 103,
+            "mae": 0.3945731151349828,
+            "risk": 0.7984496124031008,
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 27,
+            "auc": 0.28194754464285715,
+            "coverage": 0.09375,
+            "fail": 18,
+            "mae": 0.24913945456254447,
+            "risk": 0.6666666666666666,
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 27,
+            "auc": 0.49843052455357145,
+            "coverage": 0.09375,
+            "fail": 18,
+            "mae": 0.24913945456254447,
+            "risk": 0.6666666666666666,
+            "total": 288
+          }
+        },
+        "hidden_bound_assumption": {
+          "accepted": 130,
+          "coverage": 0.4513888888888889,
+          "fail": 106,
+          "mae": 0.39474883848415027,
+          "risk": 0.8153846153846154,
+          "total": 288
+        },
+        "matched": {
+          "BOUND": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 137,
+            "mae": 0.40336901362287664,
+            "risk": 0.7965116279069767,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 132,
+            "mae": 0.3829596908527215,
+            "risk": 0.7674418604651163,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.10942353857313476,
+              0.04958474734968304
+            ],
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 139,
+            "mae": 0.4592558749816891,
+            "risk": 0.8081395348837209,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.07587393637728893,
+              0.10162024885066931
+            ],
+            "total": 288
+          },
+          "Q": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 139,
+            "mae": 0.387056717861938,
+            "risk": 0.8081395348837209,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.05148530740212425,
+              0.0819539995976776
+            ],
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 154,
+            "mae": 0.4833321405767844,
+            "risk": 0.8953488372093024,
+            "risk_difference_minus_BOUND_IC99": [
+              0.0303463683873466,
+              0.18237653242847307
+            ],
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 138,
+            "mae": 0.4013767802004456,
+            "risk": 0.8023255813953488,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.03417759661905252,
+              0.04721717178463196
+            ],
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 156,
+            "mae": 0.5132351905899214,
+            "risk": 0.9069767441860465,
+            "risk_difference_minus_BOUND_IC99": [
+              0.013300017516285397,
+              0.21589567459543293
+            ],
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 132,
+            "mae": 0.3691158883464461,
+            "risk": 0.7674418604651163,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.10974793263217238,
+              0.05527566804409077
+            ],
+            "total": 288
+          }
+        }
+      },
+      "NOISE": {
+        "all": {
+          "accepted": 288,
+          "coverage": 1.0,
+          "fail": 52,
+          "mae": 0.09948682701321993,
+          "risk": 0.18055555555555555,
+          "total": 288
+        },
+        "by_h": {
+          "0.25": {
+            "BOUND": {
+              "accepted": 16,
+              "coverage": 0.16666666666666666,
+              "fail": 0,
+              "mae": 0.05670301490822454,
+              "risk": 0.0,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 8,
+              "coverage": 0.08333333333333333,
+              "fail": 5,
+              "mae": 0.27078003854985166,
+              "risk": 0.625,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 67,
+              "coverage": 0.6979166666666666,
+              "fail": 21,
+              "mae": 0.1509498911130893,
+              "risk": 0.31343283582089554,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 14,
+              "mae": 0.13013939547914063,
+              "risk": 0.28,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 10,
+              "mae": 0.09529844127521372,
+              "risk": 0.2,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 3,
+              "mae": 0.06612353715482529,
+              "risk": 0.06976744186046512,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 4,
+              "coverage": 0.041666666666666664,
+              "fail": 2,
+              "mae": 0.34638736274497417,
+              "risk": 0.5,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 3,
+              "mae": 0.35624966255693613,
+              "risk": 0.6,
+              "total": 96
+            }
+          },
+          "0.5": {
+            "BOUND": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 0,
+              "mae": 0.04323468262639133,
+              "risk": 0.0,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 26,
+              "coverage": 0.2708333333333333,
+              "fail": 1,
+              "mae": 0.05092328085519674,
+              "risk": 0.038461538461538464,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 67,
+              "coverage": 0.6979166666666666,
+              "fail": 9,
+              "mae": 0.07987170504690068,
+              "risk": 0.13432835820895522,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 2,
+              "mae": 0.06220258280487546,
+              "risk": 0.04,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 1,
+              "mae": 0.05384412849466951,
+              "risk": 0.02,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 0,
+              "mae": 0.04323468262639133,
+              "risk": 0.0,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 4,
+              "coverage": 0.041666666666666664,
+              "fail": 1,
+              "mae": 0.10257971508867587,
+              "risk": 0.25,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 2,
+              "mae": 0.1653063829967124,
+              "risk": 0.4,
+              "total": 96
+            }
+          },
+          "1.0": {
+            "BOUND": {
+              "accepted": 71,
+              "coverage": 0.7395833333333334,
+              "fail": 0,
+              "mae": 0.025023571548072807,
+              "risk": 0.0,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 81,
+              "coverage": 0.84375,
+              "fail": 1,
+              "mae": 0.03162168567750725,
+              "risk": 0.012345679012345678,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 67,
+              "coverage": 0.6979166666666666,
+              "fail": 2,
+              "mae": 0.04122880694191271,
+              "risk": 0.029850746268656716,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 1,
+              "mae": 0.028095401008620492,
+              "risk": 0.02,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 0,
+              "mae": 0.027226183959605285,
+              "risk": 0.0,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 0,
+              "mae": 0.019789865555408893,
+              "risk": 0.0,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 4,
+              "coverage": 0.041666666666666664,
+              "fail": 0,
+              "mae": 0.04576908114502315,
+              "risk": 0.0,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 0,
+              "mae": 0.04116697686061684,
+              "risk": 0.0,
+              "total": 96
+            }
+          }
+        },
+        "declared_bound_only": {
+          "accepted": 0,
+          "coverage": 0.0,
+          "fail": 0,
+          "mae": null,
+          "risk": null,
+          "total": 288
+        },
+        "fixed": {
+          "BOUND": {
+            "accepted": 130,
+            "auc": 0.9091020208604954,
+            "coverage": 0.4513888888888889,
+            "fail": 0,
+            "mae": 0.03494625516445837,
+            "risk": 0.0,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 115,
+            "auc": 0.7536668839634941,
+            "coverage": 0.3993055555555556,
+            "fail": 7,
+            "mae": 0.052622627395756655,
+            "risk": 0.06086956521739131,
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 201,
+            "auc": 0.5434042553191489,
+            "coverage": 0.6979166666666666,
+            "fail": 32,
+            "mae": 0.09068346770063422,
+            "risk": 0.15920398009950248,
+            "total": 288
+          },
+          "Q": {
+            "accepted": 150,
+            "auc": 0.6711212516297261,
+            "coverage": 0.5208333333333334,
+            "fail": 17,
+            "mae": 0.07347912643087885,
+            "risk": 0.11333333333333333,
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 150,
+            "auc": 0.728127659574468,
+            "coverage": 0.5208333333333334,
+            "fail": 11,
+            "mae": 0.05878958457649617,
+            "risk": 0.07333333333333333,
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 129,
+            "auc": 0.8182855280312907,
+            "coverage": 0.4479166666666667,
+            "fail": 3,
+            "mae": 0.04304936177887517,
+            "risk": 0.023255813953488372,
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 12,
+            "auc": 0.6000851063829787,
+            "coverage": 0.041666666666666664,
+            "fail": 3,
+            "mae": 0.16491205299289105,
+            "risk": 0.25,
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 15,
+            "auc": 0.6972783572359844,
+            "coverage": 0.052083333333333336,
+            "fail": 5,
+            "mae": 0.18757434080475513,
+            "risk": 0.3333333333333333,
+            "total": 288
+          }
+        },
+        "hidden_bound_assumption": {
+          "accepted": 130,
+          "coverage": 0.4513888888888889,
+          "fail": 0,
+          "mae": 0.03494625516445837,
+          "risk": 0.0,
+          "total": 288
+        },
+        "matched": {
+          "BOUND": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 4,
+            "mae": 0.044488472030836605,
+            "risk": 0.023255813953488372,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 13,
+            "mae": 0.058909210496148605,
+            "risk": 0.0755813953488372,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.007220830666796228,
+              0.12921453926853563
+            ],
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 24,
+            "mae": 0.08408962723422533,
+            "risk": 0.13953488372093023,
+            "risk_difference_minus_BOUND_IC99": [
+              0.04332265758158514,
+              0.19292479357125175
+            ],
+            "total": 288
+          },
+          "Q": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 21,
+            "mae": 0.07625527756784527,
+            "risk": 0.12209302325581395,
+            "risk_difference_minus_BOUND_IC99": [
+              0.041648379900642345,
+              0.16653536353330037
+            ],
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 14,
+            "mae": 0.059379767943226656,
+            "risk": 0.08139534883720931,
+            "risk_difference_minus_BOUND_IC99": [
+              0.021874314125082568,
+              0.10416335332239642
+            ],
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 10,
+            "mae": 0.053633269424304235,
+            "risk": 0.05813953488372093,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.002107750858298659,
+              0.08288668860620309
+            ],
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 23,
+            "mae": 0.08048905268317201,
+            "risk": 0.13372093023255813,
+            "risk_difference_minus_BOUND_IC99": [
+              0.044038283115866945,
+              0.181718084285273
+            ],
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 19,
+            "mae": 0.06849487266416773,
+            "risk": 0.11046511627906977,
+            "risk_difference_minus_BOUND_IC99": [
+              0.037702340917048625,
+              0.14949568847844708
+            ],
+            "total": 288
+          }
+        }
+      },
+      "ROUND": {
+        "all": {
+          "accepted": 288,
+          "coverage": 1.0,
+          "fail": 51,
+          "mae": 0.09842134767111645,
+          "risk": 0.17708333333333334,
+          "total": 288
+        },
+        "by_h": {
+          "0.25": {
+            "BOUND": {
+              "accepted": 16,
+              "coverage": 0.16666666666666666,
+              "fail": 0,
+              "mae": 0.03762326349320638,
+              "risk": 0.0,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 24,
+              "coverage": 0.25,
+              "fail": 7,
+              "mae": 0.160532914847218,
+              "risk": 0.2916666666666667,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 67,
+              "coverage": 0.6979166666666666,
+              "fail": 19,
+              "mae": 0.15394539453918138,
+              "risk": 0.2835820895522388,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 11,
+              "mae": 0.1221673843935931,
+              "risk": 0.22,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 8,
+              "mae": 0.08654350866168219,
+              "risk": 0.16,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 1,
+              "mae": 0.058083165679667856,
+              "risk": 0.023255813953488372,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 95,
+              "coverage": 0.9895833333333334,
+              "fail": 31,
+              "mae": 0.17167970238483318,
+              "risk": 0.3263157894736842,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 96,
+              "coverage": 1.0,
+              "fail": 32,
+              "mae": 0.17401323529545767,
+              "risk": 0.3333333333333333,
+              "total": 96
+            }
+          },
+          "0.5": {
+            "BOUND": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 0,
+              "mae": 0.030342484563705488,
+              "risk": 0.0,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 62,
+              "coverage": 0.6458333333333334,
+              "fail": 3,
+              "mae": 0.050855510678904065,
+              "risk": 0.04838709677419355,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 67,
+              "coverage": 0.6979166666666666,
+              "fail": 9,
+              "mae": 0.07456790602501757,
+              "risk": 0.13432835820895522,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 3,
+              "mae": 0.056218963279409104,
+              "risk": 0.06,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 0,
+              "mae": 0.03918512728617288,
+              "risk": 0.0,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 0,
+              "mae": 0.030342484563705488,
+              "risk": 0.0,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 95,
+              "coverage": 0.9895833333333334,
+              "fail": 13,
+              "mae": 0.07581664066795747,
+              "risk": 0.1368421052631579,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 96,
+              "coverage": 1.0,
+              "fail": 14,
+              "mae": 0.07936243664671684,
+              "risk": 0.14583333333333334,
+              "total": 96
+            }
+          },
+          "1.0": {
+            "BOUND": {
+              "accepted": 71,
+              "coverage": 0.7395833333333334,
+              "fail": 0,
+              "mae": 0.022185937812766027,
+              "risk": 0.0,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 93,
+              "coverage": 0.96875,
+              "fail": 3,
+              "mae": 0.0375356764002084,
+              "risk": 0.03225806451612903,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 67,
+              "coverage": 0.6979166666666666,
+              "fail": 3,
+              "mae": 0.04071953808855718,
+              "risk": 0.04477611940298507,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 1,
+              "mae": 0.025064808326616297,
+              "risk": 0.02,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 0,
+              "mae": 0.022214068001947584,
+              "risk": 0.0,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 0,
+              "mae": 0.016446920889507787,
+              "risk": 0.0,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 95,
+              "coverage": 0.9895833333333334,
+              "fail": 5,
+              "mae": 0.042089737506418874,
+              "risk": 0.05263157894736842,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 96,
+              "coverage": 1.0,
+              "fail": 5,
+              "mae": 0.041888371071174844,
+              "risk": 0.052083333333333336,
+              "total": 96
+            }
+          }
+        },
+        "declared_bound_only": {
+          "accepted": 130,
+          "coverage": 0.4513888888888889,
+          "fail": 0,
+          "mae": 0.02678385105259251,
+          "risk": 0.0,
+          "total": 288
+        },
+        "fixed": {
+          "BOUND": {
+            "accepted": 130,
+            "auc": 0.9135021097046414,
+            "coverage": 0.4513888888888889,
+            "fail": 0,
+            "mae": 0.02678385105259251,
+            "risk": 0.0,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 179,
+            "auc": 0.7065855878216265,
+            "coverage": 0.6215277777777778,
+            "fail": 13,
+            "mae": 0.05864050013209309,
+            "risk": 0.07262569832402235,
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 201,
+            "auc": 0.5674507090971982,
+            "coverage": 0.6979166666666666,
+            "fail": 31,
+            "mae": 0.0897442795509187,
+            "risk": 0.15422885572139303,
+            "total": 288
+          },
+          "Q": {
+            "accepted": 150,
+            "auc": 0.6813104988830976,
+            "coverage": 0.5208333333333334,
+            "fail": 15,
+            "mae": 0.06781705199987284,
+            "risk": 0.1,
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 150,
+            "auc": 0.7664303009339329,
+            "coverage": 0.5208333333333334,
+            "fail": 8,
+            "mae": 0.04931423464993422,
+            "risk": 0.05333333333333334,
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 129,
+            "auc": 0.8351948374286423,
+            "coverage": 0.4479166666666667,
+            "fail": 1,
+            "mae": 0.03495752371096037,
+            "risk": 0.007751937984496124,
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 285,
+            "auc": 0.5,
+            "coverage": 0.9895833333333334,
+            "fail": 49,
+            "mae": 0.0965286935197365,
+            "risk": 0.17192982456140352,
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 288,
+            "auc": 0.5,
+            "coverage": 1.0,
+            "fail": 51,
+            "mae": 0.09842134767111645,
+            "risk": 0.17708333333333334,
+            "total": 288
+          }
+        },
+        "hidden_bound_assumption": {
+          "accepted": 130,
+          "coverage": 0.4513888888888889,
+          "fail": 0,
+          "mae": 0.02678385105259251,
+          "risk": 0.0,
+          "total": 288
+        },
+        "matched": {
+          "BOUND": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 1,
+            "mae": 0.03805257756340719,
+            "risk": 0.005813953488372093,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 13,
+            "mae": 0.057847308102752064,
+            "risk": 0.0755813953488372,
+            "risk_difference_minus_BOUND_IC99": [
+              0.007630211000268797,
+              0.14833737362465685
+            ],
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 23,
+            "mae": 0.08421293620628491,
+            "risk": 0.13372093023255813,
+            "risk_difference_minus_BOUND_IC99": [
+              0.0562489186536784,
+              0.2087946413336612
+            ],
+            "total": 288
+          },
+          "Q": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 20,
+            "mae": 0.07236518022670317,
+            "risk": 0.11627906976744186,
+            "risk_difference_minus_BOUND_IC99": [
+              0.05387033585711513,
+              0.18091675685425684
+            ],
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 11,
+            "mae": 0.052310032326856014,
+            "risk": 0.06395348837209303,
+            "risk_difference_minus_BOUND_IC99": [
+              0.02095912003957981,
+              0.10531430529200925
+            ],
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 8,
+            "mae": 0.0499577015462997,
+            "risk": 0.046511627906976744,
+            "risk_difference_minus_BOUND_IC99": [
+              0.009841027025347435,
+              0.08076586479897721
+            ],
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 29,
+            "mae": 0.09567338836383557,
+            "risk": 0.1686046511627907,
+            "risk_difference_minus_BOUND_IC99": [
+              0.08654756054169646,
+              0.24691765860672157
+            ],
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 31,
+            "mae": 0.09968133394573275,
+            "risk": 0.18023255813953487,
+            "risk_difference_minus_BOUND_IC99": [
+              0.09587914413521702,
+              0.2583423183300112
+            ],
+            "total": 288
+          }
+        }
+      }
+    },
+    "sample_error": {
+      "CLIP": {
+        "all": {
+          "accepted": 288,
+          "coverage": 1.0,
+          "fail": 164,
+          "mae": 0.587942679021825,
+          "risk": 0.5694444444444444,
+          "total": 288
+        },
+        "by_h": {
+          "0.25": {
+            "BOUND": {
+              "accepted": 16,
+              "coverage": 0.16666666666666666,
+              "fail": 3,
+              "mae": 0.14703367294576572,
+              "risk": 0.1875,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 41,
+              "coverage": 0.4270833333333333,
+              "fail": 26,
+              "mae": 0.5068231508371485,
+              "risk": 0.6341463414634146,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 60,
+              "coverage": 0.625,
+              "fail": 28,
+              "mae": 0.35537345290682604,
+              "risk": 0.4666666666666667,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 16,
+              "mae": 0.2395714483266731,
+              "risk": 0.32,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 37,
+              "coverage": 0.3854166666666667,
+              "fail": 10,
+              "mae": 0.21259628108136921,
+              "risk": 0.2702702702702703,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 9,
+              "mae": 0.22823919233330422,
+              "risk": 0.20930232558139536,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 4,
+              "coverage": 0.041666666666666664,
+              "fail": 3,
+              "mae": 0.36663652530286195,
+              "risk": 0.75,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 4,
+              "mae": 0.358282826949789,
+              "risk": 0.8,
+              "total": 96
+            }
+          },
+          "0.5": {
+            "BOUND": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 22,
+              "mae": 0.613314844543569,
+              "risk": 0.5116279069767442,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 80,
+              "coverage": 0.8333333333333334,
+              "fail": 45,
+              "mae": 0.6530918414413137,
+              "risk": 0.5625,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 60,
+              "coverage": 0.625,
+              "fail": 34,
+              "mae": 0.6639046352430604,
+              "risk": 0.5666666666666667,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 27,
+              "mae": 0.5864466995814248,
+              "risk": 0.54,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 37,
+              "coverage": 0.3854166666666667,
+              "fail": 21,
+              "mae": 0.6876013778433003,
+              "risk": 0.5675675675675675,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 22,
+              "mae": 0.613314844543569,
+              "risk": 0.5116279069767442,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 4,
+              "coverage": 0.041666666666666664,
+              "fail": 1,
+              "mae": 0.09459204518010335,
+              "risk": 0.25,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 2,
+              "mae": 0.1569063322822022,
+              "risk": 0.4,
+              "total": 96
+            }
+          },
+          "1.0": {
+            "BOUND": {
+              "accepted": 71,
+              "coverage": 0.7395833333333334,
+              "fail": 49,
+              "mae": 0.9871024002031012,
+              "risk": 0.6901408450704225,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 96,
+              "coverage": 1.0,
+              "fail": 67,
+              "mae": 0.8688204137990994,
+              "risk": 0.6979166666666666,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 60,
+              "coverage": 0.625,
+              "fail": 49,
+              "mae": 1.0062875237088098,
+              "risk": 0.8166666666666667,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 34,
+              "mae": 0.9522803933079789,
+              "risk": 0.68,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 37,
+              "coverage": 0.3854166666666667,
+              "fail": 31,
+              "mae": 1.1735824022327483,
+              "risk": 0.8378378378378378,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 31,
+              "mae": 1.0248056498593554,
+              "risk": 0.7209302325581395,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 4,
+              "coverage": 0.041666666666666664,
+              "fail": 3,
+              "mae": 0.29061063200653303,
+              "risk": 0.75,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 3,
+              "mae": 0.23781720696687564,
+              "risk": 0.6,
+              "total": 96
+            }
+          }
+        },
+        "declared_bound_only": {
+          "accepted": 0,
+          "coverage": 0.0,
+          "fail": 0,
+          "mae": null,
+          "risk": null,
+          "total": 288
+        },
+        "fixed": {
+          "BOUND": {
+            "accepted": 130,
+            "auc": 0.5226199842643587,
+            "coverage": 0.4513888888888889,
+            "fail": 74,
+            "mae": 0.760071903822507,
+            "risk": 0.5692307692307692,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 217,
+            "auc": 0.26123623131392604,
+            "coverage": 0.7534722222222222,
+            "fail": 138,
+            "mae": 0.7208933466559526,
+            "risk": 0.6359447004608295,
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 180,
+            "auc": 0.41674194519722974,
+            "coverage": 0.625,
+            "fail": 111,
+            "mae": 0.6751885372862323,
+            "risk": 0.6166666666666667,
+            "total": 288
+          },
+          "Q": {
+            "accepted": 150,
+            "auc": 0.5827596380802518,
+            "coverage": 0.5208333333333334,
+            "fail": 77,
+            "mae": 0.5927661804053588,
+            "risk": 0.5133333333333333,
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 111,
+            "auc": 0.49939777175549527,
+            "coverage": 0.3854166666666667,
+            "fail": 62,
+            "mae": 0.6912600203858061,
+            "risk": 0.5585585585585585,
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 129,
+            "auc": 0.5818007474429583,
+            "coverage": 0.4479166666666667,
+            "fail": 62,
+            "mae": 0.6221198955787429,
+            "risk": 0.4806201550387597,
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 12,
+            "auc": 0.4495633845227342,
+            "coverage": 0.041666666666666664,
+            "fail": 7,
+            "mae": 0.2506130674964994,
+            "risk": 0.5833333333333334,
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 15,
+            "auc": 0.5684500393391031,
+            "coverage": 0.052083333333333336,
+            "fail": 9,
+            "mae": 0.25100212206628897,
+            "risk": 0.6,
+            "total": 288
+          }
+        },
+        "hidden_bound_assumption": {
+          "accepted": 130,
+          "coverage": 0.4513888888888889,
+          "fail": 74,
+          "mae": 0.760071903822507,
+          "risk": 0.5692307692307692,
+          "total": 288
+        },
+        "matched": {
+          "BOUND": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 89,
+            "mae": 0.6885568685783778,
+            "risk": 0.5174418604651163,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 135,
+            "mae": 0.8954761420770617,
+            "risk": 0.7848837209302325,
+            "risk_difference_minus_BOUND_IC99": [
+              0.16474521293690503,
+              0.36953736970467743
+            ],
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 104,
+            "mae": 0.6681745906482182,
+            "risk": 0.6046511627906976,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.011011448070432946,
+              0.20287885399132435
+            ],
+            "total": 288
+          },
+          "Q": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 88,
+            "mae": 0.5545126800019472,
+            "risk": 0.5116279069767442,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.08357542764704992,
+              0.07265149332565055
+            ],
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 95,
+            "mae": 0.7096234785871417,
+            "risk": 0.5523255813953488,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.024262607464774613,
+              0.09626329110018192
+            ],
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 91,
+            "mae": 0.6254436472710792,
+            "risk": 0.5290697674418605,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.027318354337316365,
+              0.05132716283755385
+            ],
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 104,
+            "mae": 0.712145254381933,
+            "risk": 0.6046511627906976,
+            "risk_difference_minus_BOUND_IC99": [
+              0.0017468352501116835,
+              0.1857848170956354
+            ],
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 93,
+            "mae": 0.6096702885573846,
+            "risk": 0.5406976744186046,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.05208937629399584,
+              0.10486078789861907
+            ],
+            "total": 288
+          }
+        }
+      },
+      "DRIFT": {
+        "all": {
+          "accepted": 288,
+          "coverage": 1.0,
+          "fail": 107,
+          "mae": 0.16712555702512238,
+          "risk": 0.3715277777777778,
+          "total": 288
+        },
+        "by_h": {
+          "0.25": {
+            "BOUND": {
+              "accepted": 16,
+              "coverage": 0.16666666666666666,
+              "fail": 6,
+              "mae": 0.1488746785708947,
+              "risk": 0.375,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 0,
+              "coverage": 0.0,
+              "fail": 0,
+              "mae": null,
+              "risk": null,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 69,
+              "coverage": 0.71875,
+              "fail": 53,
+              "mae": 0.3273012010190808,
+              "risk": 0.7681159420289855,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 28,
+              "mae": 0.2398309413312717,
+              "risk": 0.56,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 52,
+              "coverage": 0.5416666666666666,
+              "fail": 33,
+              "mae": 0.25583858942007864,
+              "risk": 0.6346153846153846,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 25,
+              "mae": 0.21002363710973135,
+              "risk": 0.5813953488372093,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 4,
+              "mae": 0.262282826949789,
+              "risk": 0.8,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 4,
+              "mae": 0.262282826949789,
+              "risk": 0.8,
+              "total": 96
+            }
+          },
+          "0.5": {
+            "BOUND": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 13,
+              "mae": 0.13390854565463528,
+              "risk": 0.3023255813953488,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 0,
+              "coverage": 0.0,
+              "fail": 0,
+              "mae": null,
+              "risk": null,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 69,
+              "coverage": 0.71875,
+              "fail": 23,
+              "mae": 0.1311464360383304,
+              "risk": 0.3333333333333333,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 14,
+              "mae": 0.1298980286846003,
+              "risk": 0.28,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 52,
+              "coverage": 0.5416666666666666,
+              "fail": 15,
+              "mae": 0.12366305612095753,
+              "risk": 0.28846153846153844,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 13,
+              "mae": 0.13390854565463528,
+              "risk": 0.3023255813953488,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 1,
+              "mae": 0.116382703666569,
+              "risk": 0.2,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 1,
+              "mae": 0.116382703666569,
+              "risk": 0.2,
+              "total": 96
+            }
+          },
+          "1.0": {
+            "BOUND": {
+              "accepted": 71,
+              "coverage": 0.7395833333333334,
+              "fail": 3,
+              "mae": 0.061532206322039755,
+              "risk": 0.04225352112676056,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 6,
+              "coverage": 0.0625,
+              "fail": 0,
+              "mae": 0.04172851391987129,
+              "risk": 0.0,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 69,
+              "coverage": 0.71875,
+              "fail": 6,
+              "mae": 0.07493749019321824,
+              "risk": 0.08695652173913043,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 3,
+              "mae": 0.06268637327150225,
+              "risk": 0.06,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 52,
+              "coverage": 0.5416666666666666,
+              "fail": 2,
+              "mae": 0.06773597140183919,
+              "risk": 0.038461538461538464,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 2,
+              "mae": 0.06546397164126326,
+              "risk": 0.046511627906976744,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 2,
+              "mae": 0.11173185782451275,
+              "risk": 0.4,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 2,
+              "mae": 0.11173185782451275,
+              "risk": 0.4,
+              "total": 96
+            }
+          }
+        },
+        "declared_bound_only": {
+          "accepted": 0,
+          "coverage": 0.0,
+          "fail": 0,
+          "mae": null,
+          "risk": null,
+          "total": 288
+        },
+        "fixed": {
+          "BOUND": {
+            "accepted": 130,
+            "auc": 0.7436102648835647,
+            "coverage": 0.4513888888888889,
+            "fail": 22,
+            "mae": 0.09622191514729582,
+            "risk": 0.16923076923076924,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 6,
+            "auc": 0.8273351577425517,
+            "coverage": 0.020833333333333332,
+            "fail": 0,
+            "mae": 0.04172851391987129,
+            "risk": 0.0,
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 207,
+            "auc": 0.4663086693860691,
+            "coverage": 0.71875,
+            "fail": 82,
+            "mae": 0.1777950424168765,
+            "risk": 0.3961352657004831,
+            "total": 288
+          },
+          "Q": {
+            "accepted": 150,
+            "auc": 0.6002994784943461,
+            "coverage": 0.5208333333333334,
+            "fail": 45,
+            "mae": 0.1441384477624581,
+            "risk": 0.3,
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 156,
+            "auc": 0.5903857076470284,
+            "coverage": 0.5416666666666666,
+            "fail": 50,
+            "mae": 0.14907920564762514,
+            "risk": 0.32051282051282054,
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 129,
+            "auc": 0.6046367532400475,
+            "coverage": 0.4479166666666667,
+            "fail": 40,
+            "mae": 0.13646538480187662,
+            "risk": 0.31007751937984496,
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 15,
+            "auc": 0.5103010275210409,
+            "coverage": 0.052083333333333336,
+            "fail": 7,
+            "mae": 0.16346579614695692,
+            "risk": 0.4666666666666667,
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 15,
+            "auc": 0.5387256673723344,
+            "coverage": 0.052083333333333336,
+            "fail": 7,
+            "mae": 0.16346579614695692,
+            "risk": 0.4666666666666667,
+            "total": 288
+          }
+        },
+        "hidden_bound_assumption": {
+          "accepted": 130,
+          "coverage": 0.4513888888888889,
+          "fail": 22,
+          "mae": 0.09622191514729582,
+          "risk": 0.16923076923076924,
+          "total": 288
+        },
+        "matched": {
+          "BOUND": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 43,
+            "mae": 0.11713989682183903,
+            "risk": 0.25,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 29,
+            "mae": 0.0857969480910736,
+            "risk": 0.1686046511627907,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.1559445509121008,
+              -0.00956247182970985
+            ],
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 66,
+            "mae": 0.1707956936272403,
+            "risk": 0.38372093023255816,
+            "risk_difference_minus_BOUND_IC99": [
+              0.0587074583494299,
+              0.2027066310496542
+            ],
+            "total": 288
+          },
+          "Q": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 55,
+            "mae": 0.14587920848259778,
+            "risk": 0.31976744186046513,
+            "risk_difference_minus_BOUND_IC99": [
+              0.005183190269079849,
+              0.13856485194020082
+            ],
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 57,
+            "mae": 0.15234608440108446,
+            "risk": 0.3313953488372093,
+            "risk_difference_minus_BOUND_IC99": [
+              0.029099211133667133,
+              0.13566784690150818
+            ],
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 55,
+            "mae": 0.14355218951225054,
+            "risk": 0.31976744186046513,
+            "risk_difference_minus_BOUND_IC99": [
+              0.026261669663446376,
+              0.11935976032923674
+            ],
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 63,
+            "mae": 0.15753040739434776,
+            "risk": 0.36627906976744184,
+            "risk_difference_minus_BOUND_IC99": [
+              0.046890659711464173,
+              0.18317676147554882
+            ],
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 59,
+            "mae": 0.15326337848184843,
+            "risk": 0.3430232558139535,
+            "risk_difference_minus_BOUND_IC99": [
+              0.023499461234641677,
+              0.160223674435388
+            ],
+            "total": 288
+          }
+        }
+      },
+      "GAIN": {
+        "all": {
+          "accepted": 288,
+          "coverage": 1.0,
+          "fail": 224,
+          "mae": 0.3950405674670185,
+          "risk": 0.7777777777777778,
+          "total": 288
+        },
+        "by_h": {
+          "0.25": {
+            "BOUND": {
+              "accepted": 16,
+              "coverage": 0.16666666666666666,
+              "fail": 14,
+              "mae": 0.32889702229183104,
+              "risk": 0.875,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 26,
+              "coverage": 0.2708333333333333,
+              "fail": 22,
+              "mae": 0.4650100892071846,
+              "risk": 0.8461538461538461,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 68,
+              "coverage": 0.7083333333333334,
+              "fail": 56,
+              "mae": 0.4680841123704706,
+              "risk": 0.8235294117647058,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 44,
+              "mae": 0.4189127000973843,
+              "risk": 0.88,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 49,
+              "coverage": 0.5104166666666666,
+              "fail": 46,
+              "mae": 0.5133107607555283,
+              "risk": 0.9387755102040817,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 36,
+              "mae": 0.37620823396153197,
+              "risk": 0.8372093023255814,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 9,
+              "coverage": 0.09375,
+              "fail": 8,
+              "mae": 0.3671139270668821,
+              "risk": 0.8888888888888888,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 9,
+              "coverage": 0.09375,
+              "fail": 8,
+              "mae": 0.3671139270668821,
+              "risk": 0.8888888888888888,
+              "total": 96
+            }
+          },
+          "0.5": {
+            "BOUND": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 35,
+              "mae": 0.39929533508537146,
+              "risk": 0.813953488372093,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 64,
+              "coverage": 0.6666666666666666,
+              "fail": 47,
+              "mae": 0.36439637263989366,
+              "risk": 0.734375,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 68,
+              "coverage": 0.7083333333333334,
+              "fail": 56,
+              "mae": 0.44311242684555197,
+              "risk": 0.8235294117647058,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 40,
+              "mae": 0.40627702757509676,
+              "risk": 0.8,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 49,
+              "coverage": 0.5104166666666666,
+              "fail": 46,
+              "mae": 0.5192002855670822,
+              "risk": 0.9387755102040817,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 35,
+              "mae": 0.39929533508537146,
+              "risk": 0.813953488372093,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 9,
+              "coverage": 0.09375,
+              "fail": 5,
+              "mae": 0.20053789960552318,
+              "risk": 0.5555555555555556,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 9,
+              "coverage": 0.09375,
+              "fail": 5,
+              "mae": 0.20053789960552318,
+              "risk": 0.5555555555555556,
+              "total": 96
+            }
+          },
+          "1.0": {
+            "BOUND": {
+              "accepted": 71,
+              "coverage": 0.7395833333333334,
+              "fail": 57,
+              "mae": 0.4066057761041948,
+              "risk": 0.8028169014084507,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 90,
+              "coverage": 0.9375,
+              "fail": 68,
+              "mae": 0.37214606822036816,
+              "risk": 0.7555555555555555,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 68,
+              "coverage": 0.7083333333333334,
+              "fail": 55,
+              "mae": 0.43066254243987206,
+              "risk": 0.8088235294117647,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 39,
+              "mae": 0.38069946205160193,
+              "risk": 0.78,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 49,
+              "coverage": 0.5104166666666666,
+              "fail": 45,
+              "mae": 0.5109303666630607,
+              "risk": 0.9183673469387755,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 34,
+              "mae": 0.4041127557057882,
+              "risk": 0.7906976744186046,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 9,
+              "coverage": 0.09375,
+              "fail": 6,
+              "mae": 0.192302016567046,
+              "risk": 0.6666666666666666,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 9,
+              "coverage": 0.09375,
+              "fail": 6,
+              "mae": 0.192302016567046,
+              "risk": 0.6666666666666666,
+              "total": 96
+            }
+          }
+        },
+        "declared_bound_only": {
+          "accepted": 0,
+          "coverage": 0.0,
+          "fail": 0,
+          "mae": null,
+          "risk": null,
+          "total": 288
+        },
+        "fixed": {
+          "BOUND": {
+            "accepted": 130,
+            "auc": 0.4581821986607143,
+            "coverage": 0.4513888888888889,
+            "fail": 106,
+            "mae": 0.39462355283644696,
+            "risk": 0.8153846153846154,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 180,
+            "auc": 0.5560128348214286,
+            "coverage": 0.625,
+            "fail": 137,
+            "mae": 0.3828043128231841,
+            "risk": 0.7611111111111111,
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 204,
+            "auc": 0.3484933035714286,
+            "coverage": 0.7083333333333334,
+            "fail": 167,
+            "mae": 0.44728636055196486,
+            "risk": 0.8186274509803921,
+            "total": 288
+          },
+          "Q": {
+            "accepted": 150,
+            "auc": 0.4363839285714286,
+            "coverage": 0.5208333333333334,
+            "fail": 123,
+            "mae": 0.401963063241361,
+            "risk": 0.82,
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 147,
+            "auc": 0.25212751116071425,
+            "coverage": 0.5104166666666666,
+            "fail": 137,
+            "mae": 0.5144804709952236,
+            "risk": 0.9319727891156463,
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 129,
+            "auc": 0.44098772321428575,
+            "coverage": 0.4479166666666667,
+            "fail": 105,
+            "mae": 0.3932054415842306,
+            "risk": 0.813953488372093,
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 27,
+            "auc": 0.24155970982142858,
+            "coverage": 0.09375,
+            "fail": 19,
+            "mae": 0.25331794774648375,
+            "risk": 0.7037037037037037,
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 27,
+            "auc": 0.4781319754464286,
+            "coverage": 0.09375,
+            "fail": 19,
+            "mae": 0.25331794774648375,
+            "risk": 0.7037037037037037,
+            "total": 288
+          }
+        },
+        "hidden_bound_assumption": {
+          "accepted": 130,
+          "coverage": 0.4513888888888889,
+          "fail": 106,
+          "mae": 0.39462355283644696,
+          "risk": 0.8153846153846154,
+          "total": 288
+        },
+        "matched": {
+          "BOUND": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 139,
+            "mae": 0.4025821784151272,
+            "risk": 0.8081395348837209,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 132,
+            "mae": 0.381110772405756,
+            "risk": 0.7674418604651163,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.11650417183817585,
+              0.037365860763284
+            ],
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 143,
+            "mae": 0.46031997052338947,
+            "risk": 0.8313953488372093,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.06508504428679031,
+              0.11606949300063421
+            ],
+            "total": 288
+          },
+          "Q": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 139,
+            "mae": 0.3858755567127662,
+            "risk": 0.8081395348837209,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.07054143170513867,
+              0.07441659105822188
+            ],
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 156,
+            "mae": 0.4840027329701342,
+            "risk": 0.9069767441860465,
+            "risk_difference_minus_BOUND_IC99": [
+              0.028938213601162308,
+              0.18293329746626646
+            ],
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 140,
+            "mae": 0.40153802181456316,
+            "risk": 0.813953488372093,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.0340842579909989,
+              0.04725879925213001
+            ],
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 159,
+            "mae": 0.513760291461391,
+            "risk": 0.9244186046511628,
+            "risk_difference_minus_BOUND_IC99": [
+              0.02188415617658058,
+              0.22278041564015447
+            ],
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 132,
+            "mae": 0.3679013649947233,
+            "risk": 0.7674418604651163,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.11777295397195606,
+              0.03562596870476711
+            ],
+            "total": 288
+          }
+        }
+      },
+      "NOISE": {
+        "all": {
+          "accepted": 288,
+          "coverage": 1.0,
+          "fail": 56,
+          "mae": 0.09620152344925852,
+          "risk": 0.19444444444444445,
+          "total": 288
+        },
+        "by_h": {
+          "0.25": {
+            "BOUND": {
+              "accepted": 16,
+              "coverage": 0.16666666666666666,
+              "fail": 1,
+              "mae": 0.05223467878162392,
+              "risk": 0.0625,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 8,
+              "coverage": 0.08333333333333333,
+              "fail": 5,
+              "mae": 0.26792560691969153,
+              "risk": 0.625,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 67,
+              "coverage": 0.6979166666666666,
+              "fail": 24,
+              "mae": 0.14994935675152934,
+              "risk": 0.3582089552238806,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 13,
+              "mae": 0.11984231770462901,
+              "risk": 0.26,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 11,
+              "mae": 0.08923856585491682,
+              "risk": 0.22,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 3,
+              "mae": 0.06210180723278761,
+              "risk": 0.06976744186046512,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 4,
+              "coverage": 0.041666666666666664,
+              "fail": 3,
+              "mae": 0.36663652530286195,
+              "risk": 0.75,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 4,
+              "mae": 0.358282826949789,
+              "risk": 0.8,
+              "total": 96
+            }
+          },
+          "0.5": {
+            "BOUND": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 0,
+              "mae": 0.03778711615655194,
+              "risk": 0.0,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 26,
+              "coverage": 0.2708333333333333,
+              "fail": 1,
+              "mae": 0.05251504753728396,
+              "risk": 0.038461538461538464,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 67,
+              "coverage": 0.6979166666666666,
+              "fail": 9,
+              "mae": 0.07617888016208439,
+              "risk": 0.13432835820895522,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 3,
+              "mae": 0.054176364543445425,
+              "risk": 0.06,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 1,
+              "mae": 0.04542195345214822,
+              "risk": 0.02,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 0,
+              "mae": 0.03778711615655194,
+              "risk": 0.0,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 4,
+              "coverage": 0.041666666666666664,
+              "fail": 1,
+              "mae": 0.09459204518010335,
+              "risk": 0.25,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 2,
+              "mae": 0.1569063322822022,
+              "risk": 0.4,
+              "total": 96
+            }
+          },
+          "1.0": {
+            "BOUND": {
+              "accepted": 71,
+              "coverage": 0.7395833333333334,
+              "fail": 0,
+              "mae": 0.024040907007137038,
+              "risk": 0.0,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 81,
+              "coverage": 0.84375,
+              "fail": 1,
+              "mae": 0.030489919548003033,
+              "risk": 0.012345679012345678,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 67,
+              "coverage": 0.6979166666666666,
+              "fail": 2,
+              "mae": 0.03972989791254785,
+              "risk": 0.029850746268656716,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 1,
+              "mae": 0.027400051162365463,
+              "risk": 0.02,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 0,
+              "mae": 0.02561205888033535,
+              "risk": 0.0,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 0,
+              "mae": 0.01868610120643779,
+              "risk": 0.0,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 4,
+              "coverage": 0.041666666666666664,
+              "fail": 0,
+              "mae": 0.047767316969316714,
+              "risk": 0.0,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 5,
+              "coverage": 0.052083333333333336,
+              "fail": 0,
+              "mae": 0.04354255493710257,
+              "risk": 0.0,
+              "total": 96
+            }
+          }
+        },
+        "declared_bound_only": {
+          "accepted": 0,
+          "coverage": 0.0,
+          "fail": 0,
+          "mae": null,
+          "risk": null,
+          "total": 288
+        },
+        "fixed": {
+          "BOUND": {
+            "accepted": 130,
+            "auc": 0.9018626847290641,
+            "coverage": 0.4513888888888889,
+            "fail": 1,
+            "mae": 0.032057732713418816,
+            "risk": 0.007692307692307693,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 115,
+            "auc": 0.7681650246305419,
+            "coverage": 0.3993055555555556,
+            "fail": 7,
+            "mae": 0.051986778910566606,
+            "risk": 0.06086956521739131,
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 201,
+            "auc": 0.5382395382395382,
+            "coverage": 0.6979166666666666,
+            "fail": 35,
+            "mae": 0.08861937827538718,
+            "risk": 0.17412935323383086,
+            "total": 288
+          },
+          "Q": {
+            "accepted": 150,
+            "auc": 0.6768780788177339,
+            "coverage": 0.5208333333333334,
+            "fail": 17,
+            "mae": 0.06713957780347997,
+            "risk": 0.11333333333333333,
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 150,
+            "auc": 0.7285954785954786,
+            "coverage": 0.5208333333333334,
+            "fail": 12,
+            "mae": 0.053424192729133464,
+            "risk": 0.08,
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 129,
+            "auc": 0.8067657019704434,
+            "coverage": 0.4479166666666667,
+            "fail": 3,
+            "mae": 0.039525008198592455,
+            "risk": 0.023255813953488372,
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 12,
+            "auc": 0.5927128427128427,
+            "coverage": 0.041666666666666664,
+            "fail": 4,
+            "mae": 0.1696652958174273,
+            "risk": 0.3333333333333333,
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 15,
+            "auc": 0.6727216748768473,
+            "coverage": 0.052083333333333336,
+            "fail": 6,
+            "mae": 0.18624390472303126,
+            "risk": 0.4,
+            "total": 288
+          }
+        },
+        "hidden_bound_assumption": {
+          "accepted": 130,
+          "coverage": 0.4513888888888889,
+          "fail": 1,
+          "mae": 0.032057732713418816,
+          "risk": 0.007692307692307693,
+          "total": 288
+        },
+        "matched": {
+          "BOUND": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 5,
+            "mae": 0.040859441886778126,
+            "risk": 0.029069767441860465,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 13,
+            "mae": 0.05707023917790254,
+            "risk": 0.0755813953488372,
+            "risk_difference_minus_BOUND_IC99": [
+              -0.0172104873644407,
+              0.12939025360744955
+            ],
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 27,
+            "mae": 0.0812924067829598,
+            "risk": 0.1569767441860465,
+            "risk_difference_minus_BOUND_IC99": [
+              0.05248941130039204,
+              0.21017948941416917
+            ],
+            "total": 288
+          },
+          "Q": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 21,
+            "mae": 0.07053060603314988,
+            "risk": 0.12209302325581395,
+            "risk_difference_minus_BOUND_IC99": [
+              0.03760762656624698,
+              0.1543383982895463
+            ],
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 16,
+            "mae": 0.05418356430428746,
+            "risk": 0.09302325581395349,
+            "risk_difference_minus_BOUND_IC99": [
+              0.02003207076418536,
+              0.11615525944062519
+            ],
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 13,
+            "mae": 0.04941052458675222,
+            "risk": 0.0755813953488372,
+            "risk_difference_minus_BOUND_IC99": [
+              0.007493955731424314,
+              0.09504764219758408
+            ],
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 25,
+            "mae": 0.0759336178854804,
+            "risk": 0.14534883720930233,
+            "risk_difference_minus_BOUND_IC99": [
+              0.047654381300215425,
+              0.18974638811530933
+            ],
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 21,
+            "mae": 0.06575301881991025,
+            "risk": 0.12209302325581395,
+            "risk_difference_minus_BOUND_IC99": [
+              0.03507986321843324,
+              0.15366165017992914
+            ],
+            "total": 288
+          }
+        }
+      },
+      "ROUND": {
+        "all": {
+          "accepted": 288,
+          "coverage": 1.0,
+          "fail": 52,
+          "mae": 0.09382195121105914,
+          "risk": 0.18055555555555555,
+          "total": 288
+        },
+        "by_h": {
+          "0.25": {
+            "BOUND": {
+              "accepted": 16,
+              "coverage": 0.16666666666666666,
+              "fail": 0,
+              "mae": 0.021951864029761122,
+              "risk": 0.0,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 24,
+              "coverage": 0.25,
+              "fail": 7,
+              "mae": 0.15669394301538095,
+              "risk": 0.2916666666666667,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 67,
+              "coverage": 0.6979166666666666,
+              "fail": 21,
+              "mae": 0.15108379185007145,
+              "risk": 0.31343283582089554,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 9,
+              "mae": 0.10571156449208097,
+              "risk": 0.18,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 8,
+              "mae": 0.07510451966024637,
+              "risk": 0.16,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 0,
+              "mae": 0.04787437175361515,
+              "risk": 0.0,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 95,
+              "coverage": 0.9895833333333334,
+              "fail": 32,
+              "mae": 0.1661488842560252,
+              "risk": 0.3368421052631579,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 96,
+              "coverage": 1.0,
+              "fail": 33,
+              "mae": 0.1678022087277072,
+              "risk": 0.34375,
+              "total": 96
+            }
+          },
+          "0.5": {
+            "BOUND": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 0,
+              "mae": 0.02335636495799329,
+              "risk": 0.0,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 62,
+              "coverage": 0.6458333333333334,
+              "fail": 4,
+              "mae": 0.0485685390524526,
+              "risk": 0.06451612903225806,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 67,
+              "coverage": 0.6979166666666666,
+              "fail": 8,
+              "mae": 0.07020245717438699,
+              "risk": 0.11940298507462686,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 4,
+              "mae": 0.04755969729691256,
+              "risk": 0.08,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 0,
+              "mae": 0.03143981768541427,
+              "risk": 0.0,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 0,
+              "mae": 0.02335636495799329,
+              "risk": 0.0,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 95,
+              "coverage": 0.9895833333333334,
+              "fail": 13,
+              "mae": 0.07098413291855492,
+              "risk": 0.1368421052631579,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 96,
+              "coverage": 1.0,
+              "fail": 14,
+              "mae": 0.07447558445784702,
+              "risk": 0.14583333333333334,
+              "total": 96
+            }
+          },
+          "1.0": {
+            "BOUND": {
+              "accepted": 71,
+              "coverage": 0.7395833333333334,
+              "fail": 0,
+              "mae": 0.019954936597318854,
+              "risk": 0.0,
+              "total": 96
+            },
+            "EMP_SE": {
+              "accepted": 93,
+              "coverage": 0.96875,
+              "fail": 3,
+              "mae": 0.035012704389570735,
+              "risk": 0.03225806451612903,
+              "total": 96
+            },
+            "INV_IQR": {
+              "accepted": 67,
+              "coverage": 0.6979166666666666,
+              "fail": 3,
+              "mae": 0.038057165259511104,
+              "risk": 0.04477611940298507,
+              "total": 96
+            },
+            "Q": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 1,
+              "mae": 0.022390601603574655,
+              "risk": 0.02,
+              "total": 96
+            },
+            "Q_IQR": {
+              "accepted": 50,
+              "coverage": 0.5208333333333334,
+              "fail": 0,
+              "mae": 0.01866718692131034,
+              "risk": 0.0,
+              "total": 96
+            },
+            "Q_REF": {
+              "accepted": 43,
+              "coverage": 0.4479166666666667,
+              "fail": 0,
+              "mae": 0.012427453487314654,
+              "risk": 0.0,
+              "total": 96
+            },
+            "REP_IQR": {
+              "accepted": 95,
+              "coverage": 0.9895833333333334,
+              "fail": 5,
+              "mae": 0.03932010838066929,
+              "risk": 0.05263157894736842,
+              "total": 96
+            },
+            "REP_REF": {
+              "accepted": 96,
+              "coverage": 1.0,
+              "fail": 5,
+              "mae": 0.03918806044762321,
+              "risk": 0.052083333333333336,
+              "total": 96
+            }
+          }
+        },
+        "declared_bound_only": {
+          "accepted": 130,
+          "coverage": 0.4513888888888889,
+          "fail": 0,
+          "mae": 0.021325800123688676,
+          "risk": 0.0,
+          "total": 288
+        },
+        "fixed": {
+          "BOUND": {
+            "accepted": 130,
+            "auc": 0.9222213168187745,
+            "coverage": 0.4513888888888889,
+            "fail": 0,
+            "mae": 0.021325800123688676,
+            "risk": 0.0,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 179,
+            "auc": 0.7092161016949152,
+            "coverage": 0.6215277777777778,
+            "fail": 14,
+            "mae": 0.05602282436788425,
+            "risk": 0.0782122905027933,
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 201,
+            "auc": 0.5605106382978723,
+            "coverage": 0.6979166666666666,
+            "fail": 32,
+            "mae": 0.08644780476132317,
+            "risk": 0.15920398009950248,
+            "total": 288
+          },
+          "Q": {
+            "accepted": 150,
+            "auc": 0.689944589308996,
+            "coverage": 0.5208333333333334,
+            "fail": 14,
+            "mae": 0.05855395446418939,
+            "risk": 0.09333333333333334,
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 150,
+            "auc": 0.7706382978723405,
+            "coverage": 0.5208333333333334,
+            "fail": 8,
+            "mae": 0.04173717475565699,
+            "risk": 0.05333333333333334,
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 129,
+            "auc": 0.8419980443285527,
+            "coverage": 0.4479166666666667,
+            "fail": 0,
+            "mae": 0.027886063399641028,
+            "risk": 0.0,
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 285,
+            "auc": 0.5,
+            "coverage": 0.9895833333333334,
+            "fail": 50,
+            "mae": 0.0921510418517498,
+            "risk": 0.17543859649122806,
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 288,
+            "auc": 0.5,
+            "coverage": 1.0,
+            "fail": 52,
+            "mae": 0.09382195121105914,
+            "risk": 0.18055555555555555,
+            "total": 288
+          }
+        },
+        "hidden_bound_assumption": {
+          "accepted": 130,
+          "coverage": 0.4513888888888889,
+          "fail": 0,
+          "mae": 0.021325800123688676,
+          "risk": 0.0,
+          "total": 288
+        },
+        "matched": {
+          "BOUND": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 1,
+            "mae": 0.032153913763618654,
+            "risk": 0.005813953488372093,
+            "total": 288
+          },
+          "EMP_SE": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 14,
+            "mae": 0.05542388341874268,
+            "risk": 0.08139534883720931,
+            "risk_difference_minus_BOUND_IC99": [
+              0.018126769092356138,
+              0.14660931680753103
+            ],
+            "total": 288
+          },
+          "INV_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 24,
+            "mae": 0.07961650373766148,
+            "risk": 0.13953488372093023,
+            "risk_difference_minus_BOUND_IC99": [
+              0.05729092261904762,
+              0.2151517261146846
+            ],
+            "total": 288
+          },
+          "Q": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 19,
+            "mae": 0.06433568079233284,
+            "risk": 0.11046511627906977,
+            "risk_difference_minus_BOUND_IC99": [
+              0.04818572535757064,
+              0.17198565563657736
+            ],
+            "total": 288
+          },
+          "Q_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 12,
+            "mae": 0.04510897710318389,
+            "risk": 0.06976744186046512,
+            "risk_difference_minus_BOUND_IC99": [
+              0.017611298195240162,
+              0.11602338429911342
+            ],
+            "total": 288
+          },
+          "Q_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 10,
+            "mae": 0.044335631471763406,
+            "risk": 0.05813953488372093,
+            "risk_difference_minus_BOUND_IC99": [
+              0.015462933816006927,
+              0.09459482133139852
+            ],
+            "total": 288
+          },
+          "REP_IQR": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 32,
+            "mae": 0.09282319275990719,
+            "risk": 0.18604651162790697,
+            "risk_difference_minus_BOUND_IC99": [
+              0.10564471287508387,
+              0.2605150988337547
+            ],
+            "total": 288
+          },
+          "REP_REF": {
+            "accepted": 172,
+            "coverage": 0.5972222222222222,
+            "fail": 34,
+            "mae": 0.09650991176739693,
+            "risk": 0.19767441860465115,
+            "risk_difference_minus_BOUND_IC99": [
+              0.11243208741830066,
+              0.2761741468244777
+            ],
+            "total": 288
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "assertions": 29180,
+  "cases": 2244,
+  "exact_alias": {
+    "absolute_error": [
+      "0",
+      "1/5"
+    ],
+    "affine_identified_closed_outer_interval": [
+      "3/4",
+      "5/4"
+    ],
+    "central_error_bound": "1/4",
+    "observed": [
+      "-2",
+      "-1",
+      "0",
+      "1",
+      "2"
+    ],
+    "true_slopes": [
+      "1",
+      "4/5"
+    ],
+    "u": [
+      "-2",
+      "-1",
+      "0",
+      "1",
+      "2"
+    ]
+  },
+  "max_absolute_error_any_grid": "7/4",
+  "same_cost_example": {
+    "known_threshold_shift_minus_q_over_4_at_u2": [
+      "9/4",
+      "5/4"
+    ],
+    "note": "A declared threshold shift adds a distinct observation operator, not a deterministic transformation of the same recorded value.",
+    "repeat_at_u2": [
+      "2",
+      "2"
+    ]
+  },
+  "scope": "Exact affine latent law only for slope set; central difference bound only quantization, no clipping, known q and exact independent positive reference; intervals are conservative closures at rounding ties."
+}
