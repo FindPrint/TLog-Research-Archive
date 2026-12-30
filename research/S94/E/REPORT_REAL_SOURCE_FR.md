@@ -1,0 +1,18 @@
+# S94-E — audit de faisabilité externe d'un banc de perturbation physique indépendant
+
+Audit de source seulement, aucune réserve expérimentale réelle ouverte et aucune prédiction clinique ou physique revendiquée. Les résultats S92-C étaient limités par le nombre d'événements indépendants. Ici une source peut donner des observables de perturbation indépendantes des capteurs observés, mais le nombre de répétitions est décisif.
+
+## Instrument hydraulique Workneh–Raptis
+- [Dépôt auteur](https://github.com/iraptis/Liquid-Level-Control-System-Fault-Diagnosis-Data), commit épinglé `57557ea940bdc379fc0a5052a04c91ce1c9f86cd`, [archive originale](https://codeload.github.com/iraptis/Liquid-Level-Control-System-Fault-Diagnosis-Data/zip/57557ea940bdc379fc0a5052a04c91ce1c9f86cd), SHA-256 `feeaa1858a7ce95a01de27469a379570f85202d6f6dc470ab95eebcb2a5bcb01`.
+- Article publié en 2025 dans Advanced Control for Applications, [10.1002/adc2.70011](https://onlinelibrary.wiley.com/doi/full/10.1002/adc2.70011), décrit les capteurs et l’annotation des fuites ; dépôt sans licence déclarée au moment de l'audit. Les fichiers source bruts et métadonnées des classeurs ne sont pas redistribués.
+- 29 entrées dans l'arbre incluant le dossier; un seul dossier DataSet1 visible; trois ensembles de noms correspondant aux enregistrements sans préfixe, préfixes 2_ et 3_. Trois signaux de pression par ensemble et deux commandes de pompe; leurs séries contiennent 200, 200 ou 213 lignes à cadence médiane 1 s. Quatre canaux de fuite distincts, mais trois ensembles de fichiers au total.
+- Comptage descriptif premier pulse positif depuis le début de chaque canal de fuite : 57 s (ensemble sans préfixe, réservoir 1), 130 s (2, réservoir 2), 64 et 121,001 s (3, réservoirs 1 et 2). Chaque canal a une seule séquence positive continue; les deux du troisième ensemble ne sont pas deux répétitions physiques indépendantes. Aucun diagnostic de l'instant d'intervention exact à partir du premier pulse: ce dernier peut être retardé par le capteur. Les flux de fuite ne doivent pas être utilisés comme prédicteurs de leur propre événement.
+- Les classeurs utilisent le format OOXML Strict, non lu correctement par openpyxl dans cet environnement; le script lit explicitement les cellules de la feuille et sharedStrings sans lire les métadonnées personnelles du classeur. Deux sorties agrégées exactes à l'octet près. Les enregistrements d'outflow peuvent avoir une longueur différente; aucune jointure par index forcée.
+
+**Décision :** seulement trois ensembles de fichiers identifiés et aucune cohorte de validation externe disponible dans ce dépôt. Au mieux pilote méthodologique; insuffisant pour valider sensibilité, spécificité ou gain de C3 à événement indépendant. Ne pas gonfler le nombre de cas par fenêtres chevauchantes.
+
+## Banc Two-Tank v2 (Universidade da Coruña)
+[Notice Zenodo](https://zenodo.org/records/23529910), [article annoncé](https://doi.org/10.1038/s41597-026-07686-2). L'accès API à la notice a retourné HTTP 403 dans cet environnement. Le [dépôt de code auteur](https://github.com/pedropgg/TwoTank-Dataset-Code) annonce 25 essais à 1 Hz et recommande v2. Le ZIP n’a pas été vérifié lors de cet audit; aucune affirmation de disponibilité effective, de licence ou de comptage dans cette version n’est confirmée ici. Ne pas l'utiliser comme réserve confirmatoire sans accès et qualification.
+
+## Rejeu
+Télécharger l'archive auteur épinglée et exécuter `python audit_rig.py /chemin/rig.zip`; comparer rig_aggregate.json. Le script requiert seulement la bibliothèque standard et vérifie l'empreinte de l'archive. Aucune donnée brute ou individuelle publiée.

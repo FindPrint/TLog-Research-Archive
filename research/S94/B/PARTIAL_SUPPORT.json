@@ -1,0 +1,74 @@
+{
+  "ordered_differs_but_sorted_and_net_equal": true,
+  "profiles": [
+    {
+      "complete": {
+        "cumulative": 0.0,
+        "local": [
+          1.0,
+          -1.0,
+          2.0,
+          -2.0
+        ],
+        "log_ratio": [
+          0.0,
+          1.0,
+          0.0,
+          2.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          2.718281828459045,
+          7.38905609893065,
+          20.085536923187668,
+          54.598150033144236
+        ]
+      },
+      "full_profile_refused": true,
+      "partial_local": [
+        1.0,
+        -2.0
+      ],
+      "partial_local_indices": [
+        0,
+        3
+      ]
+    },
+    {
+      "complete": {
+        "cumulative": 0.0,
+        "local": [
+          -1.0,
+          1.0,
+          -2.0,
+          2.0
+        ],
+        "log_ratio": [
+          0.0,
+          -1.0,
+          0.0,
+          -2.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          2.718281828459045,
+          7.38905609893065,
+          20.085536923187668,
+          54.598150033144236
+        ]
+      },
+      "full_profile_refused": true,
+      "partial_local": [
+        -1.0,
+        2.0
+      ],
+      "partial_local_indices": [
+        0,
+        3
+      ]
+    }
+  ],
+  "same_data_invertibility": true
+}

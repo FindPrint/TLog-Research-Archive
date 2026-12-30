@@ -1,3 +1,7 @@
+# État S94 — V3.4.1 candidate technique
+
+V3.2.5-S68 reste la référence historique active, V3.4.0 gelée pour les expériences S94. [V3.4.1 autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s94-signed-scale-contract-evidence/TLog_V3_4_1_Universel_Candidate.py), SHA-256 `38fe9c94a17772270d29a05120bf5115a256ea5e98e2983203de7940bb443ba2` ; [guide](../research/S94/A/GUIDE_V341_FR.md). Option scale_contract au sein du H8, pas de validation physique ni promotion.
+
 # État S92 — monolithe gelé
 
 V3.4.0 candidate R2 (S91) demeure la référence scientifique S92, sans nouvelle promotion. V3.2.5-S68 reste la référence historique active. [Audit S92](../research/S92/README_S92.md).

@@ -1,0 +1,25 @@
+--- run.py	2026-12-30 05:40:26.401913082 -0500
++++ run_r1.py	2026-12-30 05:47:30.663543887 -0500
+@@ -147,7 +147,7 @@
+     x=np.random.default_rng(940406).normal(size=96);z=x.copy();z[10]=np.nan
+     return {'NaN_refused':all(s=='REFUSED_PREFLIGHT' for v,s in battery(z).values()),'constant_refused':all(s=='REFUSED_PREFLIGHT' for v,s in battery(np.ones(96)).values()),'short_refused':all(s=='REFUSED_PREFLIGHT' for v,s in battery(x[:20]).values())}
+ def main():
+-    ap=argparse.ArgumentParser();ap.add_argument('phase',choices=['preheld','held','replay']);ap.add_argument('--workers',type=int,default=2);a=ap.parse_args()
++    ap=argparse.ArgumentParser();ap.add_argument('phase',choices=['preheld','held','existing-held','replay']);ap.add_argument('--workers',type=int,default=2);a=ap.parse_args()
+     if a.phase=='preheld':
+         dev=collect('DEV',a.workers);cal=collect('CAL',a.workers);f,_=eval_models(dev,cal);write(f,ROOT/'frozen.json')
+         files=['protocol.json','run.py','DEV.json','CAL.json','frozen.json']
+@@ -160,9 +160,10 @@
+         if a.phase=='held':held=collect('HELD',a.workers)
+         else:
+             held=json.loads((ROOT/'HELD.json').read_text())
+-            for split,rows in [('DEV',dev),('CAL',cal),('HELD',held)]:
+-                for i in [0,1]:assert generate((split,i))==rows[i]
+-        f,res=eval_models(dev,cal,held);assert f==json.loads((ROOT/'frozen.json').read_text())
++            if a.phase=='replay':
++                for split,rows in [('DEV',dev),('CAL',cal),('HELD',held)]:
++                    for i in [0,1]:assert generate((split,i))==rows[i]
++        f,res=eval_models(dev,cal,held);assert json.dumps(f,sort_keys=True,allow_nan=False)==json.dumps(json.loads((ROOT/'frozen.json').read_text()),sort_keys=True,allow_nan=False)
+         lr=res['LR'];c=lr['C3'];d=lr['D1'];matches=[v['brier'] for n,v in lr.items() if n.startswith('match')]
+         count=sum(q>c['brier'] for q in matches);median=float(np.median(matches));gates={'G1_C3_over_D1':c['gain_over_D1']>=.01 and c['ci95_vs_D1'][0]>0,'G2_D1_over_simple':d['gain_over_simple']>=.01 and d['ci95'][0]>0,'G3_matching_specificity':median-c['brier']>=.01 and count>=10,'G4_C7':c['fpr']<=.05 and c['fpr_Wilson95_upper']<=.10 and c['tpr']>=.5}
+         rows=dev+cal+held

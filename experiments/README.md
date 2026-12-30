@@ -1,3 +1,9 @@
+# S94 — trajectoire signée et contrat d’échelle
+
+S94 : V3.4.1 candidate technique (257 tests intégrés, 1581 assertions externes, 69 du contre-audit racine). B : 1/6 porte technique et orientation conservée; C : 0/56 contrastes, résolution relative C8 descriptive; D : 0/4, C3 non confirmé contre groupes appariés; E : trois ensembles réels seulement, pas de validation externe. Moteur scientifique V3.4.0 gelé et théorie intacte.
+
+[Rapport](../research/S94/README_S94.md) · [Archives](../research/S94/ASSETS.md).
+
 # S93 — W : fenêtre, pondération et support
 
 Les quatre bancs S93 distinguent fenêtre/rapport physique, pondération géométrique, support effectif et intégrale logarithmique. Aucun poids universel validé; un poids naturel Δln b est établi conditionnellement. V3.4.0 et théorie gelées.

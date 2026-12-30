@@ -1,0 +1,1150 @@
+{
+  "C8": {
+    "confidence_risk": 0.3148148148148148,
+    "coverage": 0.28125,
+    "cut": 0.14285714285714288,
+    "gain_ci95": [
+      0.016639610389610388,
+      0.3520507677210805
+    ],
+    "passes": false,
+    "risk": 0.12962962962962962,
+    "w_rep": {
+      "auc_response_error_gt_015": 0.7158119658119657,
+      "error_count": 36,
+      "rho_response_error": 0.4610493116331316,
+      "support": 192
+    },
+    "w_res": {
+      "auc_response_error_gt_015": 0.9056267806267806,
+      "error_count": 36,
+      "rho_response_error": 0.7622913909722627,
+      "support": 192
+    }
+  },
+  "ND_by_field": {
+    "BoxCounting": 0,
+    "CorrelationD2": 0,
+    "DFA_Dim": 76,
+    "FisherInfo": 0,
+    "GraphDimension": 74,
+    "Higuchi": 0,
+    "Hurst": 76,
+    "HurstRS_Raw": 0,
+    "InformationD1": 0,
+    "Katz": 0,
+    "LZ76_Witness": 0,
+    "LevinaBickel": 6,
+    "LocalPCA": 0,
+    "MFA_Dim": 0,
+    "MaxLyapunov": 0,
+    "MultifractalDeltaAlpha": 0,
+    "PCAIntrinsic95": 0,
+    "PermutationEntropy": 0,
+    "Petrosian": 0,
+    "SampleEn": 0,
+    "Sevcik": 0,
+    "SingularityFmax": 0,
+    "SpectralBeta": 0,
+    "SpectralDimension": 464,
+    "SpectralDimensionBruteInfo": 0,
+    "SpectralR2": 0,
+    "SpectralRegime": 0,
+    "TwoNN": 39,
+    "VisibilityGraph": 0
+  },
+  "alias_probability_max_diffs": {
+    "RED|RAW|physical": 0.0,
+    "RED|RAW|sensor": 0.0,
+    "RED|SIMPLE_29_T_DUP|physical": 0.0,
+    "RED|SIMPLE_29_T_DUP|sensor": 0.0,
+    "RED|SIMPLE_29_T_REP|physical": 0.0,
+    "RED|SIMPLE_29_T_REP|sensor": 0.0,
+    "RED|SIMPLE_29_T_RESP|physical": 0.0,
+    "RED|SIMPLE_29_T_RESP|sensor": 0.0,
+    "RED|SIMPLE_29_T_RES|physical": 0.0,
+    "RED|SIMPLE_29_T_RES|sensor": 0.0,
+    "RED|SIMPLE_29_T|physical": 0.0,
+    "RED|SIMPLE_29_T|sensor": 0.0,
+    "RED|SIMPLE_29_W|physical": 0.0,
+    "RED|SIMPLE_29_W|sensor": 0.0,
+    "RED|SIMPLE_29|physical": 0.0,
+    "RED|SIMPLE_29|sensor": 0.0,
+    "RED|SIMPLE_W|physical": 0.0,
+    "RED|SIMPLE_W|sensor": 0.0,
+    "RED|SIMPLE|physical": 0.0,
+    "RED|SIMPLE|sensor": 0.0,
+    "Y|RAW|physical": 0.0,
+    "Y|RAW|sensor": 0.0,
+    "Y|SIMPLE_29_T_DUP|physical": 0.0,
+    "Y|SIMPLE_29_T_DUP|sensor": 0.0,
+    "Y|SIMPLE_29_T_REP|physical": 0.0,
+    "Y|SIMPLE_29_T_REP|sensor": 0.0,
+    "Y|SIMPLE_29_T_RESP|physical": 0.0,
+    "Y|SIMPLE_29_T_RESP|sensor": 0.0,
+    "Y|SIMPLE_29_T_RES|physical": 0.0,
+    "Y|SIMPLE_29_T_RES|sensor": 0.0,
+    "Y|SIMPLE_29_T|physical": 0.0,
+    "Y|SIMPLE_29_T|sensor": 0.0,
+    "Y|SIMPLE_29_W|physical": 0.0,
+    "Y|SIMPLE_29_W|sensor": 0.0,
+    "Y|SIMPLE_29|physical": 0.0,
+    "Y|SIMPLE_29|sensor": 0.0,
+    "Y|SIMPLE_W|physical": 0.0,
+    "Y|SIMPLE_W|sensor": 0.0,
+    "Y|SIMPLE|physical": 0.0,
+    "Y|SIMPLE|sensor": 0.0
+  },
+  "alias_worlds": 48,
+  "batteries": 576,
+  "changes_of_sign": {
+    "T_REP": 0,
+    "T_RES": 0,
+    "T_RESP": 0
+  },
+  "comparisons": [
+    {
+      "alternative": "Y|SIMPLE|physical",
+      "base": "Y|RAW|physical",
+      "gain_ci": [
+        -0.006062921777529572,
+        -0.024284925621052802,
+        0.012128003069534316
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "Y|SIMPLE_W|physical",
+      "base": "Y|SIMPLE|physical",
+      "gain_ci": [
+        -0.0032308822052274067,
+        -0.00966924512042337,
+        0.0027926927974165363
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "Y|SIMPLE_29|physical",
+      "base": "Y|SIMPLE|physical",
+      "gain_ci": [
+        -0.06801149382432439,
+        -0.09062910915575681,
+        -0.04609735440977469
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "Y|SIMPLE_29_W|physical",
+      "base": "Y|SIMPLE_29|physical",
+      "gain_ci": [
+        -0.001591847660977146,
+        -0.0029458780747069415,
+        -0.00031162280061787853
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "Y|SIMPLE_29_T|physical",
+      "base": "Y|SIMPLE_29|physical",
+      "gain_ci": [
+        -0.0007445409089765505,
+        -0.0014581179238107678,
+        -1.398752236114489e-05
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "Y|SIMPLE_29_T_RES|physical",
+      "base": "Y|SIMPLE_29_T|physical",
+      "gain_ci": [
+        0.00039361562512217645,
+        -0.0002576904112806204,
+        0.0010303077530690711
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "Y|SIMPLE_29_T_REP|physical",
+      "base": "Y|SIMPLE_29_T|physical",
+      "gain_ci": [
+        -0.00016521867949902193,
+        -0.000627958107438147,
+        0.00025394328576936625
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "Y|SIMPLE_29_T_RESP|physical",
+      "base": "Y|SIMPLE_29_T|physical",
+      "gain_ci": [
+        -0.004927225569898674,
+        -0.011136316052638267,
+        0.0015967861943624998
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "Y|SIMPLE_29_T_RESP|physical",
+      "base": "Y|SIMPLE_29_T_DUP|physical",
+      "gain_ci": [
+        -0.004544285678940205,
+        -0.010652223920075645,
+        0.0018455535387956947
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE|physical",
+      "base": "RED|RAW|physical",
+      "gain_ci": [
+        0.0007113989193758852,
+        -0.022622896050401332,
+        0.025143373993464314
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE_W|physical",
+      "base": "RED|SIMPLE|physical",
+      "gain_ci": [
+        -0.0021396525069155045,
+        -0.008028779479700359,
+        0.0033791821151221823
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE_29|physical",
+      "base": "RED|SIMPLE|physical",
+      "gain_ci": [
+        -0.09445694230209721,
+        -0.12194603163638948,
+        -0.06630843503493265
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE_29_W|physical",
+      "base": "RED|SIMPLE_29|physical",
+      "gain_ci": [
+        -0.0071368842294558185,
+        -0.011011315575292663,
+        -0.0032886323982064696
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE_29_T|physical",
+      "base": "RED|SIMPLE_29|physical",
+      "gain_ci": [
+        -0.0005593258114196106,
+        -0.001199722148506782,
+        9.692048154782107e-05
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE_29_T_RES|physical",
+      "base": "RED|SIMPLE_29_T|physical",
+      "gain_ci": [
+        0.0003308806498862912,
+        -0.00010975336487221178,
+        0.0007601975064966903
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE_29_T_REP|physical",
+      "base": "RED|SIMPLE_29_T|physical",
+      "gain_ci": [
+        0.0003858711782873813,
+        1.2834191150218244e-05,
+        0.0007581557758451131
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE_29_T_RESP|physical",
+      "base": "RED|SIMPLE_29_T|physical",
+      "gain_ci": [
+        -0.0008413240850226861,
+        -0.0058604107942048286,
+        0.004072786566696427
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE_29_T_RESP|physical",
+      "base": "RED|SIMPLE_29_T_DUP|physical",
+      "gain_ci": [
+        -0.0002897681685415838,
+        -0.005144078114594073,
+        0.004362464342788207
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE|physical",
+      "base": "COMP|RAW|physical",
+      "gain_ci": [
+        -0.05103365204381172,
+        -0.09552947923016403,
+        -0.00598025065870878
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE_W|physical",
+      "base": "COMP|SIMPLE|physical",
+      "gain_ci": [
+        -0.019102041208253522,
+        -0.031996054801439286,
+        -0.006529141321138085
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE_29|physical",
+      "base": "COMP|SIMPLE|physical",
+      "gain_ci": [
+        -0.051766568059502215,
+        -0.0874784507091974,
+        -0.017948347554091065
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE_29_W|physical",
+      "base": "COMP|SIMPLE_29|physical",
+      "gain_ci": [
+        -0.0007015852970762912,
+        -0.011405410644964987,
+        0.008679354959803038
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE_29_T|physical",
+      "base": "COMP|SIMPLE_29|physical",
+      "gain_ci": [
+        -0.0011865276638155793,
+        -0.0034107740473600474,
+        0.0008235449852880538
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE_29_T_RES|physical",
+      "base": "COMP|SIMPLE_29_T|physical",
+      "gain_ci": [
+        0.0004527207327663831,
+        -0.000726858474234857,
+        0.0016392395116206638
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE_29_T_REP|physical",
+      "base": "COMP|SIMPLE_29_T|physical",
+      "gain_ci": [
+        6.594267176460984e-05,
+        -0.00048328760199701126,
+        0.0005604507529399788
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE_29_T_RESP|physical",
+      "base": "COMP|SIMPLE_29_T|physical",
+      "gain_ci": [
+        -0.0004591388489523132,
+        -0.003985356590050092,
+        0.0028933227170371417
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE_29_T_RESP|physical",
+      "base": "COMP|SIMPLE_29_T_DUP|physical",
+      "gain_ci": [
+        0.00038276147177102564,
+        -0.0030558246673604863,
+        0.0037350479643852366
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE|physical",
+      "base": "RED|SIMPLE|physical",
+      "gain_ci": [
+        -0.008831120494932785,
+        -0.06431486489574667,
+        0.04647149807439103
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "Y|SIMPLE|sensor",
+      "base": "Y|RAW|sensor",
+      "gain_ci": [
+        -0.006062921777529598,
+        -0.024284925621052837,
+        0.012128003069534283
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "Y|SIMPLE_W|sensor",
+      "base": "Y|SIMPLE|sensor",
+      "gain_ci": [
+        -0.0032308822052273833,
+        -0.00966924512042334,
+        0.0027926927974165397
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "Y|SIMPLE_29|sensor",
+      "base": "Y|SIMPLE|sensor",
+      "gain_ci": [
+        -0.06801149382432439,
+        -0.09062910915575619,
+        -0.04609735440977512
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "Y|SIMPLE_29_W|sensor",
+      "base": "Y|SIMPLE_29|sensor",
+      "gain_ci": [
+        -0.0015918476609763088,
+        -0.0029458780747087187,
+        -0.0003116228006167973
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "Y|SIMPLE_29_T|sensor",
+      "base": "Y|SIMPLE_29|sensor",
+      "gain_ci": [
+        -0.0007445409089766889,
+        -0.001458117923811236,
+        -1.3987522361060872e-05
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "Y|SIMPLE_29_T_RES|sensor",
+      "base": "Y|SIMPLE_29_T|sensor",
+      "gain_ci": [
+        0.0003936156251203907,
+        -0.00025769041128252646,
+        0.0010303077530677506
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "Y|SIMPLE_29_T_REP|sensor",
+      "base": "Y|SIMPLE_29_T|sensor",
+      "gain_ci": [
+        -0.0001652186794995254,
+        -0.0006279581074389675,
+        0.00025394328576911407
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "Y|SIMPLE_29_T_RESP|sensor",
+      "base": "Y|SIMPLE_29_T|sensor",
+      "gain_ci": [
+        -0.0049272255699312675,
+        -0.011136316052693114,
+        0.001596786194326109
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "Y|SIMPLE_29_T_RESP|sensor",
+      "base": "Y|SIMPLE_29_T_DUP|sensor",
+      "gain_ci": [
+        -0.004544285678972263,
+        -0.01065222392017377,
+        0.0018455535387595318
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE|sensor",
+      "base": "RED|RAW|sensor",
+      "gain_ci": [
+        0.0007113989193758621,
+        -0.022622896050401388,
+        0.0251433739934643
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE_W|sensor",
+      "base": "RED|SIMPLE|sensor",
+      "gain_ci": [
+        -0.0021396525069159113,
+        -0.00802877947970103,
+        0.0033791821151189006
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE_29|sensor",
+      "base": "RED|SIMPLE|sensor",
+      "gain_ci": [
+        -0.09445694230209699,
+        -0.1219460316363892,
+        -0.06630843503493246
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE_29_W|sensor",
+      "base": "RED|SIMPLE_29|sensor",
+      "gain_ci": [
+        -0.0071368842297228575,
+        -0.01101131557557143,
+        -0.003288632398604708
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE_29_T|sensor",
+      "base": "RED|SIMPLE_29|sensor",
+      "gain_ci": [
+        -0.0005593258114178728,
+        -0.0011997221485051948,
+        9.69204815496197e-05
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE_29_T_RES|sensor",
+      "base": "RED|SIMPLE_29_T|sensor",
+      "gain_ci": [
+        0.0003308806498786806,
+        -0.00010975336488128588,
+        0.000760197506493231
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE_29_T_REP|sensor",
+      "base": "RED|SIMPLE_29_T|sensor",
+      "gain_ci": [
+        0.0003858711782818045,
+        1.2834191149105988e-05,
+        0.0007581557758360161
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE_29_T_RESP|sensor",
+      "base": "RED|SIMPLE_29_T|sensor",
+      "gain_ci": [
+        -0.0008413240850246645,
+        -0.005860410794206067,
+        0.004072786566694945
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "RED|SIMPLE_29_T_RESP|sensor",
+      "base": "RED|SIMPLE_29_T_DUP|sensor",
+      "gain_ci": [
+        -0.0002897681685367205,
+        -0.0051440781145931725,
+        0.004362464342786577
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE|sensor",
+      "base": "COMP|RAW|sensor",
+      "gain_ci": [
+        -0.00496377950513372,
+        -0.027074869720885707,
+        0.016420431384043428
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE_W|sensor",
+      "base": "COMP|SIMPLE|sensor",
+      "gain_ci": [
+        -0.0072348944950731235,
+        -0.01631634028053163,
+        0.0012248666676947851
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE_29|sensor",
+      "base": "COMP|SIMPLE|sensor",
+      "gain_ci": [
+        -0.11929997501658444,
+        -0.15678588737282045,
+        -0.08054245507350108
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE_29_W|sensor",
+      "base": "COMP|SIMPLE_29|sensor",
+      "gain_ci": [
+        0.0013247820436498626,
+        -0.0013222138141713346,
+        0.004005837217252496
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE_29_T|sensor",
+      "base": "COMP|SIMPLE_29|sensor",
+      "gain_ci": [
+        -0.0010100732754462778,
+        -0.002648626317479575,
+        0.0007561014424489471
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE_29_T_RES|sensor",
+      "base": "COMP|SIMPLE_29_T|sensor",
+      "gain_ci": [
+        0.000125483402741964,
+        -0.00042058591977287154,
+        0.0007181913120876365
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE_29_T_REP|sensor",
+      "base": "COMP|SIMPLE_29_T|sensor",
+      "gain_ci": [
+        0.000113767472866517,
+        -0.0002629091390583926,
+        0.000474217958726008
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE_29_T_RESP|sensor",
+      "base": "COMP|SIMPLE_29_T|sensor",
+      "gain_ci": [
+        -0.00434723839679681,
+        -0.013195975121015358,
+        0.0033539022354292618
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE_29_T_RESP|sensor",
+      "base": "COMP|SIMPLE_29_T_DUP|sensor",
+      "gain_ci": [
+        -0.003004507214159778,
+        -0.01058764497622749,
+        0.004074880556990889
+      ],
+      "passes": false
+    },
+    {
+      "alternative": "COMP|SIMPLE|sensor",
+      "base": "RED|SIMPLE|sensor",
+      "gain_ci": [
+        -0.0027647995487238546,
+        -0.029653953782952255,
+        0.024040356441149234
+      ],
+      "passes": false
+    }
+  ],
+  "metrics": {
+    "COMP|RAW|physical": {
+      "brier": 0.18557752809570402,
+      "by_family": {
+        "abs_power": 0.19383080564997546,
+        "atan": 0.1773242505414326
+      },
+      "error": 0.2864583333333333
+    },
+    "COMP|RAW|sensor": {
+      "brier": 0.22558107968817306,
+      "by_family": {
+        "abs_power": 0.21620463380340108,
+        "atan": 0.2349575255729451
+      },
+      "error": 0.34375
+    },
+    "COMP|SIMPLE_29_T_DUP|physical": {
+      "brier": 0.29040617618355685,
+      "by_family": {
+        "abs_power": 0.31295295530583883,
+        "atan": 0.2678593970612748
+      },
+      "error": 0.359375
+    },
+    "COMP|SIMPLE_29_T_DUP|sensor": {
+      "brier": 0.35219763866797454,
+      "by_family": {
+        "abs_power": 0.28552355308154914,
+        "atan": 0.41887172425439995
+      },
+      "error": 0.421875
+    },
+    "COMP|SIMPLE_29_T_REP|physical": {
+      "brier": 0.28949833319106894,
+      "by_family": {
+        "abs_power": 0.31115438335089146,
+        "atan": 0.26784228303124635
+      },
+      "error": 0.3489583333333333
+    },
+    "COMP|SIMPLE_29_T_REP|sensor": {
+      "brier": 0.350741140012471,
+      "by_family": {
+        "abs_power": 0.28308249885008424,
+        "atan": 0.4183997811748577
+      },
+      "error": 0.421875
+    },
+    "COMP|SIMPLE_29_T_RESP|physical": {
+      "brier": 0.29002341471178583,
+      "by_family": {
+        "abs_power": 0.31225953525580313,
+        "atan": 0.26778729416776853
+      },
+      "error": 0.3645833333333333
+    },
+    "COMP|SIMPLE_29_T_RESP|sensor": {
+      "brier": 0.35520214588213433,
+      "by_family": {
+        "abs_power": 0.2964384795190073,
+        "atan": 0.4139658122452614
+      },
+      "error": 0.4270833333333333
+    },
+    "COMP|SIMPLE_29_T_RES|physical": {
+      "brier": 0.28911155513006714,
+      "by_family": {
+        "abs_power": 0.3097316550312661,
+        "atan": 0.2684914552288682
+      },
+      "error": 0.359375
+    },
+    "COMP|SIMPLE_29_T_RES|sensor": {
+      "brier": 0.35072942408259555,
+      "by_family": {
+        "abs_power": 0.2827387024671763,
+        "atan": 0.4187201456980148
+      },
+      "error": 0.4166666666666667
+    },
+    "COMP|SIMPLE_29_T|physical": {
+      "brier": 0.28956427586283356,
+      "by_family": {
+        "abs_power": 0.31124943820525647,
+        "atan": 0.26787911352041055
+      },
+      "error": 0.3489583333333333
+    },
+    "COMP|SIMPLE_29_T|sensor": {
+      "brier": 0.35085490748533754,
+      "by_family": {
+        "abs_power": 0.28287484371523597,
+        "atan": 0.41883497125543906
+      },
+      "error": 0.4114583333333333
+    },
+    "COMP|SIMPLE_29_W|physical": {
+      "brier": 0.2890793334960942,
+      "by_family": {
+        "abs_power": 0.30743672369631675,
+        "atan": 0.2707219432958717
+      },
+      "error": 0.3645833333333333
+    },
+    "COMP|SIMPLE_29_W|sensor": {
+      "brier": 0.3485200521662413,
+      "by_family": {
+        "abs_power": 0.2817622617580382,
+        "atan": 0.4152778425744445
+      },
+      "error": 0.4270833333333333
+    },
+    "COMP|SIMPLE_29|physical": {
+      "brier": 0.28837774819901796,
+      "by_family": {
+        "abs_power": 0.30921555036462667,
+        "atan": 0.2675399460334092
+      },
+      "error": 0.3645833333333333
+    },
+    "COMP|SIMPLE_29|sensor": {
+      "brier": 0.3498448342098912,
+      "by_family": {
+        "abs_power": 0.2808064477250604,
+        "atan": 0.418883220694722
+      },
+      "error": 0.4166666666666667
+    },
+    "COMP|SIMPLE_W|physical": {
+      "brier": 0.25571322134776925,
+      "by_family": {
+        "abs_power": 0.28618254746238053,
+        "atan": 0.2252438952331579
+      },
+      "error": 0.3072916666666667
+    },
+    "COMP|SIMPLE_W|sensor": {
+      "brier": 0.2377797536883799,
+      "by_family": {
+        "abs_power": 0.22436671896335558,
+        "atan": 0.25119278841340426
+      },
+      "error": 0.3645833333333333
+    },
+    "COMP|SIMPLE|physical": {
+      "brier": 0.23661118013951574,
+      "by_family": {
+        "abs_power": 0.27660363253144143,
+        "atan": 0.19661872774759004
+      },
+      "error": 0.296875
+    },
+    "COMP|SIMPLE|sensor": {
+      "brier": 0.2305448591933068,
+      "by_family": {
+        "abs_power": 0.235781972920982,
+        "atan": 0.2253077454656316
+      },
+      "error": 0.34375
+    },
+    "RED|RAW|physical": {
+      "brier": 0.22849145856395883,
+      "by_family": {
+        "abs_power": 0.21658093106095308,
+        "atan": 0.2404019860669646
+      },
+      "error": 0.390625
+    },
+    "RED|RAW|sensor": {
+      "brier": 0.2284914585639588,
+      "by_family": {
+        "abs_power": 0.21658093106095302,
+        "atan": 0.24040198606696458
+      },
+      "error": 0.390625
+    },
+    "RED|SIMPLE_29_T_DUP|physical": {
+      "brier": 0.32334788367458084,
+      "by_family": {
+        "abs_power": 0.32061777905182526,
+        "atan": 0.32607798829733653
+      },
+      "error": 0.4322916666666667
+    },
+    "RED|SIMPLE_29_T_DUP|sensor": {
+      "brier": 0.3233478836745858,
+      "by_family": {
+        "abs_power": 0.3206177790518285,
+        "atan": 0.326077988297343
+      },
+      "error": 0.4322916666666667
+    },
+    "RED|SIMPLE_29_T_REP|physical": {
+      "brier": 0.3224104565798123,
+      "by_family": {
+        "abs_power": 0.3206258308417051,
+        "atan": 0.32419508231791966
+      },
+      "error": 0.4270833333333333
+    },
+    "RED|SIMPLE_29_T_REP|sensor": {
+      "brier": 0.322410456579816,
+      "by_family": {
+        "abs_power": 0.3206258308417039,
+        "atan": 0.3241950823179281
+      },
+      "error": 0.4270833333333333
+    },
+    "RED|SIMPLE_29_T_RESP|physical": {
+      "brier": 0.32363765184312243,
+      "by_family": {
+        "abs_power": 0.32032925340680674,
+        "atan": 0.3269460502794382
+      },
+      "error": 0.4375
+    },
+    "RED|SIMPLE_29_T_RESP|sensor": {
+      "brier": 0.3236376518431225,
+      "by_family": {
+        "abs_power": 0.32032925340680657,
+        "atan": 0.32694605027943835
+      },
+      "error": 0.4375
+    },
+    "RED|SIMPLE_29_T_RES|physical": {
+      "brier": 0.3224654471082134,
+      "by_family": {
+        "abs_power": 0.3205876957977309,
+        "atan": 0.3243431984186961
+      },
+      "error": 0.4270833333333333
+    },
+    "RED|SIMPLE_29_T_RES|sensor": {
+      "brier": 0.32246544710821917,
+      "by_family": {
+        "abs_power": 0.32058769579774615,
+        "atan": 0.3243431984186921
+      },
+      "error": 0.4270833333333333
+    },
+    "RED|SIMPLE_29_T|physical": {
+      "brier": 0.3227963277580998,
+      "by_family": {
+        "abs_power": 0.32054425527972347,
+        "atan": 0.32504840023647613
+      },
+      "error": 0.4270833333333333
+    },
+    "RED|SIMPLE_29_T|sensor": {
+      "brier": 0.3227963277580978,
+      "by_family": {
+        "abs_power": 0.3205442552797224,
+        "atan": 0.3250484002364732
+      },
+      "error": 0.4270833333333333
+    },
+    "RED|SIMPLE_29_W|physical": {
+      "brier": 0.329373886176136,
+      "by_family": {
+        "abs_power": 0.3261694170364204,
+        "atan": 0.3325783553158516
+      },
+      "error": 0.4375
+    },
+    "RED|SIMPLE_29_W|sensor": {
+      "brier": 0.32937388617640284,
+      "by_family": {
+        "abs_power": 0.3261694170362715,
+        "atan": 0.33257835531653407
+      },
+      "error": 0.4375
+    },
+    "RED|SIMPLE_29|physical": {
+      "brier": 0.3222370019466801,
+      "by_family": {
+        "abs_power": 0.32059645388948105,
+        "atan": 0.32387755000387924
+      },
+      "error": 0.4270833333333333
+    },
+    "RED|SIMPLE_29|sensor": {
+      "brier": 0.3222370019466799,
+      "by_family": {
+        "abs_power": 0.32059645388948105,
+        "atan": 0.3238775500038787
+      },
+      "error": 0.4270833333333333
+    },
+    "RED|SIMPLE_W|physical": {
+      "brier": 0.22991971215149842,
+      "by_family": {
+        "abs_power": 0.25823194708509006,
+        "atan": 0.20160747721790684
+      },
+      "error": 0.328125
+    },
+    "RED|SIMPLE_W|sensor": {
+      "brier": 0.22991971215149887,
+      "by_family": {
+        "abs_power": 0.25823194708508895,
+        "atan": 0.20160747721790875
+      },
+      "error": 0.328125
+    },
+    "RED|SIMPLE|physical": {
+      "brier": 0.22778005964458292,
+      "by_family": {
+        "abs_power": 0.2645875865042087,
+        "atan": 0.1909725327849571
+      },
+      "error": 0.328125
+    },
+    "RED|SIMPLE|sensor": {
+      "brier": 0.22778005964458292,
+      "by_family": {
+        "abs_power": 0.2645875865042088,
+        "atan": 0.1909725327849571
+      },
+      "error": 0.328125
+    },
+    "Y|RAW|physical": {
+      "brier": 0.22699803956641582,
+      "by_family": {
+        "abs_power": 0.21784423840833333,
+        "atan": 0.23615184072449835
+      },
+      "error": 0.3385416666666667
+    },
+    "Y|RAW|sensor": {
+      "brier": 0.22699803956641584,
+      "by_family": {
+        "abs_power": 0.21784423840833333,
+        "atan": 0.23615184072449832
+      },
+      "error": 0.3385416666666667
+    },
+    "Y|SIMPLE_29_T_DUP|physical": {
+      "brier": 0.30219993596820477,
+      "by_family": {
+        "abs_power": 0.29787301537794014,
+        "atan": 0.3065268565584694
+      },
+      "error": 0.4270833333333333
+    },
+    "Y|SIMPLE_29_T_DUP|sensor": {
+      "brier": 0.3021999359682055,
+      "by_family": {
+        "abs_power": 0.2978730153779396,
+        "atan": 0.3065268565584715
+      },
+      "error": 0.4270833333333333
+    },
+    "Y|SIMPLE_29_T_REP|physical": {
+      "brier": 0.3019822147567454,
+      "by_family": {
+        "abs_power": 0.29740929415600065,
+        "atan": 0.30655513535749007
+      },
+      "error": 0.4270833333333333
+    },
+    "Y|SIMPLE_29_T_REP|sensor": {
+      "brier": 0.301982214756746,
+      "by_family": {
+        "abs_power": 0.2974092941560023,
+        "atan": 0.3065551353574897
+      },
+      "error": 0.4270833333333333
+    },
+    "Y|SIMPLE_29_T_RESP|physical": {
+      "brier": 0.30674422164714504,
+      "by_family": {
+        "abs_power": 0.3004569009552795,
+        "atan": 0.3130315423390106
+      },
+      "error": 0.4479166666666667
+    },
+    "Y|SIMPLE_29_T_RESP|sensor": {
+      "brier": 0.3067442216471778,
+      "by_family": {
+        "abs_power": 0.30045690095523764,
+        "atan": 0.3130315423391179
+      },
+      "error": 0.4479166666666667
+    },
+    "Y|SIMPLE_29_T_RES|physical": {
+      "brier": 0.3014233804521242,
+      "by_family": {
+        "abs_power": 0.2974539829928376,
+        "atan": 0.30539277791141073
+      },
+      "error": 0.4270833333333333
+    },
+    "Y|SIMPLE_29_T_RES|sensor": {
+      "brier": 0.3014233804521261,
+      "by_family": {
+        "abs_power": 0.29745398299283954,
+        "atan": 0.30539277791141267
+      },
+      "error": 0.4270833333333333
+    },
+    "Y|SIMPLE_29_T|physical": {
+      "brier": 0.3018169960772463,
+      "by_family": {
+        "abs_power": 0.2968867416117264,
+        "atan": 0.30674725054276625
+      },
+      "error": 0.4270833333333333
+    },
+    "Y|SIMPLE_29_T|sensor": {
+      "brier": 0.3018169960772465,
+      "by_family": {
+        "abs_power": 0.2968867416117265,
+        "atan": 0.3067472505427664
+      },
+      "error": 0.4270833333333333
+    },
+    "Y|SIMPLE_29_W|physical": {
+      "brier": 0.30266430282924695,
+      "by_family": {
+        "abs_power": 0.2964888891027076,
+        "atan": 0.30883971655578624
+      },
+      "error": 0.4322916666666667
+    },
+    "Y|SIMPLE_29_W|sensor": {
+      "brier": 0.3026643028292461,
+      "by_family": {
+        "abs_power": 0.29648888910270227,
+        "atan": 0.30883971655578996
+      },
+      "error": 0.4322916666666667
+    },
+    "Y|SIMPLE_29|physical": {
+      "brier": 0.3010724551682698,
+      "by_family": {
+        "abs_power": 0.2952814408892146,
+        "atan": 0.306863469447325
+      },
+      "error": 0.4270833333333333
+    },
+    "Y|SIMPLE_29|sensor": {
+      "brier": 0.3010724551682698,
+      "by_family": {
+        "abs_power": 0.295281440889216,
+        "atan": 0.30686346944732357
+      },
+      "error": 0.4270833333333333
+    },
+    "Y|SIMPLE_W|physical": {
+      "brier": 0.23629184354917285,
+      "by_family": {
+        "abs_power": 0.2578272541479886,
+        "atan": 0.21475643295035698
+      },
+      "error": 0.3541666666666667
+    },
+    "Y|SIMPLE_W|sensor": {
+      "brier": 0.2362918435491728,
+      "by_family": {
+        "abs_power": 0.2578272541479886,
+        "atan": 0.21475643295035698
+      },
+      "error": 0.3541666666666667
+    },
+    "Y|SIMPLE|physical": {
+      "brier": 0.23306096134394538,
+      "by_family": {
+        "abs_power": 0.2662276036695672,
+        "atan": 0.19989431901832355
+      },
+      "error": 0.3385416666666667
+    },
+    "Y|SIMPLE|sensor": {
+      "brier": 0.23306096134394547,
+      "by_family": {
+        "abs_power": 0.2662276036695672,
+        "atan": 0.19989431901832366
+      },
+      "error": 0.3385416666666667
+    }
+  },
+  "nonestimable_T": 6
+}

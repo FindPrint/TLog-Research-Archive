@@ -1,0 +1,51 @@
+{
+  "added": [
+    "_h8_scale_contract",
+    "_h8_scale_definition",
+    "_h8_scale_selftest"
+  ],
+  "candidate_sha256": "38fe9c94a17772270d29a05120bf5115a256ea5e98e2983203de7940bb443ba2",
+  "changed": [
+    "h8_analyze",
+    "h8_cli",
+    "main",
+    "v25_manifest",
+    "v30_capabilities"
+  ],
+  "changed_sections": [
+    "01 THEORIE_ET_CONTRATS",
+    "03A H8_ANALYSE_PRINCIPALE",
+    "08 TESTS_LOGICIELS_ET_INTERFACE",
+    "10 INTERFACE_UNIFIEE",
+    "23 TABLE_UNIQUE_DES_INTERFACES"
+  ],
+  "deterministic_build": true,
+  "new_function_class_count": 387,
+  "original_function_class_count": 384,
+  "parent_sha256": "e2c0f1ebe919289b0b6181ff8053d2b48c5aff1886beab94c251ea8d2e64666e",
+  "removed": [],
+  "section_count": 25,
+  "unchanged": 379,
+  "unchanged_sections": [
+    "02 NUMERIQUE_ET_PRETRAITEMENT",
+    "02A QUALIFICATION_OBSERVATION_SUPPORT",
+    "03 REGISTRE_ESTIMATEURS",
+    "04 NULS_INCERTITUDE_C4",
+    "05 TRIANGULATION_VOIES",
+    "06 AXES_MULTI_FLUX",
+    "07A EXTENSIONS_EXPERIMENTALES",
+    "09 VOIE_3_BLACKBOX_QUALIFIEE",
+    "11 MULTI_AXES_CONTROLES",
+    "12 LOUPE_MULTISCALAIRE",
+    "13 NUL_PERIODIQUE_EXPLORATOIRE",
+    "14 INTERFACE_EXTENSIONS_V30",
+    "15 S55_QUALIFICATION_EXPLORATOIRE",
+    "16 S57_QUALIFICATION_METROLOGIQUE",
+    "17 S57_SUPPORT_MULTI_FLUX",
+    "18 S61_CONTRATS_PROSPECTIFS",
+    "19 S62_CONTRATS_METROLOGIQUES",
+    "20 S80_NUAGE_NON_ORDONNE",
+    "21 PRETRAITEMENT_QUALIFIE",
+    "22 CALIBRATION_CONDITIONNELLE_DU_FLOT"
+  ]
+}
