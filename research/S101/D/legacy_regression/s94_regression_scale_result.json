@@ -1,0 +1,131 @@
+{
+  "C7": {
+    "historical_window_field_nulls_apply": false,
+    "p_value": null,
+    "status": "NOT_CALIBRATED_EXTERNAL_SCALE_PATH"
+  },
+  "C8": {
+    "external_availability_verified": false,
+    "independence_verified": false,
+    "physical_quantity_verified": false,
+    "physical_scale_verified": false,
+    "qualification": "DECLARED_NUMERICAL_ONLY",
+    "uncertainty_calibrated": false,
+    "unit_conversion_performed": false
+  },
+  "absolute_variation": 1.3862943611198904,
+  "automatic_dimension_construction": false,
+  "causal_inference": "NOT_ESTABLISHED",
+  "class_aggregation": "NONE",
+  "declarations": {
+    "provenance": "fixture Q; not a field",
+    "quantity": "external fixture Q",
+    "quantity_unit": "V",
+    "reference_provenance": "fixture reference",
+    "reference_unit": "V",
+    "scale_definition": "external fixture length",
+    "scale_relation": "independent_declared",
+    "scale_unit": "m",
+    "schema": "tlog-h8-scale-v1"
+  },
+  "definition": "Q/reference externally declared; integration over delta_log_b; no T_log or estimator substitution",
+  "exact_decoded_ratio_ties_canonicalized": 0,
+  "log_ratio_at_points": [
+    0.0,
+    0.6931471805599452,
+    0.0
+  ],
+  "negative_mass": -0.6931471805599452,
+  "net": 0.0,
+  "observation_support": [
+    {
+      "available_at_exclusive": 128,
+      "axis_regular": true,
+      "axis_unit": "s",
+      "b_declared": 1.0,
+      "b_over_b0": 1.0,
+      "declared_expected_step": 1.0,
+      "max_gap": 1.0,
+      "n_finite": 64,
+      "n_slots": 64,
+      "n_used_external": 64,
+      "observed_axis_span": 63.0,
+      "observed_axis_span_definition": "LAST_MINUS_FIRST_NOT_N_TIMES_STEP",
+      "q_declared": 4.0,
+      "reference_declared": 4.0,
+      "source_window_half_open": [
+        64,
+        128
+      ],
+      "window": "micro"
+    },
+    {
+      "available_at_exclusive": 128,
+      "axis_regular": true,
+      "axis_unit": "s",
+      "b_declared": 2.0,
+      "b_over_b0": 2.0,
+      "declared_expected_step": 1.0,
+      "max_gap": 1.0,
+      "n_finite": 96,
+      "n_slots": 96,
+      "n_used_external": 96,
+      "observed_axis_span": 95.0,
+      "observed_axis_span_definition": "LAST_MINUS_FIRST_NOT_N_TIMES_STEP",
+      "q_declared": 8.0,
+      "reference_declared": 4.0,
+      "source_window_half_open": [
+        32,
+        128
+      ],
+      "window": "meso"
+    },
+    {
+      "available_at_exclusive": 128,
+      "axis_regular": true,
+      "axis_unit": "s",
+      "b_declared": 4.0,
+      "b_over_b0": 4.0,
+      "declared_expected_step": 1.0,
+      "max_gap": 1.0,
+      "n_finite": 128,
+      "n_slots": 128,
+      "n_used_external": 128,
+      "observed_axis_span": 127.0,
+      "observed_axis_span_definition": "LAST_MINUS_FIRST_NOT_N_TIMES_STEP",
+      "q_declared": 4.0,
+      "reference_declared": 4.0,
+      "source_window_half_open": [
+        0,
+        128
+      ],
+      "window": "macro"
+    }
+  ],
+  "physical_qualification": "NOT_ESTABLISHED",
+  "positive_mass": 0.6931471805599452,
+  "prediction_validated": false,
+  "reasons": [],
+  "reference_4_unchanged": true,
+  "scale_unit_matches_axis_unit": false,
+  "schema": "tlog-h8-scale-result-v1",
+  "segments": [
+    {
+      "delta_log_b": 0.6931471805599453,
+      "delta_log_ratio": 0.6931471805599452,
+      "from_window": "micro",
+      "local_log_slope": 0.9999999999999999,
+      "sign": "positive",
+      "to_window": "meso"
+    },
+    {
+      "delta_log_b": 0.6931471805599453,
+      "delta_log_ratio": -0.6931471805599452,
+      "from_window": "meso",
+      "local_log_slope": -0.9999999999999999,
+      "sign": "negative",
+      "to_window": "macro"
+    }
+  ],
+  "status": "AVAILABLE_DECLARED_SCALE_PATH_NOT_PHYSICAL"
+}

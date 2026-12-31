@@ -171,6 +171,12 @@ jobs:
       - name: Published candidate exact bytes, unified and full native selftests
         if: github.ref_type == 'tag' || github.event_name == 'workflow_dispatch'
         run: python -O reproduce/verify_published_candidate.py --full --out "${RUNNER_TEMP}/tlog-published-candidate"
+      - name: S101 C4 corrected candidate standalone unified selftests
+        if: github.ref_type != 'tag' && github.event_name != 'workflow_dispatch'
+        run: python -O reproduce/verify_s101_candidate.py --out "${RUNNER_TEMP}/tlog-s101-candidate"
+      - name: S101 C4 corrected candidate standalone unified and full native selftests
+        if: github.ref_type == 'tag' || github.event_name == 'workflow_dispatch'
+        run: python -O reproduce/verify_s101_candidate.py --full --out "${RUNNER_TEMP}/tlog-s101-candidate"
       - name: Retain published candidate software evidence (synthetic data only)
         if: always()
         uses: actions/upload-artifact@v4
@@ -181,3 +187,5 @@ jobs:
           path: |
             ${{ runner.temp }}/tlog-published-candidate/*.json
             ${{ runner.temp }}/tlog-published-candidate/*.stderr
+            ${{ runner.temp }}/tlog-s101-candidate/*.json
+            ${{ runner.temp }}/tlog-s101-candidate/*.stderr

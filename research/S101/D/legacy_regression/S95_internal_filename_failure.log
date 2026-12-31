@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "REPLAY_ROOT/s101/D/legacy_regression/test_s95_replay.py", line 122, in <module>
+    check('old_help_'+route, ('tlog-h8-multiflux-v1' in b and '--input' in b and '--output' in b) if route in ('--h8','--analyze') else a==b)
+  File "REPLAY_ROOT/s101/D/legacy_regression/test_s95_replay.py", line 28, in check
+    assert bool(v),k;checks[k]=True
+           ^^^^^^^
+AssertionError: old_help_--axis-contract

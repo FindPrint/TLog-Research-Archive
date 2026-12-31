@@ -1,0 +1,165 @@
+{
+  "confounded_crossover": [
+    {
+      "L": 6.0,
+      "apparent_log": 1.0,
+      "power_with_state": 1.0,
+      "unobserved_state": 0.0
+    },
+    {
+      "L": 7.0,
+      "apparent_log": 1.0421291342735275,
+      "power_with_state": 1.0421291342735275,
+      "unobserved_state": 0.0027281949409939804
+    },
+    {
+      "L": 8.0,
+      "apparent_log": 1.0772921710026602,
+      "power_with_state": 1.0772921710026604,
+      "unobserved_state": 0.0025301255389477834
+    },
+    {
+      "L": 9.0,
+      "apparent_log": 1.1073817704526823,
+      "power_with_state": 1.1073817704526823,
+      "unobserved_state": 0.0006321866699514761
+    },
+    {
+      "L": 12.0,
+      "apparent_log": 1.1776471488669862,
+      "power_with_state": 1.1776471488669862,
+      "unobserved_state": -0.009768288848652967
+    },
+    {
+      "L": 18.0,
+      "apparent_log": 1.2700973162578757,
+      "power_with_state": 1.2700973162578757,
+      "unobserved_state": -0.0355595476575189
+    }
+  ],
+  "field_normalization": [
+    {
+      "N": 144,
+      "h": 2.7777777777777777,
+      "ratio": 0.8300459628348115,
+      "sigma": 0.01
+    },
+    {
+      "N": 1296,
+      "h": 0.30864197530864196,
+      "ratio": 0.8300459628348112,
+      "sigma": 0.01
+    },
+    {
+      "N": 100000,
+      "h": 0.004,
+      "ratio": 0.8300459628348114,
+      "sigma": 0.01
+    },
+    {
+      "N": 144,
+      "h": 0.925925925925926,
+      "ratio": 0.8300459628348112,
+      "sigma": 0.03
+    },
+    {
+      "N": 1296,
+      "h": 0.102880658436214,
+      "ratio": 0.8300459628348114,
+      "sigma": 0.03
+    },
+    {
+      "N": 100000,
+      "h": 0.0013333333333333335,
+      "ratio": 0.8300459628348112,
+      "sigma": 0.03
+    },
+    {
+      "N": 144,
+      "h": 0.27777777777777773,
+      "ratio": 0.830045962834811,
+      "sigma": 0.1
+    },
+    {
+      "N": 1296,
+      "h": 0.030864197530864196,
+      "ratio": 0.8300459628348109,
+      "sigma": 0.1
+    },
+    {
+      "N": 100000,
+      "h": 0.0004,
+      "ratio": 0.8300459628348112,
+      "sigma": 0.1
+    },
+    {
+      "N": 144,
+      "h": 0.13888888888888887,
+      "ratio": 0.830045962834811,
+      "sigma": 0.2
+    },
+    {
+      "N": 1296,
+      "h": 0.015432098765432098,
+      "ratio": 0.8300459628348109,
+      "sigma": 0.2
+    },
+    {
+      "N": 100000,
+      "h": 0.0002,
+      "ratio": 0.8300459628348112,
+      "sigma": 0.2
+    },
+    {
+      "N": 144,
+      "h": 0.05555555555555556,
+      "ratio": 0.8300459628348114,
+      "sigma": 0.5
+    },
+    {
+      "N": 1296,
+      "h": 0.00617283950617284,
+      "ratio": 0.8300459628348114,
+      "sigma": 0.5
+    },
+    {
+      "N": 100000,
+      "h": 8e-05,
+      "ratio": 0.8300459628348114,
+      "sigma": 0.5
+    }
+  ],
+  "gaussian_ratio": 1.0,
+  "limitations": [
+    "Two positive points identify neither log vs power nor plateau; fitted slope would consume HELD.",
+    "The state factor is a constructive non-identifiability witness, not measured Ising state.",
+    "Standardized fixed shape and finite standardized field can force a locally constant q without a logarithmic law."
+  ],
+  "rademacher_ratio": 0.8300459628348114,
+  "two_point_interpolation": [
+    {
+      "L0": 6.0,
+      "L1": 9.0,
+      "abs_log_difference_mid": 0.0025964242592556377,
+      "slope": 0.25155916417296953
+    },
+    {
+      "L0": 12.0,
+      "L1": 18.0,
+      "abs_log_difference_mid": 0.0014265386536612898,
+      "slope": 0.1863909291006474
+    },
+    {
+      "L0": 64.0,
+      "L1": 96.0,
+      "abs_log_difference_mid": 0.0005407067322623776,
+      "slope": 0.11471908363919277
+    },
+    {
+      "L0": 1024.0,
+      "L1": 1536.0,
+      "abs_log_difference_mid": 0.0002019627668388875,
+      "slope": 0.07010377436755745
+    }
+  ]
+}

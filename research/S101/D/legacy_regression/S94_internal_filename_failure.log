@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "REPLAY_ROOT/s101/D/legacy_regression/regression_s94_replay.py", line 163, in <module>
+    check("legacy_help_"+opt,sa==sb)
+  File "REPLAY_ROOT/s101/D/legacy_regression/regression_s94_replay.py", line 47, in check
+    raise AssertionError(name)
+AssertionError: legacy_help_--axis-contract
