@@ -1,0 +1,93 @@
+{
+  "C7_multiplicity": {
+    "available": 151,
+    "family_size": 168,
+    "method": "HOLM_ALL_DECLARED_ROLE_WINDOW_REP_FIELD_NULL_TESTS",
+    "pair_profile_nulls": "NOT_CALIBRATED",
+    "physical_test_calibration": "NOT_ESTABLISHED"
+  },
+  "C8": {
+    "field_qualification": "SEE_EACH_ROLE_H8_REPORT",
+    "independence_verified": false,
+    "physical_support": "NOT_ESTABLISHED",
+    "prefix": "DECLARED_NUMERICAL_SUPPORT"
+  },
+  "alias_indicators": [
+    {
+      "independence_established": false,
+      "left_role": "a",
+      "right_role": "y",
+      "same_declared_acquisition": false,
+      "status": "NO_EXACT_COPY_OR_AFFINE_RELATION_FOUND_NOT_INDEPENDENCE",
+      "units_match": true
+    },
+    {
+      "independence_established": false,
+      "left_role": "a",
+      "right_role": "c",
+      "same_declared_acquisition": false,
+      "status": "NO_EXACT_COPY_OR_AFFINE_RELATION_FOUND_NOT_INDEPENDENCE",
+      "units_match": true
+    },
+    {
+      "independence_established": false,
+      "left_role": "a",
+      "right_role": "z",
+      "same_declared_acquisition": false,
+      "status": "NO_EXACT_COPY_OR_AFFINE_RELATION_FOUND_NOT_INDEPENDENCE",
+      "units_match": true
+    },
+    {
+      "independence_established": false,
+      "left_role": "y",
+      "right_role": "c",
+      "same_declared_acquisition": false,
+      "status": "NO_EXACT_COPY_OR_AFFINE_RELATION_FOUND_NOT_INDEPENDENCE",
+      "units_match": true
+    },
+    {
+      "independence_established": false,
+      "left_role": "y",
+      "right_role": "z",
+      "same_declared_acquisition": false,
+      "status": "NO_EXACT_COPY_OR_AFFINE_RELATION_FOUND_NOT_INDEPENDENCE",
+      "units_match": true
+    },
+    {
+      "independence_established": false,
+      "left_role": "c",
+      "right_role": "z",
+      "same_declared_acquisition": false,
+      "status": "EXACT_NONCONSTANT_AFFINE_TARGET_RELATION_CANDIDATE",
+      "units_match": true
+    }
+  ],
+  "physical_qualification": "NOT_ESTABLISHED",
+  "reference_4": "HYPOTHESIS_UNCHANGED",
+  "roles": {
+    "axis": "a",
+    "controls": [
+      "c"
+    ],
+    "fluxes": [
+      "z"
+    ],
+    "target": "y"
+  },
+  "status": "AVAILABLE_JOINT_DESCRIPTIVE_ONLY",
+  "support_axis": {
+    "axis_kind": "time",
+    "clock_verified": false,
+    "duration": 127.0,
+    "expected_step": 1.0,
+    "increasing": true,
+    "independence_verified": false,
+    "max_gap": 1.0,
+    "order": "ordered",
+    "provenance": "fixture coordinates",
+    "reasons": [],
+    "regular": true,
+    "status": "DECLARED_NUMERICAL_SUPPORT",
+    "unit": "s"
+  }
+}

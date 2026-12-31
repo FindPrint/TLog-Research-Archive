@@ -1,0 +1,1 @@
+Avant toute lecture CAL/HELD: correction de la statistique de permutation pour respecter le protocole R0: échange des labels au sein de chaque monde et recalcul du gain Brier, non inversion de la différence observée (qui supposait à tort sa symétrie). Aucune modification du générateur, de l'entraînement, des seuils ou des réserves.

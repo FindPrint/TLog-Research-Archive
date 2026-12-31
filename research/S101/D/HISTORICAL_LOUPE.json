@@ -1,0 +1,40 @@
+{
+  "held_z": [
+    -0.8660254037844387,
+    0.8660254037844387,
+    -0.8660254037844387,
+    0.8660254037844387
+  ],
+  "monolith_sha256": "950df6e54188440b213aac04422df65b5bbff35cf59f1bbec550a01aa42e0b06",
+  "numeric_reference": [
+    1.0,
+    1.0000000000000002,
+    1.0,
+    1.0000000000000002
+  ],
+  "observed": 1.01,
+  "resolution": {
+    "effective_floor": 7.105427357601002e-15,
+    "numerical_ulps": 32.0,
+    "representation_floor": 7.105427357601002e-15,
+    "resolution_declared": null,
+    "resolution_source": "representation_only",
+    "span": 2.220446049250313e-16,
+    "unresolved": true
+  },
+  "result": {
+    "n_ref_expected": 4,
+    "n_ref_finite": 4,
+    "n_test_expected": 4,
+    "n_test_finite": 4,
+    "null_sd": 1.2819751242557095e-16,
+    "p_adjusted": null,
+    "p_raw": 0.2,
+    "reference_mean": 1.0,
+    "reference_median": 1.0,
+    "status": "QUALIFIED_EMPIRICAL_RANK_CONDITIONAL_ON_DECLARED_NULL",
+    "test_resolution": 0.2,
+    "z": 78004633715538.83
+  },
+  "scope": "historical primitive arithmetic witness; not a physical false positive or S100 external model"
+}

@@ -1,0 +1,30 @@
+usage: TLog_V3_4_1_Universel_Candidate.py [-h] [--control CONTROL]
+                                          [--targets TARGETS] [--fast]
+                                          [--json] [--n-null N_NULL]
+                                          [--seed SEED] [--report REPORT]
+                                          [--demo] [--selftest]
+                                          [--compare COMPARE [COMPARE ...]]
+                                          [--clusters CLUSTERS] [--version]
+                                          [input]
+
+TLog V3.4.1-candidate-s94 — voie F3 (base Blackbox 7.1 S45, PCA S46, garde LB
+S47)
+
+positional arguments:
+  input
+
+options:
+  -h, --help            show this help message and exit
+  --control CONTROL
+  --targets TARGETS
+  --fast
+  --json
+  --n-null N_NULL
+  --seed SEED
+  --report REPORT
+  --demo
+  --selftest
+  --compare COMPARE [COMPARE ...]
+                        historical option, expressly refused
+  --clusters CLUSTERS   historical option, expressly refused
+  --version             show program's version number and exit

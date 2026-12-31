@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — research laboratory
 
+**S101 — Resolution and identifiability.** Qualification of near-zero training spread across the 29 fields and signed contrasts; no general contrast benefit. Ising: 220 chains, 235,520 observations, 8/10 cells qualified; D4 L12 refused, reference 4 unconfirmed. Two-model scale resolution is conditional on valid declared intervals; hidden bias remains non-identifiable in general. V3.4.3 candidate corrects only a below-resolution C4 proxy; original theory and registry intact. [Report (FR)](research/S101/README_S101.md) · [Evidence](research/S101/ASSETS.md) · [Standalone candidate](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s101-resolution-identifiability-evidence/TLog_V3_4_3_Universel_Candidate.py).
+
 **S100 — Independent larger-scale Ising replication.** 102 independent simulated Ising chains (96 primary, extension 4D L20 refused due to insufficient ESS). Marginal flow does not outperform all alternatives in 4D; 0/17 univariate and 0/1 cross-dimensional gates, 0/108 signature gates. Near-zero training spread creates a reproducible contrast-standardization failure; no post-holdout correction. Reference 4 remains unconfirmed. V3.4.2 and original theory unchanged. [Report (FR)](research/S100/README_S100.md) · [Evidence](research/S100/ASSETS.md).
 
 **S99 — Ising coupling, observability and preservation.** Ising 2D–5D renormalized coupling, exact metrology and competing flow models. No universal confirmation of reference 4; common flow not sufficient on these finite sizes. Independent kernel audit and S01–S69 provenance index. V3.4.2 and original theory unchanged. [Report (FR)](research/S99/README_S99.md) · [Evidence](research/S99/ASSETS.md) · [Historical archive S01–S69](HISTORIQUE.md).
@@ -33,7 +35,7 @@
 **S85 — linear, nonlinear and mixed dynamics, estimator organization.** A local sensor gain; B stable aggregated unsupervised partition but cadence-dependent and not predictive; C no statistical adoption; D real local nonlinear response, D not estimable; E exact counterexamples. [Report (FR)](research/S85/README_S85.md) · [Evidence](research/S85/ASSETS.md). V3.3.0 frozen.
 
 **S84 — observation metrology and numerical portability.** A 2/7, B 3/7, C 0/8: no scientific adoption. D reproduced the exact S45 dispatch-dependent differences and verified 154/154 V3.3 CLI assertions. [S84 report (FR)](research/S84/README_S84.md) · [Evidence](research/S84/ASSETS.md). The V3.3.0 tool remains frozen.
-**Historical software reference: V3.2.5 (S68, R3 technical fix); current research candidate: V3.4.2 (S95, not promoted). Latest completed research: S100. [Documentation consolidation: S67](docs/s67/README.md).**
+**Historical software reference: V3.2.5 (S68, R3 technical fix); current research candidate: V3.4.3 (S101, C4 software fix only, not physically validated). Latest completed research: S101. [Documentation consolidation: S67](docs/s67/README.md).**
 
 **H8 research candidate V3.4.0 (S91, not promoted):** [Standalone .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s91-h8-response-architecture-evidence/TLog_V3_4_0_Universel_Candidate.py) · [Guide (FR)](research/S91/E/GUIDE_V340_FR.md) · [Audit](research/S91/README_S91.md).
 

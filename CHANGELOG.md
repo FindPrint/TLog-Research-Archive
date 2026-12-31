@@ -1,3 +1,7 @@
+# S101 — 31 décembre 2026
+
+La résolution d'entraînement quasi nulle est qualifiée sur les 29 mesures et leurs contrastes, sans gain général des contrastes. Ising : 220 chaînes, 235 520 observations et 8/10 cellules qualifiées; L12 D4 refusée, référence 4 non démontrée. Contrat exact de deux lois conditionnelles à des intervalles déclarés; biais cachés non détectables en général. V3.4.3 candidate corrige exclusivement un proxy C4 sous résolution; théorie et registre intacts. [Rapport](research/S101/README_S101.md) · [Archives](research/S101/ASSETS.md). Aucune donnée individuelle redistribuée.
+
 # S100 — 31 décembre 2026
 
 102 chaînes Ising indépendantes (96 principales qualifiées, extension 4D L20 refusée pour ESS insuffisant). Le flot marginal ne départage pas les alternatives en 4D; 0/17 portes univariées et 0/1 cross-D, 0/108 portes des signatures. Une nouvelle instabilité de standardisation des contrastes est reproduite, sans modification après ouverture. Résolution insuffisante pour confirmer la référence 4. V3.4.2 et théorie intactes. [Rapport](research/S100/README_S100.md) · [Archives](research/S100/ASSETS.md). Aucune donnée individuelle redistribuée.

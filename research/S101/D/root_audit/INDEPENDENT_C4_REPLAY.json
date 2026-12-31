@@ -1,0 +1,415 @@
+{
+  "assertions": 268,
+  "candidate_sha256": "569e51d33e28fc16a5fd1c01fe1a895af774a276dd42ec894aa7952ddb3e9e1b",
+  "cases": [
+    {
+      "case": "constant",
+      "engine": "native",
+      "new": [],
+      "old": [],
+      "reason": "NON_ESTIMABLE_CONSTANT",
+      "scale": 1e-50
+    },
+    {
+      "case": "numerical",
+      "engine": "native",
+      "new": [],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": "REFUSED_UNRESOLVED_RESOLUTION",
+      "scale": 1e-50
+    },
+    {
+      "case": "declared",
+      "engine": "native",
+      "new": [],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": "REFUSED_UNRESOLVED_RESOLUTION",
+      "scale": 1e-50
+    },
+    {
+      "case": "resolved",
+      "engine": "native",
+      "new": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": null,
+      "scale": 1e-50
+    },
+    {
+      "case": "constant",
+      "engine": "native",
+      "new": [],
+      "old": [],
+      "reason": "NON_ESTIMABLE_CONSTANT",
+      "scale": 1
+    },
+    {
+      "case": "numerical",
+      "engine": "native",
+      "new": [],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": "REFUSED_UNRESOLVED_RESOLUTION",
+      "scale": 1
+    },
+    {
+      "case": "declared",
+      "engine": "native",
+      "new": [],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": "REFUSED_UNRESOLVED_RESOLUTION",
+      "scale": 1
+    },
+    {
+      "case": "resolved",
+      "engine": "native",
+      "new": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": null,
+      "scale": 1
+    },
+    {
+      "case": "constant",
+      "engine": "native",
+      "new": [],
+      "old": [],
+      "reason": "NON_ESTIMABLE_CONSTANT",
+      "scale": 1e+50
+    },
+    {
+      "case": "numerical",
+      "engine": "native",
+      "new": [],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": "REFUSED_UNRESOLVED_RESOLUTION",
+      "scale": 1e+50
+    },
+    {
+      "case": "declared",
+      "engine": "native",
+      "new": [],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": "REFUSED_UNRESOLVED_RESOLUTION",
+      "scale": 1e+50
+    },
+    {
+      "case": "resolved",
+      "engine": "native",
+      "new": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": null,
+      "scale": 1e+50
+    },
+    {
+      "case": "constant",
+      "engine": "f3",
+      "new": [],
+      "old": [],
+      "reason": "NON_ESTIMABLE_CONSTANT",
+      "scale": 1e-50
+    },
+    {
+      "case": "numerical",
+      "engine": "f3",
+      "new": [],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": "REFUSED_UNRESOLVED_RESOLUTION",
+      "scale": 1e-50
+    },
+    {
+      "case": "declared",
+      "engine": "f3",
+      "new": [],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": "REFUSED_UNRESOLVED_RESOLUTION",
+      "scale": 1e-50
+    },
+    {
+      "case": "resolved",
+      "engine": "f3",
+      "new": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": null,
+      "scale": 1e-50
+    },
+    {
+      "case": "constant",
+      "engine": "f3",
+      "new": [],
+      "old": [],
+      "reason": "NON_ESTIMABLE_CONSTANT",
+      "scale": 1
+    },
+    {
+      "case": "numerical",
+      "engine": "f3",
+      "new": [],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": "REFUSED_UNRESOLVED_RESOLUTION",
+      "scale": 1
+    },
+    {
+      "case": "declared",
+      "engine": "f3",
+      "new": [],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": "REFUSED_UNRESOLVED_RESOLUTION",
+      "scale": 1
+    },
+    {
+      "case": "resolved",
+      "engine": "f3",
+      "new": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": null,
+      "scale": 1
+    },
+    {
+      "case": "constant",
+      "engine": "f3",
+      "new": [],
+      "old": [],
+      "reason": "NON_ESTIMABLE_CONSTANT",
+      "scale": 1e+50
+    },
+    {
+      "case": "numerical",
+      "engine": "f3",
+      "new": [],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": "REFUSED_UNRESOLVED_RESOLUTION",
+      "scale": 1e+50
+    },
+    {
+      "case": "declared",
+      "engine": "f3",
+      "new": [],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": "REFUSED_UNRESOLVED_RESOLUTION",
+      "scale": 1e+50
+    },
+    {
+      "case": "resolved",
+      "engine": "f3",
+      "new": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "old": [
+        {
+          "delay": 1.0,
+          "delay_unit": "s",
+          "meaning": "NOT_PHYSICAL_CRITICAL_SLOWING",
+          "quantity": "lag1_autocorrelation_proxy",
+          "unit": "dimensionless",
+          "value": -1.0
+        }
+      ],
+      "reason": null,
+      "scale": 1e+50
+    }
+  ],
+  "parent_sha256": "950df6e54188440b213aac04422df65b5bbff35cf59f1bbec550a01aa42e0b06"
+}

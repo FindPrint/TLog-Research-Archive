@@ -1,0 +1,276 @@
+{
+  "primary_gate": false,
+  "reason": "L9 DEV failed pair matching in R0; never recovered. New points are strictly no-refit diagnostics.",
+  "targets": {
+    "direct_L2": {
+      "fits": {
+        "7": {
+          "gain_power_minus_log": {
+            "ci95": [
+              -0.0006126135156477253,
+              0.0006621908209406947
+            ],
+            "n_valid": 200
+          },
+          "predictions": {
+            "logpower": {
+              "MAE_log": 0.010392207234107831,
+              "error_log": -0.010392207234107831,
+              "observed": 0.3443459949936055,
+              "pred": 0.34078601014276116
+            },
+            "power": {
+              "MAE_log": 0.010175477374235964,
+              "error_log": -0.010175477374235964,
+              "observed": 0.3443459949936055,
+              "pred": 0.34085987665123557
+            }
+          },
+          "status": "NON_ESTIMABLE_MATCH_DESCRIPTIVE"
+        },
+        "12": {
+          "gain_power_minus_log": {
+            "ci95": [
+              -0.0017439121271711987,
+              0.003109578806861224
+            ],
+            "n_valid": 200
+          },
+          "predictions": {
+            "logpower": {
+              "MAE_log": 0.350591490527177,
+              "error_log": -0.350591490527177,
+              "observed": 0.47875843091636405,
+              "pred": 0.337175868792816
+            },
+            "power": {
+              "MAE_log": 0.35153660683053145,
+              "error_log": -0.35153660683053145,
+              "observed": 0.47875843091636405,
+              "pred": 0.3368573489249919
+            }
+          },
+          "status": "NON_ESTIMABLE_MATCH_DESCRIPTIVE"
+        }
+      },
+      "triplets": {
+        "7": {
+          "logpower": {
+            "feasible": true,
+            "lower": -0.17047430306331565,
+            "upper": 0.09583021158418975
+          },
+          "power": {
+            "feasible": true,
+            "lower": -0.08576874638315436,
+            "upper": 0.04821393585727519
+          },
+          "sizes": [
+            6,
+            7,
+            9
+          ],
+          "status": "NON_ESTIMABLE_MATCH_DESCRIPTIVE"
+        },
+        "12": {
+          "logpower": {
+            "feasible": false,
+            "lower": 0.6067209186895391,
+            "upper": 0.09583021158418975
+          },
+          "power": {
+            "feasible": false,
+            "lower": 0.2594912949739976,
+            "upper": 0.04821393585727519
+          },
+          "sizes": [
+            6,
+            9,
+            12
+          ],
+          "status": "NON_ESTIMABLE_MATCH_DESCRIPTIVE"
+        }
+      }
+    },
+    "fluct_L2": {
+      "fits": {
+        "7": {
+          "gain_power_minus_log": {
+            "ci95": [
+              -0.0005088648637990134,
+              0.0005238660466773848
+            ],
+            "n_valid": 200
+          },
+          "predictions": {
+            "logpower": {
+              "MAE_log": 0.017541799751705778,
+              "error_log": -0.017541799751705778,
+              "observed": 0.3861647677134103,
+              "pred": 0.37944981108928233
+            },
+            "power": {
+              "MAE_log": 0.017584272293758252,
+              "error_log": -0.017584272293758252,
+              "observed": 0.3861647677134103,
+              "pred": 0.37943369523346715
+            }
+          },
+          "status": "NON_ESTIMABLE_MATCH_DESCRIPTIVE"
+        },
+        "12": {
+          "gain_power_minus_log": {
+            "ci95": [
+              -0.002251517880639764,
+              0.0024846674941168554
+            ],
+            "n_valid": 200
+          },
+          "predictions": {
+            "logpower": {
+              "MAE_log": 0.11962963628538181,
+              "error_log": -0.11962963628538181,
+              "observed": 0.4285635653100747,
+              "pred": 0.38024258648707904
+            },
+            "power": {
+              "MAE_log": 0.11944442188085813,
+              "error_log": -0.11944442188085813,
+              "observed": 0.4285635653100747,
+              "pred": 0.3803130194137047
+            }
+          },
+          "status": "NON_ESTIMABLE_MATCH_DESCRIPTIVE"
+        }
+      },
+      "triplets": {
+        "7": {
+          "logpower": {
+            "feasible": true,
+            "lower": -0.1496968301301445,
+            "upper": 0.153665882074839
+          },
+          "power": {
+            "feasible": true,
+            "lower": -0.0753152189337643,
+            "upper": 0.0773121217132972
+          },
+          "sizes": [
+            6,
+            7,
+            9
+          ],
+          "status": "NON_ESTIMABLE_MATCH_DESCRIPTIVE"
+        },
+        "12": {
+          "logpower": {
+            "feasible": false,
+            "lower": 0.59355983387627,
+            "upper": 0.153665882074839
+          },
+          "power": {
+            "feasible": false,
+            "lower": 0.253862369324237,
+            "upper": 0.0773121217132972
+          },
+          "sizes": [
+            6,
+            9,
+            12
+          ],
+          "status": "NON_ESTIMABLE_MATCH_DESCRIPTIVE"
+        }
+      }
+    },
+    "ratio": {
+      "fits": {
+        "7": {
+          "gain_power_minus_log": {
+            "ci95": [
+              -0.000774138384091377,
+              0.0009869838748483464
+            ],
+            "n_valid": 200
+          },
+          "predictions": {
+            "logpower": {
+              "MAE_log": 0.00714959251759785,
+              "error_log": 0.00714959251759785,
+              "observed": 0.8917074362650289,
+              "pred": 0.8981056260496494
+            },
+            "power": {
+              "MAE_log": 0.007408794919522302,
+              "error_log": 0.007408794919522302,
+              "observed": 0.8917074362650289,
+              "pred": 0.898338447357721
+            }
+          },
+          "status": "NON_ESTIMABLE_MATCH_DESCRIPTIVE"
+        },
+        "12": {
+          "gain_power_minus_log": {
+            "ci95": [
+              -0.0027934264002132453,
+              0.004527086282438378
+            ],
+            "n_valid": 200
+          },
+          "predictions": {
+            "logpower": {
+              "MAE_log": 0.2309618542417953,
+              "error_log": -0.2309618542417953,
+              "observed": 1.1171235020176582,
+              "pred": 0.8867388366670326
+            },
+            "power": {
+              "MAE_log": 0.23209218494967343,
+              "error_log": -0.23209218494967343,
+              "observed": 1.1171235020176582,
+              "pred": 0.8857370947865402
+            }
+          },
+          "status": "NON_ESTIMABLE_MATCH_DESCRIPTIVE"
+        }
+      },
+      "triplets": {
+        "7": {
+          "logpower": {
+            "feasible": true,
+            "lower": -0.2570296356449861,
+            "upper": 0.171121018065842
+          },
+          "power": {
+            "feasible": true,
+            "lower": -0.12931632062107118,
+            "upper": 0.08609412055414166
+          },
+          "sizes": [
+            6,
+            7,
+            9
+          ],
+          "status": "NON_ESTIMABLE_MATCH_DESCRIPTIVE"
+        },
+        "12": {
+          "logpower": {
+            "feasible": true,
+            "lower": -0.25105343788642326,
+            "upper": 0.171121018065842
+          },
+          "power": {
+            "feasible": true,
+            "lower": -0.11845069651536058,
+            "upper": 0.08609412055414166
+          },
+          "sizes": [
+            6,
+            9,
+            12
+          ],
+          "status": "NON_ESTIMABLE_MATCH_DESCRIPTIVE"
+        }
+      }
+    }
+  }
+}

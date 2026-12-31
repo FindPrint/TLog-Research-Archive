@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.4.2 (S95, non promue). Dernière campagne calculée : S100. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.4.3 (S101, correctif C4 uniquement, non promue physiquement). Dernière campagne calculée : S101. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **V3.4.2 candidate technique (S95, non promue) :** [Fichier .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py) · [Guide](research/S95/D/GUIDE_V342_FR.md) · [Rapport S95](research/S95/README_S95.md).
 
@@ -14,6 +14,12 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S101 — Résolution et identifiabilité
+
+La résolution d'entraînement quasi nulle est qualifiée sur les 29 mesures et leurs contrastes, sans gain général des contrastes. Ising : 220 chaînes, 235 520 observations et 8/10 cellules qualifiées; L12 D4 refusée, référence 4 non démontrée. Contrat exact de deux lois conditionnelles à des intervalles déclarés; biais cachés non détectables en général. V3.4.3 candidate corrige exclusivement un proxy C4 sous résolution; théorie et registre intacts.
+
+[Rapport S101](research/S101/README_S101.md) · [Archives](research/S101/ASSETS.md) · [Monolithe V3.4.3 .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s101-resolution-identifiability-evidence/TLog_V3_4_3_Universel_Candidate.py).
 
 ## S100 — Réplication Ising et résolution du flot
 
