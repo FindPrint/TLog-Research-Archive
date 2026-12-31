@@ -1,0 +1,1320 @@
+{
+  "acquisition": [
+    {
+      "D": 2,
+      "changed": 24,
+      "n_numeric": 27,
+      "operation": "decimated",
+      "status_changes": 0
+    },
+    {
+      "D": 2,
+      "changed": 24,
+      "n_numeric": 27,
+      "operation": "permuted",
+      "status_changes": 0
+    },
+    {
+      "D": 2,
+      "changed": 24,
+      "n_numeric": 27,
+      "operation": "quantized",
+      "status_changes": 0
+    },
+    {
+      "D": 2,
+      "changed": 1,
+      "n_numeric": 27,
+      "operation": "sign_reversed",
+      "status_changes": 0
+    },
+    {
+      "D": 3,
+      "changed": 25,
+      "n_numeric": 27,
+      "operation": "decimated",
+      "status_changes": 0
+    },
+    {
+      "D": 3,
+      "changed": 24,
+      "n_numeric": 27,
+      "operation": "permuted",
+      "status_changes": 0
+    },
+    {
+      "D": 3,
+      "changed": 25,
+      "n_numeric": 27,
+      "operation": "quantized",
+      "status_changes": 0
+    },
+    {
+      "D": 3,
+      "changed": 1,
+      "n_numeric": 27,
+      "operation": "sign_reversed",
+      "status_changes": 0
+    },
+    {
+      "D": 4,
+      "changed": 24,
+      "n_numeric": 27,
+      "operation": "decimated",
+      "status_changes": 0
+    },
+    {
+      "D": 4,
+      "changed": 24,
+      "n_numeric": 27,
+      "operation": "permuted",
+      "status_changes": 0
+    },
+    {
+      "D": 4,
+      "changed": 25,
+      "n_numeric": 27,
+      "operation": "quantized",
+      "status_changes": 0
+    },
+    {
+      "D": 4,
+      "changed": 1,
+      "n_numeric": 27,
+      "operation": "sign_reversed",
+      "status_changes": 0
+    },
+    {
+      "D": 5,
+      "changed": 25,
+      "n_numeric": 27,
+      "operation": "decimated",
+      "status_changes": 0
+    },
+    {
+      "D": 5,
+      "changed": 26,
+      "n_numeric": 27,
+      "operation": "permuted",
+      "status_changes": 0
+    },
+    {
+      "D": 5,
+      "changed": 25,
+      "n_numeric": 27,
+      "operation": "quantized",
+      "status_changes": 0
+    },
+    {
+      "D": 5,
+      "changed": 1,
+      "n_numeric": 27,
+      "operation": "sign_reversed",
+      "status_changes": 0
+    }
+  ],
+  "checks": {
+    "29_fields": 432,
+    "MAE": 546,
+    "atlas_size": 1,
+    "cell_paired_losses": 492,
+    "exact_replay": 6,
+    "expected_size": 3,
+    "extension_exact_replay": 3,
+    "extension_three_pairs": 1,
+    "four_dimensions": 1,
+    "freeze": 11,
+    "gap_refusal_all29": 4,
+    "gate": 492,
+    "iaaft_numeric_qualification": 76,
+    "independent_chains": 3,
+    "joint_gate": 108,
+    "signed_delta": 2753,
+    "simple_MAE": 18,
+    "simple_values": 18,
+    "source_target_sep": 48,
+    "split_disjoint_sha": 3,
+    "target_ESS": 144,
+    "target_status": 144,
+    "target_values": 9,
+    "three_fluxes": 144,
+    "typed_no_nan": 12528
+  },
+  "extension_replayed": true,
+  "gates_nonempty": {
+    "U": {},
+    "log_g4": {},
+    "xi_over_L": {}
+  },
+  "iaaft": [
+    {
+      "D": 2,
+      "comparable_fields": 27,
+      "fields": {
+        "BoxCounting": {
+          "exceed": false,
+          "max": 1.2572152267685257,
+          "min": 1.2361328704168049,
+          "n": 19,
+          "obs": 1.2422639366373436
+        },
+        "CorrelationD2": {
+          "exceed": true,
+          "max": 4.332787104528908,
+          "min": 4.071711026231278,
+          "n": 19,
+          "obs": 4.368369859533286
+        },
+        "DFA_Dim": {
+          "exceed": false,
+          "max": 1.534129551044832,
+          "min": 1.4598256820638977,
+          "n": 19,
+          "obs": 1.5097887363755
+        },
+        "FisherInfo": {
+          "exceed": false,
+          "max": 0.475375294202676,
+          "min": 0.475375294202676,
+          "n": 19,
+          "obs": 0.475375294202676
+        },
+        "GraphDimension": {
+          "exceed": false,
+          "max": 1.27411280195382,
+          "min": 1.0156701754820907,
+          "n": 19,
+          "obs": 1.065112468513786
+        },
+        "Higuchi": {
+          "exceed": false,
+          "max": 2.0,
+          "min": 2.0,
+          "n": 19,
+          "obs": 2.0
+        },
+        "Hurst": {
+          "exceed": false,
+          "max": 0.5401743179361023,
+          "min": 0.46587044895516794,
+          "n": 19,
+          "obs": 0.49021126362449996
+        },
+        "HurstRS_Raw": {
+          "exceed": false,
+          "max": 0.6422750349587585,
+          "min": 0.5512203484432153,
+          "n": 19,
+          "obs": 0.5624500921606466
+        },
+        "InformationD1": {
+          "exceed": false,
+          "max": 4.399338025236155,
+          "min": 4.279300144480069,
+          "n": 19,
+          "obs": 4.34868928742471
+        },
+        "Katz": {
+          "exceed": false,
+          "max": 1.0918626265584483,
+          "min": 1.0903267323841328,
+          "n": 19,
+          "obs": 1.0913711546576275
+        },
+        "LZ76_Witness": {
+          "exceed": false,
+          "max": 1.142578125,
+          "min": 1.037109375,
+          "n": 19,
+          "obs": 1.08984375
+        },
+        "LevinaBickel": {
+          "exceed": false,
+          "max": 2.333069309121631,
+          "min": 2.064000085897694,
+          "n": 19,
+          "obs": 2.068898592251867
+        },
+        "LocalPCA": {
+          "exceed": false,
+          "max": 5.0,
+          "min": 4.5,
+          "n": 19,
+          "obs": 5.0
+        },
+        "MFA_Dim": {
+          "exceed": false,
+          "max": 6.0,
+          "min": 5.0,
+          "n": 19,
+          "obs": 6.0
+        },
+        "MaxLyapunov": {
+          "exceed": false,
+          "max": 0.08709771922972985,
+          "min": 0.059326192048607895,
+          "n": 19,
+          "obs": 0.08255470713941807
+        },
+        "MultifractalDeltaAlpha": {
+          "exceed": false,
+          "max": 0.24764054926218027,
+          "min": 0.012611950748577794,
+          "n": 19,
+          "obs": 0.05141145462832264
+        },
+        "PCAIntrinsic95": {
+          "exceed": false,
+          "max": 5.649104304253912,
+          "min": 5.6353134461664345,
+          "n": 19,
+          "obs": 5.63644202220223
+        },
+        "PermutationEntropy": {
+          "exceed": false,
+          "max": 0.9988376559167715,
+          "min": 0.9910564470495884,
+          "n": 19,
+          "obs": 0.9976377140124474
+        },
+        "Petrosian": {
+          "exceed": false,
+          "max": 1.0417952619181496,
+          "min": 1.0394566193981127,
+          "n": 19,
+          "obs": 1.0398833926844469
+        },
+        "SampleEn": {
+          "exceed": false,
+          "max": 1.4270331920989943,
+          "min": 1.1830887195513715,
+          "n": 19,
+          "obs": 1.3213112967431693
+        },
+        "Sevcik": {
+          "exceed": false,
+          "max": 1.7841878598087946,
+          "min": 1.7811229023198454,
+          "n": 19,
+          "obs": 1.782102217643481
+        },
+        "SingularityFmax": {
+          "exceed": false,
+          "max": 1.1055786741051867,
+          "min": 0.9923661747894976,
+          "n": 19,
+          "obs": 1.0737064220751962
+        },
+        "SpectralBeta": {
+          "exceed": false,
+          "max": -0.0408589536581162,
+          "min": -0.546875589592602,
+          "n": 19,
+          "obs": -0.43930391142187086
+        },
+        "SpectralDimensionBruteInfo": {
+          "exceed": false,
+          "max": 2.773437794796301,
+          "min": 2.520429476829058,
+          "n": 19,
+          "obs": 2.7196519557109355
+        },
+        "SpectralR2": {
+          "exceed": false,
+          "max": 0.07315955375986971,
+          "min": 0.0004361912071433327,
+          "n": 19,
+          "obs": 0.06834680815997674
+        },
+        "TwoNN": {
+          "exceed": false,
+          "max": 3.785397141044337,
+          "min": 3.067326712614894,
+          "n": 19,
+          "obs": 3.3879891014243784
+        },
+        "VisibilityGraph": {
+          "exceed": false,
+          "max": 2.2476032090523956,
+          "min": 1.6218141313596572,
+          "n": 19,
+          "obs": 1.7426864865172276
+        }
+      },
+      "n_qualified": 19,
+      "outside_range": 1
+    },
+    {
+      "D": 3,
+      "comparable_fields": 27,
+      "fields": {
+        "BoxCounting": {
+          "exceed": false,
+          "max": 1.291087017260572,
+          "min": 1.2715359529151005,
+          "n": 19,
+          "obs": 1.2803719547290815
+        },
+        "CorrelationD2": {
+          "exceed": false,
+          "max": 4.363841465095481,
+          "min": 4.122799931791242,
+          "n": 19,
+          "obs": 4.277728448756343
+        },
+        "DFA_Dim": {
+          "exceed": false,
+          "max": 1.5010894280152232,
+          "min": 1.4666621214590134,
+          "n": 19,
+          "obs": 1.4905719274934572
+        },
+        "FisherInfo": {
+          "exceed": false,
+          "max": 0.20094387141938702,
+          "min": 0.20094387141938702,
+          "n": 19,
+          "obs": 0.20094387141938702
+        },
+        "GraphDimension": {
+          "exceed": false,
+          "max": 1.2682100330150239,
+          "min": 0.8787926545228619,
+          "n": 19,
+          "obs": 0.9773671986400911
+        },
+        "Higuchi": {
+          "exceed": true,
+          "max": 2.0,
+          "min": 1.9889105076743037,
+          "n": 19,
+          "obs": 1.985325602426732
+        },
+        "Hurst": {
+          "exceed": false,
+          "max": 0.5333378785409866,
+          "min": 0.49891057198477684,
+          "n": 19,
+          "obs": 0.5094280725065428
+        },
+        "HurstRS_Raw": {
+          "exceed": false,
+          "max": 0.5594448895984176,
+          "min": 0.5032648757991325,
+          "n": 19,
+          "obs": 0.5143209852023489
+        },
+        "InformationD1": {
+          "exceed": true,
+          "max": 4.34858666910178,
+          "min": 4.137476146996193,
+          "n": 19,
+          "obs": 4.353711278328612
+        },
+        "Katz": {
+          "exceed": true,
+          "max": 1.08350557292537,
+          "min": 1.0819778754613607,
+          "n": 19,
+          "obs": 1.0796009991963154
+        },
+        "LZ76_Witness": {
+          "exceed": false,
+          "max": 1.125,
+          "min": 1.037109375,
+          "n": 19,
+          "obs": 1.08984375
+        },
+        "LevinaBickel": {
+          "exceed": true,
+          "max": 4.524433737504742,
+          "min": 4.122855588102956,
+          "n": 19,
+          "obs": 4.005972090869429
+        },
+        "LocalPCA": {
+          "exceed": false,
+          "max": 5.5,
+          "min": 5.0,
+          "n": 19,
+          "obs": 5.0
+        },
+        "MFA_Dim": {
+          "exceed": false,
+          "max": 6.0,
+          "min": 5.0,
+          "n": 19,
+          "obs": 6.0
+        },
+        "MaxLyapunov": {
+          "exceed": false,
+          "max": 0.06304659767159014,
+          "min": 0.047792998140451765,
+          "n": 19,
+          "obs": 0.0623147278041359
+        },
+        "MultifractalDeltaAlpha": {
+          "exceed": false,
+          "max": 0.1975953066461642,
+          "min": 0.005032267227089937,
+          "n": 19,
+          "obs": 0.13573927150123177
+        },
+        "PCAIntrinsic95": {
+          "exceed": false,
+          "max": 5.662549728313776,
+          "min": 5.653364848488063,
+          "n": 19,
+          "obs": 5.657807252091276
+        },
+        "PermutationEntropy": {
+          "exceed": false,
+          "max": 0.9994574626866176,
+          "min": 0.9956584424227953,
+          "n": 19,
+          "obs": 0.9983547682546694
+        },
+        "Petrosian": {
+          "exceed": false,
+          "max": 1.0402030135770521,
+          "min": 1.0368811240178892,
+          "n": 19,
+          "obs": 1.0390291438031234
+        },
+        "SampleEn": {
+          "exceed": false,
+          "max": 2.2452004092130933,
+          "min": 1.7782587820091524,
+          "n": 19,
+          "obs": 2.0185998824235907
+        },
+        "Sevcik": {
+          "exceed": true,
+          "max": 1.737478101088855,
+          "min": 1.7334487812803578,
+          "n": 19,
+          "obs": 1.7262552094425394
+        },
+        "SingularityFmax": {
+          "exceed": false,
+          "max": 1.0873109354366348,
+          "min": 0.9857261782752107,
+          "n": 19,
+          "obs": 0.9915704604736374
+        },
+        "SpectralBeta": {
+          "exceed": false,
+          "max": 0.18238966263974682,
+          "min": -0.3586727349775559,
+          "n": 19,
+          "obs": -0.036417569122007436
+        },
+        "SpectralDimensionBruteInfo": {
+          "exceed": false,
+          "max": 2.679336367488778,
+          "min": 2.4088051686801264,
+          "n": 19,
+          "obs": 2.5182087845610037
+        },
+        "SpectralR2": {
+          "exceed": false,
+          "max": 0.03164474293604935,
+          "min": 0.00017053394524313426,
+          "n": 19,
+          "obs": 0.0004273663854214016
+        },
+        "TwoNN": {
+          "exceed": true,
+          "max": 5.380774190752218,
+          "min": 4.4304131694283,
+          "n": 19,
+          "obs": 4.389386859689921
+        },
+        "VisibilityGraph": {
+          "exceed": false,
+          "max": 2.202089193018495,
+          "min": 1.4772916323407992,
+          "n": 19,
+          "obs": 1.7049806168091297
+        }
+      },
+      "n_qualified": 19,
+      "outside_range": 6
+    },
+    {
+      "D": 4,
+      "comparable_fields": 27,
+      "fields": {
+        "BoxCounting": {
+          "exceed": true,
+          "max": 1.2877269526420168,
+          "min": 1.2691967866948364,
+          "n": 19,
+          "obs": 1.2644075897731868
+        },
+        "CorrelationD2": {
+          "exceed": true,
+          "max": 4.588202880519898,
+          "min": 4.311949817119936,
+          "n": 19,
+          "obs": 3.4989812267888833
+        },
+        "DFA_Dim": {
+          "exceed": false,
+          "max": 1.4609702846980903,
+          "min": 1.4069188460480424,
+          "n": 19,
+          "obs": 1.4262613305596439
+        },
+        "FisherInfo": {
+          "exceed": false,
+          "max": 0.22134756087551627,
+          "min": 0.22134756087551627,
+          "n": 19,
+          "obs": 0.22134756087551627
+        },
+        "GraphDimension": {
+          "exceed": true,
+          "max": 1.2332646545510222,
+          "min": 0.7711700029204238,
+          "n": 19,
+          "obs": 0.6013335805125469
+        },
+        "Higuchi": {
+          "exceed": true,
+          "max": 1.9991595717157509,
+          "min": 1.9909878898769044,
+          "n": 19,
+          "obs": 1.9652824786054044
+        },
+        "Hurst": {
+          "exceed": false,
+          "max": 0.5930811539519576,
+          "min": 0.5390297153019097,
+          "n": 19,
+          "obs": 0.5737386694403561
+        },
+        "HurstRS_Raw": {
+          "exceed": false,
+          "max": 0.6456358356012499,
+          "min": 0.5921559122413979,
+          "n": 19,
+          "obs": 0.5935228425693653
+        },
+        "InformationD1": {
+          "exceed": true,
+          "max": 4.537711905120588,
+          "min": 4.329711959335144,
+          "n": 19,
+          "obs": 4.075925266373746
+        },
+        "Katz": {
+          "exceed": true,
+          "max": 1.0832582415351635,
+          "min": 1.080705034029952,
+          "n": 19,
+          "obs": 1.0766889541603586
+        },
+        "LZ76_Witness": {
+          "exceed": false,
+          "max": 1.142578125,
+          "min": 1.01953125,
+          "n": 19,
+          "obs": 1.125
+        },
+        "LevinaBickel": {
+          "exceed": true,
+          "max": 5.486331518785605,
+          "min": 4.972472704602504,
+          "n": 19,
+          "obs": 4.8371571993961355
+        },
+        "LocalPCA": {
+          "exceed": false,
+          "max": 6.0,
+          "min": 5.0,
+          "n": 19,
+          "obs": 5.0
+        },
+        "MFA_Dim": {
+          "exceed": false,
+          "max": 6.0,
+          "min": 5.0,
+          "n": 19,
+          "obs": 6.0
+        },
+        "MaxLyapunov": {
+          "exceed": true,
+          "max": 0.06403105274942557,
+          "min": 0.0455944151905444,
+          "n": 19,
+          "obs": 0.0677397482648635
+        },
+        "MultifractalDeltaAlpha": {
+          "exceed": true,
+          "max": 0.16924668036607127,
+          "min": 0.008855327170775529,
+          "n": 19,
+          "obs": 0.2100061873321064
+        },
+        "PCAIntrinsic95": {
+          "exceed": false,
+          "max": 5.675920889762533,
+          "min": 5.668414469231692,
+          "n": 19,
+          "obs": 5.673773014759267
+        },
+        "PermutationEntropy": {
+          "exceed": false,
+          "max": 0.9997536593361497,
+          "min": 0.9878954812226243,
+          "n": 19,
+          "obs": 0.9980189601042951
+        },
+        "Petrosian": {
+          "exceed": true,
+          "max": 1.0413716119332326,
+          "min": 1.0375274044420497,
+          "n": 19,
+          "obs": 1.0374198032234203
+        },
+        "SampleEn": {
+          "exceed": false,
+          "max": 2.595807345821442,
+          "min": 1.9066894359020319,
+          "n": 19,
+          "obs": 2.0149030205422647
+        },
+        "Sevcik": {
+          "exceed": true,
+          "max": 1.70896041282342,
+          "min": 1.7036482428100905,
+          "n": 19,
+          "obs": 1.6903963104282695
+        },
+        "SingularityFmax": {
+          "exceed": false,
+          "max": 1.054543411312556,
+          "min": 0.9854505832477777,
+          "n": 19,
+          "obs": 0.9923256596433545
+        },
+        "SpectralBeta": {
+          "exceed": false,
+          "max": 0.4837218655982072,
+          "min": -0.13503018652893498,
+          "n": 19,
+          "obs": 0.023438548254907692
+        },
+        "SpectralDimensionBruteInfo": {
+          "exceed": false,
+          "max": 2.5675150932644675,
+          "min": 2.2581390672008963,
+          "n": 19,
+          "obs": 2.488280725872546
+        },
+        "SpectralR2": {
+          "exceed": false,
+          "max": 0.06390452578827022,
+          "min": 1.0043256403857725e-05,
+          "n": 19,
+          "obs": 0.00015341107429689416
+        },
+        "TwoNN": {
+          "exceed": true,
+          "max": 6.0822795300951755,
+          "min": 4.6130311681591465,
+          "n": 19,
+          "obs": 4.528217424003105
+        },
+        "VisibilityGraph": {
+          "exceed": false,
+          "max": 2.17955084910828,
+          "min": 1.5769291595600974,
+          "n": 19,
+          "obs": 1.9617736564875479
+        }
+      },
+      "n_qualified": 19,
+      "outside_range": 12
+    },
+    {
+      "D": 5,
+      "comparable_fields": 27,
+      "fields": {
+        "BoxCounting": {
+          "exceed": true,
+          "max": 1.28388902831749,
+          "min": 1.2718319666237663,
+          "n": 19,
+          "obs": 1.2411303895643242
+        },
+        "CorrelationD2": {
+          "exceed": true,
+          "max": 4.5779503765374585,
+          "min": 4.181110482113485,
+          "n": 19,
+          "obs": 3.1954027731089174
+        },
+        "DFA_Dim": {
+          "exceed": false,
+          "max": 1.4363430024048642,
+          "min": 1.3652588447848957,
+          "n": 19,
+          "obs": 1.3882708062883653
+        },
+        "FisherInfo": {
+          "exceed": false,
+          "max": 0.111031818224431,
+          "min": 0.111031818224431,
+          "n": 19,
+          "obs": 0.111031818224431
+        },
+        "GraphDimension": {
+          "exceed": false,
+          "max": 1.104061613961705,
+          "min": 0.726600058780185,
+          "n": 19,
+          "obs": 0.8016196548268488
+        },
+        "Higuchi": {
+          "exceed": true,
+          "max": 1.9998522002792014,
+          "min": 1.9895211632543366,
+          "n": 19,
+          "obs": 1.966323786748189
+        },
+        "Hurst": {
+          "exceed": false,
+          "max": 0.6347411552151043,
+          "min": 0.5636569975951358,
+          "n": 19,
+          "obs": 0.6117291937116347
+        },
+        "HurstRS_Raw": {
+          "exceed": false,
+          "max": 0.6736567955328953,
+          "min": 0.5941712852549891,
+          "n": 19,
+          "obs": 0.6194519396204198
+        },
+        "InformationD1": {
+          "exceed": true,
+          "max": 4.5962679217625775,
+          "min": 4.405293068143557,
+          "n": 19,
+          "obs": 3.5621480922140076
+        },
+        "Katz": {
+          "exceed": true,
+          "max": 1.0836945350923703,
+          "min": 1.0812716474076045,
+          "n": 19,
+          "obs": 1.0744503777593997
+        },
+        "LZ76_Witness": {
+          "exceed": true,
+          "max": 1.107421875,
+          "min": 1.0546875,
+          "n": 19,
+          "obs": 1.037109375
+        },
+        "LevinaBickel": {
+          "exceed": false,
+          "max": 5.60771977836545,
+          "min": 5.056665581271015,
+          "n": 19,
+          "obs": 5.0841918885706985
+        },
+        "LocalPCA": {
+          "exceed": false,
+          "max": 6.0,
+          "min": 5.0,
+          "n": 19,
+          "obs": 5.0
+        },
+        "MFA_Dim": {
+          "exceed": false,
+          "max": 6.0,
+          "min": 5.0,
+          "n": 19,
+          "obs": 6.0
+        },
+        "MaxLyapunov": {
+          "exceed": false,
+          "max": 0.06596617699892457,
+          "min": 0.04308393857942489,
+          "n": 19,
+          "obs": 0.05964880750856707
+        },
+        "MultifractalDeltaAlpha": {
+          "exceed": true,
+          "max": 0.17600286400992715,
+          "min": 0.009452680247252543,
+          "n": 19,
+          "obs": 0.38119278492203135
+        },
+        "PCAIntrinsic95": {
+          "exceed": false,
+          "max": 5.670390786660416,
+          "min": 5.66448294147201,
+          "n": 19,
+          "obs": 5.668662986386868
+        },
+        "PermutationEntropy": {
+          "exceed": true,
+          "max": 0.9997783056653721,
+          "min": 0.9935837464332152,
+          "n": 19,
+          "obs": 0.9909432519245233
+        },
+        "Petrosian": {
+          "exceed": true,
+          "max": 1.0406285650794835,
+          "min": 1.0379573622051403,
+          "n": 19,
+          "obs": 1.0361250794492467
+        },
+        "SampleEn": {
+          "exceed": false,
+          "max": 2.595807345821442,
+          "min": 2.03688192726104,
+          "n": 19,
+          "obs": 2.1269080789187598
+        },
+        "Sevcik": {
+          "exceed": true,
+          "max": 1.6996528177842802,
+          "min": 1.6942995930700124,
+          "n": 19,
+          "obs": 1.6729610772068337
+        },
+        "SingularityFmax": {
+          "exceed": false,
+          "max": 1.0857791528715106,
+          "min": 0.9846350271580672,
+          "n": 19,
+          "obs": 0.99658114994446
+        },
+        "SpectralBeta": {
+          "exceed": false,
+          "max": 0.2889163041405104,
+          "min": -0.263818041117408,
+          "n": 19,
+          "obs": 0.19312146157824953
+        },
+        "SpectralDimensionBruteInfo": {
+          "exceed": false,
+          "max": 2.631909020558704,
+          "min": 2.3555418479297447,
+          "n": 19,
+          "obs": 2.403439269210875
+        },
+        "SpectralR2": {
+          "exceed": false,
+          "max": 0.024353934498912433,
+          "min": 1.6746873203743462e-05,
+          "n": 19,
+          "obs": 0.011885196255092989
+        },
+        "TwoNN": {
+          "exceed": true,
+          "max": 6.579663802078225,
+          "min": 5.075795167991603,
+          "n": 19,
+          "obs": 4.644668716897819
+        },
+        "VisibilityGraph": {
+          "exceed": false,
+          "max": 2.1802339934807153,
+          "min": 1.5665046258734427,
+          "n": 19,
+          "obs": 1.6366340677646694
+        }
+      },
+      "n_qualified": 19,
+      "outside_range": 11
+    }
+  ],
+  "native_f3": [
+    {
+      "D": 2,
+      "numeric_shared_names": 26,
+      "same_label_unit": 23,
+      "same_numeric_exact": 5
+    },
+    {
+      "D": 3,
+      "numeric_shared_names": 26,
+      "same_label_unit": 23,
+      "same_numeric_exact": 5
+    },
+    {
+      "D": 4,
+      "numeric_shared_names": 26,
+      "same_label_unit": 23,
+      "same_numeric_exact": 5
+    },
+    {
+      "D": 5,
+      "numeric_shared_names": 26,
+      "same_label_unit": 23,
+      "same_numeric_exact": 5
+    }
+  ],
+  "physical_field_pairs": {
+    "opposite": 16658,
+    "pairs": 33751
+  },
+  "physical_same_field_cross_flux": {
+    "opposite": 1251,
+    "pairs": 2682
+  },
+  "target_sign_agreement": {
+    "U": {
+      "comparable": 2753,
+      "same": 1325
+    },
+    "log_g4": {
+      "comparable": 2753,
+      "same": 1484
+    },
+    "xi_over_L": {
+      "comparable": 2753,
+      "same": 1307
+    }
+  },
+  "target_sign_byfield": {
+    "U": {
+      "BoxCounting": {
+        "opposite": 51,
+        "same": 57
+      },
+      "CorrelationD2": {
+        "opposite": 67,
+        "same": 41
+      },
+      "DFA_Dim": {
+        "opposite": 59,
+        "same": 49
+      },
+      "FisherInfo": {
+        "opposite": 56,
+        "same": 52
+      },
+      "GraphDimension": {
+        "opposite": 57,
+        "same": 51
+      },
+      "Higuchi": {
+        "opposite": 57,
+        "same": 43
+      },
+      "Hurst": {
+        "opposite": 49,
+        "same": 59
+      },
+      "HurstRS_Raw": {
+        "opposite": 45,
+        "same": 63
+      },
+      "InformationD1": {
+        "opposite": 61,
+        "same": 47
+      },
+      "Katz": {
+        "opposite": 57,
+        "same": 51
+      },
+      "LZ76_Witness": {
+        "opposite": 52,
+        "same": 42
+      },
+      "LevinaBickel": {
+        "opposite": 44,
+        "same": 64
+      },
+      "LocalPCA": {
+        "opposite": 21,
+        "same": 15
+      },
+      "MFA_Dim": {
+        "opposite": 23,
+        "same": 18
+      },
+      "MaxLyapunov": {
+        "opposite": 54,
+        "same": 54
+      },
+      "MultifractalDeltaAlpha": {
+        "opposite": 42,
+        "same": 66
+      },
+      "PCAIntrinsic95": {
+        "opposite": 57,
+        "same": 51
+      },
+      "PermutationEntropy": {
+        "opposite": 52,
+        "same": 56
+      },
+      "Petrosian": {
+        "opposite": 47,
+        "same": 59
+      },
+      "SampleEn": {
+        "opposite": 67,
+        "same": 41
+      },
+      "Sevcik": {
+        "opposite": 67,
+        "same": 41
+      },
+      "SingularityFmax": {
+        "opposite": 57,
+        "same": 51
+      },
+      "SpectralBeta": {
+        "opposite": 49,
+        "same": 59
+      },
+      "SpectralDimensionBruteInfo": {
+        "opposite": 59,
+        "same": 49
+      },
+      "SpectralR2": {
+        "opposite": 54,
+        "same": 54
+      },
+      "TwoNN": {
+        "opposite": 61,
+        "same": 47
+      },
+      "VisibilityGraph": {
+        "opposite": 63,
+        "same": 45
+      }
+    },
+    "log_g4": {
+      "BoxCounting": {
+        "opposite": 56,
+        "same": 52
+      },
+      "CorrelationD2": {
+        "opposite": 48,
+        "same": 60
+      },
+      "DFA_Dim": {
+        "opposite": 52,
+        "same": 56
+      },
+      "FisherInfo": {
+        "opposite": 69,
+        "same": 39
+      },
+      "GraphDimension": {
+        "opposite": 46,
+        "same": 62
+      },
+      "Higuchi": {
+        "opposite": 30,
+        "same": 70
+      },
+      "Hurst": {
+        "opposite": 56,
+        "same": 52
+      },
+      "HurstRS_Raw": {
+        "opposite": 62,
+        "same": 46
+      },
+      "InformationD1": {
+        "opposite": 42,
+        "same": 66
+      },
+      "Katz": {
+        "opposite": 36,
+        "same": 72
+      },
+      "LZ76_Witness": {
+        "opposite": 30,
+        "same": 64
+      },
+      "LevinaBickel": {
+        "opposite": 65,
+        "same": 43
+      },
+      "LocalPCA": {
+        "opposite": 18,
+        "same": 18
+      },
+      "MFA_Dim": {
+        "opposite": 21,
+        "same": 20
+      },
+      "MaxLyapunov": {
+        "opposite": 61,
+        "same": 47
+      },
+      "MultifractalDeltaAlpha": {
+        "opposite": 51,
+        "same": 57
+      },
+      "PCAIntrinsic95": {
+        "opposite": 38,
+        "same": 70
+      },
+      "PermutationEntropy": {
+        "opposite": 43,
+        "same": 65
+      },
+      "Petrosian": {
+        "opposite": 48,
+        "same": 58
+      },
+      "SampleEn": {
+        "opposite": 42,
+        "same": 66
+      },
+      "Sevcik": {
+        "opposite": 34,
+        "same": 74
+      },
+      "SingularityFmax": {
+        "opposite": 54,
+        "same": 54
+      },
+      "SpectralBeta": {
+        "opposite": 52,
+        "same": 56
+      },
+      "SpectralDimensionBruteInfo": {
+        "opposite": 56,
+        "same": 52
+      },
+      "SpectralR2": {
+        "opposite": 53,
+        "same": 55
+      },
+      "TwoNN": {
+        "opposite": 62,
+        "same": 46
+      },
+      "VisibilityGraph": {
+        "opposite": 44,
+        "same": 64
+      }
+    },
+    "xi_over_L": {
+      "BoxCounting": {
+        "opposite": 52,
+        "same": 56
+      },
+      "CorrelationD2": {
+        "opposite": 64,
+        "same": 44
+      },
+      "DFA_Dim": {
+        "opposite": 54,
+        "same": 54
+      },
+      "FisherInfo": {
+        "opposite": 41,
+        "same": 67
+      },
+      "GraphDimension": {
+        "opposite": 60,
+        "same": 48
+      },
+      "Higuchi": {
+        "opposite": 64,
+        "same": 36
+      },
+      "Hurst": {
+        "opposite": 54,
+        "same": 54
+      },
+      "HurstRS_Raw": {
+        "opposite": 42,
+        "same": 66
+      },
+      "InformationD1": {
+        "opposite": 58,
+        "same": 50
+      },
+      "Katz": {
+        "opposite": 64,
+        "same": 44
+      },
+      "LZ76_Witness": {
+        "opposite": 60,
+        "same": 34
+      },
+      "LevinaBickel": {
+        "opposite": 43,
+        "same": 65
+      },
+      "LocalPCA": {
+        "opposite": 17,
+        "same": 19
+      },
+      "MFA_Dim": {
+        "opposite": 21,
+        "same": 20
+      },
+      "MaxLyapunov": {
+        "opposite": 45,
+        "same": 63
+      },
+      "MultifractalDeltaAlpha": {
+        "opposite": 51,
+        "same": 57
+      },
+      "PCAIntrinsic95": {
+        "opposite": 64,
+        "same": 44
+      },
+      "PermutationEntropy": {
+        "opposite": 61,
+        "same": 47
+      },
+      "Petrosian": {
+        "opposite": 46,
+        "same": 60
+      },
+      "SampleEn": {
+        "opposite": 68,
+        "same": 40
+      },
+      "Sevcik": {
+        "opposite": 74,
+        "same": 34
+      },
+      "SingularityFmax": {
+        "opposite": 60,
+        "same": 48
+      },
+      "SpectralBeta": {
+        "opposite": 56,
+        "same": 52
+      },
+      "SpectralDimensionBruteInfo": {
+        "opposite": 52,
+        "same": 56
+      },
+      "SpectralR2": {
+        "opposite": 53,
+        "same": 55
+      },
+      "TwoNN": {
+        "opposite": 54,
+        "same": 54
+      },
+      "VisibilityGraph": {
+        "opposite": 68,
+        "same": 40
+      }
+    }
+  },
+  "total": 17988
+}
