@@ -1,0 +1,709 @@
+{
+  "catalogue_no2_by_site": {
+    "fishergate": 4,
+    "laqs": 4,
+    "maqs": 34
+  },
+  "catalogue_no2_file_count": 42,
+  "catalogue_quality": "Data are as given by the data provider, no quality control has been performed by the Centre for Environmental Data Analysis (CEDA)",
+  "catalogue_time_range": {
+    "end": "2022-10-31T23:59:59",
+    "start": "2019-12-10T00:00:00"
+  },
+  "checked_at_utc": "2026-12-31T12:50:41.878855+00:00",
+  "criteria": {
+    "actual_hourly_join_verified": false,
+    "hourly_csv_bytes_verified": false,
+    "independent_held_site": false,
+    "observational_budget_certified": false,
+    "reference_version_verified": false,
+    "same_device_return_confirmed_from_values": false
+  },
+  "cross_site_ids_maqs": {
+    "AQM389": [
+      "laqs",
+      "maqs"
+    ],
+    "AQM391": [
+      "fishergate",
+      "maqs"
+    ],
+    "AQY874": [
+      "laqs",
+      "maqs"
+    ],
+    "AQY875": [
+      "fishergate",
+      "maqs"
+    ],
+    "Ari086": [
+      "laqs",
+      "maqs"
+    ],
+    "Ari093": [
+      "fishergate",
+      "maqs"
+    ],
+    "Zep309": [
+      "fishergate",
+      "maqs"
+    ],
+    "Zep311": [
+      "laqs",
+      "maqs"
+    ]
+  },
+  "distinct_no2_device_ids": 34,
+  "held_scores": null,
+  "ids_unmatched_manifest": [],
+  "manifest_instrument_count": 49,
+  "nc_prefix_magic": "4344460100064c30",
+  "network_observations": [
+    {
+      "error": "HTTPError",
+      "final_url": "https://zenodo.org/api/records/10775692",
+      "label": "zenodo_record_api",
+      "method": "GET",
+      "range_probe": false,
+      "status": 403,
+      "url": "https://zenodo.org/api/records/10775692"
+    },
+    {
+      "error": "HTTPError",
+      "final_url": "https://zenodo.org/records/10775692",
+      "label": "zenodo_record_page",
+      "method": "GET",
+      "range_probe": false,
+      "status": 403,
+      "url": "https://zenodo.org/records/10775692"
+    },
+    {
+      "error": "HTTPError",
+      "final_url": "https://zenodo.org/api/records/10775692/files",
+      "label": "zenodo_file_list",
+      "method": "GET",
+      "range_probe": false,
+      "status": 403,
+      "url": "https://zenodo.org/api/records/10775692/files"
+    },
+    {
+      "error": "HTTPError",
+      "final_url": "https://zenodo.org/records/10775692/files/QUANT_SensorSystems_hourly.csv?download=1",
+      "label": "zenodo_QUANT_SensorSystems_hourly.csv",
+      "method": "HEAD",
+      "range_probe": false,
+      "status": 403,
+      "url": "https://zenodo.org/records/10775692/files/QUANT_SensorSystems_hourly.csv?download=1"
+    },
+    {
+      "error": "HTTPError",
+      "final_url": "https://zenodo.org/records/10775692/files/QUANT_Reference_hourly.csv?download=1",
+      "label": "zenodo_QUANT_Reference_hourly.csv",
+      "method": "HEAD",
+      "range_probe": false,
+      "status": 403,
+      "url": "https://zenodo.org/records/10775692/files/QUANT_Reference_hourly.csv?download=1"
+    },
+    {
+      "error": "HTTPError",
+      "final_url": "https://zenodo.org/records/10775692/files/QUANT_DuplicateRef_hourly.csv?download=1",
+      "label": "zenodo_QUANT_DuplicateRef_hourly.csv",
+      "method": "HEAD",
+      "range_probe": false,
+      "status": 403,
+      "url": "https://zenodo.org/records/10775692/files/QUANT_DuplicateRef_hourly.csv?download=1"
+    },
+    {
+      "error": "HTTPError",
+      "final_url": "https://zenodo.org/api/records/10775692/files/QUANT_Reference_hourly.csv/content",
+      "label": "zenodo_reference_content",
+      "method": "HEAD",
+      "range_probe": false,
+      "status": 403,
+      "url": "https://zenodo.org/api/records/10775692/files/QUANT_Reference_hourly.csv/content"
+    },
+    {
+      "bytes_read": 289116,
+      "content_range": null,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://data.ceda.ac.uk/badc/deposited2023/QUANT/maqs",
+      "label": "maqs",
+      "method": "GET",
+      "range_probe": false,
+      "reported_length": "289116",
+      "sha256_of_read_prefix": "04ea1fb2592e664a20ef2045ae4a6ea14719175d13f6cb8903d2c988b6cadf91",
+      "status": 200,
+      "url": "https://data.ceda.ac.uk/badc/deposited2023/QUANT/maqs"
+    },
+    {
+      "bytes_read": 50748,
+      "content_range": null,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://data.ceda.ac.uk/badc/deposited2023/QUANT/laqs",
+      "label": "laqs",
+      "method": "GET",
+      "range_probe": false,
+      "reported_length": "50748",
+      "sha256_of_read_prefix": "53edcd49888b650fc760eb39e5c3c76cd9911410c13f7df1f259328319a74c70",
+      "status": 200,
+      "url": "https://data.ceda.ac.uk/badc/deposited2023/QUANT/laqs"
+    },
+    {
+      "bytes_read": 51961,
+      "content_range": null,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://data.ceda.ac.uk/badc/deposited2023/QUANT/fishergate",
+      "label": "fishergate",
+      "method": "GET",
+      "range_probe": false,
+      "reported_length": "51961",
+      "sha256_of_read_prefix": "fc418222a5282b7b450a6c34416b2ae45fc08b9b0f90b119730fca1fa4f6606c",
+      "status": 200,
+      "url": "https://data.ceda.ac.uk/badc/deposited2023/QUANT/fishergate"
+    },
+    {
+      "bytes_read": 15553,
+      "content_range": null,
+      "content_type": "application/octet-stream",
+      "final_url": "https://dap.ceda.ac.uk/badc/deposited2023/QUANT/Quant_instrument_list.csv?download=1",
+      "label": "instrument_list",
+      "method": "GET",
+      "range_probe": false,
+      "reported_length": "15553",
+      "sha256_of_read_prefix": "00d218688d64372a92f9cc8a5f826ae745937ec6f9afdfbd7c63d911e909d22d",
+      "status": 200,
+      "url": "https://dap.ceda.ac.uk/badc/deposited2023/QUANT/Quant_instrument_list.csv?download=1"
+    },
+    {
+      "bytes_read": 4300,
+      "content_range": null,
+      "content_type": "application/octet-stream",
+      "final_url": "https://dap.ceda.ac.uk/badc/deposited2023/QUANT/metadata.yaml?download=1",
+      "label": "dataset_meta",
+      "method": "GET",
+      "range_probe": false,
+      "reported_length": "4300",
+      "sha256_of_read_prefix": "7df1376e2442e0907bdd1631930490a980399c52cd1429dcba4b2e6e72a6ee12",
+      "status": 200,
+      "url": "https://dap.ceda.ac.uk/badc/deposited2023/QUANT/metadata.yaml?download=1"
+    },
+    {
+      "bytes_read": 945,
+      "content_range": null,
+      "content_type": "text/plain",
+      "final_url": "https://dap.ceda.ac.uk/badc/deposited2023/QUANT/00README_catalogue_and_licence.txt?download=1",
+      "label": "ceda_licence",
+      "method": "GET",
+      "range_probe": false,
+      "reported_length": "945",
+      "sha256_of_read_prefix": "b7825e994787fa37d89bc13b763558e21b809e07b7512bae3741ffd27c199ebe",
+      "status": 200,
+      "url": "https://dap.ceda.ac.uk/badc/deposited2023/QUANT/00README_catalogue_and_licence.txt?download=1"
+    },
+    {
+      "bytes_read": 54716,
+      "content_range": null,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://catalogue.ceda.ac.uk/uuid/f60761f3279042859e5c2902dfa0f2ef/",
+      "label": "reference_manchester_catalogue",
+      "method": "GET",
+      "range_probe": false,
+      "reported_length": "54716",
+      "sha256_of_read_prefix": "abe47003a806fb23974d298af40fd3ab9f26ee990d6e94548b1893c2ab96a420",
+      "status": 200,
+      "url": "https://catalogue.ceda.ac.uk/uuid/f60761f3279042859e5c2902dfa0f2ef/"
+    },
+    {
+      "bytes_read": 28191,
+      "content_range": null,
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://uk-air.defra.gov.uk/data/flat_files?site_id=YK11",
+      "label": "reference_york_catalogue",
+      "method": "GET",
+      "range_probe": false,
+      "reported_length": "28191",
+      "sha256_of_read_prefix": "22dcb3e0e276c049c86b7f722c731bffb449a7e572fac17d1b95353e0e339021",
+      "status": 200,
+      "url": "https://uk-air.defra.gov.uk/data/flat_files?site_id=YK11"
+    },
+    {
+      "bytes_read": 80433,
+      "content_range": null,
+      "content_type": "text/html",
+      "final_url": "https://www.londonair.org.uk/london/asp/datadownload.asp",
+      "label": "reference_london_catalogue",
+      "method": "GET",
+      "range_probe": false,
+      "reported_length": "80433",
+      "sha256_of_read_prefix": "9e936e29184b2c8ad79dd09210c7d5e06b147961b8d11d20376eb2580e7e98be",
+      "status": 200,
+      "url": "https://www.londonair.org.uk/london/asp/datadownload.asp"
+    },
+    {
+      "bytes_read": 11763,
+      "content_range": null,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://data.ceda.ac.uk/item_info?path=/badc/deposited2023/QUANT/maqs/Aeroqual-AQY872-NO2_maqs_20191216-20221026.nc",
+      "label": "pathinfo_Aeroqual-AQY872-NO2_maqs_20191216-20221026.nc",
+      "method": "GET",
+      "range_probe": false,
+      "reported_length": "11763",
+      "sha256_of_read_prefix": "c9a0772bf20db48359261341c0d9bc8cf9baf48c457673f21fc97ec3ea952565",
+      "status": 200,
+      "url": "https://data.ceda.ac.uk/item_info?path=/badc/deposited2023/QUANT/maqs/Aeroqual-AQY872-NO2_maqs_20191216-20221026.nc"
+    },
+    {
+      "bytes_read": 11747,
+      "content_range": null,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://data.ceda.ac.uk/item_info?path=/badc/deposited2023/QUANT/maqs/Aeroqual-AQY873-NO2_maqs_20191210-20221017.nc",
+      "label": "pathinfo_Aeroqual-AQY873-NO2_maqs_20191210-20221017.nc",
+      "method": "GET",
+      "range_probe": false,
+      "reported_length": "11747",
+      "sha256_of_read_prefix": "e227363cebec7cb3ea01d52ceef5d5f4df7a300efc732480e82b439f647a1d56",
+      "status": 200,
+      "url": "https://data.ceda.ac.uk/item_info?path=/badc/deposited2023/QUANT/maqs/Aeroqual-AQY873-NO2_maqs_20191210-20221017.nc"
+    },
+    {
+      "bytes_read": 11747,
+      "content_range": null,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://data.ceda.ac.uk/item_info?path=/badc/deposited2023/QUANT/maqs/Aeroqual-AQY874-NO2_maqs_20191210-20221031.nc",
+      "label": "pathinfo_Aeroqual-AQY874-NO2_maqs_20191210-20221031.nc",
+      "method": "GET",
+      "range_probe": false,
+      "reported_length": "11747",
+      "sha256_of_read_prefix": "c23b0667a10341943adfde399fb418e86f8028934b8b1fe0ad7e3da39687009c",
+      "status": 200,
+      "url": "https://data.ceda.ac.uk/item_info?path=/badc/deposited2023/QUANT/maqs/Aeroqual-AQY874-NO2_maqs_20191210-20221031.nc"
+    },
+    {
+      "bytes_read": 11763,
+      "content_range": null,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://data.ceda.ac.uk/item_info?path=/badc/deposited2023/QUANT/maqs/Aeroqual-AQY875-NO2_maqs_20191210-20221028.nc",
+      "label": "pathinfo_Aeroqual-AQY875-NO2_maqs_20191210-20221028.nc",
+      "method": "GET",
+      "range_probe": false,
+      "reported_length": "11763",
+      "sha256_of_read_prefix": "979adeac956dc44eaa80d8f01ff7e5d46501560cb122f25ddf7111bee25249d4",
+      "status": 200,
+      "url": "https://data.ceda.ac.uk/item_info?path=/badc/deposited2023/QUANT/maqs/Aeroqual-AQY875-NO2_maqs_20191210-20221028.nc"
+    },
+    {
+      "bytes_read": 11747,
+      "content_range": null,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://data.ceda.ac.uk/item_info?path=/badc/deposited2023/QUANT/laqs/Aeroqual-AQY874-NO2_laqs_20200311-20220704.nc",
+      "label": "pathinfo_Aeroqual-AQY874-NO2_laqs_20200311-20220704.nc",
+      "method": "GET",
+      "range_probe": false,
+      "reported_length": "11747",
+      "sha256_of_read_prefix": "534754f92e4ca2eef3ea60ab51fdcba0903a9412bb079ef6e15ac9f1d80ad8fb",
+      "status": 200,
+      "url": "https://data.ceda.ac.uk/item_info?path=/badc/deposited2023/QUANT/laqs/Aeroqual-AQY874-NO2_laqs_20200311-20220704.nc"
+    },
+    {
+      "bytes_read": 11789,
+      "content_range": null,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://data.ceda.ac.uk/item_info?path=/badc/deposited2023/QUANT/fishergate/Aeroqual_AQY875_NO2_fishergate_20200323_20220701.nc",
+      "label": "pathinfo_Aeroqual_AQY875_NO2_fishergate_20200323_20220701.nc",
+      "method": "GET",
+      "range_probe": false,
+      "reported_length": "11789",
+      "sha256_of_read_prefix": "f4c6643a9e9347690648aa1fc47d82f7a699a39be5476f7bc650bc481557ff48",
+      "status": 200,
+      "url": "https://data.ceda.ac.uk/item_info?path=/badc/deposited2023/QUANT/fishergate/Aeroqual_AQY875_NO2_fishergate_20200323_20220701.nc"
+    },
+    {
+      "bytes_read": 4096,
+      "content_range": "bytes 0-4095/11559936",
+      "content_type": "application/octet-stream",
+      "final_url": "https://dap.ceda.ac.uk/badc/deposited2023/QUANT/maqs/Aeroqual-AQY874-NO2_maqs_20191210-20221031.nc?download=1",
+      "label": "candidate_nc_prefix",
+      "method": "GET",
+      "range_probe": true,
+      "reported_length": "4096",
+      "sha256_of_read_prefix": "15aaa6a229fbfaa15e8c3ce634de4fe58ab0181c017dd6f1474405f602a672fe",
+      "status": 206,
+      "url": "https://dap.ceda.ac.uk/badc/deposited2023/QUANT/maqs/Aeroqual-AQY874-NO2_maqs_20191210-20221031.nc?download=1"
+    },
+    {
+      "bytes_read": 3981,
+      "content_range": null,
+      "content_type": "text/plain",
+      "final_url": "https://dap.ceda.ac.uk/thredds/dodsC/badc/deposited2023/QUANT/maqs/Aeroqual-AQY874-NO2_maqs_20191210-20221031.nc.das",
+      "label": "candidate_ncdas",
+      "method": "GET",
+      "range_probe": false,
+      "reported_length": null,
+      "sha256_of_read_prefix": "c0cd32af51bde0574249d4b77679b4ff4810608e89f2cabb14e451a7ebdfdbee",
+      "status": 200,
+      "url": "https://dap.ceda.ac.uk/thredds/dodsC/badc/deposited2023/QUANT/maqs/Aeroqual-AQY874-NO2_maqs_20191210-20221031.nc.das"
+    },
+    {
+      "bytes_read": 312,
+      "content_range": null,
+      "content_type": "text/plain",
+      "final_url": "https://dap.ceda.ac.uk/thredds/dodsC/badc/deposited2023/QUANT/maqs/Aeroqual-AQY874-NO2_maqs_20191210-20221031.nc.dds",
+      "label": "candidate_ncdds",
+      "method": "GET",
+      "range_probe": false,
+      "reported_length": null,
+      "sha256_of_read_prefix": "141e9900aa9224626db2043d4d0baaf85df03c7c01d8512a5ccea7e8cb0a1b3e",
+      "status": 200,
+      "url": "https://dap.ceda.ac.uk/thredds/dodsC/badc/deposited2023/QUANT/maqs/Aeroqual-AQY874-NO2_maqs_20191210-20221031.nc.dds"
+    }
+  ],
+  "official_documentation": {
+    "CEDA_catalogue": "https://catalogue.ceda.ac.uk/uuid/ae1df3ef736f4248927984b7aa079d2e/",
+    "descriptor": "https://doi.org/10.1038/s41597-024-03767-2",
+    "hourly_data_doi": "https://doi.org/10.5281/zenodo.10775692",
+    "paper": "https://doi.org/10.5194/amt-17-3809-2024"
+  },
+  "qualified_pairs": 0,
+  "selected_path_records": [
+    {
+      "last_modified": "2023-07-03T15:38:15",
+      "md5": "517976c711c219878ff4ad4d45c981fe",
+      "path": "/badc/deposited2023/QUANT/maqs/Aeroqual-AQY872-NO2_maqs_20191216-20221026.nc",
+      "phenomena": [
+        {
+          "agg_string": "2f9e07c8b5a00828460800fe00299888",
+          "best_name": "time",
+          "long_name": "time",
+          "units": "seconds",
+          "var_id": "time"
+        },
+        {
+          "agg_string": "8dfeedf8e086f4c8592903a3c0da8b0f",
+          "best_name": "Sensor Number",
+          "long_name": "Sensor Number",
+          "var_id": "sensornumber"
+        },
+        {
+          "agg_string": "e4afe832195a4453ebb69d26cfcd4ef1",
+          "best_name": "NO2 QC Flag",
+          "long_name": "NO2 QC Flag",
+          "var_id": "qc_flag_no2"
+        },
+        {
+          "agg_string": "7212d497a620c7fb21a270340d24551d",
+          "best_name": "Calibration algorithm",
+          "long_name": "Calibration algorithm",
+          "var_id": "calibration"
+        },
+        {
+          "agg_string": "f85044774ff431de4db4ccc3a3aa887c",
+          "best_name": "mass_fraction_of_nitrogen_dioxide_in_air",
+          "long_name": "Mass Fraction of Nitrogen Dioxide in air",
+          "standard_name": "mass_fraction_of_nitrogen_dioxide_in_air",
+          "units": "ppb",
+          "var_id": "no2"
+        },
+        {
+          "agg_string": "9d566fbae8547d41bfea5210cb2abff2",
+          "best_name": "NO2 QC Flag Explanation",
+          "long_name": "NO2 QC Flag Explanation",
+          "var_id": "qc_flag_reason_no2"
+        }
+      ],
+      "size": 64971980
+    },
+    {
+      "last_modified": "2023-07-03T15:38:26",
+      "md5": "6c4ea1b25823862665fb718ec1513991",
+      "path": "/badc/deposited2023/QUANT/maqs/Aeroqual-AQY873-NO2_maqs_20191210-20221017.nc",
+      "phenomena": [
+        {
+          "agg_string": "f85044774ff431de4db4ccc3a3aa887c",
+          "best_name": "mass_fraction_of_nitrogen_dioxide_in_air",
+          "long_name": "Mass Fraction of Nitrogen Dioxide in air",
+          "standard_name": "mass_fraction_of_nitrogen_dioxide_in_air",
+          "units": "ppb",
+          "var_id": "no2"
+        },
+        {
+          "agg_string": "9d566fbae8547d41bfea5210cb2abff2",
+          "best_name": "NO2 QC Flag Explanation",
+          "long_name": "NO2 QC Flag Explanation",
+          "var_id": "qc_flag_reason_no2"
+        },
+        {
+          "agg_string": "7212d497a620c7fb21a270340d24551d",
+          "best_name": "Calibration algorithm",
+          "long_name": "Calibration algorithm",
+          "var_id": "calibration"
+        },
+        {
+          "agg_string": "2f9e07c8b5a00828460800fe00299888",
+          "best_name": "time",
+          "long_name": "time",
+          "units": "seconds",
+          "var_id": "time"
+        },
+        {
+          "agg_string": "8dfeedf8e086f4c8592903a3c0da8b0f",
+          "best_name": "Sensor Number",
+          "long_name": "Sensor Number",
+          "var_id": "sensornumber"
+        },
+        {
+          "agg_string": "e4afe832195a4453ebb69d26cfcd4ef1",
+          "best_name": "NO2 QC Flag",
+          "long_name": "NO2 QC Flag",
+          "var_id": "qc_flag_no2"
+        }
+      ],
+      "size": 61772336
+    },
+    {
+      "last_modified": "2023-07-03T15:38:45",
+      "md5": "4e865ddb135547967eaf7e1433f45050",
+      "path": "/badc/deposited2023/QUANT/maqs/Aeroqual-AQY874-NO2_maqs_20191210-20221031.nc",
+      "phenomena": [
+        {
+          "agg_string": "2f9e07c8b5a00828460800fe00299888",
+          "best_name": "time",
+          "long_name": "time",
+          "units": "seconds",
+          "var_id": "time"
+        },
+        {
+          "agg_string": "f85044774ff431de4db4ccc3a3aa887c",
+          "best_name": "mass_fraction_of_nitrogen_dioxide_in_air",
+          "long_name": "Mass Fraction of Nitrogen Dioxide in air",
+          "standard_name": "mass_fraction_of_nitrogen_dioxide_in_air",
+          "units": "ppb",
+          "var_id": "no2"
+        },
+        {
+          "agg_string": "8dfeedf8e086f4c8592903a3c0da8b0f",
+          "best_name": "Sensor Number",
+          "long_name": "Sensor Number",
+          "var_id": "sensornumber"
+        },
+        {
+          "agg_string": "9d566fbae8547d41bfea5210cb2abff2",
+          "best_name": "NO2 QC Flag Explanation",
+          "long_name": "NO2 QC Flag Explanation",
+          "var_id": "qc_flag_reason_no2"
+        },
+        {
+          "agg_string": "e4afe832195a4453ebb69d26cfcd4ef1",
+          "best_name": "NO2 QC Flag",
+          "long_name": "NO2 QC Flag",
+          "var_id": "qc_flag_no2"
+        },
+        {
+          "agg_string": "7212d497a620c7fb21a270340d24551d",
+          "best_name": "Calibration algorithm",
+          "long_name": "Calibration algorithm",
+          "var_id": "calibration"
+        }
+      ],
+      "size": 11559936
+    },
+    {
+      "last_modified": "2023-07-03T15:38:50",
+      "md5": "1f852ce659a14687a0c88fe51b3bd253",
+      "path": "/badc/deposited2023/QUANT/maqs/Aeroqual-AQY875-NO2_maqs_20191210-20221028.nc",
+      "phenomena": [
+        {
+          "agg_string": "f85044774ff431de4db4ccc3a3aa887c",
+          "best_name": "mass_fraction_of_nitrogen_dioxide_in_air",
+          "long_name": "Mass Fraction of Nitrogen Dioxide in air",
+          "standard_name": "mass_fraction_of_nitrogen_dioxide_in_air",
+          "units": "ppb",
+          "var_id": "no2"
+        },
+        {
+          "agg_string": "8dfeedf8e086f4c8592903a3c0da8b0f",
+          "best_name": "Sensor Number",
+          "long_name": "Sensor Number",
+          "var_id": "sensornumber"
+        },
+        {
+          "agg_string": "2f9e07c8b5a00828460800fe00299888",
+          "best_name": "time",
+          "long_name": "time",
+          "units": "seconds",
+          "var_id": "time"
+        },
+        {
+          "agg_string": "e4afe832195a4453ebb69d26cfcd4ef1",
+          "best_name": "NO2 QC Flag",
+          "long_name": "NO2 QC Flag",
+          "var_id": "qc_flag_no2"
+        },
+        {
+          "agg_string": "7212d497a620c7fb21a270340d24551d",
+          "best_name": "Calibration algorithm",
+          "long_name": "Calibration algorithm",
+          "var_id": "calibration"
+        },
+        {
+          "agg_string": "9d566fbae8547d41bfea5210cb2abff2",
+          "best_name": "NO2 QC Flag Explanation",
+          "long_name": "NO2 QC Flag Explanation",
+          "var_id": "qc_flag_reason_no2"
+        }
+      ],
+      "size": 13666264
+    },
+    {
+      "last_modified": "2023-07-03T15:35:07",
+      "md5": "8894de54035aa65e18af922f1e731fd7",
+      "path": "/badc/deposited2023/QUANT/laqs/Aeroqual-AQY874-NO2_laqs_20200311-20220704.nc",
+      "phenomena": [
+        {
+          "agg_string": "7212d497a620c7fb21a270340d24551d",
+          "best_name": "Calibration algorithm",
+          "long_name": "Calibration algorithm",
+          "var_id": "calibration"
+        },
+        {
+          "agg_string": "8dfeedf8e086f4c8592903a3c0da8b0f",
+          "best_name": "Sensor Number",
+          "long_name": "Sensor Number",
+          "var_id": "sensornumber"
+        },
+        {
+          "agg_string": "2f9e07c8b5a00828460800fe00299888",
+          "best_name": "time",
+          "long_name": "time",
+          "units": "seconds",
+          "var_id": "time"
+        },
+        {
+          "agg_string": "9d566fbae8547d41bfea5210cb2abff2",
+          "best_name": "NO2 QC Flag Explanation",
+          "long_name": "NO2 QC Flag Explanation",
+          "var_id": "qc_flag_reason_no2"
+        },
+        {
+          "agg_string": "e4afe832195a4453ebb69d26cfcd4ef1",
+          "best_name": "NO2 QC Flag",
+          "long_name": "NO2 QC Flag",
+          "var_id": "qc_flag_no2"
+        },
+        {
+          "agg_string": "f85044774ff431de4db4ccc3a3aa887c",
+          "best_name": "mass_fraction_of_nitrogen_dioxide_in_air",
+          "long_name": "Mass Fraction of Nitrogen Dioxide in air",
+          "standard_name": "mass_fraction_of_nitrogen_dioxide_in_air",
+          "units": "ppb",
+          "var_id": "no2"
+        }
+      ],
+      "size": 39287048
+    },
+    {
+      "last_modified": "2024-02-20T16:59:09",
+      "md5": "d2cb2c1de06841e6806beb72323b0fb4",
+      "path": "/badc/deposited2023/QUANT/fishergate/Aeroqual_AQY875_NO2_fishergate_20200323_20220701.nc",
+      "phenomena": [
+        {
+          "agg_string": "e4afe832195a4453ebb69d26cfcd4ef1",
+          "best_name": "NO2 QC Flag",
+          "long_name": "NO2 QC Flag",
+          "var_id": "qc_flag_no2"
+        },
+        {
+          "agg_string": "7212d497a620c7fb21a270340d24551d",
+          "best_name": "Calibration algorithm",
+          "long_name": "Calibration algorithm",
+          "var_id": "calibration"
+        },
+        {
+          "agg_string": "9d566fbae8547d41bfea5210cb2abff2",
+          "best_name": "NO2 QC Flag Explanation",
+          "long_name": "NO2 QC Flag Explanation",
+          "var_id": "qc_flag_reason_no2"
+        },
+        {
+          "agg_string": "8dfeedf8e086f4c8592903a3c0da8b0f",
+          "best_name": "Sensor Number",
+          "long_name": "Sensor Number",
+          "var_id": "sensornumber"
+        },
+        {
+          "agg_string": "f85044774ff431de4db4ccc3a3aa887c",
+          "best_name": "mass_fraction_of_nitrogen_dioxide_in_air",
+          "long_name": "Mass Fraction of Nitrogen Dioxide in air",
+          "standard_name": "mass_fraction_of_nitrogen_dioxide_in_air",
+          "units": "ppb",
+          "var_id": "no2"
+        },
+        {
+          "agg_string": "2f9e07c8b5a00828460800fe00299888",
+          "best_name": "time",
+          "long_name": "time",
+          "units": "seconds",
+          "var_id": "time"
+        }
+      ],
+      "size": 52133364
+    }
+  ],
+  "selected_paths": [
+    {
+      "filename": "Aeroqual-AQY872-NO2_maqs_20191216-20221026.nc",
+      "filename_end": "20221026",
+      "filename_start": "20191216",
+      "id": "AQY872",
+      "producer": "Aeroqual",
+      "site": "maqs",
+      "url": "https://dap.ceda.ac.uk/badc/deposited2023/QUANT/maqs/Aeroqual-AQY872-NO2_maqs_20191216-20221026.nc?download=1"
+    },
+    {
+      "filename": "Aeroqual-AQY873-NO2_maqs_20191210-20221017.nc",
+      "filename_end": "20221017",
+      "filename_start": "20191210",
+      "id": "AQY873",
+      "producer": "Aeroqual",
+      "site": "maqs",
+      "url": "https://dap.ceda.ac.uk/badc/deposited2023/QUANT/maqs/Aeroqual-AQY873-NO2_maqs_20191210-20221017.nc?download=1"
+    },
+    {
+      "filename": "Aeroqual-AQY874-NO2_maqs_20191210-20221031.nc",
+      "filename_end": "20221031",
+      "filename_start": "20191210",
+      "id": "AQY874",
+      "producer": "Aeroqual",
+      "site": "maqs",
+      "url": "https://dap.ceda.ac.uk/badc/deposited2023/QUANT/maqs/Aeroqual-AQY874-NO2_maqs_20191210-20221031.nc?download=1"
+    },
+    {
+      "filename": "Aeroqual-AQY875-NO2_maqs_20191210-20221028.nc",
+      "filename_end": "20221028",
+      "filename_start": "20191210",
+      "id": "AQY875",
+      "producer": "Aeroqual",
+      "site": "maqs",
+      "url": "https://dap.ceda.ac.uk/badc/deposited2023/QUANT/maqs/Aeroqual-AQY875-NO2_maqs_20191210-20221028.nc?download=1"
+    },
+    {
+      "filename": "Aeroqual-AQY874-NO2_laqs_20200311-20220704.nc",
+      "filename_end": "20220704",
+      "filename_start": "20200311",
+      "id": "AQY874",
+      "producer": "Aeroqual",
+      "site": "laqs",
+      "url": "https://dap.ceda.ac.uk/badc/deposited2023/QUANT/laqs/Aeroqual-AQY874-NO2_laqs_20200311-20220704.nc?download=1"
+    },
+    {
+      "filename": "Aeroqual_AQY875_NO2_fishergate_20200323_20220701.nc",
+      "filename_end": "20220701",
+      "filename_start": "20200323",
+      "id": "AQY875",
+      "producer": "Aeroqual",
+      "site": "fishergate",
+      "url": "https://dap.ceda.ac.uk/badc/deposited2023/QUANT/fishergate/Aeroqual_AQY875_NO2_fishergate_20200323_20220701.nc?download=1"
+    }
+  ],
+  "status": "BLOCKED_SUPPORT_NOT_CERTIFIED",
+  "unparsed_no2_filenames": []
+}

@@ -1,0 +1,50 @@
+{
+  "context_grid": {
+    "all": 3765,
+    "better_fixed": 1232,
+    "better_single": 1360,
+    "equal_fixed": 1256,
+    "equal_single": 1000,
+    "no_coverage": 45,
+    "worse_fixed": 1232,
+    "worse_single": 1360
+  },
+  "flows": {
+    "compensation": {
+      "negative": "1",
+      "net": "0",
+      "positive": "1"
+    },
+    "constant_cases": 180,
+    "max_error_log_identity": 1.9519108551691033e-14,
+    "max_error_solution": 3.5766944961324043e-12,
+    "max_error_variable": 8.990863609170674e-13,
+    "variable_cases": 6
+  },
+  "named_examples": {
+    "independent": {
+      "coverage": "5/8",
+      "fixed_risk_matched": "1/4",
+      "risk_retained": "1/20",
+      "single_proxy_risk_matched": "1/8"
+    },
+    "inverted_context": {
+      "coverage": "5/8",
+      "fixed_risk_matched": "1/4",
+      "risk_retained": "9/20",
+      "single_proxy_risk_matched": "3/8"
+    },
+    "inverted_informative_channel": {
+      "coverage": "5/8",
+      "fixed_risk_matched": "3/4",
+      "risk_retained": "19/20",
+      "single_proxy_risk_matched": "7/8"
+    },
+    "shared_errors": {
+      "coverage": "1",
+      "fixed_risk_matched": "1/4",
+      "risk_retained": "1/8",
+      "single_proxy_risk_matched": "1/8"
+    }
+  }
+}

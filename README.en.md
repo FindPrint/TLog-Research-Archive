@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — research laboratory
 
+**S98 — Conditional mathematical foundations and observation qualification.** Conditional mathematical results, flow falsification and observation qualification. Reference 4 is not established: a misspecified flow can give a precise but biased reference estimate. V3.4.2 and original theory unchanged. No physical certification; negative results retained. [Report (FR)](research/S98/README_S98.md) · [Evidence](research/S98/ASSETS.md).
+
 **S97 — Adaptive selection and observability.** Adaptive acquisition yields local synthetic gains but no general advantage over strong simple baselines or protection against hidden bias. External EEG transfer is not confirmed; all models remain worse than the balanced constant baseline. V3.4.2, original theory and reference 4 remain unchanged. [Report (FR)](research/S97/README_S97.md) · [Evidence](research/S97/ASSETS.md).
 
 **S96 — Transversal identifiability and complementary acquisition.** Complementary acquisition distinguishes synthetic mechanisms under qualified support, but the 29 fields show no general advantage. The EEG pilot meets none of its gates. Hidden-bias and identifiability limits remain explicit; V3.4.2 and the original theory are unchanged. [Report (FR)](research/S96/README_S96.md) · [Evidence](research/S96/ASSETS.md).
@@ -27,7 +29,7 @@
 **S85 — linear, nonlinear and mixed dynamics, estimator organization.** A local sensor gain; B stable aggregated unsupervised partition but cadence-dependent and not predictive; C no statistical adoption; D real local nonlinear response, D not estimable; E exact counterexamples. [Report (FR)](research/S85/README_S85.md) · [Evidence](research/S85/ASSETS.md). V3.3.0 frozen.
 
 **S84 — observation metrology and numerical portability.** A 2/7, B 3/7, C 0/8: no scientific adoption. D reproduced the exact S45 dispatch-dependent differences and verified 154/154 V3.3 CLI assertions. [S84 report (FR)](research/S84/README_S84.md) · [Evidence](research/S84/ASSETS.md). The V3.3.0 tool remains frozen.
-**One active tool: V3.2.5 software candidate (S68, R3 technical fix). Latest completed research: S97. [Documentation consolidation: S67](docs/s67/README.md).**
+**One active tool: V3.2.5 software candidate (S68, R3 technical fix). Latest completed research: S98. [Documentation consolidation: S67](docs/s67/README.md).**
 
 **H8 research candidate V3.4.0 (S91, not promoted):** [Standalone .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s91-h8-response-architecture-evidence/TLog_V3_4_0_Universel_Candidate.py) · [Guide (FR)](research/S91/E/GUIDE_V340_FR.md) · [Audit](research/S91/README_S91.md).
 
