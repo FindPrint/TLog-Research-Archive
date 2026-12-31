@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "ambiguous": 16896,
+    "anisotropic_asymmetry_pairs": 306,
+    "boundary_checks": 540,
+    "cells": 26250,
+    "exclusive_certificates": 9354,
+    "exclusive_missed_by_uniform_max_bound": 2622,
+    "explicit_alias_certificates": 16896,
+    "guaranteed_exclusive": 9354,
+    "orientation_translation_checks": 420,
+    "uniform_exact_checks": 1050
+  },
+  "examples": {
+    "alias": {
+      "alternative": [
+        "-40",
+        "-39.89538786501316438714399464241437092553707707610273288020100050055938",
+        "-35"
+      ],
+      "observation": [
+        "-40",
+        "-39.69769393250658219357199732120718546276853853805136644010050025027969",
+        "-35"
+      ],
+      "radii": [
+        "0",
+        "0.5",
+        "0"
+      ],
+      "t": "0.1",
+      "true": [
+        "-40",
+        "-39.5",
+        "-35"
+      ],
+      "true_family": "P"
+    }
+  },
+  "physical_certified": false,
+  "scope": "two families, arbitrary end parameters, simultaneous deterministic log bounds"
+}

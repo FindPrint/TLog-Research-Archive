@@ -1,0 +1,68 @@
+{
+  "checks": {
+    "all_29": true,
+    "bad_center": true,
+    "cropped": true,
+    "future_refused_base": true,
+    "irregular": true,
+    "marginal_ci_refused": true,
+    "missing": true,
+    "n_b_distinct": true,
+    "non_nested": true,
+    "nonpositive_b": true,
+    "past_availability": true,
+    "power_only": true,
+    "raw_refused": true,
+    "ref4": true,
+    "reversed_bound": true,
+    "unit": true,
+    "w_observed": true,
+    "wrong_quantity": true,
+    "zero_cadence": true
+  },
+  "result": {
+    "C7": {
+      "p_value": null
+    },
+    "C8": {
+      "physical_bounds_verified": false,
+      "status": "DECLARED_CONDITIONAL_ONLY"
+    },
+    "b": [
+      1.0,
+      2.0,
+      4.0
+    ],
+    "models": {
+      "MARGINAL": {
+        "compatible": false,
+        "log_prediction": [
+          "0.469918624732918320857965808651054197387701011901631368599483519947409571554080837322973663",
+          "0.470088624733552737528595421596247225280996781811193228756015745657094709319942539439748883"
+        ]
+      },
+      "POWER": {
+        "compatible": true,
+        "log_prediction": [
+          "0.693084677903526026034069603201520931152143694682227154065768991351927610330795220038751451",
+          "0.693209677903864567702738223007474184146439754367204944339180521513713778874110667834845948"
+        ]
+      }
+    },
+    "n_slots": [
+      64,
+      96,
+      128
+    ],
+    "physical_certified": false,
+    "reference_4_unchanged": true,
+    "status": "POWER_ONLY",
+    "t": "0.500000000000000000000000000000000000000000000000000000000000000000000000000000000000000001",
+    "w_obs": [
+      63.0,
+      95.0,
+      127.0
+    ]
+  },
+  "source_sha256": "569e51d33e28fc16a5fd1c01fe1a895af774a276dd42ec894aa7952ddb3e9e1b"
+}

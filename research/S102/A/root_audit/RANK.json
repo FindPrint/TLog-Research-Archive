@@ -1,0 +1,16 @@
+{
+  "candidate_sha256": "332ae48463ea33b8f9a7f036d41de658d777b610e2205741fb7743209c29568c",
+  "changed_functions": [
+    "s46_extension_selftest",
+    "s46_loupe_calibration",
+    "v25_manifest"
+  ],
+  "counts": {
+    "exact_constant_checks": 10,
+    "exchangeable_rank_checks": 3474,
+    "rank_oracle_checks": 3474
+  },
+  "definitions": 390,
+  "physical_certified": false,
+  "theory_registry_ast_unchanged": true
+}
