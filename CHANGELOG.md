@@ -1,3 +1,7 @@
+# S100 — 31 décembre 2026
+
+102 chaînes Ising indépendantes (96 principales qualifiées, extension 4D L20 refusée pour ESS insuffisant). Le flot marginal ne départage pas les alternatives en 4D; 0/17 portes univariées et 0/1 cross-D, 0/108 portes des signatures. Une nouvelle instabilité de standardisation des contrastes est reproduite, sans modification après ouverture. Résolution insuffisante pour confirmer la référence 4. V3.4.2 et théorie intactes. [Rapport](research/S100/README_S100.md) · [Archives](research/S100/ASSETS.md). Aucune donnée individuelle redistribuée.
+
 # S99 — 31 décembre 2026
 
 S99 — Couplage renormalisé Ising 2D–5D, métrologie exacte et comparaison des flots. Pas de confirmation universelle de R=4; le flot commun est insuffisant sur ces tailles. Audit indépendant du simulateur et provenance S01–S69. V3.4.2 et théorie intactes. [Rapport](research/S99/README_S99.md) · [Archives](research/S99/ASSETS.md) · [Historique S01–S69](HISTORIQUE.md). Aucun original privé ni données individuelles redistribués.

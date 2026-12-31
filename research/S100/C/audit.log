@@ -1,0 +1,198 @@
+{
+  "checks": {
+    "freeze": 11,
+    "exact_replay": 6,
+    "expected_size": 3,
+    "independent_chains": 3,
+    "source_target_sep": 48,
+    "target_ESS": 144,
+    "target_status": 144,
+    "three_fluxes": 144,
+    "29_fields": 432,
+    "typed_no_nan": 12528,
+    "split_disjoint_sha": 3,
+    "target_values": 9,
+    "MAE": 546,
+    "cell_paired_losses": 492,
+    "gate": 492,
+    "simple_values": 18,
+    "simple_MAE": 18,
+    "joint_gate": 108,
+    "extension_exact_replay": 3,
+    "extension_three_pairs": 1,
+    "four_dimensions": 1,
+    "gap_refusal_all29": 4,
+    "iaaft_numeric_qualification": 76,
+    "atlas_size": 1,
+    "signed_delta": 2753
+  },
+  "total": 17988,
+  "gates_nonempty": {
+    "U": {},
+    "log_g4": {},
+    "xi_over_L": {}
+  },
+  "extension_replayed": true,
+  "acquisition": [
+    {
+      "D": 2,
+      "operation": "decimated",
+      "n_numeric": 27,
+      "changed": 24,
+      "status_changes": 0
+    },
+    {
+      "D": 2,
+      "operation": "permuted",
+      "n_numeric": 27,
+      "changed": 24,
+      "status_changes": 0
+    },
+    {
+      "D": 2,
+      "operation": "quantized",
+      "n_numeric": 27,
+      "changed": 24,
+      "status_changes": 0
+    },
+    {
+      "D": 2,
+      "operation": "sign_reversed",
+      "n_numeric": 27,
+      "changed": 1,
+      "status_changes": 0
+    },
+    {
+      "D": 3,
+      "operation": "decimated",
+      "n_numeric": 27,
+      "changed": 25,
+      "status_changes": 0
+    },
+    {
+      "D": 3,
+      "operation": "permuted",
+      "n_numeric": 27,
+      "changed": 24,
+      "status_changes": 0
+    },
+    {
+      "D": 3,
+      "operation": "quantized",
+      "n_numeric": 27,
+      "changed": 25,
+      "status_changes": 0
+    },
+    {
+      "D": 3,
+      "operation": "sign_reversed",
+      "n_numeric": 27,
+      "changed": 1,
+      "status_changes": 0
+    },
+    {
+      "D": 4,
+      "operation": "decimated",
+      "n_numeric": 27,
+      "changed": 24,
+      "status_changes": 0
+    },
+    {
+      "D": 4,
+      "operation": "permuted",
+      "n_numeric": 27,
+      "changed": 24,
+      "status_changes": 0
+    },
+    {
+      "D": 4,
+      "operation": "quantized",
+      "n_numeric": 27,
+      "changed": 25,
+      "status_changes": 0
+    },
+    {
+      "D": 4,
+      "operation": "sign_reversed",
+      "n_numeric": 27,
+      "changed": 1,
+      "status_changes": 0
+    },
+    {
+      "D": 5,
+      "operation": "decimated",
+      "n_numeric": 27,
+      "changed": 25,
+      "status_changes": 0
+    },
+    {
+      "D": 5,
+      "operation": "permuted",
+      "n_numeric": 27,
+      "changed": 26,
+      "status_changes": 0
+    },
+    {
+      "D": 5,
+      "operation": "quantized",
+      "n_numeric": 27,
+      "changed": 25,
+      "status_changes": 0
+    },
+    {
+      "D": 5,
+      "operation": "sign_reversed",
+      "n_numeric": 27,
+      "changed": 1,
+      "status_changes": 0
+    }
+  ],
+  "native_f3": [
+    {
+      "D": 2,
+      "numeric_shared_names": 26,
+      "same_label_unit": 23,
+      "same_numeric_exact": 5
+    },
+    {
+      "D": 3,
+      "numeric_shared_names": 26,
+      "same_label_unit": 23,
+      "same_numeric_exact": 5
+    },
+    {
+      "D": 4,
+      "numeric_shared_names": 26,
+      "same_label_unit": 23,
+      "same_numeric_exact": 5
+    },
+    {
+      "D": 5,
+      "numeric_shared_names": 26,
+      "same_label_unit": 23,
+      "same_numeric_exact": 5
+    }
+  ],
+  "physical_field_pairs": {
+    "pairs": 33751,
+    "opposite": 16658
+  },
+  "physical_same_field_cross_flux": {
+    "pairs": 2682,
+    "opposite": 1251
+  },
+  "target_sign_agreement": {
+    "U": {
+      "comparable": 2753,
+      "same": 1325
+    },
+    "xi_over_L": {
+      "comparable": 2753,
+      "same": 1307
+    },
+    "log_g4": {
+      "comparable": 2753,
+      "same": 1484
+    }
+  }
+}

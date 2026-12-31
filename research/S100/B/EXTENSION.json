@@ -1,0 +1,83 @@
+{
+  "extension_cell": [
+    {
+      "D": 4,
+      "L": 20,
+      "U_IC": [
+        0.3239286078795788,
+        0.3698960013252861
+      ],
+      "Z_IC": [
+        0.6907108041094919,
+        0.7128321530984596
+      ],
+      "convergence": false,
+      "g4_IC": [
+        4.047874516972212,
+        4.649646463897474
+      ],
+      "minimum_ess": 24.902545183215366,
+      "n_chains": 6,
+      "observations": {
+        "U": 0.34839221939079745,
+        "Z": 0.7015707252382125,
+        "g4": 4.314235689251142,
+        "r0": 1.0451766581723922,
+        "r2": 2.1234732021524487,
+        "r3": 3.026741461356503,
+        "r4": 4.314235689251142,
+        "r5": 6.149395255604884
+      },
+      "qualified": {
+        "U": false,
+        "Z": false,
+        "g4": false,
+        "r0": false,
+        "r2": false,
+        "r3": false,
+        "r4": false,
+        "r5": false
+      },
+      "qualified_A": false,
+      "regime": 1.0,
+      "rhat_max": 1.0366423241387706,
+      "split": "HELD"
+    }
+  ],
+  "metrics": {
+    "U": {
+      "status": "NON_ESTIMABLE_SUPPORT"
+    },
+    "Z": {
+      "status": "NON_ESTIMABLE_SUPPORT"
+    },
+    "g4": {
+      "status": "NON_ESTIMABLE_SUPPORT"
+    },
+    "r0": {
+      "status": "NON_ESTIMABLE_SUPPORT"
+    },
+    "r2": {
+      "status": "NON_ESTIMABLE_SUPPORT"
+    },
+    "r3": {
+      "status": "NON_ESTIMABLE_SUPPORT"
+    },
+    "r4": {
+      "status": "NON_ESTIMABLE_SUPPORT"
+    },
+    "r5": {
+      "status": "NON_ESTIMABLE_SUPPORT"
+    }
+  },
+  "no_refit_on_L18_L20": true,
+  "primary_protocol_sha": "6abba6278263c362d50272d87d6e3b8a9711dbfb4a324273f8bb5a6f907ef1cf",
+  "protocol_sha256": "1a0b93f344a65aef727a7ecc648d7e3ded3d9199f9a0c9c91747003cdaf1dbc0",
+  "source_sha256": {
+    "s100/A/aggregate.csv": "c76c5cf5edfcfb3bcd1c92b678b46ec34ff5da94827555ff0f0d71b5b7367b22",
+    "s100/A/extension_D4_L20/PLAN.csv": "a24150e89b74b85caaf83f2fc786595f6a5b1fa4c5efb99475e58661908e1b63",
+    "s100/A/extension_D4_L20/aggregate_HELD.csv": "9ac8f615f320f258aba6159582ef7758f035b68e4bc2f41d23cb55d04a0c8eab",
+    "s100/A/extension_D4_L20/summary_HELD.csv": "eee7e89d763a4e71d7d78d1f122a74a194e83ab9b68b4048c2de3471b65cb2cc",
+    "s100/A/summary.csv": "5de212619795cb4ab8c1f944136b733ba0b75a7ccf4bf9400ba90937e96dba0d"
+  }
+}

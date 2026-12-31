@@ -1,0 +1,29 @@
+# S100-A — Réplication indépendante Ising périodique au point critique, tailles supérieures
+R0 fixé avant toute chaîne de ce nouveau plan. Ne pas réutiliser S99 HELD comme confirmation indépendante, ne modifier ni monolithe V3.4.2 ni théorie originale. Objectif : une réplication de mesures physiques d'Ising (modèle simulé) sur tailles strictement nouvelles et plus grandes, pas un essai sur données réelles ou une démonstration de loi universelle. D désigne la topologie spatiale connue ; b=L/L0, N=L^D, n_obs=1536.
+
+## Convention et plan indépendant
+Hamiltonien de ferromagnétique périodique sans champ, normalisation J=k_B=1 : H=−∑_{i,a} s_i s_{i+e_a}, un lien positif par site et axe. Simulateur Wolff C++ de S99-A byte-identique (SHA d2f4ad6c64721c5a48785e4c3257e4a750230258702b6a979efef84606d05a5e), validé S99-E par énumération indépendante des petites grilles. Cela valide le noyau logiciel, pas l'équilibration des plus grandes grilles.
+
+Les βc sont fixés à l'identique des références de littérature S99, indépendamment de TLog et des futurs résultats :
+- D2 βc=asinh(1)/2 exact, Onsager https://doi.org/10.1103/PhysRev.65.117.
+- D3 0.221654626(5), Ferrenberg, Xu, Landau https://arxiv.org/abs/1806.03558.
+- D4 0.149693785(10), Lundow & Markström, NPB 993 (2023) 116256 https://diva-portal.org/smash/get/diva2%3A1782893/FULLTEXT01.pdf.
+- D5 0.11391498(2), Lundow & Markström https://arxiv.org/abs/1601.04053; estimation compatible avec Blöte-Luijten https://arxiv.org/abs/cond-mat/9702172.
+β/βc=1 exclusivement dans le volet primaire. Pour D3–5 ce sont des estimations de la transition de taille infinie, pas un point critique exact de taille finie. Les trajectoires de réduit β différant de 1 ne sont pas disponibles dans ce volet ; mêmes températures relatives à la transition déclarée ne garantissent pas même ξ/L ni même état thermodynamique fini. Ne pas assimiler la proximité critique des quatre dimensions à un effet conditionné à ξ/L constant. Aucun second test hors critique dans ce volet. Il faudra une simulation à état physique apparié explicitement si le flot n'est pas identifiable ici.
+
+D | DEV L | CAL L | HELD L | pas d'observation (clusters)
+---|---|---|---|---
+2|24,32|40|48|8
+3|14,16|20|24|16
+4|12,14|16|18|32
+5|8,9|10|11|32
+
+16 cellules ; 6 chaînes indépendantes par cellule C0..C5, nouveaux seeds uint64 SHA256("S100-A|D|L|critical|chain") premiers 16 hex ; initialisations C0/2/4 iid ±1, C1 tout+, C3 tout−, C5 tout+. 4000 clusters burn-in, puis 1536 observations par chaîne selon la cadence fixe ci-dessus (nommée, opérationnelle, jamais temporelle physique). Contrôles de calcul incrémental E,M et sommes par couche à l'initialisation, après échauffement puis tous les 128 pas et au dernier. RNG xoshiro256** + SplitMix64, choisi pour reproductibilité ; nouveaux seeds distincts. Les 96 chaînes et les 147456 observations ne sont pas 147456 répétitions indépendantes. Le plan est prédéclaré, résultats DEV/CAL/HELD jamais utilisés pour modifier les tailles, cadence ni portes. Tout refus visible. Les jobs produisent un fichier complet par chaîne ; arrêt possible au point de reprise sans chasser un résultat favorable. Si temps insuffisant, nommer les cellules manquantes et ne pas produire de conclusion.
+
+## Mesures et qualification
+Même convention générale S99-A : e=H/N, m=M/N, S_kmin = moyenne sur D axes du module carré Fourier à la première onde (2π/L) divisé par N. χ₀=N⟨m²⟩, χ=βχ₀ (symétrie h=0), χ_abs=β N(⟨m²⟩−⟨|m|⟩²). Binder U=1−⟨m⁴⟩/(3⟨m²⟩²) ; ξ_L=√(χ₀/⟨S_kmin⟩−1)/(2sinπ/L) ; g4=3 U (L/ξ_L)^D mesuré indépendamment du calcul TLog. Le ratio s'applique à une géométrie et convention de couplage spécifique ; voir Kim et al. https://arxiv.org/abs/cond-mat/9602060 . La variable dangereuse au-dessus de 4 dans les conditions périodiques peut modifier les limites ; ne pas poser g4 identique au couplage nu ni assimiler ξ/L à une constante universelle. U, ξ/L et g4 doivent rester rapportés séparément, afin de reconnaître la dépendance algébrique de g4 à D et ξ/L. TLog=(D−4)ln(b) est calculable sans g4, mais n'est pas une mesure de g4.
+
+ESS autocorrélations périodiques FFT zéro-paddées, paires consécutives ρ1+ρ2,... tronquées au premier non positif puis correction monotonie ; τ≥1. Par chaîne : ξ, g4 positifs et rapport S fini; E,m²,S ESS≥30. Par cellule : calcul sur **toutes** les chaînes, moments de longueur identique, aucune sélection de chaînes selon g4. ESS≥30 de chacune pour E,m²,S, split Rhat classique (12 demi-chaînes) ≤1,10 pour E,m²,S, ξ, u valides/positifs. IC95 exploratoire bootstrap six chaînes complètes (2048 rééchantillonnages PCG64 ; seed first64 SHA256("S100-A|BOOT|D|L|critical"), 6 chaînes avec remise, quantiles 2.5/97.5% des valeurs finies). ≥95% des réplicats donnent ξ et g4 positifs et borne g4 inférieure>0. Le nombre de réplicats bootstrap n'accroît pas la taille de cohorte (6 chaînes). Aucun seuil relaxé ; comme S99, qualification n'est ni preuve de mélange ni certificat physique. Comparaison directe (descriptive) D2/3 et D4/5, rapport de variation entre L DEV1 et HELD et IC, U,ξ/L,g4,χ. Test de forme log vs puissance/flot organisé indépendamment S100-B ; lecture C1–C8 et 29 mesures S100-C, jamais de fusion des familles ni de temps physique en Wolff.
+
+## Livrables
+Fichiers bruts raw/{DEV,CAL,HELD}/D{D}_L{L}_critical_C{chain}.csv, t,E,M,S_kmin,cluster_size (dernier flip/observation). Summary par chaîne et aggregate par cellule/split, puis combinés. PLAN scellé. Rejeu exact sentinelles D2 DEV C0, D3 CAL C0, D4 HELD C0, D5 HELD C0 ; audit arithmétique indépendant (moments, ESS, Rhat, bootstrap) et manifeste SHA. Une incohérence logiciel justifie un arrêt et une correction clairement nouvelle, pas un remplacement des données négatives. Aucune publication externe par ce script ; uniquement séries synthétiques.
