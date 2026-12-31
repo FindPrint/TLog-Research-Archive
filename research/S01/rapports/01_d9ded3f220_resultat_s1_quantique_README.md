@@ -1,0 +1,22 @@
+# F25-S1-QPULSE-01 — transfert causal, pulse local sur Ising quantique désordonné
+
+## Rejeu
+Le dossier quantique contient protocol.json et run_qpulse.py; le monolithe figé doit être présent dans ../frozen/TLog_V2_5_0_Confirmation_Monolithe.py (SHA-256 b2a61671030ad53650c5539c611221bbb969b1f3722fcf117b947e78706da641). Le runner vérifie ce hash et celui du protocole 1ae050bdf35bb311e326414efbdb1b53873b250fdab7fcda3a3058a46a489eae.
+
+    export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+    python -u run_qpulse.py > execution.log 2>&1
+    python audit_replay.py
+
+Aucun fichier externe à ces entrées, aucune modification du monolithe. Le script principal produit results.json, trajectories.npz, calibrated_before_heldout.json, et deux checkpoints (JSON/NPZ redondants à la fin). L'audit supplémentaire produit audit_replay.json. Les clés physical_ID contiennent les espérances exactes (129 instants × 3L/2 canaux); counts_ID contiennent les résultats binomiaux entiers 0..512 d'une vue. Mesure = 2*counts/512−1. Les métadonnées ID et les noms de flux se trouvent dans results.json. Le fichier gèle calibration avant d'accéder aux systèmes heldout. Les durées changent selon machine; les versions Python/NumPy/SciPy doivent être compatibles.
+
+## Analyse
+Évolution sparse par expm_multiply à segments constants, vérification énergie de chaque segment, travail aux commutations, norme et préfixe avant onset. Les capteurs sur sites pairs excluent la mesure du drive appliqué au site impair, mais les bonds voisins peuvent physiquement répondre. Le modèle ne reçoit ni amplitude, ni site, ni temps du pulse, ni énergie injectée du système. État stationnaire et état initial en drift sont évalués séparément. L'information de vérité intervient uniquement après score.
+
+L'adaptation de d de Cohen local adjoint reprend la formule de l'implémentation gelée, mais le plancher est explicitement celui du bruit de shot au lieu d'un écart-type global qui regarderait le futur. La parité est vérifiée sur fixture où le plancher est inactif; les profils sont invariants aux modifications du suffixe. Les agrégations jointes sont normalisées par percentile des maxima nuls d'une famille dédiée et le max joint est recalibré sur une seconde famille. Pas de sélection post hoc d'échelle. Le simple détecteur h8/max canal reçoit exactement les mêmes observations, les mêmes nuls et le même budget d'alarme.
+
+Huit systèmes réservés avec tailles 10/12 jamais vues en calibration (6/8) et nouveaux désordres. Il y a changement simultané de taille, nombre de capteurs et géométrie de propagation : ne pas attribuer un écart uniquement à L. 8 répétitions de bruit sur états identiques ne sont pas 8 nouvelles sources physiques; le bootstrap par système (n=8) donne des intervalles descriptifs fragiles. Un intervalle [0,0] lorsque toutes les répétitions sont négatives est une dégénérescence du bootstrap empirique et ne prouve pas une probabilité exactement nulle en population. L'évaluation du délai est un vrai score causal; localisation estimée de la frontière avec retard d'observation. Le champ longitudinal désordonné exclut l'identification naïve de g=1 comme transition; ces impulsions sont des interventions définies et non des transitions de phase/dynamique chaotique/DQPT.
+
+## Résultats
+80 traces, 640 vues, 128 nuls heldout, 128 par amplitude. Chaque détecteur donne 2/64 fausses alertes de calibration. Heldout: simple 1/128 FPR, joint 4/128; A=0,05 0/128 tous deux, A=0,2 3/128 vs 7/128, A=0,6 83/128 vs 89/128. Les écarts de sensibilité ont des intervalles cluster incluant zéro, et le joint augmente les fausses alertes surtout en drift. Pas d'adoption. A=0,6 médiane délai 1,3125 tous deux, erreur absolue de localisation médiane 0,84375 vs 0,90625. Les succès sont conditionnels à une alerte entre onset et onset+2 (le premier signal fixe la décision, aucune relocalisation post hoc). Les faibles pulses correspondent bien à une intervention Hamiltonienne, mais non estimée ici : réponse médiane maximale des observables 0,01472 en unités de spin, contre plancher shot 1/√512≈0,04419 par observation.
+
+Le prochain test utile serait une grille de budgets de shots préenregistrée et un nombre de capteurs égal à tailles différentes, avec nouvelles réalisations et seuils indépendants. Pas de retouche du protocole ni de recommandation physique ou instrumentale sur la base de ce seul banc.

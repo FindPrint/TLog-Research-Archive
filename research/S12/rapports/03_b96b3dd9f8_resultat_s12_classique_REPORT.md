@@ -1,0 +1,27 @@
+# F25-S12 classique — ré-audit rétrospectif des axes et garde numérique S11
+Données archivées S9/S10 exactes, aucune nouvelle simulation ou indépendance supplémentaire. S9 garde d'équilibre globale 22/24, banc exploratoire. Les séries E/M/|M|/Sk en pas Monte Carlo ne sont pas du temps physique; le scan trie par contrôle externe, ne démontre ni causalité ni rupture temporelle.
+
+Tous couples orientés distincts dans chaque matrice: S9 144 banques de 128 configurations, E,M,|M|,Sk (1728 couples), deux matrices de résumés physiques des chaînes, 13 descripteurs/T/logL (420 couples). S10 20 matrices séparées (dev/held, deux orientations, cinq masques), 67 descripteurs physiques et quatre vérités complètes rétrospectives, 99400 couples. Les cibles complètes servent uniquement à cet audit, pas à modifier les politiques S10. Les corrélations non mesurables (fraction de paires réellement observées zéro) sont déclarées NaN, pas une mesure zéro; vraies constantes et colonnes de disponibilité conservées. Total101548 couples.
+
+Même intersection finie, tri stable et seuils sans séparation des ex æquo, min groupe max(6,floor(.08n)); exhaustive uniforme, sans pondération de densité, aucune interpolation. Réplique indépendante de l'arithmétique historique cumulative brute, détail signé direct à son seuil. Garde S11 archivée et non modifiée: d historique stable, différence de moyenne normalisée par SD globale, Cliff par rang avec égalités. Les métriques diffèrent en définition. Une localisation/signature différente n'est pas automatiquement une erreur. Aucune calibration FPR synthétique S11 transférée et aucune adoption de seuil d'alerte.
+
+## Résultats pairwise
+| Banc | Couples | old évaluables | garde OK | maxsep vs détail signé incohérents | stable écart de score | flat/near |
+|---|---:|---:|---:|---:|---:|---:|
+| S9 intra-chaîne |1728|1728|1728|0|0|0|
+| S9 résumés |420|420|420|0|0|0|
+| S10 descripteurs |99400|56408|40520|206|206|484|
+
+S10: 21776 CONSTANT_CONTROL, 15888 CONSTANT_TARGET, 21216 INSUFFICIENT_JOINT. Les 15888 anciens couples évaluables mais cibles constantes avaient un score zéro, maintenant N/A (aucun non nul). « Indisponible » n'infère ni présence ni absence de dépendance.
+ 
+Les 206 incohérences possèdent toutes un seuil plat-différent et near-degenerate; le détail signé historique direct est exactement zéro au seuil du maximum cumulatif. Stable d historique est zéro dans200 cas et trouve un autre maximum non dégénéré dans6. Exemple réel S10 dev orientation0 masque B: mean_physical_max → mean_physical_site_weight. Split36/72, Δ moyen=.00151909722222, variance intra groupes véritablement nulle. Maxsep ancien9,361,705.8737, détail signé0, d stable0, différence bornée1.98606255, Cliff+1. Ce n'est ni un effet gigantesque ni absence d'association: SD intra-groupe dégénérée, effet séparateur de rang et Δ existent. La garde préserve explicitement le statut, Δ réel et dégénérescence au lieu de fabriquer un d fini. Plusieurs descripteurs géométriques sont algébriquement liés ou discrétisés par la taille du réseau; ces axes ne constituent pas des preuves indépendantes.
+ 
+Décalage purement descriptif ≥10% n joint: S9 intra-chaîne, localisation stable0, bornée264, Cliff377; signes0/53/104. S9 résumés: déplacement3/58/157, signe0/0/4. S10 déplacement50/4861/9281, signe7/195/581. Les sept conflits de signe stable historiques S10 correspondent à des maxima absolus presque égaux (différences ~1e−12) sur séparations différentes, non inversion de la moyenne au même seuil. Les autres localisations dépendent des définitions de métrique, pas de nouveaux événements.
+
+## Diagnostic secondaire multiflux (ajout/retrait)
+Comparer mean(|d|) agrégé sur groupes S10 avec mêmes lignes et seuils. Doublons exacts et alias du contrôle exclus, colonnes manquantes sur l'intersection entière exclues avec liste explicite. Variante retrait N/A garde, puis retrait supplémentaire des flux plat-différent/near-degenerate; calcul stable centré sur mêmes éligibles. Diagnostic post-core de sensibilité, pas recommandation de supprimer les vraies différences parfaitement séparées.
+ 
+908 scans multi-flux; 92 avec flux dégénérés, tous908 avec flux garde N/A constant. Retrait N/A seul 0 déplacement ≥10%; retrait supplémentaire dégénérés 4, centrage stable 4. Extrême std_coarse_max, S10 dev orientation1 masque4: maxsep mean ancien359193.505 sur36 flux, élimination N/A380322.535 sur34 (moins dilué), retrait des deux dégénérés logL et mean_coarse_max .383470 sur32. Stable centré .360913 sur34 éligibles sans retirer les cas séparés; split36/72 identique. Un terme numérique artificiellement immense contamine la moyenne agrégée. Préférer diagnostic explicite et métrique bornée selon l'objectif plutôt que masquer le signal. Aucune puissance ou adoption nouvelle.
+
+## Reproductibilité
+Vingt appels effectifs natives,20/20 concordent score/split/signe (tolérance relative1e−9); quatre matrices complètes recalculées exactement. Table brute compressée pairs.jsonl.gz, un objet JSON par matrice, dataset.names indexe les axes et result_complete.json.fields décrit les 31 colonnes. Anciennes/nouvelles valeurs, joint n, statuts, scores, signatures, splits/boundaries et effets en unités d'origine conservés. Données sources et intersections déterministes; SHA pair, source et garde; group_result.json des ablations multiflux. Aucune modification noyau ou découverte physique. Bilan historique S1–S11 dans HISTORY.md séparé.

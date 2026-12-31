@@ -30,7 +30,7 @@ Cinq topologies minuscules, 30 états thermodynamiques de calcul (six β, pas si
 
 ## Audit d'archivage distinct
 
-[Historique S01–S69](../../HISTORIQUE.md). La migration S67 a retiré les ZIP de la branche active, pas de l'historique Git. 69/69 campagnes publiques documentées; 35/35 ZIP historiques et 20/20 assets de release relus; 2258/2258 empreintes des sélections S01–37; 306 références de rapport relues. Les 180 autres anciens ZIP sont vérifiés dans l’arbre, pas redéchargés. Les sélections publiques anciennes ne sont pas synonymes d'archives privées complètes. Aucun original supprimé, aucune donnée privée publiée. L'inventaire privé et les sources de restauration sont qualifiés séparément et restent dans la sauvegarde privée; tout objet non relu reste nommé comme tel.
+[Historique S01–S69](../../HISTORIQUE.md). La migration S67 a retiré les ZIP de la branche active, pas de l'historique Git. 69/69 campagnes publiques documentées; 35/35 ZIP historiques et 20/20 assets de release relus; 2258/2258 empreintes des sélections S01–37; 306 références de rapport relues. Les 180 autres anciens ZIP sont vérifiés dans l’arbre, pas redéchargés. Les sélections publiques anciennes ne sont pas synonymes d'archives privées complètes. 69 pages de navigation dédiées et 195 documents textuels publics recopiés exactement depuis 16 ZIP revérifiés, 105 références reliées aux copies déjà suivies. Les autres sources restent épinglées ou qualifiées non recopiées. [Parcours S01–S69](../../docs/histoire/PARCOURS_S01_S69.md). Aucun original supprimé, aucune donnée privée publiée. L'inventaire privé et les sources de restauration sont qualifiés séparément et restent dans la sauvegarde privée; tout objet non relu reste nommé comme tel.
 
 ## Suite scientifique
 

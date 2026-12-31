@@ -2,6 +2,7 @@
 
 Ce point d'entrée est pérenne. **Les anciens ZIP ne sont plus tous dans main** après la migration S67, qui a réduit le poids du dépôt courant sans réécrire l'historique. Le corpus public historique et le corpus privé d'origine sont distincts.
 
+- **[Parcours chronologique S01–S69 : ouvrir chaque dossier et rapport](docs/histoire/PARCOURS_S01_S69.md)** — 69 pages dédiées, 195 rapports publics recopiés à l’octet près pour lecture directe, 105 références pointant vers des copies déjà suivies. Les autres références restent épinglées aux archives d’origine.
 - **[Index S01–S69, une ligne par campagne (Markdown)](docs/histoire/INDEX_HISTORIQUE_S01_S69.md)** — lien direct d'un fichier revalidé et lien vers l'ensemble des preuves disponibles; scope de vérification explicite.
 - [Index CSV](docs/histoire/INDEX_HISTORIQUE_S01_S69.csv) · [JSON machine](docs/histoire/INDEX_HISTORIQUE_S01_S69.json).
 - [Snapshot S66 exact, GitHub](https://github.com/FindPrint/TLog-Research-Archive/tree/efae97b02e8db79891c33d49a8e00188cff0c6e1) · [ZIP complet de ce snapshot](https://codeload.github.com/FindPrint/TLog-Research-Archive/zip/efae97b02e8db79891c33d49a8e00188cff0c6e1) (~1 Go).

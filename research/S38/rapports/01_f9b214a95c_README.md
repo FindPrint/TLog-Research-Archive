@@ -1,0 +1,10 @@
+# S38-A — Sensibilité, rang et invariance
+## A1
+On observe un polynôme latent à gain/cadence/offset inconnus. Six paramètres mais trois coefficients observables : y_i=(g p0+b)+(g p1 s)t_i+(g p2 s²)t_i². Le rang exact est 3 au point nominal, une copie ne change rien, les descripteurs déterministes ne dépassent pas le rang 3 et les trois contrastes construits donnent seulement rang 2. Une mesure complémentaire du latent, à cadence/gain connus, porte le rang à 6 au point nominal; lorsque p1 ou p2 est nul, il redescend à 5; si les deux sont nuls, à 4. Le rang local est donc dépendant du régime et du support.
+ 
+Deux jeux de paramètres (1,2,1,1,1,0) et (2,8,8,1/2,1/2,0) donnent exactement les cinq mêmes observations [1,0,1,4,9], mais deux références latentes distinctes. Au point nominal les dérivées en p0 et offset sont identiques. Une contradiction ou un résumé déterministe des mêmes observations ne peut résoudre cette ambiguïté. Le noyau de cette matrice n'est pas la classe C4.
+ 
+Les différences centrales véritablement appliquées à ce polynôme reproduisent le Jacobien analytique jusqu'à environ 10^-14 au pas .1 et 10^-9 au pas 10^-6 (annulation flottante, pas gain de précision monotone). Cela ne garantit pas les différences finies d'estimateurs non lisses. 67 assertions, décomposition exacte ΔT_log=Δd ln(n2)+(d1−4)Δln(n), à n fixe T_log est un reparamétrage de d.
+ 
+## A2
+Deux signatures avec sensibilités [[1,1],[1,1+epsilon]]. Pour epsilon=.001, le rang mathématique vaut deux, mais la petite singularité corrigée est ≈.0005; une direction est pratiquement difficile à observer sous bruit unité. À epsilon=0, rang un. Avec 64 copies exactes du premier canal, la trace naïve de l'information augmente de 4 à 130 lorsque epsilon=0, alors que la trace tenant compte de la covariance reste 4. La redondance ne crée pas d'information indépendante; les poids ou choix d'échelles modifient le conditionnement numérique sans changer cette limite. 20 assertions d'invariance; deux exécutions identiques. Aucun test natif de TLog ni nouvelle classe physique dans ce banc.

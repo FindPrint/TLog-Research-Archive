@@ -1,0 +1,31 @@
+# S22 — Rapports et archives scientifiques historiques
+
+[Index chronologique](../../docs/histoire/PARCOURS_S01_S69.md) · [Historique](../../HISTORIQUE.md)
+[S21 ←](../../docs/histoire/PARCOURS_S01_S69.md#s21) · [→ S23](../../docs/histoire/PARCOURS_S01_S69.md#s23)
+
+Portée : sélection historique publique, distincte de l’original cumulatif complet.
+Audit de conservation du 31 décembre 2026 : 1/1 archives ou assets indexés relus; autres objets indexés vérifiés à l’arbre historique lorsque applicable. Aucun recalcul scientifique effectué.
+[Inventaire public d’origine](https://github.com/FindPrint/TLog-Research-Archive/blob/2a4a1f71f14a878ab5c4535acd11c104665ac53c/research/S23/ASSETS.md) · [Exemple de téléchargement direct vérifié](https://raw.githubusercontent.com/FindPrint/TLog-Research-Archive/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S17-S23_audit.zip).
+
+État indexé dans l'archive S67 : outcome_not_reverified (qualification historique; pas un nouveau verdict).
+Reproductibilité indexée : not_full_replay_in_public_refactor.
+
+## Rapports et provenance
+
+Liens vers un document lisible directement lorsqu’une copie publique exacte existe. Pour un document conservé dans une archive, le lien ouvre le ZIP épinglé et la colonne indique son membre. Les notes cumulatives peuvent être partagées entre campagnes.
+
+|Rapport / chemin membre|Qualification|SHA-256|
+|---|---|---|
+|[S23_payloads/resultat_s22_fiabilite_RAPPORT.md](rapports/01_d133b04c08_resultat_s22_fiabilite_RAPPORT.md)|copie publique exacte vérifiée|d133b04c0832463e5564e1bac960f95ed4efbd910861276760e2b52395027c43|
+|[S23_payloads/resultat_s22_ising_classique_REPORT.md](rapports/02_d3b949ab50_resultat_s22_ising_classique_REPORT.md)|copie publique exacte vérifiée|d3b949ab501f56fd19e8243e0d0bcb4c5b082d802c3911d1e1f488537cf634fc|
+|[S23_payloads/resultat_s22_ising_quantique_README.md](rapports/03_6244ef5205_resultat_s22_ising_quantique_README.md)|copie publique exacte vérifiée|6244ef5205afc5de679f4dbeba4046a9583da3e30a9122690a4b0f8d918b0a91|
+|[S23_payloads/resultat_s22_root_REPORT_S22.md](rapports/04_80b43f5569_resultat_s22_root_REPORT_S22.md)|copie publique exacte vérifiée|80b43f5569c039757786147ca2a18353043d6c4c2b1d1a0777051d2d554a33d0|
+|[TLog_Recherche_Notes_Cumulatives_S45_Public.md](../S45/TLog_Recherche_Notes_Cumulatives_S45_Public.md)|copie suivie exacte (SHA256)|758bdc451a873e77585f6ebc44bf9e3580e186bc092c8e74412e88915d9e7808|
+
+## Archives et empreintes
+
+|Fichier|Octets|SHA-256|Vérification de cette session|
+|---|---:|---|---|
+|[Historique_F25_S17-S23_audit.zip](https://raw.githubusercontent.com/FindPrint/TLog-Research-Archive/efae97b02e8db79891c33d49a8e00188cff0c6e1/Historique_F25_S17-S23_audit.zip)|1233532|54f03e40926b4ed86bb0a5777ef64923dd749367e33fadedb11df8ac0ed2d9a4|Octets vérifiés (CRC si ZIP)|
+
+**Limite :** les éléments originaux privés et les données exclues de la publication historique ne sont ni réintroduits ni présumés disponibles. Ce dossier est une porte d’entrée, pas une nouvelle archive d’expérience. Le SHA permet de comparer les copies ; en cas de doute, utiliser l’archive épinglée.
