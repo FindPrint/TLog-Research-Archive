@@ -23,3 +23,7 @@ La vérification distante de V3.4.2 publiée reste strictement inchangée, ainsi
 ## S102 — candidat V3.4.4
 
 Ajout d’un troisième job indépendant, pour éviter d’empiler une troisième suite complète dans le délai du job historique existant. Le contrôle S102 lit le fichier versionné exact depuis le checkout, le copie dans un dossier isolé et conserve les mêmes vérifications de sceau et de JSON strict. PR et main : 229 tests unifiés ; tag et lancement manuel : aussi 49 tests natifs, soit 278 au total. Les deux jobs antérieurs (S45, V3.4.2 et V3.4.3) restent inchangés, ainsi que le verrou des dépendances. Aucune validation physique implicite.
+
+## S103 — candidat V3.4.5
+
+Job isolé supplémentaire, sans modification des trois jobs précédents et du verrou des dépendances. Source versionnée relue dans un dossier isolé ; vérifications de sceau, JSON strict, option SVG contrôlée par l’autotest H8. PR et main : 230 tests unifiés ; tag et déclenchement manuel : également 49 natifs, soit 279. Les essais visuels externes et de parité CLI sont archivés séparément.

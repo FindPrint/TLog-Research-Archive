@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/264ea55f65f0/s103/A/test_svg_export.py", line 233, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/264ea55f65f0/s103/A/test_svg_export.py", line 163, in main
+    chk('alias_parity',replay==b)
+  File "/workspace/scratch/264ea55f65f0/s103/A/test_svg_export.py", line 12, in chk
+    assert yes,key
+           ^^^
+AssertionError: alias_parity

@@ -1,0 +1,30 @@
+{
+  "added": [
+    "_h8_svg_pages",
+    "_h8_svg_preflight",
+    "_h8_svg_publish"
+  ],
+  "candidate_sha256": "7a657beec5365b9857c5ba56c184794f0c4c011adf23f1cfa1700503091e2ead",
+  "changed": [
+    "h8_cli",
+    "h8_selftest",
+    "v25_manifest",
+    "v30_capabilities"
+  ],
+  "counts": {
+    "byte_parity": 1,
+    "canonical_hash_checks": 2,
+    "cli_checks": 12,
+    "fields_present": 29,
+    "immutability_checks": 5,
+    "named_support_present": 10,
+    "parent_numeric_parity": 1,
+    "refusal_checks": 9,
+    "svg_pages": 13,
+    "xml_nodes": 8893
+  },
+  "new_defs": 393,
+  "old_defs": 390,
+  "physical_certified": false,
+  "report_digest_scope": "CANONICAL_UTF8_LF_STRICT_JSON_SORT_KEYS_INDENT_2"
+}

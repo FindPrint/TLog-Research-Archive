@@ -1,0 +1,51 @@
+PASS formule_tlog_ref4
+PASS formule_tlog_neg
+PASS scale_tension_power_law
+PASS nan_refus_sans_compaction
+PASS clause_b_sinus_2005_A2 — (9, (2, 1.1498701272154095))
+PASS clause_b_m3_sans_repli — 1.122985698958209
+PASS clause_b_temoin_D — (2, 1.1526907950241518)
+PASS bruit_blanc_sans_plateau — None
+PASS lorenz_plateau_A2 — (4, 1.9890584142011105)
+PASS cube_3D_debiaise — (2.933, 2.991)
+PASS cube_4D_debiaise — (3.906, 3.837)
+PASS iaaft_spectre — 1.0
+PASS iaaft_marginales
+PASS resultante_non_moyenne
+PASS contradiction_nommee
+PASS c4_gate_bruit_blanc_non_powerlaw — NON_APPLICABLE_NON_POWERLAW
+PASS voie1_aveuglement
+PASS exclusions_nommees
+PASS p_c3_bilateral_sym
+PASS p_c3_bilateral_extreme
+PASS axe_externe_memoire_pas_injecte — SOLIDE (5.2331s)
+PASS determinisme_voie2 — 4f60ad83ea40
+PASS sinusoide_non_bloquee_par_c4 — ('NON_APPLICABLE_NON_POWERLAW', 'saturation')
+PASS lorenz_non_bloque_par_c4 — ('NON_APPLICABLE_NON_POWERLAW', 'saturation')
+PASS hurst_bm_dfa_corrige — 0.482
+PASS spectral_dim_sinus_none_info_preserved
+PASS axe_externe_block_permute_bh — 0.06666666666666667
+PASS axe_v22_exhaustif_eq_bruteforce — (0.442089, 0.442089, 81)
+PASS axe_v22_d_signe_direction — (1.804, -2.115)
+PASS axe_v22_topk_sparse — (0.232, 2.663)
+PASS axe_v22_top_fluxes_nommes — [('down', -2.12), ('up', 1.8)]
+PASS axe_v23_tie_safe — (0.5, 0.75, 1.0)
+PASS axe_v23_densite_flag_et_correction — (0.502, 0.501, 0.5, 9.06)
+PASS axe_v23_edge_flag — (8.0, True, True)
+PASS axe_v23_plateau_metrics — (0.066, 0.045, 1.34)
+PASS axe_v23_scan_local_sparse — (0.701, 2.764, 0.12)
+PASS axe_v23_surrogate_lisse — 0.87
+PASS axe_v23_hygiene_flux — ['chiF_per_site', 'gap']
+PASS axe_v23_axe_externe_complet — ('SOLIDE', 'SOLIDE', 0.5)
+PASS axe_v23_non_evaluable — (0, 'NON_EVALUABLE', 'NON_EVALUABLE')
+PASS axe_v23_flux_constant — (1.831, 0.0)
+PASS axe_v23_grille_tres_dense — (0.5, 99.3, 0.0)
+PASS axe_v23_edge_flag_haut — (92.0, 'haut')
+PASS voie2_cloud_double_analyse_echelle — (1.18, 3.62)
+PASS voie2_cloud_sous_echantillonnage_parallele — ([3.3021034284576114, 3.846410662510735], True)
+PASS v24_logistique_500_plateau_corrige — (1, (2, 1.0292438552952534))
+PASS v24_henon_500_plateau_corrige — (1, (2, 1.179621580152173))
+PASS v24_eckmann_ruelle_filtre_faux_plateau — None
+PASS v24_axe_default_smooth_surrogate_no_fp — 0
+
+49/49 auto-tests verts en 222.69s
