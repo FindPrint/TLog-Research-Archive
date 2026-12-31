@@ -1,0 +1,4 @@
+# S34 – intégrité du parent et du moteur
+Parent S33 SHA-256 52bf7d9ca3d91741e3dcb6e986af602fb24e050206e204d9f29c584871abc40f, 386406807 octets, 5498 entrées uniques, 5497 empreintes et tous CRC vérifiés. 76 manifestes et gels imbriqués (y compris top), 28220 vérifications avec chevauchements, aucune anomalie. Les 57 fichiers de la structure du monolithe vérifiés.
+V2.5.4 autonome SHA-256 631850f0cb1fb7dc9686b13415a3ae63ba1b11ae8d11d889e30fdf44dcb0ab67, 1003882 octets, identique à l'archive. --verify théorie, sections et registre intactes; --doctor effectif. --selftest-all 49/49 natifs et 11/11 rapides; 288.663 secondes natif. Pas de changement au moteur, pas de garantie scientifique par les tests.
+Pour rejouer depuis racine extraite et ZIP parent séparé : python S34/verification/check_parent.py et python S28/architecture/TLog_V2_5_4_Pipeline_Universel.py --verify puis --selftest-all.

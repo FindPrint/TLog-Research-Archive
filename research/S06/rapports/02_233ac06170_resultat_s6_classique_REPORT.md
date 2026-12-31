@@ -1,0 +1,20 @@
+# F25-S6 — Ising classique, réplication des informations relationnelles
+## Plan et résultat numérique gelé
+Le modèle S5 est inchangé, SHA des paramètres 280369131760e1fa36a93caab50840d1e6a8ceb720d34406a66bb4058971378a, sources de caractéristiques et simulateur identiques. 1152/1152 anciennes prédictions S5 reproduites exactement. Nouvelle collecte 240 chaînes, 236.7 s, une configuration par graine indépendante. Focal L152 T2.265: 32 Wolff et 16 Metropolis; transfert L120/176 et quatre températures (2.14,2.265,2.30,2.50), 12/groupe taille/T/algorithme. Même union de N/4 spins et mêmes cibles physiques complètes (plus grande composante, taille pondérée, frontières). Aucun refit, seuil modifié ou clipping.
+ 
+Résultat préenregistré agrégé: RMSE cross .0796613→joint .0616788, réduction 22.5737% (IC95% 21.0580–24.2222%); ΔMSE −.00254165 (IC95% [−.00331002,−.00180332]). Toutes les sept portes numériques passent: focal Wolff32 +23.8836%, autres208 +21.5338%, critique144 +22.9676%, hors critique96 +21.0407%, tous leave-one-stratum-out ≥5% (minimum 21.5338%); pondération égale de chacune des 18 strates +22.0759%. Cependant seulement 111/240 cas et 6/18 strates gagnants. Le focal représente encore 46.87% de la réduction quadratique. Les deux cibles secondaires donnent +39.14% et +26.18% de gain RMSE; aucun résultat de découverte. 
+
+## Défaut physique majeur identifié par audit — résultat non validé à l'équilibre
+Le burn Wolff de 1024 flips de cluster, hérité de S5 et fixé avant le test, est nettement insuffisant pour les chaînes initialisées aléatoirement aux grandes tailles. Les 16 chaînes focales démarrées aléatoires ont E/N moyen −0.6501, |M|/N=.0430, plus grand domaine=.1938. Les 16 démarrées alignées ont E/N=−1.4267, |M|/N=.5599, plus grand domaine=.7710. Les 16 Metro ont E/N=−1.4340, |M|/N=.5779, domaine=.7802. L'écart E/N focal Wolff −.7766 entre initialisations dépasse très largement l'erreur-type inter-chaînes .01145. Ces configurations ne peuvent pas toutes représenter correctement l'équilibre à T2.265. Le protocole n'exigeait pas de filtre d'équilibre; **les portes purement numériques restent positives mais ne constituent pas une validation scientifique pour des données d'équilibre.**
+
+Sensibilité post-hoc, ajoutée après constat du défaut, sans modifier les critères:
+- Wolff initial aléatoire64: gain +23.3549%.
+- Wolff initial aligné64: gain −3.0130% (aggravation).
+- Metro112: gain −4.4789% (aggravation).
+- Exclusion de toutes les chaînes Wolff initialisées aléatoires (176 restantes): .0145482→.0151159, gain −3.9022%, IC95% [−8.8501%,+.3528%].
+- 16 Wolff focal aléatoires: gain +23.9760%, 16/16 gagnants, .205762→.156428. 16 focal alignés: .011979→.011942, gain +.3108%, IC95% [−13.9974%,+7.4757%].
+ 
+Le gain est donc surtout un effet de configurations transitoires, pas une extension généralisable en équilibre. L'absence d'écart d'initialisation ne prouverait d'ailleurs pas l'équilibration. L'hypothèse de complémentarité peut être testée spécifiquement sur systèmes de relaxation hors équilibre, mais le temps Monte Carlo de Wolff n'est pas une dynamique physique. Topologie comprimée reste hypothétique entre sites non observés; verdict à réserver à ce banc.
+
+## Audit et suite
+240/240 hashes distincts, énergie/aimantation/bonds vérifiés et invariances de la cible; six rejeux binaires/physiques/caractéristiques/vérité exacts. 210/240 configurations ont un domaine enroulé; ce dernier n'est pas la cible binaire de classification. Diagnostics par strate et initialisation conservés avec moyennes et erreurs-types, et amplitudes standardisées selon le train S5 (joint max |z|=15.96, 11.67% de cas >4 écarts-types au moins sur une coordonnée). Aucune exclusion dans le résultat primaire. Le prochain test doit préfixer un échauffement suffisant vérifié par comparaisons indépendantes entre chaînes chaudes/froides, estimées autocorrélations et ESS sur énergie/aimantation; évaluer seulement après qualification indépendante des chaînes. Ni TLog historique ni nouvelle phase ne sont validés.

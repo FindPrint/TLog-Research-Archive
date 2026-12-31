@@ -1,3 +1,7 @@
+# S99 — 31 décembre 2026
+
+S99 — Couplage renormalisé Ising 2D–5D, métrologie exacte et comparaison des flots. Pas de confirmation universelle de R=4; le flot commun est insuffisant sur ces tailles. Audit indépendant du simulateur et provenance S01–S69. V3.4.2 et théorie intactes. [Rapport](research/S99/README_S99.md) · [Archives](research/S99/ASSETS.md) · [Historique S01–S69](HISTORIQUE.md). Aucun original privé ni données individuelles redistribués.
+
 # S98 — 31 décembre 2026
 
 S98 — Résultats mathématiques conditionnels, falsification du flot et qualification des flux. R=4 non démontrée : un modèle incorrect peut fournir un R précis mais biaisé. V3.4.2 et texte original inchangés. Aucun certificat physique; résultats négatifs conservés. [Rapport](research/S98/README_S98.md) · [Archives](research/S98/ASSETS.md). Aucune source externe privée ni donnée individuelle redistribuée.
