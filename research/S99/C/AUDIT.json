@@ -1,0 +1,1138 @@
+{
+  "acquisition": [
+    {
+      "D": 2,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "decimated",
+      "raw_cross4_uninterpreted": 0,
+      "status_changed": 0
+    },
+    {
+      "D": 2,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "permuted",
+      "raw_cross4_uninterpreted": 0,
+      "status_changed": 0
+    },
+    {
+      "D": 2,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "quantized",
+      "raw_cross4_uninterpreted": 0,
+      "status_changed": 0
+    },
+    {
+      "D": 2,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 2,
+      "numeric_comparable": 27,
+      "operation": "sign_reversed",
+      "raw_cross4_uninterpreted": 0,
+      "status_changed": 0
+    },
+    {
+      "D": 3,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 26,
+      "numeric_comparable": 27,
+      "operation": "decimated",
+      "raw_cross4_uninterpreted": 1,
+      "status_changed": 0
+    },
+    {
+      "D": 3,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "permuted",
+      "raw_cross4_uninterpreted": 2,
+      "status_changed": 0
+    },
+    {
+      "D": 3,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "quantized",
+      "raw_cross4_uninterpreted": 0,
+      "status_changed": 0
+    },
+    {
+      "D": 3,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 2,
+      "numeric_comparable": 27,
+      "operation": "sign_reversed",
+      "raw_cross4_uninterpreted": 0,
+      "status_changed": 0
+    },
+    {
+      "D": 4,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "decimated",
+      "raw_cross4_uninterpreted": 3,
+      "status_changed": 0
+    },
+    {
+      "D": 4,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "permuted",
+      "raw_cross4_uninterpreted": 4,
+      "status_changed": 0
+    },
+    {
+      "D": 4,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "quantized",
+      "raw_cross4_uninterpreted": 1,
+      "status_changed": 0
+    },
+    {
+      "D": 4,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 2,
+      "numeric_comparable": 27,
+      "operation": "sign_reversed",
+      "raw_cross4_uninterpreted": 0,
+      "status_changed": 0
+    },
+    {
+      "D": 5,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "decimated",
+      "raw_cross4_uninterpreted": 2,
+      "status_changed": 0
+    },
+    {
+      "D": 5,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 24,
+      "numeric_comparable": 27,
+      "operation": "permuted",
+      "raw_cross4_uninterpreted": 4,
+      "status_changed": 0
+    },
+    {
+      "D": 5,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 24,
+      "numeric_comparable": 27,
+      "operation": "quantized",
+      "raw_cross4_uninterpreted": 2,
+      "status_changed": 0
+    },
+    {
+      "D": 5,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 2,
+      "numeric_comparable": 27,
+      "operation": "sign_reversed",
+      "raw_cross4_uninterpreted": 0,
+      "status_changed": 0
+    }
+  ],
+  "checks": {
+    "29_fields": 540,
+    "MAE": 72,
+    "duel_gate": 54,
+    "exact_replay": 7,
+    "expected_size": 4,
+    "freeze": 5,
+    "gain": 54,
+    "gap_refusal_all29": 4,
+    "iaaft_numeric_qualification": 76,
+    "phy_atlas_size": 1,
+    "sha_independent": 60,
+    "signed_physical_delta": 2872,
+    "special_fourD": 1,
+    "target_ESS": 56,
+    "three_sources": 180,
+    "typed_no_nan": 15660,
+    "windows": 60
+  },
+  "gates": {
+    "BASE_29": false,
+    "BASE_C2": false,
+    "BASE_C3": false,
+    "BASE_C5": false,
+    "BASE_C6": false,
+    "BASE_SIGN": false
+  },
+  "iaaft": [
+    {
+      "D": 2,
+      "comparable_fields": 27,
+      "descriptive_ranges": {
+        "BoxCounting": {
+          "n_comparable": 19,
+          "null_max": 1.0241323848252857,
+          "null_min": 0.9920985488866431,
+          "observed": 1.0027741352115314,
+          "outside_min_max": false
+        },
+        "CorrelationD2": {
+          "n_comparable": 19,
+          "null_max": 4.315253286895332,
+          "null_min": 3.473366103885876,
+          "observed": 4.069569987986784,
+          "outside_min_max": false
+        },
+        "DFA_Dim": {
+          "n_comparable": 19,
+          "null_max": 1.3565576910430177,
+          "null_min": 1.2823944947322703,
+          "observed": 1.316272448694727,
+          "outside_min_max": false
+        },
+        "FisherInfo": {
+          "n_comparable": 19,
+          "null_max": 0.28637309739112665,
+          "null_min": 0.28637309739112665,
+          "observed": 0.28637309739112665,
+          "outside_min_max": false
+        },
+        "GraphDimension": {
+          "n_comparable": 19,
+          "null_max": 1.2852275936451751,
+          "null_min": 1.0645935897850816,
+          "observed": 1.0658895902965568,
+          "outside_min_max": false
+        },
+        "Higuchi": {
+          "n_comparable": 19,
+          "null_max": 1.966833689169909,
+          "null_min": 1.9446559770592635,
+          "observed": 1.9441609933337825,
+          "outside_min_max": true
+        },
+        "Hurst": {
+          "n_comparable": 19,
+          "null_max": 0.7176055052677297,
+          "null_min": 0.6434423089569823,
+          "observed": 0.683727551305273,
+          "outside_min_max": false
+        },
+        "HurstRS_Raw": {
+          "n_comparable": 19,
+          "null_max": 0.6909395753967051,
+          "null_min": 0.6272778620297907,
+          "observed": 0.6900937344166804,
+          "outside_min_max": false
+        },
+        "InformationD1": {
+          "n_comparable": 19,
+          "null_max": 4.292909542074302,
+          "null_min": 4.045576076933056,
+          "observed": 4.157344024345213,
+          "outside_min_max": false
+        },
+        "Katz": {
+          "n_comparable": 19,
+          "null_max": 1.078456234749793,
+          "null_min": 1.0749988757642586,
+          "observed": 1.0752882889902315,
+          "outside_min_max": false
+        },
+        "LZ76_Witness": {
+          "n_comparable": 19,
+          "null_max": 1.15625,
+          "null_min": 1.03125,
+          "observed": 1.0,
+          "outside_min_max": true
+        },
+        "LevinaBickel": {
+          "n_comparable": 19,
+          "null_max": 2.614301720721889,
+          "null_min": 2.161728062286335,
+          "observed": 2.410652341264823,
+          "outside_min_max": false
+        },
+        "LocalPCA": {
+          "n_comparable": 19,
+          "null_max": 5.0,
+          "null_min": 5.0,
+          "observed": 5.0,
+          "outside_min_max": false
+        },
+        "MFA_Dim": {
+          "n_comparable": 19,
+          "null_max": 6.0,
+          "null_min": 5.0,
+          "observed": 6.0,
+          "outside_min_max": false
+        },
+        "MaxLyapunov": {
+          "n_comparable": 19,
+          "null_max": 0.08867347008316837,
+          "null_min": 0.062461767866243335,
+          "observed": 0.07926648249589621,
+          "outside_min_max": false
+        },
+        "MultifractalDeltaAlpha": {
+          "n_comparable": 19,
+          "null_max": 1.2883220246118952,
+          "null_min": 0.027307889775347594,
+          "observed": 0.5863267260938059,
+          "outside_min_max": false
+        },
+        "PCAIntrinsic95": {
+          "n_comparable": 19,
+          "null_max": 5.584418663663895,
+          "null_min": 5.5508846966103205,
+          "observed": 5.576229614198617,
+          "outside_min_max": false
+        },
+        "PermutationEntropy": {
+          "n_comparable": 19,
+          "null_max": 0.9987204822892373,
+          "null_min": 0.9884065117811993,
+          "observed": 0.9988771838928425,
+          "outside_min_max": true
+        },
+        "Petrosian": {
+          "n_comparable": 19,
+          "null_max": 1.0436366352323851,
+          "null_min": 1.0404564724900704,
+          "observed": 1.044123047373636,
+          "outside_min_max": true
+        },
+        "SampleEn": {
+          "n_comparable": 19,
+          "null_max": 1.4419747461534478,
+          "null_min": 1.2520199344054548,
+          "observed": 1.3471467714356193,
+          "outside_min_max": false
+        },
+        "Sevcik": {
+          "n_comparable": 19,
+          "null_max": 1.7228204243415606,
+          "null_min": 1.714674709860424,
+          "observed": 1.7137500191776223,
+          "outside_min_max": true
+        },
+        "SingularityFmax": {
+          "n_comparable": 19,
+          "null_max": 1.0694222508906857,
+          "null_min": 0.9808129426432487,
+          "observed": 0.9861913180078764,
+          "outside_min_max": false
+        },
+        "SpectralBeta": {
+          "n_comparable": 19,
+          "null_max": 0.9429011348566839,
+          "null_min": 0.13986350604466843,
+          "observed": -0.03676445015104214,
+          "outside_min_max": true
+        },
+        "SpectralDimensionBruteInfo": {
+          "n_comparable": 19,
+          "null_max": 2.4300682469776658,
+          "null_min": 2.028549432571658,
+          "observed": 2.5183822250755212,
+          "outside_min_max": true
+        },
+        "SpectralR2": {
+          "n_comparable": 19,
+          "null_max": 0.22320339861104355,
+          "null_min": 0.005792973067563878,
+          "observed": 0.00029180826464159093,
+          "outside_min_max": true
+        },
+        "TwoNN": {
+          "n_comparable": 19,
+          "null_max": 4.112172649835547,
+          "null_min": 3.04561423257772,
+          "observed": 3.5806417635097323,
+          "outside_min_max": false
+        },
+        "VisibilityGraph": {
+          "n_comparable": 19,
+          "null_max": 2.1550802656262458,
+          "null_min": 1.5049185322813574,
+          "observed": 2.211683725851152,
+          "outside_min_max": true
+        }
+      },
+      "n_surrogates_qualified": 19,
+      "outside_numeric_range": 9
+    },
+    {
+      "D": 3,
+      "comparable_fields": 27,
+      "descriptive_ranges": {
+        "BoxCounting": {
+          "n_comparable": 19,
+          "null_max": 1.0137549752293427,
+          "null_min": 0.9933038580228265,
+          "observed": 0.9798206276089433,
+          "outside_min_max": true
+        },
+        "CorrelationD2": {
+          "n_comparable": 19,
+          "null_max": 4.19340586581686,
+          "null_min": 3.485808756596073,
+          "observed": 3.9363549288449797,
+          "outside_min_max": false
+        },
+        "DFA_Dim": {
+          "n_comparable": 19,
+          "null_max": 1.399840955288194,
+          "null_min": 1.29102923065805,
+          "observed": 1.3813321288697082,
+          "outside_min_max": false
+        },
+        "FisherInfo": {
+          "n_comparable": 19,
+          "null_max": 0.31616616279659876,
+          "null_min": 0.31616616279659876,
+          "observed": 0.31616616279659876,
+          "outside_min_max": false
+        },
+        "GraphDimension": {
+          "n_comparable": 19,
+          "null_max": 1.345735383791577,
+          "null_min": 0.9523129497731626,
+          "observed": 1.1577491242204996,
+          "outside_min_max": false
+        },
+        "Higuchi": {
+          "n_comparable": 19,
+          "null_max": 1.9859426516511738,
+          "null_min": 1.968523287371281,
+          "observed": 1.963179299226481,
+          "outside_min_max": true
+        },
+        "Hurst": {
+          "n_comparable": 19,
+          "null_max": 0.70897076934195,
+          "null_min": 0.6001590447118059,
+          "observed": 0.6186678711302918,
+          "outside_min_max": false
+        },
+        "HurstRS_Raw": {
+          "n_comparable": 19,
+          "null_max": 0.7732321308033345,
+          "null_min": 0.6556454086221478,
+          "observed": 0.6702704663183382,
+          "outside_min_max": false
+        },
+        "InformationD1": {
+          "n_comparable": 19,
+          "null_max": 4.336658513269522,
+          "null_min": 3.9884793775005396,
+          "observed": 4.2369781716853785,
+          "outside_min_max": false
+        },
+        "Katz": {
+          "n_comparable": 19,
+          "null_max": 1.089756426501701,
+          "null_min": 1.0863169292324488,
+          "observed": 1.083712826580701,
+          "outside_min_max": true
+        },
+        "LZ76_Witness": {
+          "n_comparable": 19,
+          "null_max": 1.1875,
+          "null_min": 1.0,
+          "observed": 1.125,
+          "outside_min_max": false
+        },
+        "LevinaBickel": {
+          "n_comparable": 19,
+          "null_max": 4.29374991909438,
+          "null_min": 3.7730403530470737,
+          "observed": 3.6435079304343465,
+          "outside_min_max": true
+        },
+        "LocalPCA": {
+          "n_comparable": 19,
+          "null_max": 5.0,
+          "null_min": 5.0,
+          "observed": 5.0,
+          "outside_min_max": false
+        },
+        "MFA_Dim": {
+          "n_comparable": 19,
+          "null_max": 6.0,
+          "null_min": 5.0,
+          "observed": 6.0,
+          "outside_min_max": false
+        },
+        "MaxLyapunov": {
+          "n_comparable": 19,
+          "null_max": 0.07007148449897488,
+          "null_min": 0.05112690115176307,
+          "observed": 0.051695792383542466,
+          "outside_min_max": false
+        },
+        "MultifractalDeltaAlpha": {
+          "n_comparable": 19,
+          "null_max": 0.33997388476755974,
+          "null_min": 0.03508308152283102,
+          "observed": 0.15789360201512692,
+          "outside_min_max": false
+        },
+        "PCAIntrinsic95": {
+          "n_comparable": 19,
+          "null_max": 5.628963647582934,
+          "null_min": 5.589781355323273,
+          "observed": 5.62130474718132,
+          "outside_min_max": false
+        },
+        "PermutationEntropy": {
+          "n_comparable": 19,
+          "null_max": 0.9994457509603711,
+          "null_min": 0.9850840688594654,
+          "observed": 0.9960403644968755,
+          "outside_min_max": false
+        },
+        "Petrosian": {
+          "n_comparable": 19,
+          "null_max": 1.0463026782584106,
+          "null_min": 1.0414384236839966,
+          "observed": 1.0414384236839966,
+          "outside_min_max": false
+        },
+        "SampleEn": {
+          "n_comparable": 19,
+          "null_max": 2.127265988729309,
+          "null_min": 1.8166570208497823,
+          "observed": 1.771193191646578,
+          "outside_min_max": true
+        },
+        "Sevcik": {
+          "n_comparable": 19,
+          "null_max": 1.7005248424741357,
+          "null_min": 1.6919883482435765,
+          "observed": 1.680816834783559,
+          "outside_min_max": true
+        },
+        "SingularityFmax": {
+          "n_comparable": 19,
+          "null_max": 1.1705321487443445,
+          "null_min": 0.9889920106640666,
+          "observed": 0.9891058941951492,
+          "outside_min_max": false
+        },
+        "SpectralBeta": {
+          "n_comparable": 19,
+          "null_max": 0.356046704049568,
+          "null_min": -0.38581973027662786,
+          "observed": -0.11228262224133492,
+          "outside_min_max": false
+        },
+        "SpectralDimensionBruteInfo": {
+          "n_comparable": 19,
+          "null_max": 2.692909865138314,
+          "null_min": 2.321976647975216,
+          "observed": 2.5561413111206677,
+          "outside_min_max": false
+        },
+        "SpectralR2": {
+          "n_comparable": 19,
+          "null_max": 0.037425226545190426,
+          "null_min": 1.3659876129334947e-05,
+          "observed": 0.002705474316863965,
+          "outside_min_max": false
+        },
+        "TwoNN": {
+          "n_comparable": 19,
+          "null_max": 6.069919847551489,
+          "null_min": 3.7612108386603653,
+          "observed": 5.297429967648611,
+          "outside_min_max": false
+        },
+        "VisibilityGraph": {
+          "n_comparable": 19,
+          "null_max": 2.1701736529587072,
+          "null_min": 1.620306665277421,
+          "observed": 1.6382693560993749,
+          "outside_min_max": false
+        }
+      },
+      "n_surrogates_qualified": 19,
+      "outside_numeric_range": 6
+    },
+    {
+      "D": 4,
+      "comparable_fields": 27,
+      "descriptive_ranges": {
+        "BoxCounting": {
+          "n_comparable": 19,
+          "null_max": 1.0126114433663307,
+          "null_min": 0.9934704247267981,
+          "observed": 0.9176671761631177,
+          "outside_min_max": true
+        },
+        "CorrelationD2": {
+          "n_comparable": 19,
+          "null_max": 4.476757213873213,
+          "null_min": 4.111466365679674,
+          "observed": 3.37549872200412,
+          "outside_min_max": true
+        },
+        "DFA_Dim": {
+          "n_comparable": 19,
+          "null_max": 1.479973927807828,
+          "null_min": 1.3990048894013087,
+          "observed": 1.4422137278641127,
+          "outside_min_max": false
+        },
+        "FisherInfo": {
+          "n_comparable": 19,
+          "null_max": 0.34475618272598074,
+          "null_min": 0.34475618272598074,
+          "observed": 0.34475618272598074,
+          "outside_min_max": false
+        },
+        "GraphDimension": {
+          "n_comparable": 19,
+          "null_max": 1.3313365929167655,
+          "null_min": 0.8703925800416239,
+          "observed": 0.7200881521208802,
+          "outside_min_max": true
+        },
+        "Higuchi": {
+          "n_comparable": 19,
+          "null_max": 1.999474509805004,
+          "null_min": 1.9832866028177738,
+          "observed": 1.9428674294838382,
+          "outside_min_max": true
+        },
+        "Hurst": {
+          "n_comparable": 19,
+          "null_max": 0.6009951105986913,
+          "null_min": 0.5200260721921719,
+          "observed": 0.5577862721358873,
+          "outside_min_max": false
+        },
+        "HurstRS_Raw": {
+          "n_comparable": 19,
+          "null_max": 0.6627591429001909,
+          "null_min": 0.5565432590940629,
+          "observed": 0.584815600909227,
+          "outside_min_max": false
+        },
+        "InformationD1": {
+          "n_comparable": 19,
+          "null_max": 4.444641266333604,
+          "null_min": 4.168541513697186,
+          "observed": 3.8279222440767704,
+          "outside_min_max": true
+        },
+        "Katz": {
+          "n_comparable": 19,
+          "null_max": 1.0883341051592494,
+          "null_min": 1.084868176458518,
+          "observed": 1.076616824615177,
+          "outside_min_max": true
+        },
+        "LZ76_Witness": {
+          "n_comparable": 19,
+          "null_max": 1.1875,
+          "null_min": 1.03125,
+          "observed": 1.03125,
+          "outside_min_max": false
+        },
+        "LevinaBickel": {
+          "n_comparable": 19,
+          "null_max": 4.965653086139219,
+          "null_min": 4.431579795705181,
+          "observed": 3.5386930350400667,
+          "outside_min_max": true
+        },
+        "LocalPCA": {
+          "n_comparable": 19,
+          "null_max": 6.0,
+          "null_min": 5.0,
+          "observed": 5.0,
+          "outside_min_max": false
+        },
+        "MFA_Dim": {
+          "n_comparable": 19,
+          "null_max": 6.0,
+          "null_min": 5.0,
+          "observed": 6.0,
+          "outside_min_max": false
+        },
+        "MaxLyapunov": {
+          "n_comparable": 19,
+          "null_max": 0.06518355671723859,
+          "null_min": 0.0487093287697631,
+          "observed": 0.07071018389527788,
+          "outside_min_max": true
+        },
+        "MultifractalDeltaAlpha": {
+          "n_comparable": 19,
+          "null_max": 0.23450470640870136,
+          "null_min": 0.017921034428711735,
+          "observed": 0.9425007650777544,
+          "outside_min_max": true
+        },
+        "PCAIntrinsic95": {
+          "n_comparable": 19,
+          "null_max": 5.560431378791475,
+          "null_min": 5.528049033830945,
+          "observed": 5.539976379648488,
+          "outside_min_max": false
+        },
+        "PermutationEntropy": {
+          "n_comparable": 19,
+          "null_max": 0.9990943875352006,
+          "null_min": 0.9835625235625576,
+          "observed": 0.9839682441403663,
+          "outside_min_max": false
+        },
+        "Petrosian": {
+          "n_comparable": 19,
+          "null_max": 1.0436366352323851,
+          "null_min": 1.0392246774571252,
+          "observed": 1.0374919372300675,
+          "outside_min_max": true
+        },
+        "SampleEn": {
+          "n_comparable": 19,
+          "null_max": 2.3025850929940455,
+          "null_min": 1.9075912847531766,
+          "observed": 1.1286333049229675,
+          "outside_min_max": true
+        },
+        "Sevcik": {
+          "n_comparable": 19,
+          "null_max": 1.6886352767510402,
+          "null_min": 1.6812116200766973,
+          "observed": 1.6443297376795392,
+          "outside_min_max": true
+        },
+        "SingularityFmax": {
+          "n_comparable": 19,
+          "null_max": 1.0398530599193458,
+          "null_min": 0.9814970317359143,
+          "observed": 0.9757769202328292,
+          "outside_min_max": true
+        },
+        "SpectralBeta": {
+          "n_comparable": 19,
+          "null_max": 0.3747913910587828,
+          "null_min": -0.3422561759408784,
+          "observed": -0.21683994112530613,
+          "outside_min_max": false
+        },
+        "SpectralDimensionBruteInfo": {
+          "n_comparable": 19,
+          "null_max": 2.6711280879704393,
+          "null_min": 2.3126043044706086,
+          "observed": 2.608419970562653,
+          "outside_min_max": false
+        },
+        "SpectralR2": {
+          "n_comparable": 19,
+          "null_max": 0.05411931471002551,
+          "null_min": 9.811966527495386e-06,
+          "observed": 0.009958369316293347,
+          "outside_min_max": false
+        },
+        "TwoNN": {
+          "n_comparable": 19,
+          "null_max": 5.765607337803427,
+          "null_min": 4.16869678253809,
+          "observed": 3.7939174356239915,
+          "outside_min_max": true
+        },
+        "VisibilityGraph": {
+          "n_comparable": 19,
+          "null_max": 2.2276071889126348,
+          "null_min": 1.5092721793435844,
+          "observed": 1.9384951227794012,
+          "outside_min_max": false
+        }
+      },
+      "n_surrogates_qualified": 19,
+      "outside_numeric_range": 14
+    },
+    {
+      "D": 5,
+      "comparable_fields": 27,
+      "descriptive_ranges": {
+        "BoxCounting": {
+          "n_comparable": 19,
+          "null_max": 1.015696948989114,
+          "null_min": 0.9934753993273392,
+          "observed": 0.8577303110059833,
+          "outside_min_max": true
+        },
+        "CorrelationD2": {
+          "n_comparable": 19,
+          "null_max": 4.433965930970307,
+          "null_min": 4.058451983053518,
+          "observed": 2.996415542238051,
+          "outside_min_max": true
+        },
+        "DFA_Dim": {
+          "n_comparable": 19,
+          "null_max": 1.3344313507890195,
+          "null_min": 1.2674056765654225,
+          "observed": 1.2661636482128564,
+          "outside_min_max": true
+        },
+        "FisherInfo": {
+          "n_comparable": 19,
+          "null_max": 0.34279834043167473,
+          "null_min": 0.34279834043167473,
+          "observed": 0.34279834043167473,
+          "outside_min_max": false
+        },
+        "GraphDimension": {
+          "n_comparable": 19,
+          "null_max": 1.3329613101013118,
+          "null_min": 0.8971014341106998,
+          "observed": 0.8234253222725377,
+          "outside_min_max": true
+        },
+        "Higuchi": {
+          "n_comparable": 19,
+          "null_max": 1.9861790283458758,
+          "null_min": 1.955702718939564,
+          "observed": 1.9074209158907076,
+          "outside_min_max": true
+        },
+        "Hurst": {
+          "n_comparable": 19,
+          "null_max": 0.7325943234345775,
+          "null_min": 0.6655686492109805,
+          "observed": 0.7338363517871436,
+          "outside_min_max": true
+        },
+        "HurstRS_Raw": {
+          "n_comparable": 19,
+          "null_max": 0.7012672863574336,
+          "null_min": 0.5925604117879825,
+          "observed": 0.5764293326944975,
+          "outside_min_max": true
+        },
+        "InformationD1": {
+          "n_comparable": 19,
+          "null_max": 4.41768651511467,
+          "null_min": 4.197625440662021,
+          "observed": 3.2764203086743042,
+          "outside_min_max": true
+        },
+        "Katz": {
+          "n_comparable": 19,
+          "null_max": 1.0841709517783835,
+          "null_min": 1.0814333310280637,
+          "observed": 1.0701760133193587,
+          "outside_min_max": true
+        },
+        "LZ76_Witness": {
+          "n_comparable": 19,
+          "null_max": 1.1875,
+          "null_min": 1.0,
+          "observed": 1.0625,
+          "outside_min_max": false
+        },
+        "LevinaBickel": {
+          "n_comparable": 19,
+          "null_max": 5.044560566171419,
+          "null_min": 4.2791279602384344,
+          "observed": 3.1145635335108772,
+          "outside_min_max": true
+        },
+        "LocalPCA": {
+          "n_comparable": 19,
+          "null_max": 6.0,
+          "null_min": 5.0,
+          "observed": 5.0,
+          "outside_min_max": false
+        },
+        "MFA_Dim": {
+          "n_comparable": 19,
+          "null_max": 6.0,
+          "null_min": 6.0,
+          "observed": 6.0,
+          "outside_min_max": false
+        },
+        "MaxLyapunov": {
+          "n_comparable": 19,
+          "null_max": 0.06334219901215801,
+          "null_min": 0.04448752228292653,
+          "observed": 0.08559217633775251,
+          "outside_min_max": true
+        },
+        "MultifractalDeltaAlpha": {
+          "n_comparable": 19,
+          "null_max": 0.23329318199615434,
+          "null_min": 0.019724265745614922,
+          "observed": 0.3654899234448552,
+          "outside_min_max": true
+        },
+        "PCAIntrinsic95": {
+          "n_comparable": 19,
+          "null_max": 5.623347584848562,
+          "null_min": 5.582312651434959,
+          "observed": 5.609541428460381,
+          "outside_min_max": false
+        },
+        "PermutationEntropy": {
+          "n_comparable": 19,
+          "null_max": 0.9997561423428974,
+          "null_min": 0.9836442193570758,
+          "observed": 0.9877171911592723,
+          "outside_min_max": false
+        },
+        "Petrosian": {
+          "n_comparable": 19,
+          "null_max": 1.0465439357037087,
+          "null_min": 1.0419282469434805,
+          "observed": 1.037987992515784,
+          "outside_min_max": true
+        },
+        "SampleEn": {
+          "n_comparable": 19,
+          "null_max": 2.3240912982150093,
+          "null_min": 1.9265338700921746,
+          "observed": 0.9300366527787902,
+          "outside_min_max": true
+        },
+        "Sevcik": {
+          "n_comparable": 19,
+          "null_max": 1.686776169063726,
+          "null_min": 1.6783574057728932,
+          "observed": 1.6272962100405337,
+          "outside_min_max": true
+        },
+        "SingularityFmax": {
+          "n_comparable": 19,
+          "null_max": 1.1884809390541298,
+          "null_min": 0.9798534892886672,
+          "observed": 0.9700408737388304,
+          "outside_min_max": true
+        },
+        "SpectralBeta": {
+          "n_comparable": 19,
+          "null_max": 0.5878130702422958,
+          "null_min": -0.242527265792171,
+          "observed": 0.24217222470796781,
+          "outside_min_max": false
+        },
+        "SpectralDimensionBruteInfo": {
+          "n_comparable": 19,
+          "null_max": 2.6212636328960857,
+          "null_min": 2.206093464878852,
+          "observed": 2.378913887646016,
+          "outside_min_max": false
+        },
+        "SpectralR2": {
+          "n_comparable": 19,
+          "null_max": 0.12006546212775138,
+          "null_min": 6.40991892231213e-06,
+          "observed": 0.014611231214773257,
+          "outside_min_max": false
+        },
+        "TwoNN": {
+          "n_comparable": 19,
+          "null_max": 5.913821198557115,
+          "null_min": 4.448225557251531,
+          "observed": 2.6246810879093347,
+          "outside_min_max": true
+        },
+        "VisibilityGraph": {
+          "n_comparable": 19,
+          "null_max": 2.175437526915221,
+          "null_min": 1.4758976421809247,
+          "observed": 1.861669049360416,
+          "outside_min_max": false
+        }
+      },
+      "n_surrogates_qualified": 19,
+      "outside_numeric_range": 17
+    }
+  ],
+  "n_checks": 19706,
+  "native_f3_macro": [
+    {
+      "D": 2,
+      "label_mismatches_numeric": 3,
+      "numeric_exact_equal_on_same_label": 5,
+      "numeric_shared_names": 26,
+      "same_estimand_label_unit": 23
+    },
+    {
+      "D": 3,
+      "label_mismatches_numeric": 3,
+      "numeric_exact_equal_on_same_label": 7,
+      "numeric_shared_names": 26,
+      "same_estimand_label_unit": 23
+    },
+    {
+      "D": 4,
+      "label_mismatches_numeric": 3,
+      "numeric_exact_equal_on_same_label": 5,
+      "numeric_shared_names": 26,
+      "same_estimand_label_unit": 23
+    },
+    {
+      "D": 5,
+      "label_mismatches_numeric": 3,
+      "numeric_exact_equal_on_same_label": 6,
+      "numeric_shared_names": 26,
+      "same_estimand_label_unit": 23
+    }
+  ],
+  "physical_size_cross_flux": {
+    "opposing": 1226,
+    "same_field_cross_flux_pairs": 2621
+  },
+  "physical_size_g4_byfield": {
+    "BoxCounting": {
+      "opposite": 45,
+      "same": 45
+    },
+    "CorrelationD2": {
+      "opposite": 40,
+      "same": 50
+    },
+    "DFA_Dim": {
+      "opposite": 40,
+      "same": 50
+    },
+    "FisherInfo": {
+      "opposite": 42,
+      "same": 48
+    },
+    "GraphDimension": {
+      "opposite": 54,
+      "same": 36
+    },
+    "Higuchi": {
+      "opposite": 46,
+      "same": 41
+    },
+    "Hurst": {
+      "opposite": 50,
+      "same": 40
+    },
+    "HurstRS_Raw": {
+      "opposite": 43,
+      "same": 47
+    },
+    "InformationD1": {
+      "opposite": 40,
+      "same": 50
+    },
+    "Katz": {
+      "opposite": 52,
+      "same": 38
+    },
+    "LZ76_Witness": {
+      "opposite": 33,
+      "same": 35
+    },
+    "LevinaBickel": {
+      "opposite": 34,
+      "same": 56
+    },
+    "LocalPCA": {
+      "opposite": 12,
+      "same": 27
+    },
+    "MFA_Dim": {
+      "opposite": 12,
+      "same": 19
+    },
+    "MaxLyapunov": {
+      "opposite": 34,
+      "same": 26
+    },
+    "MultifractalDeltaAlpha": {
+      "opposite": 50,
+      "same": 40
+    },
+    "PCAIntrinsic95": {
+      "opposite": 54,
+      "same": 36
+    },
+    "PermutationEntropy": {
+      "opposite": 49,
+      "same": 41
+    },
+    "Petrosian": {
+      "opposite": 43,
+      "same": 37
+    },
+    "SampleEn": {
+      "opposite": 32,
+      "same": 58
+    },
+    "Sevcik": {
+      "opposite": 58,
+      "same": 32
+    },
+    "SingularityFmax": {
+      "opposite": 42,
+      "same": 48
+    },
+    "SpectralBeta": {
+      "opposite": 52,
+      "same": 38
+    },
+    "SpectralDimension": {
+      "opposite": 1,
+      "same": 0
+    },
+    "SpectralDimensionBruteInfo": {
+      "opposite": 38,
+      "same": 52
+    },
+    "SpectralR2": {
+      "opposite": 52,
+      "same": 38
+    },
+    "TwoNN": {
+      "opposite": 40,
+      "same": 50
+    },
+    "VisibilityGraph": {
+      "opposite": 42,
+      "same": 48
+    }
+  },
+  "physical_size_g4_sign_agreement": {
+    "comparable": 2256,
+    "opposite": 1130,
+    "same": 1126
+  },
+  "physical_size_pair_counts": {
+    "descriptive_pairs": 32621,
+    "opposing_pairs": 16214,
+    "qualified_nonzero_fields": 2707
+  },
+  "qualified_cells": {
+    "CAL": {
+      "n": 12,
+      "total": 12
+    },
+    "HELD0": {
+      "n": 10,
+      "total": 12
+    },
+    "HELD1": {
+      "n": 10,
+      "total": 12
+    }
+  }
+}

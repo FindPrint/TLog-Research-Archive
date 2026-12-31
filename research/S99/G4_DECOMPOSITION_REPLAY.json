@@ -1,0 +1,135 @@
+{
+  "rows": [
+    {
+      "D": 2,
+      "L0": 8,
+      "L1": 20,
+      "binder_log_change": -0.09141181104495166,
+      "g4_0": 2.904611922985275,
+      "g4_1": 4.625493662402382,
+      "g4_log_change": 0.465283311038832,
+      "regime": "hot",
+      "status": "DESCRIPTIVE_EXACT_IDENTITY",
+      "xi_over_L_contribution": 0.5566951220837839
+    },
+    {
+      "D": 2,
+      "L0": 8,
+      "L1": 20,
+      "binder_log_change": -0.006449731784830881,
+      "g4_0": 2.1767856459533608,
+      "g4_1": 2.2085863944407294,
+      "g4_log_change": 0.014503355987153218,
+      "regime": "critical",
+      "status": "DESCRIPTIVE_EXACT_IDENTITY",
+      "xi_over_L_contribution": 0.02095308777198368
+    },
+    {
+      "D": 2,
+      "L0": 8,
+      "L1": 20,
+      "binder_log_change": 0.01982482091625115,
+      "g4_0": 1.5285791771236406,
+      "g4_1": 1.0195066367099705,
+      "g4_log_change": -0.40501984076535563,
+      "regime": "cold",
+      "status": "DESCRIPTIVE_EXACT_IDENTITY",
+      "xi_over_L_contribution": -0.42484466168160684
+    },
+    {
+      "D": 3,
+      "L0": 6,
+      "L1": 12,
+      "binder_log_change": -0.6219430850063548,
+      "g4_0": 9.520574044021771,
+      "g4_1": 16.654045465856154,
+      "g4_log_change": 0.5591980121089296,
+      "regime": "hot",
+      "status": "DESCRIPTIVE_EXACT_IDENTITY",
+      "xi_over_L_contribution": 1.181141097115284
+    },
+    {
+      "D": 3,
+      "L0": 6,
+      "L1": 12,
+      "binder_log_change": 0.00042487299438753734,
+      "g4_0": 5.561252561894023,
+      "g4_1": 5.0678445902150315,
+      "g4_log_change": -0.09290776673219373,
+      "regime": "critical",
+      "status": "DESCRIPTIVE_EXACT_IDENTITY",
+      "xi_over_L_contribution": -0.09333263972658057
+    },
+    {
+      "D": 3,
+      "L0": 6,
+      "L1": 12,
+      "binder_log_change": 0.12887866098527534,
+      "g4_0": 3.1481434319140256,
+      "g4_1": 0.8605858497773559,
+      "g4_log_change": -1.2969547933756864,
+      "regime": "cold",
+      "status": "DESCRIPTIVE_EXACT_IDENTITY",
+      "xi_over_L_contribution": -1.4258334543609616
+    },
+    {
+      "D": 4,
+      "regime": "hot",
+      "status": "NON_ESTIMABLE_ENDPOINT"
+    },
+    {
+      "D": 4,
+      "L0": 4,
+      "L1": 10,
+      "binder_log_change": -0.07983919313350156,
+      "g4_0": 8.826305918410903,
+      "g4_1": 5.91286642092601,
+      "g4_log_change": -0.4006058454560971,
+      "regime": "critical",
+      "status": "DESCRIPTIVE_EXACT_IDENTITY",
+      "xi_over_L_contribution": -0.3207666523225958
+    },
+    {
+      "D": 4,
+      "L0": 4,
+      "L1": 10,
+      "binder_log_change": 0.3111595923395147,
+      "g4_0": 4.362397894588895,
+      "g4_1": 0.07550584667463064,
+      "g4_log_change": -4.056567068329161,
+      "regime": "cold",
+      "status": "DESCRIPTIVE_EXACT_IDENTITY",
+      "xi_over_L_contribution": -4.367726660668676
+    },
+    {
+      "D": 5,
+      "regime": "hot",
+      "status": "NON_ESTIMABLE_ENDPOINT"
+    },
+    {
+      "D": 5,
+      "L0": 4,
+      "L1": 7,
+      "binder_log_change": -0.11866198106812767,
+      "g4_0": 9.240653169639321,
+      "g4_1": 4.283416487652013,
+      "g4_log_change": -0.7688616365658287,
+      "regime": "critical",
+      "status": "DESCRIPTIVE_EXACT_IDENTITY",
+      "xi_over_L_contribution": -0.6501996554977012
+    },
+    {
+      "D": 5,
+      "L0": 4,
+      "L1": 7,
+      "binder_log_change": 0.26943245018976675,
+      "g4_0": 1.5929483819273034,
+      "g4_1": 0.009932656539620575,
+      "g4_log_change": -5.077513937399434,
+      "regime": "cold",
+      "status": "DESCRIPTIVE_EXACT_IDENTITY",
+      "xi_over_L_contribution": -5.346946387589201
+    }
+  ],
+  "scope": "post-hoc algebra only; D enters g4 explicitly; not a new gate or independent data"
+}

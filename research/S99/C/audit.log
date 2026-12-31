@@ -1,0 +1,234 @@
+{
+  "acquisition": [
+    {
+      "D": 2,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "decimated",
+      "raw_cross4_uninterpreted": 0,
+      "status_changed": 0
+    },
+    {
+      "D": 2,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "permuted",
+      "raw_cross4_uninterpreted": 0,
+      "status_changed": 0
+    },
+    {
+      "D": 2,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "quantized",
+      "raw_cross4_uninterpreted": 0,
+      "status_changed": 0
+    },
+    {
+      "D": 2,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 2,
+      "numeric_comparable": 27,
+      "operation": "sign_reversed",
+      "raw_cross4_uninterpreted": 0,
+      "status_changed": 0
+    },
+    {
+      "D": 3,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 26,
+      "numeric_comparable": 27,
+      "operation": "decimated",
+      "raw_cross4_uninterpreted": 1,
+      "status_changed": 0
+    },
+    {
+      "D": 3,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "permuted",
+      "raw_cross4_uninterpreted": 2,
+      "status_changed": 0
+    },
+    {
+      "D": 3,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "quantized",
+      "raw_cross4_uninterpreted": 0,
+      "status_changed": 0
+    },
+    {
+      "D": 3,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 2,
+      "numeric_comparable": 27,
+      "operation": "sign_reversed",
+      "raw_cross4_uninterpreted": 0,
+      "status_changed": 0
+    },
+    {
+      "D": 4,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "decimated",
+      "raw_cross4_uninterpreted": 3,
+      "status_changed": 0
+    },
+    {
+      "D": 4,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "permuted",
+      "raw_cross4_uninterpreted": 4,
+      "status_changed": 0
+    },
+    {
+      "D": 4,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "quantized",
+      "raw_cross4_uninterpreted": 1,
+      "status_changed": 0
+    },
+    {
+      "D": 4,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 2,
+      "numeric_comparable": 27,
+      "operation": "sign_reversed",
+      "raw_cross4_uninterpreted": 0,
+      "status_changed": 0
+    },
+    {
+      "D": 5,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 25,
+      "numeric_comparable": 27,
+      "operation": "decimated",
+      "raw_cross4_uninterpreted": 2,
+      "status_changed": 0
+    },
+    {
+      "D": 5,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 24,
+      "numeric_comparable": 27,
+      "operation": "permuted",
+      "raw_cross4_uninterpreted": 4,
+      "status_changed": 0
+    },
+    {
+      "D": 5,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 24,
+      "numeric_comparable": 27,
+      "operation": "quantized",
+      "raw_cross4_uninterpreted": 2,
+      "status_changed": 0
+    },
+    {
+      "D": 5,
+      "catalogue_cross4_warning": "Only algebraic location across 4, not physical dimension/regime.",
+      "changed": 2,
+      "numeric_comparable": 27,
+      "operation": "sign_reversed",
+      "raw_cross4_uninterpreted": 0,
+      "status_changed": 0
+    }
+  ],
+  "checks": {
+    "29_fields": 540,
+    "MAE": 72,
+    "duel_gate": 54,
+    "exact_replay": 7,
+    "expected_size": 4,
+    "freeze": 5,
+    "gain": 54,
+    "gap_refusal_all29": 4,
+    "iaaft_numeric_qualification": 76,
+    "phy_atlas_size": 1,
+    "sha_independent": 60,
+    "signed_physical_delta": 2872,
+    "special_fourD": 1,
+    "target_ESS": 56,
+    "three_sources": 180,
+    "typed_no_nan": 15660,
+    "windows": 60
+  },
+  "gates": {
+    "BASE_29": false,
+    "BASE_C2": false,
+    "BASE_C3": false,
+    "BASE_C5": false,
+    "BASE_C6": false,
+    "BASE_SIGN": false
+  },
+  "n_checks": 19706,
+  "native_f3_macro": [
+    {
+      "D": 2,
+      "label_mismatches_numeric": 3,
+      "numeric_exact_equal_on_same_label": 5,
+      "numeric_shared_names": 26,
+      "same_estimand_label_unit": 23
+    },
+    {
+      "D": 3,
+      "label_mismatches_numeric": 3,
+      "numeric_exact_equal_on_same_label": 7,
+      "numeric_shared_names": 26,
+      "same_estimand_label_unit": 23
+    },
+    {
+      "D": 4,
+      "label_mismatches_numeric": 3,
+      "numeric_exact_equal_on_same_label": 5,
+      "numeric_shared_names": 26,
+      "same_estimand_label_unit": 23
+    },
+    {
+      "D": 5,
+      "label_mismatches_numeric": 3,
+      "numeric_exact_equal_on_same_label": 6,
+      "numeric_shared_names": 26,
+      "same_estimand_label_unit": 23
+    }
+  ],
+  "physical_size_cross_flux": {
+    "opposing": 1226,
+    "same_field_cross_flux_pairs": 2621
+  },
+  "physical_size_g4_sign_agreement": {
+    "comparable": 2256,
+    "opposite": 1130,
+    "same": 1126
+  },
+  "physical_size_pair_counts": {
+    "descriptive_pairs": 32621,
+    "opposing_pairs": 16214,
+    "qualified_nonzero_fields": 2707
+  },
+  "qualified_cells": {
+    "CAL": {
+      "n": 12,
+      "total": 12
+    },
+    "HELD0": {
+      "n": 10,
+      "total": 12
+    },
+    "HELD1": {
+      "n": 10,
+      "total": 12
+    }
+  }
+}

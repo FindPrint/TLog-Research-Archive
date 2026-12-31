@@ -1,0 +1,1408 @@
+{
+  "checks": {
+    "Campagne_S38_atlas_public.zip": {
+      "bytes": 3507273,
+      "sha256": "c583d18453b84583cacc046792129c2e0e2c578f051fab91850e9ff093f52960",
+      "git_blob_sha": "519ce37cfc6d194de7788e7f0472028457d770bd",
+      "crc_ok": true,
+      "member_count": 90,
+      "reports_verified": [
+        {
+          "campaign": 38,
+          "reference": "Campagne_S38_atlas_public.zip::S38/exact/README.md",
+          "sha256": "f9b214a95c1edbeb1b2a3a190ada7a78dde912c14d5b1aa9216b748b690d61a2"
+        },
+        {
+          "campaign": 38,
+          "reference": "Campagne_S38_atlas_public.zip::S38/native/RAPPORT_S38_NATIVE.md",
+          "sha256": "60618aabbb7731c2c109639631b5e954531361312b4c8b97ee53c3c2b3b046da"
+        },
+        {
+          "campaign": 38,
+          "reference": "Campagne_S38_atlas_public.zip::S38/real/README_S38_REAL.md",
+          "sha256": "61cd84eb73193bf11b966711a5f4ba0741183fc85f7b964399f1104940279d5b"
+        },
+        {
+          "campaign": 38,
+          "reference": "Campagne_S38_atlas_public.zip::S38/root/README_S38.md",
+          "sha256": "844c245ca6f2349a4c6019822030301644ad12d23741935f2482fe7de1f0898f"
+        },
+        {
+          "campaign": 38,
+          "reference": "Campagne_S38_atlas_public.zip::S38/verification/README.md",
+          "sha256": "c9080f1f17b85c2b9143fafe4e9aae52a21e82e6a8ada0db1991d833f3e1ffd8"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "Campagne_S39_Voie3_audit.zip": {
+      "bytes": 67730,
+      "sha256": "12395f152e90901ab7bfe257d59ab40e758657a19bb9bbb78949aed8b08e1af3",
+      "git_blob_sha": "40029e210deccd9fba917843da5d798e5e7edb5e",
+      "crc_ok": true,
+      "member_count": 17,
+      "reports_verified": [
+        {
+          "campaign": 39,
+          "reference": "Campagne_S39_Voie3_audit.zip::S39/thirdway_reference/README.md",
+          "sha256": "c222ccb5a61ba78ee73b1534447231cee3bdccfb5ecd9df6e71ff47d3b7b1870"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "Campagne_S40_Voie3_public.zip": {
+      "bytes": 6262667,
+      "sha256": "c1d6344896ecdbb1071023ba2a5eadaa32d8cc203d6399785263e8c0658b6f2f",
+      "git_blob_sha": "c8d091589fd37f7d01a67e99637485a8b0e19a8d",
+      "crc_ok": true,
+      "member_count": 192,
+      "reports_verified": [
+        {
+          "campaign": 40,
+          "reference": "Campagne_S40_Voie3_public.zip::S40/native/RAPPORT_S40_NATIVE.md",
+          "sha256": "fd5b4965ca7301e21fdf268b8b360d584f546d9217dfc99d11fc8c8dc4193786"
+        },
+        {
+          "campaign": 40,
+          "reference": "Campagne_S40_Voie3_public.zip::S40/native/results_R1_compromised/README.md",
+          "sha256": "007423352f13706cf54fe1a728311a4d3961a031a855c33f1d4bcfc1ffa91719"
+        },
+        {
+          "campaign": 40,
+          "reference": "Campagne_S40_Voie3_public.zip::S40/real/RAPPORT_PUBLIC_FR.md",
+          "sha256": "b1cd6db115e759c57769326a33dec173fc9b2609e58def1399d665165a29c008"
+        },
+        {
+          "campaign": 40,
+          "reference": "Campagne_S40_Voie3_public.zip::S40/real/README.md",
+          "sha256": "826fb6371262a562d3ed7409ccbae8852cad91f689cc0c1235b99a50a1fabf81"
+        },
+        {
+          "campaign": 40,
+          "reference": "Campagne_S40_Voie3_public.zip::S40/root/RAPPORT_CAUSALITE_FR.md",
+          "sha256": "72488e21e59ec8b9b9ee3887e15fc875c37e45eba9849b29b63d64b7de765d71"
+        },
+        {
+          "campaign": 40,
+          "reference": "Campagne_S40_Voie3_public.zip::S40/root/README_S40.md",
+          "sha256": "d244fbcfa31944399434af8bc456179fd40552dd3394e16f334925239b25575d"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "Campagne_S42_Calibration_public.zip": {
+      "bytes": 3054885,
+      "sha256": "6b8b989b84c99b5166e8ecb23e4b7dbe9ba461e5d6d81cfe6ec61cf2afbb204c",
+      "git_blob_sha": "9c6c47445bc03e0cd21eca6a69f607da76e89245",
+      "crc_ok": true,
+      "member_count": 32,
+      "reports_verified": [
+        {
+          "campaign": 42,
+          "reference": "Campagne_S42_Calibration_public.zip::S42/calibration/RAPPORT_S42_CALIBRATION_FR.md",
+          "sha256": "e3e0babd6fb8bc8c6b3dd3718679b4bea468e3647f43585c4bda4558f1ef5c4c"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "Campagne_S41_Contradictions_public.zip": {
+      "bytes": 8219783,
+      "sha256": "c4046d5529cac6c58d208c9e8b591f00baec5815cc5ebe76f2239e465aef177b",
+      "git_blob_sha": "4a91b6e5cd15af3feca2eb66738f8b44a7097b0b",
+      "crc_ok": true,
+      "member_count": 167,
+      "reports_verified": [
+        {
+          "campaign": 41,
+          "reference": "Campagne_S41_Contradictions_public.zip::S41/atlas/NUMERICAL_REPORT.md",
+          "sha256": "1cdf46bf9f3430463fc4d4c87c435a7c9b4e54cbb9b8d0dd5b6006addaaa9a8a"
+        },
+        {
+          "campaign": 41,
+          "reference": "Campagne_S41_Contradictions_public.zip::S41/atlas/RAPPORT_S41_ATLAS_FR.md",
+          "sha256": "3e0dfda0f595f9fc07c752df06d2c5d54449e78517c628f712421d9b7501f60c"
+        },
+        {
+          "campaign": 41,
+          "reference": "Campagne_S41_Contradictions_public.zip::S41/causal/RAPPORT_CAUSAL_S41_FR.md",
+          "sha256": "0bf70de8f7c5b9ae49c6829088e3b50b182a45a415bf23d05aa14f0ab4dc3f97"
+        },
+        {
+          "campaign": 41,
+          "reference": "Campagne_S41_Contradictions_public.zip::S41/ising/RAPPORT_FR.md",
+          "sha256": "65e086ff9f8c541cfab955c3cb096abb5a06c86123bf14a2244b3a3828b1056f"
+        },
+        {
+          "campaign": 41,
+          "reference": "Campagne_S41_Contradictions_public.zip::S41/real/RAPPORT_PUBLIC_FR.md",
+          "sha256": "4f0362f476210f9b3b5c8327e4c0f6683c3ebbf32fba60c3c7a281753197c964"
+        },
+        {
+          "campaign": 41,
+          "reference": "Campagne_S41_Contradictions_public.zip::S41/root/README_S41.md",
+          "sha256": "8cd39afde02fac22824adb85843153c5f417e47080e94cdf53ccaa767147dc8b"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "Campagne_S46_Audit_public.zip": {
+      "bytes": 17882,
+      "sha256": "e6023b056fad8c03f84c85ade35bb40590ef6432cd1d643e30fe3b7d6fb99f29",
+      "git_blob_sha": "7a2b1e9f59f4ced47ebeb8f04093bcad3e47e04f",
+      "crc_ok": true,
+      "member_count": 14,
+      "reports_verified": [],
+      "status": "byte_hash_crc_verified"
+    },
+    "Campagne_S47_Maintenance_CI_public.zip": {
+      "bytes": 9459,
+      "sha256": "4ede0720cadd7123263543b386fef7e174ff100772ccb6bddc1848f887dc16e2",
+      "git_blob_sha": "095a9550d03be71189e00ff9ee00f459175abef3",
+      "crc_ok": true,
+      "member_count": 10,
+      "reports_verified": [],
+      "status": "byte_hash_crc_verified"
+    },
+    "Campagne_S45_Universel_public.zip": {
+      "bytes": 79918,
+      "sha256": "065cf21e0f85ac5b381395571df003129be19ef0d3cc7b28e3a207ef44dc6f84",
+      "git_blob_sha": "8a2609545c4297997e93068c5cd955751e3af4df",
+      "crc_ok": true,
+      "member_count": 22,
+      "reports_verified": [
+        {
+          "campaign": 45,
+          "reference": "Campagne_S45_Universel_public.zip::S45/universal/RAPPORT_S45_UNIVERSEL_FR.md",
+          "sha256": "2e766d5fe9399c23faf4962b7d2a3304afb496826dbe8989e3557ce3fc4c8332"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "Campagne_S44_Reel_public.zip": {
+      "bytes": 49355,
+      "sha256": "30699f818e8f8098612951f28332244e0934dff828fbfd7edc068649623aaa0a",
+      "git_blob_sha": "52e0b962fc808b1eba7a86393d2bdf6d13fd15be",
+      "crc_ok": true,
+      "member_count": 29,
+      "reports_verified": [
+        {
+          "campaign": 44,
+          "reference": "Campagne_S44_Reel_public.zip::S44/real/RAPPORT_ETAT_AVANT_REPRISE_FR.md",
+          "sha256": "6be41a83f684d4c40f333518373e95ad4a3aa193b96d09bbf82f95e0698008d9"
+        },
+        {
+          "campaign": 44,
+          "reference": "Campagne_S44_Reel_public.zip::S44/real/RAPPORT_S44_REEL_FR.md",
+          "sha256": "3d2466f6cfda1e12de05d1dd51236bebd9b5137a0df668f370b2e3088fed36ba"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "Campagne_S43_Audits_public.zip": {
+      "bytes": 2800918,
+      "sha256": "04040aae9d2ae2bc31f723b55b715fa0560e1870c2a9d777f7379fef05ffbb50",
+      "git_blob_sha": "a20155416631142f3a13acd570b78f4576459a19",
+      "crc_ok": true,
+      "member_count": 164,
+      "reports_verified": [
+        {
+          "campaign": 43,
+          "reference": "Campagne_S43_Audits_public.zip::S43/blackbox/RAPPORT_S43_BLACKBOX_V6.md",
+          "sha256": "3954a8009526926f3bbed60989e8b68dc36ecd37273bd48ebe35ed7cc32c3e1c"
+        },
+        {
+          "campaign": 43,
+          "reference": "Campagne_S43_Audits_public.zip::S43/extra/REPORT_EXTRA_FR.md",
+          "sha256": "90df550cb7ce7a7459d5448e3f945fa1e4362eea6f0fc8b3670d2b2a2294b18a"
+        },
+        {
+          "campaign": 43,
+          "reference": "Campagne_S43_Audits_public.zip::S43/map/RAPPORT_S43_CARTE_FR.md",
+          "sha256": "562c519744ed287e830497947696def0fdbdd1e7516da81f43263e1290e03fff"
+        },
+        {
+          "campaign": 43,
+          "reference": "Campagne_S43_Audits_public.zip::S43/numerics/REPORT_NUMERIQUE_S43.md",
+          "sha256": "1f4b3c7e78b07cc27872532d2af1b269c8adf3cd43021bff7116e29fa4f3ff6b"
+        },
+        {
+          "campaign": 43,
+          "reference": "Campagne_S43_Audits_public.zip::S43/real/RAPPORT_PUBLIC_FR.md",
+          "sha256": "b2f21e73eb17035db87fff91117196cf054197d75a8beef5312d61680e7e21c5"
+        },
+        {
+          "campaign": 43,
+          "reference": "Campagne_S43_Audits_public.zip::S43/root/README_S43.md",
+          "sha256": "20e6e8c21a3ef6c8ac9436a17f858fc65e4e2fbd4121eb711d7c939a390773af"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "Campagne_S48_Synthese_public.zip": {
+      "bytes": 17461,
+      "sha256": "bf3be884fc89e02ca74857ac97cbea3d25eadea05a347728fe871134bdcfd870",
+      "git_blob_sha": "4a3cdf979349df37b1c0810de97c7fa3a21cba52",
+      "crc_ok": true,
+      "member_count": 11,
+      "reports_verified": [
+        {
+          "campaign": 48,
+          "reference": "Campagne_S48_Synthese_public.zip::S48/root/README_S48.md",
+          "sha256": "910f49a3fcef4718727348ea87f96a3250aa789e6d263e0909c770be9d71377b"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "Campagne_S49_Oracle_public.zip": {
+      "bytes": 10757,
+      "sha256": "6490ef97189f725051556806f13b4dd935265ca526a9262fc182f2c9b18a4ff6",
+      "git_blob_sha": "b730a873f4a5fc69e7b346f7482897511060b96f",
+      "crc_ok": true,
+      "member_count": 10,
+      "reports_verified": [
+        {
+          "campaign": 49,
+          "reference": "Campagne_S49_Oracle_public.zip::S49/root/RAPPORT_ORACLE49_FR.md",
+          "sha256": "dd2a6c147be06f858dbaa9ec38bf80f7f4d0349baa27f43ecb9a606ae24011f9"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "Campagne_S50_HARTH_Reanalyse_public.zip": {
+      "bytes": 73310,
+      "sha256": "6caec2ffa4a02bfcf625b6cff68825360f188f1a3754c10650f3683c4ed40642",
+      "git_blob_sha": "647a709fcd01c8f9d3f25eba678e5668797d2858",
+      "crc_ok": true,
+      "member_count": 19,
+      "reports_verified": [
+        {
+          "campaign": 50,
+          "reference": "Campagne_S50_HARTH_Reanalyse_public.zip::S50/A_harth_audit/RAPPORT_S50_A_HARTH_FR.md",
+          "sha256": "cce53503dcd4fee90ddd6086f1f29bbda8bc4b1eee810e717349a100b4c12a0d"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "Campagnes_S29-S33_audit.zip": {
+      "bytes": 2629787,
+      "sha256": "1f0cf6f785ec8d06e554669b57a83a4f9d768bf2bdaf270bf68069c3088884ca",
+      "git_blob_sha": "d1af4b7ffc2b9d62b349dd5137d423257bde56e0",
+      "crc_ok": true,
+      "member_count": 361,
+      "reports_verified": [
+        {
+          "campaign": 29,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S29/common_private/RAPPORT.md",
+          "sha256": "1954aca58a01197576c5af6cdb2ec1c5adcc97dde9a4e51ffdfe2431a04890c2"
+        },
+        {
+          "campaign": 29,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S29/exact/README.md",
+          "sha256": "ceaa5b69128f4f458177993081f8d55a56c13e019be9aa1c81d4e03f6bc0e4a1"
+        },
+        {
+          "campaign": 29,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S29/real/RAPPORT.md",
+          "sha256": "96e9cc36e05d6da98259907dc13632c249819a00cb0519d1573253de45df81df"
+        },
+        {
+          "campaign": 29,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S29/relations/README.md",
+          "sha256": "5b7605d4924d81a17749b8271f692e495e751e79078d9da227df64f59c543f82"
+        },
+        {
+          "campaign": 29,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S29/root/README_S29.md",
+          "sha256": "3e87e7774c75366109d907e7fcebb972c5982b5890ec6bb9863e508a246087ad"
+        },
+        {
+          "campaign": 29,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S29/verification/README.md",
+          "sha256": "e327c3f78c217ccbb12c93c620b10a63cbf6fab803e9fef921069bdcbdbfb7cb"
+        },
+        {
+          "campaign": 30,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S30/adaptive/RAPPORT.md",
+          "sha256": "36554fdb7ec75b73a619fa133df472f715f4b178a7b946543ace3bf282dbd3fa"
+        },
+        {
+          "campaign": 30,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S30/exact/README.md",
+          "sha256": "348a4eb8dd2ece1fa0eeaa3964e71783f84299e0d153bc840754e3126efd1a11"
+        },
+        {
+          "campaign": 30,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S30/real_choice/RAPPORT.md",
+          "sha256": "d18a5b37c35f123d1983e8cd134c4113b9fcc83ad8ab44afb8da69ae24bfa903"
+        },
+        {
+          "campaign": 30,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S30/relational_choice/README.md",
+          "sha256": "98da1d881bc59ef97b58dc64e16cc844eb9defdad194eb2f93b8d311fb6f7840"
+        },
+        {
+          "campaign": 30,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S30/root/README_S30.md",
+          "sha256": "f54b331946c241cb61c0a196d6976aabc6bb3c59f27e7a5e749c8edbd9c37519"
+        },
+        {
+          "campaign": 30,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S30/verification/README.md",
+          "sha256": "cf46ec95f423adff486652a44931b21227802f2d11e510622a5e9946f7d8ccbe"
+        },
+        {
+          "campaign": 31,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S31/pulse/RAPPORT.md",
+          "sha256": "5cfa813b860bb057762e7d727ecee11ac457e5565400bb87e162b722480b59c3"
+        },
+        {
+          "campaign": 31,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S31/quality/RAPPORT.md",
+          "sha256": "296eda5256f00df9db3e2addc599df1b643505f59663551ba0340a029e0ff19f"
+        },
+        {
+          "campaign": 31,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S31/quality/envelope/RAPPORT.md",
+          "sha256": "61568ae615d6fc6d053bcd8720d08c6505f1ce07b9a2837c2e436802da2b2250"
+        },
+        {
+          "campaign": 31,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S31/relational/README.md",
+          "sha256": "0d1b82f50300743e8cfdf1323786f849642346a2e7261472283cc038c2aa1d5c"
+        },
+        {
+          "campaign": 31,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S31/root/README_S31.md",
+          "sha256": "1f8203e80eeba7602aa3206b699d43229f77c5eda75b960b027519127a322e5e"
+        },
+        {
+          "campaign": 31,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S31/solver/RAPPORT.md",
+          "sha256": "a0ca0ea6cdb07f6d69feb5f270e5710d3e59f8afa4b542894eb30b908147b47b"
+        },
+        {
+          "campaign": 31,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S31/verification/README.md",
+          "sha256": "6522cc842066481d58fae67bfa91c35a6ffff70c2b4a85077f8ac535df3758b3"
+        },
+        {
+          "campaign": 32,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S32/bounded/RAPPORT.md",
+          "sha256": "8c9b7afbcb5d6509a6398a7cd8964fc24c8329042117ad4b0d3c7ddb5a07eea8"
+        },
+        {
+          "campaign": 32,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S32/exact/RAPPORT.md",
+          "sha256": "53d06364055abafd48d7250226f0d21017b856a5a5a3e92e9d8dda13090f22ab"
+        },
+        {
+          "campaign": 32,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S32/guard/RAPPORT.md",
+          "sha256": "2a4683e0337eb01faccd1aa0f77ba2a15454aa712aa3ed8d8233bef950cbdb25"
+        },
+        {
+          "campaign": 32,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S32/real/RAPPORT.md",
+          "sha256": "e0bc6d7038da5b42048d82ce4b638f8d6d0adf156fe982be610c14b0964ef0c2"
+        },
+        {
+          "campaign": 32,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S32/root/README_S32.md",
+          "sha256": "8784d718782d04bcf63066df5942151dbd8bcc146cef1ff64f371c90a035b0b4"
+        },
+        {
+          "campaign": 32,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S32/verification/README.md",
+          "sha256": "b2fda94aecc96e2ca9104ce59ae644dc95904ca3953946ff30a0fb9476662288"
+        },
+        {
+          "campaign": 33,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S33/native/RAPPORT_S33_NATIVE.md",
+          "sha256": "f3fbf8818a3fe89ed4cc0051021a9ca619647d6408a09e0fb7dcd81a95d229fc"
+        },
+        {
+          "campaign": 33,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S33/real/README_S33_REAL.md",
+          "sha256": "e5167d6caf6e4c50638206a5b9d18dd60291274d2a54b04c7987b8a37f673dd8"
+        },
+        {
+          "campaign": 33,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S33/root/README_S33.md",
+          "sha256": "7b5ae30e2f1ab11ee1cd41bf17cfc456b9dc16d2b4e04a22a78a6372ee864f2f"
+        },
+        {
+          "campaign": 33,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S33/rouen/RAPPORT.md",
+          "sha256": "e94a5676892e6be1a8a80e9f0251b2f7bdc0e61d831e5d29e9f354db6c39b611"
+        },
+        {
+          "campaign": 33,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S33/stress/REPORT_S33_STRESS.md",
+          "sha256": "47a300abfaea49e3c6484f816f8b711acc5eefdf64ad3001da7a9ee55b762da7"
+        },
+        {
+          "campaign": 33,
+          "reference": "Campagnes_S29-S33_audit.zip::S37_archive/S33/verification/README.md",
+          "sha256": "ac200da3cf5e3f4a7ea5a301439876f813d3d3055d42c021a02dd6b1df498306"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "Campagnes_S23-S28_audit.zip": {
+      "bytes": 2428652,
+      "sha256": "e129bf40cf751fdbea5a0bd32aecca446c6582acd517866c6e7f4e494269d6b3",
+      "git_blob_sha": "46f628592488c6b8c3823710faefe38b08b13c64",
+      "crc_ok": true,
+      "member_count": 278,
+      "reports_verified": [
+        {
+          "campaign": 24,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S24/README_AUDIT.md",
+          "sha256": "3dedc66e9dbc8dab3439bb114fc8778e5ba193565371622798ee1dc955a5c3bb"
+        },
+        {
+          "campaign": 24,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S24/PROTOCOLE_PROPOSE_S25.md",
+          "sha256": "cc9dfe77b3d3268914d8086ed4044158fe498a7a0299022e3d75467112a5e630"
+        },
+        {
+          "campaign": 25,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S25/anchor/RAPPORT.md",
+          "sha256": "3b806261378d2ea98d6ba9edeeb9cf4050c8fe0b6e70cf2606a2c5aad2c0a2a8"
+        },
+        {
+          "campaign": 25,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S25/architecture/README_ARCHITECTURE.md",
+          "sha256": "44823ef22825500a74ed5f9d9d7a2bd30abeb7c780b7159d33af11d6ba9fdb29"
+        },
+        {
+          "campaign": 25,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S25/axis_floor/RAPPORT.md",
+          "sha256": "b31fb72a565564af4fa50a8bcd43e6e86a25047ddcb3248cee020c897babf3df"
+        },
+        {
+          "campaign": 25,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S25/contradictions/README.md",
+          "sha256": "f0ed942115110719adec01e137030df9ef06b3e0fc2e33a7dbbd26a76fc002b6"
+        },
+        {
+          "campaign": 25,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S25/root/README_S25.md",
+          "sha256": "5cf438165c5809c0552bf47859c569f723e33fa91fd1be5a287dbede9e04b9cb"
+        },
+        {
+          "campaign": 26,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S26/architecture/README_ARCHITECTURE.md",
+          "sha256": "c17c885627090ff4c1efab450837e8e776a0f2ec5d4247a14be15d9ccd429366"
+        },
+        {
+          "campaign": 26,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S26/c4/RAPPORT.md",
+          "sha256": "bbfef6881a5be9292cf8a5a91694d6efa75bee76d87de4733823a7f1bbcc90d0"
+        },
+        {
+          "campaign": 26,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S26/factorial/RAPPORT.md",
+          "sha256": "02c84a99546ca89ca0f466eb2db96213eb0336daf7a3545ec2de7d40325ce028"
+        },
+        {
+          "campaign": 26,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S26/loupe/README.md",
+          "sha256": "d8424e8ad52269dda275ecf12e94464e1ea9153438143b99beeeebf949f8e9f7"
+        },
+        {
+          "campaign": 26,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S26/root/README_S26.md",
+          "sha256": "5689936d97dc683cdd11b0d7aa6199f0a456e145a64cd22cc7b552b435a3d67e"
+        },
+        {
+          "campaign": 27,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S27/contradictions/README.md",
+          "sha256": "65b73d4c1bfca2ff64aac811dfd4302bb7032376598c241f15253c0818499dfe"
+        },
+        {
+          "campaign": 27,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S27/replication/RAPPORT.md",
+          "sha256": "b969a25fe061b5822e68cb50cec20bc2c6c36ee77296dc0a8f80e2c3101b210d"
+        },
+        {
+          "campaign": 27,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S27/root/README_S27.md",
+          "sha256": "bf15d88acb7b2b5c24d5c5d661a8dd65309cfba2ef3ee69d5d8763c2d343b816"
+        },
+        {
+          "campaign": 27,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S27/support_contract/RAPPORT_SUPPORT_29.md",
+          "sha256": "9c603fb75f953efa7b54f0d4f1e1056dcc19bc38e74436ef72ad14255da80a35"
+        },
+        {
+          "campaign": 27,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S27/support_scale/RAPPORT.md",
+          "sha256": "16499e49473541e0061353ad7b13e4d58b4187bd0a1b67adc1411cfaa23031d9"
+        },
+        {
+          "campaign": 28,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S28/architecture/README_ARCHITECTURE.md",
+          "sha256": "eee036b9a709ce80b8af20e24c5470ad3696b4d4d7ecaf4f15e0f9a76f43544d"
+        },
+        {
+          "campaign": 28,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S28/effective_support/RAPPORT.md",
+          "sha256": "244b64e67aa5c9f1c6f80e7d6f5b2805e11f64c12b4ae014c824402a881f9024"
+        },
+        {
+          "campaign": 28,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S28/experimental/RAPPORT.md",
+          "sha256": "224a75350d95a43d98630659a59d0ddfb2f55ec4534a2775ea128937a409e950"
+        },
+        {
+          "campaign": 28,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S28/replication/README.md",
+          "sha256": "b598ff1e4d54ae06c93d44a217e5a34022fd4340c1ba0bdd2f9ad1cc32755077"
+        },
+        {
+          "campaign": 28,
+          "reference": "Campagnes_S23-S28_audit.zip::S37_archive/S28/root/README_S28.md",
+          "sha256": "a111e09b1902be4c73b94866e958115c3a93b0461bc80e422434f7690784f3b7"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "S51_Public_Delta_03.zip": {
+      "bytes": 535887,
+      "sha256": "4588518453f96d537c76969a95ce3bfcef37fb12b506100ed8993ada5bff7e33",
+      "git_blob_sha": "57dae7461091aa29da90bde8c4dcda179a3d1816",
+      "crc_ok": true,
+      "member_count": 29,
+      "reports_verified": [],
+      "status": "byte_hash_crc_verified"
+    },
+    "Historique_F25_S09-S16_audit.zip": {
+      "bytes": 1284884,
+      "sha256": "45b5b2a21f6def49efb0977ff7a2456f582859f8c78a719d0f99212cf417621c",
+      "git_blob_sha": "684cf59435847fe2b2cf81dfe76d9da44a756236",
+      "crc_ok": true,
+      "member_count": 438,
+      "reports_verified": [
+        {
+          "campaign": 9,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s9_root_REPORT_S9.md",
+          "sha256": "add337e69b7fcb56426c25faa2b2d92e79a6cacd2513c2995e8bb97c028f4ca8"
+        },
+        {
+          "campaign": 9,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s9_classique_README_PLAN.md",
+          "sha256": "eb327f3e441b473c4dee88828ed3ea6673a8b37849b6adb6979a4ef4951755d8"
+        },
+        {
+          "campaign": 9,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s9_classique_REPORT.md",
+          "sha256": "3854c33ac42a7aabfba89778de33191f45b5ca7fb6e09e91f79f36d646056b37"
+        },
+        {
+          "campaign": 10,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s10_root_REPORT_S10.md",
+          "sha256": "5337c25aed030588d9eeedf5dd790e17403b43bce86fd14966c16474835fa1d5"
+        },
+        {
+          "campaign": 10,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s10_classique_REPORT.md",
+          "sha256": "0deab0c0db007f1bededa6c3442079194c1e8313d36d28dcaaebddcfe5ae5758"
+        },
+        {
+          "campaign": 10,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s10_quantique_README.md",
+          "sha256": "9bebc82f9ec4d783ae7581bfb616181541d6e3b69d32503df067ad203f1ecec9"
+        },
+        {
+          "campaign": 11,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s11_root_REPORT_S11.md",
+          "sha256": "1420e8b4e2a6b7ac540a4937361bb764e74b911689ee4987d0f06c77405ad058"
+        },
+        {
+          "campaign": 11,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s11_classique_REPORT.md",
+          "sha256": "f5f50d4dce7809d2ad6aed8ba051f220bf2f39d761bdb8e47316e16611aa422c"
+        },
+        {
+          "campaign": 11,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s11_quantique_README.md",
+          "sha256": "d79d72209af6666cbae523abbe5e2918d48a5265121498a334c52cf46729f122"
+        },
+        {
+          "campaign": 12,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s12_root_REPORT_S12.md",
+          "sha256": "cd2220a022593cf037cb9d2a798d5515848f4036520b9c7610d02546c2b5f8ee"
+        },
+        {
+          "campaign": 12,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s12_ancres_RAPPORT_S12_ANCRES.md",
+          "sha256": "bce969a036efed2b355d43cbfa4cea88c995a91dca95920d56750f0ff97eece1"
+        },
+        {
+          "campaign": 12,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s12_classique_REPORT.md",
+          "sha256": "b96b3dd9f8194d6b80cc370d65ef351553e61979ebabed0c6442c4bc87377970"
+        },
+        {
+          "campaign": 12,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s12_quantique_README.md",
+          "sha256": "c32d05415e2d29a0c21bcad7a600a2657499fd8e4c0e44389a01d587c37ad0c2"
+        },
+        {
+          "campaign": 13,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s13_quantique_README.md",
+          "sha256": "b54b27b351acef4dc6186022140a7ac0b0929fcbeb89fe612de965f16aae7b66"
+        },
+        {
+          "campaign": 13,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s13_quantique_candidate_ibm_README.md",
+          "sha256": "761983a534b7540b9934c4eea1d1dc2374e616b1e66bd6b3d7509a8433cb4b80"
+        },
+        {
+          "campaign": 13,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s13_quantique_dwave_readme.md",
+          "sha256": "9510dab70c4a9ea235f3164c54c3a1554c90e9cfc1c8479fab2775318fcf8c37"
+        },
+        {
+          "campaign": 13,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s13_root_REPORT_S13.md",
+          "sha256": "c34fad1a6f90f3ee0ab73a0d4072a42a03ed0d2cd0ebea6d82eafe6781fbba11"
+        },
+        {
+          "campaign": 14,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s14_physique_README.md",
+          "sha256": "677f65f6905686eb1c19028dddd1a8e79c416db83646a230ebb3d65897043e86"
+        },
+        {
+          "campaign": 14,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s14_physique_REPORT.md",
+          "sha256": "a7b92a8e77dbecc8879fac541a5845d66e1c9c7206b9904382580b4a1df7920e"
+        },
+        {
+          "campaign": 14,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s14_quantique_README.md",
+          "sha256": "3b858a530318765de2fbfa81d10d3a58cb3704198aaa1a7e967062c5333f9c47"
+        },
+        {
+          "campaign": 14,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s14_root_REPORT_S14.md",
+          "sha256": "994f04fee2dfa601d967c24a9b25d898f430fc61680a849060d49e964ecd192d"
+        },
+        {
+          "campaign": 15,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s15_classique_REPORT.md",
+          "sha256": "dc7b93cd7ea62ee9cfa0e2949ad3ddd06fe8391150b8e6ee39b4c4342dab0a15"
+        },
+        {
+          "campaign": 15,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s15_fiabilite_RAPPORT.md",
+          "sha256": "cd3f081ad58b3e15cab785075c9e90b1a038cb254e0a4eeb9a4ef84ac1dc164e"
+        },
+        {
+          "campaign": 15,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s15_quantique_README.md",
+          "sha256": "2427a15c5c9373e7604d9f0d701a176aa8f00d88246c6258ac3787823aa13cfa"
+        },
+        {
+          "campaign": 15,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s15_root_REPORT_S15.md",
+          "sha256": "cf8810f2efd1723d0032dce4399a67cc5f5837bef0bf459710a3af621e7b79f6"
+        },
+        {
+          "campaign": 16,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s16_classique_REPORT.md",
+          "sha256": "5cb1a5494a3de5b1c0be98727506be7a296b5edfbe02bf5cfdd593429d187fe1"
+        },
+        {
+          "campaign": 16,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s16_fiabilite_RAPPORT.md",
+          "sha256": "f0cdbb74ac8d4d1241995583fe6748fc10c47d2f0840a812d85536c35cd627ee"
+        },
+        {
+          "campaign": 16,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s16_quantique_README.md",
+          "sha256": "92b55b9aa5b4941390b4c98e4b88f0f73932bf31e39828d0cbd21aee4d46b1c5"
+        },
+        {
+          "campaign": 16,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s16_root_REPORT_S16.md",
+          "sha256": "7a8e13a5be7deb165dae87f6d86bff28d883e8a47ab7e186d3430e9ba2f0e313"
+        },
+        {
+          "campaign": 16,
+          "reference": "Historique_F25_S09-S16_audit.zip::S23_payloads/resultat_s16_transport_README.md",
+          "sha256": "d8dd9dcf7bb31c4770cbe99e77c3090cd496bf49cf41cfcd6eec9b28e3bcdb3a"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "Historique_F25_S17-S23_audit.zip": {
+      "bytes": 1233532,
+      "sha256": "54f03e40926b4ed86bb0a5777ef64923dd749367e33fadedb11df8ac0ed2d9a4",
+      "git_blob_sha": "c3a0872665972c48c5de8bc6df6fb94a842a87a8",
+      "crc_ok": true,
+      "member_count": 459,
+      "reports_verified": [
+        {
+          "campaign": 17,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s17_fiabilite_RAPPORT.md",
+          "sha256": "a91a1d262068ad3a332bcedc937da12243d3cc899126ea6bc412e4e3b0621c9b"
+        },
+        {
+          "campaign": 17,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s17_hierarchie_README.md",
+          "sha256": "74ad50368b2c7fd3b2b4a5bca50576eca7f12e9bfe7bca97162555a7bde0e3e0"
+        },
+        {
+          "campaign": 17,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s17_physique_REPORT.md",
+          "sha256": "e27a44f5149da6ee0a0d8b805582e5f0b5291fc6859f9cad72e1670363a946fd"
+        },
+        {
+          "campaign": 17,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s17_physique_raw_README.md",
+          "sha256": "a7e191b4016a7ba1c035ecc2a8dcf53562c294ef7c30e397938e752f94c12e68"
+        },
+        {
+          "campaign": 17,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s17_quantique_README.md",
+          "sha256": "49cefa9c9092f06495c905efee97011d2690dcb1b9479881efbb82b721e602da"
+        },
+        {
+          "campaign": 17,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s17_quantique_simon_README.md",
+          "sha256": "25021b00a10696f21ebece749c63dfc9d3e143aa94e4691222cd438f240a5b68"
+        },
+        {
+          "campaign": 17,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s17_root_REPORT_S17.md",
+          "sha256": "d9833ff2b2c8b86b1be5d0c6032951e8acf312cc2d530a50a5ce02d8492a9353"
+        },
+        {
+          "campaign": 18,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s18_fiabilite_RAPPORT.md",
+          "sha256": "237fc276351082ec31d3692ee5285ae6dd93b798ea94827b958b2a132ae2ba71"
+        },
+        {
+          "campaign": 18,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s18_fiabilite_README_REPLAY.md",
+          "sha256": "eef8ba2b62cf3d51101123566cc4192b45438960a3d9d2ccdf0cd3f0e2ee3b07"
+        },
+        {
+          "campaign": 18,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s18_physique_REPORT.md",
+          "sha256": "fb5064cc28d3ad369a439d96b7e41a2c727ff39d56c759c34fef74d83598a3f0"
+        },
+        {
+          "campaign": 18,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s18_physique_raw_README.md",
+          "sha256": "677f65f6905686eb1c19028dddd1a8e79c416db83646a230ebb3d65897043e86"
+        },
+        {
+          "campaign": 18,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s18_physique_sassari_README.md",
+          "sha256": "eca33afdb56bf57fcb136636d0ca4da7fd0ea4452e2b7791fcfdde0b340b5c4e"
+        },
+        {
+          "campaign": 18,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s18_quantique_README.md",
+          "sha256": "0b40abef25a742a796d30e1a53e82abdadddbeee51b96a887a7cde5fbec837b8"
+        },
+        {
+          "campaign": 18,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s18_quantique_hf_README.md",
+          "sha256": "a27dad719eea292add533ddd0e5cc3a0bbf33d41631fb29006099353676725b0"
+        },
+        {
+          "campaign": 18,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s18_root_REPORT_S18.md",
+          "sha256": "3ec0255eb9d64df922c86e546255ed16baa5cebc84a366a8583c8c6615e9dca2"
+        },
+        {
+          "campaign": 19,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s19_fiabilite_RAPPORT.md",
+          "sha256": "3087320f55f72336f8dd00301bd71857a1c277586e97165b616e4b74e2f8c735"
+        },
+        {
+          "campaign": 19,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s19_ising_classique_REPORT.md",
+          "sha256": "7449999632c65d54d83392d563855a2fde6e2c938f8e5845a338b235c6c6fc34"
+        },
+        {
+          "campaign": 19,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s19_ising_quantique_README.md",
+          "sha256": "63081d791a7ad6f48c0ee1b1841d778af4c2c29854daf5306e6ed5e72bf07f57"
+        },
+        {
+          "campaign": 19,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s19_root_REPORT_S19.md",
+          "sha256": "cb613a57c5d76691053c6f6ad3850897643d3556d6209148a8a46b503f18bb71"
+        },
+        {
+          "campaign": 20,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s20_fiabilite_RAPPORT.md",
+          "sha256": "2a18c2d81a4cb43f6754f5c5978db4f140b452466babf67c40c91db5d947d3ce"
+        },
+        {
+          "campaign": 20,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s20_ising_classique_REPORT.md",
+          "sha256": "bb728a7b25ae9ee3e03e82e5d30f3464a7e0689a03c12b8bd4198078689a4892"
+        },
+        {
+          "campaign": 20,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s20_ising_quantique_README.md",
+          "sha256": "dc519b3c7901b5ae829894a4fb03f1f808cd0b180b5bb07a4f93c05630541230"
+        },
+        {
+          "campaign": 20,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s20_root_REPORT_S20.md",
+          "sha256": "fd340f927f6a1cc15eed76017bc42e344f78f19022e71c316798605f806d194a"
+        },
+        {
+          "campaign": 21,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s21_fiabilite_RAPPORT.md",
+          "sha256": "15a1fe318248fc1a0f10c9c49130c81f81aa17f430d92888af732b84a8bee73b"
+        },
+        {
+          "campaign": 21,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s21_ising_classique_REPORT.md",
+          "sha256": "3ae7b212b2214c4a0608f573742420f2d06effe0df1769d6afdcb62b020494f0"
+        },
+        {
+          "campaign": 21,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s21_ising_quantique_README.md",
+          "sha256": "ddb80bbbd91442bb44113cb68c687c386ba024ed5da1cfbb541007382cd82e03"
+        },
+        {
+          "campaign": 21,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s21_root_REPORT_S21.md",
+          "sha256": "a7dcab74df745877bf4eff2f740505580b2a60e903b7eb1657a0bcf77346d047"
+        },
+        {
+          "campaign": 22,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s22_fiabilite_RAPPORT.md",
+          "sha256": "d133b04c0832463e5564e1bac960f95ed4efbd910861276760e2b52395027c43"
+        },
+        {
+          "campaign": 22,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s22_ising_classique_REPORT.md",
+          "sha256": "d3b949ab501f56fd19e8243e0d0bcb4c5b082d802c3911d1e1f488537cf634fc"
+        },
+        {
+          "campaign": 22,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s22_ising_quantique_README.md",
+          "sha256": "6244ef5205afc5de679f4dbeba4046a9583da3e30a9122690a4b0f8d918b0a91"
+        },
+        {
+          "campaign": 22,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s22_root_REPORT_S22.md",
+          "sha256": "80b43f5569c039757786147ca2a18353043d6c4c2b1d1a0777051d2d554a33d0"
+        },
+        {
+          "campaign": 23,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s23_fiabilite_RAPPORT.md",
+          "sha256": "36e23af7e618250daefee13054657ad2b39114db846c7a4e24a5ff4828790b32"
+        },
+        {
+          "campaign": 23,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s23_repoimu_RAPPORT.md",
+          "sha256": "b1d8b2aba963461df3b6e2084c4a392c848196b6f9a1c4f612cbe16057e4a44c"
+        },
+        {
+          "campaign": 23,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s23_root_REPORT_S23.md",
+          "sha256": "b340d2e7d257554f2d379106b69a9a8640a5a90e0bc6c12200da5de746cada12"
+        },
+        {
+          "campaign": 23,
+          "reference": "Historique_F25_S17-S23_audit.zip::S23_payloads/resultat_s23_validation_quantique_README.md",
+          "sha256": "1434e1b85719e7782aba3408487eb86852968c25edaff003d291c724af0c5384"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "Historique_F25_S01-S08_audit.zip": {
+      "bytes": 3490359,
+      "sha256": "a7c8460d47f853fb76efa8b3006eec9718e6decc3ddc18afd6c96d6034ed9599",
+      "git_blob_sha": "cf91976562ee6e955273dae09888e5530af4775c",
+      "crc_ok": true,
+      "member_count": 390,
+      "reports_verified": [
+        {
+          "campaign": 1,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s1_quantique_README.md",
+          "sha256": "d9ded3f220359d2b86aa4396a85dc017780b6e9ae70692a6bb2190eef959cb9e"
+        },
+        {
+          "campaign": 2,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s2_root_report_base.md",
+          "sha256": "1abaa3ef31ba7bcd2c4d0a1bca858394439e1c720d30eff841236124515588af"
+        },
+        {
+          "campaign": 2,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s2_classique_REPORT.md",
+          "sha256": "dd16374578ce095a89b4c79a53a1e9728704096bb31ce2b597ab47182f2683ab"
+        },
+        {
+          "campaign": 2,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s2_quantique_README.md",
+          "sha256": "191056a3cf675fee5dd45bdb5f1bd6093e6b35de9c3eff4e20b79faf8f9dccac"
+        },
+        {
+          "campaign": 3,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s3_root_report_s3.md",
+          "sha256": "87475a2f3a29f7586ac47684dd2046e70c36afdc96ec02f0b227d8f4a88b3aaf"
+        },
+        {
+          "campaign": 3,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s3_classique_REPORT.md",
+          "sha256": "aea501c8f5cd6f0ad611192c0f5a8465504f08e09454b03769c15c16e3c8bbeb"
+        },
+        {
+          "campaign": 3,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s3_quantique_README.md",
+          "sha256": "a115ee586f563b3b57a2e2230a9553115cdd38314af3344db65359b0719f20b8"
+        },
+        {
+          "campaign": 4,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s4_root_report_s4.md",
+          "sha256": "bedda067fef30f796cbc6c9ef3f972c685a5201ba3e9e96fc2329876ff01ed98"
+        },
+        {
+          "campaign": 4,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s4_classique_REPORT.md",
+          "sha256": "f6bf880dfd3ae0170c674d3301e97d1098bf9eba98efab1d2eb37274adc57c3e"
+        },
+        {
+          "campaign": 4,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s4_quantique_README.md",
+          "sha256": "93e767008a27c24ab992520bd625878c4023797d38d34fa1faef2448cc5061b6"
+        },
+        {
+          "campaign": 5,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s5_root_report_s5.md",
+          "sha256": "bf396208c419bdcb07c49e7d93c88560b70ad858b85de2bda0f3813f394d3dfb"
+        },
+        {
+          "campaign": 5,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s5_classique_REPORT.md",
+          "sha256": "daaa83fbfc2de019146927e0cf51439501e7d05182f04dcea35e5e080e7593f5"
+        },
+        {
+          "campaign": 5,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s5_quantique_README.md",
+          "sha256": "54116a546374f11a18d256527dce79800ae384da58f71cef0eed062496924dc9"
+        },
+        {
+          "campaign": 6,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s6_root_report_s6.md",
+          "sha256": "dc9e1e1278a7560a6ca9adafc6538a2d0c618dcacd132eb9e2e25d4bf33b634c"
+        },
+        {
+          "campaign": 6,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s6_classique_REPORT.md",
+          "sha256": "233ac06170fe5ac8a6058146a1eae8b20281cb899d7fd564369130a9e718c18c"
+        },
+        {
+          "campaign": 6,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s6_classique_README_PLAN.md",
+          "sha256": "83b0587a95c1f7a006a43737e52b20c9e42169f7483bb5b1ba9db85ea64a0625"
+        },
+        {
+          "campaign": 6,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s6_classique_B_REPORT.md",
+          "sha256": "32cf51c28ad63bb96fca303edc314b88da48440defeebdad474724858afc09e8"
+        },
+        {
+          "campaign": 6,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s6_quantique_README.md",
+          "sha256": "6de0a61d6ae9d3e80bfa4922eecf92b47165842b08eca55fe36bc9f457b35df2"
+        },
+        {
+          "campaign": 7,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s7_root_report_s7.md",
+          "sha256": "ed42dac88bc189c3b8a80f69241931f3cd9fb44079253f35a99a2818eb9557c9"
+        },
+        {
+          "campaign": 7,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s7_classique_REPORT.md",
+          "sha256": "50cf1ffcad7140a5ef3d436aa5574106daed5bd004a68eeca03fb474a2609015"
+        },
+        {
+          "campaign": 7,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s7_classique_B_REPORT.md",
+          "sha256": "a0318521c97e3bf657fe888a57cf72fbcad5f0325f893ab746ac17d425aa19fe"
+        },
+        {
+          "campaign": 7,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s7_quantique_README.md",
+          "sha256": "aa3df155a64dea84fb3d3c1283f08879e596c97c571611fd6ddcd098397b56b5"
+        },
+        {
+          "campaign": 8,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s8_root_REPORT_S8.md",
+          "sha256": "5c95b9f20f9cd1bd3f7d39da0b99d068616b0f257b3f7ea7212b2e8c3b8a7cb3"
+        },
+        {
+          "campaign": 8,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s8_classique_REPORT.md",
+          "sha256": "ecccd60da7aea30a8de6956445d1fab46f2f7929cab49f5badb9df0f1a34c629"
+        },
+        {
+          "campaign": 8,
+          "reference": "Historique_F25_S01-S08_audit.zip::S23_payloads/resultat_s8_quantique_README.md",
+          "sha256": "421e9342bd69c87f937f15e0f97455130f6443e7fdf42282e12dbb2adc86223c"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "Campagnes_S34-S37_audit.zip": {
+      "bytes": 6875999,
+      "sha256": "53a6d4a89d2feb2c06a630d8cac60f786c89813d926f2cab50890ab50ba00625",
+      "git_blob_sha": "1adff9c34312f8ba6740a258688a1cabf84b1fd5",
+      "crc_ok": true,
+      "member_count": 338,
+      "reports_verified": [
+        {
+          "campaign": 25,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/README_S25.md",
+          "sha256": "5cf438165c5809c0552bf47859c569f723e33fa91fd1be5a287dbede9e04b9cb"
+        },
+        {
+          "campaign": 26,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/README_S26.md",
+          "sha256": "5689936d97dc683cdd11b0d7aa6199f0a456e145a64cd22cc7b552b435a3d67e"
+        },
+        {
+          "campaign": 27,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/README_S27.md",
+          "sha256": "bf15d88acb7b2b5c24d5c5d661a8dd65309cfba2ef3ee69d5d8763c2d343b816"
+        },
+        {
+          "campaign": 28,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/README_S28.md",
+          "sha256": "a111e09b1902be4c73b94866e958115c3a93b0461bc80e422434f7690784f3b7"
+        },
+        {
+          "campaign": 29,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/README_S29.md",
+          "sha256": "3e87e7774c75366109d907e7fcebb972c5982b5890ec6bb9863e508a246087ad"
+        },
+        {
+          "campaign": 30,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/README_S30.md",
+          "sha256": "f54b331946c241cb61c0a196d6976aabc6bb3c59f27e7a5e749c8edbd9c37519"
+        },
+        {
+          "campaign": 31,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/README_S31.md",
+          "sha256": "1f8203e80eeba7602aa3206b699d43229f77c5eda75b960b027519127a322e5e"
+        },
+        {
+          "campaign": 32,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/README_S32.md",
+          "sha256": "8784d718782d04bcf63066df5942151dbd8bcc146cef1ff64f371c90a035b0b4"
+        },
+        {
+          "campaign": 33,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/README_S33.md",
+          "sha256": "7b5ae30e2f1ab11ee1cd41bf17cfc456b9dc16d2b4e04a22a78a6372ee864f2f"
+        },
+        {
+          "campaign": 34,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S34/exact/RAPPORT.md",
+          "sha256": "2af3ffec310438228a02b57262022b752f603ea12d359f49f227906b3e778db7"
+        },
+        {
+          "campaign": 34,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S34/native/RAPPORT_S34_NATIVE.md",
+          "sha256": "b352d8bff09adf7805494efbbca46a05c2ce855e6c646a026b4430981a4b1563"
+        },
+        {
+          "campaign": 34,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S34/phoenix/RAPPORT.md",
+          "sha256": "37894d1bc69c2d9948833987af6ea6188cdc36ca1137c342ebd4a356ea1c361d"
+        },
+        {
+          "campaign": 34,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S34/real/README_S34_REAL.md",
+          "sha256": "d5af8e1ca7b110eeb3fd8505f0c54140c1a4f99d04bafb222162e0b7aac50073"
+        },
+        {
+          "campaign": 34,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S34/root/README_S34.md",
+          "sha256": "c26c54e22f3ffe6c36dc5b732dda3ee4fbe35aaaa99c10cf3c5fdf64cc1f0554"
+        },
+        {
+          "campaign": 34,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S34/stress/REPORT_S34_STRESS.md",
+          "sha256": "c5a33e6226983367dbcc1c08556ff49dee01d4417b24e55b72e78bbaaddff632"
+        },
+        {
+          "campaign": 34,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S34/verification/README.md",
+          "sha256": "09aa0703ad27a45dd6d62983528c3718538111c6b385183b0e71df418b999d57"
+        },
+        {
+          "campaign": 34,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/README_S34.md",
+          "sha256": "c26c54e22f3ffe6c36dc5b732dda3ee4fbe35aaaa99c10cf3c5fdf64cc1f0554"
+        },
+        {
+          "campaign": 35,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S35/exact/README.md",
+          "sha256": "e68524de54d8d4483e7934893bbf85db30b2c2233c0f84d6b55966c275db4125"
+        },
+        {
+          "campaign": 35,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S35/native/RAPPORT_S35_NATIVE.md",
+          "sha256": "83656ec50bd52c2217f2cb3c638c9a26f8241573e1fef45f0134317f80bf41ec"
+        },
+        {
+          "campaign": 35,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S35/native/complement/RAPPORT_COMPLEMENT.md",
+          "sha256": "9b0d8848a17f659704edcb4c03a337f997805437d8aff46f5db1d020a46be334"
+        },
+        {
+          "campaign": 35,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S35/real/README_S35_REAL.md",
+          "sha256": "45f0ccd901c90b4f883d8e4a6ba52bbbfc826d3da8d8f7b8d67f539cb5786a57"
+        },
+        {
+          "campaign": 35,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S35/root/README_S35.md",
+          "sha256": "e053b920c5c9e456026bd1ad2a2644a93d2e1264d8b1c876f98a9a13fc70b9fd"
+        },
+        {
+          "campaign": 35,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S35/stress/REPORT_S35_STRESS.md",
+          "sha256": "c2999f6ed6f09e57ee9283d8b0252580518424b18ceecfacf48321284fc9226e"
+        },
+        {
+          "campaign": 35,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S35/verification/README.md",
+          "sha256": "1cef7dcd30c2c9312e6792a3eae7a5ba1c401142c066cfbe075d2ebe7db54e76"
+        },
+        {
+          "campaign": 35,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/README_S35.md",
+          "sha256": "e053b920c5c9e456026bd1ad2a2644a93d2e1264d8b1c876f98a9a13fc70b9fd"
+        },
+        {
+          "campaign": 36,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S36/exact/README.md",
+          "sha256": "cb8c6f2c4a309a1d865bd95c931ebbb897385a026af53945292b404c0fce7b82"
+        },
+        {
+          "campaign": 36,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S36/native/RAPPORT_S36_NATIVE.md",
+          "sha256": "e57c30652423c47b705612fb2966bab62d4ed9aeb2a6b84639587b970b7a3392"
+        },
+        {
+          "campaign": 36,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S36/native/panel/RAPPORT_PANNEAU.md",
+          "sha256": "778df2998554046557b61295693f83c6199ba45218009212f61e12bfac05127b"
+        },
+        {
+          "campaign": 36,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S36/real/README_S36_REAL.md",
+          "sha256": "1be2d095fc479bdb6eab03e6a340e1692991c31eda9eb97ae515b6df9bc9d488"
+        },
+        {
+          "campaign": 36,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S36/root/README_S36.md",
+          "sha256": "7b1389a9cde1258294057798134559b43b5dab2cde5e6ef3e6296da5e4c7f32b"
+        },
+        {
+          "campaign": 36,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S36/verification/README.md",
+          "sha256": "82e3dab32e9b3a87f4bc124169be4ab3a8a9e937728893ab4688fe091a8914df"
+        },
+        {
+          "campaign": 36,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/README_S36.md",
+          "sha256": "7b1389a9cde1258294057798134559b43b5dab2cde5e6ef3e6296da5e4c7f32b"
+        },
+        {
+          "campaign": 37,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S37/exact/README.md",
+          "sha256": "f3a0840d8031410b84be3e9c58059d325da0dbf71af0aff61bcca85458ed4ef5"
+        },
+        {
+          "campaign": 37,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S37/native/RAPPORT_S37_NATIVE.md",
+          "sha256": "bf91b0991f324e56850cec5e63d191ceca9f0393a9d3d2a70a0cb9a4becea23b"
+        },
+        {
+          "campaign": 37,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S37/real/README_S37_REAL.md",
+          "sha256": "35f90b5074e5f5f0735e6fe2e73876fcf7db58222ef25196edb08f81fa543f3a"
+        },
+        {
+          "campaign": 37,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S37/retrospective/README.md",
+          "sha256": "73e7f2ede7bca5d3944c71eb7be6414212cc11b6f9fe1fb4f2b6ee8f94a99eb2"
+        },
+        {
+          "campaign": 37,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S37/root/README_S37.md",
+          "sha256": "b58f9281f52f60f4c39893d38d23804d79b9fbe2df0e9934af5c11f94a48a747"
+        },
+        {
+          "campaign": 37,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/S37/verification/README.md",
+          "sha256": "0b397e79752aad9118cebab9699ed21d103edbb038d840764d4505debfd963fc"
+        },
+        {
+          "campaign": 37,
+          "reference": "Campagnes_S34-S37_audit.zip::S37_archive/README_S37.md",
+          "sha256": "b58f9281f52f60f4c39893d38d23804d79b9fbe2df0e9934af5c11f94a48a747"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "S52_E_POSTHOC_THRESHOLD.zip": {
+      "bytes": 2802,
+      "sha256": "8a2050cf8b0459915767f2d48b6e761cf6fbfb5be1bf4fbc51ee267af807eb3f",
+      "git_blob_sha": "19bab79e16d1f28866631d2c4b6d1033af4fc110",
+      "crc_ok": true,
+      "member_count": 3,
+      "reports_verified": [],
+      "status": "byte_hash_crc_verified"
+    },
+    "S55_B2_Transport_Public.zip": {
+      "bytes": 17827,
+      "sha256": "7d433832dd96629db290237e0a0f02858cba12e33620e5807c9c80f69ff9ff22",
+      "git_blob_sha": "8cf3199a4a6fd6c5139d95ac7972ce9706e15733",
+      "crc_ok": true,
+      "member_count": 3,
+      "reports_verified": [],
+      "status": "byte_hash_crc_verified"
+    },
+    "S56_ROOT_Transport_Public.zip": {
+      "bytes": 39508,
+      "sha256": "85bc853bdec2bb3d026af67bf41f1163a38cda519b05697cad29bfb1aedea665",
+      "git_blob_sha": "e63a627e6cc13c67fc55dc8d458ed11c4e94d495",
+      "crc_ok": true,
+      "member_count": 2,
+      "reports_verified": [
+        {
+          "campaign": 56,
+          "reference": "S56_ROOT_Transport_Public.zip::S56_ROOT_Audit_Public.zip::README_S56.md",
+          "sha256": "89e8dfbddd999ca5e49f9b35cb04da794a98d069f9f036a3fe0fbdb54d590414"
+        }
+      ],
+      "status": "byte_hash_crc_verified"
+    },
+    "S54_ROOT_A_READBACK.zip": {
+      "bytes": 1847,
+      "sha256": "d2fdd92ce94f2067930ad21c959a8698e4e338e4c71d24abbb62d2fd052b6e11",
+      "git_blob_sha": "14ef498d3aa1a08489ac8c3d38b9a55f6ff8d01d",
+      "crc_ok": true,
+      "member_count": 3,
+      "reports_verified": [],
+      "status": "byte_hash_crc_verified"
+    },
+    "S53_A_D1_PANEL_CHECKPOINT.zip": {
+      "bytes": 29557,
+      "sha256": "7a02d11cb06e6c2fec17469fe24726335b32234dcf7425ebb174f3a348c3de80",
+      "git_blob_sha": "dc2464077ddd002850623b107b9f52f7804e8cb4",
+      "crc_ok": true,
+      "member_count": 9,
+      "reports_verified": [],
+      "status": "byte_hash_crc_verified"
+    },
+    "S61_ROOT_Transport_Public.zip": {
+      "bytes": 78067,
+      "sha256": "3c0b5fdf19122ae0696f94b3f411fd777d67ce26147cb8447cae855c86cd5dcd",
+      "git_blob_sha": "d3189be4341b5f068284d6fa88b18a01e4f21b5e",
+      "crc_ok": true,
+      "member_count": 2,
+      "reports_verified": [],
+      "status": "byte_hash_crc_verified"
+    },
+    "S58_ROOT_Transport_Public.zip": {
+      "bytes": 29662,
+      "sha256": "5949947244707a03459f14eb0e850071dd347116bf9d18ae9309ffc814452e6b",
+      "git_blob_sha": "645cfdff2dfa857ddf6cec29de96faa675e3d22e",
+      "crc_ok": true,
+      "member_count": 2,
+      "reports_verified": [],
+      "status": "byte_hash_crc_verified"
+    },
+    "S60_ROOT_Transport_Public.zip": {
+      "bytes": 36055,
+      "sha256": "8b0f4bacff181ce7214af4b0a430a002e021d8b45288748caa7f456878b145ac",
+      "git_blob_sha": "bfbe06ea705178bbe79bfde5099c0b776ee64733",
+      "crc_ok": true,
+      "member_count": 2,
+      "reports_verified": [],
+      "status": "byte_hash_crc_verified"
+    },
+    "S57_D_Transport_Public.zip": {
+      "bytes": 24943,
+      "sha256": "ba95e75cd5a5a031a66fe44b4bc01cb11d11e9df545896fd8b193c2ea1094884",
+      "git_blob_sha": "35678df072143bad92d6d895b388c4787fc95b13",
+      "crc_ok": true,
+      "member_count": 2,
+      "reports_verified": [],
+      "status": "byte_hash_crc_verified"
+    },
+    "S59_B_Transport_Public.zip": {
+      "bytes": 478915,
+      "sha256": "446d9cb6ac97ba15c9695592e7d6133de7c99abcb7d55a8f04dba7c0c8a03630",
+      "git_blob_sha": "236b2d3a09e548e96dcbbe7dc985d75f7b20ec1d",
+      "crc_ok": true,
+      "member_count": 2,
+      "reports_verified": [],
+      "status": "byte_hash_crc_verified"
+    },
+    "S66_B_Replays_Public_Transport.zip": {
+      "bytes": 3192,
+      "sha256": "1725644d458de4d21ae9f3214396eaebc063d014c3b66a9ed2e3d0d63d59f846",
+      "git_blob_sha": "3a96be4ba3ee4139596f9f2341f7561cdde6ea50",
+      "crc_ok": true,
+      "member_count": 2,
+      "reports_verified": [],
+      "status": "byte_hash_crc_verified"
+    },
+    "S64_T_Transport_Public.zip": {
+      "bytes": 15335,
+      "sha256": "597f32aa44e46aeedd09c3793e6b6954ed26ff2a2cca7bea4603a01a1c544cdb",
+      "git_blob_sha": "73c242d56720a560a7e1c55bcdb48b0ac1339fed",
+      "crc_ok": true,
+      "member_count": 2,
+      "reports_verified": [],
+      "status": "byte_hash_crc_verified"
+    },
+    "S65_B_Transport_Public.zip": {
+      "bytes": 96997,
+      "sha256": "d5b0a089e34cff1c7d4d18a087131782f15f0b0d8db4641a0a44bad8e80d0e11",
+      "git_blob_sha": "09213c05361c8d74422780dffd75cfab59adc4d6",
+      "crc_ok": true,
+      "member_count": 2,
+      "reports_verified": [],
+      "status": "byte_hash_crc_verified"
+    },
+    "S62_ROOT_Transport_Public.zip": {
+      "bytes": 251223,
+      "sha256": "70fc99a2023574393b2ac206127d4276ff7ba31f0a521f73f7bff85262336c32",
+      "git_blob_sha": "c8fe6ea20c1a390310810293e500c7d14f5da39b",
+      "crc_ok": true,
+      "member_count": 3,
+      "reports_verified": [],
+      "status": "byte_hash_crc_verified"
+    },
+    "S63_Pilot_Transport_Public.zip": {
+      "bytes": 1682440,
+      "sha256": "478022408a1868e99cb443e78a384882ae72f77f84dc7e76bef37ee6041e744d",
+      "git_blob_sha": "8f6c1eece413a444489a3a30da9d1b7e36d62bf3",
+      "crc_ok": true,
+      "member_count": 2,
+      "reports_verified": [],
+      "status": "byte_hash_crc_verified"
+    }
+  },
+  "failures": {}
+}
