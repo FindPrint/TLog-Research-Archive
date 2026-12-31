@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S96. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Outil actif unique : V3.2.5 candidate logicielle (S68, correctif technique R3). Dernière campagne calculée : S97. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **V3.4.2 candidate technique (S95, non promue) :** [Fichier .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py) · [Guide](research/S95/D/GUIDE_V342_FR.md) · [Rapport S95](research/S95/README_S95.md).
 
@@ -14,6 +14,12 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S97 — Sélection adaptative et observabilité
+
+La sélection adaptative permet des gains synthétiques locaux, sans avantage général face aux comparateurs simples ni contrôle des biais cachés. Le transfert EEG externe n'est pas confirmé ; tous les modèles restent moins bons que la constante équilibrée. V3.4.2, la théorie et la référence 4 demeurent intactes.
+
+[Rapport S97](research/S97/README_S97.md) · [Archives](research/S97/ASSETS.md).
 
 ## S96 — Identifiabilité transversale et acquisition complémentaire
 

@@ -1,0 +1,2649 @@
+{
+  "assertions": 1157,
+  "cases": {
+    "context_reversed": {
+      "brier_adaptive_nominal": "99/256",
+      "brier_fixed_nominal": "3/16",
+      "q": "1/8",
+      "r": "0",
+      "risk_adaptive": "7/16",
+      "risk_fixed": "1/4"
+    },
+    "nominal": {
+      "brier_adaptive_nominal": "15/256",
+      "brier_fixed_nominal": "3/16",
+      "q": "7/8",
+      "r": "0",
+      "risk_adaptive": "1/16",
+      "risk_fixed": "1/4"
+    },
+    "operator_sign_reversed": {
+      "brier_adaptive_nominal": "211/256",
+      "brier_fixed_nominal": "7/16",
+      "q": "7/8",
+      "r": "1",
+      "risk_adaptive": "15/16",
+      "risk_fixed": "3/4"
+    },
+    "uninformative_context": {
+      "brier_adaptive_nominal": "57/256",
+      "brier_fixed_nominal": "3/16",
+      "q": "1/2",
+      "r": "0",
+      "risk_adaptive": "1/4",
+      "risk_fixed": "1/4"
+    }
+  },
+  "conditions": 289,
+  "equal": 33,
+  "formula_adaptive": "1/2 - q(1/2-r)",
+  "formula_fixed": "1/2 - (1/2)(1/2-r)",
+  "gain": "(q-1/2)(1/2-r)",
+  "negative_gain": 128,
+  "positive_gain": 128,
+  "rows": [
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "3/16",
+      "gain": "-1/4",
+      "q": "0",
+      "r": "0",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/4"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "13/64",
+      "gain": "-7/32",
+      "q": "0",
+      "r": "1/16",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "9/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "7/32",
+      "gain": "-3/16",
+      "q": "0",
+      "r": "1/8",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "5/16"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "15/64",
+      "gain": "-5/32",
+      "q": "0",
+      "r": "3/16",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "11/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "1/4",
+      "gain": "-1/8",
+      "q": "0",
+      "r": "1/4",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "3/8"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "17/64",
+      "gain": "-3/32",
+      "q": "0",
+      "r": "5/16",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "13/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "9/32",
+      "gain": "-1/16",
+      "q": "0",
+      "r": "3/8",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "7/16"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "19/64",
+      "gain": "-1/32",
+      "q": "0",
+      "r": "7/16",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "15/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "5/16",
+      "gain": "0",
+      "q": "0",
+      "r": "1/2",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/2"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "21/64",
+      "gain": "1/32",
+      "q": "0",
+      "r": "9/16",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "17/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "11/32",
+      "gain": "1/16",
+      "q": "0",
+      "r": "5/8",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "9/16"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "23/64",
+      "gain": "3/32",
+      "q": "0",
+      "r": "11/16",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "19/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "3/8",
+      "gain": "1/8",
+      "q": "0",
+      "r": "3/4",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "5/8"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "25/64",
+      "gain": "5/32",
+      "q": "0",
+      "r": "13/16",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "21/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "13/32",
+      "gain": "3/16",
+      "q": "0",
+      "r": "7/8",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "11/16"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "27/64",
+      "gain": "7/32",
+      "q": "0",
+      "r": "15/16",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "23/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "7/16",
+      "gain": "1/4",
+      "q": "0",
+      "r": "1",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "3/4"
+    },
+    {
+      "brier_adaptive_nominal": "53/128",
+      "brier_fixed_nominal": "3/16",
+      "gain": "-7/32",
+      "q": "1/16",
+      "r": "0",
+      "risk_adaptive": "15/32",
+      "risk_fixed": "1/4"
+    },
+    {
+      "brier_adaptive_nominal": "855/2048",
+      "brier_fixed_nominal": "13/64",
+      "gain": "-49/256",
+      "q": "1/16",
+      "r": "1/16",
+      "risk_adaptive": "121/256",
+      "risk_fixed": "9/32"
+    },
+    {
+      "brier_adaptive_nominal": "431/1024",
+      "brier_fixed_nominal": "7/32",
+      "gain": "-21/128",
+      "q": "1/16",
+      "r": "1/8",
+      "risk_adaptive": "61/128",
+      "risk_fixed": "5/16"
+    },
+    {
+      "brier_adaptive_nominal": "869/2048",
+      "brier_fixed_nominal": "15/64",
+      "gain": "-35/256",
+      "q": "1/16",
+      "r": "3/16",
+      "risk_adaptive": "123/256",
+      "risk_fixed": "11/32"
+    },
+    {
+      "brier_adaptive_nominal": "219/512",
+      "brier_fixed_nominal": "1/4",
+      "gain": "-7/64",
+      "q": "1/16",
+      "r": "1/4",
+      "risk_adaptive": "31/64",
+      "risk_fixed": "3/8"
+    },
+    {
+      "brier_adaptive_nominal": "883/2048",
+      "brier_fixed_nominal": "17/64",
+      "gain": "-21/256",
+      "q": "1/16",
+      "r": "5/16",
+      "risk_adaptive": "125/256",
+      "risk_fixed": "13/32"
+    },
+    {
+      "brier_adaptive_nominal": "445/1024",
+      "brier_fixed_nominal": "9/32",
+      "gain": "-7/128",
+      "q": "1/16",
+      "r": "3/8",
+      "risk_adaptive": "63/128",
+      "risk_fixed": "7/16"
+    },
+    {
+      "brier_adaptive_nominal": "897/2048",
+      "brier_fixed_nominal": "19/64",
+      "gain": "-7/256",
+      "q": "1/16",
+      "r": "7/16",
+      "risk_adaptive": "127/256",
+      "risk_fixed": "15/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "5/16",
+      "gain": "0",
+      "q": "1/16",
+      "r": "1/2",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/2"
+    },
+    {
+      "brier_adaptive_nominal": "911/2048",
+      "brier_fixed_nominal": "21/64",
+      "gain": "7/256",
+      "q": "1/16",
+      "r": "9/16",
+      "risk_adaptive": "129/256",
+      "risk_fixed": "17/32"
+    },
+    {
+      "brier_adaptive_nominal": "459/1024",
+      "brier_fixed_nominal": "11/32",
+      "gain": "7/128",
+      "q": "1/16",
+      "r": "5/8",
+      "risk_adaptive": "65/128",
+      "risk_fixed": "9/16"
+    },
+    {
+      "brier_adaptive_nominal": "925/2048",
+      "brier_fixed_nominal": "23/64",
+      "gain": "21/256",
+      "q": "1/16",
+      "r": "11/16",
+      "risk_adaptive": "131/256",
+      "risk_fixed": "19/32"
+    },
+    {
+      "brier_adaptive_nominal": "233/512",
+      "brier_fixed_nominal": "3/8",
+      "gain": "7/64",
+      "q": "1/16",
+      "r": "3/4",
+      "risk_adaptive": "33/64",
+      "risk_fixed": "5/8"
+    },
+    {
+      "brier_adaptive_nominal": "939/2048",
+      "brier_fixed_nominal": "25/64",
+      "gain": "35/256",
+      "q": "1/16",
+      "r": "13/16",
+      "risk_adaptive": "133/256",
+      "risk_fixed": "21/32"
+    },
+    {
+      "brier_adaptive_nominal": "473/1024",
+      "brier_fixed_nominal": "13/32",
+      "gain": "21/128",
+      "q": "1/16",
+      "r": "7/8",
+      "risk_adaptive": "67/128",
+      "risk_fixed": "11/16"
+    },
+    {
+      "brier_adaptive_nominal": "953/2048",
+      "brier_fixed_nominal": "27/64",
+      "gain": "49/256",
+      "q": "1/16",
+      "r": "15/16",
+      "risk_adaptive": "135/256",
+      "risk_fixed": "23/32"
+    },
+    {
+      "brier_adaptive_nominal": "15/32",
+      "brier_fixed_nominal": "7/16",
+      "gain": "7/32",
+      "q": "1/16",
+      "r": "1",
+      "risk_adaptive": "17/32",
+      "risk_fixed": "3/4"
+    },
+    {
+      "brier_adaptive_nominal": "99/256",
+      "brier_fixed_nominal": "3/16",
+      "gain": "-3/16",
+      "q": "1/8",
+      "r": "0",
+      "risk_adaptive": "7/16",
+      "risk_fixed": "1/4"
+    },
+    {
+      "brier_adaptive_nominal": "403/1024",
+      "brier_fixed_nominal": "13/64",
+      "gain": "-21/128",
+      "q": "1/8",
+      "r": "1/16",
+      "risk_adaptive": "57/128",
+      "risk_fixed": "9/32"
+    },
+    {
+      "brier_adaptive_nominal": "205/512",
+      "brier_fixed_nominal": "7/32",
+      "gain": "-9/64",
+      "q": "1/8",
+      "r": "1/8",
+      "risk_adaptive": "29/64",
+      "risk_fixed": "5/16"
+    },
+    {
+      "brier_adaptive_nominal": "417/1024",
+      "brier_fixed_nominal": "15/64",
+      "gain": "-15/128",
+      "q": "1/8",
+      "r": "3/16",
+      "risk_adaptive": "59/128",
+      "risk_fixed": "11/32"
+    },
+    {
+      "brier_adaptive_nominal": "53/128",
+      "brier_fixed_nominal": "1/4",
+      "gain": "-3/32",
+      "q": "1/8",
+      "r": "1/4",
+      "risk_adaptive": "15/32",
+      "risk_fixed": "3/8"
+    },
+    {
+      "brier_adaptive_nominal": "431/1024",
+      "brier_fixed_nominal": "17/64",
+      "gain": "-9/128",
+      "q": "1/8",
+      "r": "5/16",
+      "risk_adaptive": "61/128",
+      "risk_fixed": "13/32"
+    },
+    {
+      "brier_adaptive_nominal": "219/512",
+      "brier_fixed_nominal": "9/32",
+      "gain": "-3/64",
+      "q": "1/8",
+      "r": "3/8",
+      "risk_adaptive": "31/64",
+      "risk_fixed": "7/16"
+    },
+    {
+      "brier_adaptive_nominal": "445/1024",
+      "brier_fixed_nominal": "19/64",
+      "gain": "-3/128",
+      "q": "1/8",
+      "r": "7/16",
+      "risk_adaptive": "63/128",
+      "risk_fixed": "15/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "5/16",
+      "gain": "0",
+      "q": "1/8",
+      "r": "1/2",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/2"
+    },
+    {
+      "brier_adaptive_nominal": "459/1024",
+      "brier_fixed_nominal": "21/64",
+      "gain": "3/128",
+      "q": "1/8",
+      "r": "9/16",
+      "risk_adaptive": "65/128",
+      "risk_fixed": "17/32"
+    },
+    {
+      "brier_adaptive_nominal": "233/512",
+      "brier_fixed_nominal": "11/32",
+      "gain": "3/64",
+      "q": "1/8",
+      "r": "5/8",
+      "risk_adaptive": "33/64",
+      "risk_fixed": "9/16"
+    },
+    {
+      "brier_adaptive_nominal": "473/1024",
+      "brier_fixed_nominal": "23/64",
+      "gain": "9/128",
+      "q": "1/8",
+      "r": "11/16",
+      "risk_adaptive": "67/128",
+      "risk_fixed": "19/32"
+    },
+    {
+      "brier_adaptive_nominal": "15/32",
+      "brier_fixed_nominal": "3/8",
+      "gain": "3/32",
+      "q": "1/8",
+      "r": "3/4",
+      "risk_adaptive": "17/32",
+      "risk_fixed": "5/8"
+    },
+    {
+      "brier_adaptive_nominal": "487/1024",
+      "brier_fixed_nominal": "25/64",
+      "gain": "15/128",
+      "q": "1/8",
+      "r": "13/16",
+      "risk_adaptive": "69/128",
+      "risk_fixed": "21/32"
+    },
+    {
+      "brier_adaptive_nominal": "247/512",
+      "brier_fixed_nominal": "13/32",
+      "gain": "9/64",
+      "q": "1/8",
+      "r": "7/8",
+      "risk_adaptive": "35/64",
+      "risk_fixed": "11/16"
+    },
+    {
+      "brier_adaptive_nominal": "501/1024",
+      "brier_fixed_nominal": "27/64",
+      "gain": "21/128",
+      "q": "1/8",
+      "r": "15/16",
+      "risk_adaptive": "71/128",
+      "risk_fixed": "23/32"
+    },
+    {
+      "brier_adaptive_nominal": "127/256",
+      "brier_fixed_nominal": "7/16",
+      "gain": "3/16",
+      "q": "1/8",
+      "r": "1",
+      "risk_adaptive": "9/16",
+      "risk_fixed": "3/4"
+    },
+    {
+      "brier_adaptive_nominal": "23/64",
+      "brier_fixed_nominal": "3/16",
+      "gain": "-5/32",
+      "q": "3/16",
+      "r": "0",
+      "risk_adaptive": "13/32",
+      "risk_fixed": "1/4"
+    },
+    {
+      "brier_adaptive_nominal": "757/2048",
+      "brier_fixed_nominal": "13/64",
+      "gain": "-35/256",
+      "q": "3/16",
+      "r": "1/16",
+      "risk_adaptive": "107/256",
+      "risk_fixed": "9/32"
+    },
+    {
+      "brier_adaptive_nominal": "389/1024",
+      "brier_fixed_nominal": "7/32",
+      "gain": "-15/128",
+      "q": "3/16",
+      "r": "1/8",
+      "risk_adaptive": "55/128",
+      "risk_fixed": "5/16"
+    },
+    {
+      "brier_adaptive_nominal": "799/2048",
+      "brier_fixed_nominal": "15/64",
+      "gain": "-25/256",
+      "q": "3/16",
+      "r": "3/16",
+      "risk_adaptive": "113/256",
+      "risk_fixed": "11/32"
+    },
+    {
+      "brier_adaptive_nominal": "205/512",
+      "brier_fixed_nominal": "1/4",
+      "gain": "-5/64",
+      "q": "3/16",
+      "r": "1/4",
+      "risk_adaptive": "29/64",
+      "risk_fixed": "3/8"
+    },
+    {
+      "brier_adaptive_nominal": "841/2048",
+      "brier_fixed_nominal": "17/64",
+      "gain": "-15/256",
+      "q": "3/16",
+      "r": "5/16",
+      "risk_adaptive": "119/256",
+      "risk_fixed": "13/32"
+    },
+    {
+      "brier_adaptive_nominal": "431/1024",
+      "brier_fixed_nominal": "9/32",
+      "gain": "-5/128",
+      "q": "3/16",
+      "r": "3/8",
+      "risk_adaptive": "61/128",
+      "risk_fixed": "7/16"
+    },
+    {
+      "brier_adaptive_nominal": "883/2048",
+      "brier_fixed_nominal": "19/64",
+      "gain": "-5/256",
+      "q": "3/16",
+      "r": "7/16",
+      "risk_adaptive": "125/256",
+      "risk_fixed": "15/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "5/16",
+      "gain": "0",
+      "q": "3/16",
+      "r": "1/2",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/2"
+    },
+    {
+      "brier_adaptive_nominal": "925/2048",
+      "brier_fixed_nominal": "21/64",
+      "gain": "5/256",
+      "q": "3/16",
+      "r": "9/16",
+      "risk_adaptive": "131/256",
+      "risk_fixed": "17/32"
+    },
+    {
+      "brier_adaptive_nominal": "473/1024",
+      "brier_fixed_nominal": "11/32",
+      "gain": "5/128",
+      "q": "3/16",
+      "r": "5/8",
+      "risk_adaptive": "67/128",
+      "risk_fixed": "9/16"
+    },
+    {
+      "brier_adaptive_nominal": "967/2048",
+      "brier_fixed_nominal": "23/64",
+      "gain": "15/256",
+      "q": "3/16",
+      "r": "11/16",
+      "risk_adaptive": "137/256",
+      "risk_fixed": "19/32"
+    },
+    {
+      "brier_adaptive_nominal": "247/512",
+      "brier_fixed_nominal": "3/8",
+      "gain": "5/64",
+      "q": "3/16",
+      "r": "3/4",
+      "risk_adaptive": "35/64",
+      "risk_fixed": "5/8"
+    },
+    {
+      "brier_adaptive_nominal": "1009/2048",
+      "brier_fixed_nominal": "25/64",
+      "gain": "25/256",
+      "q": "3/16",
+      "r": "13/16",
+      "risk_adaptive": "143/256",
+      "risk_fixed": "21/32"
+    },
+    {
+      "brier_adaptive_nominal": "515/1024",
+      "brier_fixed_nominal": "13/32",
+      "gain": "15/128",
+      "q": "3/16",
+      "r": "7/8",
+      "risk_adaptive": "73/128",
+      "risk_fixed": "11/16"
+    },
+    {
+      "brier_adaptive_nominal": "1051/2048",
+      "brier_fixed_nominal": "27/64",
+      "gain": "35/256",
+      "q": "3/16",
+      "r": "15/16",
+      "risk_adaptive": "149/256",
+      "risk_fixed": "23/32"
+    },
+    {
+      "brier_adaptive_nominal": "67/128",
+      "brier_fixed_nominal": "7/16",
+      "gain": "5/32",
+      "q": "3/16",
+      "r": "1",
+      "risk_adaptive": "19/32",
+      "risk_fixed": "3/4"
+    },
+    {
+      "brier_adaptive_nominal": "85/256",
+      "brier_fixed_nominal": "3/16",
+      "gain": "-1/8",
+      "q": "1/4",
+      "r": "0",
+      "risk_adaptive": "3/8",
+      "risk_fixed": "1/4"
+    },
+    {
+      "brier_adaptive_nominal": "177/512",
+      "brier_fixed_nominal": "13/64",
+      "gain": "-7/64",
+      "q": "1/4",
+      "r": "1/16",
+      "risk_adaptive": "25/64",
+      "risk_fixed": "9/32"
+    },
+    {
+      "brier_adaptive_nominal": "23/64",
+      "brier_fixed_nominal": "7/32",
+      "gain": "-3/32",
+      "q": "1/4",
+      "r": "1/8",
+      "risk_adaptive": "13/32",
+      "risk_fixed": "5/16"
+    },
+    {
+      "brier_adaptive_nominal": "191/512",
+      "brier_fixed_nominal": "15/64",
+      "gain": "-5/64",
+      "q": "1/4",
+      "r": "3/16",
+      "risk_adaptive": "27/64",
+      "risk_fixed": "11/32"
+    },
+    {
+      "brier_adaptive_nominal": "99/256",
+      "brier_fixed_nominal": "1/4",
+      "gain": "-1/16",
+      "q": "1/4",
+      "r": "1/4",
+      "risk_adaptive": "7/16",
+      "risk_fixed": "3/8"
+    },
+    {
+      "brier_adaptive_nominal": "205/512",
+      "brier_fixed_nominal": "17/64",
+      "gain": "-3/64",
+      "q": "1/4",
+      "r": "5/16",
+      "risk_adaptive": "29/64",
+      "risk_fixed": "13/32"
+    },
+    {
+      "brier_adaptive_nominal": "53/128",
+      "brier_fixed_nominal": "9/32",
+      "gain": "-1/32",
+      "q": "1/4",
+      "r": "3/8",
+      "risk_adaptive": "15/32",
+      "risk_fixed": "7/16"
+    },
+    {
+      "brier_adaptive_nominal": "219/512",
+      "brier_fixed_nominal": "19/64",
+      "gain": "-1/64",
+      "q": "1/4",
+      "r": "7/16",
+      "risk_adaptive": "31/64",
+      "risk_fixed": "15/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "5/16",
+      "gain": "0",
+      "q": "1/4",
+      "r": "1/2",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/2"
+    },
+    {
+      "brier_adaptive_nominal": "233/512",
+      "brier_fixed_nominal": "21/64",
+      "gain": "1/64",
+      "q": "1/4",
+      "r": "9/16",
+      "risk_adaptive": "33/64",
+      "risk_fixed": "17/32"
+    },
+    {
+      "brier_adaptive_nominal": "15/32",
+      "brier_fixed_nominal": "11/32",
+      "gain": "1/32",
+      "q": "1/4",
+      "r": "5/8",
+      "risk_adaptive": "17/32",
+      "risk_fixed": "9/16"
+    },
+    {
+      "brier_adaptive_nominal": "247/512",
+      "brier_fixed_nominal": "23/64",
+      "gain": "3/64",
+      "q": "1/4",
+      "r": "11/16",
+      "risk_adaptive": "35/64",
+      "risk_fixed": "19/32"
+    },
+    {
+      "brier_adaptive_nominal": "127/256",
+      "brier_fixed_nominal": "3/8",
+      "gain": "1/16",
+      "q": "1/4",
+      "r": "3/4",
+      "risk_adaptive": "9/16",
+      "risk_fixed": "5/8"
+    },
+    {
+      "brier_adaptive_nominal": "261/512",
+      "brier_fixed_nominal": "25/64",
+      "gain": "5/64",
+      "q": "1/4",
+      "r": "13/16",
+      "risk_adaptive": "37/64",
+      "risk_fixed": "21/32"
+    },
+    {
+      "brier_adaptive_nominal": "67/128",
+      "brier_fixed_nominal": "13/32",
+      "gain": "3/32",
+      "q": "1/4",
+      "r": "7/8",
+      "risk_adaptive": "19/32",
+      "risk_fixed": "11/16"
+    },
+    {
+      "brier_adaptive_nominal": "275/512",
+      "brier_fixed_nominal": "27/64",
+      "gain": "7/64",
+      "q": "1/4",
+      "r": "15/16",
+      "risk_adaptive": "39/64",
+      "risk_fixed": "23/32"
+    },
+    {
+      "brier_adaptive_nominal": "141/256",
+      "brier_fixed_nominal": "7/16",
+      "gain": "1/8",
+      "q": "1/4",
+      "r": "1",
+      "risk_adaptive": "5/8",
+      "risk_fixed": "3/4"
+    },
+    {
+      "brier_adaptive_nominal": "39/128",
+      "brier_fixed_nominal": "3/16",
+      "gain": "-3/32",
+      "q": "5/16",
+      "r": "0",
+      "risk_adaptive": "11/32",
+      "risk_fixed": "1/4"
+    },
+    {
+      "brier_adaptive_nominal": "659/2048",
+      "brier_fixed_nominal": "13/64",
+      "gain": "-21/256",
+      "q": "5/16",
+      "r": "1/16",
+      "risk_adaptive": "93/256",
+      "risk_fixed": "9/32"
+    },
+    {
+      "brier_adaptive_nominal": "347/1024",
+      "brier_fixed_nominal": "7/32",
+      "gain": "-9/128",
+      "q": "5/16",
+      "r": "1/8",
+      "risk_adaptive": "49/128",
+      "risk_fixed": "5/16"
+    },
+    {
+      "brier_adaptive_nominal": "729/2048",
+      "brier_fixed_nominal": "15/64",
+      "gain": "-15/256",
+      "q": "5/16",
+      "r": "3/16",
+      "risk_adaptive": "103/256",
+      "risk_fixed": "11/32"
+    },
+    {
+      "brier_adaptive_nominal": "191/512",
+      "brier_fixed_nominal": "1/4",
+      "gain": "-3/64",
+      "q": "5/16",
+      "r": "1/4",
+      "risk_adaptive": "27/64",
+      "risk_fixed": "3/8"
+    },
+    {
+      "brier_adaptive_nominal": "799/2048",
+      "brier_fixed_nominal": "17/64",
+      "gain": "-9/256",
+      "q": "5/16",
+      "r": "5/16",
+      "risk_adaptive": "113/256",
+      "risk_fixed": "13/32"
+    },
+    {
+      "brier_adaptive_nominal": "417/1024",
+      "brier_fixed_nominal": "9/32",
+      "gain": "-3/128",
+      "q": "5/16",
+      "r": "3/8",
+      "risk_adaptive": "59/128",
+      "risk_fixed": "7/16"
+    },
+    {
+      "brier_adaptive_nominal": "869/2048",
+      "brier_fixed_nominal": "19/64",
+      "gain": "-3/256",
+      "q": "5/16",
+      "r": "7/16",
+      "risk_adaptive": "123/256",
+      "risk_fixed": "15/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "5/16",
+      "gain": "0",
+      "q": "5/16",
+      "r": "1/2",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/2"
+    },
+    {
+      "brier_adaptive_nominal": "939/2048",
+      "brier_fixed_nominal": "21/64",
+      "gain": "3/256",
+      "q": "5/16",
+      "r": "9/16",
+      "risk_adaptive": "133/256",
+      "risk_fixed": "17/32"
+    },
+    {
+      "brier_adaptive_nominal": "487/1024",
+      "brier_fixed_nominal": "11/32",
+      "gain": "3/128",
+      "q": "5/16",
+      "r": "5/8",
+      "risk_adaptive": "69/128",
+      "risk_fixed": "9/16"
+    },
+    {
+      "brier_adaptive_nominal": "1009/2048",
+      "brier_fixed_nominal": "23/64",
+      "gain": "9/256",
+      "q": "5/16",
+      "r": "11/16",
+      "risk_adaptive": "143/256",
+      "risk_fixed": "19/32"
+    },
+    {
+      "brier_adaptive_nominal": "261/512",
+      "brier_fixed_nominal": "3/8",
+      "gain": "3/64",
+      "q": "5/16",
+      "r": "3/4",
+      "risk_adaptive": "37/64",
+      "risk_fixed": "5/8"
+    },
+    {
+      "brier_adaptive_nominal": "1079/2048",
+      "brier_fixed_nominal": "25/64",
+      "gain": "15/256",
+      "q": "5/16",
+      "r": "13/16",
+      "risk_adaptive": "153/256",
+      "risk_fixed": "21/32"
+    },
+    {
+      "brier_adaptive_nominal": "557/1024",
+      "brier_fixed_nominal": "13/32",
+      "gain": "9/128",
+      "q": "5/16",
+      "r": "7/8",
+      "risk_adaptive": "79/128",
+      "risk_fixed": "11/16"
+    },
+    {
+      "brier_adaptive_nominal": "1149/2048",
+      "brier_fixed_nominal": "27/64",
+      "gain": "21/256",
+      "q": "5/16",
+      "r": "15/16",
+      "risk_adaptive": "163/256",
+      "risk_fixed": "23/32"
+    },
+    {
+      "brier_adaptive_nominal": "37/64",
+      "brier_fixed_nominal": "7/16",
+      "gain": "3/32",
+      "q": "5/16",
+      "r": "1",
+      "risk_adaptive": "21/32",
+      "risk_fixed": "3/4"
+    },
+    {
+      "brier_adaptive_nominal": "71/256",
+      "brier_fixed_nominal": "3/16",
+      "gain": "-1/16",
+      "q": "3/8",
+      "r": "0",
+      "risk_adaptive": "5/16",
+      "risk_fixed": "1/4"
+    },
+    {
+      "brier_adaptive_nominal": "305/1024",
+      "brier_fixed_nominal": "13/64",
+      "gain": "-7/128",
+      "q": "3/8",
+      "r": "1/16",
+      "risk_adaptive": "43/128",
+      "risk_fixed": "9/32"
+    },
+    {
+      "brier_adaptive_nominal": "163/512",
+      "brier_fixed_nominal": "7/32",
+      "gain": "-3/64",
+      "q": "3/8",
+      "r": "1/8",
+      "risk_adaptive": "23/64",
+      "risk_fixed": "5/16"
+    },
+    {
+      "brier_adaptive_nominal": "347/1024",
+      "brier_fixed_nominal": "15/64",
+      "gain": "-5/128",
+      "q": "3/8",
+      "r": "3/16",
+      "risk_adaptive": "49/128",
+      "risk_fixed": "11/32"
+    },
+    {
+      "brier_adaptive_nominal": "23/64",
+      "brier_fixed_nominal": "1/4",
+      "gain": "-1/32",
+      "q": "3/8",
+      "r": "1/4",
+      "risk_adaptive": "13/32",
+      "risk_fixed": "3/8"
+    },
+    {
+      "brier_adaptive_nominal": "389/1024",
+      "brier_fixed_nominal": "17/64",
+      "gain": "-3/128",
+      "q": "3/8",
+      "r": "5/16",
+      "risk_adaptive": "55/128",
+      "risk_fixed": "13/32"
+    },
+    {
+      "brier_adaptive_nominal": "205/512",
+      "brier_fixed_nominal": "9/32",
+      "gain": "-1/64",
+      "q": "3/8",
+      "r": "3/8",
+      "risk_adaptive": "29/64",
+      "risk_fixed": "7/16"
+    },
+    {
+      "brier_adaptive_nominal": "431/1024",
+      "brier_fixed_nominal": "19/64",
+      "gain": "-1/128",
+      "q": "3/8",
+      "r": "7/16",
+      "risk_adaptive": "61/128",
+      "risk_fixed": "15/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "5/16",
+      "gain": "0",
+      "q": "3/8",
+      "r": "1/2",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/2"
+    },
+    {
+      "brier_adaptive_nominal": "473/1024",
+      "brier_fixed_nominal": "21/64",
+      "gain": "1/128",
+      "q": "3/8",
+      "r": "9/16",
+      "risk_adaptive": "67/128",
+      "risk_fixed": "17/32"
+    },
+    {
+      "brier_adaptive_nominal": "247/512",
+      "brier_fixed_nominal": "11/32",
+      "gain": "1/64",
+      "q": "3/8",
+      "r": "5/8",
+      "risk_adaptive": "35/64",
+      "risk_fixed": "9/16"
+    },
+    {
+      "brier_adaptive_nominal": "515/1024",
+      "brier_fixed_nominal": "23/64",
+      "gain": "3/128",
+      "q": "3/8",
+      "r": "11/16",
+      "risk_adaptive": "73/128",
+      "risk_fixed": "19/32"
+    },
+    {
+      "brier_adaptive_nominal": "67/128",
+      "brier_fixed_nominal": "3/8",
+      "gain": "1/32",
+      "q": "3/8",
+      "r": "3/4",
+      "risk_adaptive": "19/32",
+      "risk_fixed": "5/8"
+    },
+    {
+      "brier_adaptive_nominal": "557/1024",
+      "brier_fixed_nominal": "25/64",
+      "gain": "5/128",
+      "q": "3/8",
+      "r": "13/16",
+      "risk_adaptive": "79/128",
+      "risk_fixed": "21/32"
+    },
+    {
+      "brier_adaptive_nominal": "289/512",
+      "brier_fixed_nominal": "13/32",
+      "gain": "3/64",
+      "q": "3/8",
+      "r": "7/8",
+      "risk_adaptive": "41/64",
+      "risk_fixed": "11/16"
+    },
+    {
+      "brier_adaptive_nominal": "599/1024",
+      "brier_fixed_nominal": "27/64",
+      "gain": "7/128",
+      "q": "3/8",
+      "r": "15/16",
+      "risk_adaptive": "85/128",
+      "risk_fixed": "23/32"
+    },
+    {
+      "brier_adaptive_nominal": "155/256",
+      "brier_fixed_nominal": "7/16",
+      "gain": "1/16",
+      "q": "3/8",
+      "r": "1",
+      "risk_adaptive": "11/16",
+      "risk_fixed": "3/4"
+    },
+    {
+      "brier_adaptive_nominal": "1/4",
+      "brier_fixed_nominal": "3/16",
+      "gain": "-1/32",
+      "q": "7/16",
+      "r": "0",
+      "risk_adaptive": "9/32",
+      "risk_fixed": "1/4"
+    },
+    {
+      "brier_adaptive_nominal": "561/2048",
+      "brier_fixed_nominal": "13/64",
+      "gain": "-7/256",
+      "q": "7/16",
+      "r": "1/16",
+      "risk_adaptive": "79/256",
+      "risk_fixed": "9/32"
+    },
+    {
+      "brier_adaptive_nominal": "305/1024",
+      "brier_fixed_nominal": "7/32",
+      "gain": "-3/128",
+      "q": "7/16",
+      "r": "1/8",
+      "risk_adaptive": "43/128",
+      "risk_fixed": "5/16"
+    },
+    {
+      "brier_adaptive_nominal": "659/2048",
+      "brier_fixed_nominal": "15/64",
+      "gain": "-5/256",
+      "q": "7/16",
+      "r": "3/16",
+      "risk_adaptive": "93/256",
+      "risk_fixed": "11/32"
+    },
+    {
+      "brier_adaptive_nominal": "177/512",
+      "brier_fixed_nominal": "1/4",
+      "gain": "-1/64",
+      "q": "7/16",
+      "r": "1/4",
+      "risk_adaptive": "25/64",
+      "risk_fixed": "3/8"
+    },
+    {
+      "brier_adaptive_nominal": "757/2048",
+      "brier_fixed_nominal": "17/64",
+      "gain": "-3/256",
+      "q": "7/16",
+      "r": "5/16",
+      "risk_adaptive": "107/256",
+      "risk_fixed": "13/32"
+    },
+    {
+      "brier_adaptive_nominal": "403/1024",
+      "brier_fixed_nominal": "9/32",
+      "gain": "-1/128",
+      "q": "7/16",
+      "r": "3/8",
+      "risk_adaptive": "57/128",
+      "risk_fixed": "7/16"
+    },
+    {
+      "brier_adaptive_nominal": "855/2048",
+      "brier_fixed_nominal": "19/64",
+      "gain": "-1/256",
+      "q": "7/16",
+      "r": "7/16",
+      "risk_adaptive": "121/256",
+      "risk_fixed": "15/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "5/16",
+      "gain": "0",
+      "q": "7/16",
+      "r": "1/2",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/2"
+    },
+    {
+      "brier_adaptive_nominal": "953/2048",
+      "brier_fixed_nominal": "21/64",
+      "gain": "1/256",
+      "q": "7/16",
+      "r": "9/16",
+      "risk_adaptive": "135/256",
+      "risk_fixed": "17/32"
+    },
+    {
+      "brier_adaptive_nominal": "501/1024",
+      "brier_fixed_nominal": "11/32",
+      "gain": "1/128",
+      "q": "7/16",
+      "r": "5/8",
+      "risk_adaptive": "71/128",
+      "risk_fixed": "9/16"
+    },
+    {
+      "brier_adaptive_nominal": "1051/2048",
+      "brier_fixed_nominal": "23/64",
+      "gain": "3/256",
+      "q": "7/16",
+      "r": "11/16",
+      "risk_adaptive": "149/256",
+      "risk_fixed": "19/32"
+    },
+    {
+      "brier_adaptive_nominal": "275/512",
+      "brier_fixed_nominal": "3/8",
+      "gain": "1/64",
+      "q": "7/16",
+      "r": "3/4",
+      "risk_adaptive": "39/64",
+      "risk_fixed": "5/8"
+    },
+    {
+      "brier_adaptive_nominal": "1149/2048",
+      "brier_fixed_nominal": "25/64",
+      "gain": "5/256",
+      "q": "7/16",
+      "r": "13/16",
+      "risk_adaptive": "163/256",
+      "risk_fixed": "21/32"
+    },
+    {
+      "brier_adaptive_nominal": "599/1024",
+      "brier_fixed_nominal": "13/32",
+      "gain": "3/128",
+      "q": "7/16",
+      "r": "7/8",
+      "risk_adaptive": "85/128",
+      "risk_fixed": "11/16"
+    },
+    {
+      "brier_adaptive_nominal": "1247/2048",
+      "brier_fixed_nominal": "27/64",
+      "gain": "7/256",
+      "q": "7/16",
+      "r": "15/16",
+      "risk_adaptive": "177/256",
+      "risk_fixed": "23/32"
+    },
+    {
+      "brier_adaptive_nominal": "81/128",
+      "brier_fixed_nominal": "7/16",
+      "gain": "1/32",
+      "q": "7/16",
+      "r": "1",
+      "risk_adaptive": "23/32",
+      "risk_fixed": "3/4"
+    },
+    {
+      "brier_adaptive_nominal": "57/256",
+      "brier_fixed_nominal": "3/16",
+      "gain": "0",
+      "q": "1/2",
+      "r": "0",
+      "risk_adaptive": "1/4",
+      "risk_fixed": "1/4"
+    },
+    {
+      "brier_adaptive_nominal": "1/4",
+      "brier_fixed_nominal": "13/64",
+      "gain": "0",
+      "q": "1/2",
+      "r": "1/16",
+      "risk_adaptive": "9/32",
+      "risk_fixed": "9/32"
+    },
+    {
+      "brier_adaptive_nominal": "71/256",
+      "brier_fixed_nominal": "7/32",
+      "gain": "0",
+      "q": "1/2",
+      "r": "1/8",
+      "risk_adaptive": "5/16",
+      "risk_fixed": "5/16"
+    },
+    {
+      "brier_adaptive_nominal": "39/128",
+      "brier_fixed_nominal": "15/64",
+      "gain": "0",
+      "q": "1/2",
+      "r": "3/16",
+      "risk_adaptive": "11/32",
+      "risk_fixed": "11/32"
+    },
+    {
+      "brier_adaptive_nominal": "85/256",
+      "brier_fixed_nominal": "1/4",
+      "gain": "0",
+      "q": "1/2",
+      "r": "1/4",
+      "risk_adaptive": "3/8",
+      "risk_fixed": "3/8"
+    },
+    {
+      "brier_adaptive_nominal": "23/64",
+      "brier_fixed_nominal": "17/64",
+      "gain": "0",
+      "q": "1/2",
+      "r": "5/16",
+      "risk_adaptive": "13/32",
+      "risk_fixed": "13/32"
+    },
+    {
+      "brier_adaptive_nominal": "99/256",
+      "brier_fixed_nominal": "9/32",
+      "gain": "0",
+      "q": "1/2",
+      "r": "3/8",
+      "risk_adaptive": "7/16",
+      "risk_fixed": "7/16"
+    },
+    {
+      "brier_adaptive_nominal": "53/128",
+      "brier_fixed_nominal": "19/64",
+      "gain": "0",
+      "q": "1/2",
+      "r": "7/16",
+      "risk_adaptive": "15/32",
+      "risk_fixed": "15/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "5/16",
+      "gain": "0",
+      "q": "1/2",
+      "r": "1/2",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/2"
+    },
+    {
+      "brier_adaptive_nominal": "15/32",
+      "brier_fixed_nominal": "21/64",
+      "gain": "0",
+      "q": "1/2",
+      "r": "9/16",
+      "risk_adaptive": "17/32",
+      "risk_fixed": "17/32"
+    },
+    {
+      "brier_adaptive_nominal": "127/256",
+      "brier_fixed_nominal": "11/32",
+      "gain": "0",
+      "q": "1/2",
+      "r": "5/8",
+      "risk_adaptive": "9/16",
+      "risk_fixed": "9/16"
+    },
+    {
+      "brier_adaptive_nominal": "67/128",
+      "brier_fixed_nominal": "23/64",
+      "gain": "0",
+      "q": "1/2",
+      "r": "11/16",
+      "risk_adaptive": "19/32",
+      "risk_fixed": "19/32"
+    },
+    {
+      "brier_adaptive_nominal": "141/256",
+      "brier_fixed_nominal": "3/8",
+      "gain": "0",
+      "q": "1/2",
+      "r": "3/4",
+      "risk_adaptive": "5/8",
+      "risk_fixed": "5/8"
+    },
+    {
+      "brier_adaptive_nominal": "37/64",
+      "brier_fixed_nominal": "25/64",
+      "gain": "0",
+      "q": "1/2",
+      "r": "13/16",
+      "risk_adaptive": "21/32",
+      "risk_fixed": "21/32"
+    },
+    {
+      "brier_adaptive_nominal": "155/256",
+      "brier_fixed_nominal": "13/32",
+      "gain": "0",
+      "q": "1/2",
+      "r": "7/8",
+      "risk_adaptive": "11/16",
+      "risk_fixed": "11/16"
+    },
+    {
+      "brier_adaptive_nominal": "81/128",
+      "brier_fixed_nominal": "27/64",
+      "gain": "0",
+      "q": "1/2",
+      "r": "15/16",
+      "risk_adaptive": "23/32",
+      "risk_fixed": "23/32"
+    },
+    {
+      "brier_adaptive_nominal": "169/256",
+      "brier_fixed_nominal": "7/16",
+      "gain": "0",
+      "q": "1/2",
+      "r": "1",
+      "risk_adaptive": "3/4",
+      "risk_fixed": "3/4"
+    },
+    {
+      "brier_adaptive_nominal": "25/128",
+      "brier_fixed_nominal": "3/16",
+      "gain": "1/32",
+      "q": "9/16",
+      "r": "0",
+      "risk_adaptive": "7/32",
+      "risk_fixed": "1/4"
+    },
+    {
+      "brier_adaptive_nominal": "463/2048",
+      "brier_fixed_nominal": "13/64",
+      "gain": "7/256",
+      "q": "9/16",
+      "r": "1/16",
+      "risk_adaptive": "65/256",
+      "risk_fixed": "9/32"
+    },
+    {
+      "brier_adaptive_nominal": "263/1024",
+      "brier_fixed_nominal": "7/32",
+      "gain": "3/128",
+      "q": "9/16",
+      "r": "1/8",
+      "risk_adaptive": "37/128",
+      "risk_fixed": "5/16"
+    },
+    {
+      "brier_adaptive_nominal": "589/2048",
+      "brier_fixed_nominal": "15/64",
+      "gain": "5/256",
+      "q": "9/16",
+      "r": "3/16",
+      "risk_adaptive": "83/256",
+      "risk_fixed": "11/32"
+    },
+    {
+      "brier_adaptive_nominal": "163/512",
+      "brier_fixed_nominal": "1/4",
+      "gain": "1/64",
+      "q": "9/16",
+      "r": "1/4",
+      "risk_adaptive": "23/64",
+      "risk_fixed": "3/8"
+    },
+    {
+      "brier_adaptive_nominal": "715/2048",
+      "brier_fixed_nominal": "17/64",
+      "gain": "3/256",
+      "q": "9/16",
+      "r": "5/16",
+      "risk_adaptive": "101/256",
+      "risk_fixed": "13/32"
+    },
+    {
+      "brier_adaptive_nominal": "389/1024",
+      "brier_fixed_nominal": "9/32",
+      "gain": "1/128",
+      "q": "9/16",
+      "r": "3/8",
+      "risk_adaptive": "55/128",
+      "risk_fixed": "7/16"
+    },
+    {
+      "brier_adaptive_nominal": "841/2048",
+      "brier_fixed_nominal": "19/64",
+      "gain": "1/256",
+      "q": "9/16",
+      "r": "7/16",
+      "risk_adaptive": "119/256",
+      "risk_fixed": "15/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "5/16",
+      "gain": "0",
+      "q": "9/16",
+      "r": "1/2",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/2"
+    },
+    {
+      "brier_adaptive_nominal": "967/2048",
+      "brier_fixed_nominal": "21/64",
+      "gain": "-1/256",
+      "q": "9/16",
+      "r": "9/16",
+      "risk_adaptive": "137/256",
+      "risk_fixed": "17/32"
+    },
+    {
+      "brier_adaptive_nominal": "515/1024",
+      "brier_fixed_nominal": "11/32",
+      "gain": "-1/128",
+      "q": "9/16",
+      "r": "5/8",
+      "risk_adaptive": "73/128",
+      "risk_fixed": "9/16"
+    },
+    {
+      "brier_adaptive_nominal": "1093/2048",
+      "brier_fixed_nominal": "23/64",
+      "gain": "-3/256",
+      "q": "9/16",
+      "r": "11/16",
+      "risk_adaptive": "155/256",
+      "risk_fixed": "19/32"
+    },
+    {
+      "brier_adaptive_nominal": "289/512",
+      "brier_fixed_nominal": "3/8",
+      "gain": "-1/64",
+      "q": "9/16",
+      "r": "3/4",
+      "risk_adaptive": "41/64",
+      "risk_fixed": "5/8"
+    },
+    {
+      "brier_adaptive_nominal": "1219/2048",
+      "brier_fixed_nominal": "25/64",
+      "gain": "-5/256",
+      "q": "9/16",
+      "r": "13/16",
+      "risk_adaptive": "173/256",
+      "risk_fixed": "21/32"
+    },
+    {
+      "brier_adaptive_nominal": "641/1024",
+      "brier_fixed_nominal": "13/32",
+      "gain": "-3/128",
+      "q": "9/16",
+      "r": "7/8",
+      "risk_adaptive": "91/128",
+      "risk_fixed": "11/16"
+    },
+    {
+      "brier_adaptive_nominal": "1345/2048",
+      "brier_fixed_nominal": "27/64",
+      "gain": "-7/256",
+      "q": "9/16",
+      "r": "15/16",
+      "risk_adaptive": "191/256",
+      "risk_fixed": "23/32"
+    },
+    {
+      "brier_adaptive_nominal": "11/16",
+      "brier_fixed_nominal": "7/16",
+      "gain": "-1/32",
+      "q": "9/16",
+      "r": "1",
+      "risk_adaptive": "25/32",
+      "risk_fixed": "3/4"
+    },
+    {
+      "brier_adaptive_nominal": "43/256",
+      "brier_fixed_nominal": "3/16",
+      "gain": "1/16",
+      "q": "5/8",
+      "r": "0",
+      "risk_adaptive": "3/16",
+      "risk_fixed": "1/4"
+    },
+    {
+      "brier_adaptive_nominal": "207/1024",
+      "brier_fixed_nominal": "13/64",
+      "gain": "7/128",
+      "q": "5/8",
+      "r": "1/16",
+      "risk_adaptive": "29/128",
+      "risk_fixed": "9/32"
+    },
+    {
+      "brier_adaptive_nominal": "121/512",
+      "brier_fixed_nominal": "7/32",
+      "gain": "3/64",
+      "q": "5/8",
+      "r": "1/8",
+      "risk_adaptive": "17/64",
+      "risk_fixed": "5/16"
+    },
+    {
+      "brier_adaptive_nominal": "277/1024",
+      "brier_fixed_nominal": "15/64",
+      "gain": "5/128",
+      "q": "5/8",
+      "r": "3/16",
+      "risk_adaptive": "39/128",
+      "risk_fixed": "11/32"
+    },
+    {
+      "brier_adaptive_nominal": "39/128",
+      "brier_fixed_nominal": "1/4",
+      "gain": "1/32",
+      "q": "5/8",
+      "r": "1/4",
+      "risk_adaptive": "11/32",
+      "risk_fixed": "3/8"
+    },
+    {
+      "brier_adaptive_nominal": "347/1024",
+      "brier_fixed_nominal": "17/64",
+      "gain": "3/128",
+      "q": "5/8",
+      "r": "5/16",
+      "risk_adaptive": "49/128",
+      "risk_fixed": "13/32"
+    },
+    {
+      "brier_adaptive_nominal": "191/512",
+      "brier_fixed_nominal": "9/32",
+      "gain": "1/64",
+      "q": "5/8",
+      "r": "3/8",
+      "risk_adaptive": "27/64",
+      "risk_fixed": "7/16"
+    },
+    {
+      "brier_adaptive_nominal": "417/1024",
+      "brier_fixed_nominal": "19/64",
+      "gain": "1/128",
+      "q": "5/8",
+      "r": "7/16",
+      "risk_adaptive": "59/128",
+      "risk_fixed": "15/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "5/16",
+      "gain": "0",
+      "q": "5/8",
+      "r": "1/2",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/2"
+    },
+    {
+      "brier_adaptive_nominal": "487/1024",
+      "brier_fixed_nominal": "21/64",
+      "gain": "-1/128",
+      "q": "5/8",
+      "r": "9/16",
+      "risk_adaptive": "69/128",
+      "risk_fixed": "17/32"
+    },
+    {
+      "brier_adaptive_nominal": "261/512",
+      "brier_fixed_nominal": "11/32",
+      "gain": "-1/64",
+      "q": "5/8",
+      "r": "5/8",
+      "risk_adaptive": "37/64",
+      "risk_fixed": "9/16"
+    },
+    {
+      "brier_adaptive_nominal": "557/1024",
+      "brier_fixed_nominal": "23/64",
+      "gain": "-3/128",
+      "q": "5/8",
+      "r": "11/16",
+      "risk_adaptive": "79/128",
+      "risk_fixed": "19/32"
+    },
+    {
+      "brier_adaptive_nominal": "37/64",
+      "brier_fixed_nominal": "3/8",
+      "gain": "-1/32",
+      "q": "5/8",
+      "r": "3/4",
+      "risk_adaptive": "21/32",
+      "risk_fixed": "5/8"
+    },
+    {
+      "brier_adaptive_nominal": "627/1024",
+      "brier_fixed_nominal": "25/64",
+      "gain": "-5/128",
+      "q": "5/8",
+      "r": "13/16",
+      "risk_adaptive": "89/128",
+      "risk_fixed": "21/32"
+    },
+    {
+      "brier_adaptive_nominal": "331/512",
+      "brier_fixed_nominal": "13/32",
+      "gain": "-3/64",
+      "q": "5/8",
+      "r": "7/8",
+      "risk_adaptive": "47/64",
+      "risk_fixed": "11/16"
+    },
+    {
+      "brier_adaptive_nominal": "697/1024",
+      "brier_fixed_nominal": "27/64",
+      "gain": "-7/128",
+      "q": "5/8",
+      "r": "15/16",
+      "risk_adaptive": "99/128",
+      "risk_fixed": "23/32"
+    },
+    {
+      "brier_adaptive_nominal": "183/256",
+      "brier_fixed_nominal": "7/16",
+      "gain": "-1/16",
+      "q": "5/8",
+      "r": "1",
+      "risk_adaptive": "13/16",
+      "risk_fixed": "3/4"
+    },
+    {
+      "brier_adaptive_nominal": "9/64",
+      "brier_fixed_nominal": "3/16",
+      "gain": "3/32",
+      "q": "11/16",
+      "r": "0",
+      "risk_adaptive": "5/32",
+      "risk_fixed": "1/4"
+    },
+    {
+      "brier_adaptive_nominal": "365/2048",
+      "brier_fixed_nominal": "13/64",
+      "gain": "21/256",
+      "q": "11/16",
+      "r": "1/16",
+      "risk_adaptive": "51/256",
+      "risk_fixed": "9/32"
+    },
+    {
+      "brier_adaptive_nominal": "221/1024",
+      "brier_fixed_nominal": "7/32",
+      "gain": "9/128",
+      "q": "11/16",
+      "r": "1/8",
+      "risk_adaptive": "31/128",
+      "risk_fixed": "5/16"
+    },
+    {
+      "brier_adaptive_nominal": "519/2048",
+      "brier_fixed_nominal": "15/64",
+      "gain": "15/256",
+      "q": "11/16",
+      "r": "3/16",
+      "risk_adaptive": "73/256",
+      "risk_fixed": "11/32"
+    },
+    {
+      "brier_adaptive_nominal": "149/512",
+      "brier_fixed_nominal": "1/4",
+      "gain": "3/64",
+      "q": "11/16",
+      "r": "1/4",
+      "risk_adaptive": "21/64",
+      "risk_fixed": "3/8"
+    },
+    {
+      "brier_adaptive_nominal": "673/2048",
+      "brier_fixed_nominal": "17/64",
+      "gain": "9/256",
+      "q": "11/16",
+      "r": "5/16",
+      "risk_adaptive": "95/256",
+      "risk_fixed": "13/32"
+    },
+    {
+      "brier_adaptive_nominal": "375/1024",
+      "brier_fixed_nominal": "9/32",
+      "gain": "3/128",
+      "q": "11/16",
+      "r": "3/8",
+      "risk_adaptive": "53/128",
+      "risk_fixed": "7/16"
+    },
+    {
+      "brier_adaptive_nominal": "827/2048",
+      "brier_fixed_nominal": "19/64",
+      "gain": "3/256",
+      "q": "11/16",
+      "r": "7/16",
+      "risk_adaptive": "117/256",
+      "risk_fixed": "15/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "5/16",
+      "gain": "0",
+      "q": "11/16",
+      "r": "1/2",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/2"
+    },
+    {
+      "brier_adaptive_nominal": "981/2048",
+      "brier_fixed_nominal": "21/64",
+      "gain": "-3/256",
+      "q": "11/16",
+      "r": "9/16",
+      "risk_adaptive": "139/256",
+      "risk_fixed": "17/32"
+    },
+    {
+      "brier_adaptive_nominal": "529/1024",
+      "brier_fixed_nominal": "11/32",
+      "gain": "-3/128",
+      "q": "11/16",
+      "r": "5/8",
+      "risk_adaptive": "75/128",
+      "risk_fixed": "9/16"
+    },
+    {
+      "brier_adaptive_nominal": "1135/2048",
+      "brier_fixed_nominal": "23/64",
+      "gain": "-9/256",
+      "q": "11/16",
+      "r": "11/16",
+      "risk_adaptive": "161/256",
+      "risk_fixed": "19/32"
+    },
+    {
+      "brier_adaptive_nominal": "303/512",
+      "brier_fixed_nominal": "3/8",
+      "gain": "-3/64",
+      "q": "11/16",
+      "r": "3/4",
+      "risk_adaptive": "43/64",
+      "risk_fixed": "5/8"
+    },
+    {
+      "brier_adaptive_nominal": "1289/2048",
+      "brier_fixed_nominal": "25/64",
+      "gain": "-15/256",
+      "q": "11/16",
+      "r": "13/16",
+      "risk_adaptive": "183/256",
+      "risk_fixed": "21/32"
+    },
+    {
+      "brier_adaptive_nominal": "683/1024",
+      "brier_fixed_nominal": "13/32",
+      "gain": "-9/128",
+      "q": "11/16",
+      "r": "7/8",
+      "risk_adaptive": "97/128",
+      "risk_fixed": "11/16"
+    },
+    {
+      "brier_adaptive_nominal": "1443/2048",
+      "brier_fixed_nominal": "27/64",
+      "gain": "-21/256",
+      "q": "11/16",
+      "r": "15/16",
+      "risk_adaptive": "205/256",
+      "risk_fixed": "23/32"
+    },
+    {
+      "brier_adaptive_nominal": "95/128",
+      "brier_fixed_nominal": "7/16",
+      "gain": "-3/32",
+      "q": "11/16",
+      "r": "1",
+      "risk_adaptive": "27/32",
+      "risk_fixed": "3/4"
+    },
+    {
+      "brier_adaptive_nominal": "29/256",
+      "brier_fixed_nominal": "3/16",
+      "gain": "1/8",
+      "q": "3/4",
+      "r": "0",
+      "risk_adaptive": "1/8",
+      "risk_fixed": "1/4"
+    },
+    {
+      "brier_adaptive_nominal": "79/512",
+      "brier_fixed_nominal": "13/64",
+      "gain": "7/64",
+      "q": "3/4",
+      "r": "1/16",
+      "risk_adaptive": "11/64",
+      "risk_fixed": "9/32"
+    },
+    {
+      "brier_adaptive_nominal": "25/128",
+      "brier_fixed_nominal": "7/32",
+      "gain": "3/32",
+      "q": "3/4",
+      "r": "1/8",
+      "risk_adaptive": "7/32",
+      "risk_fixed": "5/16"
+    },
+    {
+      "brier_adaptive_nominal": "121/512",
+      "brier_fixed_nominal": "15/64",
+      "gain": "5/64",
+      "q": "3/4",
+      "r": "3/16",
+      "risk_adaptive": "17/64",
+      "risk_fixed": "11/32"
+    },
+    {
+      "brier_adaptive_nominal": "71/256",
+      "brier_fixed_nominal": "1/4",
+      "gain": "1/16",
+      "q": "3/4",
+      "r": "1/4",
+      "risk_adaptive": "5/16",
+      "risk_fixed": "3/8"
+    },
+    {
+      "brier_adaptive_nominal": "163/512",
+      "brier_fixed_nominal": "17/64",
+      "gain": "3/64",
+      "q": "3/4",
+      "r": "5/16",
+      "risk_adaptive": "23/64",
+      "risk_fixed": "13/32"
+    },
+    {
+      "brier_adaptive_nominal": "23/64",
+      "brier_fixed_nominal": "9/32",
+      "gain": "1/32",
+      "q": "3/4",
+      "r": "3/8",
+      "risk_adaptive": "13/32",
+      "risk_fixed": "7/16"
+    },
+    {
+      "brier_adaptive_nominal": "205/512",
+      "brier_fixed_nominal": "19/64",
+      "gain": "1/64",
+      "q": "3/4",
+      "r": "7/16",
+      "risk_adaptive": "29/64",
+      "risk_fixed": "15/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "5/16",
+      "gain": "0",
+      "q": "3/4",
+      "r": "1/2",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/2"
+    },
+    {
+      "brier_adaptive_nominal": "247/512",
+      "brier_fixed_nominal": "21/64",
+      "gain": "-1/64",
+      "q": "3/4",
+      "r": "9/16",
+      "risk_adaptive": "35/64",
+      "risk_fixed": "17/32"
+    },
+    {
+      "brier_adaptive_nominal": "67/128",
+      "brier_fixed_nominal": "11/32",
+      "gain": "-1/32",
+      "q": "3/4",
+      "r": "5/8",
+      "risk_adaptive": "19/32",
+      "risk_fixed": "9/16"
+    },
+    {
+      "brier_adaptive_nominal": "289/512",
+      "brier_fixed_nominal": "23/64",
+      "gain": "-3/64",
+      "q": "3/4",
+      "r": "11/16",
+      "risk_adaptive": "41/64",
+      "risk_fixed": "19/32"
+    },
+    {
+      "brier_adaptive_nominal": "155/256",
+      "brier_fixed_nominal": "3/8",
+      "gain": "-1/16",
+      "q": "3/4",
+      "r": "3/4",
+      "risk_adaptive": "11/16",
+      "risk_fixed": "5/8"
+    },
+    {
+      "brier_adaptive_nominal": "331/512",
+      "brier_fixed_nominal": "25/64",
+      "gain": "-5/64",
+      "q": "3/4",
+      "r": "13/16",
+      "risk_adaptive": "47/64",
+      "risk_fixed": "21/32"
+    },
+    {
+      "brier_adaptive_nominal": "11/16",
+      "brier_fixed_nominal": "13/32",
+      "gain": "-3/32",
+      "q": "3/4",
+      "r": "7/8",
+      "risk_adaptive": "25/32",
+      "risk_fixed": "11/16"
+    },
+    {
+      "brier_adaptive_nominal": "373/512",
+      "brier_fixed_nominal": "27/64",
+      "gain": "-7/64",
+      "q": "3/4",
+      "r": "15/16",
+      "risk_adaptive": "53/64",
+      "risk_fixed": "23/32"
+    },
+    {
+      "brier_adaptive_nominal": "197/256",
+      "brier_fixed_nominal": "7/16",
+      "gain": "-1/8",
+      "q": "3/4",
+      "r": "1",
+      "risk_adaptive": "7/8",
+      "risk_fixed": "3/4"
+    },
+    {
+      "brier_adaptive_nominal": "11/128",
+      "brier_fixed_nominal": "3/16",
+      "gain": "5/32",
+      "q": "13/16",
+      "r": "0",
+      "risk_adaptive": "3/32",
+      "risk_fixed": "1/4"
+    },
+    {
+      "brier_adaptive_nominal": "267/2048",
+      "brier_fixed_nominal": "13/64",
+      "gain": "35/256",
+      "q": "13/16",
+      "r": "1/16",
+      "risk_adaptive": "37/256",
+      "risk_fixed": "9/32"
+    },
+    {
+      "brier_adaptive_nominal": "179/1024",
+      "brier_fixed_nominal": "7/32",
+      "gain": "15/128",
+      "q": "13/16",
+      "r": "1/8",
+      "risk_adaptive": "25/128",
+      "risk_fixed": "5/16"
+    },
+    {
+      "brier_adaptive_nominal": "449/2048",
+      "brier_fixed_nominal": "15/64",
+      "gain": "25/256",
+      "q": "13/16",
+      "r": "3/16",
+      "risk_adaptive": "63/256",
+      "risk_fixed": "11/32"
+    },
+    {
+      "brier_adaptive_nominal": "135/512",
+      "brier_fixed_nominal": "1/4",
+      "gain": "5/64",
+      "q": "13/16",
+      "r": "1/4",
+      "risk_adaptive": "19/64",
+      "risk_fixed": "3/8"
+    },
+    {
+      "brier_adaptive_nominal": "631/2048",
+      "brier_fixed_nominal": "17/64",
+      "gain": "15/256",
+      "q": "13/16",
+      "r": "5/16",
+      "risk_adaptive": "89/256",
+      "risk_fixed": "13/32"
+    },
+    {
+      "brier_adaptive_nominal": "361/1024",
+      "brier_fixed_nominal": "9/32",
+      "gain": "5/128",
+      "q": "13/16",
+      "r": "3/8",
+      "risk_adaptive": "51/128",
+      "risk_fixed": "7/16"
+    },
+    {
+      "brier_adaptive_nominal": "813/2048",
+      "brier_fixed_nominal": "19/64",
+      "gain": "5/256",
+      "q": "13/16",
+      "r": "7/16",
+      "risk_adaptive": "115/256",
+      "risk_fixed": "15/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "5/16",
+      "gain": "0",
+      "q": "13/16",
+      "r": "1/2",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/2"
+    },
+    {
+      "brier_adaptive_nominal": "995/2048",
+      "brier_fixed_nominal": "21/64",
+      "gain": "-5/256",
+      "q": "13/16",
+      "r": "9/16",
+      "risk_adaptive": "141/256",
+      "risk_fixed": "17/32"
+    },
+    {
+      "brier_adaptive_nominal": "543/1024",
+      "brier_fixed_nominal": "11/32",
+      "gain": "-5/128",
+      "q": "13/16",
+      "r": "5/8",
+      "risk_adaptive": "77/128",
+      "risk_fixed": "9/16"
+    },
+    {
+      "brier_adaptive_nominal": "1177/2048",
+      "brier_fixed_nominal": "23/64",
+      "gain": "-15/256",
+      "q": "13/16",
+      "r": "11/16",
+      "risk_adaptive": "167/256",
+      "risk_fixed": "19/32"
+    },
+    {
+      "brier_adaptive_nominal": "317/512",
+      "brier_fixed_nominal": "3/8",
+      "gain": "-5/64",
+      "q": "13/16",
+      "r": "3/4",
+      "risk_adaptive": "45/64",
+      "risk_fixed": "5/8"
+    },
+    {
+      "brier_adaptive_nominal": "1359/2048",
+      "brier_fixed_nominal": "25/64",
+      "gain": "-25/256",
+      "q": "13/16",
+      "r": "13/16",
+      "risk_adaptive": "193/256",
+      "risk_fixed": "21/32"
+    },
+    {
+      "brier_adaptive_nominal": "725/1024",
+      "brier_fixed_nominal": "13/32",
+      "gain": "-15/128",
+      "q": "13/16",
+      "r": "7/8",
+      "risk_adaptive": "103/128",
+      "risk_fixed": "11/16"
+    },
+    {
+      "brier_adaptive_nominal": "1541/2048",
+      "brier_fixed_nominal": "27/64",
+      "gain": "-35/256",
+      "q": "13/16",
+      "r": "15/16",
+      "risk_adaptive": "219/256",
+      "risk_fixed": "23/32"
+    },
+    {
+      "brier_adaptive_nominal": "51/64",
+      "brier_fixed_nominal": "7/16",
+      "gain": "-5/32",
+      "q": "13/16",
+      "r": "1",
+      "risk_adaptive": "29/32",
+      "risk_fixed": "3/4"
+    },
+    {
+      "brier_adaptive_nominal": "15/256",
+      "brier_fixed_nominal": "3/16",
+      "gain": "3/16",
+      "q": "7/8",
+      "r": "0",
+      "risk_adaptive": "1/16",
+      "risk_fixed": "1/4"
+    },
+    {
+      "brier_adaptive_nominal": "109/1024",
+      "brier_fixed_nominal": "13/64",
+      "gain": "21/128",
+      "q": "7/8",
+      "r": "1/16",
+      "risk_adaptive": "15/128",
+      "risk_fixed": "9/32"
+    },
+    {
+      "brier_adaptive_nominal": "79/512",
+      "brier_fixed_nominal": "7/32",
+      "gain": "9/64",
+      "q": "7/8",
+      "r": "1/8",
+      "risk_adaptive": "11/64",
+      "risk_fixed": "5/16"
+    },
+    {
+      "brier_adaptive_nominal": "207/1024",
+      "brier_fixed_nominal": "15/64",
+      "gain": "15/128",
+      "q": "7/8",
+      "r": "3/16",
+      "risk_adaptive": "29/128",
+      "risk_fixed": "11/32"
+    },
+    {
+      "brier_adaptive_nominal": "1/4",
+      "brier_fixed_nominal": "1/4",
+      "gain": "3/32",
+      "q": "7/8",
+      "r": "1/4",
+      "risk_adaptive": "9/32",
+      "risk_fixed": "3/8"
+    },
+    {
+      "brier_adaptive_nominal": "305/1024",
+      "brier_fixed_nominal": "17/64",
+      "gain": "9/128",
+      "q": "7/8",
+      "r": "5/16",
+      "risk_adaptive": "43/128",
+      "risk_fixed": "13/32"
+    },
+    {
+      "brier_adaptive_nominal": "177/512",
+      "brier_fixed_nominal": "9/32",
+      "gain": "3/64",
+      "q": "7/8",
+      "r": "3/8",
+      "risk_adaptive": "25/64",
+      "risk_fixed": "7/16"
+    },
+    {
+      "brier_adaptive_nominal": "403/1024",
+      "brier_fixed_nominal": "19/64",
+      "gain": "3/128",
+      "q": "7/8",
+      "r": "7/16",
+      "risk_adaptive": "57/128",
+      "risk_fixed": "15/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "5/16",
+      "gain": "0",
+      "q": "7/8",
+      "r": "1/2",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/2"
+    },
+    {
+      "brier_adaptive_nominal": "501/1024",
+      "brier_fixed_nominal": "21/64",
+      "gain": "-3/128",
+      "q": "7/8",
+      "r": "9/16",
+      "risk_adaptive": "71/128",
+      "risk_fixed": "17/32"
+    },
+    {
+      "brier_adaptive_nominal": "275/512",
+      "brier_fixed_nominal": "11/32",
+      "gain": "-3/64",
+      "q": "7/8",
+      "r": "5/8",
+      "risk_adaptive": "39/64",
+      "risk_fixed": "9/16"
+    },
+    {
+      "brier_adaptive_nominal": "599/1024",
+      "brier_fixed_nominal": "23/64",
+      "gain": "-9/128",
+      "q": "7/8",
+      "r": "11/16",
+      "risk_adaptive": "85/128",
+      "risk_fixed": "19/32"
+    },
+    {
+      "brier_adaptive_nominal": "81/128",
+      "brier_fixed_nominal": "3/8",
+      "gain": "-3/32",
+      "q": "7/8",
+      "r": "3/4",
+      "risk_adaptive": "23/32",
+      "risk_fixed": "5/8"
+    },
+    {
+      "brier_adaptive_nominal": "697/1024",
+      "brier_fixed_nominal": "25/64",
+      "gain": "-15/128",
+      "q": "7/8",
+      "r": "13/16",
+      "risk_adaptive": "99/128",
+      "risk_fixed": "21/32"
+    },
+    {
+      "brier_adaptive_nominal": "373/512",
+      "brier_fixed_nominal": "13/32",
+      "gain": "-9/64",
+      "q": "7/8",
+      "r": "7/8",
+      "risk_adaptive": "53/64",
+      "risk_fixed": "11/16"
+    },
+    {
+      "brier_adaptive_nominal": "795/1024",
+      "brier_fixed_nominal": "27/64",
+      "gain": "-21/128",
+      "q": "7/8",
+      "r": "15/16",
+      "risk_adaptive": "113/128",
+      "risk_fixed": "23/32"
+    },
+    {
+      "brier_adaptive_nominal": "211/256",
+      "brier_fixed_nominal": "7/16",
+      "gain": "-3/16",
+      "q": "7/8",
+      "r": "1",
+      "risk_adaptive": "15/16",
+      "risk_fixed": "3/4"
+    },
+    {
+      "brier_adaptive_nominal": "1/32",
+      "brier_fixed_nominal": "3/16",
+      "gain": "7/32",
+      "q": "15/16",
+      "r": "0",
+      "risk_adaptive": "1/32",
+      "risk_fixed": "1/4"
+    },
+    {
+      "brier_adaptive_nominal": "169/2048",
+      "brier_fixed_nominal": "13/64",
+      "gain": "49/256",
+      "q": "15/16",
+      "r": "1/16",
+      "risk_adaptive": "23/256",
+      "risk_fixed": "9/32"
+    },
+    {
+      "brier_adaptive_nominal": "137/1024",
+      "brier_fixed_nominal": "7/32",
+      "gain": "21/128",
+      "q": "15/16",
+      "r": "1/8",
+      "risk_adaptive": "19/128",
+      "risk_fixed": "5/16"
+    },
+    {
+      "brier_adaptive_nominal": "379/2048",
+      "brier_fixed_nominal": "15/64",
+      "gain": "35/256",
+      "q": "15/16",
+      "r": "3/16",
+      "risk_adaptive": "53/256",
+      "risk_fixed": "11/32"
+    },
+    {
+      "brier_adaptive_nominal": "121/512",
+      "brier_fixed_nominal": "1/4",
+      "gain": "7/64",
+      "q": "15/16",
+      "r": "1/4",
+      "risk_adaptive": "17/64",
+      "risk_fixed": "3/8"
+    },
+    {
+      "brier_adaptive_nominal": "589/2048",
+      "brier_fixed_nominal": "17/64",
+      "gain": "21/256",
+      "q": "15/16",
+      "r": "5/16",
+      "risk_adaptive": "83/256",
+      "risk_fixed": "13/32"
+    },
+    {
+      "brier_adaptive_nominal": "347/1024",
+      "brier_fixed_nominal": "9/32",
+      "gain": "7/128",
+      "q": "15/16",
+      "r": "3/8",
+      "risk_adaptive": "49/128",
+      "risk_fixed": "7/16"
+    },
+    {
+      "brier_adaptive_nominal": "799/2048",
+      "brier_fixed_nominal": "19/64",
+      "gain": "7/256",
+      "q": "15/16",
+      "r": "7/16",
+      "risk_adaptive": "113/256",
+      "risk_fixed": "15/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "5/16",
+      "gain": "0",
+      "q": "15/16",
+      "r": "1/2",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/2"
+    },
+    {
+      "brier_adaptive_nominal": "1009/2048",
+      "brier_fixed_nominal": "21/64",
+      "gain": "-7/256",
+      "q": "15/16",
+      "r": "9/16",
+      "risk_adaptive": "143/256",
+      "risk_fixed": "17/32"
+    },
+    {
+      "brier_adaptive_nominal": "557/1024",
+      "brier_fixed_nominal": "11/32",
+      "gain": "-7/128",
+      "q": "15/16",
+      "r": "5/8",
+      "risk_adaptive": "79/128",
+      "risk_fixed": "9/16"
+    },
+    {
+      "brier_adaptive_nominal": "1219/2048",
+      "brier_fixed_nominal": "23/64",
+      "gain": "-21/256",
+      "q": "15/16",
+      "r": "11/16",
+      "risk_adaptive": "173/256",
+      "risk_fixed": "19/32"
+    },
+    {
+      "brier_adaptive_nominal": "331/512",
+      "brier_fixed_nominal": "3/8",
+      "gain": "-7/64",
+      "q": "15/16",
+      "r": "3/4",
+      "risk_adaptive": "47/64",
+      "risk_fixed": "5/8"
+    },
+    {
+      "brier_adaptive_nominal": "1429/2048",
+      "brier_fixed_nominal": "25/64",
+      "gain": "-35/256",
+      "q": "15/16",
+      "r": "13/16",
+      "risk_adaptive": "203/256",
+      "risk_fixed": "21/32"
+    },
+    {
+      "brier_adaptive_nominal": "767/1024",
+      "brier_fixed_nominal": "13/32",
+      "gain": "-21/128",
+      "q": "15/16",
+      "r": "7/8",
+      "risk_adaptive": "109/128",
+      "risk_fixed": "11/16"
+    },
+    {
+      "brier_adaptive_nominal": "1639/2048",
+      "brier_fixed_nominal": "27/64",
+      "gain": "-49/256",
+      "q": "15/16",
+      "r": "15/16",
+      "risk_adaptive": "233/256",
+      "risk_fixed": "23/32"
+    },
+    {
+      "brier_adaptive_nominal": "109/128",
+      "brier_fixed_nominal": "7/16",
+      "gain": "-7/32",
+      "q": "15/16",
+      "r": "1",
+      "risk_adaptive": "31/32",
+      "risk_fixed": "3/4"
+    },
+    {
+      "brier_adaptive_nominal": "1/256",
+      "brier_fixed_nominal": "3/16",
+      "gain": "1/4",
+      "q": "1",
+      "r": "0",
+      "risk_adaptive": "0",
+      "risk_fixed": "1/4"
+    },
+    {
+      "brier_adaptive_nominal": "15/256",
+      "brier_fixed_nominal": "13/64",
+      "gain": "7/32",
+      "q": "1",
+      "r": "1/16",
+      "risk_adaptive": "1/16",
+      "risk_fixed": "9/32"
+    },
+    {
+      "brier_adaptive_nominal": "29/256",
+      "brier_fixed_nominal": "7/32",
+      "gain": "3/16",
+      "q": "1",
+      "r": "1/8",
+      "risk_adaptive": "1/8",
+      "risk_fixed": "5/16"
+    },
+    {
+      "brier_adaptive_nominal": "43/256",
+      "brier_fixed_nominal": "15/64",
+      "gain": "5/32",
+      "q": "1",
+      "r": "3/16",
+      "risk_adaptive": "3/16",
+      "risk_fixed": "11/32"
+    },
+    {
+      "brier_adaptive_nominal": "57/256",
+      "brier_fixed_nominal": "1/4",
+      "gain": "1/8",
+      "q": "1",
+      "r": "1/4",
+      "risk_adaptive": "1/4",
+      "risk_fixed": "3/8"
+    },
+    {
+      "brier_adaptive_nominal": "71/256",
+      "brier_fixed_nominal": "17/64",
+      "gain": "3/32",
+      "q": "1",
+      "r": "5/16",
+      "risk_adaptive": "5/16",
+      "risk_fixed": "13/32"
+    },
+    {
+      "brier_adaptive_nominal": "85/256",
+      "brier_fixed_nominal": "9/32",
+      "gain": "1/16",
+      "q": "1",
+      "r": "3/8",
+      "risk_adaptive": "3/8",
+      "risk_fixed": "7/16"
+    },
+    {
+      "brier_adaptive_nominal": "99/256",
+      "brier_fixed_nominal": "19/64",
+      "gain": "1/32",
+      "q": "1",
+      "r": "7/16",
+      "risk_adaptive": "7/16",
+      "risk_fixed": "15/32"
+    },
+    {
+      "brier_adaptive_nominal": "113/256",
+      "brier_fixed_nominal": "5/16",
+      "gain": "0",
+      "q": "1",
+      "r": "1/2",
+      "risk_adaptive": "1/2",
+      "risk_fixed": "1/2"
+    },
+    {
+      "brier_adaptive_nominal": "127/256",
+      "brier_fixed_nominal": "21/64",
+      "gain": "-1/32",
+      "q": "1",
+      "r": "9/16",
+      "risk_adaptive": "9/16",
+      "risk_fixed": "17/32"
+    },
+    {
+      "brier_adaptive_nominal": "141/256",
+      "brier_fixed_nominal": "11/32",
+      "gain": "-1/16",
+      "q": "1",
+      "r": "5/8",
+      "risk_adaptive": "5/8",
+      "risk_fixed": "9/16"
+    },
+    {
+      "brier_adaptive_nominal": "155/256",
+      "brier_fixed_nominal": "23/64",
+      "gain": "-3/32",
+      "q": "1",
+      "r": "11/16",
+      "risk_adaptive": "11/16",
+      "risk_fixed": "19/32"
+    },
+    {
+      "brier_adaptive_nominal": "169/256",
+      "brier_fixed_nominal": "3/8",
+      "gain": "-1/8",
+      "q": "1",
+      "r": "3/4",
+      "risk_adaptive": "3/4",
+      "risk_fixed": "5/8"
+    },
+    {
+      "brier_adaptive_nominal": "183/256",
+      "brier_fixed_nominal": "25/64",
+      "gain": "-5/32",
+      "q": "1",
+      "r": "13/16",
+      "risk_adaptive": "13/16",
+      "risk_fixed": "21/32"
+    },
+    {
+      "brier_adaptive_nominal": "197/256",
+      "brier_fixed_nominal": "13/32",
+      "gain": "-3/16",
+      "q": "1",
+      "r": "7/8",
+      "risk_adaptive": "7/8",
+      "risk_fixed": "11/16"
+    },
+    {
+      "brier_adaptive_nominal": "211/256",
+      "brier_fixed_nominal": "27/64",
+      "gain": "-7/32",
+      "q": "1",
+      "r": "15/16",
+      "risk_adaptive": "15/16",
+      "risk_fixed": "23/32"
+    },
+    {
+      "brier_adaptive_nominal": "225/256",
+      "brier_fixed_nominal": "7/16",
+      "gain": "-1/4",
+      "q": "1",
+      "r": "1",
+      "risk_adaptive": "1",
+      "risk_fixed": "3/4"
+    }
+  ],
+  "scope": "exact finite witness, shared observed context, equal additional measurement cost; not a physical law",
+  "weighted_elementary_events_per_policy": 9248
+}

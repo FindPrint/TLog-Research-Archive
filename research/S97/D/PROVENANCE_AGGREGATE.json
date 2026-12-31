@@ -1,0 +1,44 @@
+{
+  "CAL": {
+    "eeg_complete_sha256_checked": 0,
+    "eeg_total_size_checked": 1,
+    "header_sha256_checked": 1,
+    "planned": 2,
+    "qualified": 1,
+    "range_bytes": 7305720,
+    "refusals": {
+      "AssertionError": 1
+    },
+    "source_range_version_ids_recorded_local": 1
+  },
+  "DEV": {
+    "eeg_complete_sha256_checked": 0,
+    "eeg_total_size_checked": 6,
+    "header_sha256_checked": 6,
+    "planned": 6,
+    "qualified": 6,
+    "range_bytes": 41583264,
+    "refusals": {},
+    "source_range_version_ids_recorded_local": 6
+  },
+  "HELD": {
+    "eeg_complete_sha256_checked": 0,
+    "eeg_total_size_checked": 4,
+    "header_sha256_checked": 4,
+    "planned": 4,
+    "qualified": 4,
+    "range_bytes": 28441524,
+    "refusals": {},
+    "source_range_version_ids_recorded_local": 4
+  },
+  "aggregate_range_digest": "f9f32227989593c2cfd235a673bdb95c2e1e2df850177fa711c877c12bdf0088",
+  "software": {
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "source_tree": "436ddfecaac6def951412f8155c84511e5b143c1",
+  "source_version": "1.0.1"
+}

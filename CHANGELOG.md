@@ -1,3 +1,7 @@
+# S97 — 30 décembre 2026
+
+La sélection adaptative permet des gains synthétiques locaux, sans avantage général face aux comparateurs simples ni contrôle des biais cachés. Le transfert EEG externe n'est pas confirmé ; tous les modèles restent moins bons que la constante équilibrée. V3.4.2, la théorie et la référence 4 demeurent intactes. [Rapport](research/S97/README_S97.md) · [Archives](research/S97/ASSETS.md). Données individuelles non redistribuées.
+
 # S96 — 30 décembre 2026
 
 L'acquisition complémentaire distingue les mécanismes synthétiques sous support qualifié, sans supériorité générale des 29 champs. Le pilote EEG ne franchit aucune porte. Les limites d'identifiabilité et les biais cachés restent explicites ; V3.4.2 et la théorie restent inchangées. [Rapport](research/S96/README_S96.md) · [Archives](research/S96/ASSETS.md). Données individuelles EEG non redistribuées.
