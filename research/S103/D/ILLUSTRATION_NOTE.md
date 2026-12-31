@@ -1,0 +1,1 @@
+La première police intégrée de Pillow ne rendait pas les accents français. Correction typographique uniquement (DejaVu Sans), aucun changement aux PNG d'entrée, données, modèles, seuils ni prédictions. Source initiale et empreintes conservées.

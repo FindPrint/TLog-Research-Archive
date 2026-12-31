@@ -1,0 +1,872 @@
+{
+  "aggregate": {
+    "equal_compound_mae_log_eta": {
+      "barus": 0.019924528344660842,
+      "constant": 0.2556376343699863,
+      "marginal": 0.14384449717697456,
+      "piecewise": 0.012027218528927727,
+      "power": 0.177390632300081
+    },
+    "equal_isotherm_mae_log_eta": {
+      "barus": 0.018720850743559888,
+      "constant": 0.26136734390600713,
+      "marginal": 0.14622242994126625,
+      "piecewise": 0.012812624889187317,
+      "power": 0.1811032540478509
+    },
+    "point_weighted_mae_log_eta": {
+      "barus": 0.019314985691670557,
+      "constant": 0.25290070303822604,
+      "marginal": 0.14337802625937618,
+      "piecewise": 0.013267575709948373,
+      "power": 0.17398096067929955
+    }
+  },
+  "dataset_inventory": {
+    "1": {
+      "compound": 1,
+      "method": "wire",
+      "n": 70,
+      "uncertainty": "Propagation of evaluated standard uncertainties"
+    },
+    "2": {
+      "compound": 1,
+      "method": "sphere",
+      "n": 13,
+      "uncertainty": "Propagation of evaluated standard uncertainties"
+    },
+    "3": {
+      "compound": 2,
+      "method": "sphere",
+      "n": 18,
+      "uncertainty": "Propagation of evaluated standard uncertainties"
+    },
+    "4": {
+      "compound": 2,
+      "method": "wire",
+      "n": 84,
+      "uncertainty": "Propagation of evaluated standard uncertainties"
+    },
+    "5": {
+      "compound": 3,
+      "method": "wire",
+      "n": 110,
+      "uncertainty": "Propagation of evaluated standard uncertainties"
+    },
+    "6": {
+      "compound": 4,
+      "method": "wire",
+      "n": 56,
+      "uncertainty": "Propagation of evaluated standard uncertainties"
+    },
+    "7": {
+      "compound": 4,
+      "method": "sphere",
+      "n": 30,
+      "uncertainty": "Propagation of evaluated standard uncertainties"
+    },
+    "8": {
+      "compound": 5,
+      "method": "wire",
+      "n": 98,
+      "uncertainty": "Propagation of evaluated standard uncertainties"
+    },
+    "9": {
+      "compound": 5,
+      "method": "sphere",
+      "n": 26,
+      "uncertainty": "Propagation of evaluated standard uncertainties"
+    }
+  },
+  "exact_shared_measurements": {
+    "max_relative_diff": 0.0410714285714286,
+    "mean_relative_diff": 0.013206999344383767,
+    "n": 87,
+    "overlap_count": 87
+  },
+  "group_results": [
+    {
+      "compound": 1,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 293.15,
+      "wire_n": 14
+    },
+    {
+      "common_n": 2,
+      "compound": 1,
+      "coverage": {
+        "barus": 2,
+        "constant": 2,
+        "marginal": 2,
+        "piecewise": 2,
+        "power": 2
+      },
+      "held_inside": 2,
+      "hypothetical_interval_overlap_sets": {
+        "1": {
+          "barus": 2
+        },
+        "2": {
+          "barus": 2
+        }
+      },
+      "mae": {
+        "barus": 0.012899677461603254,
+        "constant": 0.4051265570923084,
+        "marginal": 0.17058532948883576,
+        "piecewise": 0.011829777975363776,
+        "power": 0.2284853814938379
+      },
+      "outside_support": 0,
+      "pressure_range_kPa": [
+        100.0,
+        140000.0
+      ],
+      "scale_design": {
+        "J_opt": 0.19448824997685,
+        "endpoint_eta_ratio": 3.52852175547411,
+        "max_wire_expanded_relative_U": 0.017218912881608338,
+        "nominal_optimum_pressure_kPa": 7855.930201256557,
+        "pressure_ratio": 1400.0,
+        "uniform_log_eta_error_sufficient_below": 0.0486220624942125
+      },
+      "sphere_n": 2,
+      "status": "QUALIFIED_TRANSFER",
+      "sum_abs": {
+        "barus": 0.025799354923206508,
+        "constant": 0.8102531141846168,
+        "marginal": 0.3411706589776715,
+        "piecewise": 0.02365955595072755,
+        "power": 0.4569707629876758
+      },
+      "temperature_K": 313.15,
+      "wire_n": 14
+    },
+    {
+      "common_n": 5,
+      "compound": 1,
+      "coverage": {
+        "barus": 5,
+        "constant": 5,
+        "marginal": 5,
+        "piecewise": 5,
+        "power": 5
+      },
+      "held_inside": 5,
+      "hypothetical_interval_overlap_sets": {
+        "1": {
+          "NEITHER": 2,
+          "barus": 3
+        },
+        "2": {
+          "barus": 5
+        }
+      },
+      "mae": {
+        "barus": 0.021015868485556054,
+        "constant": 0.2569610269522123,
+        "marginal": 0.1577718629496946,
+        "piecewise": 0.006264439593514836,
+        "power": 0.21857726631292335
+      },
+      "outside_support": 0,
+      "pressure_range_kPa": [
+        100.0,
+        140000.0
+      ],
+      "scale_design": {
+        "J_opt": 0.17615231488308114,
+        "endpoint_eta_ratio": 3.3159865219019093,
+        "max_wire_expanded_relative_U": 0.01772120304505179,
+        "nominal_optimum_pressure_kPa": 7587.030600268088,
+        "pressure_ratio": 1400.0,
+        "uniform_log_eta_error_sufficient_below": 0.044038078720770285
+      },
+      "sphere_n": 5,
+      "status": "QUALIFIED_TRANSFER",
+      "sum_abs": {
+        "barus": 0.10507934242778028,
+        "constant": 1.2848051347610614,
+        "marginal": 0.788859314748473,
+        "piecewise": 0.031322197967574184,
+        "power": 1.0928863315646167
+      },
+      "temperature_K": 333.15,
+      "wire_n": 14
+    },
+    {
+      "common_n": 6,
+      "compound": 1,
+      "coverage": {
+        "barus": 6,
+        "constant": 6,
+        "marginal": 6,
+        "piecewise": 6,
+        "power": 6
+      },
+      "held_inside": 6,
+      "hypothetical_interval_overlap_sets": {
+        "1": {
+          "NEITHER": 3,
+          "barus": 3
+        },
+        "2": {
+          "barus": 6
+        }
+      },
+      "mae": {
+        "barus": 0.023752557962540315,
+        "constant": 0.22798758700087665,
+        "marginal": 0.13350022042331858,
+        "piecewise": 0.004432264735254154,
+        "power": 0.19005451226760237
+      },
+      "outside_support": 0,
+      "pressure_range_kPa": [
+        100.0,
+        140000.0
+      ],
+      "scale_design": {
+        "J_opt": 0.1678946396992992,
+        "endpoint_eta_ratio": 3.221302340391657,
+        "max_wire_expanded_relative_U": 0.018309186435281004,
+        "nominal_optimum_pressure_kPa": 7464.1624036286485,
+        "pressure_ratio": 1400.0,
+        "uniform_log_eta_error_sufficient_below": 0.0419736599248248
+      },
+      "sphere_n": 6,
+      "status": "QUALIFIED_TRANSFER",
+      "sum_abs": {
+        "barus": 0.14251534777524189,
+        "constant": 1.36792552200526,
+        "marginal": 0.8010013225399115,
+        "piecewise": 0.026593588411524927,
+        "power": 1.1403270736056141
+      },
+      "temperature_K": 353.15,
+      "wire_n": 14
+    },
+    {
+      "compound": 1,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 373.15,
+      "wire_n": 14
+    },
+    {
+      "common_n": 9,
+      "compound": 2,
+      "coverage": {
+        "barus": 9,
+        "constant": 9,
+        "marginal": 9,
+        "piecewise": 9,
+        "power": 9
+      },
+      "held_inside": 9,
+      "hypothetical_interval_overlap_sets": {
+        "1": {
+          "NEITHER": 1,
+          "barus": 8
+        },
+        "2": {
+          "barus": 8,
+          "power+marginal+barus": 1
+        }
+      },
+      "mae": {
+        "barus": 0.017609082019528363,
+        "constant": 0.2508945478599887,
+        "marginal": 0.13814845154225106,
+        "piecewise": 0.006120415849517415,
+        "power": 0.15935794463027195
+      },
+      "outside_support": 0,
+      "pressure_range_kPa": [
+        100.0,
+        140000.0
+      ],
+      "scale_design": {
+        "J_opt": 0.13016063621033575,
+        "endpoint_eta_ratio": 2.7949891592387375,
+        "max_wire_expanded_relative_U": 0.019513370272223562,
+        "nominal_optimum_pressure_kPa": 6885.078453252456,
+        "pressure_ratio": 1400.0,
+        "uniform_log_eta_error_sufficient_below": 0.032540159052583936
+      },
+      "sphere_n": 9,
+      "status": "QUALIFIED_TRANSFER",
+      "sum_abs": {
+        "barus": 0.15848173817575528,
+        "constant": 2.2580509307398984,
+        "marginal": 1.2433360638802595,
+        "piecewise": 0.05508374264565674,
+        "power": 1.4342215016724476
+      },
+      "temperature_K": 293.15,
+      "wire_n": 14
+    },
+    {
+      "compound": 2,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 298.15,
+      "wire_n": 14
+    },
+    {
+      "common_n": 9,
+      "compound": 2,
+      "coverage": {
+        "barus": 9,
+        "constant": 9,
+        "marginal": 9,
+        "piecewise": 9,
+        "power": 9
+      },
+      "held_inside": 9,
+      "hypothetical_interval_overlap_sets": {
+        "1": {
+          "NEITHER": 4,
+          "barus": 5
+        },
+        "2": {
+          "barus": 8,
+          "power+marginal+barus": 1
+        }
+      },
+      "mae": {
+        "barus": 0.02729584306191087,
+        "constant": 0.2466249097254478,
+        "marginal": 0.13442085271403353,
+        "piecewise": 0.011391212568809274,
+        "power": 0.1526355898963222
+      },
+      "outside_support": 0,
+      "pressure_range_kPa": [
+        100.0,
+        140000.0
+      ],
+      "scale_design": {
+        "J_opt": 0.12202807265551396,
+        "endpoint_eta_ratio": 2.704054453980468,
+        "max_wire_expanded_relative_U": 0.020716188221367268,
+        "nominal_optimum_pressure_kPa": 6755.589087267876,
+        "pressure_ratio": 1400.0,
+        "uniform_log_eta_error_sufficient_below": 0.03050701816387849
+      },
+      "sphere_n": 9,
+      "status": "QUALIFIED_TRANSFER",
+      "sum_abs": {
+        "barus": 0.24566258755719783,
+        "constant": 2.21962418752903,
+        "marginal": 1.2097876744263019,
+        "piecewise": 0.10252091311928346,
+        "power": 1.3737203090668997
+      },
+      "temperature_K": 313.15,
+      "wire_n": 14
+    },
+    {
+      "compound": 2,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 333.15,
+      "wire_n": 14
+    },
+    {
+      "compound": 2,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 353.15,
+      "wire_n": 14
+    },
+    {
+      "compound": 2,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 363.15,
+      "wire_n": 14
+    },
+    {
+      "compound": 3,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 293.15,
+      "wire_n": 14
+    },
+    {
+      "compound": 3,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 298.15,
+      "wire_n": 14
+    },
+    {
+      "compound": 3,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 313.15,
+      "wire_n": 14
+    },
+    {
+      "compound": 3,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 323.15,
+      "wire_n": 14
+    },
+    {
+      "compound": 3,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 333.15,
+      "wire_n": 14
+    },
+    {
+      "compound": 3,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 348.15,
+      "wire_n": 14
+    },
+    {
+      "compound": 3,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 353.15,
+      "wire_n": 14
+    },
+    {
+      "compound": 3,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 373.15,
+      "wire_n": 12
+    },
+    {
+      "common_n": 5,
+      "compound": 4,
+      "coverage": {
+        "barus": 5,
+        "constant": 5,
+        "marginal": 5,
+        "piecewise": 5,
+        "power": 5
+      },
+      "held_inside": 5,
+      "hypothetical_interval_overlap_sets": {
+        "1": {
+          "barus": 5
+        },
+        "2": {
+          "barus": 5
+        }
+      },
+      "mae": {
+        "barus": 0.014320027713539041,
+        "constant": 0.2537731484097071,
+        "marginal": 0.17248568265831743,
+        "piecewise": 0.017335303320038166,
+        "power": 0.22051528707960308
+      },
+      "outside_support": 0,
+      "pressure_range_kPa": [
+        100.0,
+        140000.0
+      ],
+      "scale_design": {
+        "J_opt": 0.14735337628261747,
+        "endpoint_eta_ratio": 2.9881285698286484,
+        "max_wire_expanded_relative_U": 0.016799193638705343,
+        "nominal_optimum_pressure_kPa": 7152.914218340937,
+        "pressure_ratio": 1400.0,
+        "uniform_log_eta_error_sufficient_below": 0.036838344070654366
+      },
+      "sphere_n": 5,
+      "status": "QUALIFIED_TRANSFER",
+      "sum_abs": {
+        "barus": 0.0716001385676952,
+        "constant": 1.2688657420485354,
+        "marginal": 0.8624284132915871,
+        "piecewise": 0.08667651660019082,
+        "power": 1.1025764353980154
+      },
+      "temperature_K": 293.15,
+      "wire_n": 14
+    },
+    {
+      "common_n": 7,
+      "compound": 4,
+      "coverage": {
+        "barus": 7,
+        "constant": 7,
+        "marginal": 7,
+        "piecewise": 7,
+        "power": 7
+      },
+      "held_inside": 7,
+      "hypothetical_interval_overlap_sets": {
+        "1": {
+          "barus": 7
+        },
+        "2": {
+          "barus": 7
+        }
+      },
+      "mae": {
+        "barus": 0.011568985844857136,
+        "constant": 0.1952611082270042,
+        "marginal": 0.1272949576348881,
+        "piecewise": 0.014571366690600536,
+        "power": 0.1552846722998719
+      },
+      "outside_support": 0,
+      "pressure_range_kPa": [
+        100.0,
+        140000.0
+      ],
+      "scale_design": {
+        "J_opt": 0.11356077393829195,
+        "endpoint_eta_ratio": 2.6095292602661324,
+        "max_wire_expanded_relative_U": 0.0173337091319053,
+        "nominal_optimum_pressure_kPa": 6618.555832412761,
+        "pressure_ratio": 1400.0,
+        "uniform_log_eta_error_sufficient_below": 0.028390193484572987
+      },
+      "sphere_n": 7,
+      "status": "QUALIFIED_TRANSFER",
+      "sum_abs": {
+        "barus": 0.08098290091399996,
+        "constant": 1.3668277575890295,
+        "marginal": 0.8910647034442167,
+        "piecewise": 0.10199956683420375,
+        "power": 1.0869927060991031
+      },
+      "temperature_K": 313.15,
+      "wire_n": 14
+    },
+    {
+      "common_n": 9,
+      "compound": 4,
+      "coverage": {
+        "barus": 9,
+        "constant": 9,
+        "marginal": 9,
+        "piecewise": 9,
+        "power": 9
+      },
+      "held_inside": 9,
+      "hypothetical_interval_overlap_sets": {
+        "1": {
+          "barus": 8,
+          "marginal+barus": 1
+        },
+        "2": {
+          "barus": 8,
+          "power+marginal+barus": 1
+        }
+      },
+      "mae": {
+        "barus": 0.010119697444076457,
+        "constant": 0.21776092423318824,
+        "marginal": 0.12852416160713245,
+        "piecewise": 0.00714219230218443,
+        "power": 0.14332571050001164
+      },
+      "outside_support": 0,
+      "pressure_range_kPa": [
+        100.0,
+        140000.0
+      ],
+      "scale_design": {
+        "J_opt": 0.09474862836164455,
+        "endpoint_eta_ratio": 2.3993924231593993,
+        "max_wire_expanded_relative_U": 0.018065887353878856,
+        "nominal_optimum_pressure_kPa": 6304.471037350022,
+        "pressure_ratio": 1400.0,
+        "uniform_log_eta_error_sufficient_below": 0.023687157090411137
+      },
+      "sphere_n": 9,
+      "status": "QUALIFIED_TRANSFER",
+      "sum_abs": {
+        "barus": 0.0910772769966881,
+        "constant": 1.959848318098694,
+        "marginal": 1.156717454464192,
+        "piecewise": 0.06427973071965987,
+        "power": 1.2899313945001047
+      },
+      "temperature_K": 333.15,
+      "wire_n": 14
+    },
+    {
+      "common_n": 9,
+      "compound": 4,
+      "coverage": {
+        "barus": 9,
+        "constant": 9,
+        "marginal": 9,
+        "piecewise": 9,
+        "power": 9
+      },
+      "held_inside": 9,
+      "hypothetical_interval_overlap_sets": {
+        "1": {
+          "barus": 8,
+          "marginal+barus": 1
+        },
+        "2": {
+          "barus": 8,
+          "power+marginal+barus": 1
+        }
+      },
+      "mae": {
+        "barus": 0.02398209215456553,
+        "constant": 0.2136415684235567,
+        "marginal": 0.12278417940963839,
+        "piecewise": 0.017785644894125794,
+        "power": 0.1349522677960736
+      },
+      "outside_support": 0,
+      "pressure_range_kPa": [
+        100.0,
+        140000.0
+      ],
+      "scale_design": {
+        "J_opt": 0.09049130423431756,
+        "endpoint_eta_ratio": 2.3516677711508724,
+        "max_wire_expanded_relative_U": 0.01883486640385458,
+        "nominal_optimum_pressure_kPa": 6231.215102211125,
+        "pressure_ratio": 1400.0,
+        "uniform_log_eta_error_sufficient_below": 0.02262282605857939
+      },
+      "sphere_n": 9,
+      "status": "QUALIFIED_TRANSFER",
+      "sum_abs": {
+        "barus": 0.21583882939108978,
+        "constant": 1.9227741158120102,
+        "marginal": 1.1050576146867455,
+        "piecewise": 0.16007080404713214,
+        "power": 1.2145704101646624
+      },
+      "temperature_K": 353.15,
+      "wire_n": 14
+    },
+    {
+      "common_n": 8,
+      "compound": 5,
+      "coverage": {
+        "barus": 8,
+        "constant": 8,
+        "marginal": 8,
+        "piecewise": 8,
+        "power": 8
+      },
+      "held_inside": 8,
+      "hypothetical_interval_overlap_sets": {
+        "1": {
+          "NEITHER": 3,
+          "barus": 5
+        },
+        "2": {
+          "barus": 8
+        }
+      },
+      "mae": {
+        "barus": 0.015411152524191007,
+        "constant": 0.2720043989726323,
+        "marginal": 0.1479160836973954,
+        "piecewise": 0.009837456198000027,
+        "power": 0.18630709263931444
+      },
+      "outside_support": 0,
+      "pressure_range_kPa": [
+        100.0,
+        140000.0
+      ],
+      "scale_design": {
+        "J_opt": 0.18638988240752818,
+        "endpoint_eta_ratio": 3.4342417061611377,
+        "max_wire_expanded_relative_U": 0.018562401263823067,
+        "nominal_optimum_pressure_kPa": 7737.793713379186,
+        "pressure_ratio": 1400.0,
+        "uniform_log_eta_error_sufficient_below": 0.046597470601882046
+      },
+      "sphere_n": 8,
+      "status": "QUALIFIED_TRANSFER",
+      "sum_abs": {
+        "barus": 0.12328922019352806,
+        "constant": 2.1760351917810583,
+        "marginal": 1.1833286695791632,
+        "piecewise": 0.07869964958400022,
+        "power": 1.4904567411145155
+      },
+      "temperature_K": 293.15,
+      "wire_n": 14
+    },
+    {
+      "compound": 5,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 298.15,
+      "wire_n": 14
+    },
+    {
+      "common_n": 9,
+      "compound": 5,
+      "coverage": {
+        "barus": 9,
+        "constant": 9,
+        "marginal": 9,
+        "piecewise": 9,
+        "power": 9
+      },
+      "held_inside": 9,
+      "hypothetical_interval_overlap_sets": {
+        "1": {
+          "NEITHER": 3,
+          "barus": 6
+        },
+        "2": {
+          "barus": 8,
+          "power+marginal+barus": 1
+        }
+      },
+      "mae": {
+        "barus": 0.019043025287898314,
+        "constant": 0.3006930232953733,
+        "marginal": 0.16670354062283682,
+        "piecewise": 0.022857340666624718,
+        "power": 0.19729964000269826
+      },
+      "outside_support": 0,
+      "pressure_range_kPa": [
+        100.0,
+        140000.0
+      ],
+      "scale_design": {
+        "J_opt": 0.18146246266087152,
+        "endpoint_eta_ratio": 3.3771995043370504,
+        "max_wire_expanded_relative_U": 0.019578686493184637,
+        "nominal_optimum_pressure_kPa": 7665.436753492357,
+        "pressure_ratio": 1400.0,
+        "uniform_log_eta_error_sufficient_below": 0.04536561566521788
+      },
+      "sphere_n": 9,
+      "status": "QUALIFIED_TRANSFER",
+      "sum_abs": {
+        "barus": 0.17138722759108482,
+        "constant": 2.70623720965836,
+        "marginal": 1.5003318656055313,
+        "piecewise": 0.20571606599962244,
+        "power": 1.7756967600242843
+      },
+      "temperature_K": 313.15,
+      "wire_n": 14
+    },
+    {
+      "compound": 5,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 323.15,
+      "wire_n": 14
+    },
+    {
+      "common_n": 9,
+      "compound": 5,
+      "coverage": {
+        "barus": 9,
+        "constant": 9,
+        "marginal": 9,
+        "piecewise": 9,
+        "power": 9
+      },
+      "held_inside": 9,
+      "hypothetical_interval_overlap_sets": {
+        "1": {
+          "NEITHER": 3,
+          "barus": 6
+        },
+        "2": {
+          "barus": 8,
+          "power+marginal+barus": 1
+        }
+      },
+      "mae": {
+        "barus": 0.027632198962452295,
+        "constant": 0.2956793266797899,
+        "marginal": 0.15453383654685274,
+        "piecewise": 0.024184083876214697,
+        "power": 0.1864436836556802
+      },
+      "outside_support": 0,
+      "pressure_range_kPa": [
+        100.0,
+        140000.0
+      ],
+      "scale_design": {
+        "J_opt": 0.17945767745260105,
+        "endpoint_eta_ratio": 3.354058192955589,
+        "max_wire_expanded_relative_U": 0.020934466019417477,
+        "nominal_optimum_pressure_kPa": 7635.888907976432,
+        "pressure_ratio": 1400.0,
+        "uniform_log_eta_error_sufficient_below": 0.04486441936315026
+      },
+      "sphere_n": 9,
+      "status": "QUALIFIED_TRANSFER",
+      "sum_abs": {
+        "barus": 0.24868979066207064,
+        "constant": 2.661113940118109,
+        "marginal": 1.3908045289216746,
+        "piecewise": 0.21765675488593228,
+        "power": 1.6779931529011218
+      },
+      "temperature_K": 333.15,
+      "wire_n": 14
+    },
+    {
+      "compound": 5,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 348.15,
+      "wire_n": 14
+    },
+    {
+      "compound": 5,
+      "sphere_n": 0,
+      "status": "NO_PAIRED_METHOD",
+      "temperature_K": 353.15,
+      "wire_n": 14
+    }
+  ],
+  "hypothetical_interval_overlap_sets": {
+    "1": {
+      "NEITHER": 19,
+      "barus": 66,
+      "marginal+barus": 2
+    },
+    "2": {
+      "barus": 81,
+      "power+marginal+barus": 6
+    }
+  },
+  "n_isotherms": 30,
+  "n_rows": 505,
+  "n_valid_rows": 505,
+  "refusals": {},
+  "relative_expanded_U_range": [
+    0.01585397848656347,
+    0.049820829961854114
+  ],
+  "scientific_status": "EXPLORATORY_DISTINCT_INSTRUMENT_SAME_LAB_NOT_CERTIFIED_INTERVALS",
+  "source_sha256": "f9b5de4359a134c23277a6acee597e7f1180205f4cec278cad031c5716735d7b",
+  "status_counts": {
+    "NO_PAIRED_METHOD": 18,
+    "QUALIFIED_TRANSFER": 12
+  },
+  "support_counts": {
+    "common_supported": 87,
+    "held_inside": 87,
+    "outside_support": 0
+  }
+}

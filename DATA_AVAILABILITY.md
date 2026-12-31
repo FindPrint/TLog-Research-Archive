@@ -1,3 +1,7 @@
+# S103 — disponibilité
+
+Export SVG facultatif intégré à H8 (V3.4.5 candidate), 85 248 évaluations multi-échelles, 505 mesures NIST inter-instruments, 384 images synthétiques comparées aux profils signés, et qualification exacte des contraintes affines. Aucune validation de la référence 4 ni supériorité prédictive des images : les résultats négatifs restent visibles. [Rapport](research/S103/README_S103.md) · [Archives](research/S103/ASSETS.md). Aucune donnée individuelle redistribuée; C contient agrégats non humains de mesures NIST et recette source.
+
 # S102 — disponibilité
 
 Audit métrologique S46 et correctif logiciel V3.4.4, 64 512 décisions C8, témoin graphique Ising 4D externe, théorème minimax local (26 250 configurations). Aucune nouvelle loi universelle ni validation de la référence 4; C8 conditionnel non intégré faute de bornes physiques qualifiées. [Rapport](research/S102/README_S102.md) · [Archives](research/S102/ASSETS.md). Aucune donnée individuelle redistribuée; C ne contient que points de figure dérivés.

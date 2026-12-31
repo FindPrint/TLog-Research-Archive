@@ -1,0 +1,52 @@
+{
+  "added": [
+    "_h8_svg_pages",
+    "_h8_svg_preflight",
+    "_h8_svg_publish"
+  ],
+  "changed": [
+    "h8_cli",
+    "h8_selftest",
+    "v25_manifest",
+    "v30_capabilities"
+  ],
+  "changed_sections": [
+    "01 THEORIE_ET_CONTRATS",
+    "03A H8_ANALYSE_PRINCIPALE",
+    "08 TESTS_LOGICIELS_ET_INTERFACE",
+    "10 INTERFACE_UNIFIEE"
+  ],
+  "new_functions_classes": 393,
+  "old_functions_classes": 390,
+  "removed": [],
+  "theory_assignments_unchanged": {
+    "H8_THEORY_REFERENCE_SHA256": true,
+    "THEORY_ORIGINAL": true,
+    "THEORY_SHA256_PROVIDED": true,
+    "THEORY_SHA256_V14_REF": true,
+    "THEORY_V24": true
+  },
+  "unchanged_sections": [
+    "02 NUMERIQUE_ET_PRETRAITEMENT",
+    "02A QUALIFICATION_OBSERVATION_SUPPORT",
+    "03 REGISTRE_ESTIMATEURS",
+    "04 NULS_INCERTITUDE_C4",
+    "05 TRIANGULATION_VOIES",
+    "06 AXES_MULTI_FLUX",
+    "07A EXTENSIONS_EXPERIMENTALES",
+    "09 VOIE_3_BLACKBOX_QUALIFIEE",
+    "11 MULTI_AXES_CONTROLES",
+    "12 LOUPE_MULTISCALAIRE",
+    "13 NUL_PERIODIQUE_EXPLORATOIRE",
+    "14 INTERFACE_EXTENSIONS_V30",
+    "15 S55_QUALIFICATION_EXPLORATOIRE",
+    "16 S57_QUALIFICATION_METROLOGIQUE",
+    "17 S57_SUPPORT_MULTI_FLUX",
+    "18 S61_CONTRATS_PROSPECTIFS",
+    "19 S62_CONTRATS_METROLOGIQUES",
+    "20 S80_NUAGE_NON_ORDONNE",
+    "21 PRETRAITEMENT_QUALIFIE",
+    "22 CALIBRATION_CONDITIONNELLE_DU_FLOT",
+    "23 TABLE_UNIQUE_DES_INTERFACES"
+  ]
+}
