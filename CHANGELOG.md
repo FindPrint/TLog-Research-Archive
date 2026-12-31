@@ -1,3 +1,7 @@
+# S98 — 31 décembre 2026
+
+S98 — Résultats mathématiques conditionnels, falsification du flot et qualification des flux. R=4 non démontrée : un modèle incorrect peut fournir un R précis mais biaisé. V3.4.2 et texte original inchangés. Aucun certificat physique; résultats négatifs conservés. [Rapport](research/S98/README_S98.md) · [Archives](research/S98/ASSETS.md). Aucune source externe privée ni donnée individuelle redistribuée.
+
 # S97 — 30 décembre 2026
 
 La sélection adaptative permet des gains synthétiques locaux, sans avantage général face aux comparateurs simples ni contrôle des biais cachés. Le transfert EEG externe n'est pas confirmé ; tous les modèles restent moins bons que la constante équilibrée. V3.4.2, la théorie et la référence 4 demeurent intactes. [Rapport](research/S97/README_S97.md) · [Archives](research/S97/ASSETS.md). Données individuelles non redistribuées.

@@ -1,0 +1,44 @@
+{
+  "attributes": {
+    "NC_GLOBAL": {
+      "Conventions": "CF-1.6",
+      "averaging_interval": "1 min",
+      "history": "Release 1: 2023-05-04",
+      "instrument_studyid": "AQY874",
+      "last_revised_date": "2023-05-04T13:52:51Z",
+      "time_coverage_end": "2022-10-31T23:59:00Z",
+      "time_coverage_start": "2019-12-10T14:39:00Z"
+    },
+    "calibration": {
+      "date_calibration_applied": "2019-12-10T14:39:00Z 2020-04-22T00:00:00Z 2021-03-04T00:00:00Z",
+      "flag_meanings": "out-of-box cal1 cal2",
+      "flag_values": "1 2 3"
+    },
+    "no2": {
+      "_FillValue": "-9999.0",
+      "units": "ppb"
+    },
+    "qc_flag_no2": {
+      "flag_meanings": "None Info Warning Error",
+      "flag_values": "1 2 3 4"
+    },
+    "qc_flag_reason_no2": {
+      "flag_meanings": "None Retrospectively_collected",
+      "flag_values": "1 2"
+    },
+    "sensornumber": {
+      "date_first_measurement": "2019-12-10T14:39:00Z 2022-07-08T10:20:00Z",
+      "date_last_measurement": "2020-03-05T11:31:00Z 2022-10-31T23:59:00Z"
+    },
+    "time": {
+      "units": "seconds since 1970-01-01 00:00:00"
+    }
+  },
+  "bytes": 3981,
+  "checked_at_utc": "2026-12-31T12:51:26.248098+00:00",
+  "gap_between_reported_sensor_intervals_days": 854.9506944444445,
+  "gap_between_reported_sensor_intervals_seconds": 73867740.0,
+  "http_status": 200,
+  "sha256": "c0cd32af51bde0574249d4b77679b4ff4810608e89f2cabb14e451a7ebdfdbee",
+  "source": "https://dap.ceda.ac.uk/thredds/dodsC/badc/deposited2023/QUANT/maqs/Aeroqual-AQY874-NO2_maqs_20191210-20221031.nc.das"
+}

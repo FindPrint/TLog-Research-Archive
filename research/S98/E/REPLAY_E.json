@@ -1,0 +1,575 @@
+{
+  "D": "4 dimensions espace-temps, pas D géometrique estimée",
+  "historical_s59C": {
+    "D_counts": {
+      "2": 12,
+      "3": 12,
+      "4": 25,
+      "5": 12
+    },
+    "flow_status": "NON_ESTIMABLE_NO_XI_TRAJECTORY",
+    "inner_sha256": "8105c6a96e333b230493f80fe41a1d47b0553494897aa87ca3f35f8d06350d5a",
+    "keys_counts": {
+      "('E', 'M', 'sample0')": 61
+    },
+    "n_initial_spinsnapshots_per_group": 2,
+    "npz_groups": 61,
+    "source_outer_sha256": "dde7145e3ac0107ddd4f89b86905aa658e75fc6c40394d0a290fc798e073ccdb"
+  },
+  "methods": {
+    "NNLO": {
+      "DEV_endpoint_log_ratio": 0.2283345158811797,
+      "DEV_u0": 0.1345,
+      "TRANSFER_endpoint_log_ratio": 0.11230016876836665,
+      "TRANSFER_u0": 0.1077,
+      "T_R4_all_exact_zero": true,
+      "a_constrained_DEV": 0,
+      "a_signed_DEV": -1.3830739839925243,
+      "models": {
+        "bernoulli_a_nonnegative": {
+          "DEV": {
+            "MAE": 0.016059999999999998,
+            "MAE_log": 0.1106968694942029,
+            "n_nonanchor": 5,
+            "rows": [
+              {
+                "Q_GeV": 38.3,
+                "b": 1.1436031331592689,
+                "observed": 0.1428,
+                "prediction": 0.1345
+              },
+              {
+                "Q_GeV": 35.0,
+                "b": 1.2514285714285713,
+                "observed": 0.1463,
+                "prediction": 0.1345
+              },
+              {
+                "Q_GeV": 34.6,
+                "b": 1.2658959537572252,
+                "observed": 0.142,
+                "prediction": 0.1345
+              },
+              {
+                "Q_GeV": 22.0,
+                "b": 1.9909090909090907,
+                "observed": 0.1527,
+                "prediction": 0.1345
+              },
+              {
+                "Q_GeV": 14.0,
+                "b": 3.1285714285714286,
+                "observed": 0.169,
+                "prediction": 0.1345
+              }
+            ],
+            "status": "DESCRIPTIF"
+          },
+          "TRANSFER": {
+            "MAE": 0.005999999999999996,
+            "MAE_log": 0.05344139008283202,
+            "n_nonanchor": 3,
+            "rows": [
+              {
+                "Q_GeV": 177.4,
+                "b": 1.1104847801578355,
+                "observed": 0.1057,
+                "prediction": 0.1077
+              },
+              {
+                "Q_GeV": 133.1,
+                "b": 1.4800901577761083,
+                "observed": 0.1109,
+                "prediction": 0.1077
+              },
+              {
+                "Q_GeV": 91.3,
+                "b": 2.157721796276013,
+                "observed": 0.1205,
+                "prediction": 0.1077
+              }
+            ],
+            "status": "DESCRIPTIF"
+          }
+        },
+        "constant": {
+          "DEV": {
+            "MAE": 0.016059999999999998,
+            "MAE_log": 0.1106968694942029,
+            "n_nonanchor": 5,
+            "rows": [
+              {
+                "Q_GeV": 38.3,
+                "b": 1.1436031331592689,
+                "observed": 0.1428,
+                "prediction": 0.1345
+              },
+              {
+                "Q_GeV": 35.0,
+                "b": 1.2514285714285713,
+                "observed": 0.1463,
+                "prediction": 0.1345
+              },
+              {
+                "Q_GeV": 34.6,
+                "b": 1.2658959537572252,
+                "observed": 0.142,
+                "prediction": 0.1345
+              },
+              {
+                "Q_GeV": 22.0,
+                "b": 1.9909090909090907,
+                "observed": 0.1527,
+                "prediction": 0.1345
+              },
+              {
+                "Q_GeV": 14.0,
+                "b": 3.1285714285714286,
+                "observed": 0.169,
+                "prediction": 0.1345
+              }
+            ],
+            "status": "DESCRIPTIF"
+          },
+          "TRANSFER": {
+            "MAE": 0.005999999999999996,
+            "MAE_log": 0.05344139008283202,
+            "n_nonanchor": 3,
+            "rows": [
+              {
+                "Q_GeV": 177.4,
+                "b": 1.1104847801578355,
+                "observed": 0.1057,
+                "prediction": 0.1077
+              },
+              {
+                "Q_GeV": 133.1,
+                "b": 1.4800901577761083,
+                "observed": 0.1109,
+                "prediction": 0.1077
+              },
+              {
+                "Q_GeV": 91.3,
+                "b": 2.157721796276013,
+                "observed": 0.1205,
+                "prediction": 0.1077
+              }
+            ],
+            "status": "DESCRIPTIF"
+          }
+        },
+        "power": {
+          "DEV": {
+            "MAE": 0.002755516326247548,
+            "MAE_log": 0.01899924626497321,
+            "n_nonanchor": 5,
+            "rows": [
+              {
+                "Q_GeV": 38.3,
+                "b": 1.1436031331592689,
+                "observed": 0.1428,
+                "prediction": 0.1382337889929227
+              },
+              {
+                "Q_GeV": 35.0,
+                "b": 1.2514285714285713,
+                "observed": 0.1463,
+                "prediction": 0.14079894649880811
+              },
+              {
+                "Q_GeV": 34.6,
+                "b": 1.2658959537572252,
+                "observed": 0.142,
+                "prediction": 0.14112959141487075
+              },
+              {
+                "Q_GeV": 22.0,
+                "b": 1.9909090909090907,
+                "observed": 0.1527,
+                "prediction": 0.15479184159209694
+              },
+              {
+                "Q_GeV": 14.0,
+                "b": 3.1285714285714286,
+                "observed": 0.169,
+                "prediction": 0.16974806694574238
+              }
+            ],
+            "status": "DESCRIPTIF"
+          },
+          "TRANSFER": {
+            "MAE": 0.005200066515724087,
+            "MAE_log": 0.045167069108587594,
+            "n_nonanchor": 3,
+            "rows": [
+              {
+                "Q_GeV": 177.4,
+                "b": 1.1104847801578355,
+                "observed": 0.1057,
+                "prediction": 0.11002799823130516
+              },
+              {
+                "Q_GeV": 133.1,
+                "b": 1.4800901577761083,
+                "observed": 0.1109,
+                "prediction": 0.11667168633022278
+              },
+              {
+                "Q_GeV": 91.3,
+                "b": 2.157721796276013,
+                "observed": 0.1205,
+                "prediction": 0.12600051498564432
+              }
+            ],
+            "status": "DESCRIPTIF"
+          }
+        },
+        "signed_reciprocal": {
+          "DEV": {
+            "MAE": 0.0030827268084079097,
+            "MAE_log": 0.02115950998848306,
+            "n_nonanchor": 5,
+            "rows": [
+              {
+                "Q_GeV": 38.3,
+                "b": 1.1436031331592689,
+                "observed": 0.1428,
+                "prediction": 0.13794325059543117
+              },
+              {
+                "Q_GeV": 35.0,
+                "b": 1.2514285714285713,
+                "observed": 0.1463,
+                "prediction": 0.14035599020977604
+              },
+              {
+                "Q_GeV": 34.6,
+                "b": 1.2658959537572252,
+                "observed": 0.142,
+                "prediction": 0.14066986972913648
+              },
+              {
+                "Q_GeV": 22.0,
+                "b": 1.9909090909090907,
+                "observed": 0.1527,
+                "prediction": 0.15425977326425316
+              },
+              {
+                "Q_GeV": 14.0,
+                "b": 3.1285714285714286,
+                "observed": 0.169,
+                "prediction": 0.17072297131213007
+              }
+            ],
+            "status": "DESCRIPTIF"
+          },
+          "TRANSFER": {
+            "MAE": 0.002774108012150727,
+            "MAE_log": 0.02491536597393039,
+            "n_nonanchor": 3,
+            "rows": [
+              {
+                "Q_GeV": 177.4,
+                "b": 1.1104847801578355,
+                "observed": 0.1057,
+                "prediction": 0.10940787920954707
+              },
+              {
+                "Q_GeV": 133.1,
+                "b": 1.4800901577761083,
+                "observed": 0.1109,
+                "prediction": 0.11438057035650206
+              },
+              {
+                "Q_GeV": 91.3,
+                "b": 2.157721796276013,
+                "observed": 0.1205,
+                "prediction": 0.12163387447040304
+              }
+            ],
+            "status": "DESCRIPTIF"
+          }
+        }
+      },
+      "p_DEV": 0.20406450788212477
+    },
+    "NNLO+NLLA": {
+      "DEV_endpoint_log_ratio": 0.2130698512476723,
+      "DEV_u0": 0.1297,
+      "TRANSFER_endpoint_log_ratio": 0.11225902348553188,
+      "TRANSFER_u0": 0.1069,
+      "T_R4_all_exact_zero": true,
+      "a_constrained_DEV": 0,
+      "a_signed_DEV": -1.3528841248696484,
+      "models": {
+        "bernoulli_a_nonnegative": {
+          "DEV": {
+            "MAE": 0.01485999999999999,
+            "MAE_log": 0.10680734771648288,
+            "n_nonanchor": 5,
+            "rows": [
+              {
+                "Q_GeV": 38.3,
+                "b": 1.1436031331592689,
+                "observed": 0.1388,
+                "prediction": 0.1297
+              },
+              {
+                "Q_GeV": 35.0,
+                "b": 1.2514285714285713,
+                "observed": 0.1412,
+                "prediction": 0.1297
+              },
+              {
+                "Q_GeV": 34.6,
+                "b": 1.2658959537572252,
+                "observed": 0.1367,
+                "prediction": 0.1297
+              },
+              {
+                "Q_GeV": 22.0,
+                "b": 1.9909090909090907,
+                "observed": 0.1456,
+                "prediction": 0.1297
+              },
+              {
+                "Q_GeV": 14.0,
+                "b": 3.1285714285714286,
+                "observed": 0.1605,
+                "prediction": 0.1297
+              }
+            ],
+            "status": "DESCRIPTIF"
+          },
+          "TRANSFER": {
+            "MAE": 0.005766666666666666,
+            "MAE_log": 0.05181940952936915,
+            "n_nonanchor": 3,
+            "rows": [
+              {
+                "Q_GeV": 177.4,
+                "b": 1.1104847801578355,
+                "observed": 0.1042,
+                "prediction": 0.1069
+              },
+              {
+                "Q_GeV": 133.1,
+                "b": 1.4800901577761083,
+                "observed": 0.1088,
+                "prediction": 0.1069
+              },
+              {
+                "Q_GeV": 91.3,
+                "b": 2.157721796276013,
+                "observed": 0.1196,
+                "prediction": 0.1069
+              }
+            ],
+            "status": "DESCRIPTIF"
+          }
+        },
+        "constant": {
+          "DEV": {
+            "MAE": 0.01485999999999999,
+            "MAE_log": 0.10680734771648288,
+            "n_nonanchor": 5,
+            "rows": [
+              {
+                "Q_GeV": 38.3,
+                "b": 1.1436031331592689,
+                "observed": 0.1388,
+                "prediction": 0.1297
+              },
+              {
+                "Q_GeV": 35.0,
+                "b": 1.2514285714285713,
+                "observed": 0.1412,
+                "prediction": 0.1297
+              },
+              {
+                "Q_GeV": 34.6,
+                "b": 1.2658959537572252,
+                "observed": 0.1367,
+                "prediction": 0.1297
+              },
+              {
+                "Q_GeV": 22.0,
+                "b": 1.9909090909090907,
+                "observed": 0.1456,
+                "prediction": 0.1297
+              },
+              {
+                "Q_GeV": 14.0,
+                "b": 3.1285714285714286,
+                "observed": 0.1605,
+                "prediction": 0.1297
+              }
+            ],
+            "status": "DESCRIPTIF"
+          },
+          "TRANSFER": {
+            "MAE": 0.005766666666666666,
+            "MAE_log": 0.05181940952936915,
+            "n_nonanchor": 3,
+            "rows": [
+              {
+                "Q_GeV": 177.4,
+                "b": 1.1104847801578355,
+                "observed": 0.1042,
+                "prediction": 0.1069
+              },
+              {
+                "Q_GeV": 133.1,
+                "b": 1.4800901577761083,
+                "observed": 0.1088,
+                "prediction": 0.1069
+              },
+              {
+                "Q_GeV": 91.3,
+                "b": 2.157721796276013,
+                "observed": 0.1196,
+                "prediction": 0.1069
+              }
+            ],
+            "status": "DESCRIPTIF"
+          }
+        },
+        "power": {
+          "DEV": {
+            "MAE": 0.003146985509170641,
+            "MAE_log": 0.022561764550726955,
+            "n_nonanchor": 5,
+            "rows": [
+              {
+                "Q_GeV": 38.3,
+                "b": 1.1436031331592689,
+                "observed": 0.1388,
+                "prediction": 0.1330716957108575
+              },
+              {
+                "Q_GeV": 35.0,
+                "b": 1.2514285714285713,
+                "observed": 0.1412,
+                "prediction": 0.13538477172350352
+              },
+              {
+                "Q_GeV": 34.6,
+                "b": 1.2658959537572252,
+                "observed": 0.1367,
+                "prediction": 0.13568273034384068
+              },
+              {
+                "Q_GeV": 22.0,
+                "b": 1.9909090909090907,
+                "observed": 0.1456,
+                "prediction": 0.14795730755272726
+              },
+              {
+                "Q_GeV": 14.0,
+                "b": 3.1285714285714286,
+                "observed": 0.1605,
+                "prediction": 0.16131681777132767
+              }
+            ],
+            "status": "DESCRIPTIF"
+          },
+          "TRANSFER": {
+            "MAE": 0.005176112878579474,
+            "MAE_log": 0.04594356043182104,
+            "n_nonanchor": 3,
+            "rows": [
+              {
+                "Q_GeV": 177.4,
+                "b": 1.1104847801578355,
+                "observed": 0.1042,
+                "prediction": 0.10906425243554903
+              },
+              {
+                "Q_GeV": 133.1,
+                "b": 1.4800901577761083,
+                "observed": 0.1088,
+                "prediction": 0.11522506056619126
+              },
+              {
+                "Q_GeV": 91.3,
+                "b": 2.157721796276013,
+                "observed": 0.1196,
+                "prediction": 0.12383902563399812
+              }
+            ],
+            "status": "DESCRIPTIF"
+          }
+        },
+        "signed_reciprocal": {
+          "DEV": {
+            "MAE": 0.003427798497446027,
+            "MAE_log": 0.02449515311266184,
+            "n_nonanchor": 5,
+            "rows": [
+              {
+                "Q_GeV": 38.3,
+                "b": 1.1436031331592689,
+                "observed": 0.1388,
+                "prediction": 0.13282743905373817
+              },
+              {
+                "Q_GeV": 35.0,
+                "b": 1.2514285714285713,
+                "observed": 0.1412,
+                "prediction": 0.13501348446942102
+              },
+              {
+                "Q_GeV": 34.6,
+                "b": 1.2658959537572252,
+                "observed": 0.1367,
+                "prediction": 0.1352975465061299
+              },
+              {
+                "Q_GeV": 22.0,
+                "b": 1.9909090909090907,
+                "observed": 0.1456,
+                "prediction": 0.14752491752021252
+              },
+              {
+                "Q_GeV": 14.0,
+                "b": 3.1285714285714286,
+                "observed": 0.1605,
+                "prediction": 0.16215254499630674
+              }
+            ],
+            "status": "DESCRIPTIF"
+          },
+          "TRANSFER": {
+            "MAE": 0.0031830601158612665,
+            "MAE_log": 0.029088233275916853,
+            "n_nonanchor": 3,
+            "rows": [
+              {
+                "Q_GeV": 177.4,
+                "b": 1.1104847801578355,
+                "observed": 0.1042,
+                "prediction": 0.10854511408993528
+              },
+              {
+                "Q_GeV": 133.1,
+                "b": 1.4800901577761083,
+                "observed": 0.1088,
+                "prediction": 0.11332642845061991
+              },
+              {
+                "Q_GeV": 91.3,
+                "b": 2.157721796276013,
+                "observed": 0.1196,
+                "prediction": 0.1202776378070286
+              }
+            ],
+            "status": "DESCRIPTIF"
+          }
+        }
+      },
+      "p_DEV": 0.19125955570687847
+    }
+  },
+  "reference4": "non identifiable, a positif non applicable",
+  "status": "pilot_descriptif_hors_modele"
+}

@@ -1,0 +1,69 @@
+{
+  "cubic_permissive": {
+    "failed_gates": [],
+    "holdout_error": 0.046602612612119544,
+    "holdout_inverse_error": 0.07217357196999001,
+    "params": {
+      "a": 1.264069570353665,
+      "c": 0.7725199957114852,
+      "dc": 4.196235303228573
+    },
+    "physical": "NOT_ESTABLISHED",
+    "rc": 0,
+    "status": "AVAILABLE_CONDITIONAL_PREDICTIVE_CALIBRATION"
+  },
+  "cubic_strict": {
+    "failed_gates": [
+      "HOLDOUT_GROUP_LOG_MAE_GATE",
+      "HOLDOUT_INVERSE_DIMENSION_MAE_GATE"
+    ],
+    "holdout_error": 0.046602612612119544,
+    "holdout_inverse_error": 0.07217357196999001,
+    "params": {
+      "a": 1.264069570353665,
+      "c": 0.7725199957114852,
+      "dc": 4.196235303228573
+    },
+    "physical": "NOT_ESTABLISHED",
+    "rc": 0,
+    "status": "REFUSED_HOLDOUT"
+  },
+  "dimension_fixed": {
+    "error": "TLog_V3_4_2_Universel_Candidate.py: error: duplicate group identity or acquisition across train/holdout/targets",
+    "rc": 2
+  },
+  "dimension_offset": {
+    "failed_gates": [],
+    "holdout_error": 1.1725527955993205e-13,
+    "holdout_inverse_error": 2.4683641797196287e-09,
+    "params": {
+      "a": 0.350000000000244,
+      "c": 0.7500000000000697,
+      "dc": 5.000000000000099
+    },
+    "physical": "NOT_ESTABLISHED",
+    "rc": 0,
+    "status": "AVAILABLE_CONDITIONAL_PREDICTIVE_CALIBRATION"
+  },
+  "duplicate_declared_different": {
+    "error": "TLog_V3_4_2_Universel_Candidate.py: error: duplicate group identity or acquisition across train/holdout/targets",
+    "rc": 2
+  },
+  "nominal": {
+    "failed_gates": [],
+    "holdout_error": 1.1724787807310122e-13,
+    "holdout_inverse_error": 2.4683641797196287e-09,
+    "params": {
+      "a": 0.35000000000024395,
+      "c": 0.7500000000000698,
+      "dc": 4.000000000000099
+    },
+    "physical": "NOT_ESTABLISHED",
+    "rc": 0,
+    "status": "AVAILABLE_CONDITIONAL_PREDICTIVE_CALIBRATION"
+  },
+  "undeclared_independence": {
+    "error": "TLog_V3_4_2_Universel_Candidate.py: error: external independent dimension anchors must be explicitly declared",
+    "rc": 2
+  }
+}
