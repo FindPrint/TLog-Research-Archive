@@ -19,3 +19,7 @@ Rejeu local (Python compatible avec le lock) : `python -O tests/test_published_c
 
 ## S101 — conservation du candidat S95 et contrôle logiciel de V3.4.3
 La vérification distante de V3.4.2 publiée reste strictement inchangée, ainsi que les 29 étapes historiques, le rejeu S45 et le lock. La correction V3.4.3 est testée séparément, avant toute fusion, depuis la seule copie source de la branche S101, avec une empreinte et un contrat de compte distincts (`reproduce/candidate_ci_s101.json`). Le même vérificateur strict sert de bibliothèque, et le programme est copié dans un dossier isolé. Sur tags et rejeux manuels, les suites unifiées et natives complètes sont obligatoires pour les deux candidats. Aucun changement du registre ou du modèle scientifique. La release de S101 est ensuite comparée à la copie Git octet par octet.
+
+## S102 — candidat V3.4.4
+
+Ajout d’un troisième job indépendant, pour éviter d’empiler une troisième suite complète dans le délai du job historique existant. Le contrôle S102 lit le fichier versionné exact depuis le checkout, le copie dans un dossier isolé et conserve les mêmes vérifications de sceau et de JSON strict. PR et main : 229 tests unifiés ; tag et lancement manuel : aussi 49 tests natifs, soit 278 au total. Les deux jobs antérieurs (S45, V3.4.2 et V3.4.3) restent inchangés, ainsi que le verrou des dépendances. Aucune validation physique implicite.

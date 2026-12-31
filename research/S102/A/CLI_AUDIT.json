@@ -1,0 +1,111 @@
+{
+  "candidate_sha256": "2ecb0926e668f4b5b1bee943281535b1397fb48614c74ada977661d170e1402d",
+  "checks": 16438,
+  "hits": [
+    {
+      "field": "FisherInfo",
+      "new_null_sd": 7.135540693408478e-16,
+      "new_p": 1.0,
+      "old_p": 0.2,
+      "old_z": -1.9867985355975657,
+      "reference_resolution": {
+        "effective_floor": 1.4210854715202004e-14,
+        "numerical_ulps": 32.0,
+        "representation_floor": 1.4210854715202004e-14,
+        "resolution_declared": null,
+        "resolution_source": "representation_only",
+        "span": 1.3322676295501878e-15,
+        "unresolved": true
+      },
+      "segment": "before",
+      "view": "raw"
+    },
+    {
+      "field": "FisherInfo",
+      "new_null_sd": 7.501700722022466e-16,
+      "new_p": 1.0,
+      "old_p": 1.0,
+      "old_z": -1.1338934190276817,
+      "reference_resolution": {
+        "effective_floor": 1.4210854715202004e-14,
+        "numerical_ulps": 32.0,
+        "representation_floor": 1.4210854715202004e-14,
+        "resolution_declared": null,
+        "resolution_source": "representation_only",
+        "span": 1.3322676295501878e-15,
+        "unresolved": true
+      },
+      "segment": "before",
+      "view": "before_normalized"
+    },
+    {
+      "field": "FisherInfo",
+      "new_null_sd": 4.490146473912307e-16,
+      "new_p": 1.0,
+      "old_p": 1.0,
+      "old_z": 0.9797958971132712,
+      "reference_resolution": {
+        "effective_floor": 3.552713678800501e-15,
+        "numerical_ulps": 32.0,
+        "representation_floor": 3.552713678800501e-15,
+        "resolution_declared": null,
+        "resolution_source": "representation_only",
+        "span": 7.771561172376096e-16,
+        "unresolved": true
+      },
+      "segment": "around",
+      "view": "before_normalized"
+    },
+    {
+      "field": "FisherInfo",
+      "new_null_sd": 1.569561865911366e-16,
+      "new_p": 1.0,
+      "old_p": 0.4,
+      "old_z": 0.6546536707079771,
+      "reference_resolution": {
+        "effective_floor": 1.7763568394002505e-15,
+        "numerical_ulps": 32.0,
+        "representation_floor": 1.7763568394002505e-15,
+        "resolution_declared": null,
+        "resolution_source": "representation_only",
+        "span": 3.3306690738754696e-16,
+        "unresolved": true
+      },
+      "segment": "after",
+      "view": "raw"
+    },
+    {
+      "field": "FisherInfo",
+      "new_null_sd": 1.7039482185339913e-16,
+      "new_p": 1.0,
+      "old_p": 1.0,
+      "old_z": 0.6030226891555273,
+      "reference_resolution": {
+        "effective_floor": 1.7763568394002505e-15,
+        "numerical_ulps": 32.0,
+        "representation_floor": 1.7763568394002505e-15,
+        "resolution_declared": null,
+        "resolution_source": "representation_only",
+        "span": 3.3306690738754696e-16,
+        "unresolved": true
+      },
+      "segment": "after",
+      "view": "before_normalized"
+    }
+  ],
+  "new_holm": {
+    "alpha": 0.05,
+    "family_size": 3996,
+    "method": "Holm; all planned unordered tests, missing tests counted at p=1",
+    "n_testable": 1983,
+    "rejections": 0
+  },
+  "original_holm": {
+    "alpha": 0.05,
+    "family_size": 3996,
+    "method": "Holm; all planned unordered tests, missing tests counted at p=1",
+    "n_testable": 2110,
+    "rejections": 0
+  },
+  "original_sha256": "017caee956d8c3720ba190510a8d997b3ea008d56d365965e99b6913acc44a9a"
+}

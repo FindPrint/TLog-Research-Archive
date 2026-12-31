@@ -1,3 +1,7 @@
+# S102 — Résolution minimax et métrologie
+
+Audit métrologique S46 et correctif logiciel V3.4.4, 64 512 décisions C8, témoin graphique Ising 4D externe, théorème minimax local (26 250 configurations). Aucune nouvelle loi universelle ni validation de la référence 4; C8 conditionnel non intégré faute de bornes physiques qualifiées. [Rapport](../research/S102/README_S102.md) · [Archives](../research/S102/ASSETS.md). Aucune donnée individuelle redistribuée; C ne contient que points de figure dérivés.
+
 # S101 — Résolution et identifiabilité
 
 La résolution d'entraînement quasi nulle est qualifiée sur les 29 mesures et leurs contrastes, sans gain général des contrastes. Ising : 220 chaînes, 235 520 observations et 8/10 cellules qualifiées; L12 D4 refusée, référence 4 non démontrée. Contrat exact de deux lois conditionnelles à des intervalles déclarés; biais cachés non détectables en général. V3.4.3 candidate corrige exclusivement un proxy C4 sous résolution; théorie et registre intacts. [Rapport](../research/S101/README_S101.md) · [Archives](../research/S101/ASSETS.md). Aucune donnée individuelle redistribuée.
