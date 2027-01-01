@@ -1,0 +1,23 @@
+{
+  "campaign": "S111-B",
+  "frozen_before_generation": true,
+  "version": "1.0",
+  "scope": "Synthetic controlled prospective decision experiment; not physical or causal validation.",
+  "reference_monolith_sha256": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be",
+  "families": ["signed_linear", "unsigned_magnitude"],
+  "partition_groups_per_family": {"DEV": 48, "CAL": 48, "HELD": 96},
+  "seed_roots": {"DEV": 11102001, "CAL": 11102002, "HELD": 11102003, "bootstrap": 11102004},
+  "points_per_group": 96,
+  "regime_design": "Eight 12-point blocks, alternation of 6 informative contexts 0/1 with 2 inserted null-context 2 blocks; no labels at acquisition; serially correlated binary target.",
+  "sensors": ["F0", "F1", "F2_redundant_copy_of_F0_plus_noise"],
+  "prediction_model": "Generic logistic on x and x^2 standardized on DEV only, per sensor and declared context, with pooled unknown-context fallback; fixed C=1.",
+  "policies": ["fixed_cal_best", "fixed_alternating_01", "adaptive_cal_context", "oracle_true_context_non_deployable"],
+  "deployment_budget": "One observed context slot + one scalar candidate sensor per decision for all policies, even on abstention; shared labeled DEV/CAL pilot has context plus all 3 sensors. No target or unchosen sensor access at decision.",
+  "views_of_same_held_groups": ["valid", "inverted_01", "hidden_null_as_prior_normal", "unknown_context"],
+  "primary_contrasts": "For each family, adaptive relative to fixed-cal-best and alternating on clean full groups, Brier improvement absolute >=0.015 and paired group-bootstrap two-sided 98.75% lower bound >0 for all 4 comparisons.",
+  "adversarial_views": "Secondary falsification witnesses, no pooling with clean views, no re-selection after inspection.",
+  "abstention": "Each policy chooses from thresholds 0.500,0.525,...,0.950 on CAL valid to maximize coverage with empirical error <=0.15; ties choose smallest threshold. If none, always abstain. Evaluate clean and adversarial coverage and selective risk by groups; operational gate coverage>=0.60 and upper 95% bootstrap risk <=0.20 on clean adaptive for each family; report per true context.",
+  "bootstrap": "10000 shared resamples of whole untouched HELD groups per family; calibration fixed; pointwise secondary 95% intervals; primary interval Bonferroni over 4 contrasts.",
+  "alias": "Same observation array under physical active-channel switch and fixed physical generator plus instrument permutation; no observational classifier can resolve constructed alias.",
+  "decision": "Gates require both families; hidden-context failures block general deployment. No monolith change; seek independent sensor calibration or report warning."
+}

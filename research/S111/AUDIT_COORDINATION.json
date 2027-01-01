@@ -1,0 +1,49 @@
+{
+  "outputs": {
+    "A/audit.json": {
+      "bytes": 208,
+      "exact": true,
+      "sha256": "1787ce73276e7b378ad47abdfa800c825affc1516471cb622ccf4c07efba8180"
+    },
+    "B/AUDIT_RESULTS.json": {
+      "bytes": 216,
+      "exact": true,
+      "sha256": "b2d3b5364089454d4bb2da31b16ad069f93f7a1625b9c4ec550c56da8a96622f"
+    },
+    "C/results.json": {
+      "bytes": 4073,
+      "exact": true,
+      "sha256": "6bda757e677d572a38ac82a87d301f0c95b80145a9f5da4775486ad73a4394b1"
+    },
+    "D/results/audit_independant.json": {
+      "bytes": 166,
+      "exact": true,
+      "sha256": "24ece991e9601ef40774e4b576b8611d0ca8876800d419cd2a02f75269570a84"
+    },
+    "D/results/psd_boundary.csv": {
+      "bytes": 1115,
+      "exact": true,
+      "sha256": "c8f895a923b770377166a831a6e8f9aa67333afb9361b3b5c5252a7c3932ee47"
+    },
+    "D/results/residual_intervals.csv": {
+      "bytes": 49097,
+      "exact": true,
+      "sha256": "d141d100bacde1177e8d2e90155ffe5c2eafb724ff3ffee33d1de5400a68bb44"
+    },
+    "D/results/scale_contrasts.csv": {
+      "bytes": 60603,
+      "exact": true,
+      "sha256": "32c17378a998ae0cc1a6e5e9af6f61a8252da294fe69a57560fdad8f8390d3d8"
+    },
+    "D/results/summary.json": {
+      "bytes": 4068,
+      "exact": true,
+      "sha256": "1804c9eb1165f16d702cb223e231e81fcf03f6d358d6d9ec1729d3b94581bb48"
+    },
+    "frozen_monolith": {
+      "bytes": 1058004,
+      "sha256": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be"
+    }
+  },
+  "scope": "Independent reruns of stored-output audits A/B, full C reserve exact solver/oracle, D complete descriptive analysis and independent decimal audit from checksum-verified sources. Separate scratch folders. No independent physical acquisitions or hardware qualification."
+}

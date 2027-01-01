@@ -1,0 +1,148 @@
+{
+  "audit_date_UTC": "2027-01-01",
+  "protocols": {
+    "go_no_go_v1.md": "31e93218d08a5aac43cd13ad8cf35eb60e5d3beb528d6fdbcc7c41218cc0ed9c",
+    "nist_protocol_v1.md": "0f3bef2db774c2b4a1867dcae630fca8cda50eb155c7deee0cdaf7884d5527ef"
+  },
+  "sources": [
+    {
+      "access": "public",
+      "authors": [
+        {
+          "institution": "National Institute of Standards and Technology",
+          "name": "Jeremy Thomas"
+        },
+        {
+          "institution": "National Institute of Standards and Technology",
+          "name": "Nathan Flowers-Jacobs"
+        },
+        {
+          "institution": "National Institute of Standards and Technology",
+          "name": "Anna Fox"
+        },
+        {
+          "institution": "Federal Institute of Metrology (METAS)",
+          "name": "Johannes Hoffmann"
+        },
+        {
+          "institution": "National Institute of Standards and Technology",
+          "name": "Paul Dresselhaus"
+        }
+      ],
+      "catalog_url": "https://catalog.data.gov/dataset/traceable-validation-of-calculable-quantum-based-rf-waveforms",
+      "doi": "10.18434/mds2-4078",
+      "doi_discrepancy": "Readme.txt citation 10.18434/mds2-3156, a DISTINCT 2024 VHF JAWS release; DOI header blank. Correct source identification pinned official catalog/DOI and three exact SHA-256. No alteration of raw README.",
+      "files": [
+        {
+          "name": "Readme.txt",
+          "retrieved_verified": true,
+          "sha256": "cc098b623ecb91bf813ceb52c74a1c43c06f704995425e7b29fadd9412760744",
+          "size": 4054,
+          "url": "https://data.nist.gov/od/ds/mds2-4078/Readme.txt"
+        },
+        {
+          "name": "Fig1_data.csv",
+          "retrieved_verified": true,
+          "sha256": "73f588e6a5f1b5068b00e58d5b0e102268bb2d992f51d01ff51fd3e8e562eac5",
+          "size": 71330,
+          "url": "https://data.nist.gov/od/ds/mds2-4078/Fig1_data.csv"
+        },
+        {
+          "name": "Fig2_data.csv",
+          "retrieved_verified": true,
+          "sha256": "570a7a8aa7a868d047fb2e6400c3cedf3d9ff7c4429e0750ea459aeba8dc165a",
+          "size": 47412,
+          "url": "https://data.nist.gov/od/ds/mds2-4078/Fig2_data.csv"
+        }
+      ],
+      "gates": {
+        "Q1": "PASS_WITH_DISCLOSED_README_DOI_DISCREPANCY",
+        "Q2": "PARTIAL_TRACEABLE_CALIBRATION_NO_INDEPENDENT_DIRECTION",
+        "Q3": "FAIL_NO_REPLICATE_IDS",
+        "Q4": "PASS_DECLARED_FREQUENCY_AXIS_NO_TIME_OR_SPATIAL_D",
+        "Q5": "FAIL_NO_VARIABLE_INDEPENDENT_D",
+        "Q6": "FAIL_NO_GROUP_OR_COST_MATCH"
+      },
+      "id": "NIST_RF_JAWS",
+      "license": "https://www.nist.gov/open/license",
+      "metadata_sha256": "d9929cc8c2c74a20d8f145cdbb1aa2278604c5285a12b4561eaf314f1d6a1309",
+      "metadata_url": "https://data.nist.gov/od/id/mds2-4078",
+      "paper_doi": "10.1109/CPEM68396.2026.11756102",
+      "paper_url": "https://www.nist.gov/publications/traceable-validation-calculable-quantum-based-rf-waveforms",
+      "status": "DESCRIPTIVE_CONDITIONAL_NOT_CONFIRMED",
+      "title": "Traceable Validation of Calculable Quantum-Based RF Waveforms",
+      "version": "1.0.0",
+      "wrong_doi_source_url": "https://catalog.data.gov/dataset/vhf-josephson-arbitrary-waveform-synthesizer-ieee-transactions-on-applied-superconductivit"
+    },
+    {
+      "data_url": "https://zenodo.org/records/21258515",
+      "doi": "10.5281/zenodo.21258515",
+      "gates": {
+        "Q1": "PARTIAL_CC_BY_CONFIRMED_RAW_403",
+        "Q2": "PROMISING_DECLARED_DISTINCT_REFERENCE_ONLY",
+        "Q3": "NOT_VERIFIED_CLOCKS_AND_CYCLES",
+        "Q4": "PROMISING_1HZ",
+        "Q5": "FAIL_NO_VARIABLE_INDEPENDENT_D",
+        "Q6": "NOT_VERIFIED_RAW_SOURCE"
+      },
+      "http_attempts": [
+        {
+          "status": 403,
+          "url": "https://zenodo.org/api/records/21258515"
+        },
+        {
+          "status": 403,
+          "url": "https://zenodo.org/records/21258515/files/IMT_ref_1_1.csv?download=1"
+        },
+        {
+          "status": 403,
+          "url": "https://zenodo.org/api/records/21258515/files/IMT_ref_1_1.csv/content"
+        },
+        {
+          "status": 403,
+          "url": "https://zenodo.org/record/21258515/files/IMT_ref_1_1.csv"
+        },
+        {
+          "status": 403,
+          "url": "https://zenodo.org/records/21258515/files/IMT_ref_1_1.csv"
+        }
+      ],
+      "id": "GRISI_PTB_IMT",
+      "license": "Creative Commons Attribution 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "metadata_sha256": "1fc16a6702c50b3d0648d0f92b4488c281b87cfc8fa82bc4c9d20fec0e1de865",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.21258515",
+      "paper_doi": "10.1016/j.measurement.2026.124154",
+      "paper_source": "https://dk.um.si/Iskanje.php?chkFullOnly=on&lang=eng&niz0=&type=napredno&vir=3&vrsta=dok",
+      "source_claims": "Portable optical pressure and temperature sensor, PTB and IMT distinct reference standards, 1 Hz effective cadence (4-fold averages), PTB6 and IMT 6 paired reference files (catalog inconsistent wording 9).",
+      "status": "BLOCKED_SOURCE_ACCESS_403",
+      "title": "Dataset_V1, related to the publication \"A Compact and Portable Quantum Principle-Based Pressure Calibration System\""
+    },
+    {
+      "data_url": "https://zenodo.org/records/11068317",
+      "doi": "10.5281/zenodo.11068317",
+      "gates": {
+        "Q1": "PARTIAL_CC_BY_CONFIRMED_RAW_403",
+        "Q2": "PARTIAL_INDEPENDENT_BETA_REFERENCE_UNCERTAINTY_UNVERIFIED",
+        "Q3": "FAIL_ONE_SITE_NOT_EXTERNAL_VALIDATION",
+        "Q4": "PARTIAL_AGGREGATED_SCALES",
+        "Q5": "FAIL_NO_VARIABLE_INDEPENDENT_D",
+        "Q6": "NOT_VERIFIED_RAW_SOURCE"
+      },
+      "http_attempts": [
+        {
+          "status": 403,
+          "url": "https://zenodo.org/records/11068317/files/dataset.zip?download=1"
+        }
+      ],
+      "id": "QSCALE_AIR_PM",
+      "license": "Creative Commons Attribution 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "metadata_sha256": "2309f5dda04c4638a1ed63fdb514f207997a16fb16d5b8840b03550003976693",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.11068317",
+      "source_claims": "Six stations collocated at one official Turin site; low cost PM optical sensors, temperature/humidity/pressure and independent beta attenuation PM. Export per station aggregated medians 1min or 1h; low-cost UTC, reference UTC+1.",
+      "status": "BLOCKED_SOURCE_ACCESS_403_AND_SUPPORT",
+      "title": "Dataset for \"Q-SCALE: Quantum Sensor Calibration for Advanced Learning and Efficiency\""
+    }
+  ]
+}

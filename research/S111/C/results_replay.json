@@ -1,0 +1,164 @@
+{
+  "checks": {
+    "L_cones": 1,
+    "L_contradiction": 1,
+    "L_contrast": 1,
+    "S110_witness": 1,
+    "V_contradiction": 1,
+    "bound_translation": 321,
+    "brute_grid": 1,
+    "brute_grid_extrema": 1,
+    "brute_grid_incompatible": 1,
+    "common_cancels": 1,
+    "coordinate_affine_invariance": 1,
+    "decoded_binary64": 1,
+    "dual_feasibility": 5617,
+    "dual_shape/nonnegative": 786,
+    "exact_decimal": 1,
+    "extreme_decimal": 1,
+    "future_no_value_leak": 1,
+    "guard_bad scalar boolean": 1,
+    "guard_bool cutoff declaration": 1,
+    "guard_duplicated term": 1,
+    "guard_future": 1,
+    "guard_missing calibration coefficient evidence": 1,
+    "guard_nan scalar": 1,
+    "guard_negative L": 1,
+    "guard_negative V": 1,
+    "guard_outside support": 1,
+    "guard_oversized exponent": 1,
+    "guard_reverse interval": 1,
+    "guard_reverse time": 1,
+    "guard_stale provenance": 1,
+    "guard_unknown key": 1,
+    "guard_variation independence false": 1,
+    "hidden_calibration_false_certificate": 1,
+    "independent_widens": 1,
+    "joint_shrinks": 1,
+    "oracle_extrema_agreement": 318,
+    "oracle_feasibility_agreement": 141,
+    "oracle_feasible": 106,
+    "oracle_optimal": 318,
+    "orientation_reversed": 3,
+    "primal_feasibility": 12632,
+    "primal_shape/nonnegative": 751,
+    "residual_remains": 1,
+    "scenario_truth": 141,
+    "strict_farkas": 35,
+    "strong_duality": 751,
+    "unequal_loading_not_canceled": 1,
+    "valid_accepted": 141
+  },
+  "exact_numbers": {
+    "binary64": "±Fraction(0.2)/2",
+    "decimal_string": "±1/10",
+    "extreme_cancelled_difference": "±1e-200"
+  },
+  "refusals": {
+    "bad scalar boolean": "INVALID_EXACT_SCALAR",
+    "bool cutoff declaration": "INVALID_AVAILABILITY",
+    "duplicated term": "DUPLICATE_TERM",
+    "future": "PACKET_NOT_AVAILABLE_AT_CUTOFF",
+    "missing calibration coefficient evidence": "INDEPENDENCE_NOT_DECLARED",
+    "nan scalar": "INVALID_EXACT_SCALAR",
+    "negative L": "NEGATIVE_LIPSCHITZ",
+    "negative V": "NEGATIVE_VARIATION",
+    "outside support": "QUERY_OUTSIDE_SUPPORT",
+    "oversized exponent": "SCALAR_OUTSIDE_RESOURCE_LIMIT",
+    "reverse interval": "REVERSED_INTERVAL",
+    "reverse time": "OBSERVATION_COORDINATES_NOT_STRICT",
+    "stale provenance": "MISSING_PROVENANCE",
+    "unknown key": "INVALID_KEYS",
+    "variation independence false": "INDEPENDENCE_NOT_DECLARED"
+  },
+  "reserved": {
+    "BV_L_interval_nodes": {
+      "AMBIGUOUS": 37,
+      "QUALIFIED_CONDITIONAL_ONLY": 32,
+      "STRICTLY_NEGATIVE": 24,
+      "STRICTLY_POSITIVE": 35
+    },
+    "BV_exact_nodes": {
+      "AMBIGUOUS": 96,
+      "QUALIFIED_CONDITIONAL_ONLY": 32
+    },
+    "inconsistent_constraints": {
+      "INFEASIBLE_CONDITIONAL": 32
+    },
+    "shared_calibration": {
+      "AMBIGUOUS": 87,
+      "QUALIFIED_CONDITIONAL_ONLY": 32,
+      "STRICTLY_NEGATIVE": 5,
+      "STRICTLY_POSITIVE": 4
+    }
+  },
+  "total_assertions": 22095,
+  "witnesses": {
+    "calibration": {
+      "common_offset_difference": [
+        "1",
+        "1"
+      ],
+      "hidden_separate_offset_truth_excluded_by_false_common_assumption": 3,
+      "separate_offset_difference": [
+        "-1",
+        "3"
+      ],
+      "shared_plus_local_error_difference": [
+        "-1",
+        "3"
+      ],
+      "unequal_loadings_difference": [
+        "0",
+        "2"
+      ]
+    },
+    "joint_after_fixed_X1": {
+      "X1": [
+        "1",
+        "1"
+      ],
+      "X2": [
+        "0",
+        "1"
+      ],
+      "X2-X1": [
+        "-1",
+        "0"
+      ]
+    },
+    "lip": {
+      "X1": [
+        "-1/2",
+        "1/2"
+      ],
+      "X2": [
+        "-1/2",
+        "1/2"
+      ],
+      "X2-X1": [
+        "-1/2",
+        "1/2"
+      ]
+    },
+    "s110_marginality": {
+      "grid_feasible": 1261,
+      "grid_states": 1681,
+      "joint_corner": "INFEASIBLE_CONDITIONAL",
+      "marginal_bounds": {
+        "X1": [
+          "-1",
+          "1"
+        ],
+        "X2": [
+          "-1",
+          "1"
+        ],
+        "X2-X1": [
+          "-1",
+          "1"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "note": "Exactly reproduced in same software environment; not certified cross-platform.",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "replay": {
+    "group_metrics.csv": "36b83e2cc611f18792dd858e6516d4f688ab312cc4122fa75237bf9401f6ac35",
+    "learned_signed_linear.json": "662dee3d8e19a6710acd5a8f79a2b2a182b8fa44c26efe633891bac75880ad4f",
+    "learned_unsigned_magnitude.json": "db816d3c7c4780ff98d1e8464921eb0893e050a47df0321e2c07fd3013af4ac6",
+    "results.json": "af318bd44a092399d4f28d922e27587581d22041187fd2f26bb471d03e0c44c1"
+  },
+  "scikit_learn": "1.8.0",
+  "scipy": "1.17.0",
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  }
+}

@@ -1,3 +1,7 @@
+# S111 — disponibilité
+
+Volets A/B/C synthétiques et mathématiques, protocoles, scripts, outputs, audits et données synthétiques dans les ZIP ; NIST D : résultats dérivés et recette de téléchargement de trois sources sous licence NIST non-SRD, originaux vérifiés et attribués dans la sauvegarde privée. Aucune donnée humaine. Les autres sources non qualifiées ne sont pas redistribuées. Les mesures NIST ne sont pas une réserve aveugle. [Rapport S111](research/S111/README_S111.md) · [Archives](research/S111/ASSETS.md).
+
 # S110 — disponibilité
 
 Tests mathématiques exacts et fixtures synthétiques ; exemples, code et résultats sont archivés en releases distinctes du .py opérationnel. Aucune nouvelle donnée empirique ou humaine individuelle. Les révisions de travail et les originaux sont conservés sans écrasement. [Rapport S110](research/S110/README_S110.md) · [Archives](research/S110/ASSETS.md).
