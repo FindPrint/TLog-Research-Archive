@@ -1,0 +1,105 @@
+{
+  "edinburgh": {
+    "dataset_doi": "10.7488/ds/2373",
+    "fig2_tracking_isf_and_msd_same_trajectory": true,
+    "independent_acquisition_validation_groups_qualified": 0,
+    "license": "CC BY 4.0",
+    "license_file_header": "Creative Commons License: Attribution 4.0 International",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "md5_size_pass": 5,
+    "paper_doi": "10.1103/PhysRevLett.121.078001",
+    "same_movie_fig1a_1d": true,
+    "source_file_records": {
+      "Data_trajectory_Figure2.txt": {
+        "actual_bytes": 586505,
+        "actual_md5": "5e8f0dc0df1aa9c19d9fa6dc2ed1d588",
+        "md5_size_match": true,
+        "source_bytes": 586505,
+        "source_md5": "5e8f0dc0df1aa9c19d9fa6dc2ed1d588",
+        "source_uuid": "ecce2429-85cf-4b41-8615-3919d55995e8"
+      },
+      "data_figure_1.zip": {
+        "actual_bytes": 126556,
+        "actual_md5": "e869647b8c535a99cc72035108689d96",
+        "md5_size_match": true,
+        "source_bytes": 126556,
+        "source_md5": "e869647b8c535a99cc72035108689d96",
+        "source_uuid": "590ccad7-8447-4db6-ba61-a951c5bd4e18"
+      },
+      "data_figure_2.zip": {
+        "actual_bytes": 89525,
+        "actual_md5": "7f5848ffccc3091f5a4b4537359cf345",
+        "md5_size_match": true,
+        "source_bytes": 89525,
+        "source_md5": "7f5848ffccc3091f5a4b4537359cf345",
+        "source_uuid": "1d153dba-8cf4-48ae-8298-91b1ff2a0107"
+      },
+      "license_text": {
+        "actual_bytes": 17416,
+        "actual_md5": "2946b37a07baeba80cea628909e28cae",
+        "md5_size_match": true,
+        "source_bytes": 17416,
+        "source_md5": "2946b37a07baeba80cea628909e28cae",
+        "source_uuid": "03c588d1-31f4-4931-bacc-b885890a277e"
+      },
+      "readme_part_1.txt": {
+        "actual_bytes": 6063,
+        "actual_md5": "72a939851dc30ada1576a45054805f49",
+        "md5_size_match": true,
+        "source_bytes": 6063,
+        "source_md5": "72a939851dc30ada1576a45054805f49",
+        "source_uuid": "25f39ab0-737b-4976-ac8f-b70ed523aed9"
+      }
+    },
+    "source_metadata_page": "https://datashare.ed.ac.uk/items/6619cdd6-765f-45fa-8ee9-2f98bf634214",
+    "source_originals_not_in_public_zip": true,
+    "status": "QUALIFIED_DESCRIPTIVE_PUBLISHED_OBSERVABLES_ONLY"
+  },
+  "granik": {
+    "data_page": "https://anomdiffdb.github.io/DB/",
+    "data_redistribution_license_explicit": false,
+    "github_repository": "https://github.com/AnomDiffDB/DB",
+    "mat_columns_declared": [
+      "x_pixels",
+      "y_pixels",
+      "trajectory_id"
+    ],
+    "metadata_sha256": {
+      "granik_Instructions.pdf": "f592f206d6a28bcaa0f1c8aa6bccd4207b0299f60c8a7ad6f3ba7cdcf707b83b",
+      "granik_README.md": "60fd9b3d70d5323a21f89a2b384350fda62175bec0b264129f98cb337733acd3",
+      "granik_page.html": "3e0be9359a31291859e27564ba93416d576d6b902cc09e0fb51193aaf690ebc1",
+      "granik_repo.json": "3dce113641034c48e8fc8d3d6b1b0ca2ae0ae4ab11f4ff8ba8c3b4fe6fe7f463",
+      "granik_repo_contents.json": "b580d8e07f2fd4e445e9b948992f2dabf3a303846765aba26411845d8ace7511"
+    },
+    "paper_doi": "10.1016/j.bpj.2019.06.015",
+    "public_archive_metadata": [
+      {
+        "bytes": 52428800,
+        "filename": "Anomalous_diffusion_experimental_data.z01"
+      },
+      {
+        "bytes": 52428800,
+        "filename": "Anomalous_diffusion_experimental_data.z02"
+      },
+      {
+        "bytes": 34270174,
+        "filename": "Anomalous_diffusion_experimental_data.zip"
+      }
+    ],
+    "raw_signal_files_downloaded": 0,
+    "repo_license_field": null,
+    "root_license_filename_found": false,
+    "small_example_mat_files": [
+      {
+        "bytes": 6236049,
+        "filename": "750nm_mesh_size.mat"
+      },
+      {
+        "bytes": 1841897,
+        "filename": "brownian_beads.mat"
+      }
+    ],
+    "status": "REFUSED_SOURCE_QUALIFICATION",
+    "time_group_map_qualified": false
+  }
+}

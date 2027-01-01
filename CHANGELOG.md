@@ -1,3 +1,7 @@
+# S109 — 1er janvier 2027
+
+Quatre volets : enveloppes mathématiques de tension à échelles finies, réanalyse descriptive des particules Janus, banc apparié des 29 estimateurs et acquisition transversale, alias exact et qualification physique des références 2–6 (Anderson 4D). Aucun gain conjoint ni sélection empirique de référence universelle ; V3.4.6 et théorie originale intactes. [Rapport S109](research/S109/README_S109.md) · [Archives](research/S109/ASSETS.md). Aucun changement logiciel ; aucune donnée individuelle redistribuée.
+
 # S108 — 1er janvier 2027
 
 Quatre volets : résolution et alias dimensionnels continus/discrets/fractals, identité relative logarithmique avec sauts et partie singulière, spécificité contrôlée des rôles C1–C8, index documentaire S1–S107 et protocole physique prospectif de référence 4. Aucune validation universelle ni changement du monolithe V3.4.6. [Rapport S108](research/S108/README_S108.md) · [Archives](research/S108/ASSETS.md). Aucun changement logiciel ; aucune donnée individuelle redistribuée.

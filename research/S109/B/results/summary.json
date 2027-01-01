@@ -1,0 +1,106 @@
+{
+  "adjacent_intervals": {
+    "all": 32,
+    "conditional": 18,
+    "descriptive": 32
+  },
+  "agreement_pairs": 8,
+  "curves": {
+    "1a_DDM": {
+      "count_k": 8,
+      "error_columns": true,
+      "explicit_absent_rows_suffix": 0,
+      "lag_range_s": [
+        0.02,
+        2293.76
+      ],
+      "n_observed_lags": 172,
+      "physical_replicates": "NOT_IDENTIFIED"
+    },
+    "1d_DDM": {
+      "count_k": 8,
+      "error_columns": false,
+      "explicit_absent_rows_suffix": 0,
+      "lag_range_s": [
+        0.02,
+        153.6
+      ],
+      "n_observed_lags": 126,
+      "physical_replicates": "NOT_IDENTIFIED"
+    },
+    "1d_tracking": {
+      "count_k": 8,
+      "error_columns": false,
+      "explicit_absent_rows_suffix": 7,
+      "lag_range_s": [
+        0.02,
+        117.76
+      ],
+      "n_observed_lags": 119,
+      "physical_replicates": "NOT_IDENTIFIED"
+    },
+    "2_tracking": {
+      "count_k": 12,
+      "error_columns": true,
+      "explicit_absent_rows_suffix": 0,
+      "lag_range_s": [
+        0.02,
+        39.98
+      ],
+      "n_observed_lags": 43,
+      "physical_replicates": "NOT_IDENTIFIED"
+    }
+  },
+  "granik_status": "REFUSED_SOURCE_QUALIFICATION",
+  "half_counts": {
+    "all": 36,
+    "conditional_error_bracket": 20,
+    "sampled_bracket": 36
+  },
+  "independent_validation_groups": 0,
+  "msd_qualified": 9,
+  "reference4_physical_identification": "NOT_IDENTIFIABLE_FIXED_SAMPLE_GEOMETRY",
+  "reference4_universal_demonstrated": false,
+  "source_records": {
+    "Data_trajectory_Figure2.txt": {
+      "bytes": 586505,
+      "md5": "5e8f0dc0df1aa9c19d9fa6dc2ed1d588",
+      "sha256": "89fc825f4f2704174c94adad7155b0ffc5630809e2e25a5e36597a340cf5b886",
+      "url": "https://datashare.ed.ac.uk/bitstreams/ecce2429-85cf-4b41-8615-3919d55995e8/download"
+    },
+    "data_figure_1.zip": {
+      "bytes": 126556,
+      "md5": "e869647b8c535a99cc72035108689d96",
+      "sha256": "1c2243d35a0ba9c855caf27dbde3c85eadba42553ca36d7ae8e2f453ac27c5ca",
+      "url": "https://datashare.ed.ac.uk/bitstreams/590ccad7-8447-4db6-ba61-a951c5bd4e18/download",
+      "zip_members_crc_checked": 20
+    },
+    "data_figure_2.zip": {
+      "bytes": 89525,
+      "md5": "7f5848ffccc3091f5a4b4537359cf345",
+      "sha256": "9df9667ae12ae8742ea53841995245822b1223c9af011fea1fdc5d8198d3c6e6",
+      "url": "https://datashare.ed.ac.uk/bitstreams/1d153dba-8cf4-48ae-8298-91b1ff2a0107/download",
+      "zip_members_crc_checked": 6
+    },
+    "license_text": {
+      "bytes": 17416,
+      "md5": "2946b37a07baeba80cea628909e28cae",
+      "sha256": "b34e17103bfb246f2549fc82a279e6ba28834e0cb42f76a92efc14b72e3a3723",
+      "url": "https://datashare.ed.ac.uk/bitstreams/03c588d1-31f4-4931-bacc-b885890a277e/download"
+    },
+    "readme_part_1.txt": {
+      "bytes": 6063,
+      "md5": "72a939851dc30ada1576a45054805f49",
+      "sha256": "a566f6aeb1016092bb2ccfe6f17dbdded1c22a37faee77a5293f06f99f2c466b",
+      "url": "https://datashare.ed.ac.uk/bitstreams/25f39ab0-737b-4976-ac8f-b70ed523aed9/download"
+    }
+  },
+  "status": "DESCRIPTIVE_PUBLISHED_PHYSICAL_DATA_NO_INDEPENDENT_VALIDATION",
+  "total_isf_samples": 3852,
+  "trajectory": {
+    "cadence_s": 0.02,
+    "duration_s": 543.1,
+    "max_grid_discrepancy_s": 1.0811618267325684e-10,
+    "n_positions": 27156
+  }
+}

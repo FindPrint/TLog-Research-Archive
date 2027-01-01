@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.4.6 (S104, correctif métrologique, non promue physiquement). Dernière campagne calculée : S108. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.4.6 (S104, correctif métrologique, non promue physiquement). Dernière campagne calculée : S109. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **V3.4.2 candidate technique (S95, non promue) :** [Fichier .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py) · [Guide](research/S95/D/GUIDE_V342_FR.md) · [Rapport S95](research/S95/README_S95.md).
 
@@ -14,6 +14,12 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S109 — Tension relative et changement d’échelle
+
+Quatre volets : enveloppes mathématiques de tension à échelles finies, réanalyse descriptive des particules Janus, banc apparié des 29 estimateurs et acquisition transversale, alias exact et qualification physique des références 2–6 (Anderson 4D). Aucun gain conjoint ni sélection empirique de référence universelle ; V3.4.6 et théorie originale intactes.
+
+[Rapport S109](research/S109/README_S109.md) · [Archives](research/S109/ASSETS.md). · [Monolithe gelé V3.4.6 .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s104-physical-identifiability-evidence/TLog_V3_4_6_Universel_Candidate.py).
 
 ## S108 — Fondements mathématiques et synthèse
 

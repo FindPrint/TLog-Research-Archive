@@ -1,0 +1,78 @@
+{
+  "anderson_zenodo_api": {
+    "doi": "10.5281/zenodo.14278774",
+    "files": [
+      {
+        "checksum": "md5:c8b95177d175a0cfc9a5986c1a640357",
+        "key": "all_data.zip",
+        "links": {
+          "self": "https://zenodo.org/api/records/14278774/files/all_data.zip/content"
+        },
+        "size": 12098156
+      }
+    ],
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "metadata_sha256": "924df77b9c75dd598ca84862996651e8a14d9018df4635f7724215e7d6a6c08f",
+    "metadata_url": "https://zenodo.org/api/records/14278774",
+    "title": "Observation of Quantum Criticality of a Four-Dimensional Phase Transition",
+    "version": "v1"
+  },
+  "boson_zenodo_final": {
+    "doi": "10.5281/zenodo.10557145",
+    "files": [
+      {
+        "checksum": "md5:81c98fb6e22469ff56caa6fef50014da",
+        "key": "dataset_Dimensional_crossover.txt",
+        "links": {
+          "self": "https://zenodo.org/api/records/10557145/files/dataset_Dimensional_crossover.txt/content"
+        },
+        "size": 15388
+      }
+    ],
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "metadata_sha256": "3d244e8b49c1cf92cb51edcf0fef1da7cd50ff49a749d9769fee8885bdab37ad",
+    "metadata_url": "https://zenodo.org/api/records/10557145",
+    "title": "Observation of the 2D-1D Dimensional Crossover in Strongly Interacting Ultracold Bosons",
+    "version": null
+  },
+  "boson_zenodo_preprint": {
+    "doi": "10.5281/zenodo.8167239",
+    "files": [
+      {
+        "checksum": "md5:4bc735a8497e3f6f1ce5e50d8ae6d3eb",
+        "key": "exp-data.txt",
+        "links": {
+          "self": "https://zenodo.org/api/records/8167239/files/exp-data.txt/content"
+        },
+        "size": 8074
+      }
+    ],
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "metadata_sha256": "06ea0813c84014d1443d88e7dd8353b07d525860f45e3a1ffd55c0561bbdb5a6",
+    "metadata_url": "https://zenodo.org/api/records/8167239",
+    "title": "Experimental Observation of the 2D-1D Dimensional Crossover in Strongly Interacting Ultracold Bosons",
+    "version": null
+  },
+  "other_candidates": [
+    {
+      "authors": "Maczewsky et al.",
+      "availability": "on reasonable request per paper; no accessible raw archive confirmed",
+      "doi": "10.1038/s41566-019-0562-8",
+      "paper": "https://www.nature.com/articles/s41566-019-0562-8",
+      "status": "NO_GO_ACCESS",
+      "year": 2020
+    },
+    {
+      "doi": "10.5061/dryad.s7h44j1n3",
+      "status": "NO_GO_D_RANGE_AND_CONFOUNDS",
+      "support": "synthetic 1D-4D graph states; 2.11 GB; dimensional settings, modulation frequencies, acquisition dates and drive amplitudes covary; no D>4; no large download",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.s7h44j1n3"
+    }
+  ]
+}
