@@ -1,0 +1,27 @@
+extract 0 / 3823
+extract 500 / 3823
+extract 1000 / 3823
+extract 1500 / 3823
+extract 2000 / 3823
+extract 2500 / 3823
+extract 3000 / 3823
+extract 3500 / 3823
+fit RAW
+fit RAW_SHAPE
+fit RAW_SHAPE_LB_native
+fit RAW_SHAPE_TwoNN_native
+fit RAW_SHAPE_PCA95
+fit RAW_SHAPE_LB_F3
+fit RAW_SHAPE_TwoNN_F3
+fit RAW_SHAPE_ALL
+fit RAW_SHAPE_ALL_MINUS_LB_native
+fit RAW_SHAPE_ALL_MINUS_TwoNN_native
+fit RAW_SHAPE_ALL_MINUS_PCA95
+fit RAW_SHAPE_ALL_MINUS_LB_F3
+fit RAW_SHAPE_ALL_MINUS_TwoNN_F3
+fit SHAPE
+fit SHAPE_ALL
+extract 0 / 1797
+extract 500 / 1797
+extract 1000 / 1797
+extract 1500 / 1797

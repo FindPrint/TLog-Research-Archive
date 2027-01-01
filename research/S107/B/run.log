@@ -1,0 +1,39 @@
+groups {'TRAIN': 18, 'CAL': 7, 'HELD': 11} split seal de1bc49708c57bbc60185090a2fa85fdca2872bdff84a9d127580d39613238ed
+computed TRAIN 0
+computed TRAIN 1
+computed TRAIN 2
+computed TRAIN 3
+computed TRAIN 4
+computed TRAIN 5
+computed TRAIN 6
+computed TRAIN 7
+computed TRAIN 8
+computed TRAIN 9
+computed TRAIN 10
+computed TRAIN 11
+computed TRAIN 12
+computed TRAIN 13
+computed TRAIN 14
+computed TRAIN 15
+computed TRAIN 16
+computed TRAIN 17
+TRAIN model seals f23764a6dd1fe2ba1eac7694e180e245e035f9654e33b38379370da55c7e8e1e
+computed CAL 18
+computed CAL 19
+computed CAL 20
+computed CAL 21
+computed CAL 22
+computed CAL 23
+computed CAL 24
+computed HELD 25
+computed HELD 26
+computed HELD 27
+computed HELD 28
+computed HELD 29
+computed HELD 30
+computed HELD 31
+computed HELD 32
+computed HELD 33
+computed HELD 34
+computed HELD 35
+RESULT d245a0b0a9abdb06d8b3c61924095f9da5f167c36d0dfc340a110d45c565ca7f {'geometry': {'LR': {'gain': 0.18370647727192302, 'ci99_absolute': [-0.004859039623342784, 0.011891267080504109], 'pass': False}, 'ET': {'gain': -0.08757225543771836, 'ci99_absolute': [-0.003856568442096758, 0.0026762928245469375], 'pass': False}, 'pass': False}, '29': {'LR': {'gain': 0.4096984736319912, 'ci99_absolute': [6.83117668936365e-06, 0.0005258721961066408], 'pass': True}, 'ET': {'gain': -1.1709401709401783, 'ci99_absolute': [-0.00017096952958540587, 1.7995352696890658e-05], 'pass': False}, 'pass': False}, 'joint': {'LR': {'gain': 0.4305594071828482, 'ci99_absolute': [4.528265696242717e-06, 0.0005211599523861127], 'pass': True}, 'ET': {'gain': -0.808215297450424, 'ci99_absolute': [-0.0005077832154553345, 0.0001151379671963776], 'pass': False}, 'pass': False}}

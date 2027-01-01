@@ -1,0 +1,24 @@
+{
+  "citation": "Alpaydin, E. & Kaynak, C. (1998). Optical Recognition of Handwritten Digits [Dataset]. UCI Machine Learning Repository.",
+  "doi": "10.24432/C50P49",
+  "files": {
+    "optdigits.names": {
+      "bytes": 2439,
+      "sha256": "3e82f7202d72a2b7dbdbc324c8c90fe8853164f5d6ab978a071357ad3de89f02",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/optdigits/optdigits.names"
+    },
+    "optdigits.tes": {
+      "bytes": 264712,
+      "sha256": "6ebb3d2fee246a4e99363262ddf8a00a3c41bee6014c373ed9d9216ba7f651b8",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/optdigits/optdigits.tes"
+    },
+    "optdigits.tra": {
+      "bytes": 563639,
+      "sha256": "e1b683cc211604fe8fd8c4417e6a69f31380e0c61d4af22e93cc21e9257ffedd",
+      "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/optdigits/optdigits.tra"
+    }
+  },
+  "license": "CC BY 4.0",
+  "metadata_url": "https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits",
+  "split": "publisher train/test different writers; no writer identity labels in rows"
+}

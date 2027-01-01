@@ -1,0 +1,100 @@
+{
+  "core_sha256": "1d2e15c6c97559083a6dd50e5cf5cfb5cedd947bbaafd8905038df4a4f4f9cbb",
+  "model_prediction_preprocess_seals": {
+    "RAW_SHAPE_ALL_MINUS_LB_F3|ET": "cad222ddc3d48bc25bb7899e9866e5f375e67e10804b3e45215aab189f66049d",
+    "RAW_SHAPE_ALL_MINUS_LB_F3|LR": "54a87d25c4c167235dc570b0679f286c52d728d76007a5a32890f227811b41fe",
+    "RAW_SHAPE_ALL_MINUS_LB_native|ET": "47a80dd55735940b87323c34a227cfe7a5b40d1cbece294381304270702d4d05",
+    "RAW_SHAPE_ALL_MINUS_LB_native|LR": "6ba7ff167bc549004738f41f8024ef6fe7dcb0a29c0cd082e8a591de626bafa3",
+    "RAW_SHAPE_ALL_MINUS_PCA95|ET": "096b56888eda1b948c622b56819307a1bfefde2e3db04e831f58cd0314b2d5be",
+    "RAW_SHAPE_ALL_MINUS_PCA95|LR": "f8df4a08a09d7fc68bf6185be3ea76820147d5b6813effa2714da1fb89b24f14",
+    "RAW_SHAPE_ALL_MINUS_TwoNN_F3|ET": "e1c13e6de21a6a4e445da67add8f75ece1d9658454ed0bab0f2adb95a629bb9f",
+    "RAW_SHAPE_ALL_MINUS_TwoNN_F3|LR": "13d0ce1b51675c645fb7ca1282d82448d43235aa6c0c2c10b0f6940192b1c65a",
+    "RAW_SHAPE_ALL_MINUS_TwoNN_native|ET": "44351cdbc21bafa8423ffe6f62ff932d70bce269e6cf6b98dd3fbb509e2d4da1",
+    "RAW_SHAPE_ALL_MINUS_TwoNN_native|LR": "feb1466eb62d535919b9beebfbed35c2b7126ccb7b061c2369e05784f04c55b2",
+    "RAW_SHAPE_ALL|ET": "575b535aa9e3252ec54f8fa32c6ddb1b08c6601fa04c9ebe2f3a9dd8d1c78264",
+    "RAW_SHAPE_ALL|LR": "3a943f6535860a80f68aa509146e970021b0b2138b1e7feb0bbcda1f9a3e3d9e",
+    "RAW_SHAPE_ALL|SVC": "366ebf1a0aafb7830f76ebc67e0e3b4c1db753485b0a45789289b26d1ef77faa",
+    "RAW_SHAPE_LB_F3|ET": "3e9dca55d5070886a24b486d6871a9e0f49dbaf42a10f83e480effaa0d7ebd90",
+    "RAW_SHAPE_LB_F3|LR": "39329a62b5f0202e567f35984d2ded47a92cb6feff475ffb94cad65bbd2b99d3",
+    "RAW_SHAPE_LB_native|ET": "167789fdc6a9e1d257e1f1d28b2664374f0ad831053df76bdc6d0cad01660ee8",
+    "RAW_SHAPE_LB_native|LR": "e19f7aefae1365d9389c88c8d90fe10ef47630b69f7aa33ae94a6e0bc9d3bb7d",
+    "RAW_SHAPE_PCA95|ET": "a85042687d0015159cde8d04b7779b7f042da50f9ff9a7d026ed504f1f091eb0",
+    "RAW_SHAPE_PCA95|LR": "3baf24f2e4cf391cdafe51246ef424b40234d3bc4170295cbee2e74f76f01954",
+    "RAW_SHAPE_TwoNN_F3|ET": "a6c47da0a7b7149356b84d8641d48a2202e2dfd168269d506b9990ac8fc3a603",
+    "RAW_SHAPE_TwoNN_F3|LR": "ffd28bdbad7730e2fc2ee6315efc24e69f9b4882367e31011e76cd5655cce5f2",
+    "RAW_SHAPE_TwoNN_native|ET": "484cadd2fa6443709eda903299058652f6085ca8973b109e007e7186da5cc429",
+    "RAW_SHAPE_TwoNN_native|LR": "cebdf339b638d28900275f6de253bdc8b43c14cb64217d4c35d4c5b5556f5e0a",
+    "RAW_SHAPE|ET": "17f20ddfd8bb86c90ffdd0cbd9fdc191889b3298036304ea96c3468df1cd862a",
+    "RAW_SHAPE|LR": "4e72250745509beb90d8c6afde421445722e3ebf120c164f1027f3558158b9b1",
+    "RAW|ET": "06495e783e8bac1322783b38f7c77864651fb78afc20f37be07e14698e916eb7",
+    "RAW|LR": "26a87ed7a64a69121960613934abf23dfef8819d6df5865ee081d92c56139b18",
+    "RAW|SVC": "f1c8e966a3aa4a9fd8f6a8640fc81f3536bdd418dc5e7eba05648d54a90ae2ef",
+    "SHAPE_ALL|ET": "501ace3d4b364150c91d2cda0f870c01793b8ea2c1c3d8b1cf6427acc555de56",
+    "SHAPE_ALL|LR": "a0db5fb04261dbd9d988be356ed6f40f1844b1f4569bdca22846a0ad646109b3",
+    "SHAPE|ET": "6eaebbf6907fb64da2f144c2f635b4b83239a097a87bf3fe058a0090dc4721f7",
+    "SHAPE|LR": "c1369a12b69e6452d07e063e90171e6387632ee402d82bca7ca786c199b4a668"
+  },
+  "protocol_sha256": "f2ffe179e8cdab551a0d119ddefe7b04491a380790298dfecdeb53797249fff0",
+  "train_coverage": {
+    "LB_F3": {
+      "available": 3823,
+      "per_column": [
+        3823
+      ],
+      "total": 3823
+    },
+    "LB_native": {
+      "available": 3822,
+      "per_column": [
+        3822
+      ],
+      "total": 3823
+    },
+    "PCA95": {
+      "available": 3823,
+      "per_column": [
+        3823,
+        3823
+      ],
+      "total": 3823
+    },
+    "TwoNN_F3": {
+      "available": 2490,
+      "per_column": [
+        2490
+      ],
+      "total": 3823
+    },
+    "TwoNN_native": {
+      "available": 0,
+      "per_column": [
+        0
+      ],
+      "total": 3823
+    }
+  },
+  "train_sha256": "e1b683cc211604fe8fd8c4417e6a69f31380e0c61d4af22e93cc21e9257ffedd",
+  "train_status": [
+    {
+      "AVAILABLE_POINT": 3822,
+      "NON_ESTIMABLE_INPUT": 1
+    },
+    {
+      "NON_ESTIMABLE_INPUT": 1,
+      "NON_ESTIMABLE_INSUFFICIENT_RATIOS": 3822
+    },
+    {
+      "AVAILABLE_DESCRIPTIVE": 3823
+    },
+    {
+      "AVAILABLE_DESCRIPTIVE": 3823
+    },
+    {
+      "AVAILABLE_DESCRIPTIVE": 3823
+    },
+    {
+      "AVAILABLE_DESCRIPTIVE": 2490,
+      "NON_ESTIMABLE_SUPPORT": 1333
+    }
+  ]
+}
