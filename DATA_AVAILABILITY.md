@@ -1,3 +1,7 @@
+# S104 — disponibilité
+
+Données synthétiques, agrégats non individuels de dix sujets PRCP (PhysioNet, DOI 10.13026/C2PC7R, ODC-BY 1.0), scripts et recette CSV locale. Aucun enregistrement individuel redistribué, y compris dans la sauvegarde GitHub. Les modèles et contrôles sont des résultats expérimentaux, non médicaux. [Rapport S104](research/S104/README_S104.md) · [Archives](research/S104/ASSETS.md).
+
 # S103 — disponibilité
 
 Export SVG facultatif intégré à H8 (V3.4.5 candidate), 85 248 évaluations multi-échelles, 505 mesures NIST inter-instruments, 384 images synthétiques comparées aux profils signés, et qualification exacte des contraintes affines. Aucune validation de la référence 4 ni supériorité prédictive des images : les résultats négatifs restent visibles. [Rapport](research/S103/README_S103.md) · [Archives](research/S103/ASSETS.md). Aucune donnée individuelle redistribuée; C contient agrégats non humains de mesures NIST et recette source.

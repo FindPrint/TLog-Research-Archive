@@ -1,3 +1,7 @@
+# S104 — Identifiabilité physique et validation indépendante
+
+Les 29 champs et leurs profils signés testés sur 171 mondes, un pilote PRCP à dix sujets, une référence conditionnelle 2/4/6 selon l’observable, des contrôles C7/C8 et un résultat d’identifiabilité exact. V3.4.6 corrige trois défauts numériques (282/282 tests intégrés), sans validation physique universelle ni modification des estimateurs ou de la théorie. [Rapport](../research/S104/README_S104.md) · [Archives](../research/S104/ASSETS.md).
+
 # S103 — Visualisation et concurrence multi-échelle
 
 Export SVG facultatif intégré à H8 (V3.4.5 candidate), 85 248 évaluations multi-échelles, 505 mesures NIST inter-instruments, 384 images synthétiques comparées aux profils signés, et qualification exacte des contraintes affines. Aucune validation de la référence 4 ni supériorité prédictive des images : les résultats négatifs restent visibles. [Rapport](../research/S103/README_S103.md) · [Archives](../research/S103/ASSETS.md). Aucune donnée individuelle redistribuée; C contient agrégats non humains de mesures NIST et recette source.

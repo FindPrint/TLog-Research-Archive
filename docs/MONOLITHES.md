@@ -1,3 +1,7 @@
+# État S104 — V3.4.6 candidate technique
+
+V3.2.5-S68 reste la référence historique, V3.4.5 gelée pour les expériences S104. [V3.4.6 autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s104-physical-identifiability-evidence/TLog_V3_4_6_Universel_Candidate.py), SHA-256 `1d2e15c6c97559083a6dd50e5cf5cfb5cedd947bbaafd8905038df4a4f4f9cbb`. Aucun changement de la théorie originale, aucune promotion scientifique. [Rapport S104](../research/S104/README_S104.md).
+
 # État S95 — V3.4.2 candidate technique
 
 V3.2.5-S68 reste la référence historique active ; V3.4.1 gelée pour S95. [V3.4.2 autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py), SHA-256 `950df6e54188440b213aac04422df65b5bbff35cf59f1bbec550a01aa42e0b06` ; [guide](../research/S95/D/GUIDE_V342_FR.md). Aucun changement de la théorie originale, aucune promotion scientifique.

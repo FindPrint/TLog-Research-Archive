@@ -1,0 +1,26 @@
+{
+  "available": true,
+  "segments": [
+    {
+      "delta_log_b": 1.9426688922257289e-16,
+      "delta_log_ratio": 2.1153791001287952e-16,
+      "from_window": "micro",
+      "local_log_slope": 1.088903574147003,
+      "sign": "positive",
+      "to_window": "meso"
+    },
+    {
+      "delta_log_b": 1.9426688922257284e-16,
+      "delta_log_ratio": 2.1153791001287947e-16,
+      "from_window": "meso",
+      "local_log_slope": 1.088903574147003,
+      "sign": "positive",
+      "to_window": "macro"
+    }
+  ],
+  "svg_count": 3,
+  "xml_nodes": 728,
+  "report_exact_with_without_figures": true,
+  "short_support_refusal_correct": true,
+  "source_sha256": "1d2e15c6c97559083a6dd50e5cf5cfb5cedd947bbaafd8905038df4a4f4f9cbb"
+}

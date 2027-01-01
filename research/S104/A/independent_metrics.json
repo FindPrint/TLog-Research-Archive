@@ -1,0 +1,90 @@
+{
+  "constant_prevalence_Brier": 0.2222222222222222,
+  "model_metrics": {
+    "joint|PLUS29|ET": {
+      "Brier": 0.04786726006755123,
+      "accuracy_at_.5": 0.9739583333333334,
+      "balanced_accuracy_at_.5": 0.96875,
+      "sensitivity_at_.5": 0.953125,
+      "specificity_at_.5": 0.984375
+    },
+    "joint|PLUS29|LR": {
+      "Brier": 0.028702650011923552,
+      "accuracy_at_.5": 0.9583333333333334,
+      "balanced_accuracy_at_.5": 0.94140625,
+      "sensitivity_at_.5": 0.890625,
+      "specificity_at_.5": 0.9921875
+    },
+    "joint|PLUS_SIGN|ET": {
+      "Brier": 0.10466051746297766,
+      "accuracy_at_.5": 0.8802083333333334,
+      "balanced_accuracy_at_.5": 0.8671875,
+      "sensitivity_at_.5": 0.828125,
+      "specificity_at_.5": 0.90625
+    },
+    "joint|PLUS_SIGN|LR": {
+      "Brier": 0.05853114356432391,
+      "accuracy_at_.5": 0.9114583333333334,
+      "balanced_accuracy_at_.5": 0.8828125,
+      "sensitivity_at_.5": 0.796875,
+      "specificity_at_.5": 0.96875
+    },
+    "joint|SIMPLE|ET": {
+      "Brier": 0.0287066645921403,
+      "accuracy_at_.5": 0.9791666666666666,
+      "balanced_accuracy_at_.5": 0.96875,
+      "sensitivity_at_.5": 0.9375,
+      "specificity_at_.5": 1.0
+    },
+    "joint|SIMPLE|LR": {
+      "Brier": 0.031441608346017,
+      "accuracy_at_.5": 0.9583333333333334,
+      "balanced_accuracy_at_.5": 0.9375,
+      "sensitivity_at_.5": 0.875,
+      "specificity_at_.5": 1.0
+    },
+    "primary|PLUS29|ET": {
+      "Brier": 0.08838751358099665,
+      "accuracy_at_.5": 0.875,
+      "balanced_accuracy_at_.5": 0.8515625,
+      "sensitivity_at_.5": 0.78125,
+      "specificity_at_.5": 0.921875
+    },
+    "primary|PLUS29|LR": {
+      "Brier": 0.0852849215159116,
+      "accuracy_at_.5": 0.8697916666666666,
+      "balanced_accuracy_at_.5": 0.84375,
+      "sensitivity_at_.5": 0.765625,
+      "specificity_at_.5": 0.921875
+    },
+    "primary|PLUS_SIGN|ET": {
+      "Brier": 0.11531423754162258,
+      "accuracy_at_.5": 0.8489583333333334,
+      "balanced_accuracy_at_.5": 0.77734375,
+      "sensitivity_at_.5": 0.5625,
+      "specificity_at_.5": 0.9921875
+    },
+    "primary|PLUS_SIGN|LR": {
+      "Brier": 0.09392030570346795,
+      "accuracy_at_.5": 0.859375,
+      "balanced_accuracy_at_.5": 0.82421875,
+      "sensitivity_at_.5": 0.71875,
+      "specificity_at_.5": 0.9296875
+    },
+    "primary|SIMPLE|ET": {
+      "Brier": 0.08039902136754738,
+      "accuracy_at_.5": 0.8854166666666666,
+      "balanced_accuracy_at_.5": 0.890625,
+      "sensitivity_at_.5": 0.90625,
+      "specificity_at_.5": 0.875
+    },
+    "primary|SIMPLE|LR": {
+      "Brier": 0.09431318156956242,
+      "accuracy_at_.5": 0.8541666666666666,
+      "balanced_accuracy_at_.5": 0.828125,
+      "sensitivity_at_.5": 0.75,
+      "specificity_at_.5": 0.90625
+    }
+  },
+  "note": "results.json legacy variable balanced_accuracy_at_.5 actually denotes ordinary accuracy; corrected distinct metrics are supplied here, neither is a primary gate."
+}

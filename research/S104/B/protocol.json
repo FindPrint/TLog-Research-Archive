@@ -1,0 +1,20 @@
+{
+  "campaign":"S104-B-R0",
+  "status":"pre-outcome pilot; dataset has ten subjects only",
+  "frozen_sha256":"45a3bcef40910374855a9bab8c056e0fe4353e393354a05bf5f39878288d8880",
+  "source":"PhysioNet PRCP v1.0.0 DOI 10.13026/C2PC7R; ODC-BY 1.0",
+  "source_documentation":"https://physionet.org/content/prcp/1.0.0/",
+  "split":"SHA256('S104-B-R0:'+record_id) ascending first six DEV and remaining four HELD; only metadata before outcomes",
+  "axis":"WFDB sample index at acquisition 250Hz, seconds; no resample/geometric reordering",
+  "roles":{"control":"independently measured Angle in degrees (table tilt), separate positive-control comparator only","target":"provided manual annotation defining current perturbation onset vs matched pre-event baseline; not prediction beforehand","flux_primary":"ABP mmHg","flux_complement":"ECG mV"},
+  "events":"All metadata-recognized standing onset or slow/rapid/fast upward tilt with immediately following conclusion marker between 35-70s / 0.5-5s respectively; no outcome-driven marker changes; duplicate/ambiguous pairs refused. Reject additional markers (other than expected conclusion) in union [-41,+8] s. No inferred events from signals.",
+  "windows":{"baseline_endpoint_seconds":-30,"event_endpoint_seconds":8,"redundant_lag_seconds":6,"samples":[256,512,1024],"definition":"half-open raw contiguous prefix ending at sample anchor, nested; RED uses equally sized immediately earlier known same ABP source at anchor-6s, complementary uses synchronous ECG. Equal sample count, RED is temporal not true replicate."},
+  "qualification":"Verify publisher SHA256 + binary checksums, clock source and format; jointly reject if any complete paired waveform bank contains missing/ADC sentinel, insufficient length or span <= 32 ulp, or raw ABP/ECG windows with constant/unresolved support at ADC resolution. Angle may be constant and remains descriptive. No compacting, no interpolation, no claim ADC step = true accuracy.",
+  "features":"Raw8 per view = median, std, q10, q90, last-first, rms first difference, lag-1 correlation, mean abs first difference. 29 typed F3 via s57_qualified_battery ordered_time dt=.004; missing kept separately; numeric TRAIN-only median imputation+mask, categories one hot TRAIN-only, relative floating floor no amplification. Values kept separate by estimand and horizon, no mean across anchors. No held fitting. Angle excluded from all ABP/ECG models. Direct angle baseline and known annotation separate.",
+  "comparators":["constant balanced=.5","ABP_RAW","ABP_RAW29","RED_RAW","RED_RAW29","COMP_RAW","COMP_RAW29","ANGLE_RAW (separate direct control)"],
+  "fixed_models":{"LR":"L2 C=.1, max_iter=2000, standardized TRAIN-only","ET":"100 estimators max_depth=4 min_samples_leaf=2 random_state=10401 n_jobs=1"},
+  "weights":"all rows balanced per subject; paired pre/current labels; group macro Brier and per-subject FP/TP; subgroup summaries descriptive",
+  "gates":[">=10 independently reserved qualifying subjects (necessarily fails for this dataset)","COMP_RAW29 group Brier <=0.9*RED_RAW29 in both LR/ET","COMP_RAW29 group Brier <=0.9*COMP_RAW in both LR/ET","at fixed threshold .5 upper exact one-sided 95% subject-level any-false-positive <=.05 and >=.8 event sensitivity","no claim of C7 exchangeability or clinical/physical causality; lack of external cohort blocks confirmation"],
+  "privacy":"No waveform, individual identifiers/demographics, sample timestamps, or per-subject values in public or private GitHub. Source hashes and recipe only. Aggregates by partition/condition permitted; local temporary rows not archived.",
+  "replay":"independently rerun same module+script on all official source files; compare aggregate JSON byte-for-byte"
+}

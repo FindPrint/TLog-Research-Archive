@@ -1,0 +1,7 @@
+{
+ "purpose": "descriptive strict temporal qualification of ordered signed first crossings and family-specific coverage; not additional decisions or gates",
+ "frozen_before": "HELD generation",
+ "rule": "For each arm, role, width and numeric estimator, rank abs(DEV-centered and IQR-scaled delta) against the existing CAL joint max distribution. First crossing at 32/64/96 is reportable only if every earlier stage was valid; no crossing only if all three stages valid; missing earlier or missing and no crossing yields UNKNOWN. Record raw delta sign and centered delta sign at first crossing. Compare every ordered slot pair; classify earlier/later/same only when both have a qualified crossing; no-crossing or unknown recorded separately. Both orientations explicitly retained and checked. These are coarse post-event observations, not causal precedence or pre-event predictions.",
+ "strata": ["latent generator family (AR1_amp, AR2_damping, tanh_relaxation)", "arm N/P/I", "role", "window", "estimator and H8 class"],
+ "aggregation": "counts only, no mean across estimator types; report field-specific validity, direction and ordinal stage; no multiple-testing p-values assigned to pairs."
+}

@@ -1,0 +1,27 @@
+{
+  "H8_field_parity_checks": 1044,
+  "checks": 1603819,
+  "field_slots": 357048,
+  "fixed_world_replays": [
+    {
+      "byte_canonical_equal": true,
+      "index": 0,
+      "split": "DEV"
+    },
+    {
+      "byte_canonical_equal": true,
+      "index": 0,
+      "split": "CAL"
+    },
+    {
+      "byte_canonical_equal": true,
+      "index": 0,
+      "split": "HELD"
+    }
+  ],
+  "independent_rank_null_sizes": {
+    "joint": 59,
+    "primary": 59
+  },
+  "scope": "synthetic controls only; exact reverse orientation, direct H8 parity, no scientific validation claims"
+}

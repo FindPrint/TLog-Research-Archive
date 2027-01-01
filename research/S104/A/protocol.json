@@ -1,0 +1,23 @@
+{
+ "study": "S104-A paired physical/acquisition signed-response",
+ "frozen_sha256": "45a3bcef40910374855a9bab8c056e0fe4353e393354a05bf5f39878288d8880",
+ "master_seed": 1042601,
+ "split": {"DEV": 48, "CAL": 59, "HELD": 64},
+ "world": "independent seed; each world has paired N (unchanged), P (latent dynamics/amplitude perturbation), I (primary sensor acquisition perturbation) with same latent noise and two sensors",
+ "families": ["AR1 amplitude latent vs sensor gain exact alias when only noiseless primary observed", "AR2 damping shift vs primary causal smoothing", "tanh relaxation shift vs primary causal smoothing"],
+ "assignment": "world family iid uniform sampled before signal parameters; all splits same mixture; no held labels seen during fitting or calibration",
+ "axis": "declared unit time, samples 0..239, intervention at 144; causal trailing windows end-exclusive 144 (baseline), 176, 208, 240; w=32,64,96; same support and observation budget each model",
+ "estimator_route": "frozen s57_qualified_battery backend=f3, ordered_time dt=1; all 29 retained with values/categories/status; C1 finite range and C4 lag1 are descriptive only; C7 external group max calibration; C8 preflight/availability",
+ "paired_models": {
+   "primary_only": "SIMPLE, PLUS29, PLUS_SIGN, ridge logistic and ExtraTrees",
+   "joint": "same models both primary and complementary flux, no extra budget for estimator variants",
+   "SIMPLE": "per-role-window-stage mean, log_std, range, lag1, lag2, log mean absolute first difference",
+   "PLUS29": "SIMPLE plus all 29 individual numeric values, category and status indicators, no inter-anchor averaging",
+   "PLUS_SIGN": "PLUS29 plus per-estimator baseline-to-current signed numerical differences and categorical/status transitions, sign indicators, first calibrated threshold-crossing stage, all same-window cross-estimator both-direction opposite-sign pairs recorded as sparse flags"
+ },
+ "qualification": "numeric DEV median and robust scale=IQR for null contrasts, require at least 80% of DEV negatives valid in both baseline and post; use max(32 ulp of magnitude, 1e-12*max(1,magnitude)) scale floor only to REFUSE; never divide by floor; categorical changes reported separately; train transformers only DEV, missing impute DEV median with explicit mask; clip numeric standardized features to [-12,12] equally",
+ "C7": "one max absolute standardized signed change across roles, stages, w and numeric estimators, separately primary and joint; DEV N/I choose scale and center, CAL per-world max of N and I; p=(1+count(CAL_max>=score))/(CAL_n+1), alpha=.05. This calibrates groupwise false physical alerts under iid matching simulator only. Categorical changes not covered by the numeric C7 rank. Not surrogate p per field, no C7 guarantee under new mechanisms/hidden state.",
+ "scores": "HELD paired N/I/P physical binary Brier, LR and ET; group bootstrap by world 5000 samples fixed seed; primary comparisons PLUS29 vs SIMPLE and PLUS_SIGN vs PLUS29 on joint model, familywise Bonferroni 98.75% two-sided intervals; secondary primary-only, family ablations, first crossings; no causal statement from relative sample ranks or threshold latency",
+ "gates": ["joint PLUS29 improves SIMPLE Brier at least 5% in both LR and ET, lower simultaneous CI of paired improvement positive", "joint PLUS_SIGN improves PLUS29 Brier at least 5% in both LR and ET, lower simultaneous CI positive", "joint C7 empirical world false positives <=.05 AND one-sided exact 95% upper bound <=.10", "joint physical detection >=.50 empirical and one-sided exact lower bound >=.35", "numeric C7 qualification >=.80 of possible field-stage-scale-role slots in HELD (report estimator- and family-specific refusals); if gate fails do not reinterpret unqualified scores", "same-cost complement benefit descriptive requiring both models rather than causal claim"],
+ "notes": "No fixed class chain. Pair signs descriptive, no directionality claim; first crossings coarsened 32,64,96 post-event, not prediction before intervention. Exact primary alias for amplitude mechanism is a non-identifiability witness, not a new TLog law. All generated observations are synthetic."
+}
