@@ -1,3 +1,7 @@
+# S111 — 1er janvier 2027
+
+Réplication locale du marqueur de corrélation, gain conjoint de mesure complémentaire et acquisition adaptative sous contexte valide malgré échecs des 29/contrastes et du contexte erroné. Faisabilité conjointe C8 exacte sous déclarations, puis données réelles NIST avec incertitudes non simultanées. V3.5.0 gelée, aucune référence 4 universelle ni validation physique générale. [Rapport S111](research/S111/README_S111.md) · [Archives](research/S111/ASSETS.md). Aucun changement logiciel ; aucune donnée individuelle redistribuée.
+
 # S110 — 1er janvier 2027
 
 V3.5.0 R1 candidate logicielle : enveloppe C8 exacte sous bornes externes déclarées, qualification de l’alias des références, atlas signé des 29 champs sans moyenne et vues SVG optionnelles dans la route H8 existante. 294/294 autotests, contrôles et audits indépendants réussis. V3.4.6 et théorie originale préservées ; aucune promotion physique. [Rapport S110](research/S110/README_S110.md) · [Archives](research/S110/ASSETS.md). Modification logicielle conditionnelle et opt-in ; aucune donnée individuelle redistribuée. Les 29 et la théorie originale sont inchangés.

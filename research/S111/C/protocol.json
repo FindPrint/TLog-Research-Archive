@@ -1,0 +1,52 @@
+{
+  "criteria": {
+    "exact_certificates": "Every reported optimum validated with primal and dual rational certificates; every infeasibility validated with Farkas rational certificates",
+    "guard": "All predeclared invalid support/provenance/cutoff and incompatible cases refused or infeasible; no numerical repair",
+    "oracle_agreement": "All reserved small well-scaled cases agree with independent LP and constructed truth where available",
+    "replay": "Canonical JSON byte-identical twice"
+  },
+  "development": {
+    "groups": 24,
+    "seed": 111303
+  },
+  "metrics": "Counts of exact conditional certification and counterexamples, not statistical coverage or physical error rates",
+  "monolith_frozen": "V3.5.0; S111-C standalone evidence only",
+  "oracle": {
+    "independent": "SciPy HiGHS floating feasibility/extrema over an independently formed all-sign BV inequality representation; no LP auxiliary variation variables; brute enumeration on small compatible exact integer grids; exact independent certificate evaluation",
+    "tolerance_for_float_oracle_only": 1e-08
+  },
+  "purpose": "Exact finite-query LP feasibility and extrema conditional on externally declared finite BV, optional Lipschitz, interval readings and bounded shared calibration nuisance; no physical certification",
+  "refinement": "Before reserve, strengthened resource guard and included feasible signed constraints in BV_L family; original seeds, group counts and criteria unchanged; protocol_initial.json preserved.",
+  "reserved": {
+    "families": [
+      "BV_exact_nodes",
+      "BV_L_interval_nodes",
+      "shared_calibration",
+      "inconsistent_constraints"
+    ],
+    "groups": 128,
+    "groups_each": 32,
+    "seed": 111371
+  },
+  "schema": "s111-c-joint-observability-protocol-v1",
+  "scope": {
+    "input_exact": "JSON integers, decoded binary64 finite floats or decimal strings; output rational numerator denominator strings",
+    "intermediate_rational_bit_limit": 12000,
+    "max_joint_constraints": 12,
+    "max_linear_queries": 12,
+    "max_observations": 12,
+    "max_partition_points": 12,
+    "max_pivot_count": 20000
+  },
+  "stop": "No monolith changes or new physical claims regardless of outcome",
+  "witnesses": [
+    "S110 marginality X(0)=X(3)=0, V=2, queries X(1),X(2), both [-1,1] but (+1,-1) infeasible; X(2)-X(1) only [-1,1]",
+    "equal shared offset cancels only within matched loading; independently bounded residual errors remain",
+    "assuming independent calibration errors widens difference; falsely assuming common offset for separate errors undercovers",
+    "known Lipschitz and BV both imposed; infeasible exact anchors not repaired",
+    "finite sampling cannot verify external calibration, variation, provenance or joint distribution",
+    "fixed X(1)=1 shrinks X(2) to [0,1] without a midpoint",
+    "coordinate affine transformation and orientation inversion",
+    "exact decimals beyond binary64"
+  ]
+}

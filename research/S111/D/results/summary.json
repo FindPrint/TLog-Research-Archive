@@ -1,0 +1,157 @@
+{
+  "checks": 11587,
+  "exact_frequency_range_GHz": [
+    "0.05",
+    "3"
+  ],
+  "frequency_count": 295,
+  "hypothetical_common_offset_intersections": {
+    "backward:all": {
+      "compatible_constant_offset": false,
+      "max_lower_dB": "-0.069999510065240627",
+      "min_upper_dB": "-0.184667568065325765",
+      "n": 295
+    },
+    "backward:lower": {
+      "compatible_constant_offset": false,
+      "max_lower_dB": "-0.069999510065240627",
+      "min_upper_dB": "-0.184667568065325765",
+      "n": 233
+    },
+    "backward:upper": {
+      "compatible_constant_offset": true,
+      "max_lower_dB": "-0.322591969239351",
+      "min_upper_dB": "-0.0646048255801553",
+      "n": 62
+    },
+    "both:all": {
+      "compatible_constant_offset": false,
+      "max_lower_dB": "-0.069999510065240627",
+      "min_upper_dB": "-0.4096828029734121106",
+      "n": 590
+    },
+    "both:lower": {
+      "compatible_constant_offset": false,
+      "max_lower_dB": "-0.069999510065240627",
+      "min_upper_dB": "-0.4096828029734121106",
+      "n": 466
+    },
+    "both:upper": {
+      "compatible_constant_offset": true,
+      "max_lower_dB": "-0.3038165845413026",
+      "min_upper_dB": "-0.0646048255801553",
+      "n": 124
+    },
+    "forward:all": {
+      "compatible_constant_offset": false,
+      "max_lower_dB": "-0.10424176365055897",
+      "min_upper_dB": "-0.4096828029734121106",
+      "n": 295
+    },
+    "forward:lower": {
+      "compatible_constant_offset": false,
+      "max_lower_dB": "-0.10424176365055897",
+      "min_upper_dB": "-0.4096828029734121106",
+      "n": 233
+    },
+    "forward:upper": {
+      "compatible_constant_offset": true,
+      "max_lower_dB": "-0.3038165845413026",
+      "min_upper_dB": "-0.0221353169532857",
+      "n": 62
+    }
+  },
+  "independence_verified": false,
+  "mode": "DESCRIPTIVE_CONDITIONAL_NOT_CONFIRMED",
+  "paired_scale_rows": 494,
+  "physical_reference_R_scored": false,
+  "point_interval_rows": 590,
+  "point_sign_counts_by_direction": {
+    "backward": {
+      "negative": 35,
+      "unresolved": 260
+    },
+    "forward": {
+      "negative": 37,
+      "unresolved": 258
+    }
+  },
+  "prediction_scored": false,
+  "psd_boundary": {
+    "bias_columns": 13,
+    "delta_dB_range": [
+      "-13.5648072228217",
+      "0.3148806165192"
+    ],
+    "f_high_GHz": "2.38",
+    "f_low_GHz": "2.37",
+    "sign_counts": {
+      "negative": 11,
+      "positive": 2
+    }
+  },
+  "scale_sign_counts_by_direction_and_b": {
+    "backward:2": {
+      "negative": 1,
+      "positive": 1,
+      "unresolved": 143
+    },
+    "backward:4": {
+      "positive": 2,
+      "unresolved": 68
+    },
+    "backward:8": {
+      "positive": 2,
+      "unresolved": 30
+    },
+    "forward:2": {
+      "positive": 3,
+      "unresolved": 142
+    },
+    "forward:4": {
+      "positive": 6,
+      "unresolved": 64
+    },
+    "forward:8": {
+      "positive": 5,
+      "unresolved": 27
+    }
+  },
+  "scale_sign_counts_by_pattern": {
+    "backward:cross_pattern": {
+      "unresolved": 53
+    },
+    "backward:lower_pattern": {
+      "negative": 1,
+      "positive": 5,
+      "unresolved": 188
+    },
+    "backward:upper_pattern": {},
+    "forward:cross_pattern": {
+      "unresolved": 53
+    },
+    "forward:lower_pattern": {
+      "positive": 14,
+      "unresolved": 180
+    },
+    "forward:upper_pattern": {}
+  },
+  "source_doi": "10.18434/mds2-4078",
+  "source_files": {
+    "Fig1_data.csv": {
+      "sha256": "73f588e6a5f1b5068b00e58d5b0e102268bb2d992f51d01ff51fd3e8e562eac5",
+      "size": 71330
+    },
+    "Fig2_data.csv": {
+      "sha256": "570a7a8aa7a868d047fb2e6400c3cedf3d9ff7c4429e0750ea459aeba8dc165a",
+      "size": 47412
+    },
+    "Readme.txt": {
+      "sha256": "cc098b623ecb91bf813ceb52c74a1c43c06f704995425e7b29fadd9412760744",
+      "size": 4054
+    }
+  },
+  "source_readme_doi_discrepancy": "README blank DOI header, citation points to distinct dataset mds2-3156, PDR/data.gov match 4078 and SHA",
+  "uncertainties": "Expanded k=2 bands, not simultaneous confidence or deterministic; no covariance/replicate IDs",
+  "version": "1.0.0"
+}

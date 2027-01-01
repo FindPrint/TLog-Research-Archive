@@ -1,0 +1,88 @@
+{
+  "available_at_exclusive": 8,
+  "constraints": [
+    {
+      "interval": [
+        1,
+        1
+      ],
+      "name": "X1=1",
+      "terms": [
+        {
+          "coefficient": 1,
+          "t": 1
+        }
+      ]
+    },
+    {
+      "interval": [
+        -1,
+        -1
+      ],
+      "name": "X2=-1",
+      "terms": [
+        {
+          "coefficient": 1,
+          "t": 2
+        }
+      ]
+    }
+  ],
+  "coordinate_definition": "Coordonnée de log-échelle simulée, non liée à n",
+  "coordinate_provenance": "Banc S111-C synthétique",
+  "observations": [
+    {
+      "reading_interval": [
+        0,
+        0
+      ],
+      "t": 0
+    },
+    {
+      "reading_interval": [
+        0,
+        0
+      ],
+      "t": 3
+    }
+  ],
+  "queries": [
+    {
+      "name": "X1",
+      "terms": [
+        {
+          "coefficient": 1,
+          "t": 1
+        }
+      ]
+    },
+    {
+      "name": "X2",
+      "terms": [
+        {
+          "coefficient": 1,
+          "t": 2
+        }
+      ]
+    },
+    {
+      "name": "X2-X1",
+      "terms": [
+        {
+          "coefficient": 1,
+          "t": 2
+        },
+        {
+          "coefficient": -1,
+          "t": 1
+        }
+      ]
+    }
+  ],
+  "schema": "s111-c-joint-v1",
+  "value_definition": "Observable relative synthétique X",
+  "value_provenance": "Générateur indépendant déclaré",
+  "variation_bound": 2,
+  "variation_independence_declared": true,
+  "variation_provenance": "Borne déclarée par le scénario"
+}

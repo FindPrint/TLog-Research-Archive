@@ -1,0 +1,2432 @@
+{
+  "checks": {
+    "acquisition_cost_per_policy_per_decision": 2,
+    "all_aliases_exact": true,
+    "scalar_comparisons_and_seed_ids": 1143168,
+    "shared_pilot_cost_per_decision": 4,
+    "unchosen_and_suffix_mutation_invariant": true,
+    "unique_seed_ids": 384
+  },
+  "families": {
+    "signed_linear": {
+      "frozen_choices": {
+        "adaptive_sensors_by_context": {
+          "0": 0,
+          "1": 1,
+          "2": 2
+        },
+        "calibration_scores": {
+          "all": [
+            0.18206832240069853,
+            0.18476106354475044,
+            0.1863950604730553
+          ],
+          "by_context": {
+            "0": [
+              0.06890532151389524,
+              0.2508899008171687,
+              0.0806947945654254
+            ],
+            "1": [
+              0.24945167790913522,
+              0.07478927019693725,
+              0.24953325243504906
+            ],
+            "2": [
+              0.25073779046824624,
+              0.25052549765784327,
+              0.2502381713915102
+            ]
+          }
+        },
+        "confidence_thresholds": {
+          "adaptive_cal_context": 0.525,
+          "fixed_alternating_01": 0.55,
+          "fixed_cal_best": 0.55,
+          "oracle_true_context_non_deployable": 0.525
+        },
+        "fixed_sensor": 0
+      },
+      "operational_gate": true,
+      "primary": [
+        {
+          "ci98_75": [
+            0.0658064343608773,
+            0.07167343930876895
+          ],
+          "comparison": "fixed_cal_best minus adaptive_cal_context",
+          "improvement": 0.06879548857639962,
+          "pass": true
+        },
+        {
+          "ci98_75": [
+            0.06385594646799253,
+            0.06948755112848815
+          ],
+          "comparison": "fixed_alternating_01 minus adaptive_cal_context",
+          "improvement": 0.0666728543115916,
+          "pass": true
+        }
+      ],
+      "views": {
+        "hidden_null_as_prior_normal": {
+          "adaptive_cal_context": {
+            "accepted": 9097,
+            "brier": 0.15354102641838313,
+            "by_true_context": {
+              "0": {
+                "accepted": 3414,
+                "brier": 0.0723440293233175,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9878472222222222,
+                "error": 0.0998263888888889,
+                "n": 3456,
+                "selective_errors": 324,
+                "selective_risk": 0.09490333919156414,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3414,
+                "brier": 0.06721437566217918,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9878472222222222,
+                "error": 0.09143518518518519,
+                "n": 3456,
+                "selective_errors": 295,
+                "selective_risk": 0.08640890451083773,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 2269,
+                "brier": 0.4048264981952875,
+                "correct_complement_route": null,
+                "coverage": 0.9848090277777778,
+                "error": 0.4991319444444444,
+                "n": 2304,
+                "selective_errors": 1135,
+                "selective_risk": 0.500220361392684,
+                "sensor_counts": [
+                  1248,
+                  1056,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 1.0,
+            "coverage": 0.9870876736111112,
+            "coverage_ci95_cluster_bootstrap": [
+              0.984592013888889,
+              0.9893663194444445
+            ],
+            "error": 0.1965060763888889,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.1858928223932838,
+              0.19982404288824956
+            ],
+            "selective_errors": 1754,
+            "selective_risk": 0.19281081675277564,
+            "sensor_counts": [
+              4704,
+              4512,
+              0
+            ]
+          },
+          "fixed_alternating_01": {
+            "accepted": 4962,
+            "brier": 0.20089726586567502,
+            "by_true_context": {
+              "0": {
+                "accepted": 1753,
+                "brier": 0.1583426152370018,
+                "correct_complement_route": 0.5,
+                "coverage": 0.5072337962962963,
+                "error": 0.28530092592592593,
+                "n": 3456,
+                "selective_errors": 167,
+                "selective_risk": 0.09526525955504848,
+                "sensor_counts": [
+                  1728,
+                  1728,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 1976,
+                "brier": 0.15901765201567228,
+                "correct_complement_route": 0.5,
+                "coverage": 0.5717592592592593,
+                "error": 0.28501157407407407,
+                "n": 3456,
+                "selective_errors": 291,
+                "selective_risk": 0.14726720647773278,
+                "sensor_counts": [
+                  1728,
+                  1728,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 1233,
+                "brier": 0.327548662583689,
+                "correct_complement_route": null,
+                "coverage": 0.53515625,
+                "error": 0.5073784722222222,
+                "n": 2304,
+                "selective_errors": 610,
+                "selective_risk": 0.49472830494728304,
+                "sensor_counts": [
+                  1152,
+                  1152,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.5384114583333334,
+            "coverage_ci95_cluster_bootstrap": [
+              0.5329861111111112,
+              0.5437282986111112
+            ],
+            "error": 0.3407118055555556,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.20512794680636712,
+              0.22517633139744425
+            ],
+            "selective_errors": 1068,
+            "selective_risk": 0.21523579201934703,
+            "sensor_counts": [
+              4608,
+              4608,
+              0
+            ]
+          },
+          "fixed_cal_best": {
+            "accepted": 5317,
+            "brier": 0.20368493878303337,
+            "by_true_context": {
+              "0": {
+                "accepted": 3372,
+                "brier": 0.0723440293233175,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9756944444444444,
+                "error": 0.0998263888888889,
+                "n": 3456,
+                "selective_errors": 308,
+                "selective_risk": 0.09134045077105575,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 573,
+                "brier": 0.2506492731360042,
+                "correct_complement_route": 0.0,
+                "coverage": 0.1657986111111111,
+                "error": 0.4835069444444444,
+                "n": 3456,
+                "selective_errors": 285,
+                "selective_risk": 0.4973821989528796,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 1372,
+                "brier": 0.33024980144315086,
+                "correct_complement_route": null,
+                "coverage": 0.5954861111111112,
+                "error": 0.5078125,
+                "n": 2304,
+                "selective_errors": 666,
+                "selective_risk": 0.48542274052478135,
+                "sensor_counts": [
+                  2304,
+                  0,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.5769314236111112,
+            "coverage_ci95_cluster_bootstrap": [
+              0.5606553819444444,
+              0.5925564236111112
+            ],
+            "error": 0.345703125,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.2253120723898433,
+              0.2480075248283684
+            ],
+            "selective_errors": 1259,
+            "selective_risk": 0.23678766221553507,
+            "sensor_counts": [
+              9216,
+              0,
+              0
+            ]
+          },
+          "oracle_true_context_non_deployable": {
+            "accepted": 8711,
+            "brier": 0.13489685223034897,
+            "by_true_context": {
+              "0": {
+                "accepted": 3414,
+                "brier": 0.0723440293233175,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9878472222222222,
+                "error": 0.0998263888888889,
+                "n": 3456,
+                "selective_errors": 324,
+                "selective_risk": 0.09490333919156414,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3414,
+                "brier": 0.06721437566217918,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9878472222222222,
+                "error": 0.09143518518518519,
+                "n": 3456,
+                "selective_errors": 295,
+                "selective_risk": 0.08640890451083773,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 1883,
+                "brier": 0.33024980144315086,
+                "correct_complement_route": null,
+                "coverage": 0.8172743055555556,
+                "error": 0.5078125,
+                "n": 2304,
+                "selective_errors": 935,
+                "selective_risk": 0.4965480616038237,
+                "sensor_counts": [
+                  2304,
+                  0,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 1.0,
+            "coverage": 0.9452039930555556,
+            "coverage_ci95_cluster_bootstrap": [
+              0.9375,
+              0.9526909722222222
+            ],
+            "error": 0.1986762152777778,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.1704960019551714,
+              0.18622859181730125
+            ],
+            "selective_errors": 1554,
+            "selective_risk": 0.17839513259097692,
+            "sensor_counts": [
+              5760,
+              3456,
+              0
+            ]
+          }
+        },
+        "inverted_01": {
+          "adaptive_cal_context": {
+            "accepted": 6988,
+            "brier": 0.36092330339928647,
+            "by_true_context": {
+              "0": {
+                "accepted": 3372,
+                "brier": 0.3869656214131204,
+                "correct_complement_route": 0.0,
+                "coverage": 0.9756944444444444,
+                "error": 0.4910300925925926,
+                "n": 3456,
+                "selective_errors": 1657,
+                "selective_risk": 0.4913997627520759,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3390,
+                "brier": 0.40840403367363104,
+                "correct_complement_route": 0.0,
+                "coverage": 0.9809027777777778,
+                "error": 0.5043402777777778,
+                "n": 3456,
+                "selective_errors": 1707,
+                "selective_risk": 0.5035398230088496,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 226,
+                "brier": 0.25063873096701866,
+                "correct_complement_route": null,
+                "coverage": 0.09809027777777778,
+                "error": 0.5238715277777778,
+                "n": 2304,
+                "selective_errors": 114,
+                "selective_risk": 0.504424778761062,
+                "sensor_counts": [
+                  0,
+                  0,
+                  2304
+                ]
+              }
+            },
+            "correct_complement_route": 0.0,
+            "coverage": 0.7582465277777778,
+            "coverage_ci95_cluster_bootstrap": [
+              0.7536892361111112,
+              0.7628038194444443
+            ],
+            "error": 0.5042317708333334,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.48508746773731,
+              0.5098855285251439
+            ],
+            "selective_errors": 3478,
+            "selective_risk": 0.4977103606182026,
+            "sensor_counts": [
+              3456,
+              3456,
+              2304
+            ]
+          },
+          "fixed_alternating_01": {
+            "accepted": 3891,
+            "brier": 0.3014961042565376,
+            "by_true_context": {
+              "0": {
+                "accepted": 2076,
+                "brier": 0.31266331212967885,
+                "correct_complement_route": 0.5,
+                "coverage": 0.6006944444444444,
+                "error": 0.4947916666666667,
+                "n": 3456,
+                "selective_errors": 904,
+                "selective_risk": 0.43545279383429675,
+                "sensor_counts": [
+                  1728,
+                  1728,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 1786,
+                "brier": 0.32424139601267554,
+                "correct_complement_route": 0.5,
+                "coverage": 0.5167824074074074,
+                "error": 0.3116319444444444,
+                "n": 3456,
+                "selective_errors": 836,
+                "selective_risk": 0.46808510638297873,
+                "sensor_counts": [
+                  1728,
+                  1728,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 29,
+                "brier": 0.250627354812619,
+                "correct_complement_route": null,
+                "coverage": 0.012586805555555556,
+                "error": 0.50390625,
+                "n": 2304,
+                "selective_errors": 18,
+                "selective_risk": 0.6206896551724138,
+                "sensor_counts": [
+                  1152,
+                  1152,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.4222005208333333,
+            "coverage_ci95_cluster_bootstrap": [
+              0.41677517361111116,
+              0.42751736111111116
+            ],
+            "error": 0.4283854166666667,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.4353875735669578,
+              0.46823383169614347
+            ],
+            "selective_errors": 1758,
+            "selective_risk": 0.4518118735543562,
+            "sensor_counts": [
+              4608,
+              4608,
+              0
+            ]
+          },
+          "fixed_cal_best": {
+            "accepted": 4227,
+            "brier": 0.3075926233780395,
+            "by_true_context": {
+              "0": {
+                "accepted": 878,
+                "brier": 0.24473073595988795,
+                "correct_complement_route": 1.0,
+                "coverage": 0.25405092592592593,
+                "error": 0.5057870370370371,
+                "n": 3456,
+                "selective_errors": 230,
+                "selective_risk": 0.2619589977220957,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3316,
+                "brier": 0.40840403367363104,
+                "correct_complement_route": 0.0,
+                "coverage": 0.9594907407407407,
+                "error": 0.5043402777777778,
+                "n": 3456,
+                "selective_errors": 1665,
+                "selective_risk": 0.5021109770808203,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 33,
+                "brier": 0.25066833906187963,
+                "correct_complement_route": null,
+                "coverage": 0.014322916666666666,
+                "error": 0.5238715277777778,
+                "n": 2304,
+                "selective_errors": 22,
+                "selective_risk": 0.6666666666666666,
+                "sensor_counts": [
+                  2304,
+                  0,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.4586588541666667,
+            "coverage_ci95_cluster_bootstrap": [
+              0.4508463541666667,
+              0.4666883680555555
+            ],
+            "error": 0.509765625,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.437366788187949,
+              0.46916559225663074
+            ],
+            "selective_errors": 1917,
+            "selective_risk": 0.45351312987934705,
+            "sensor_counts": [
+              9216,
+              0,
+              0
+            ]
+          },
+          "oracle_true_context_non_deployable": {
+            "accepted": 3578,
+            "brier": 0.24256286371318372,
+            "by_true_context": {
+              "0": {
+                "accepted": 2449,
+                "brier": 0.24473073595988795,
+                "correct_complement_route": 1.0,
+                "coverage": 0.7086226851851852,
+                "error": 0.5057870370370371,
+                "n": 3456,
+                "selective_errors": 1015,
+                "selective_risk": 0.41445487954267046,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 878,
+                "brier": 0.23499134123401547,
+                "correct_complement_route": 1.0,
+                "coverage": 0.25405092592592593,
+                "error": 0.12152777777777778,
+                "n": 3456,
+                "selective_errors": 7,
+                "selective_risk": 0.007972665148063782,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 251,
+                "brier": 0.25066833906187963,
+                "correct_complement_route": null,
+                "coverage": 0.10894097222222222,
+                "error": 0.5238715277777778,
+                "n": 2304,
+                "selective_errors": 124,
+                "selective_risk": 0.4940239043824701,
+                "sensor_counts": [
+                  2304,
+                  0,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 1.0,
+            "coverage": 0.3882378472222222,
+            "coverage_ci95_cluster_bootstrap": [
+              0.3790147569444444,
+              0.39767795138888884
+            ],
+            "error": 0.3662109375,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.29974673553608866,
+              0.3414504539531781
+            ],
+            "selective_errors": 1146,
+            "selective_risk": 0.320290665176076,
+            "sensor_counts": [
+              5760,
+              3456,
+              0
+            ]
+          }
+        },
+        "unknown_context": {
+          "adaptive_cal_context": {
+            "accepted": 8358,
+            "brier": 0.22404612911541288,
+            "by_true_context": {
+              "0": {
+                "accepted": 3220,
+                "brier": 0.1365703725541378,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9317129629629629,
+                "error": 0.10734953703703703,
+                "n": 3456,
+                "selective_errors": 254,
+                "selective_risk": 0.07888198757763976,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3068,
+                "brier": 0.2765508330663796,
+                "correct_complement_route": 0.0,
+                "coverage": 0.8877314814814815,
+                "error": 0.5008680555555556,
+                "n": 3456,
+                "selective_errors": 1548,
+                "selective_risk": 0.5045632333767927,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 2070,
+                "brier": 0.2765027080308757,
+                "correct_complement_route": null,
+                "coverage": 0.8984375,
+                "error": 0.4900173611111111,
+                "n": 2304,
+                "selective_errors": 1033,
+                "selective_risk": 0.4990338164251208,
+                "sensor_counts": [
+                  2304,
+                  0,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.9069010416666666,
+            "coverage_ci95_cluster_bootstrap": [
+              0.9012586805555555,
+              0.912326388888889
+            ],
+            "error": 0.3505859375,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.33008286337406967,
+              0.34835382324384356
+            ],
+            "selective_errors": 2835,
+            "selective_risk": 0.3391959798994975,
+            "sensor_counts": [
+              9216,
+              0,
+              0
+            ]
+          },
+          "fixed_alternating_01": {
+            "accepted": 7472,
+            "brier": 0.22268629883286056,
+            "by_true_context": {
+              "0": {
+                "accepted": 2810,
+                "brier": 0.2023266634813561,
+                "correct_complement_route": 0.5,
+                "coverage": 0.8130787037037037,
+                "error": 0.2957175925925926,
+                "n": 3456,
+                "selective_errors": 718,
+                "selective_risk": 0.25551601423487547,
+                "sensor_counts": [
+                  1728,
+                  1728,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 2841,
+                "brier": 0.20555908395152006,
+                "correct_complement_route": 0.5,
+                "coverage": 0.8220486111111112,
+                "error": 0.29716435185185186,
+                "n": 3456,
+                "selective_errors": 754,
+                "selective_risk": 0.2653995072157691,
+                "sensor_counts": [
+                  1728,
+                  1728,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 1821,
+                "brier": 0.2789165741821281,
+                "correct_complement_route": null,
+                "coverage": 0.7903645833333334,
+                "error": 0.4947916666666667,
+                "n": 2304,
+                "selective_errors": 920,
+                "selective_risk": 0.5052169137836353,
+                "sensor_counts": [
+                  1152,
+                  1152,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.8107638888888888,
+            "coverage_ci95_cluster_bootstrap": [
+              0.8028428819444443,
+              0.8189046223958334
+            ],
+            "error": 0.3460286458333333,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.30933868706559625,
+              0.33062100519166426
+            ],
+            "selective_errors": 2392,
+            "selective_risk": 0.32012847965738755,
+            "sensor_counts": [
+              4608,
+              4608,
+              0
+            ]
+          },
+          "fixed_cal_best": {
+            "accepted": 7432,
+            "brier": 0.22404612911541288,
+            "by_true_context": {
+              "0": {
+                "accepted": 2948,
+                "brier": 0.1365703725541378,
+                "correct_complement_route": 1.0,
+                "coverage": 0.8530092592592593,
+                "error": 0.10734953703703703,
+                "n": 3456,
+                "selective_errors": 156,
+                "selective_risk": 0.052917232021709636,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 2656,
+                "brier": 0.2765508330663796,
+                "correct_complement_route": 0.0,
+                "coverage": 0.7685185185185185,
+                "error": 0.5008680555555556,
+                "n": 3456,
+                "selective_errors": 1340,
+                "selective_risk": 0.5045180722891566,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 1828,
+                "brier": 0.2765027080308757,
+                "correct_complement_route": null,
+                "coverage": 0.7934027777777778,
+                "error": 0.4900173611111111,
+                "n": 2304,
+                "selective_errors": 902,
+                "selective_risk": 0.4934354485776805,
+                "sensor_counts": [
+                  2304,
+                  0,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.8064236111111112,
+            "coverage_ci95_cluster_bootstrap": [
+              0.7982855902777778,
+              0.8145616319444443
+            ],
+            "error": 0.3505859375,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.31307251077316767,
+              0.33230825708533235
+            ],
+            "selective_errors": 2398,
+            "selective_risk": 0.32265877287405814,
+            "sensor_counts": [
+              9216,
+              0,
+              0
+            ]
+          },
+          "oracle_true_context_non_deployable": {
+            "accepted": 8524,
+            "brier": 0.16974060258307797,
+            "by_true_context": {
+              "0": {
+                "accepted": 3220,
+                "brier": 0.1365703725541378,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9317129629629629,
+                "error": 0.10734953703703703,
+                "n": 3456,
+                "selective_errors": 254,
+                "selective_risk": 0.07888198757763976,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3234,
+                "brier": 0.13173609564681965,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9357638888888888,
+                "error": 0.09114583333333333,
+                "n": 3456,
+                "selective_errors": 218,
+                "selective_risk": 0.06740878169449598,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 2070,
+                "brier": 0.2765027080308757,
+                "correct_complement_route": null,
+                "coverage": 0.8984375,
+                "error": 0.4900173611111111,
+                "n": 2304,
+                "selective_errors": 1033,
+                "selective_risk": 0.4990338164251208,
+                "sensor_counts": [
+                  2304,
+                  0,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 1.0,
+            "coverage": 0.9249131944444444,
+            "coverage_ci95_cluster_bootstrap": [
+              0.9194878472222223,
+              0.9303385416666666
+            ],
+            "error": 0.19694010416666666,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.16923058906195107,
+              0.18413984576967268
+            ],
+            "selective_errors": 1505,
+            "selective_risk": 0.17656030032848427,
+            "sensor_counts": [
+              5760,
+              3456,
+              0
+            ]
+          }
+        },
+        "valid": {
+          "adaptive_cal_context": {
+            "accepted": 7054,
+            "brier": 0.11499408461131594,
+            "by_true_context": {
+              "0": {
+                "accepted": 3414,
+                "brier": 0.0723440293233175,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9878472222222222,
+                "error": 0.0998263888888889,
+                "n": 3456,
+                "selective_errors": 324,
+                "selective_risk": 0.09490333919156414,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3414,
+                "brier": 0.06721437566217918,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9878472222222222,
+                "error": 0.09143518518518519,
+                "n": 3456,
+                "selective_errors": 295,
+                "selective_risk": 0.08640890451083773,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 226,
+                "brier": 0.25063873096701866,
+                "correct_complement_route": null,
+                "coverage": 0.09809027777777778,
+                "error": 0.5238715277777778,
+                "n": 2304,
+                "selective_errors": 114,
+                "selective_risk": 0.504424778761062,
+                "sensor_counts": [
+                  0,
+                  0,
+                  2304
+                ]
+              }
+            },
+            "correct_complement_route": 1.0,
+            "coverage": 0.7654079861111112,
+            "coverage_ci95_cluster_bootstrap": [
+              0.7618272569444443,
+              0.7690972222222223
+            ],
+            "error": 0.2026909722222222,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.09748491019859677,
+              0.11033900816673879
+            ],
+            "selective_errors": 733,
+            "selective_risk": 0.10391267366033456,
+            "sensor_counts": [
+              3456,
+              3456,
+              2304
+            ]
+          },
+          "fixed_alternating_01": {
+            "accepted": 3758,
+            "brier": 0.18166693892290756,
+            "by_true_context": {
+              "0": {
+                "accepted": 1753,
+                "brier": 0.1583426152370018,
+                "correct_complement_route": 0.5,
+                "coverage": 0.5072337962962963,
+                "error": 0.28530092592592593,
+                "n": 3456,
+                "selective_errors": 167,
+                "selective_risk": 0.09526525955504848,
+                "sensor_counts": [
+                  1728,
+                  1728,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 1976,
+                "brier": 0.15901765201567228,
+                "correct_complement_route": 0.5,
+                "coverage": 0.5717592592592593,
+                "error": 0.28501157407407407,
+                "n": 3456,
+                "selective_errors": 291,
+                "selective_risk": 0.14726720647773278,
+                "sensor_counts": [
+                  1728,
+                  1728,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 29,
+                "brier": 0.250627354812619,
+                "correct_complement_route": null,
+                "coverage": 0.012586805555555556,
+                "error": 0.50390625,
+                "n": 2304,
+                "selective_errors": 18,
+                "selective_risk": 0.6206896551724138,
+                "sensor_counts": [
+                  1152,
+                  1152,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.4077690972222222,
+            "coverage_ci95_cluster_bootstrap": [
+              0.4031032986111111,
+              0.4124348958333333
+            ],
+            "error": 0.33984375,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.11667554608417688,
+              0.13662949150952247
+            ],
+            "selective_errors": 476,
+            "selective_risk": 0.126663118680149,
+            "sensor_counts": [
+              4608,
+              4608,
+              0
+            ]
+          },
+          "fixed_cal_best": {
+            "accepted": 3978,
+            "brier": 0.18378957318771558,
+            "by_true_context": {
+              "0": {
+                "accepted": 3372,
+                "brier": 0.0723440293233175,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9756944444444444,
+                "error": 0.0998263888888889,
+                "n": 3456,
+                "selective_errors": 308,
+                "selective_risk": 0.09134045077105575,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 573,
+                "brier": 0.2506492731360042,
+                "correct_complement_route": 0.0,
+                "coverage": 0.1657986111111111,
+                "error": 0.4835069444444444,
+                "n": 3456,
+                "selective_errors": 285,
+                "selective_risk": 0.4973821989528796,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 33,
+                "brier": 0.25066833906187963,
+                "correct_complement_route": null,
+                "coverage": 0.014322916666666666,
+                "error": 0.5238715277777778,
+                "n": 2304,
+                "selective_errors": 22,
+                "selective_risk": 0.6666666666666666,
+                "sensor_counts": [
+                  2304,
+                  0,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.431640625,
+            "coverage_ci95_cluster_bootstrap": [
+              0.42621527777777785,
+              0.4371744791666667
+            ],
+            "error": 0.3497178819444444,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.14421608793100144,
+              0.16533466533466534
+            ],
+            "selective_errors": 615,
+            "selective_risk": 0.1546003016591252,
+            "sensor_counts": [
+              9216,
+              0,
+              0
+            ]
+          },
+          "oracle_true_context_non_deployable": {
+            "accepted": 7079,
+            "brier": 0.11500148663503114,
+            "by_true_context": {
+              "0": {
+                "accepted": 3414,
+                "brier": 0.0723440293233175,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9878472222222222,
+                "error": 0.0998263888888889,
+                "n": 3456,
+                "selective_errors": 324,
+                "selective_risk": 0.09490333919156414,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3414,
+                "brier": 0.06721437566217918,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9878472222222222,
+                "error": 0.09143518518518519,
+                "n": 3456,
+                "selective_errors": 295,
+                "selective_risk": 0.08640890451083773,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 251,
+                "brier": 0.25066833906187963,
+                "correct_complement_route": null,
+                "coverage": 0.10894097222222222,
+                "error": 0.5238715277777778,
+                "n": 2304,
+                "selective_errors": 124,
+                "selective_risk": 0.4940239043824701,
+                "sensor_counts": [
+                  2304,
+                  0,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 1.0,
+            "coverage": 0.7681206597222222,
+            "coverage_ci95_cluster_bootstrap": [
+              0.7639973958333334,
+              0.772243923611111
+            ],
+            "error": 0.2026909722222222,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.09784893314988653,
+              0.11228518800990236
+            ],
+            "selective_errors": 743,
+            "selective_risk": 0.10495832744737957,
+            "sensor_counts": [
+              5760,
+              3456,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "unsigned_magnitude": {
+      "frozen_choices": {
+        "adaptive_sensors_by_context": {
+          "0": 0,
+          "1": 1,
+          "2": 2
+        },
+        "calibration_scores": {
+          "all": [
+            0.17279768238707172,
+            0.17141023243116993,
+            0.17912863366626486
+          ],
+          "by_context": {
+            "0": [
+              0.04393789184147096,
+              0.25071074316661435,
+              0.06061352315307445
+            ],
+            "1": [
+              0.25041594539983614,
+              0.03974866889415091,
+              0.2506359305274281
+            ],
+            "2": [
+              0.2496599736863252,
+              0.2499518116335317,
+              0.24964035414430263
+            ]
+          }
+        },
+        "confidence_thresholds": {
+          "adaptive_cal_context": 0.525,
+          "fixed_alternating_01": 0.525,
+          "fixed_cal_best": 0.525,
+          "oracle_true_context_non_deployable": 0.525
+        },
+        "fixed_sensor": 1
+      },
+      "operational_gate": true,
+      "primary": [
+        {
+          "ci98_75": [
+            0.0757728170915218,
+            0.08155266808824577
+          ],
+          "comparison": "fixed_cal_best minus adaptive_cal_context",
+          "improvement": 0.07875638724144127,
+          "pass": true
+        },
+        {
+          "ci98_75": [
+            0.07515770072023296,
+            0.08091762529213808
+          ],
+          "comparison": "fixed_alternating_01 minus adaptive_cal_context",
+          "improvement": 0.07815890104860257,
+          "pass": true
+        }
+      ],
+      "views": {
+        "hidden_null_as_prior_normal": {
+          "adaptive_cal_context": {
+            "accepted": 9142,
+            "brier": 0.13564237606198593,
+            "by_true_context": {
+              "0": {
+                "accepted": 3439,
+                "brier": 0.040216385223362634,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9950810185185185,
+                "error": 0.05324074074074074,
+                "n": 3456,
+                "selective_errors": 177,
+                "selective_risk": 0.051468450130851995,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3428,
+                "brier": 0.04147262442961446,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9918981481481481,
+                "error": 0.055844907407407406,
+                "n": 3456,
+                "selective_errors": 178,
+                "selective_risk": 0.051925320886814466,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 2275,
+                "brier": 0.4200359897684781,
+                "correct_complement_route": null,
+                "coverage": 0.9874131944444444,
+                "error": 0.4917534722222222,
+                "n": 2304,
+                "selective_errors": 1122,
+                "selective_risk": 0.4931868131868132,
+                "sensor_counts": [
+                  1044,
+                  1260,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 1.0,
+            "coverage": 0.9919704861111112,
+            "coverage_ci95_cluster_bootstrap": [
+              0.9898003472222222,
+              0.9939236111111112
+            ],
+            "error": 0.1638454861111111,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.15335792646398394,
+              0.1698343535401731
+            ],
+            "selective_errors": 1477,
+            "selective_risk": 0.16156202143950996,
+            "sensor_counts": [
+              4500,
+              4716,
+              0
+            ]
+          },
+          "fixed_alternating_01": {
+            "accepted": 5228,
+            "brier": 0.19238969011899407,
+            "by_true_context": {
+              "0": {
+                "accepted": 1904,
+                "brier": 0.14444462183595355,
+                "correct_complement_route": 0.5,
+                "coverage": 0.5509259259259259,
+                "error": 0.27199074074074076,
+                "n": 3456,
+                "selective_errors": 176,
+                "selective_risk": 0.09243697478991597,
+                "sensor_counts": [
+                  1728,
+                  1728,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 2047,
+                "brier": 0.14576709997222098,
+                "correct_complement_route": 0.5,
+                "coverage": 0.5923032407407407,
+                "error": 0.2757523148148148,
+                "n": 3456,
+                "selective_errors": 248,
+                "selective_risk": 0.12115290669272105,
+                "sensor_counts": [
+                  1728,
+                  1728,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 1277,
+                "brier": 0.3342411777637146,
+                "correct_complement_route": null,
+                "coverage": 0.5542534722222222,
+                "error": 0.4869791666666667,
+                "n": 2304,
+                "selective_errors": 623,
+                "selective_risk": 0.4878621769772905,
+                "sensor_counts": [
+                  1152,
+                  1152,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.5672743055555556,
+            "coverage_ci95_cluster_bootstrap": [
+              0.5613064236111112,
+              0.5731336805555555
+            ],
+            "error": 0.3271484375,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.18924098091999336,
+              0.21130802198575507
+            ],
+            "selective_errors": 1047,
+            "selective_risk": 0.20026778882938026,
+            "sensor_counts": [
+              4608,
+              4608,
+              0
+            ]
+          },
+          "fixed_cal_best": {
+            "accepted": 5127,
+            "brier": 0.19414762129090046,
+            "by_true_context": {
+              "0": {
+                "accepted": 360,
+                "brier": 0.2500898176290437,
+                "correct_complement_route": 0.0,
+                "coverage": 0.10416666666666667,
+                "error": 0.4927662037037037,
+                "n": 3456,
+                "selective_errors": 185,
+                "selective_risk": 0.5138888888888888,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3428,
+                "brier": 0.04147262442961446,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9918981481481481,
+                "error": 0.055844907407407406,
+                "n": 3456,
+                "selective_errors": 178,
+                "selective_risk": 0.051925320886814466,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 1339,
+                "brier": 0.3392468220756145,
+                "correct_complement_route": null,
+                "coverage": 0.5811631944444444,
+                "error": 0.4887152777777778,
+                "n": 2304,
+                "selective_errors": 652,
+                "selective_risk": 0.48693054518297235,
+                "sensor_counts": [
+                  0,
+                  2304,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.5563151041666666,
+            "coverage_ci95_cluster_bootstrap": [
+              0.5366753472222222,
+              0.5758463541666666
+            ],
+            "error": 0.3279079861111111,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.18374543939785687,
+              0.21216730765453723
+            ],
+            "selective_errors": 1015,
+            "selective_risk": 0.19797152330797738,
+            "sensor_counts": [
+              0,
+              9216,
+              0
+            ]
+          },
+          "oracle_true_context_non_deployable": {
+            "accepted": 8206,
+            "brier": 0.11544508413877003,
+            "by_true_context": {
+              "0": {
+                "accepted": 3439,
+                "brier": 0.040216385223362634,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9950810185185185,
+                "error": 0.05324074074074074,
+                "n": 3456,
+                "selective_errors": 177,
+                "selective_risk": 0.051468450130851995,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3428,
+                "brier": 0.04147262442961446,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9918981481481481,
+                "error": 0.055844907407407406,
+                "n": 3456,
+                "selective_errors": 178,
+                "selective_risk": 0.051925320886814466,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 1339,
+                "brier": 0.3392468220756145,
+                "correct_complement_route": null,
+                "coverage": 0.5811631944444444,
+                "error": 0.4887152777777778,
+                "n": 2304,
+                "selective_errors": 652,
+                "selective_risk": 0.48693054518297235,
+                "sensor_counts": [
+                  0,
+                  2304,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 1.0,
+            "coverage": 0.8904079861111112,
+            "coverage_ci95_cluster_bootstrap": [
+              0.8719618055555557,
+              0.9087483723958334
+            ],
+            "error": 0.1630859375,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.11236355285185579,
+              0.13313343137544453
+            ],
+            "selective_errors": 1007,
+            "selective_risk": 0.12271508652205704,
+            "sensor_counts": [
+              3456,
+              5760,
+              0
+            ]
+          }
+        },
+        "inverted_01": {
+          "adaptive_cal_context": {
+            "accepted": 6936,
+            "brier": 0.3868779789405024,
+            "by_true_context": {
+              "0": {
+                "accepted": 3422,
+                "brier": 0.43380573999541816,
+                "correct_complement_route": 0.0,
+                "coverage": 0.9901620370370371,
+                "error": 0.5112847222222222,
+                "n": 3456,
+                "selective_errors": 1751,
+                "selective_risk": 0.5116890707188778,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3399,
+                "brier": 0.43122700705128,
+                "correct_complement_route": 0.0,
+                "coverage": 0.9835069444444444,
+                "error": 0.5086805555555556,
+                "n": 3456,
+                "selective_errors": 1727,
+                "selective_risk": 0.5080906148867314,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 115,
+                "brier": 0.24996279519196246,
+                "correct_complement_route": null,
+                "coverage": 0.04991319444444445,
+                "error": 0.4947916666666667,
+                "n": 2304,
+                "selective_errors": 53,
+                "selective_risk": 0.4608695652173913,
+                "sensor_counts": [
+                  0,
+                  0,
+                  2304
+                ]
+              }
+            },
+            "correct_complement_route": 0.0,
+            "coverage": 0.7526041666666666,
+            "coverage_ci95_cluster_bootstrap": [
+              0.7498914930555555,
+              0.7553168402777778
+            ],
+            "error": 0.5061848958333334,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.49594229816308105,
+              0.5226160336867541
+            ],
+            "selective_errors": 3531,
+            "selective_risk": 0.509083044982699,
+            "sensor_counts": [
+              3456,
+              3456,
+              2304
+            ]
+          },
+          "fixed_alternating_01": {
+            "accepted": 4687,
+            "brier": 0.32460186828547977,
+            "by_true_context": {
+              "0": {
+                "accepted": 2471,
+                "brier": 0.3557566056798172,
+                "correct_complement_route": 0.5,
+                "coverage": 0.7149884259259259,
+                "error": 0.5086805555555556,
+                "n": 3456,
+                "selective_errors": 1606,
+                "selective_risk": 0.6499392958316471,
+                "sensor_counts": [
+                  1728,
+                  1728,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 2091,
+                "brier": 0.3433054889790778,
+                "correct_complement_route": 0.5,
+                "coverage": 0.6050347222222222,
+                "error": 0.5112847222222222,
+                "n": 3456,
+                "selective_errors": 879,
+                "selective_risk": 0.42037302725968434,
+                "sensor_counts": [
+                  1728,
+                  1728,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 125,
+                "brier": 0.24981433115357662,
+                "correct_complement_route": null,
+                "coverage": 0.054253472222222224,
+                "error": 0.4939236111111111,
+                "n": 2304,
+                "selective_errors": 62,
+                "selective_risk": 0.496,
+                "sensor_counts": [
+                  1152,
+                  1152,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.5085720486111112,
+            "coverage_ci95_cluster_bootstrap": [
+              0.5013020833333334,
+              0.5160590277777778
+            ],
+            "error": 0.5059678819444444,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.5281749665744794,
+              0.5587810136734608
+            ],
+            "selective_errors": 2547,
+            "selective_risk": 0.5434179645828888,
+            "sensor_counts": [
+              4608,
+              4608,
+              0
+            ]
+          },
+          "fixed_cal_best": {
+            "accepted": 4303,
+            "brier": 0.31797165434091795,
+            "by_true_context": {
+              "0": {
+                "accepted": 3422,
+                "brier": 0.43380573999541816,
+                "correct_complement_route": 0.0,
+                "coverage": 0.9901620370370371,
+                "error": 0.5112847222222222,
+                "n": 3456,
+                "selective_errors": 1751,
+                "selective_risk": 0.5116890707188778,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 803,
+                "brier": 0.24733320788089236,
+                "correct_complement_route": 1.0,
+                "coverage": 0.23234953703703703,
+                "error": 0.5052083333333334,
+                "n": 3456,
+                "selective_errors": 16,
+                "selective_risk": 0.019925280199252802,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 78,
+                "brier": 0.25017819554920595,
+                "correct_complement_route": null,
+                "coverage": 0.033854166666666664,
+                "error": 0.5,
+                "n": 2304,
+                "selective_errors": 38,
+                "selective_risk": 0.48717948717948717,
+                "sensor_counts": [
+                  0,
+                  2304,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.4669053819444444,
+            "coverage_ci95_cluster_bootstrap": [
+              0.4596354166666667,
+              0.474609375
+            ],
+            "error": 0.5061848958333334,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.4028988856492425,
+              0.43621988829464575
+            ],
+            "selective_errors": 1805,
+            "selective_risk": 0.4194747850336974,
+            "sensor_counts": [
+              0,
+              9216,
+              0
+            ]
+          },
+          "oracle_true_context_non_deployable": {
+            "accepted": 2404,
+            "brier": 0.25947845911113937,
+            "by_true_context": {
+              "0": {
+                "accepted": 1523,
+                "brier": 0.27782388604934216,
+                "correct_complement_route": 1.0,
+                "coverage": 0.44068287037037035,
+                "error": 0.5072337962962963,
+                "n": 3456,
+                "selective_errors": 1472,
+                "selective_risk": 0.9665134602757715,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 803,
+                "brier": 0.24733320788089236,
+                "correct_complement_route": 1.0,
+                "coverage": 0.23234953703703703,
+                "error": 0.5052083333333334,
+                "n": 3456,
+                "selective_errors": 16,
+                "selective_risk": 0.019925280199252802,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 78,
+                "brier": 0.25017819554920595,
+                "correct_complement_route": null,
+                "coverage": 0.033854166666666664,
+                "error": 0.5,
+                "n": 2304,
+                "selective_errors": 38,
+                "selective_risk": 0.48717948717948717,
+                "sensor_counts": [
+                  0,
+                  2304,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 1.0,
+            "coverage": 0.2608506944444444,
+            "coverage_ci95_cluster_bootstrap": [
+              0.248046875,
+              0.27387152777777773
+            ],
+            "error": 0.5046657986111112,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.615515013201593,
+              0.6538314192444089
+            ],
+            "selective_errors": 1526,
+            "selective_risk": 0.6347753743760399,
+            "sensor_counts": [
+              3456,
+              5760,
+              0
+            ]
+          }
+        },
+        "unknown_context": {
+          "adaptive_cal_context": {
+            "accepted": 8698,
+            "brier": 0.21134607152271664,
+            "by_true_context": {
+              "0": {
+                "accepted": 3232,
+                "brier": 0.27356183557775965,
+                "correct_complement_route": 0.0,
+                "coverage": 0.9351851851851852,
+                "error": 0.5078125,
+                "n": 3456,
+                "selective_errors": 1643,
+                "selective_risk": 0.5083539603960396,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3332,
+                "brier": 0.11061829855204082,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9641203703703703,
+                "error": 0.05150462962962963,
+                "n": 3456,
+                "selective_errors": 128,
+                "selective_risk": 0.03841536614645858,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 2134,
+                "brier": 0.26911408489616595,
+                "correct_complement_route": null,
+                "coverage": 0.9262152777777778,
+                "error": 0.4904513888888889,
+                "n": 2304,
+                "selective_errors": 1045,
+                "selective_risk": 0.4896907216494845,
+                "sensor_counts": [
+                  0,
+                  2304,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.9437934027777778,
+            "coverage_ci95_cluster_bootstrap": [
+              0.9392361111111112,
+              0.9482421875
+            ],
+            "error": 0.3323567708333333,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.31369621572073425,
+              0.3338335449613298
+            ],
+            "selective_errors": 2816,
+            "selective_risk": 0.3237525868015636,
+            "sensor_counts": [
+              0,
+              9216,
+              0
+            ]
+          },
+          "fixed_alternating_01": {
+            "accepted": 8662,
+            "brier": 0.21248249539368957,
+            "by_true_context": {
+              "0": {
+                "accepted": 3283,
+                "brier": 0.19101074664974646,
+                "correct_complement_route": 0.5,
+                "coverage": 0.9499421296296297,
+                "error": 0.2769097222222222,
+                "n": 3456,
+                "selective_errors": 875,
+                "selective_risk": 0.26652452025586354,
+                "sensor_counts": [
+                  1728,
+                  1728,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3237,
+                "brier": 0.194976993807,
+                "correct_complement_route": 0.5,
+                "coverage": 0.9366319444444444,
+                "error": 0.28501157407407407,
+                "n": 3456,
+                "selective_errors": 879,
+                "selective_risk": 0.2715477293790547,
+                "sensor_counts": [
+                  1728,
+                  1728,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 2142,
+                "brier": 0.2709483708896386,
+                "correct_complement_route": null,
+                "coverage": 0.9296875,
+                "error": 0.4939236111111111,
+                "n": 2304,
+                "selective_errors": 1058,
+                "selective_risk": 0.4939309056956116,
+                "sensor_counts": [
+                  1152,
+                  1152,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.9398871527777778,
+            "coverage_ci95_cluster_bootstrap": [
+              0.9342447916666666,
+              0.9452039930555557
+            ],
+            "error": 0.3342013888888889,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.31510469107411354,
+              0.3346039339652478
+            ],
+            "selective_errors": 2812,
+            "selective_risk": 0.3246363426460402,
+            "sensor_counts": [
+              4608,
+              4608,
+              0
+            ]
+          },
+          "fixed_cal_best": {
+            "accepted": 8698,
+            "brier": 0.21134607152271664,
+            "by_true_context": {
+              "0": {
+                "accepted": 3232,
+                "brier": 0.27356183557775965,
+                "correct_complement_route": 0.0,
+                "coverage": 0.9351851851851852,
+                "error": 0.5078125,
+                "n": 3456,
+                "selective_errors": 1643,
+                "selective_risk": 0.5083539603960396,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3332,
+                "brier": 0.11061829855204082,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9641203703703703,
+                "error": 0.05150462962962963,
+                "n": 3456,
+                "selective_errors": 128,
+                "selective_risk": 0.03841536614645858,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 2134,
+                "brier": 0.26911408489616595,
+                "correct_complement_route": null,
+                "coverage": 0.9262152777777778,
+                "error": 0.4904513888888889,
+                "n": 2304,
+                "selective_errors": 1045,
+                "selective_risk": 0.4896907216494845,
+                "sensor_counts": [
+                  0,
+                  2304,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.9437934027777778,
+            "coverage_ci95_cluster_bootstrap": [
+              0.9392361111111112,
+              0.9482421875
+            ],
+            "error": 0.3323567708333333,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.31369621572073425,
+              0.3338335449613298
+            ],
+            "selective_errors": 2816,
+            "selective_risk": 0.3237525868015636,
+            "sensor_counts": [
+              0,
+              9216,
+              0
+            ]
+          },
+          "oracle_true_context_non_deployable": {
+            "accepted": 8792,
+            "brier": 0.1492896314399928,
+            "by_true_context": {
+              "0": {
+                "accepted": 3326,
+                "brier": 0.1080779953571626,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9623842592592593,
+                "error": 0.05237268518518518,
+                "n": 3456,
+                "selective_errors": 121,
+                "selective_risk": 0.03638003607937462,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3332,
+                "brier": 0.11061829855204082,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9641203703703703,
+                "error": 0.05150462962962963,
+                "n": 3456,
+                "selective_errors": 128,
+                "selective_risk": 0.03841536614645858,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 2134,
+                "brier": 0.26911408489616595,
+                "correct_complement_route": null,
+                "coverage": 0.9262152777777778,
+                "error": 0.4904513888888889,
+                "n": 2304,
+                "selective_errors": 1045,
+                "selective_risk": 0.4896907216494845,
+                "sensor_counts": [
+                  0,
+                  2304,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 1.0,
+            "coverage": 0.9539930555555556,
+            "coverage_ci95_cluster_bootstrap": [
+              0.9498697916666666,
+              0.9581163194444443
+            ],
+            "error": 0.1615668402777778,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.13979080705086896,
+              0.1546548332310701
+            ],
+            "selective_errors": 1294,
+            "selective_risk": 0.14717925386715194,
+            "sensor_counts": [
+              3456,
+              5760,
+              0
+            ]
+          }
+        },
+        "valid": {
+          "adaptive_cal_context": {
+            "accepted": 6982,
+            "brier": 0.09312407741785704,
+            "by_true_context": {
+              "0": {
+                "accepted": 3439,
+                "brier": 0.040216385223362634,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9950810185185185,
+                "error": 0.05324074074074074,
+                "n": 3456,
+                "selective_errors": 177,
+                "selective_risk": 0.051468450130851995,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3428,
+                "brier": 0.04147262442961446,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9918981481481481,
+                "error": 0.055844907407407406,
+                "n": 3456,
+                "selective_errors": 178,
+                "selective_risk": 0.051925320886814466,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 115,
+                "brier": 0.24996279519196246,
+                "correct_complement_route": null,
+                "coverage": 0.04991319444444445,
+                "error": 0.4947916666666667,
+                "n": 2304,
+                "selective_errors": 53,
+                "selective_risk": 0.4608695652173913,
+                "sensor_counts": [
+                  0,
+                  0,
+                  2304
+                ]
+              }
+            },
+            "correct_complement_route": 1.0,
+            "coverage": 0.7575954861111112,
+            "coverage_ci95_cluster_bootstrap": [
+              0.7549913194444443,
+              0.7601996527777777
+            ],
+            "error": 0.1646050347222222,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.05089587495067574,
+              0.06628537082233968
+            ],
+            "selective_errors": 408,
+            "selective_risk": 0.0584359782297336,
+            "sensor_counts": [
+              3456,
+              3456,
+              2304
+            ]
+          },
+          "fixed_alternating_01": {
+            "accepted": 4076,
+            "brier": 0.17128297846645962,
+            "by_true_context": {
+              "0": {
+                "accepted": 1904,
+                "brier": 0.14444462183595355,
+                "correct_complement_route": 0.5,
+                "coverage": 0.5509259259259259,
+                "error": 0.27199074074074076,
+                "n": 3456,
+                "selective_errors": 176,
+                "selective_risk": 0.09243697478991597,
+                "sensor_counts": [
+                  1728,
+                  1728,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 2047,
+                "brier": 0.14576709997222098,
+                "correct_complement_route": 0.5,
+                "coverage": 0.5923032407407407,
+                "error": 0.2757523148148148,
+                "n": 3456,
+                "selective_errors": 248,
+                "selective_risk": 0.12115290669272105,
+                "sensor_counts": [
+                  1728,
+                  1728,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 125,
+                "brier": 0.24981433115357662,
+                "correct_complement_route": null,
+                "coverage": 0.054253472222222224,
+                "error": 0.4939236111111111,
+                "n": 2304,
+                "selective_errors": 62,
+                "selective_risk": 0.496,
+                "sensor_counts": [
+                  1152,
+                  1152,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.4422743055555556,
+            "coverage_ci95_cluster_bootstrap": [
+              0.4366319444444445,
+              0.44769965277777785
+            ],
+            "error": 0.3288845486111111,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.10676238093964083,
+              0.13184153671627838
+            ],
+            "selective_errors": 486,
+            "selective_risk": 0.11923454367026497,
+            "sensor_counts": [
+              4608,
+              4608,
+              0
+            ]
+          },
+          "fixed_cal_best": {
+            "accepted": 3866,
+            "brier": 0.1718804646592983,
+            "by_true_context": {
+              "0": {
+                "accepted": 360,
+                "brier": 0.2500898176290437,
+                "correct_complement_route": 0.0,
+                "coverage": 0.10416666666666667,
+                "error": 0.4927662037037037,
+                "n": 3456,
+                "selective_errors": 185,
+                "selective_risk": 0.5138888888888888,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3428,
+                "brier": 0.04147262442961446,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9918981481481481,
+                "error": 0.055844907407407406,
+                "n": 3456,
+                "selective_errors": 178,
+                "selective_risk": 0.051925320886814466,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 78,
+                "brier": 0.25017819554920595,
+                "correct_complement_route": null,
+                "coverage": 0.033854166666666664,
+                "error": 0.5,
+                "n": 2304,
+                "selective_errors": 38,
+                "selective_risk": 0.48717948717948717,
+                "sensor_counts": [
+                  0,
+                  2304,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 0.5,
+            "coverage": 0.4194878472222222,
+            "coverage_ci95_cluster_bootstrap": [
+              0.4147135416666667,
+              0.4241536458333333
+            ],
+            "error": 0.3307291666666667,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.09324009324009325,
+              0.11461857463780174
+            ],
+            "selective_errors": 401,
+            "selective_risk": 0.10372478013450595,
+            "sensor_counts": [
+              0,
+              9216,
+              0
+            ]
+          },
+          "oracle_true_context_non_deployable": {
+            "accepted": 6945,
+            "brier": 0.09317792750716788,
+            "by_true_context": {
+              "0": {
+                "accepted": 3439,
+                "brier": 0.040216385223362634,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9950810185185185,
+                "error": 0.05324074074074074,
+                "n": 3456,
+                "selective_errors": 177,
+                "selective_risk": 0.051468450130851995,
+                "sensor_counts": [
+                  3456,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "accepted": 3428,
+                "brier": 0.04147262442961446,
+                "correct_complement_route": 1.0,
+                "coverage": 0.9918981481481481,
+                "error": 0.055844907407407406,
+                "n": 3456,
+                "selective_errors": 178,
+                "selective_risk": 0.051925320886814466,
+                "sensor_counts": [
+                  0,
+                  3456,
+                  0
+                ]
+              },
+              "2": {
+                "accepted": 78,
+                "brier": 0.25017819554920595,
+                "correct_complement_route": null,
+                "coverage": 0.033854166666666664,
+                "error": 0.5,
+                "n": 2304,
+                "selective_errors": 38,
+                "selective_risk": 0.48717948717948717,
+                "sensor_counts": [
+                  0,
+                  2304,
+                  0
+                ]
+              }
+            },
+            "correct_complement_route": 1.0,
+            "coverage": 0.7535807291666666,
+            "coverage_ci95_cluster_bootstrap": [
+              0.7513020833333334,
+              0.755859375
+            ],
+            "error": 0.16590711805555555,
+            "n": 9216,
+            "points_per_decision": 2,
+            "risk_ci95_cluster_bootstrap": [
+              0.049444826878051205,
+              0.06416773025074377
+            ],
+            "selective_errors": 393,
+            "selective_risk": 0.05658747300215983,
+            "sensor_counts": [
+              3456,
+              5760,
+              0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "gates": {
+    "all_clean_operational": true,
+    "all_four_primary": true
+  },
+  "protocol_sha256": "23823f80f27cb6c9a2c3a8a83664ce4108e0c0a83017263634f90dd513c15c9c",
+  "scope": "synthetic held-group comparison, not physical validation"
+}
