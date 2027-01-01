@@ -1,0 +1,537 @@
+{
+  "R0": {
+    "exact_witnesses": {
+      "apparent_R4_if_D6": 4.0,
+      "inverse_rank": 1,
+      "joint_candidates": [
+        [
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            6,
+            4
+          ]
+        ],
+        [
+          [
+            6,
+            2
+          ]
+        ],
+        [
+          [
+            6,
+            4
+          ]
+        ]
+      ],
+      "primary_equal_D_R": true,
+      "primary_equal_R_gain": true,
+      "shear_raw_rank": 2
+    },
+    "gates": {
+      "G1": true,
+      "G2": true,
+      "G3": true,
+      "G4": true,
+      "G5": false,
+      "G6": true,
+      "G7": false
+    },
+    "n_worlds": 1840,
+    "summary": {
+      "COARSE_DECLARED": {
+        "n": 240,
+        "naive_ref4": 46,
+        "naive_ref4_wrong": 30,
+        "naive_ref_correct": 87,
+        "oracle_D_naive_ref4_near": 6,
+        "raw_rank_wrong": 0,
+        "recovered_rank_wrong": 0,
+        "strategies": {
+          "CALIBRATION_ONLY": {
+            "ambiguous": 187,
+            "mean_candidate_pairs": 5.383333333333334,
+            "n": 240,
+            "polarity_unresolved": 20,
+            "refused": 20,
+            "true_retained": 220,
+            "unique_true": 33,
+            "unique_wrong": 0
+          },
+          "GEOMETRY_ONLY": {
+            "ambiguous": 0,
+            "mean_candidate_pairs": 0.4666666666666667,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 128,
+            "true_retained": 49,
+            "unique_true": 49,
+            "unique_wrong": 63
+          },
+          "JOINT": {
+            "ambiguous": 41,
+            "mean_candidate_pairs": 1.0875,
+            "n": 240,
+            "polarity_unresolved": 20,
+            "refused": 20,
+            "true_retained": 220,
+            "unique_true": 179,
+            "unique_wrong": 0
+          },
+          "REPEAT": {
+            "ambiguous": 128,
+            "mean_candidate_pairs": 2.1708333333333334,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 55,
+            "true_retained": 49,
+            "unique_true": 17,
+            "unique_wrong": 40
+          }
+        }
+      },
+      "HIDDEN_COMPLEMENT_LOSS": {
+        "n": 240,
+        "naive_ref4": 43,
+        "naive_ref4_wrong": 25,
+        "naive_ref_correct": 89,
+        "oracle_D_naive_ref4_near": 7,
+        "raw_rank_wrong": 168,
+        "recovered_rank_wrong": 168,
+        "strategies": {
+          "CALIBRATION_ONLY": {
+            "ambiguous": 160,
+            "mean_candidate_pairs": 2.066666666666667,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 0,
+            "true_retained": 240,
+            "unique_true": 80,
+            "unique_wrong": 0
+          },
+          "GEOMETRY_ONLY": {
+            "ambiguous": 0,
+            "mean_candidate_pairs": 0.016666666666666666,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 236,
+            "true_retained": 1,
+            "unique_true": 1,
+            "unique_wrong": 3
+          },
+          "JOINT": {
+            "ambiguous": 0,
+            "mean_candidate_pairs": 0.4,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 144,
+            "true_retained": 72,
+            "unique_true": 72,
+            "unique_wrong": 24
+          },
+          "REPEAT": {
+            "ambiguous": 11,
+            "mean_candidate_pairs": 0.12916666666666668,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 228,
+            "true_retained": 4,
+            "unique_true": 1,
+            "unique_wrong": 0
+          }
+        }
+      },
+      "HIDDEN_PHYSICAL_SCALE_STRETCH": {
+        "n": 240,
+        "naive_ref4": 39,
+        "naive_ref4_wrong": 20,
+        "naive_ref_correct": 96,
+        "oracle_D_naive_ref4_near": 2,
+        "raw_rank_wrong": 0,
+        "recovered_rank_wrong": 0,
+        "strategies": {
+          "CALIBRATION_ONLY": {
+            "ambiguous": 64,
+            "mean_candidate_pairs": 0.7,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 160,
+            "true_retained": 24,
+            "unique_true": 8,
+            "unique_wrong": 8
+          },
+          "GEOMETRY_ONLY": {
+            "ambiguous": 0,
+            "mean_candidate_pairs": 0.004166666666666667,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 239,
+            "true_retained": 0,
+            "unique_true": 0,
+            "unique_wrong": 1
+          },
+          "JOINT": {
+            "ambiguous": 0,
+            "mean_candidate_pairs": 0.16666666666666666,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 200,
+            "true_retained": 24,
+            "unique_true": 24,
+            "unique_wrong": 16
+          },
+          "REPEAT": {
+            "ambiguous": 4,
+            "mean_candidate_pairs": 0.041666666666666664,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 236,
+            "true_retained": 0,
+            "unique_true": 0,
+            "unique_wrong": 0
+          }
+        }
+      },
+      "HIDDEN_SHEAR": {
+        "n": 240,
+        "naive_ref4": 43,
+        "naive_ref4_wrong": 30,
+        "naive_ref_correct": 88,
+        "oracle_D_naive_ref4_near": 7,
+        "raw_rank_wrong": 216,
+        "recovered_rank_wrong": 216,
+        "strategies": {
+          "CALIBRATION_ONLY": {
+            "ambiguous": 0,
+            "mean_candidate_pairs": 0.0,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 240,
+            "true_retained": 0,
+            "unique_true": 0,
+            "unique_wrong": 0
+          },
+          "GEOMETRY_ONLY": {
+            "ambiguous": 0,
+            "mean_candidate_pairs": 0.0,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 240,
+            "true_retained": 0,
+            "unique_true": 0,
+            "unique_wrong": 0
+          },
+          "JOINT": {
+            "ambiguous": 0,
+            "mean_candidate_pairs": 0.0,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 240,
+            "true_retained": 0,
+            "unique_true": 0,
+            "unique_wrong": 0
+          },
+          "REPEAT": {
+            "ambiguous": 0,
+            "mean_candidate_pairs": 0.0,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 240,
+            "true_retained": 0,
+            "unique_true": 0,
+            "unique_wrong": 0
+          }
+        }
+      },
+      "HIDDEN_STANDARD_BIAS": {
+        "n": 240,
+        "naive_ref4": 56,
+        "naive_ref4_wrong": 36,
+        "naive_ref_correct": 76,
+        "oracle_D_naive_ref4_near": 9,
+        "raw_rank_wrong": 0,
+        "recovered_rank_wrong": 0,
+        "strategies": {
+          "CALIBRATION_ONLY": {
+            "ambiguous": 146,
+            "mean_candidate_pairs": 1.8458333333333334,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 27,
+            "true_retained": 0,
+            "unique_true": 0,
+            "unique_wrong": 67
+          },
+          "GEOMETRY_ONLY": {
+            "ambiguous": 0,
+            "mean_candidate_pairs": 0.008333333333333333,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 238,
+            "true_retained": 0,
+            "unique_true": 0,
+            "unique_wrong": 2
+          },
+          "JOINT": {
+            "ambiguous": 0,
+            "mean_candidate_pairs": 0.6708333333333333,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 79,
+            "true_retained": 0,
+            "unique_true": 0,
+            "unique_wrong": 161
+          },
+          "REPEAT": {
+            "ambiguous": 2,
+            "mean_candidate_pairs": 0.029166666666666667,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 236,
+            "true_retained": 0,
+            "unique_true": 0,
+            "unique_wrong": 2
+          }
+        }
+      },
+      "KNOWN_SHEAR": {
+        "n": 240,
+        "naive_ref4": 31,
+        "naive_ref4_wrong": 22,
+        "naive_ref_correct": 75,
+        "oracle_D_naive_ref4_near": 6,
+        "raw_rank_wrong": 216,
+        "recovered_rank_wrong": 0,
+        "strategies": {
+          "CALIBRATION_ONLY": {
+            "ambiguous": 160,
+            "mean_candidate_pairs": 2.066666666666667,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 0,
+            "true_retained": 240,
+            "unique_true": 80,
+            "unique_wrong": 0
+          },
+          "GEOMETRY_ONLY": {
+            "ambiguous": 0,
+            "mean_candidate_pairs": 0.016666666666666666,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 236,
+            "true_retained": 3,
+            "unique_true": 3,
+            "unique_wrong": 1
+          },
+          "JOINT": {
+            "ambiguous": 0,
+            "mean_candidate_pairs": 1.0,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 0,
+            "true_retained": 240,
+            "unique_true": 240,
+            "unique_wrong": 0
+          },
+          "REPEAT": {
+            "ambiguous": 5,
+            "mean_candidate_pairs": 0.058333333333333334,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 233,
+            "true_retained": 3,
+            "unique_true": 0,
+            "unique_wrong": 2
+          }
+        }
+      },
+      "NOMINAL": {
+        "n": 240,
+        "naive_ref4": 43,
+        "naive_ref4_wrong": 28,
+        "naive_ref_correct": 84,
+        "oracle_D_naive_ref4_near": 12,
+        "raw_rank_wrong": 0,
+        "recovered_rank_wrong": 0,
+        "strategies": {
+          "CALIBRATION_ONLY": {
+            "ambiguous": 160,
+            "mean_candidate_pairs": 2.066666666666667,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 0,
+            "true_retained": 240,
+            "unique_true": 80,
+            "unique_wrong": 0
+          },
+          "GEOMETRY_ONLY": {
+            "ambiguous": 0,
+            "mean_candidate_pairs": 0.03333333333333333,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 232,
+            "true_retained": 4,
+            "unique_true": 4,
+            "unique_wrong": 4
+          },
+          "JOINT": {
+            "ambiguous": 0,
+            "mean_candidate_pairs": 1.0,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 0,
+            "true_retained": 240,
+            "unique_true": 240,
+            "unique_wrong": 0
+          },
+          "REPEAT": {
+            "ambiguous": 6,
+            "mean_candidate_pairs": 0.06666666666666667,
+            "n": 240,
+            "polarity_unresolved": 0,
+            "refused": 232,
+            "true_retained": 4,
+            "unique_true": 1,
+            "unique_wrong": 1
+          }
+        }
+      },
+      "OFF_GRID": {
+        "n": 160,
+        "naive_ref4": 27,
+        "naive_ref4_wrong": 27,
+        "naive_ref_correct": 0,
+        "oracle_D_naive_ref4_near": 5,
+        "raw_rank_wrong": 0,
+        "recovered_rank_wrong": 0,
+        "strategies": {
+          "CALIBRATION_ONLY": {
+            "ambiguous": 112,
+            "mean_candidate_pairs": 1.9,
+            "n": 160,
+            "polarity_unresolved": 0,
+            "refused": 32,
+            "true_retained": 0,
+            "unique_true": 0,
+            "unique_wrong": 16
+          },
+          "GEOMETRY_ONLY": {
+            "ambiguous": 0,
+            "mean_candidate_pairs": 0.01875,
+            "n": 160,
+            "polarity_unresolved": 0,
+            "refused": 157,
+            "true_retained": 0,
+            "unique_true": 0,
+            "unique_wrong": 3
+          },
+          "JOINT": {
+            "ambiguous": 0,
+            "mean_candidate_pairs": 0.0,
+            "n": 160,
+            "polarity_unresolved": 0,
+            "refused": 160,
+            "true_retained": 0,
+            "unique_true": 0,
+            "unique_wrong": 0
+          },
+          "REPEAT": {
+            "ambiguous": 7,
+            "mean_candidate_pairs": 0.10625,
+            "n": 160,
+            "polarity_unresolved": 0,
+            "refused": 151,
+            "true_retained": 0,
+            "unique_true": 0,
+            "unique_wrong": 2
+          }
+        }
+      }
+    }
+  },
+  "R1": {
+    "gates": {
+      "R1_G1": true,
+      "R1_G2": true,
+      "R1_G3": true,
+      "R1_G4": false
+    },
+    "n_worlds": 1080,
+    "summary": {
+      "COARSE_DECLARED": {
+        "R0_rule": {
+          "ambiguous": 53,
+          "empty": 31,
+          "n": 360,
+          "true_retained": 329,
+          "unique_true": 276,
+          "unique_wrong": 0
+        },
+        "R1_union": {
+          "ambiguous": 65,
+          "empty": 0,
+          "n": 360,
+          "true_retained": 360,
+          "unique_true": 295,
+          "unique_wrong": 0
+        },
+        "equal_sets": 329,
+        "new_nonempty_from_polarity_refusal": 31
+      },
+      "HIDDEN_STANDARD_BIAS": {
+        "R0_rule": {
+          "ambiguous": 0,
+          "empty": 123,
+          "n": 360,
+          "true_retained": 0,
+          "unique_true": 0,
+          "unique_wrong": 237
+        },
+        "R1_union": {
+          "ambiguous": 0,
+          "empty": 123,
+          "n": 360,
+          "true_retained": 0,
+          "unique_true": 0,
+          "unique_wrong": 237
+        },
+        "equal_sets": 360,
+        "new_nonempty_from_polarity_refusal": 0
+      },
+      "NOMINAL": {
+        "R0_rule": {
+          "ambiguous": 0,
+          "empty": 0,
+          "n": 360,
+          "true_retained": 360,
+          "unique_true": 360,
+          "unique_wrong": 0
+        },
+        "R1_union": {
+          "ambiguous": 0,
+          "empty": 0,
+          "n": 360,
+          "true_retained": 360,
+          "unique_true": 360,
+          "unique_wrong": 0
+        },
+        "equal_sets": 360,
+        "new_nonempty_from_polarity_refusal": 0
+      }
+    }
+  },
+  "audit": {
+    "assertions": 97475,
+    "exact_analytical_aliases": true,
+    "independent_candidate_recalculation": true,
+    "scope": "rational arithmetic on archived rounded readings, not separate physical experiment",
+    "unique_seeds": 2920,
+    "worlds_R0": 1840,
+    "worlds_R1": 1080
+  }
+}

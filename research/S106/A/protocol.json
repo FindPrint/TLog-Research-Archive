@@ -1,0 +1,16 @@
+{
+ "campaign":"S106-A-R0",
+ "engine_sha256":"1d2e15c6c97559083a6dd50e5cf5cfb5cedd947bbaafd8905038df4a4f4f9cbb",
+ "seed":1060101,
+ "dimensions":[1,2,3,4,5,6,7,8,9,10],
+ "sample_counts":[96,256,768],
+ "train":{"linear":3,"graph":3},
+ "held":{"linear":4,"torus":4,"density":4,"anisotropic":4,"full":4,"noisy":4},
+ "family_contract":"latent D is known from independent generated coordinates. In noisy family latent D differs from observed absolutely continuous ambient support m; no physical-D validation score on noisy rows. For full family ambient D, otherwise ambient 2D+4. Torus uses D independent angles, cosine/sine and isometric linear map. Graph uses D independent uniform coordinates and smooth quadratic/sine features. Density is smooth nonuniform full-support pushforward of iid Beta. Anisotropic linear latent scales from 1 to 0.001; eigenvariance count is not dimension. Linear/full use bounded uniform, rotated linear embedding if ambient>D. No physical meaning certified.",
+ "estimators":["native_LB","native_TwoNN","native_PCA95","rank_numeric","F3_unordered_LB","F3_unordered_TwoNN"],
+ "calibration":"For LB and TwoNN only: per estimator and per n, simple affine OLS D=a+b*d_est on available TRAIN both families, no clipping; coefficients freeze before HELD; do not average. PCA95 is variance count and algebraic rank only meaningful for noiseless affine span; errors to latent D presented diagnostically and not called estimand error on nonlinear clouds.",
+ "f3_contract":"Unordered exact canonical multiset with max_points=420, theiler=0,k=10, seed=0; F3 standardizes columns on retained active points, native metric raw; these are different metrics and budgets.",
+ "stress":"First independent held world per D and family (except noisy) at n=256: permute rows, apply global scale x3.7, ambient expanded by isometric zero padding, repeat each sample twice (multiplicity, n=512), orthogonal coordinate rotation within original ambient, projection dropping all but max(1,floor(D/2)) coordinates. No claims of physical geometry recovery from projection. At n=768 permutation test F3 cap.",
+ "null_contract":"No inference of iid or exchangeability from row ordering; generated independent points by construction only. No C7 p-value; C8 descriptive numeric availability and exact aliases. No chronology or all-29 historical series method on unordered clouds.",
+ "gates":{"permutation":"all pairwise matched statuses and values within 1e-9 absolute plus 1e-9 relative; F3 selected multiset hashes exact","native_global_scale":"LB/TwoNN relative disagreement <=1e-7 plus 1e-9 absolute on available pairs","coverage":"for every noiseless HELD family,n768 each LB/TwoNN >=90% availability","raw_accuracy":"for each estimator LB/TwoNN every noiseless HELD family n768 MAE <=1.0','not a physical certification'","calibration_transfer":"each estimator LB/TwoNN each noiseless HELD family n768 calibrated MAE <= raw MAE and <=1.0","reference4":"report confusion below/equal/above4 for raw and calibrated with fixed tolerance +/-0.5; no fitting of reference; compare D labels only, no regime claim"}
+}

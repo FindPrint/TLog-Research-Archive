@@ -1,0 +1,87 @@
+{
+  "29_batteries": 0,
+  "campaign": "S106-D-R0",
+  "document_checks": {
+    "PDF_all_analog_500_Hz": true,
+    "PDF_force_plate_standing_3min": true,
+    "PDF_visit2_legs_elevated_sit_5min": true,
+    "active_marker_metadata_files": 0,
+    "marker_metadata_files": 2,
+    "table_active_15channels_1000_Hz": true,
+    "table_active_3min_standing_in_marker_description": true,
+    "table_active_ABP_factor": "*100",
+    "table_active_ECG_unit_empty": true,
+    "table_active_flow_rate_unit": "ml/s",
+    "table_active_has_10channel_variant": true,
+    "table_active_nominal_5min_standing_in_protocol_description": true,
+    "table_force_plate_manufacturer_named": true,
+    "table_marker_phase_labels_numeric_mapping_present": false,
+    "table_marker_phase_words": [
+      "sitting 5min",
+      "standing eyes open 3min",
+      "sitting",
+      "standing eyes closed"
+    ],
+    "table_marker_unit_or_calibration_present": false,
+    "table_platform_calibrations_nonempty": 0,
+    "table_platform_labels": [
+      "fx",
+      "fy",
+      "fz",
+      "px",
+      "py"
+    ],
+    "table_platform_units": [
+      "mm",
+      "mm",
+      "mm",
+      "mm",
+      "mm"
+    ],
+    "table_py_and_px_both_x_component": true,
+    "tilt_only_marker_tables_listed": true
+  },
+  "eligible_subject_count": "UNKNOWN_NOT_ZERO",
+  "gates": {
+    "independent_anchor": "CANDIDATE_PLATFORM_PRESENT_BUT_EVENT_TIMING_OR_CONTACT_RULE_NOT_QUALIFIED",
+    "minimum_independence": "NOT_TESTED_AFTER_STOP_NO_QUALIFIED_SUBJECT_COUNT",
+    "physical_calibration": "UNRESOLVED_HEADER_UNITS_NOT_TRACEABLE_PLATFORM_CALIBRATIONS_EMPTY",
+    "time_support": "UNRESOLVED_500HZ_PROTOCOL_VS_1000HZ_EXPORT_NO_INDEPENDENT_CLOCK_MAP"
+  },
+  "human_events_evaluated": 0,
+  "index": {
+    "active_header_links": 31,
+    "active_identifier_pattern_expected": true,
+    "active_paths": 31,
+    "active_record_directory_agree": true,
+    "active_unique_header_links": 31,
+    "active_unique_paths": 31,
+    "all_records": 171,
+    "all_unique_records": 171,
+    "unique_active_identifier_prefixes": 31
+  },
+  "individual_rows_exported": 0,
+  "models_fitted": 0,
+  "protocol_sha256": "08fc222c127d2ff3651780d179fc2b82cdb34bf1420fb93de8bd0f55c5ddaa2d",
+  "sample": {
+    "15channels_1000Hz_fmt16": 8,
+    "accepted_headers": 8,
+    "declared_duration_ge_16min": 8,
+    "ecg_mV_abp_mmHg": 8,
+    "five_platform_mm": 8,
+    "flow_rate_NU_instead_of_table_ml_per_s": 8,
+    "header_aggregate_sha256": "aad85daa8b17ea5db6fa9dcb123ff686643e5f9826f88824db920f5c18f826b2",
+    "radial_xm_per_s_typography_as_declared": 8,
+    "refused_headers": {},
+    "selected_n": 8,
+    "selected_paths_sha256": "55066318a933e4dd46ee233746489191780d50c0e94c38a149c1375e3695dccf"
+  },
+  "source": "Cerebral Vasoregulation in Diabetes v1.0.0 DOI 10.13026/m40k-4758",
+  "source_document_sha256": {
+    "GE-71_File_and_channels.csv": "6ef8178e8fd751b3da342ec4fa30b92fd4aa103cab06b9a31d34172e43552606",
+    "GE-71_Protocol.pdf": "38e99b2b5d8f3cfad30d1e299e78e705082d61d74fca022587ebb118219144ab",
+    "RECORDS": "00a0672f25ee3cc2f2a93a2f2416d83d4059b56155aa5b03743005bd4540bc37"
+  },
+  "status": "NOT_QUALIFIED_STOP_BEFORE_WAVEFORMS",
+  "waveforms_downloaded": 0
+}

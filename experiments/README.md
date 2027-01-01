@@ -1,3 +1,7 @@
+# S106 — Géométrie transversale et dynamique
+
+Atlas géométrique non ordonné 1D–10D; trois lectures temporelle, transversale et conjointe sur nouveaux mécanismes; étalons indépendants et référence apparente; qualification GE71 arrêtée avant signal. Gain géométrique local confirmé dans le générateur stipulé, sans avantage universel des 29 ni validation de 4; V3.4.6 gelée. [Rapport](../research/S106/README_S106.md) · [Archives](../research/S106/ASSETS.md).
+
 # S105 — Validation externe et identifiabilité des observations
 
 Qualification CVES arrêtée avant les signaux (marqueurs/calibration non qualifiés), triangulation temporelle et transversale sur 172 mondes, acquisition à coût égal et nuls conditionnels, puis seuil gaussien spectral R=2p sous hypothèses stipulées. Aucun gain général des 29 estimateurs supplémentaires ni validation universelle de 4; V3.4.6 reste gelée. [Rapport](../research/S105/README_S105.md) · [Archives](../research/S105/ASSETS.md).

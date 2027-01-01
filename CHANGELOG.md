@@ -1,3 +1,7 @@
+# S106 — 1er janvier 2027
+
+Atlas géométrique non ordonné 1D–10D; trois lectures temporelle, transversale et conjointe sur nouveaux mécanismes; étalons indépendants et référence apparente; qualification GE71 arrêtée avant signal. Gain géométrique local confirmé dans le générateur stipulé, sans avantage universel des 29 ni validation de 4; V3.4.6 gelée. [Rapport S106](research/S106/README_S106.md) · [Archives](research/S106/ASSETS.md). Aucun changement logiciel ; aucune donnée individuelle redistribuée.
+
 # S105 — 1er janvier 2027
 
 Qualification CVES arrêtée avant les signaux (marqueurs/calibration non qualifiés), triangulation temporelle et transversale sur 172 mondes, acquisition à coût égal et nuls conditionnels, puis seuil gaussien spectral R=2p sous hypothèses stipulées. Aucun gain général des 29 estimateurs supplémentaires ni validation universelle de 4; V3.4.6 reste gelée. [Rapport S105](research/S105/README_S105.md) · [Archives](research/S105/ASSETS.md). Aucun changement logiciel ; aucune donnée individuelle redistribuée.

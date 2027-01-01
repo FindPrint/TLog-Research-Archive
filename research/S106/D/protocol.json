@@ -1,0 +1,16 @@
+{
+  "campaign": "S106-D-R0",
+  "source": "PhysioNet Cerebral Vasoregulation in Diabetes v1.0.0, DOI 10.13026/m40k-4758",
+  "question": "Can the active sit-to-stand task be qualified prospectively for an external, independently anchored physiological pilot?",
+  "scope": "Metadata only first, no .dat waveform or patient clinical outcomes until all qualification gates pass; no use of summary clinical table; no passive-tilt or PRCP replication claim.",
+  "metadata_selection": "Read official landing page, protocol, channel descriptions, and directory listings; count distinct candidate record paths without treating duplicates or separate passes as independent people; inspect up to eight candidate header records selected by SHA256 of 'S106-D-R0:' + full relative path (ascending). If multiple associated header exports are found, inspect only the matching metadata needed to qualify their linkage.",
+  "gates": {
+    "independent_anchor": "Documented independently recorded force-plate/angle/movement channel, or authoritative independent event annotation with explicit timing, phase semantics, origin and coding in the same active-task files; a nominal schedule or marker listed by name is insufficient. Do not infer event from physiological response.",
+    "physical_calibration": "Relevant ECG and ABP channels, physical units and source/export conversion traceable; at least one separately measured movement control with physical units or documented independent event marker; overlapping outputs and samples not claimed independent.",
+    "time_support": "All sampled metadata records have well-defined sampling cadence, channel layout and finite positive gains, consistent independent control synchronization or a declared and verified clock map, sufficient pre/post support by documentation. Timelines and actual force/marker shape not inferred from headers.",
+    "minimum_independence": "At least 10 qualifying distinct subjects available for a held pilot, separate subjects for development. Site/task distinct from S104 PRCP, no previous CVES consumption. Independence of subjects not assumed from repeated paths.",
+    "stop": "If independently anchored movement or calibration/clock support cannot be established from source, stop before acquiring waveform/outcomes. Archive concrete uncertainty and a local CSV conversion recipe tested only on synthetic WFDB format if applicable. A stop is metrological, not a model performance failure."
+  },
+  "conditional_pilot": "If all gates qualify, freeze actual event and data split before outcomes; classify separately held active event vs pre, compare simple physiological measurements versus 29 temporal and direct admissible cloud measures (separate estimands) at matched support; force or marker is ground truth/control only, not predictor. No clinical or anticipation claim. Document limits, subject-level metrics and source-generated CSV privately rather than redistribution.",
+  "publication": "No participant identifiers, clinical records, raw headers, marker tables or waveforms in public or private research ZIP; only aggregate source qualification, source URLs, document digests, reproducible scripts and synthetic fixtures. Keep V3.4.6 and theory unchanged."
+}
