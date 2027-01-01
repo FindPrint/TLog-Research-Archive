@@ -1,0 +1,32 @@
+{
+  "NASA_audit_checks": 3567,
+  "NASA_checks": 2720,
+  "NASA_spectral_checks": 51435,
+  "Oxford_audit_checks": 1752,
+  "Oxford_checks": 221,
+  "Oxford_method_replication": true,
+  "controlled_checks": 488,
+  "exact_replays": {
+    "controlled/c4_residual.json": "376ae249fd34c3e9b5df50a25c90477b1a979591ff0227ffc70d36ec6dd7c8d4",
+    "controlled/measurements_R1.json.gz": "3920f048ea13d34e8a82a62cbcde94d8bdd8969c8529c0b7b88fd2f9973a5e6e",
+    "controlled/results_R1.json": "1cf33953ed23fa518e5c52da6596c8d6c095a368f1c25b90e232182f831f3a96",
+    "external/public/qualification_external.json": "2a00ebd942cd75475d51bbeac09429651a98cc81d934800c32c0d3856068f65b",
+    "oxford/measurements.json.gz": "c0751ed7c11398f87c86c5d695a53378fa2c5ac6b7c95b8e3fec8a85a992d728",
+    "oxford/private_predictions.json.gz": "ea1ab6471294f629023fb5b603fb67faf2c056da6be96f690d1c7dd9c5dde0bb",
+    "oxford/qualification.json": "b07fcea55d0a3090eb9b57787599dcb4adf824f16af9e4b4179a5ddaa6d086f5",
+    "oxford/results.json": "3dc9f2f94491dff0117ff5fd87344a46ac629ad8048f01f808c5b9fa56ec4b0e",
+    "root/folds.json.gz": "ac0e9a7b4ccbac76beb127a42ccbbed9a40df826f94dc98c1a72c2239b0738ef",
+    "root/results.json": "e5134a2e098f02080fc8df59fc3f89b9d1f39b7bd99ec3a95bad9079d1f5d2be",
+    "slowing/folds.json.gz": "ef92375800d183fe0b55ae5724890b01f4d6eb836a9ec126bfe64ada10792ed3",
+    "slowing/results.json": "a2e411c60458d2011e514ec2a298e62850088fdd36bbb361ad0e915a17acad3b"
+  },
+  "external_metadata_checks": 42,
+  "external_tool_wear_transfer": false,
+  "monolith_sha256": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be",
+  "reference4_demonstrated": false,
+  "residual_checks": 36,
+  "same_R0_R1_results": true,
+  "slowing_checks": 360,
+  "software_changed": false,
+  "status": "EXPLORATORY_AND_INDEPENDENT_METHOD_PILOT_NOT_PHYSICAL_CERTIFICATION"
+}

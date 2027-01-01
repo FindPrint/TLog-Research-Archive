@@ -1,3 +1,7 @@
+# S114 — Duel à capacité égale et ralentissement critique
+
+Duel à variables égales sur 115 transitions NASA déjà consultées, puis pilote indépendant Oxford (56 DEV / 54 HELD, 4/4 cellules). Les 29 battent les résumés sélectionnés à K8 sur Oxford mais pas le contexte seul. Distinguer CSD-SPECTRAL (densité croisée) et CSD-SLOW (ralentissement critique) ; contrôle 1 008 batteries et alias exact PHYS/FILTER non identifiable. V3.5.0 intacte. [Rapport](../research/S114/README_S114.md) · [Archives](../research/S114/ASSETS.md).
+
 # S113 — Usure physique, signatures et CSD
 
 Pilote NASA/UC Berkeley : 115 paires, 7 cas DEV / 8 HELD, 2 286 batteries, 66 294 sorties. Les 29 champs et les signatures n'améliorent pas conjointement les comparateurs simples (0/2 portes). Le supplément CSD est exploratoire, après consultation de la réserve. V3.5.0 intacte. [Rapport](../research/S113/README_S113.md) · [Archives](../research/S113/ASSETS.md).

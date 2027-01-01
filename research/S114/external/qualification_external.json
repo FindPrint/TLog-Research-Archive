@@ -1,0 +1,224 @@
+{
+  "actual_measurement_bytes_read": 0,
+  "actual_numeric_targets_read_from_reserve": 0,
+  "actual_signal_shapes_verified": 0,
+  "checks": 42,
+  "external_reserve_consumed": false,
+  "monolith_changed": false,
+  "nominal_source_count": 3,
+  "qualification": "NO_GO_STRICT_TRANSFER_AND_MATCHED_TARGET_EXTERNAL_REPLICATION",
+  "qualification_mode": "metadata_only",
+  "reasons": [
+    "source_and_target_contract_mismatch",
+    "missing_confirmed_direct_measurement_pair_mapping",
+    "raw_data_inaccessible_or_unqualified"
+  ],
+  "requests": {
+    "han_datacite_http.txt": {
+      "download_bytes": 0,
+      "http_status": null,
+      "timeout": true
+    },
+    "han_files_http.txt": {
+      "download_bytes": 0,
+      "http_status": null,
+      "timeout": true
+    },
+    "han_folders_http.txt": {
+      "download_bytes": 0,
+      "http_status": null,
+      "timeout": true
+    },
+    "han_http.txt": {
+      "download_bytes": 125781,
+      "http_status": 200,
+      "timeout": false
+    },
+    "han_v3_datacite_http.txt": {
+      "download_bytes": 0,
+      "http_status": null,
+      "timeout": true
+    },
+    "han_v3_http.txt": {
+      "download_bytes": 0,
+      "http_status": null,
+      "timeout": true
+    },
+    "mu_http.txt": {
+      "download_bytes": 98,
+      "http_status": 503,
+      "timeout": false
+    },
+    "nona_blob_http.txt": {
+      "download_bytes": 0,
+      "http_status": null,
+      "timeout": true
+    },
+    "nona_datacite_http.txt": {
+      "download_bytes": 13965,
+      "http_status": 200,
+      "timeout": false
+    },
+    "nona_girape_http.txt": {
+      "download_bytes": 4895,
+      "http_status": 200,
+      "timeout": false
+    },
+    "nona_hf_http.txt": {
+      "download_bytes": 33069,
+      "http_status": 200,
+      "timeout": false
+    },
+    "nona_hf_raw_http.txt": {
+      "download_bytes": 1821,
+      "http_status": 200,
+      "timeout": false
+    },
+    "nona_mendeley_files_http.txt": {
+      "download_bytes": 0,
+      "http_status": null,
+      "timeout": true
+    },
+    "nona_mendeley_http.txt": {
+      "download_bytes": 138955,
+      "http_status": 200,
+      "timeout": false
+    },
+    "nona_prefix_http.txt": {
+      "download_bytes": 0,
+      "http_status": null,
+      "timeout": true
+    },
+    "nona_script_http.txt": {
+      "download_bytes": 0,
+      "http_status": null,
+      "timeout": true
+    }
+  },
+  "schema": "tlog-s114-external-qualification-v1",
+  "score_count": 0,
+  "sources": {
+    "hannover": {
+      "article": "https://doi.org/10.1016/j.dib.2023.109574",
+      "current_catalogue_doi": "10.17632/zpxs87bjt8.3",
+      "current_catalogue_version": 3,
+      "dataset_metadata_v1": {
+        "doi": "10.17632/zpxs87bjt8.1",
+        "license": "CC BY 4.0",
+        "metadata": {
+          "bytes": 125781,
+          "sha256": "25383448b4fbfc567448dfb8863c637fce9de281f364c1ce0a08779b8767aaf0"
+        },
+        "title": "Multivariate time series data of milling processes with varying tool wear and machine tools",
+        "version": 1
+      },
+      "direct_measurement_uncertainty_um_documented": 5,
+      "institutional_catalogue": "https://research.uni-hannover.de/en/datasets/multivariate-time-series-data-of-milling-processes-with-varying-t/",
+      "known_limitations": [
+        "M2 T4-T6 force_axis and torque_spindle aliasing",
+        "T7-T8 coordinate mismatch",
+        "T8 early runs missing",
+        "cross-instrument timing not inferable"
+      ],
+      "measurement_cadence": "1-2 complete material layers; others interpolated in cumulative contact time",
+      "nominal_files": 6418,
+      "nominal_group": "whole_tool; machine-level transfer has 3 groups",
+      "nominal_hz": {
+        "cnc": 500,
+        "force_sensor": 25000
+      },
+      "nominal_machines": 3,
+      "nominal_tools": 9,
+      "possible_future": "If source direct-inspection anchors and times documented, forecast next inspection with grouped machine-held-out; do not use interpolated labels",
+      "runs_renumbered_after_drops": true,
+      "strict_sensor_schema": "NO_GO",
+      "strict_target": "NO_GO: interpolation uses later inspections; no direct-marker and consecutive-cut mapping proved"
+    },
+    "mondragon": {
+      "archive_sizes_provider_display": {
+        "full": "4.122Gb",
+        "sample": "376.7Mb"
+      },
+      "article": "https://doi.org/10.1038/s41597-025-05168-5",
+      "cnc_nominal_hz": 250,
+      "dataset": {
+        "doi": "10.48764/3hdp-gf23",
+        "license": "CC-BY-4.0",
+        "metadata": {
+          "bytes": 8022,
+          "sha256": "38c1f1f5519f82521d3186c9f4d6455ce554e56790e142b2fbb0c235bd9cbc36"
+        },
+        "publisher": "Mondragon University",
+        "title": "MU-TCM face-milling dataset",
+        "url": "https://hdl.handle.net/20.500.11984/6926"
+      },
+      "external_channels_nominal_hz": {
+        "acoustic_emission": 1000000,
+        "force": 50000,
+        "vibration": 50000
+      },
+      "nominal_group": "whole_insert",
+      "nominal_independent_groups": 9,
+      "possible_future": "Predeclare contemporaneous wear regression and whole-insert split; no scores in S114",
+      "repository": "https://ebiltegia.mondragon.edu/xmlui/handle/20.500.11984/6926",
+      "repository_error_document": {
+        "bytes": 98,
+        "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909"
+      },
+      "strict_sensor_schema": "NO_GO",
+      "strict_target": "NO_GO: pre-experiment VB, intervening unobserved roughing cuts",
+      "subset_experiment_range": [
+        13,
+        20
+      ]
+    },
+    "nonastreda": {
+      "article": "https://doi.org/10.1016/j.dib.2025.111905",
+      "author_code_tree_metadata": {
+        "bytes": 4895,
+        "sha256": "16f3e63b0c04b0293642f1bd75b226e06903f3b1a18f4968d774bc0d1f78c0dd"
+      },
+      "author_mirror": "https://huggingface.co/datasets/hubtru/nonastreda",
+      "author_spectrogram_script_declared_git_blob_sha1": "ac4a6b2f6b0b05b54251d9171ff0b76decdb8681",
+      "datacite": {
+        "doi": "10.17632/m892d2wtzh.1",
+        "license": "CC-BY-4.0",
+        "metadata": {
+          "bytes": 13965,
+          "sha256": "f074ab8b5e90dfab1be948ee60574772548d65368bbaf9f8527941224990d966"
+        },
+        "publisher": "Mendeley Data",
+        "title": "Nonastreda: Multimodal Dataset for Identifying Tool Wear Condition",
+        "url": "https://data.mendeley.com/datasets/m892d2wtzh/1"
+      },
+      "declared_sha_not_verified_against_actual_data": true,
+      "force_nominal_hz": 1000,
+      "mendeley": {
+        "doi": "10.17632/m892d2wtzh.1",
+        "license": "CC BY 4.0",
+        "metadata": {
+          "bytes": 138955,
+          "sha256": "65ede7e9908f22dbfe4eb20cadbfb33565f2cae2ec30d5efd77b18d6fe20ac5a"
+        },
+        "title": "Nonastreda: Multimodal Dataset for Identifying Tool Wear Condition",
+        "version": 1
+      },
+      "microscope_expanded_uncertainty_um_documented": 2,
+      "mirror_filetree_metadata": {
+        "bytes": 1821,
+        "sha256": "f534d86569cf1d6e76ad34da164fd1b818bcd8f90e1612461cacb5a486b18159"
+      },
+      "mirror_revision": "f39eea04464926cb19e28150b5fb7bb534bd3ce9",
+      "mirror_signal_declared_bytes": 269959519,
+      "mirror_signal_declared_sha256": "5e79551df62f31d99f7b8ccd6219cefc802de88c1c894def3506b74a533b4c2d",
+      "mirror_signal_downloaded_bytes": 0,
+      "mirror_signal_path": "raw/forces_xyz_raw.mat",
+      "nominal_blade_image_records": 512,
+      "nominal_group": "whole_tool; not image or blade",
+      "nominal_tools": 10,
+      "possible_future": "Predeclare new force-only wear-state or next-pass study if sample-alignment validated; reserve tools before labels",
+      "strict_sensor_schema": "NO_GO",
+      "strict_target": "NO_GO pending chronology/force-pass/blade alignment; after-pass microscope promising, force-derived phase label circular"
+    }
+  }
+}
