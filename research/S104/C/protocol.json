@@ -1,0 +1,19 @@
+{
+  "study":"S104-C",
+  "objective":"Falsify uniqueness of R=4 using independent geometry and endpoint observations of stipulated independent-coordinate continuous-time compound Poisson walks; q-specific return-resolvent flow. No empirical or universal physical claim.",
+  "frozen_monolith_sha256":"45a3bcef40910374855a9bab8c056e0fe4353e393354a05bf5f39878288d8880",
+  "seed_train":1043101,"seed_held":1047811,"seed_challenge":1048951,"seed_bootstrap":104117,
+  "train":{"dimensions":[1,3,5,7,9],"replicates_per_dimension":6,"family":"isotropic nearest-neighbor symmetric jumps and uniform cube geometry"},
+  "held":{"dimensions":[1,2,3,4,5,6,7,8,9,10],"replicates_per_dimension_family":4,"families":["anisotropic-nearest-neighbor, anisotropic cube","mixed +/-1 and +/-2, smooth graph embedding"],"independent_groups":80},
+  "challenge":{"dimensions":[1,2,3,4,5,6,7,8,9,10],"replicates_per_dimension":2,"family":"drift on first coordinate; outside symmetric model"},
+  "time_grid":[16,64,256,1024],"physical_scale_b":"sqrt(t), b0=4","return_endpoint_draws_per_axis_scale":32768,
+  "geometry_counts":[256,768],"geometry":"independent PRNG substream from walk samples; continuous support; estimand dimension D by construction; not estimated from the integer-valued endpoint trajectory",
+  "estimators":["native LevinaBickel k=10","native TwoNN trim=.10","F3 LevinaBickel theiler=0 max_points=420","F3 TwoNN theiler=0 max_points=420"],"estimators_are_separate":true,
+  "response":"log slope of U_q(b)=2t^(q+1)*product of observed independent coordinate endpoint-return proportions, q=0,1,2, vs log(b). Counts at each t are independently sampled, no path-chronology claim. q share counts and are paired not independent.",
+  "fixed_refs":[2,3,4,5,6,8],
+  "comparators":["known-D fixed ref","each observed estimator fixed ref","per-q ref fitted on TRAIN only with slope -1","per-q affine TRAIN-only","physical known D and declared functional q: 2(q+1)-D","physical finite-grid Fourier oracle: known rates, diagnostic only"],
+  "calibration":"per estimator and n separately, per q. Never average dimension estimates. Bootstrap held rows by physical group; q/n paired.",
+  "gates":{"G1":"known-D q=1 fixed R4 lower MAE than other fixed refs by .25, bootstrap 95% lower difference >0, on both held families separately","G2":"known-D matched R2/q0 and R6/q2 beat R4 by .25, bootstrap 95% lower difference >0 in both held families","G3":"LB native n768 q-specific fitted reference outperforms R4 on each q=0 and q=2 by .25, bootstrap 95% lower difference >0","G4":"no claim of independent physical dimension recovery unless native LB n768 q-specific affine held MAE <= known-D asymptotic comparator MAE for all q and families and coverage >=.9","G5":"exact algebraic controls same q-paired measured slopes differ by 2*q, hidden scale power confounds q, no estimator changes between q within group, response estimator independent of n; dimension-specific numeric controls against Fourier quadrature"},
+  "bootstrap_replicates":2000,"coverage":"per estimator valid value status; nonestimable preserved; paired comparison only complete with denominator; no imputation",
+  "failure_rule":"retained failures and out-of-support challenge; q-shared evidence not pooled for uncertainty; no adoption in monolith. All simulations are stipulated, no physical reality inferred from generated data."
+}

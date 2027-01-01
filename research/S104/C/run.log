@@ -1,0 +1,3 @@
+train: 30 groups, {'fourier_grid_agreement': 600, 'fourier_independent_bessel': 600, 'count_bounds': 600, 'positive_oracle': 600, 'paired_q_shift': 60, 'hidden_gain_alias': 30, 'response_geometry_n_separation': 30}
+held: 80 groups, {'fourier_grid_agreement': 1760, 'fourier_independent_bessel': 880, 'count_bounds': 1760, 'positive_oracle': 1760, 'paired_q_shift': 160, 'hidden_gain_alias': 80, 'response_geometry_n_separation': 80}
+challenge: 20 groups, {'fourier_grid_agreement': 440, 'count_bounds': 440, 'positive_oracle': 440, 'paired_q_shift': 40, 'hidden_gain_alias': 20, 'response_geometry_n_separation': 20}

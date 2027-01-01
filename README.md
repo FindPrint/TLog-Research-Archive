@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.4.5 (S103, export SVG facultatif, non promue physiquement). Dernière campagne calculée : S103. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.4.6 (S104, correctif métrologique, non promue physiquement). Dernière campagne calculée : S104. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **V3.4.2 candidate technique (S95, non promue) :** [Fichier .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py) · [Guide](research/S95/D/GUIDE_V342_FR.md) · [Rapport S95](research/S95/README_S95.md).
 
@@ -14,6 +14,12 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S104 — Identifiabilité physique et validation indépendante
+
+Les 29 champs et leurs profils signés testés sur 171 mondes, un pilote PRCP à dix sujets, une référence conditionnelle 2/4/6 selon l’observable, des contrôles C7/C8 et un résultat d’identifiabilité exact. V3.4.6 corrige trois défauts numériques (282/282 tests intégrés), sans validation physique universelle ni modification des estimateurs ou de la théorie.
+
+[Rapport S104](research/S104/README_S104.md) · [Archives](research/S104/ASSETS.md). · [Monolithe V3.4.6 .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s104-physical-identifiability-evidence/TLog_V3_4_6_Universel_Candidate.py).
 
 ## S103 — Visualisation et concurrence multi-échelle
 

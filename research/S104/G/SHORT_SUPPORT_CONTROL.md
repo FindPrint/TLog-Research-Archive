@@ -1,0 +1,1 @@
+Initial CLI fixture (32-point micro window) correctly refused RAW_PREFLIGHT_REFUSED. Reports with/without SVG identical. R1 uses 64/128/192 points without changing the scale ratios. No code modification.

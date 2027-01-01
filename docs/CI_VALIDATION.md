@@ -27,3 +27,7 @@ Ajout d’un troisième job indépendant, pour éviter d’empiler une troisièm
 ## S103 — candidat V3.4.5
 
 Job isolé supplémentaire, sans modification des trois jobs précédents et du verrou des dépendances. Source versionnée relue dans un dossier isolé ; vérifications de sceau, JSON strict, option SVG contrôlée par l’autotest H8. PR et main : 230 tests unifiés ; tag et déclenchement manuel : également 49 natifs, soit 279. Les essais visuels externes et de parité CLI sont archivés séparément.
+
+## S104
+
+Ajout du job parallèle `verify-s104-candidate` pour V3.4.6 à l’octet près, suite unifiée sur PR/main, suite unifiée et native sur tag. Les quatre jobs précédents, le verrou de dépendances et toutes les étapes historiques S45 restent inchangés.

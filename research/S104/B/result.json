@@ -1,0 +1,478 @@
+{
+  "C7": "NO_EXCHANGEABLE_NULL_ESTABLISHED; nonrandomized temporal order, empirical baseline false group only",
+  "C8": "ADC representation not calibrated physical uncertainty; no physical/cause/clinical certificate",
+  "battery_count": 954,
+  "field_counts": {
+    "DEV": {
+      "abp|BoxCounting|AVAILABLE_POINT": 198,
+      "abp|CorrelationD2|AVAILABLE_POINT": 198,
+      "abp|DFA_Dim|AVAILABLE_POINT": 196,
+      "abp|DFA_Dim|NON_ESTIMABLE": 2,
+      "abp|FisherInfo|AVAILABLE_POINT": 198,
+      "abp|GraphDimension|AVAILABLE_POINT": 198,
+      "abp|Higuchi|AVAILABLE_POINT": 198,
+      "abp|HurstRS_Raw|AVAILABLE_POINT": 198,
+      "abp|Hurst|AVAILABLE_POINT": 196,
+      "abp|Hurst|NON_ESTIMABLE": 2,
+      "abp|InformationD1|AVAILABLE_POINT": 198,
+      "abp|Katz|AVAILABLE_POINT": 198,
+      "abp|LZ76_Witness|AVAILABLE_POINT": 198,
+      "abp|LevinaBickel|AVAILABLE_POINT": 198,
+      "abp|LocalPCA|AVAILABLE_POINT": 198,
+      "abp|MFA_Dim|AVAILABLE_POINT": 198,
+      "abp|MaxLyapunov|AVAILABLE_POINT": 198,
+      "abp|MultifractalDeltaAlpha|AVAILABLE_POINT": 198,
+      "abp|PCAIntrinsic95|AVAILABLE_POINT": 198,
+      "abp|PermutationEntropy|AVAILABLE_POINT": 198,
+      "abp|Petrosian|AVAILABLE_POINT": 198,
+      "abp|SampleEn|AVAILABLE_POINT": 198,
+      "abp|Sevcik|AVAILABLE_POINT": 198,
+      "abp|SingularityFmax|AVAILABLE_POINT": 198,
+      "abp|SpectralBeta|AVAILABLE_POINT": 198,
+      "abp|SpectralDimensionBruteInfo|AVAILABLE_POINT": 198,
+      "abp|SpectralDimension|AVAILABLE_POINT": 63,
+      "abp|SpectralDimension|NON_ESTIMABLE": 135,
+      "abp|SpectralR2|AVAILABLE_POINT": 198,
+      "abp|SpectralRegime|AVAILABLE_CATEGORY": 198,
+      "abp|TwoNN|AVAILABLE_POINT": 198,
+      "abp|VisibilityGraph|AVAILABLE_POINT": 198,
+      "ecg|BoxCounting|AVAILABLE_POINT": 198,
+      "ecg|CorrelationD2|AVAILABLE_POINT": 198,
+      "ecg|DFA_Dim|AVAILABLE_POINT": 198,
+      "ecg|FisherInfo|AVAILABLE_POINT": 198,
+      "ecg|GraphDimension|AVAILABLE_POINT": 198,
+      "ecg|Higuchi|AVAILABLE_POINT": 198,
+      "ecg|HurstRS_Raw|AVAILABLE_POINT": 198,
+      "ecg|Hurst|AVAILABLE_POINT": 198,
+      "ecg|InformationD1|AVAILABLE_POINT": 198,
+      "ecg|Katz|AVAILABLE_POINT": 198,
+      "ecg|LZ76_Witness|AVAILABLE_POINT": 198,
+      "ecg|LevinaBickel|AVAILABLE_POINT": 198,
+      "ecg|LocalPCA|AVAILABLE_POINT": 198,
+      "ecg|MFA_Dim|AVAILABLE_POINT": 198,
+      "ecg|MaxLyapunov|AVAILABLE_POINT": 198,
+      "ecg|MultifractalDeltaAlpha|AVAILABLE_POINT": 198,
+      "ecg|PCAIntrinsic95|AVAILABLE_POINT": 198,
+      "ecg|PermutationEntropy|AVAILABLE_POINT": 198,
+      "ecg|Petrosian|AVAILABLE_POINT": 198,
+      "ecg|SampleEn|AVAILABLE_POINT": 198,
+      "ecg|Sevcik|AVAILABLE_POINT": 198,
+      "ecg|SingularityFmax|AVAILABLE_POINT": 198,
+      "ecg|SpectralBeta|AVAILABLE_POINT": 198,
+      "ecg|SpectralDimensionBruteInfo|AVAILABLE_POINT": 198,
+      "ecg|SpectralDimension|AVAILABLE_POINT": 4,
+      "ecg|SpectralDimension|NON_ESTIMABLE": 194,
+      "ecg|SpectralR2|AVAILABLE_POINT": 198,
+      "ecg|SpectralRegime|AVAILABLE_CATEGORY": 198,
+      "ecg|TwoNN|AVAILABLE_POINT": 198,
+      "ecg|VisibilityGraph|AVAILABLE_POINT": 198,
+      "red|BoxCounting|AVAILABLE_POINT": 198,
+      "red|CorrelationD2|AVAILABLE_POINT": 198,
+      "red|DFA_Dim|AVAILABLE_POINT": 196,
+      "red|DFA_Dim|NON_ESTIMABLE": 2,
+      "red|FisherInfo|AVAILABLE_POINT": 198,
+      "red|GraphDimension|AVAILABLE_POINT": 198,
+      "red|Higuchi|AVAILABLE_POINT": 198,
+      "red|HurstRS_Raw|AVAILABLE_POINT": 198,
+      "red|Hurst|AVAILABLE_POINT": 196,
+      "red|Hurst|NON_ESTIMABLE": 2,
+      "red|InformationD1|AVAILABLE_POINT": 198,
+      "red|Katz|AVAILABLE_POINT": 198,
+      "red|LZ76_Witness|AVAILABLE_POINT": 198,
+      "red|LevinaBickel|AVAILABLE_POINT": 198,
+      "red|LocalPCA|AVAILABLE_POINT": 198,
+      "red|MFA_Dim|AVAILABLE_POINT": 198,
+      "red|MaxLyapunov|AVAILABLE_POINT": 198,
+      "red|MultifractalDeltaAlpha|AVAILABLE_POINT": 198,
+      "red|PCAIntrinsic95|AVAILABLE_POINT": 198,
+      "red|PermutationEntropy|AVAILABLE_POINT": 198,
+      "red|Petrosian|AVAILABLE_POINT": 198,
+      "red|SampleEn|AVAILABLE_POINT": 198,
+      "red|Sevcik|AVAILABLE_POINT": 198,
+      "red|SingularityFmax|AVAILABLE_POINT": 198,
+      "red|SpectralBeta|AVAILABLE_POINT": 198,
+      "red|SpectralDimensionBruteInfo|AVAILABLE_POINT": 198,
+      "red|SpectralDimension|AVAILABLE_POINT": 56,
+      "red|SpectralDimension|NON_ESTIMABLE": 142,
+      "red|SpectralR2|AVAILABLE_POINT": 198,
+      "red|SpectralRegime|AVAILABLE_CATEGORY": 198,
+      "red|TwoNN|AVAILABLE_POINT": 198,
+      "red|VisibilityGraph|AVAILABLE_POINT": 198
+    },
+    "HELD": {
+      "abp|BoxCounting|AVAILABLE_POINT": 120,
+      "abp|CorrelationD2|AVAILABLE_POINT": 120,
+      "abp|DFA_Dim|AVAILABLE_POINT": 120,
+      "abp|FisherInfo|AVAILABLE_POINT": 120,
+      "abp|GraphDimension|AVAILABLE_POINT": 120,
+      "abp|Higuchi|AVAILABLE_POINT": 120,
+      "abp|HurstRS_Raw|AVAILABLE_POINT": 120,
+      "abp|Hurst|AVAILABLE_POINT": 120,
+      "abp|InformationD1|AVAILABLE_POINT": 120,
+      "abp|Katz|AVAILABLE_POINT": 120,
+      "abp|LZ76_Witness|AVAILABLE_POINT": 120,
+      "abp|LevinaBickel|AVAILABLE_POINT": 120,
+      "abp|LocalPCA|AVAILABLE_POINT": 120,
+      "abp|MFA_Dim|AVAILABLE_POINT": 120,
+      "abp|MaxLyapunov|AVAILABLE_POINT": 120,
+      "abp|MultifractalDeltaAlpha|AVAILABLE_POINT": 120,
+      "abp|PCAIntrinsic95|AVAILABLE_POINT": 120,
+      "abp|PermutationEntropy|AVAILABLE_POINT": 120,
+      "abp|Petrosian|AVAILABLE_POINT": 120,
+      "abp|SampleEn|AVAILABLE_POINT": 120,
+      "abp|Sevcik|AVAILABLE_POINT": 120,
+      "abp|SingularityFmax|AVAILABLE_POINT": 120,
+      "abp|SpectralBeta|AVAILABLE_POINT": 120,
+      "abp|SpectralDimensionBruteInfo|AVAILABLE_POINT": 120,
+      "abp|SpectralDimension|AVAILABLE_POINT": 40,
+      "abp|SpectralDimension|NON_ESTIMABLE": 80,
+      "abp|SpectralR2|AVAILABLE_POINT": 120,
+      "abp|SpectralRegime|AVAILABLE_CATEGORY": 120,
+      "abp|TwoNN|AVAILABLE_POINT": 120,
+      "abp|VisibilityGraph|AVAILABLE_POINT": 120,
+      "ecg|BoxCounting|AVAILABLE_POINT": 120,
+      "ecg|CorrelationD2|AVAILABLE_POINT": 120,
+      "ecg|DFA_Dim|AVAILABLE_POINT": 120,
+      "ecg|FisherInfo|AVAILABLE_POINT": 120,
+      "ecg|GraphDimension|AVAILABLE_POINT": 120,
+      "ecg|Higuchi|AVAILABLE_POINT": 120,
+      "ecg|HurstRS_Raw|AVAILABLE_POINT": 120,
+      "ecg|Hurst|AVAILABLE_POINT": 120,
+      "ecg|InformationD1|AVAILABLE_POINT": 120,
+      "ecg|Katz|AVAILABLE_POINT": 120,
+      "ecg|LZ76_Witness|AVAILABLE_POINT": 120,
+      "ecg|LevinaBickel|AVAILABLE_POINT": 120,
+      "ecg|LocalPCA|AVAILABLE_POINT": 120,
+      "ecg|MFA_Dim|AVAILABLE_POINT": 120,
+      "ecg|MaxLyapunov|AVAILABLE_POINT": 120,
+      "ecg|MultifractalDeltaAlpha|AVAILABLE_POINT": 120,
+      "ecg|PCAIntrinsic95|AVAILABLE_POINT": 120,
+      "ecg|PermutationEntropy|AVAILABLE_POINT": 120,
+      "ecg|Petrosian|AVAILABLE_POINT": 120,
+      "ecg|SampleEn|AVAILABLE_POINT": 120,
+      "ecg|Sevcik|AVAILABLE_POINT": 120,
+      "ecg|SingularityFmax|AVAILABLE_POINT": 120,
+      "ecg|SpectralBeta|AVAILABLE_POINT": 120,
+      "ecg|SpectralDimensionBruteInfo|AVAILABLE_POINT": 120,
+      "ecg|SpectralDimension|AVAILABLE_POINT": 12,
+      "ecg|SpectralDimension|NON_ESTIMABLE": 108,
+      "ecg|SpectralR2|AVAILABLE_POINT": 120,
+      "ecg|SpectralRegime|AVAILABLE_CATEGORY": 120,
+      "ecg|TwoNN|AVAILABLE_POINT": 120,
+      "ecg|VisibilityGraph|AVAILABLE_POINT": 120,
+      "red|BoxCounting|AVAILABLE_POINT": 120,
+      "red|CorrelationD2|AVAILABLE_POINT": 120,
+      "red|DFA_Dim|AVAILABLE_POINT": 120,
+      "red|FisherInfo|AVAILABLE_POINT": 120,
+      "red|GraphDimension|AVAILABLE_POINT": 120,
+      "red|Higuchi|AVAILABLE_POINT": 120,
+      "red|HurstRS_Raw|AVAILABLE_POINT": 120,
+      "red|Hurst|AVAILABLE_POINT": 120,
+      "red|InformationD1|AVAILABLE_POINT": 120,
+      "red|Katz|AVAILABLE_POINT": 120,
+      "red|LZ76_Witness|AVAILABLE_POINT": 120,
+      "red|LevinaBickel|AVAILABLE_POINT": 120,
+      "red|LocalPCA|AVAILABLE_POINT": 120,
+      "red|MFA_Dim|AVAILABLE_POINT": 120,
+      "red|MaxLyapunov|AVAILABLE_POINT": 120,
+      "red|MultifractalDeltaAlpha|AVAILABLE_POINT": 120,
+      "red|PCAIntrinsic95|AVAILABLE_POINT": 120,
+      "red|PermutationEntropy|AVAILABLE_POINT": 120,
+      "red|Petrosian|AVAILABLE_POINT": 120,
+      "red|SampleEn|AVAILABLE_POINT": 120,
+      "red|Sevcik|AVAILABLE_POINT": 120,
+      "red|SingularityFmax|AVAILABLE_POINT": 120,
+      "red|SpectralBeta|AVAILABLE_POINT": 120,
+      "red|SpectralDimensionBruteInfo|AVAILABLE_POINT": 120,
+      "red|SpectralDimension|AVAILABLE_POINT": 42,
+      "red|SpectralDimension|NON_ESTIMABLE": 78,
+      "red|SpectralR2|AVAILABLE_POINT": 120,
+      "red|SpectralRegime|AVAILABLE_CATEGORY": 120,
+      "red|TwoNN|AVAILABLE_POINT": 120,
+      "red|VisibilityGraph|AVAILABLE_POINT": 120
+    }
+  },
+  "frozen_SHA256": "45a3bcef40910374855a9bab8c056e0fe4353e393354a05bf5f39878288d8880",
+  "gates": {
+    "10_HELD": false,
+    "ET_29_gain": false,
+    "ET_complement_gain": false,
+    "ET_false_alert_and_power": false,
+    "LR_29_gain": false,
+    "LR_complement_gain": false,
+    "LR_false_alert_and_power": false
+  },
+  "qualification_counts": {
+    "DEV": {
+      "ambiguous_tilt": 4,
+      "candidate_rapid": 11,
+      "candidate_slow": 11,
+      "candidate_stand": 12,
+      "nearby_marker": 1,
+      "qualified_rapid": 11,
+      "qualified_slow": 11,
+      "qualified_stand": 11
+    },
+    "HELD": {
+      "candidate_rapid": 8,
+      "candidate_slow": 8,
+      "candidate_stand": 8,
+      "nearby_marker": 4,
+      "qualified_rapid": 7,
+      "qualified_slow": 7,
+      "qualified_stand": 6
+    }
+  },
+  "qualified_participant_count": {
+    "DEV": 6,
+    "HELD": 4
+  },
+  "reference4": "NOT_TESTED_NO_SPATIAL_DIMENSION_OR_FLOW",
+  "scores": {
+    "ABP_RAW": {
+      "ET": {
+        "Brier_subject_macro": 0.2147508742075148,
+        "event_sensitivity": 0.9583333333333334,
+        "false_positive_subject_upper_exact_95": 1.0,
+        "false_positive_subjects": 4,
+        "n_subjects": 4,
+        "per_condition_Brier": {
+          "rapid": 0.2559002631219631,
+          "slow": 0.23118727320890747,
+          "stand": 0.16181368016694414
+        }
+      },
+      "LR": {
+        "Brier_subject_macro": 0.2202043630491186,
+        "event_sensitivity": 0.9583333333333334,
+        "false_positive_subject_upper_exact_95": 1.0,
+        "false_positive_subjects": 4,
+        "n_subjects": 4,
+        "per_condition_Brier": {
+          "rapid": 0.24039059136577517,
+          "slow": 0.24406547893412134,
+          "stand": 0.18282881514805302
+        }
+      },
+      "fit_transform_train_only": {
+        "mask_columns": 24,
+        "numeric_columns": 24
+      },
+      "n_columns": 48
+    },
+    "ABP_RAW29": {
+      "ET": {
+        "Brier_subject_macro": 0.21070335778945112,
+        "event_sensitivity": 0.9083333333333333,
+        "false_positive_subject_upper_exact_95": 1.0,
+        "false_positive_subjects": 4,
+        "n_subjects": 4,
+        "per_condition_Brier": {
+          "rapid": 0.21481998755548729,
+          "slow": 0.25525654388824026,
+          "stand": 0.16829766690950707
+        }
+      },
+      "LR": {
+        "Brier_subject_macro": 0.21600797018742393,
+        "event_sensitivity": 0.9583333333333334,
+        "false_positive_subject_upper_exact_95": 1.0,
+        "false_positive_subjects": 4,
+        "n_subjects": 4,
+        "per_condition_Brier": {
+          "rapid": 0.23831465710805483,
+          "slow": 0.2970705742342945,
+          "stand": 0.1352136486440475
+        }
+      },
+      "fit_transform_train_only": {
+        "category_columns": 9,
+        "mask_columns": 108,
+        "numeric_columns": 107,
+        "numeric_unresolved_train": 1
+      },
+      "n_columns": 224
+    },
+    "ANGLE_RAW": {
+      "ET": {
+        "Brier_subject_macro": 0.11006709729305535,
+        "event_sensitivity": 0.7041666666666666,
+        "false_positive_subject_upper_exact_95": 0.527129195498412,
+        "false_positive_subjects": 0,
+        "n_subjects": 4,
+        "per_condition_Brier": {
+          "rapid": 0.03193295868734314,
+          "slow": 0.031902008409753366,
+          "stand": 0.30727296569626233
+        }
+      },
+      "LR": {
+        "Brier_subject_macro": 0.12107411084296321,
+        "event_sensitivity": 0.7041666666666666,
+        "false_positive_subject_upper_exact_95": 0.7513953742698181,
+        "false_positive_subjects": 1,
+        "n_subjects": 4,
+        "per_condition_Brier": {
+          "rapid": 0.05037942563418402,
+          "slow": 0.047384372374096644,
+          "stand": 0.29768314206637825
+        }
+      },
+      "fit_transform_train_only": {
+        "mask_columns": 24,
+        "numeric_columns": 24
+      },
+      "n_columns": 48
+    },
+    "COMP_RAW": {
+      "ET": {
+        "Brier_subject_macro": 0.21919392861723813,
+        "event_sensitivity": 0.9583333333333334,
+        "false_positive_subject_upper_exact_95": 1.0,
+        "false_positive_subjects": 4,
+        "n_subjects": 4,
+        "per_condition_Brier": {
+          "rapid": 0.24751395847754604,
+          "slow": 0.23822755450085875,
+          "stand": 0.17625202874669305
+        }
+      },
+      "LR": {
+        "Brier_subject_macro": 0.19292298264965563,
+        "event_sensitivity": 0.8083333333333333,
+        "false_positive_subject_upper_exact_95": 0.9872585449014338,
+        "false_positive_subjects": 3,
+        "n_subjects": 4,
+        "per_condition_Brier": {
+          "rapid": 0.21797652579940646,
+          "slow": 0.19971820067100246,
+          "stand": 0.14560059355521762
+        }
+      },
+      "fit_transform_train_only": {
+        "mask_columns": 48,
+        "numeric_columns": 48
+      },
+      "n_columns": 96
+    },
+    "COMP_RAW29": {
+      "ET": {
+        "Brier_subject_macro": 0.21572111500172506,
+        "event_sensitivity": 0.9083333333333333,
+        "false_positive_subject_upper_exact_95": 1.0,
+        "false_positive_subjects": 4,
+        "n_subjects": 4,
+        "per_condition_Brier": {
+          "rapid": 0.21268706901988202,
+          "slow": 0.2511166923529153,
+          "stand": 0.18286866458114737
+        }
+      },
+      "LR": {
+        "Brier_subject_macro": 0.2506039015328696,
+        "event_sensitivity": 0.8166666666666667,
+        "false_positive_subject_upper_exact_95": 0.9872585449014338,
+        "false_positive_subjects": 3,
+        "n_subjects": 4,
+        "per_condition_Brier": {
+          "rapid": 0.2758308379963431,
+          "slow": 0.26513392528009705,
+          "stand": 0.19942508163106207
+        }
+      },
+      "fit_transform_train_only": {
+        "category_columns": 17,
+        "mask_columns": 216,
+        "numeric_columns": 214,
+        "numeric_unavailable_train": 1,
+        "numeric_unresolved_train": 1
+      },
+      "n_columns": 447
+    },
+    "RED_RAW": {
+      "ET": {
+        "Brier_subject_macro": 0.2079679724739838,
+        "event_sensitivity": 0.8666666666666666,
+        "false_positive_subject_upper_exact_95": 1.0,
+        "false_positive_subjects": 4,
+        "n_subjects": 4,
+        "per_condition_Brier": {
+          "rapid": 0.23187216245062686,
+          "slow": 0.23928472553190988,
+          "stand": 0.1549321672107111
+        }
+      },
+      "LR": {
+        "Brier_subject_macro": 0.1934705428758495,
+        "event_sensitivity": 0.9166666666666666,
+        "false_positive_subject_upper_exact_95": 1.0,
+        "false_positive_subjects": 4,
+        "n_subjects": 4,
+        "per_condition_Brier": {
+          "rapid": 0.21198210283009314,
+          "slow": 0.22968250122163236,
+          "stand": 0.13417459983106242
+        }
+      },
+      "fit_transform_train_only": {
+        "mask_columns": 48,
+        "numeric_columns": 48
+      },
+      "n_columns": 96
+    },
+    "RED_RAW29": {
+      "ET": {
+        "Brier_subject_macro": 0.1981764165171649,
+        "event_sensitivity": 0.8583333333333334,
+        "false_positive_subject_upper_exact_95": 1.0,
+        "false_positive_subjects": 4,
+        "n_subjects": 4,
+        "per_condition_Brier": {
+          "rapid": 0.1815073060724006,
+          "slow": 0.27114110354033505,
+          "stand": 0.14181242108144684
+        }
+      },
+      "LR": {
+        "Brier_subject_macro": 0.17598839034202118,
+        "event_sensitivity": 0.7458333333333333,
+        "false_positive_subject_upper_exact_95": 0.9872585449014338,
+        "false_positive_subjects": 3,
+        "n_subjects": 4,
+        "per_condition_Brier": {
+          "rapid": 0.15053303209449928,
+          "slow": 0.3251226171872562,
+          "stand": 0.0675009876451049
+        }
+      },
+      "fit_transform_train_only": {
+        "category_columns": 18,
+        "mask_columns": 216,
+        "numeric_columns": 213,
+        "numeric_unresolved_train": 3
+      },
+      "n_columns": 447
+    },
+    "constant": {
+      "Brier_subject_macro": 0.25,
+      "event_sensitivity": 1.0,
+      "false_positive_subject_upper_exact_95": 1.0,
+      "false_positive_subjects": 4,
+      "n_subjects": 4,
+      "per_condition_Brier": {
+        "rapid": 0.25,
+        "slow": 0.25,
+        "stand": 0.25
+      }
+    }
+  },
+  "source_checksum_index_sha256": "4456afb1685d6e2133e6a5915b3aff6cf2645c0f46adf23c7ed1763e368be791",
+  "source_doi": "10.13026/C2PC7R",
+  "source_files_verified": 30,
+  "source_license": "ODC-BY-1.0",
+  "status": "PILOT_ONLY_NO_EXTERNAL_COHORT",
+  "total_rows": {
+    "DEV": 66,
+    "HELD": 40
+  }
+}
