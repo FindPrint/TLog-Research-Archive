@@ -1,3 +1,7 @@
+# S112 — Qualification de la validation physique multicapteur
+
+Qualification prospective arrêtée avant les mesures : Paderborn HTTP 503 (accès public temporairement restreint), Lenze sans vibration indépendante documentée, alternative KAIST sans indépendance des spécimens établie. Zéro groupe qualifié, zéro score, aucune réserve consommée. V3.5.0 intacte. [Rapport](../research/S112/README_S112.md) · [Archives](../research/S112/ASSETS.md).
+
 # S111 — Observabilité dynamique et complémentarité adaptative
 
 Réplication locale du marqueur de corrélation, gain conjoint de mesure complémentaire et acquisition adaptative sous contexte valide malgré échecs des 29/contrastes et du contexte erroné. Faisabilité conjointe C8 exacte sous déclarations, puis données réelles NIST avec incertitudes non simultanées. V3.5.0 gelée, aucune référence 4 universelle ni validation physique générale. [Rapport](../research/S111/README_S111.md) · [Archives](../research/S111/ASSETS.md).

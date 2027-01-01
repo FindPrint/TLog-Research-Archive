@@ -1,0 +1,201 @@
+{
+  "acquired_record_count": 0,
+  "actual_held_groups": 0,
+  "actual_qualified_groups": 0,
+  "ci95_upper_fpr_zero_events_all_healthy": 0.39303776899708276,
+  "ci95_upper_fpr_zero_events_held_healthy": 0.7763932022500211,
+  "context": "measured rpm, torque, radial load only as shared context slot; metadata setting separately declared",
+  "context_settings_rpm_Nm_N": {
+    "N09_M07_F10": [
+      900,
+      0.7,
+      1000
+    ],
+    "N15_M01_F10": [
+      1500,
+      0.1,
+      1000
+    ],
+    "N15_M07_F04": [
+      1500,
+      0.7,
+      400
+    ],
+    "N15_M07_F10": [
+      1500,
+      0.7,
+      1000
+    ]
+  },
+  "fit_settings": [
+    "N15_M07_F10",
+    "N09_M07_F10",
+    "N15_M01_F10"
+  ],
+  "group_counts": {
+    "CAL": {
+      "damaged": 8,
+      "healthy": 2,
+      "total": 10
+    },
+    "DEV": {
+      "damaged": 9,
+      "healthy": 2,
+      "total": 11
+    },
+    "HELD": {
+      "damaged": 9,
+      "healthy": 2,
+      "total": 11
+    }
+  },
+  "groups": {
+    "CAL": [
+      {
+        "bearing": "K001",
+        "stratum": "healthy"
+      },
+      {
+        "bearing": "K002",
+        "stratum": "healthy"
+      },
+      {
+        "bearing": "KA08",
+        "stratum": "artificial_or"
+      },
+      {
+        "bearing": "KA05",
+        "stratum": "artificial_or"
+      },
+      {
+        "bearing": "KI03",
+        "stratum": "artificial_ir"
+      },
+      {
+        "bearing": "KI08",
+        "stratum": "artificial_ir"
+      },
+      {
+        "bearing": "KA22",
+        "stratum": "lifetime_or"
+      },
+      {
+        "bearing": "KI21",
+        "stratum": "lifetime_ir"
+      },
+      {
+        "bearing": "KI17",
+        "stratum": "lifetime_ir"
+      },
+      {
+        "bearing": "KB23",
+        "stratum": "lifetime_mixed"
+      }
+    ],
+    "DEV": [
+      {
+        "bearing": "K004",
+        "stratum": "healthy"
+      },
+      {
+        "bearing": "K003",
+        "stratum": "healthy"
+      },
+      {
+        "bearing": "KA01",
+        "stratum": "artificial_or"
+      },
+      {
+        "bearing": "KA09",
+        "stratum": "artificial_or"
+      },
+      {
+        "bearing": "KA07",
+        "stratum": "artificial_or"
+      },
+      {
+        "bearing": "KI05",
+        "stratum": "artificial_ir"
+      },
+      {
+        "bearing": "KA16",
+        "stratum": "lifetime_or"
+      },
+      {
+        "bearing": "KA04",
+        "stratum": "lifetime_or"
+      },
+      {
+        "bearing": "KI04",
+        "stratum": "lifetime_ir"
+      },
+      {
+        "bearing": "KI14",
+        "stratum": "lifetime_ir"
+      },
+      {
+        "bearing": "KB24",
+        "stratum": "lifetime_mixed"
+      }
+    ],
+    "HELD": [
+      {
+        "bearing": "K006",
+        "stratum": "healthy"
+      },
+      {
+        "bearing": "K005",
+        "stratum": "healthy"
+      },
+      {
+        "bearing": "KA06",
+        "stratum": "artificial_or"
+      },
+      {
+        "bearing": "KA03",
+        "stratum": "artificial_or"
+      },
+      {
+        "bearing": "KI01",
+        "stratum": "artificial_ir"
+      },
+      {
+        "bearing": "KI07",
+        "stratum": "artificial_ir"
+      },
+      {
+        "bearing": "KA30",
+        "stratum": "lifetime_or"
+      },
+      {
+        "bearing": "KA15",
+        "stratum": "lifetime_or"
+      },
+      {
+        "bearing": "KI18",
+        "stratum": "lifetime_ir"
+      },
+      {
+        "bearing": "KI16",
+        "stratum": "lifetime_ir"
+      },
+      {
+        "bearing": "KB27",
+        "stratum": "lifetime_mixed"
+      }
+    ]
+  },
+  "held_shift_setting": "N15_M07_F04",
+  "mode": "DESCRIPTIVE_IF_ACCESS_RESTORED",
+  "nominal_current_and_vibration_rate_hz": 64000,
+  "nominal_duration_s": 4,
+  "nominal_repeats_per_setting": 20,
+  "nominal_total_records": 2560,
+  "qualified_measurements": 0,
+  "reporting": "class-balanced Brier grouped by bearing; no pooled frame inference; actual channels and units to be qualified before any score",
+  "schema": "s112-a-metadata-plan-v1",
+  "scored_groups": 0,
+  "seed": "TLog-S112-A-meta-v1-2027-01-01",
+  "source_status": "BLOCKED_OFFICIAL_DOWNLOAD_503",
+  "target": "healthy_vs_damage_already_present; not incident/event onset"
+}

@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.5.0 (S110, contrats conditionnels C8, non promue physiquement). Dernière campagne calculée : S111. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.5.0 (S110, contrats conditionnels C8, non promue physiquement). Dernière campagne calculée : S111 ; S112 documentée (qualification, aucun score). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **V3.4.2 candidate technique (S95, non promue) :** [Fichier .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py) · [Guide](research/S95/D/GUIDE_V342_FR.md) · [Rapport S95](research/S95/README_S95.md).
 
@@ -14,6 +14,10 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S112 — Qualification de la validation physique multicapteur
+
+Qualification prospective arrêtée avant les mesures : Paderborn HTTP 503 (accès public temporairement restreint), Lenze sans vibration indépendante documentée, alternative KAIST sans indépendance des spécimens établie. Zéro groupe qualifié, zéro score, aucune réserve consommée. V3.5.0 intacte. [Rapport S112](research/S112/README_S112.md) · [Archives](research/S112/ASSETS.md).
 
 ## S111 — Observabilité dynamique et complémentarité adaptative
 
