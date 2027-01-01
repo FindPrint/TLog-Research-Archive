@@ -1,0 +1,106 @@
+{
+  "datacite": {
+    "alternateIdentifiers": [],
+    "publisher": "Dryad",
+    "relatedIdentifiers": [
+      {
+        "relatedIdentifier": "10.1126/science.1219805",
+        "relatedIdentifierType": "DOI",
+        "relationType": "IsCitedBy"
+      }
+    ],
+    "rightsList": [
+      {
+        "rights": "Creative Commons Zero v1.0 Universal",
+        "rightsIdentifier": "cc0-1.0",
+        "rightsIdentifierScheme": "SPDX",
+        "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/"
+      }
+    ],
+    "url": "https://datadryad.org/dataset/doi:10.5061/dryad.p2481134"
+  },
+  "dryad": {
+    "curationStatus": "Published",
+    "identifier": "doi:10.5061/dryad.p2481134",
+    "lastModificationDate": "2020-06-24",
+    "license": "https://spdx.org/licenses/CC0-1.0.html",
+    "publicationDate": "2012-06-01",
+    "relatedWorks": [
+      {
+        "identifier": "https://doi.org/10.1126/science.1219805",
+        "identifierType": "DOI",
+        "relationship": "primary_article"
+      }
+    ],
+    "storageSize": 484538,
+    "title": "Data from: Generic indicators for loss of resilience before a tipping point leading to population collapse",
+    "versionNumber": 1,
+    "visibility": "public"
+  },
+  "files": [
+    {
+      "digest": "3891af7573f1afa105d9bc1ce9f03f1b",
+      "digestType": "md5",
+      "link": "https://datadryad.org/api/v2/files/25335/download",
+      "mimeType": "application/zip",
+      "path": "data_bifurcation.zip",
+      "size": 29564
+    },
+    {
+      "digest": "767999edac38d5d607984205b64f3a02",
+      "digestType": "md5",
+      "link": "https://datadryad.org/api/v2/files/25339/download",
+      "mimeType": "application/zip",
+      "path": "data_indicator.zip",
+      "size": 19426
+    },
+    {
+      "digest": "ae0c8e194b26549f8375950c5e4279d1",
+      "digestType": "md5",
+      "link": "https://datadryad.org/api/v2/files/25337/download",
+      "mimeType": "application/zip",
+      "path": "data_saltshock.zip",
+      "size": 2772
+    },
+    {
+      "digest": "2a45c1666eca354ab31d3f3c68e8eb99",
+      "digestType": "md5",
+      "link": "https://datadryad.org/api/v2/files/25336/download",
+      "mimeType": "application/pdf",
+      "path": "README_for_data_bifurcation.pdf",
+      "size": 108194
+    },
+    {
+      "digest": "2a45c1666eca354ab31d3f3c68e8eb99",
+      "digestType": "md5",
+      "link": "https://datadryad.org/api/v2/files/25340/download",
+      "mimeType": "application/pdf",
+      "path": "README_for_data_indicator.pdf",
+      "size": 108194
+    },
+    {
+      "digest": "2a45c1666eca354ab31d3f3c68e8eb99",
+      "digestType": "md5",
+      "link": "https://datadryad.org/api/v2/files/25338/download",
+      "mimeType": "application/pdf",
+      "path": "README_for_data_saltshock.pdf",
+      "size": 108194
+    },
+    {
+      "digest": "2a45c1666eca354ab31d3f3c68e8eb99",
+      "digestType": "md5",
+      "link": "https://datadryad.org/api/v2/files/25341/download",
+      "mimeType": "application/pdf",
+      "path": "README.txt",
+      "size": 108194
+    }
+  ],
+  "retrieval": {
+    "author_pdf_direct_http": 503,
+    "dryad_readme_http": 401,
+    "note": "The Dryad metadata and file listing endpoints were HTTP success; the explicitly advertised README download route required authentication. Zenodo public title API was forbidden; no official independent mirror identified. Public indexed author PDF text was accessible.",
+    "raw_file_count_verified": 0,
+    "zenodo_title_api_http": 403
+  }
+}

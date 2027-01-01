@@ -1,3 +1,7 @@
+# S115 — 1er janvier 2027
+
+Pont conditionnel entre retour temporel et spatial, D/a, TLog et dimensions critiques 2/4/6 selon le moment. 540 requêtes des 29 champs, 111 batteries uniques, alias exacts et conflits de support; qualification réelle levure/élasticité/écologie, aucune validation universelle. V3.5.0 intacte. [Rapport S115](research/S115/README_S115.md) · [Archives](research/S115/ASSETS.md).
+
 # S114 — 1er janvier 2027
 
 Duel à variables égales sur 115 transitions NASA déjà consultées, puis pilote indépendant Oxford (56 DEV / 54 HELD, 4/4 cellules). Les 29 battent les résumés sélectionnés à K8 sur Oxford mais pas le contexte seul. Distinguer CSD-SPECTRAL (densité croisée) et CSD-SLOW (ralentissement critique) ; contrôle 1 008 batteries et alias exact PHYS/FILTER non identifiable. V3.5.0 intacte. [Rapport S114](research/S114/README_S114.md) · [Archives](research/S114/ASSETS.md).

@@ -1,0 +1,11 @@
+{
+ "campaign":"S115-B",
+ "source_doi":"10.5287/bodleian:RyGXnqJGk",
+ "paper_doi":"10.1038/nphys3915",
+ "source_sha256":"72fc416372649453ead23eb3993d975162ece895e7c8730a22af2361df377803",
+ "frozen_before_numeric_outcomes":true,
+ "eligibility":{"minimum_independent_specimens":12,"minimum_independent_materials":3,"fixed_physical_window_points":[32,64,128],"require_clock":"actual regularly spaced frames; no interpolation","require_separate_recovery":"independent perturbation relaxation or measured stiffness response, not snap delay fitted from same trajectory","require_external_reserve":true},
+ "design":"5 strips, PET1, PET2 (Fig3), PET3, steel1, steel2; 3 repeated runs per setting; all regarded clustered by strip; materials only two. No random window split. Primary no-go if eligibility fails. C1–C8 and all 29 named estimands retained as NOT_EVALUATED when support fails; no interpolated/aggregated substitute, no reference4. Structural audit cadence, trajectory length, physical window coverage, first recorded fold-point then tracked displacements; no battery before event with known release clock and endpoint-independent target.",
+ "secondary_descriptive":"Fig4 dimensionless source tables only, independent physical control Delta mu and derived delay t_snap/t_star; leave-one-strip-out predictive log-MAE and log-RMSE for common intercept-only, fixed -1/4 fold power, free-power slope, fixed -1/2 alternative. No tuning or outcome-based exclusions. Nonpositive/non-finite explicitly refused, no imputation. Compare within strip rank correlation and range of independent groups. No confirmatory statistics or clinical claim. Do not duplicate Fig3 in S5. Source license permits noncommercial private research; no source files or per-row results published. Aggregate only. Exact rerun JSON.",
+ "limits":"snap delay near fold is not stationary OU recovery, not a critical slowing down detector, and not direct evidence of reference4 or universal TLog. Release time and endpoint fit reuse trajectory; not an independently ascertained target for 29 features."
+}

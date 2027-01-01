@@ -1,0 +1,55 @@
+{
+  "C1": [
+    "paper-reported return/extinction responses; individual endpoints not verified"
+  ],
+  "C2": "REFUSE_29_TEMPORAL_SUPPORT",
+  "C3": "REFUSE_29_TEMPORAL_SUPPORT",
+  "C4": [
+    "paper-reported variance, CV, correlation time and independently described salt shock; no new estimate"
+  ],
+  "C5": "REFUSE_29_TEMPORAL_SUPPORT",
+  "C6": "REFUSE_29_TEMPORAL_SUPPORT",
+  "C7": "NOT_QUALIFIED_NO_RAW_SIGNALS",
+  "C8": "NOT_QUALIFIED_RAW_SUPPORT_AUTH_AND_IDENTIFICATION",
+  "cross_sectional_battery_executed": false,
+  "metadata_file_count": 7,
+  "metadata_reported_bytes": 484538,
+  "paper_reported_support_and_arithmetic_only": {
+    "adjacent_pairs_per_culture": 4,
+    "cultures_per_condition_min_reported": 46,
+    "days_per_culture_reported": 5,
+    "f3_min_points_per_temporal_trace_protocol": 40,
+    "independent_groups_verified_from_raw": null,
+    "minimum_population_day_measurements_if_complete": 230,
+    "minimum_within_population_pairs_if_complete": 184,
+    "qualified_29_estimator_temporal_traces_on_reported_fluctuation_support": 0
+  },
+  "primary_independent_numeric_validation": null,
+  "protocol_sha256": "de202e1e6acfb25ea4eb5568174b5e509bdc381d613f569d0e8bd04b4da90ba2",
+  "raw_file_count_verified": 0,
+  "reference4": "NOT_TESTABLE",
+  "scope": "source qualification and source-reported aggregates only; no new biological statistical test",
+  "source_reported_not_recomputed": {
+    "autocorrelation_time_change_days": "less than 2 to more than 7",
+    "bifurcation_dilution_factor_count_reported": 8,
+    "bistability_dilution_factors_reported": [
+      500,
+      1600
+    ],
+    "conditions_dilution_factors_saltshock": [
+      250,
+      500,
+      750,
+      825
+    ],
+    "direct_relaxation": "authors report increasing fitted exponential return time (Supplementary Fig S5)",
+    "population_fluctuations_cv_increase": "more than fourfold",
+    "population_fluctuations_sd_increase": "more than twofold",
+    "salt_shock_NaCl_g_L": 30,
+    "shock_day": 5,
+    "shock_duration_days": 1,
+    "skewness_systematic_change": "not reported"
+  },
+  "status": "BLOCKED_AUTHENTICATED_RAW_DATA_AND_SHORT_REPORTED_TEMPORAL_SUPPORT",
+  "temporal_battery_29_executed": false
+}

@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — research laboratory
 
+**S115 — Spatiotemporal recovery and conditional critical dimensions.** Exact recovery and log-ratio identities, moment-dependent thresholds, 29-field support audit; real yeast/elastic/spatial data qualification only. V3.5.0 unchanged. [Report (FR)](research/S115/README_S115.md) · [Evidence](research/S115/ASSETS.md).
+
 **S114 — Matched feature budgets and critical slowing down.** Retrospective NASA tool-wear duel; independent Oxford 4 DEV/4 HELD cell method pilot, no model transfer; 29 outperform selected classical summaries at K8, not context alone. Critical-slowing-down proxies distinguished from cross-spectral density; exact physical/filter alias. V3.5.0 unchanged. [Report (FR)](research/S114/README_S114.md) · [Evidence](research/S114/ASSETS.md).
 
 **S113 — Real tool-wear pilot.** 115 consecutive measured pairs, 7 DEV/8 HELD tool sets, 2,286 batteries; no joint incremental gain from 29 fields (0/2 gates). Cross-spectral-density supplement exploratory after reserve inspection. No monolith change. [Report (FR)](research/S113/README_S113.md) · [Evidence](research/S113/ASSETS.md).
