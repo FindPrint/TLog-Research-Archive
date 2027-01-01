@@ -1,3 +1,7 @@
+# S107 — disponibilité
+
+UCI hydraulique DOI 10.24432/C5CW21, UCI OptDigits DOI 10.24432/C50P49 et PhysioNet PPG v1.1.0 DOI 10.13026/jpan-6n92 : données réelles, recettes de téléchargement et conversion CSV locales; seules preuves et agrégats autorisés, aucune image individuelle, aucun signal individuel, aucun profil ni modèle sérialisé redistribué. A est synthétique. [Rapport S107](research/S107/README_S107.md) · [Archives](research/S107/ASSETS.md).
+
 # S106 — disponibilité
 
 GE71 v1.0.0, DOI 10.13026/m40k-4758 : qualification documentaire, 31 acquisitions actives distinctes et huit en-têtes déterminés par gel, aucun signal individuel analysé. Recette locale et exemple CSV fictif. A–C sont synthétiques; archives intégrales, scripts, résultats négatifs et rejeux en release. Aucune donnée individuelle redistribuée. [Rapport S106](research/S106/README_S106.md) · [Archives](research/S106/ASSETS.md).

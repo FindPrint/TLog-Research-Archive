@@ -1,0 +1,13 @@
+{
+  "compared": "results.json versus full recomputation from official source and refitted 32 models",
+  "no_test_retuning": true,
+  "replay_sha256": "fd0eb6c746308eca64b3af3205e133571fadc14d601d27b6fc68d8789ccf0c92",
+  "result_sha256": "fd0eb6c746308eca64b3af3205e133571fadc14d601d27b6fc68d8789ccf0c92",
+  "results_exact_replay": true,
+  "test_csv": {
+    "assertions": 8,
+    "status": "PASS",
+    "synthetic_only": true
+  },
+  "train_seal_sha256": "4578dd6f654c4da3a4cd8e0954324f3d99e0975e7392f356294306c69087ad89"
+}

@@ -1,3 +1,7 @@
+# S107 — 1er janvier 2027
+
+Ablations géométriques avec comparateur non linéaire renforcé (180 mondes), puis observations réelles hydraulique, images de chiffres et PPG multi-sites. Les gains locaux ne se confirment pas conjointement dans les deux modèles sur les réserves, et la chronologie demeure nécessaire pour certaines orientations. Aucun changement logiciel ni validation universelle de 4. [Rapport S107](research/S107/README_S107.md) · [Archives](research/S107/ASSETS.md). Aucun changement logiciel ; aucune donnée individuelle redistribuée.
+
 # S106 — 1er janvier 2027
 
 Atlas géométrique non ordonné 1D–10D; trois lectures temporelle, transversale et conjointe sur nouveaux mécanismes; étalons indépendants et référence apparente; qualification GE71 arrêtée avant signal. Gain géométrique local confirmé dans le générateur stipulé, sans avantage universel des 29 ni validation de 4; V3.4.6 gelée. [Rapport S106](research/S106/README_S106.md) · [Archives](research/S106/ASSETS.md). Aucun changement logiciel ; aucune donnée individuelle redistribuée.

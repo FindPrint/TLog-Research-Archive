@@ -1,0 +1,23 @@
+{
+  "header_merkle_sha256": "d75150c7a18c841cd463cf9d830aef28a1e136eacd88cd9ffad0f4d2ff8f0e40",
+  "headers_qualified": 66,
+  "records": 66,
+  "records_sha256": "0f142277c6ba294cb7af2318fa0671618b37e89df97e1a9cb41440ed595f3cf4",
+  "splits": {
+    "CAL": {
+      "complete_subjects": 4,
+      "headers_qualified": 12,
+      "records": 12
+    },
+    "DEV": {
+      "complete_subjects": 10,
+      "headers_qualified": 30,
+      "records": 30
+    },
+    "HELD": {
+      "complete_subjects": 8,
+      "headers_qualified": 24,
+      "records": 24
+    }
+  }
+}

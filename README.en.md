@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — research laboratory
 
+**S107 — Geometric replication and real observations.** Geometric ablations with a stronger nonlinear comparator (180 worlds), followed by real hydraulic, static digit-image and multisite PPG benchmarks. No jointly confirmed incremental geometric gain across both models on held sets; chronology remains necessary for certain directional distinctions. V3.4.6 unchanged; no universal reference-4 validation. [Report (FR)](research/S107/README_S107.md) · [Evidence](research/S107/ASSETS.md). V3.4.6 remains frozen.
+
 **S106 — Transverse geometry and dynamics.** Direct unordered geometry atlas in dimensions 1–10, three temporal/transverse/joint views, independent calibration standards and apparent reference, and GE71 qualification stopped before waveforms. Local geometric gain in the stipulated generator, no universal 29-field or reference-4 validation; V3.4.6 frozen. [Report (FR)](research/S106/README_S106.md) · [Evidence](research/S106/ASSETS.md). V3.4.6 remains frozen.
 
 **S105 — External validation and observation identifiability.** CVES qualification stopped before waveforms (unqualified event markers/calibration); signed and transverse observation tests in 172 synthetic worlds; matched-budget acquisition and conditional nulls; and a stipulated Gaussian spectral threshold R=2p. No general incremental benefit from the 29 estimators, no universal reference-4 validation, and V3.4.6 remains frozen. [Report (FR)](research/S105/README_S105.md) · [Evidence](research/S105/ASSETS.md). V3.4.6 remains frozen.

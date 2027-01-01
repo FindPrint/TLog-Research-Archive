@@ -1,0 +1,23 @@
+{
+  "audit": {
+    "assertions": 2743146,
+    "decoded_ranges": 198,
+    "features_replayed_exact": 27,
+    "pass": true,
+    "scope": "same human study, independent decoder and numerical audit; no external clinical validation"
+  },
+  "decoder_synthetic": {
+    "assertions": 36946,
+    "fixture_sha256": "eaa37c097bddbe657c5ae2cc0bf5825a22741b30b60910771a14d54f3ca3c07e",
+    "pass": true,
+    "synthetic_only": true
+  },
+  "exact_full_model_refit": true,
+  "full_source_checksum_verified": false,
+  "preheld_seal_sha256": "7a8e44d72cefdeeac5e5aaac5e4f899bd6fe14d528ea99892aba25770f6e7310",
+  "result_sha256": "9a9267fcac33cb054820860ca66644cdef18fc9136aa58bcaa6f54086e8b2a04",
+  "source_partial_range_hashes": {
+    "held": "2eb6960b52e8c785b41a5e509a214e664c190ab31b6b2998ed406e76c062bb5c",
+    "preheld": "82988bb4aa71f3dc17342671294dc46aeffb891988a86b3061122d94ff3c0245"
+  }
+}
