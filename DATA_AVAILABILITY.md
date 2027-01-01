@@ -1,3 +1,7 @@
+# S106 — disponibilité
+
+GE71 v1.0.0, DOI 10.13026/m40k-4758 : qualification documentaire, 31 acquisitions actives distinctes et huit en-têtes déterminés par gel, aucun signal individuel analysé. Recette locale et exemple CSV fictif. A–C sont synthétiques; archives intégrales, scripts, résultats négatifs et rejeux en release. Aucune donnée individuelle redistribuée. [Rapport S106](research/S106/README_S106.md) · [Archives](research/S106/ASSETS.md).
+
 # S105 — disponibilité
 
 CVES v1.0.0 (DOI 10.13026/C2DW96) : qualification documentaire, aucun signal humain téléchargé ni analysé. Effectif éligible inconnu. Recette de récupération des métadonnées et conversion CSV locale facultative, exemple fictif uniquement. Les études B–D sont synthétiques et leurs scripts, gels, agrégats et résultats négatifs sont dans les archives publiques. Aucun enregistrement individuel redistribué. [Rapport S105](research/S105/README_S105.md) · [Archives](research/S105/ASSETS.md).

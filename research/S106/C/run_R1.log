@@ -1,0 +1,71 @@
+{
+  "n_worlds": 1080,
+  "summary": {
+    "COARSE_DECLARED": {
+      "R0_rule": {
+        "n": 360,
+        "true_retained": 329,
+        "unique_true": 276,
+        "unique_wrong": 0,
+        "ambiguous": 53,
+        "empty": 31
+      },
+      "R1_union": {
+        "n": 360,
+        "true_retained": 360,
+        "unique_true": 295,
+        "unique_wrong": 0,
+        "ambiguous": 65,
+        "empty": 0
+      },
+      "new_nonempty_from_polarity_refusal": 31,
+      "equal_sets": 329
+    },
+    "NOMINAL": {
+      "R0_rule": {
+        "n": 360,
+        "true_retained": 360,
+        "unique_true": 360,
+        "unique_wrong": 0,
+        "ambiguous": 0,
+        "empty": 0
+      },
+      "R1_union": {
+        "n": 360,
+        "true_retained": 360,
+        "unique_true": 360,
+        "unique_wrong": 0,
+        "ambiguous": 0,
+        "empty": 0
+      },
+      "new_nonempty_from_polarity_refusal": 0,
+      "equal_sets": 360
+    },
+    "HIDDEN_STANDARD_BIAS": {
+      "R0_rule": {
+        "n": 360,
+        "true_retained": 0,
+        "unique_true": 0,
+        "unique_wrong": 237,
+        "ambiguous": 0,
+        "empty": 123
+      },
+      "R1_union": {
+        "n": 360,
+        "true_retained": 0,
+        "unique_true": 0,
+        "unique_wrong": 237,
+        "ambiguous": 0,
+        "empty": 123
+      },
+      "new_nonempty_from_polarity_refusal": 0,
+      "equal_sets": 360
+    }
+  },
+  "gates": {
+    "R1_G1": true,
+    "R1_G2": true,
+    "R1_G3": true,
+    "R1_G4": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+ "id":"S106-C-R1",
+ "parent":"S106-C-R0; all original results and G5 failure preserved",
+ "motivation":"R0 returns empty candidate set whenever polarity is ambiguous, although either sign can be feasible under a declared coarse measurement bound. Distinguish true incompatibility from set-valued uncertainty.",
+ "preheld":"Fresh seed and criteria frozen before R1 simulation",
+ "seed":106031727,
+ "dimensions":[1,2,3,4,5,6,7,8,9,10],
+ "refs":[2,4,6],
+ "replicates":12,
+ "arms":["COARSE_DECLARED","NOMINAL","HIDDEN_STANDARD_BIAS"],
+ "t":[0.2,0.6,1.4,2.3],
+ "algorithm":"Union feasible (D,R) across all p in {-1,+1} compatible with standards; do not force sign. A unique pair may be retained only when the union is singleton.",
+ "gates":{"R1_G1":"Coarse declared: true pair included for every world, zero wrong exclusive","R1_G2":"Coarse declared: at least one R0 polarity refusal resolves as nonempty union; record coverage/abstention separately","R1_G3":"Nominal R1/R0 candidate sets identical for every world","R1_G4":"Hidden transfer bias: zero false exclusives (expected to fail; retained)"},
+ "fitting":"No learned parameters; analytic contract and thresholds unchanged except union of feasible polarities. Fresh worlds only; no R0 re-interpretation as independent data."
+}

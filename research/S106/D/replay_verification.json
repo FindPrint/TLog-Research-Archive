@@ -1,0 +1,23 @@
+{
+  "archive_extracted_replay_exact": true,
+  "checks": {
+    "audit": {
+      "equal": true,
+      "initial_sha256": "a46ad0f94eb89bafffff03b912646216afe4c15eb30cd3a04689043224d4aa40",
+      "official_refetch_sha256": "a46ad0f94eb89bafffff03b912646216afe4c15eb30cd3a04689043224d4aa40"
+    },
+    "qualification": {
+      "equal": true,
+      "initial_sha256": "ba4dd26b3afbf4119e5110712a12b424db8895e6f0392f3f6bfeded855712aab",
+      "official_refetch_sha256": "ba4dd26b3afbf4119e5110712a12b424db8895e6f0392f3f6bfeded855712aab"
+    },
+    "synthetic_csv_tests": {
+      "equal": true,
+      "initial_sha256": "b7c160af9701b3063b057ea19eaf931bc28906f4e905746325242d257e61d48c",
+      "replay_sha256": "b7c160af9701b3063b057ea19eaf931bc28906f4e905746325242d257e61d48c"
+    }
+  },
+  "metadata_refetched_officially": true,
+  "no_waveforms_downloaded": true,
+  "same_fixed_document_and_header_sample_not_independent_cohort": true
+}
