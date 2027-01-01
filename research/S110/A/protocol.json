@@ -1,0 +1,53 @@
+{
+  "criteria": {
+    "all_prespecified_oracle_tests": "exact",
+    "claims": "no inferred finite node exactness, independence, bounds, physical regime, null calibration or prediction. Not a physical experiment.",
+    "invalid_cases": "named refusal, no numeric values or future values echoed",
+    "report_json": "strict JSON, deterministic exact replay"
+  },
+  "design": {
+    "L": "ceil maximum secant slope plus integer 0..3",
+    "comparisons": "BV alone, BV+L; exact intervals, threshold and net/local/global sign and tension bounds; endpoints attainable, neighboring outer integers infeasible",
+    "enumeration_grid": "all integers -20..20, independent refined-partition variation and secant feasibility oracle; endpoints guaranteed integer by construction",
+    "invariance": "translate t +11, scale t 2 and L/2; translate x and threshold +7; reflect x and threshold; reverse t via t->-t and descending rows reversed; raw binary64 vs exact decimal declarations tested separately",
+    "node_count": 4,
+    "node_time_step": "integer 2..5, strict increasing",
+    "node_value": "integer in [-5,5]",
+    "query_t": "integer strict interior of each of three cells, and exact knot query",
+    "thresholds": [
+      -2,
+      0,
+      2
+    ],
+    "variation_slack": "2 times integer 0..7"
+  },
+  "frozen_before_numerical_tests": true,
+  "groups": {
+    "DEV": {
+      "n": 48,
+      "seed": 85102201
+    },
+    "HELD": {
+      "n": 384,
+      "seed": 85102202
+    }
+  },
+  "mandatory_failures": [
+    "malformed top-level, schema/keys, invalid provenance, cutoff/availability, missing/nontrue independence declaration, incomplete L declaration",
+    "malformed nodes and interval-valued nodes, nonstrict nodes, out-of-range probes, size cap, malformed/nonnumeric/nonfinite/scalar-size-limit",
+    "negative bounds, V smaller than minimal variation, L smaller than nodal secant"
+  ],
+  "numeric_edge_cases": [
+    "translated exact scale coordinates above 2^53 retain one-interval resolution",
+    "decoded binary64 duplicate scale coordinate is refused, rather than treated as exact decimal",
+    "large and tiny decimal magnitudes up to declared 4096-bit input cap",
+    "smallest subnormal binary64 and decimal 0.1 exact representational distinction",
+    "rational intermediate bounds not representable in binary64 are serialized without rounding",
+    "zero variation, exact knot, equality-only threshold, nontrivial interval touching threshold",
+    "marginal extrema are not simultaneously certified"
+  ],
+  "revision": "R1, additional direct Python API schema/key strictness after R0 verified. No changes to numerical expressions, reserved groups, design, criteria or original tests; preserve R0 byte-for-byte. Added six non-JSON foreign schema/key rejection cases.",
+  "schema": "s110-a-independent-contract-evaluation-v1",
+  "source": "S109-A exact marginal envelope theorem",
+  "version": "V3.5.0 candidate; S110-A standalone canonical definitions"
+}

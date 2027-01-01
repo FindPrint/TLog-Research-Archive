@@ -1,3 +1,7 @@
+# S110 — Contrats d’observabilité et référence
+
+V3.5.0 R1 candidate logicielle : enveloppe C8 exacte sous bornes externes déclarées, qualification de l’alias des références, atlas signé des 29 champs sans moyenne et vues SVG optionnelles dans la route H8 existante. 294/294 autotests, contrôles et audits indépendants réussis. V3.4.6 et théorie originale préservées ; aucune promotion physique. [Rapport](../research/S110/README_S110.md) · [Archives](../research/S110/ASSETS.md).
+
 # S109 — Tension relative et changement d’échelle
 
 Quatre volets : enveloppes mathématiques de tension à échelles finies, réanalyse descriptive des particules Janus, banc apparié des 29 estimateurs et acquisition transversale, alias exact et qualification physique des références 2–6 (Anderson 4D). Aucun gain conjoint ni sélection empirique de référence universelle ; V3.4.6 et théorie originale intactes. [Rapport](../research/S109/README_S109.md) · [Archives](../research/S109/ASSETS.md).

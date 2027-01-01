@@ -1,0 +1,5 @@
+- Protocole indépendant S110-QA : gel initial protocole.json, 1er janvier 2027 ; test adapters implement exact special cases and contract output fields. Avant les résultats R1, cas extrêmes et miroir F3 ajoutés sans réduire les critères. Tous respectent les classes de stimuli déjà prévues au gel.
+- Précurseur A+B: 7 358 assertions réussies, version concaténée de travail (hors archive et hors promotion).
+- Draft intermédiaire : exécution native redondante interrompue pour ressources (code retour 130), sans résultat scientifique ni logiciel imputé. Candidate R0 distincte a terminé le banc natif complet: 9 144 assertions PASS.
+- R1 : uniquement deux ajustements de lisibilité du rendu SVG par C; analyse AST indépendante ne trouve qu'une définition changée, `_h8_observability_svg`. Rapports API identiques. Validation propre par maths exactes R1, miroir de l'intégration F3 R1 et CLI autonome R1, audit de révision. Les deux versions sont identifiables par SHA.
+- Les options supplémentaires TLOG_QA_PARENT/S110_QA_MODE/S110_QA_BACKEND modifient uniquement les chemins/modes de rejeu; le chemin par défaut natif permet de reproduire le banc R0 avec le même générateur.

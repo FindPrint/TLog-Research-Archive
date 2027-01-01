@@ -1,0 +1,268 @@
+{
+  "candidate_sha256": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be",
+  "checks": {
+    "alias_reparameterization_exact": 225,
+    "calibration_corner_exact": 144,
+    "calibration_sign_exact": 144,
+    "core_estimator_and_qualification_ast_unchanged": 7,
+    "envelope_bounds_exact": 736,
+    "envelope_invalid_bool_avail": 1,
+    "envelope_invalid_dup_t": 1,
+    "envelope_invalid_future": 1,
+    "envelope_invalid_huge_exponent": 1,
+    "envelope_invalid_lip_too_small": 1,
+    "envelope_invalid_no_independence": 1,
+    "envelope_invalid_no_lip_independence": 1,
+    "envelope_invalid_order": 1,
+    "envelope_invalid_provenance_empty": 1,
+    "envelope_invalid_query_outside": 1,
+    "envelope_invalid_schema": 1,
+    "envelope_invalid_uncertain_point": 1,
+    "envelope_invalid_unknown": 1,
+    "envelope_invalid_unresolved_bound": 1,
+    "envelope_invalid_variation_bool": 1,
+    "envelope_invalid_variation_nan": 1,
+    "envelope_invalid_variation_negative": 1,
+    "envelope_invalid_variation_too_small": 1,
+    "envelope_invalid_x_bool": 1,
+    "envelope_valid_conditional": 160,
+    "first_orientation_exact": 736,
+    "fixed_reference_exact": 720,
+    "fixed_reference_sign": 720,
+    "frozen_parent_sha": 1,
+    "future_values_not_echoed_envelope": 1,
+    "future_values_not_echoed_reference": 1,
+    "large_exact_tension_invariance": 8,
+    "large_exact_translation_invariance": 8,
+    "last_orientation_exact": 736,
+    "off_grid_envelope_qualified": 24,
+    "old_top_level_definitions_not_removed": 1,
+    "oracle_exterior_infeasible": 640,
+    "orientation_sign_exact": 736,
+    "other_reference_structure": 3,
+    "reference_alias_exact_declared": 144,
+    "reference_conditional_only": 144,
+    "reference_declarations_unverified": 144,
+    "reference_invalid_availability_bool": 1,
+    "reference_invalid_bound_bool": 1,
+    "reference_invalid_bound_nan": 1,
+    "reference_invalid_future": 1,
+    "reference_invalid_huge": 1,
+    "reference_invalid_lower_upper_inverted": 1,
+    "reference_invalid_negative_dimension": 1,
+    "reference_invalid_schema": 1,
+    "reference_invalid_unknown": 1,
+    "reference_invalid_wrong_structure": 1,
+    "reference_no_calibration_estimand_mismatch": 1,
+    "reference_no_calibration_kind_mismatch": 1,
+    "reference_no_calibration_no_independence": 1,
+    "reference_no_calibration_same_provenance": 1,
+    "reference_no_calibration_unit_mismatch": 1,
+    "reference_no_physical_certificate": 144,
+    "reference_no_selection": 144,
+    "reference_original_unchanged": 144,
+    "registry_all_fields_exact": 1,
+    "subnormal_no_erasure": 1,
+    "theory_and_field_contract_bytes_H8_THEORY_REFERENCE_SHA256": 1,
+    "theory_and_field_contract_bytes_THEORY_ORIGINAL": 1,
+    "theory_and_field_contract_bytes_THEORY_SHA256_PROVIDED": 1,
+    "theory_and_field_contract_bytes_THEORY_SHA256_V14_REF": 1,
+    "theory_and_field_contract_bytes_THEORY_V24": 1,
+    "theory_and_field_contract_bytes_V25_BATTERY_CLASSES": 1,
+    "theory_and_field_contract_bytes_V25_BATTERY_NAMES": 1,
+    "threshold_cert_exact": 736
+  },
+  "details": {
+    "ast": {
+      "added": [
+        "_h8_c8_envelope",
+        "_h8_c8_exact_scalar",
+        "_h8_c8_ratio",
+        "_h8_c8_ref_interval",
+        "_h8_c8_ref_keys",
+        "_h8_c8_ref_packet",
+        "_h8_c8_ref_rational",
+        "_h8_c8_ref_text",
+        "_h8_c8_reference",
+        "_h8_c8_sign",
+        "_h8_observability_attach",
+        "_h8_observability_prepare",
+        "_h8_observability_selftest",
+        "_h8_observability_svg",
+        "_h8_response_atlas"
+      ],
+      "candidate_defs": 408,
+      "changed": [
+        "_h8_svg_pages",
+        "h8_analyze",
+        "h8_cli",
+        "h8_multiflux_analyze",
+        "main",
+        "v25_manifest",
+        "v30_capabilities"
+      ],
+      "parent_defs": 393,
+      "removed": []
+    },
+    "reference_example": {
+      "C7": {
+        "p_value": null,
+        "status": "NO_STATISTICAL_NULL_TEST"
+      },
+      "C8": {
+        "bounds_verified": false,
+        "dimension_verified": false,
+        "external_availability_verified": false,
+        "independence_verified": false,
+        "model_structure_verified": false,
+        "qualification": "DECLARATIONS_ONLY",
+        "unit_conversion_performed": false
+      },
+      "alias": {
+        "all_real_references_aliased": true,
+        "declared_model_structure": "free_log_scale_coefficient",
+        "ell_definition": "ln(b/b0)",
+        "identity": "a*T_R+c*ell = a*T_Rprime+(c+a*(Rprime-R))*ell",
+        "model_provenance": "declared symbolic construction",
+        "physical_identification": "NOT_ESTABLISHED",
+        "scope": "DECLARED_UNRESTRICTED_ADDITIVE_MODEL_ONLY",
+        "status": "REFERENCE_NON_IDENTIFIABLE"
+      },
+      "anchor": {
+        "available_at_exclusive": 96,
+        "bound_status": "declared_external_bound",
+        "bounds": [
+          "7/2",
+          "7/2"
+        ],
+        "estimand": "declared geometry",
+        "independence_declared": true,
+        "kind": "dimension",
+        "provenance": "separate B",
+        "unit": "dimensionless"
+      },
+      "arithmetic": "EXACT_RATIONAL_DECLARATIONS_ONLY",
+      "automatic_calibration_on_target": false,
+      "automatic_substitution_of_4": false,
+      "causal_inference": "NOT_ESTABLISHED",
+      "cutoff_exclusive": 96,
+      "dimension": {
+        "available_at_exclusive": 96,
+        "bound_status": "declared_external_bound",
+        "bounds": [
+          "1/2",
+          "15/4"
+        ],
+        "estimand": "declared geometry",
+        "kind": "dimension",
+        "provenance": "sensor A",
+        "unit": "dimensionless"
+      },
+      "fixed_reference_comparisons": [
+        {
+          "reference": 2,
+          "reference_status": "HYPOTHETICAL_FIXED_REFERENCE_NOT_CERTIFIED",
+          "sign_if_log_scale_negative": "INDETERMINATE",
+          "sign_if_log_scale_positive": "INDETERMINATE",
+          "sign_if_log_scale_zero": "ZERO",
+          "slope_interval": [
+            "-3/2",
+            "7/4"
+          ],
+          "status": "CONDITIONAL_ON_DECLARED_BOUNDS"
+        },
+        {
+          "reference": 3,
+          "reference_status": "HYPOTHETICAL_FIXED_REFERENCE_NOT_CERTIFIED",
+          "sign_if_log_scale_negative": "INDETERMINATE",
+          "sign_if_log_scale_positive": "INDETERMINATE",
+          "sign_if_log_scale_zero": "ZERO",
+          "slope_interval": [
+            "-5/2",
+            "3/4"
+          ],
+          "status": "CONDITIONAL_ON_DECLARED_BOUNDS"
+        },
+        {
+          "reference": 4,
+          "reference_status": "HYPOTHETICAL_FIXED_REFERENCE_NOT_CERTIFIED",
+          "sign_if_log_scale_negative": "POSITIVE",
+          "sign_if_log_scale_positive": "NEGATIVE",
+          "sign_if_log_scale_zero": "ZERO",
+          "slope_interval": [
+            "-7/2",
+            "-1/4"
+          ],
+          "status": "CONDITIONAL_ON_DECLARED_BOUNDS"
+        },
+        {
+          "reference": 5,
+          "reference_status": "HYPOTHETICAL_FIXED_REFERENCE_NOT_CERTIFIED",
+          "sign_if_log_scale_negative": "POSITIVE",
+          "sign_if_log_scale_positive": "NEGATIVE",
+          "sign_if_log_scale_zero": "ZERO",
+          "slope_interval": [
+            "-9/2",
+            "-5/4"
+          ],
+          "status": "CONDITIONAL_ON_DECLARED_BOUNDS"
+        },
+        {
+          "reference": 6,
+          "reference_status": "HYPOTHETICAL_FIXED_REFERENCE_NOT_CERTIFIED",
+          "sign_if_log_scale_negative": "POSITIVE",
+          "sign_if_log_scale_positive": "NEGATIVE",
+          "sign_if_log_scale_zero": "ZERO",
+          "slope_interval": [
+            "-11/2",
+            "-9/4"
+          ],
+          "status": "CONDITIONAL_ON_DECLARED_BOUNDS"
+        }
+      ],
+      "historical_reference": {
+        "status": "HYPOTHESIS_NOT_UNIVERSAL",
+        "value": 4
+      },
+      "independent_calibration": {
+        "anchor_interval": [
+          "7/2",
+          "7/2"
+        ],
+        "anchor_selected": null,
+        "assumptions": [
+          "DECLARED_BOUNDS_ARE_VALID",
+          "SHARED_DIMENSIONLESS_ESTIMAND_IS_COMPARABLE",
+          "EXTERNAL_ANCHOR_IS_INDEPENDENT_AS_DECLARED"
+        ],
+        "automatic_substitution_of_4": false,
+        "candidate_intersection_status": "NO_INTEGER_CANDIDATE_COMPATIBLE",
+        "candidate_intersections": [],
+        "scope": "CARTESIAN_BOUND_SIGN_ONLY_NO_PHYSICAL_CERTIFICATION",
+        "sign_if_log_scale_negative": "INDETERMINATE",
+        "sign_if_log_scale_positive": "INDETERMINATE",
+        "sign_if_log_scale_zero": "ZERO",
+        "slope_interval": [
+          "-3",
+          "1/4"
+        ],
+        "status": "CONDITIONAL_ON_DECLARED_BOUNDS"
+      },
+      "physical_qualification": "NOT_ESTABLISHED",
+      "prediction_validated": false,
+      "reasons": [],
+      "reference_4_unchanged": true,
+      "schema": "tlog-h8-reference-identifiability-result-v1",
+      "status": "AVAILABLE_CONDITIONAL"
+    },
+    "unexpected_old_ast_changes_requiring_explanation": [
+      "v25_manifest",
+      "v30_capabilities"
+    ]
+  },
+  "failures": [],
+  "parent_sha256": "1d2e15c6c97559083a6dd50e5cf5cfb5cedd947bbaafd8905038df4a4f4f9cbb",
+  "protocol_sha256": "c9e80fff68bf17165f8f418424e2c4470ef409d560ea932f20892bd65cbcc912",
+  "status": "PASS",
+  "total_assertions": 7394
+}

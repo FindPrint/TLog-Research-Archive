@@ -1,3 +1,7 @@
+# S110 — disponibilité
+
+Tests mathématiques exacts et fixtures synthétiques ; exemples, code et résultats sont archivés en releases distinctes du .py opérationnel. Aucune nouvelle donnée empirique ou humaine individuelle. Les révisions de travail et les originaux sont conservés sans écrasement. [Rapport S110](research/S110/README_S110.md) · [Archives](research/S110/ASSETS.md).
+
 # S109 — disponibilité
 
 Les données synthétiques intégrales et les tableaux physiques dérivés sont disponibles dans les ZIP. Les originaux tiers CC BY 4.0 d’Edinburgh et Zenodo sont vérifiés, référencés et conservés séparément dans la sauvegarde privée ; aucune donnée de source non qualifiée ni donnée humaine individuelle n’est redistribuée. [Rapport S109](research/S109/README_S109.md) · [Archives](research/S109/ASSETS.md).

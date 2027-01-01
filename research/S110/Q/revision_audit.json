@@ -1,0 +1,47 @@
+{
+  "checks": {
+    "R0_R1_API_exact": 1,
+    "R1_cli_no_overwrite_existing": 1,
+    "R1_cli_no_overwrite_folder": 1,
+    "R1_cli_no_overwrite_input": 1,
+    "R1_cli_no_overwrite_symlink": 1,
+    "R1_cli_report_matches": 2,
+    "R1_cli_success": 2,
+    "R1_marginality_status_unchanged": 1,
+    "R1_only_SVG_AST_changed": 1,
+    "R1_original_theory_preserved": 1,
+    "R1_registry_identical": 1,
+    "R1_same_definitions": 1,
+    "R1_source_unchanged": 4,
+    "R1_svg_byte_replay": 6,
+    "R1_svg_manifest_replay": 1,
+    "R1_svg_marginality_visible": 1,
+    "R1_svg_path_and_hash": 6,
+    "R1_svg_report_hash": 1,
+    "R1_svg_xml_and_no_remote_or_active": 6,
+    "R1_verify_extensions_static_verified": 1,
+    "R1_verify_ok": 1,
+    "R1_verify_registry_verified": 1,
+    "R1_verify_sections_verified": 1,
+    "R1_verify_theory_verified": 1
+  },
+  "details": {
+    "R0_sha256": "9588b8a573b4c91b7a947d1c792b0e385074dacc46a2c3e5a6eb0d767087f908",
+    "R1_figures": 6,
+    "R1_sha256": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be",
+    "changed_defs": [
+      "_h8_observability_svg"
+    ],
+    "verification": {
+      "extensions_static_verified": true,
+      "monolith_sha256": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be",
+      "registry_verified": true,
+      "sections_verified": true,
+      "theory_verified": true,
+      "version": "3.5.0-candidate-s110-c8-observability"
+    }
+  },
+  "failures": [],
+  "status": "PASS",
+  "total_assertions": 44
+}

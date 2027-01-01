@@ -1,0 +1,42 @@
+{
+  "available_at_exclusive": 64,
+  "coordinate_definition": "declared log scale",
+  "coordinate_provenance": "external coordinate grid",
+  "lipschitz_bound": 2,
+  "lipschitz_independence_declared": true,
+  "lipschitz_provenance": "independent synthetic Lipschitz certificate",
+  "points": [
+    {
+      "t": 0,
+      "x": 0
+    },
+    {
+      "t": 2,
+      "x": 2
+    },
+    {
+      "t": 4,
+      "x": 1
+    }
+  ],
+  "queries": [
+    {
+      "t": 1,
+      "threshold": 1
+    },
+    {
+      "t": 3,
+      "threshold": 1
+    },
+    {
+      "t": 4,
+      "threshold": 1
+    }
+  ],
+  "schema": "tlog-h8-c8-envelope-v1",
+  "value_definition": "relative log observable",
+  "value_provenance": "externally supplied exact nodal values",
+  "variation_bound": 5,
+  "variation_independence_declared": true,
+  "variation_provenance": "external variation certificate, test only"
+}

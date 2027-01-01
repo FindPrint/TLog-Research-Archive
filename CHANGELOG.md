@@ -1,3 +1,7 @@
+# S110 — 1er janvier 2027
+
+V3.5.0 R1 candidate logicielle : enveloppe C8 exacte sous bornes externes déclarées, qualification de l’alias des références, atlas signé des 29 champs sans moyenne et vues SVG optionnelles dans la route H8 existante. 294/294 autotests, contrôles et audits indépendants réussis. V3.4.6 et théorie originale préservées ; aucune promotion physique. [Rapport S110](research/S110/README_S110.md) · [Archives](research/S110/ASSETS.md). Modification logicielle conditionnelle et opt-in ; aucune donnée individuelle redistribuée. Les 29 et la théorie originale sont inchangés.
+
 # S109 — 1er janvier 2027
 
 Quatre volets : enveloppes mathématiques de tension à échelles finies, réanalyse descriptive des particules Janus, banc apparié des 29 estimateurs et acquisition transversale, alias exact et qualification physique des références 2–6 (Anderson 4D). Aucun gain conjoint ni sélection empirique de référence universelle ; V3.4.6 et théorie originale intactes. [Rapport S109](research/S109/README_S109.md) · [Archives](research/S109/ASSETS.md). Aucun changement logiciel ; aucune donnée individuelle redistribuée.

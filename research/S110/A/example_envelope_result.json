@@ -1,0 +1,293 @@
+{
+  "C7": {
+    "p_value": null,
+    "status": "NOT_CALIBRATED_DECLARED_ENVELOPE"
+  },
+  "C8": {
+    "external_availability_verified": false,
+    "independence_verified": false,
+    "node_exactness_verified": false,
+    "physical_bounds_verified": false,
+    "physical_scale_verified": false,
+    "qualification": "DECLARED_CONDITIONAL_MATHEMATICAL_ONLY",
+    "uncertainty_calibrated": false
+  },
+  "automatic_dimension_construction": false,
+  "causal_inference": "NOT_ESTABLISHED",
+  "class_aggregation": "NONE",
+  "declarations": {
+    "available_at_exclusive": 64,
+    "coordinate_definition": "declared log scale",
+    "coordinate_kind": "EXTERNALLY_DECLARED_LOG_SCALE",
+    "coordinate_provenance": "external coordinate grid",
+    "lipschitz_independence_declared": true,
+    "lipschitz_provenance": "independent synthetic Lipschitz certificate",
+    "scope": "MARGINAL_EXACT_FEASIBILITY_UNDER_DECLARED_BOUNDS",
+    "value_definition": "relative log observable",
+    "value_kind": "EXTERNALLY_DECLARED_EXACT_RELATIVE_LOG_OBSERVABLE",
+    "value_provenance": "externally supplied exact nodal values",
+    "variation_independence_declared": true,
+    "variation_provenance": "external variation certificate, test only"
+  },
+  "declared_lipschitz_bound": {
+    "denominator": "1",
+    "numerator": "2"
+  },
+  "declared_variation_bound": {
+    "denominator": "1",
+    "numerator": "5"
+  },
+  "joint_extrema_certified": false,
+  "minimum_variation": {
+    "denominator": "1",
+    "numerator": "3"
+  },
+  "net_tension": {
+    "sign": "STRICTLY_POSITIVE",
+    "value": {
+      "denominator": "1",
+      "numerator": "1"
+    }
+  },
+  "physical_qualification": "NOT_ESTABLISHED",
+  "points": [
+    {
+      "t": {
+        "denominator": "1",
+        "numerator": "0"
+      },
+      "x": {
+        "denominator": "1",
+        "numerator": "0"
+      }
+    },
+    {
+      "t": {
+        "denominator": "1",
+        "numerator": "2"
+      },
+      "x": {
+        "denominator": "1",
+        "numerator": "2"
+      }
+    },
+    {
+      "t": {
+        "denominator": "1",
+        "numerator": "4"
+      },
+      "x": {
+        "denominator": "1",
+        "numerator": "1"
+      }
+    }
+  ],
+  "prediction_validated": false,
+  "queries": [
+    {
+      "bounds": [
+        {
+          "denominator": "1",
+          "numerator": "0"
+        },
+        {
+          "denominator": "1",
+          "numerator": "2"
+        }
+      ],
+      "from_first": {
+        "bounds": [
+          {
+            "denominator": "1",
+            "numerator": "0"
+          },
+          {
+            "denominator": "1",
+            "numerator": "2"
+          }
+        ],
+        "sign": "AMBIGUOUS"
+      },
+      "kind": "INTERIOR_FEASIBLE_ENVELOPE",
+      "local_tensions": {
+        "left_to_query": {
+          "bounds": [
+            {
+              "denominator": "1",
+              "numerator": "0"
+            },
+            {
+              "denominator": "1",
+              "numerator": "2"
+            }
+          ],
+          "sign": "AMBIGUOUS"
+        },
+        "query_to_right": {
+          "bounds": [
+            {
+              "denominator": "1",
+              "numerator": "0"
+            },
+            {
+              "denominator": "1",
+              "numerator": "2"
+            }
+          ],
+          "sign": "AMBIGUOUS"
+        }
+      },
+      "t": {
+        "denominator": "1",
+        "numerator": "1"
+      },
+      "threshold": {
+        "denominator": "1",
+        "numerator": "1"
+      },
+      "threshold_sign": "AMBIGUOUS",
+      "to_last": {
+        "bounds": [
+          {
+            "denominator": "1",
+            "numerator": "-1"
+          },
+          {
+            "denominator": "1",
+            "numerator": "1"
+          }
+        ],
+        "sign": "AMBIGUOUS"
+      }
+    },
+    {
+      "bounds": [
+        {
+          "denominator": "1",
+          "numerator": "0"
+        },
+        {
+          "denominator": "1",
+          "numerator": "3"
+        }
+      ],
+      "from_first": {
+        "bounds": [
+          {
+            "denominator": "1",
+            "numerator": "0"
+          },
+          {
+            "denominator": "1",
+            "numerator": "3"
+          }
+        ],
+        "sign": "AMBIGUOUS"
+      },
+      "kind": "INTERIOR_FEASIBLE_ENVELOPE",
+      "local_tensions": {
+        "left_to_query": {
+          "bounds": [
+            {
+              "denominator": "1",
+              "numerator": "-2"
+            },
+            {
+              "denominator": "1",
+              "numerator": "1"
+            }
+          ],
+          "sign": "AMBIGUOUS"
+        },
+        "query_to_right": {
+          "bounds": [
+            {
+              "denominator": "1",
+              "numerator": "-2"
+            },
+            {
+              "denominator": "1",
+              "numerator": "1"
+            }
+          ],
+          "sign": "AMBIGUOUS"
+        }
+      },
+      "t": {
+        "denominator": "1",
+        "numerator": "3"
+      },
+      "threshold": {
+        "denominator": "1",
+        "numerator": "1"
+      },
+      "threshold_sign": "AMBIGUOUS",
+      "to_last": {
+        "bounds": [
+          {
+            "denominator": "1",
+            "numerator": "-2"
+          },
+          {
+            "denominator": "1",
+            "numerator": "1"
+          }
+        ],
+        "sign": "AMBIGUOUS"
+      }
+    },
+    {
+      "bounds": [
+        {
+          "denominator": "1",
+          "numerator": "1"
+        },
+        {
+          "denominator": "1",
+          "numerator": "1"
+        }
+      ],
+      "from_first": {
+        "bounds": [
+          {
+            "denominator": "1",
+            "numerator": "1"
+          },
+          {
+            "denominator": "1",
+            "numerator": "1"
+          }
+        ],
+        "sign": "STRICTLY_POSITIVE"
+      },
+      "kind": "EXACT_DECLARED_KNOT",
+      "local_tensions": null,
+      "t": {
+        "denominator": "1",
+        "numerator": "4"
+      },
+      "threshold": {
+        "denominator": "1",
+        "numerator": "1"
+      },
+      "threshold_sign": "EXACT_ZERO",
+      "to_last": {
+        "bounds": [
+          {
+            "denominator": "1",
+            "numerator": "0"
+          },
+          {
+            "denominator": "1",
+            "numerator": "0"
+          }
+        ],
+        "sign": "EXACT_ZERO"
+      }
+    }
+  ],
+  "reasons": [],
+  "reference_4_unchanged": true,
+  "schema": "tlog-h8-c8-envelope-result-v1",
+  "status": "QUALIFIED_CONDITIONAL_ONLY"
+}

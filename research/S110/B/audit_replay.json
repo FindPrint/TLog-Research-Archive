@@ -1,0 +1,219 @@
+{
+  "algebraic_alias_assignments": 10800,
+  "assertions": 287306,
+  "assertions_by_type": {
+    "beyond_binary_resolution": 1,
+    "candidate_intersections": 8849,
+    "exact_corner_envelope": 8849,
+    "five_candidates": 4,
+    "fixed_all": 8849,
+    "fixed_corner": 44245,
+    "fixed_ell_intercept_alias": 10800,
+    "fixed_reverse": 44245,
+    "fixed_sign": 44245,
+    "free_log_scale_alias": 10800,
+    "future_atomic": 4,
+    "future_non_disclosure": 2,
+    "future_refused": 2,
+    "grid_available": 8849,
+    "hidden_bias_counterexample": 1,
+    "incompatible_reason": 5,
+    "incompatible_refused": 5,
+    "large_exact": 1,
+    "malformed_rejected": 50,
+    "missing_anchor_fixed_only": 1,
+    "missing_anchor_refuse": 1,
+    "never_select_anchor": 8849,
+    "no_anchor": 4,
+    "no_integer_is_not_no_anchor": 1,
+    "no_selected_anchor": 1,
+    "no_substitute": 8869,
+    "no_target_calibration": 8869,
+    "not_nulltest": 8869,
+    "not_physical": 8869,
+    "not_prediction": 8869,
+    "not_verified": 8869,
+    "original_reference": 8869,
+    "sample_candidate": 1,
+    "sample_exact": 1,
+    "sign_negative": 8849,
+    "sign_positive": 8849,
+    "sign_zero": 8849,
+    "symbolic_alias_scope": 4,
+    "tiny_exact": 1,
+    "unestablished_no_value": 2,
+    "unestablished_refused": 2,
+    "valid": 1,
+    "zero_exact": 1
+  },
+  "conditional_grid_signs": {
+    "INDETERMINATE": 1051,
+    "NEGATIVE": 3882,
+    "POSITIVE": 3882,
+    "ZERO": 34
+  },
+  "conditional_grid_worlds": 8849,
+  "hidden_bias_witness": {
+    "conditional_sign": "POSITIVE",
+    "declared_anchor": 2,
+    "declared_d": 3,
+    "latent_anchor": 4,
+    "true_relative_sign": "NEGATIVE"
+  },
+  "physical_validation": false,
+  "sample": {
+    "C7": {
+      "p_value": null,
+      "status": "NO_STATISTICAL_NULL_TEST"
+    },
+    "C8": {
+      "bounds_verified": false,
+      "dimension_verified": false,
+      "external_availability_verified": false,
+      "independence_verified": false,
+      "model_structure_verified": false,
+      "qualification": "DECLARATIONS_ONLY",
+      "unit_conversion_performed": false
+    },
+    "alias": {
+      "all_real_references_aliased": true,
+      "declared_model_structure": "free_log_scale_coefficient",
+      "ell_definition": "ln(b/b0)",
+      "identity": "a*T_R+c*ell = a*T_Rprime+(c+a*(Rprime-R))*ell",
+      "model_provenance": "analytic declared unrestricted model",
+      "physical_identification": "NOT_ESTABLISHED",
+      "scope": "DECLARED_UNRESTRICTED_ADDITIVE_MODEL_ONLY",
+      "status": "REFERENCE_NON_IDENTIFIABLE"
+    },
+    "anchor": {
+      "available_at_exclusive": 32,
+      "bound_status": "declared_external_bound",
+      "bounds": [
+        "24/5",
+        "26/5"
+      ],
+      "estimand": "independent comparable slope",
+      "independence_declared": true,
+      "kind": "dimension",
+      "provenance": "independent anchor B",
+      "unit": "dimensionless"
+    },
+    "arithmetic": "EXACT_RATIONAL_DECLARATIONS_ONLY",
+    "automatic_calibration_on_target": false,
+    "automatic_substitution_of_4": false,
+    "causal_inference": "NOT_ESTABLISHED",
+    "cutoff_exclusive": 32,
+    "dimension": {
+      "available_at_exclusive": 32,
+      "bound_status": "declared_external_bound",
+      "bounds": [
+        "19/5",
+        "21/5"
+      ],
+      "estimand": "independent comparable slope",
+      "kind": "dimension",
+      "provenance": "dimension channel A",
+      "unit": "dimensionless"
+    },
+    "fixed_reference_comparisons": [
+      {
+        "reference": 2,
+        "reference_status": "HYPOTHETICAL_FIXED_REFERENCE_NOT_CERTIFIED",
+        "sign_if_log_scale_negative": "NEGATIVE",
+        "sign_if_log_scale_positive": "POSITIVE",
+        "sign_if_log_scale_zero": "ZERO",
+        "slope_interval": [
+          "9/5",
+          "11/5"
+        ],
+        "status": "CONDITIONAL_ON_DECLARED_BOUNDS"
+      },
+      {
+        "reference": 3,
+        "reference_status": "HYPOTHETICAL_FIXED_REFERENCE_NOT_CERTIFIED",
+        "sign_if_log_scale_negative": "NEGATIVE",
+        "sign_if_log_scale_positive": "POSITIVE",
+        "sign_if_log_scale_zero": "ZERO",
+        "slope_interval": [
+          "4/5",
+          "6/5"
+        ],
+        "status": "CONDITIONAL_ON_DECLARED_BOUNDS"
+      },
+      {
+        "reference": 4,
+        "reference_status": "HYPOTHETICAL_FIXED_REFERENCE_NOT_CERTIFIED",
+        "sign_if_log_scale_negative": "INDETERMINATE",
+        "sign_if_log_scale_positive": "INDETERMINATE",
+        "sign_if_log_scale_zero": "ZERO",
+        "slope_interval": [
+          "-1/5",
+          "1/5"
+        ],
+        "status": "CONDITIONAL_ON_DECLARED_BOUNDS"
+      },
+      {
+        "reference": 5,
+        "reference_status": "HYPOTHETICAL_FIXED_REFERENCE_NOT_CERTIFIED",
+        "sign_if_log_scale_negative": "POSITIVE",
+        "sign_if_log_scale_positive": "NEGATIVE",
+        "sign_if_log_scale_zero": "ZERO",
+        "slope_interval": [
+          "-6/5",
+          "-4/5"
+        ],
+        "status": "CONDITIONAL_ON_DECLARED_BOUNDS"
+      },
+      {
+        "reference": 6,
+        "reference_status": "HYPOTHETICAL_FIXED_REFERENCE_NOT_CERTIFIED",
+        "sign_if_log_scale_negative": "POSITIVE",
+        "sign_if_log_scale_positive": "NEGATIVE",
+        "sign_if_log_scale_zero": "ZERO",
+        "slope_interval": [
+          "-11/5",
+          "-9/5"
+        ],
+        "status": "CONDITIONAL_ON_DECLARED_BOUNDS"
+      }
+    ],
+    "historical_reference": {
+      "status": "HYPOTHESIS_NOT_UNIVERSAL",
+      "value": 4
+    },
+    "independent_calibration": {
+      "anchor_interval": [
+        "24/5",
+        "26/5"
+      ],
+      "anchor_selected": null,
+      "assumptions": [
+        "DECLARED_BOUNDS_ARE_VALID",
+        "SHARED_DIMENSIONLESS_ESTIMAND_IS_COMPARABLE",
+        "EXTERNAL_ANCHOR_IS_INDEPENDENT_AS_DECLARED"
+      ],
+      "automatic_substitution_of_4": false,
+      "candidate_intersection_status": "ONE_INTEGER_CANDIDATE_COMPATIBLE",
+      "candidate_intersections": [
+        5
+      ],
+      "scope": "CARTESIAN_BOUND_SIGN_ONLY_NO_PHYSICAL_CERTIFICATION",
+      "sign_if_log_scale_negative": "POSITIVE",
+      "sign_if_log_scale_positive": "NEGATIVE",
+      "sign_if_log_scale_zero": "ZERO",
+      "slope_interval": [
+        "-7/5",
+        "-3/5"
+      ],
+      "status": "CONDITIONAL_ON_DECLARED_BOUNDS"
+    },
+    "physical_qualification": "NOT_ESTABLISHED",
+    "prediction_validated": false,
+    "reasons": [],
+    "reference_4_unchanged": true,
+    "schema": "tlog-h8-reference-identifiability-result-v1",
+    "status": "AVAILABLE_CONDITIONAL"
+  },
+  "source_sha256": "d0b0ab396defa543625cea12e8078e483a0e5c021c4a908673c57fb6e5f4b674",
+  "status": "PASS"
+}

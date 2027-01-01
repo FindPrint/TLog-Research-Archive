@@ -1,0 +1,56 @@
+{
+  "byte_identical": true,
+  "candidate_sha256": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be",
+  "fragments": [
+    {
+      "definitions": [
+        "_h8_c8_envelope",
+        "_h8_c8_exact_scalar",
+        "_h8_c8_ratio",
+        "_h8_c8_sign"
+      ],
+      "exact_ast": true,
+      "path": "A/c8_envelope.py",
+      "sha256": "06018dc6643951b9c13a8013562fbfa1795d8fc87ed0f492f2e2f46063e3c276"
+    },
+    {
+      "definitions": [
+        "_h8_c8_ref_interval",
+        "_h8_c8_ref_keys",
+        "_h8_c8_ref_packet",
+        "_h8_c8_ref_rational",
+        "_h8_c8_ref_text",
+        "_h8_c8_reference"
+      ],
+      "exact_ast": true,
+      "path": "B/c8_reference.py",
+      "sha256": "d0b0ab396defa543625cea12e8078e483a0e5c021c4a908673c57fb6e5f4b674"
+    },
+    {
+      "definitions": [
+        "_h8_observability_svg",
+        "_h8_response_atlas"
+      ],
+      "exact_ast": true,
+      "path": "C/response_atlas.py",
+      "sha256": "c917fadf7f4fc67ad377c557323d0aa7eef9334afb447cf1d79d5a07c42ef8ae"
+    },
+    {
+      "definitions": [
+        "_h8_observability_attach",
+        "_h8_observability_prepare"
+      ],
+      "exact_ast": true,
+      "path": "D/observability_integration.py",
+      "sha256": "6ad5898cfb2cc771e2fdb045599e63ba032d41e6ee5c8d5011c1f89d1dca1245"
+    },
+    {
+      "definitions": [
+        "_h8_observability_selftest"
+      ],
+      "exact_ast": true,
+      "path": "D/observability_selftest.py",
+      "sha256": "c4fa87836c09cf56216cd45e60f779bc8add880f4e76233fa0532158d4cf29dc"
+    }
+  ]
+}
