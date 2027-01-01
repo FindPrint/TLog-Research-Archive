@@ -1,0 +1,61 @@
+{
+  "actual_measurement_sha256_available": false,
+  "article_doi": "10.36001/phme.2016.v3i1.1577",
+  "candidate_sha256": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be",
+  "declared_nominal_total_bearings": 32,
+  "eligible_actual_sources": 0,
+  "held_groups": 0,
+  "license": "CC BY-NC 4.0 (academic noncommercial; attribution required; raw not redistributed)",
+  "metadata_only": true,
+  "nominal_artificial": 12,
+  "nominal_healthy": 6,
+  "nominal_lifetime": 14,
+  "nominal_time_series_count": 2560,
+  "official_download_http": 503,
+  "official_notice_summary": "external access temporarily suspended for security; expected reopening 2027-01-04, not guaranteed",
+  "processed_mirror_admissible": false,
+  "qualified_actual_synchrony": false,
+  "qualified_actual_units": false,
+  "qualified_groups": 0,
+  "qualified_independent_repeated_acquisition": false,
+  "raw_archives_downloaded": 0,
+  "raw_signal_bytes": 0,
+  "reasons": [
+    "Official host unavailable; no licensed verified original two-modality mirror located",
+    "Public processed vibration segments cannot reconstruct synchronous current/vibration or physical bearing identity",
+    "No physical fault onset in 4-second recordings; existing damage classification only",
+    "Six healthy nominal bearings; cannot support stringent held false-alarm certification",
+    "Common batch dependence between bearings may further reduce effective independent units"
+  ],
+  "schema": "s112-a-qualification-v1",
+  "scores_generated": 0,
+  "source_evidence": {
+    "official_dataset_page": {
+      "bytes": 46251,
+      "sha256": "7d7b73d290a0f143a08d16359a82cb8d49518483fbbb264fb28933d6d6c4a178",
+      "url": "https://mb.uni-paderborn.de/en/kat/research/bearing-datacenter/data-sets-and-download"
+    },
+    "official_download_host": {
+      "bytes": 16759,
+      "sha256": "c16065e82f7ab91a1cd0b6a4c7323c51c176b6c90fd136ecd7226111461946c2",
+      "url": "https://groups.uni-paderborn.de/kat/BearingDataCenter/"
+    },
+    "official_equipment_page": {
+      "bytes": 51108,
+      "sha256": "30889cb1f81c3873affdc8893e790bdc5206e1b0da6ecabdfb34b8b8a654b084",
+      "url": "https://mb.uni-paderborn.de/en/kat/research/bearing-datacenter/test-rig-and-measurement-equipment"
+    },
+    "official_license_page": {
+      "bytes": 54831,
+      "sha256": "6f2a6ee513d3edceebe6b610108859ef47c6f5e8c76c080061ae2fc31208a29c",
+      "url": "https://mb.uni-paderborn.de/en/kat/research/bearing-datacenter"
+    },
+    "primary_article": {
+      "bytes": 1655352,
+      "sha256": "c1f75c79cfbcbcbfd24b32bf034cebb76d1c3ff7864827575d37387bb0955f84",
+      "url": "https://mb.uni-paderborn.de/fileadmin-mb/kat/PDF/Veroeffentlichungen/20160703_PHME16_CM_bearing.pdf"
+    }
+  },
+  "status": "BLOCKED_OFFICIAL_DOWNLOAD_503",
+  "timestamp_utc": "2027-01-01T21:06:57Z"
+}

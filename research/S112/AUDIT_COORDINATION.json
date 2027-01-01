@@ -1,0 +1,30 @@
+{
+  "status": "NO_GO_SOURCE_QUALIFICATION",
+  "monolith_sha256": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be",
+  "source_qualification": [
+    {
+      "arm": "A",
+      "archive": "S112_A_Paderborn_Qualification_Public.zip",
+      "sha256": "95bd6bbe7fc6024bb9097ba682fff69286f2460fbb9b7352ab5fd2b3502d8210",
+      "bytes": 9294,
+      "members": 5
+    },
+    {
+      "arm": "B",
+      "archive": "S112_B_External_Qualification_Public.zip",
+      "sha256": "e30cc57fe73beead445c6f124a72c55850c71e24daf11bba587f09547b7feed0",
+      "bytes": 10508,
+      "members": 10
+    }
+  ],
+  "physical_scores": 0,
+  "held_groups": 0,
+  "external_reserve_consumed": false,
+  "root_checks": {
+    "archives_manifest_crc_and_file_bytes": true,
+    "source_evidence_sha_spotcheck": true,
+    "precision_replay_byte_exact": true,
+    "pre_score_contract_unchanged": true,
+    "candidate_unchanged": true
+  }
+}

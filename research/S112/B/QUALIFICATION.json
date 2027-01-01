@@ -1,0 +1,51 @@
+{
+  "campaign": "S112-B",
+  "state": "NO_GO_EXTERNAL_CONFIRMATION",
+  "frozen_monolith_sha256": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be",
+  "source_selection": "No outcome-based selection; initial Lenze and one alternate KAIST documented before external scores",
+  "measurements_downloaded": 0,
+  "signals_read": 0,
+  "labels_read_from_measurement_files": 0,
+  "paired_measurements": 0,
+  "models_evaluated": 0,
+  "scores_computed": 0,
+  "external_reserve_consumed": false,
+  "lenze": {
+    "doi": "10.5281/zenodo.14762423",
+    "license": "CC BY-NC 4.0",
+    "catalog_qualified": true,
+    "phase_current_documented": true,
+    "external_vibration_documented": false,
+    "sample_rate_hz_documented": 16000,
+    "speeds_rpm_documented": [900,1000,1375,1500],
+    "load_torques_nm_documented": [0,2],
+    "context_changes_within_measurement_documented": false,
+    "physical_specimen_independence_verified": false,
+    "current_only_transfer_admissible": false,
+    "reason": ["missing_vibration_modality", "source_files_http403", "units_schema_and_specimen_groups_unverified", "within_measurement_conditions_constant"]
+  },
+  "kaist": {
+    "doi_static": "10.17632/ztmf3m7h5x.6",
+    "doi_varying_speed_part1": "10.17632/vxkj334rzv.7",
+    "license": "CC BY 4.0",
+    "current_documented": true,
+    "vibration_documented": true,
+    "load_torques_nm_static_documented": [0,2,4],
+    "sample_rate_hz_static_documented": 25600,
+    "speed_rpm_static_documented": 3010,
+    "speed_rpm_range_varying_documented": [680,2460],
+    "sample_rate_hz_vibration_varying_documented": 25600,
+    "sample_rate_hz_current_varying_documented": 100000,
+    "repeat_acquisitions_per_state_varying_documented": 7,
+    "physical_specimen_independence_verified": false,
+    "external_transfer_admissible": false,
+    "reason": ["static_speed_outside_training_support", "different_time_sampling_and_chain_need_qualification", "replicate_acquisition_not_independent_specimens", "no_actual_measurement_files_verified"]
+  },
+  "claims": {
+    "reference4_universal_demonstrated": false,
+    "causality_demonstrated": false,
+    "prediction_confirmed": false,
+    "physical_regime_certified": false,
+    "software_modifications": false
+  }
+}

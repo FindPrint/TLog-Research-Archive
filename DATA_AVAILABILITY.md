@@ -1,3 +1,7 @@
+# S112 — disponibilité
+
+Qualification prospective arrêtée avant les mesures : Paderborn HTTP 503 (accès public temporairement restreint), Lenze sans vibration indépendante documentée, alternative KAIST sans indépendance des spécimens établie. Zéro groupe qualifié, zéro score, aucune réserve consommée. V3.5.0 intacte. Aucune donnée fournisseur redistribuée. [Rapport S112](research/S112/README_S112.md) · [Archives](research/S112/ASSETS.md).
+
 # S111 — disponibilité
 
 Volets A/B/C synthétiques et mathématiques, protocoles, scripts, outputs, audits et données synthétiques dans les ZIP ; NIST D : résultats dérivés et recette de téléchargement de trois sources sous licence NIST non-SRD, originaux vérifiés et attribués dans la sauvegarde privée. Aucune donnée humaine. Les autres sources non qualifiées ne sont pas redistribuées. Les mesures NIST ne sont pas une réserve aveugle. [Rapport S111](research/S111/README_S111.md) · [Archives](research/S111/ASSETS.md).
