@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — research laboratory
 
+**S113 — Real tool-wear pilot.** 115 consecutive measured pairs, 7 DEV/8 HELD tool sets, 2,286 batteries; no joint incremental gain from 29 fields (0/2 gates). Cross-spectral-density supplement exploratory after reserve inspection. No monolith change. [Report (FR)](research/S113/README_S113.md) · [Evidence](research/S113/ASSETS.md).
+
 **S112 — External measurement qualification (no-go).** Paderborn public access temporarily restricted (HTTP 503), Lenze lacks documented independent vibration, KAIST independent specimens unverified. Zero qualified measurement groups, zero scores, held reserve untouched; no software change. [Report (FR)](research/S112/README_S112.md) · [Evidence](research/S112/ASSETS.md).
 
 **S111 — Dynamic observability and matched-budget complementary acquisition.** Prospective local replication of a correlation marker, matched-budget complementary measurements and context-dependent acquisition (failures under incorrect context); no joint incremental gain from the 29 historical fields or signed contrasts. Exact conditional joint C8 feasibility and descriptive NIST metrology. No universal reference 4 or general physical verification; V3.5.0 unchanged. [Report (FR)](research/S111/README_S111.md) · [Evidence](research/S111/ASSETS.md). V3.5.0 remains frozen.

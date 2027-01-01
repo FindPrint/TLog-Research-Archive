@@ -1,3 +1,7 @@
+# S113 — disponibilité
+
+Source NASA Milling Wear accessible, ZIP originaux non redistribués ; scripts, résultats agrégés et empreintes publics, sorties détaillées privées. [Rapport S113](research/S113/README_S113.md) · [Archives](research/S113/ASSETS.md).
+
 # S112 — disponibilité
 
 Qualification prospective arrêtée avant les mesures : Paderborn HTTP 503 (accès public temporairement restreint), Lenze sans vibration indépendante documentée, alternative KAIST sans indépendance des spécimens établie. Zéro groupe qualifié, zéro score, aucune réserve consommée. V3.5.0 intacte. Aucune donnée fournisseur redistribuée. [Rapport S112](research/S112/README_S112.md) · [Archives](research/S112/ASSETS.md).

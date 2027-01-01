@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.5.0 (S110, contrats conditionnels C8, non promue physiquement). Dernière campagne calculée : S111 ; S112 documentée (qualification, aucun score). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.5.0 (S110, contrats conditionnels C8, non promue physiquement). Dernière campagne calculée : S113 (pilote réel, non-confirmation). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **V3.4.2 candidate technique (S95, non promue) :** [Fichier .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py) · [Guide](research/S95/D/GUIDE_V342_FR.md) · [Rapport S95](research/S95/README_S95.md).
 
@@ -14,6 +14,10 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S113 — Usure physique, signatures et CSD
+
+Pilote NASA/UC Berkeley : 115 paires, 7 cas DEV / 8 HELD, 2 286 batteries, 66 294 sorties. Les 29 champs et les signatures n'améliorent pas conjointement les comparateurs simples (0/2 portes). Le supplément CSD est exploratoire, après consultation de la réserve. V3.5.0 intacte. [Rapport S113](research/S113/README_S113.md) · [Archives](research/S113/ASSETS.md).
 
 ## S112 — Qualification de la validation physique multicapteur
 
