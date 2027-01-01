@@ -1,0 +1,13 @@
+{
+  "campaign":"S108-C",
+  "core_sha256":"1d2e15c6c97559083a6dd50e5cf5cfb5cedd947bbaafd8905038df4a4f4f9cbb",
+  "seed_base":108003,
+  "n":256,
+  "groups":{"DEV":8,"HELD":24},
+  "mechanisms":["C1","C2","C3","C4","C5","C6"],
+  "primary_alpha":0.05,
+  "direction":{"C2":{"Higuchi":1,"Katz":1,"Petrosian":1,"Sevcik":1,"PermutationEntropy":1},"C4":{"direct_lag1":1},"C6":{"MaxLyapunov":1}},
+  "primary":"Exact two-sided sign tests by independent held pair, ignoring exact ties and unavailable/non-numeric values. Holm across every numeric endpoint plus direct endpoints and across six mechanisms, treating untestable endpoints as p=1. Null pair independently exchangeable within mechanism; same testing algorithm, separately corrected. Direction predictions are illustrative not grounds to select tests.",
+  "support":"All raw signals have a declared synthetic unit clock; C1 exact finite-prefix aliases are contextual C8 failure of identifiability, never a successful C1 classifier. The C3 latent support has intrinsic manifold dimension 1 vs 2 but the finite scalar observation need not identify it. C5 complexity means number of prescribed incommensurate components, not a universal complexity measure. C6 rotation vs expanding circle map share support; known asymptotic exponents are mathematical model facts, not estimated.",
+  "replay":"Seeds disjoint by split, family, group and arm; DEV descriptive only, no fit or selection. C7 matched null is independently generated arm-0 pair. Report signs, refusals, categorical differences; no averaging heterogeneous estimates."
+}

@@ -1,0 +1,721 @@
+{
+  "assertions": 57724,
+  "core": {
+    "anisotropic_binary/core_latent_proxy": {
+      "LB": {
+        "eligible": 80,
+        "raw_D_mae": 1.5597589987712097,
+        "total": 80
+      },
+      "PCA95": {
+        "eligible": 72,
+        "raw_D_mae": 2.125,
+        "total": 80
+      },
+      "TwoNN": {
+        "eligible": 80,
+        "raw_D_mae": 1.2718881945578957,
+        "total": 80
+      },
+      "rank": {
+        "eligible": 72,
+        "raw_D_mae": 0.0,
+        "total": 80
+      }
+    },
+    "anisotropic_binary/core_observed": {
+      "LB": {
+        "eligible": 56,
+        "raw_D_mae": 2.3882608444304476,
+        "total": 80
+      },
+      "PCA95": {
+        "eligible": 72,
+        "raw_D_mae": 2.4444444444444446,
+        "total": 80
+      },
+      "TwoNN": {
+        "eligible": 44,
+        "raw_D_mae": 4.5295082469376675,
+        "total": 80
+      },
+      "rank": {
+        "eligible": 72,
+        "raw_D_mae": 1.1111111111111112,
+        "total": 80
+      }
+    },
+    "cantor_ternary/core_latent_proxy": {
+      "LB": {
+        "eligible": 80,
+        "raw_D_mae": 1.8279819360179963,
+        "total": 80
+      },
+      "PCA95": {
+        "eligible": 72,
+        "raw_D_mae": 0.0,
+        "total": 80
+      },
+      "TwoNN": {
+        "eligible": 80,
+        "raw_D_mae": 2.0968615238227795,
+        "total": 80
+      },
+      "rank": {
+        "eligible": 72,
+        "raw_D_mae": 0.0,
+        "total": 80
+      }
+    },
+    "cantor_ternary/core_observed": {
+      "LB": {
+        "eligible": 68,
+        "raw_D_mae": 2.033906695041589,
+        "total": 80
+      },
+      "PCA95": {
+        "eligible": 72,
+        "raw_D_mae": 0.0,
+        "total": 80
+      },
+      "TwoNN": {
+        "eligible": 64,
+        "raw_D_mae": 2.6230714121652285,
+        "total": 80
+      },
+      "rank": {
+        "eligible": 72,
+        "raw_D_mae": 0.0,
+        "total": 80
+      }
+    },
+    "uniform_binary/core_latent_proxy": {
+      "LB": {
+        "eligible": 80,
+        "raw_D_mae": 0.8154130765128581,
+        "total": 80
+      },
+      "PCA95": {
+        "eligible": 72,
+        "raw_D_mae": 0.0,
+        "total": 80
+      },
+      "TwoNN": {
+        "eligible": 80,
+        "raw_D_mae": 0.8620481093287587,
+        "total": 80
+      },
+      "rank": {
+        "eligible": 72,
+        "raw_D_mae": 0.0,
+        "total": 80
+      }
+    },
+    "uniform_binary/core_observed": {
+      "LB": {
+        "eligible": 68,
+        "raw_D_mae": 1.0920274221872384,
+        "total": 80
+      },
+      "PCA95": {
+        "eligible": 72,
+        "raw_D_mae": 0.0,
+        "total": 80
+      },
+      "TwoNN": {
+        "eligible": 60,
+        "raw_D_mae": 1.7246002003764613,
+        "total": 80
+      },
+      "rank": {
+        "eligible": 72,
+        "raw_D_mae": 0.0,
+        "total": 80
+      }
+    }
+  },
+  "dev_groups": 60,
+  "dev_rows": 120,
+  "held_groups": 120,
+  "held_rows": 240,
+  "stress": {
+    "LB/core_duplicated": {
+      "availability_changes": 26,
+      "max_abs_delta": null,
+      "n": 30,
+      "nonzero_gt_1e-10": 0
+    },
+    "LB/core_reversed": {
+      "availability_changes": 0,
+      "max_abs_delta": 0.0,
+      "n": 30,
+      "nonzero_gt_1e-10": 0
+    },
+    "PCA95/core_duplicated": {
+      "availability_changes": 0,
+      "max_abs_delta": 0.0,
+      "n": 30,
+      "nonzero_gt_1e-10": 0
+    },
+    "PCA95/core_reversed": {
+      "availability_changes": 0,
+      "max_abs_delta": 0.0,
+      "n": 30,
+      "nonzero_gt_1e-10": 0
+    },
+    "TwoNN/core_duplicated": {
+      "availability_changes": 22,
+      "max_abs_delta": null,
+      "n": 30,
+      "nonzero_gt_1e-10": 0
+    },
+    "TwoNN/core_reversed": {
+      "availability_changes": 0,
+      "max_abs_delta": 0.0,
+      "n": 30,
+      "nonzero_gt_1e-10": 0
+    },
+    "rank/core_duplicated": {
+      "availability_changes": 0,
+      "max_abs_delta": 0,
+      "n": 30,
+      "nonzero_gt_1e-10": 0
+    },
+    "rank/core_reversed": {
+      "availability_changes": 0,
+      "max_abs_delta": 0,
+      "n": 30,
+      "nonzero_gt_1e-10": 0
+    }
+  },
+  "summary": {
+    "anisotropic_binary/128/continuous_proxy": [
+      {
+        "eligible": 40,
+        "k": 1,
+        "mae": 0.02127320331279555,
+        "total": 40
+      },
+      {
+        "eligible": 40,
+        "k": 2,
+        "mae": 0.10705420459971467,
+        "total": 40
+      },
+      {
+        "eligible": 35,
+        "k": 3,
+        "mae": 0.5877949855613429,
+        "total": 40
+      },
+      {
+        "eligible": 16,
+        "k": 4,
+        "mae": 0.2484432352178822,
+        "total": 40
+      },
+      {
+        "eligible": 12,
+        "k": 5,
+        "mae": 0.2702401270619947,
+        "total": 40
+      },
+      {
+        "eligible": 8,
+        "k": 6,
+        "mae": 0.32281219972822334,
+        "total": 40
+      },
+      {
+        "eligible": 7,
+        "k": 7,
+        "mae": 0.2957196483285514,
+        "total": 40
+      }
+    ],
+    "anisotropic_binary/128/lattice_observed": [
+      {
+        "eligible": 40,
+        "k": 1,
+        "mae": 0.02127320331279555,
+        "total": 40
+      },
+      {
+        "eligible": 40,
+        "k": 2,
+        "mae": 0.10705420459971467,
+        "total": 40
+      },
+      {
+        "eligible": 35,
+        "k": 3,
+        "mae": 0.5877949855613429,
+        "total": 40
+      },
+      {
+        "eligible": 35,
+        "k": 4,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 35,
+        "k": 5,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 35,
+        "k": 6,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 35,
+        "k": 7,
+        "mae": 0.0,
+        "total": 40
+      }
+    ],
+    "anisotropic_binary/512/continuous_proxy": [
+      {
+        "eligible": 40,
+        "k": 1,
+        "mae": 0.006373961171683995,
+        "total": 40
+      },
+      {
+        "eligible": 40,
+        "k": 2,
+        "mae": 0.02997753866905174,
+        "total": 40
+      },
+      {
+        "eligible": 40,
+        "k": 3,
+        "mae": 0.10371808135181407,
+        "total": 40
+      },
+      {
+        "eligible": 24,
+        "k": 4,
+        "mae": 0.16448339727679837,
+        "total": 40
+      },
+      {
+        "eligible": 16,
+        "k": 5,
+        "mae": 0.21507096799645692,
+        "total": 40
+      },
+      {
+        "eligible": 14,
+        "k": 6,
+        "mae": 0.3863466731053788,
+        "total": 40
+      },
+      {
+        "eligible": 11,
+        "k": 7,
+        "mae": 0.6680032022935761,
+        "total": 40
+      }
+    ],
+    "anisotropic_binary/512/lattice_observed": [
+      {
+        "eligible": 40,
+        "k": 1,
+        "mae": 0.006373961171683995,
+        "total": 40
+      },
+      {
+        "eligible": 40,
+        "k": 2,
+        "mae": 0.02997753866905174,
+        "total": 40
+      },
+      {
+        "eligible": 40,
+        "k": 3,
+        "mae": 0.10371808135181407,
+        "total": 40
+      },
+      {
+        "eligible": 40,
+        "k": 4,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 40,
+        "k": 5,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 40,
+        "k": 6,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 40,
+        "k": 7,
+        "mae": 0.0,
+        "total": 40
+      }
+    ],
+    "cantor_ternary/128/continuous_proxy": [
+      {
+        "eligible": 40,
+        "k": 1,
+        "mae": 0.09676911571350706,
+        "total": 40
+      },
+      {
+        "eligible": 29,
+        "k": 2,
+        "mae": 0.43766645621495937,
+        "total": 40
+      },
+      {
+        "eligible": 15,
+        "k": 3,
+        "mae": 0.15731529374432124,
+        "total": 40
+      },
+      {
+        "eligible": 11,
+        "k": 4,
+        "mae": 0.16655157330109235,
+        "total": 40
+      },
+      {
+        "eligible": 10,
+        "k": 5,
+        "mae": 0.2758567340067884,
+        "total": 40
+      },
+      {
+        "eligible": 8,
+        "k": 6,
+        "mae": 0.1472049891920832,
+        "total": 40
+      },
+      {
+        "eligible": 7,
+        "k": 7,
+        "mae": 0.40295146841910895,
+        "total": 40
+      }
+    ],
+    "cantor_ternary/128/lattice_observed": [
+      {
+        "eligible": 40,
+        "k": 1,
+        "mae": 0.09676911571350706,
+        "total": 40
+      },
+      {
+        "eligible": 29,
+        "k": 2,
+        "mae": 0.43766645621495937,
+        "total": 40
+      },
+      {
+        "eligible": 15,
+        "k": 3,
+        "mae": 0.15731529374432124,
+        "total": 40
+      },
+      {
+        "eligible": 15,
+        "k": 4,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 15,
+        "k": 5,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 15,
+        "k": 6,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 15,
+        "k": 7,
+        "mae": 0.0,
+        "total": 40
+      }
+    ],
+    "cantor_ternary/512/continuous_proxy": [
+      {
+        "eligible": 40,
+        "k": 1,
+        "mae": 0.02327685951758653,
+        "total": 40
+      },
+      {
+        "eligible": 33,
+        "k": 2,
+        "mae": 0.1383298085092926,
+        "total": 40
+      },
+      {
+        "eligible": 21,
+        "k": 3,
+        "mae": 0.10746569427542822,
+        "total": 40
+      },
+      {
+        "eligible": 16,
+        "k": 4,
+        "mae": 0.07581473523602614,
+        "total": 40
+      },
+      {
+        "eligible": 12,
+        "k": 5,
+        "mae": 0.11681603275421594,
+        "total": 40
+      },
+      {
+        "eligible": 9,
+        "k": 6,
+        "mae": 0.15484539349220514,
+        "total": 40
+      },
+      {
+        "eligible": 8,
+        "k": 7,
+        "mae": 0.15123231703007586,
+        "total": 40
+      }
+    ],
+    "cantor_ternary/512/lattice_observed": [
+      {
+        "eligible": 40,
+        "k": 1,
+        "mae": 0.02327685951758653,
+        "total": 40
+      },
+      {
+        "eligible": 33,
+        "k": 2,
+        "mae": 0.1383298085092926,
+        "total": 40
+      },
+      {
+        "eligible": 21,
+        "k": 3,
+        "mae": 0.10746569427542822,
+        "total": 40
+      },
+      {
+        "eligible": 21,
+        "k": 4,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 21,
+        "k": 5,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 21,
+        "k": 6,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 21,
+        "k": 7,
+        "mae": 0.0,
+        "total": 40
+      }
+    ],
+    "uniform_binary/128/continuous_proxy": [
+      {
+        "eligible": 40,
+        "k": 1,
+        "mae": 0.18870781744550955,
+        "total": 40
+      },
+      {
+        "eligible": 26,
+        "k": 2,
+        "mae": 0.451229174989573,
+        "total": 40
+      },
+      {
+        "eligible": 16,
+        "k": 3,
+        "mae": 0.285991848300472,
+        "total": 40
+      },
+      {
+        "eligible": 15,
+        "k": 4,
+        "mae": 0.708048631022797,
+        "total": 40
+      },
+      {
+        "eligible": 11,
+        "k": 5,
+        "mae": 0.7299468079068113,
+        "total": 40
+      },
+      {
+        "eligible": 8,
+        "k": 6,
+        "mae": 0.2800178817139158,
+        "total": 40
+      },
+      {
+        "eligible": 4,
+        "k": 7,
+        "mae": 0.09654171874154632,
+        "total": 40
+      }
+    ],
+    "uniform_binary/128/lattice_observed": [
+      {
+        "eligible": 40,
+        "k": 1,
+        "mae": 0.18870781744550955,
+        "total": 40
+      },
+      {
+        "eligible": 26,
+        "k": 2,
+        "mae": 0.451229174989573,
+        "total": 40
+      },
+      {
+        "eligible": 16,
+        "k": 3,
+        "mae": 0.285991848300472,
+        "total": 40
+      },
+      {
+        "eligible": 16,
+        "k": 4,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 16,
+        "k": 5,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 16,
+        "k": 6,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 16,
+        "k": 7,
+        "mae": 0.0,
+        "total": 40
+      }
+    ],
+    "uniform_binary/512/continuous_proxy": [
+      {
+        "eligible": 40,
+        "k": 1,
+        "mae": 0.02724768857682609,
+        "total": 40
+      },
+      {
+        "eligible": 32,
+        "k": 2,
+        "mae": 0.24505196940251855,
+        "total": 40
+      },
+      {
+        "eligible": 21,
+        "k": 3,
+        "mae": 0.35343270327983434,
+        "total": 40
+      },
+      {
+        "eligible": 16,
+        "k": 4,
+        "mae": 0.2176842407906228,
+        "total": 40
+      },
+      {
+        "eligible": 13,
+        "k": 5,
+        "mae": 0.3280033744154792,
+        "total": 40
+      },
+      {
+        "eligible": 12,
+        "k": 6,
+        "mae": 0.4356135688485854,
+        "total": 40
+      },
+      {
+        "eligible": 9,
+        "k": 7,
+        "mae": 0.5340159604343357,
+        "total": 40
+      }
+    ],
+    "uniform_binary/512/lattice_observed": [
+      {
+        "eligible": 40,
+        "k": 1,
+        "mae": 0.02724768857682609,
+        "total": 40
+      },
+      {
+        "eligible": 32,
+        "k": 2,
+        "mae": 0.24505196940251855,
+        "total": 40
+      },
+      {
+        "eligible": 21,
+        "k": 3,
+        "mae": 0.35343270327983434,
+        "total": 40
+      },
+      {
+        "eligible": 21,
+        "k": 4,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 21,
+        "k": 5,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 21,
+        "k": 6,
+        "mae": 0.0,
+        "total": 40
+      },
+      {
+        "eligible": 21,
+        "k": 7,
+        "mae": 0.0,
+        "total": 40
+      }
+    ]
+  }
+}

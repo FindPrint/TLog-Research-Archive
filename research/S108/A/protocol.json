@@ -1,0 +1,17 @@
+{
+  "campaign":"S108-A",
+  "engine_sha256":"1d2e15c6c97559083a6dd50e5cf5cfb5cedd947bbaafd8905038df4a4f4f9cbb",
+  "seed":108220,
+  "dimensions":[1,2,3,4,5,6,7,8,9,10],
+  "families":["uniform_binary","cantor_ternary","anisotropic_binary"],
+  "digital_depth_observed":3,
+  "digital_depth_latent_proxy":9,
+  "scales":[0,1,2,3,4,5,6,7],
+  "n":[128,512],
+  "dev_replicates":2,
+  "held_replicates":4,
+  "estimands":["analytic_population_collision_dimension","empirical_unbiased_pair_collision_slope","native_LevinaBickel","native_TwoNN","PCA95","numerical_rank"],
+  "rules":"Independent base groups; same random prefixes form paired aliases, not independent replicates. No jitter/epsilon. A zero pair count refuses a log-slope. Fit no correction; no post-held threshold. Report all levels, sample widths and populations. D is latent embedding coordinate count, Cantor dimension D ln2/ln3; lattice dimension zero in the fine-scale limit. Use finite digit proxy only for simulated sample, analytic infinite continuation distinct.",
+  "primary":"Exact equality of quantized continuum and finite-grid joint observation, and exact coarse-scale collision mass equality. Compare empirical slope to its local population counterpart, not blanket latent D. Duplication is non-independent and must not count as more independent support.",
+  "diagnostic":"Absolute slope error by level, support/zero pair frequencies, changes in LB/TwoNN/PCA/rank, duplicate and row reversal; no claim of physical criticality; no temporal estimator on unordered clouds."
+}
