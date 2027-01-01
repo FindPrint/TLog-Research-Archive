@@ -1,0 +1,920 @@
+{
+  "C7": "REFUSED_NONSTATIONARY_POSTBLEACH_NO_MATCHED_NULL",
+  "C8": "NO_INDEPENDENT_CULTURE_TARGET_OR_OPTICAL_RESOLUTION_CERTIFICATION",
+  "battery_calls": 120,
+  "clock_support": {
+    "bleached_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 20,
+    "bleached_32_QUALIFIED": 20,
+    "bleached_64_QUALIFIED": 20,
+    "difference_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 20,
+    "difference_32_QUALIFIED": 20,
+    "difference_64_QUALIFIED": 20,
+    "unbleached_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 20,
+    "unbleached_32_QUALIFIED": 20,
+    "unbleached_64_QUALIFIED": 20
+  },
+  "core_sha256": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be",
+  "groups": {
+    "FRAP1 AMB-1 mNG constitutive": {
+      "all_channels_aligned": 4,
+      "bleached_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 4,
+      "bleached_32_QUALIFIED": 4,
+      "bleached_64_QUALIFIED": 4,
+      "difference_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 4,
+      "difference_32_QUALIFIED": 4,
+      "difference_64_QUALIFIED": 4,
+      "source_cells": 4,
+      "spatial_regular_rows": 4,
+      "unbleached_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 4,
+      "unbleached_32_QUALIFIED": 4,
+      "unbleached_64_QUALIFIED": 4
+    },
+    "FRAP2 E. coli mNG constitutive": {
+      "all_channels_aligned": 4,
+      "bleached_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 4,
+      "bleached_32_QUALIFIED": 4,
+      "bleached_64_QUALIFIED": 4,
+      "difference_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 4,
+      "difference_32_QUALIFIED": 4,
+      "difference_64_QUALIFIED": 4,
+      "source_cells": 4,
+      "spatial_regular_rows": 4,
+      "unbleached_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 4,
+      "unbleached_32_QUALIFIED": 4,
+      "unbleached_64_QUALIFIED": 4
+    },
+    "FRAP3 AMB-1 mNG Inducible_0p1mM IPTG": {
+      "all_channels_aligned": 4,
+      "bleached_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 4,
+      "bleached_32_QUALIFIED": 4,
+      "bleached_64_QUALIFIED": 4,
+      "difference_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 4,
+      "difference_32_QUALIFIED": 4,
+      "difference_64_QUALIFIED": 4,
+      "source_cells": 4,
+      "spatial_regular_rows": 4,
+      "unbleached_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 4,
+      "unbleached_32_QUALIFIED": 4,
+      "unbleached_64_QUALIFIED": 4
+    },
+    "FRAP4 AMB-1 mNG Inducible_0p5mM IPTG": {
+      "all_channels_aligned": 4,
+      "bleached_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 4,
+      "bleached_32_QUALIFIED": 4,
+      "bleached_64_QUALIFIED": 4,
+      "difference_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 4,
+      "difference_32_QUALIFIED": 4,
+      "difference_64_QUALIFIED": 4,
+      "source_cells": 4,
+      "spatial_regular_rows": 4,
+      "unbleached_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 4,
+      "unbleached_32_QUALIFIED": 4,
+      "unbleached_64_QUALIFIED": 4
+    },
+    "FRAP5 AMB-1 mNG Inducible_1p0mM IPTG": {
+      "all_channels_aligned": 4,
+      "bleached_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 4,
+      "bleached_32_QUALIFIED": 4,
+      "bleached_64_QUALIFIED": 4,
+      "difference_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 4,
+      "difference_32_QUALIFIED": 4,
+      "difference_64_QUALIFIED": 4,
+      "source_cells": 4,
+      "spatial_regular_rows": 4,
+      "unbleached_128_REFUSED_LENGTH_CLOCK_OR_VALUES": 4,
+      "unbleached_32_QUALIFIED": 4,
+      "unbleached_64_QUALIFIED": 4
+    }
+  },
+  "n_cells": 20,
+  "n_conditions": 5,
+  "n_requested_batteries": 180,
+  "predictive_evaluation": false,
+  "reference4": "REFUSED_INCOMPATIBLE_ESTIMAND",
+  "registry": {
+    "BoxCounting": "C2",
+    "CorrelationD2": "C3",
+    "DFA_Dim": "C2",
+    "FisherInfo": "C3",
+    "GraphDimension": "C5",
+    "Higuchi": "C2",
+    "Hurst": "C6",
+    "HurstRS_Raw": "C6",
+    "InformationD1": "C3",
+    "Katz": "C2",
+    "LZ76_Witness": "C5",
+    "LevinaBickel": "C5",
+    "LocalPCA": "C5",
+    "MFA_Dim": "C5",
+    "MaxLyapunov": "C6",
+    "MultifractalDeltaAlpha": "C6",
+    "PCAIntrinsic95": "C5",
+    "PermutationEntropy": "C2",
+    "Petrosian": "C2",
+    "SampleEn": "C6",
+    "Sevcik": "C2",
+    "SingularityFmax": "C6",
+    "SpectralBeta": "C6",
+    "SpectralDimension": "C6",
+    "SpectralDimensionBruteInfo": "C6",
+    "SpectralR2": "C6",
+    "SpectralRegime": "C6",
+    "TwoNN": "C3",
+    "VisibilityGraph": "C3"
+  },
+  "signed_raw_change_32_to_64": {
+    "bleached:BoxCounting": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:CorrelationD2": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:DFA_Dim": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:FisherInfo": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:GraphDimension": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:Higuchi": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:Hurst": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:HurstRS_Raw": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:InformationD1": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:Katz": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:LZ76_Witness": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:LevinaBickel": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:LocalPCA": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:MFA_Dim": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:MaxLyapunov": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:MultifractalDeltaAlpha": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:PCAIntrinsic95": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:PermutationEntropy": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:Petrosian": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:SampleEn": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:Sevcik": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:SingularityFmax": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:SpectralBeta": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:SpectralDimension": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:SpectralDimensionBruteInfo": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:SpectralR2": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:SpectralRegime": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:TwoNN": {
+      "refused_or_status_changed": 20
+    },
+    "bleached:VisibilityGraph": {
+      "refused_or_status_changed": 20
+    },
+    "difference:BoxCounting": {
+      "refused_or_status_changed": 20
+    },
+    "difference:CorrelationD2": {
+      "refused_or_status_changed": 20
+    },
+    "difference:DFA_Dim": {
+      "refused_or_status_changed": 20
+    },
+    "difference:FisherInfo": {
+      "refused_or_status_changed": 20
+    },
+    "difference:GraphDimension": {
+      "refused_or_status_changed": 20
+    },
+    "difference:Higuchi": {
+      "refused_or_status_changed": 20
+    },
+    "difference:Hurst": {
+      "refused_or_status_changed": 20
+    },
+    "difference:HurstRS_Raw": {
+      "refused_or_status_changed": 20
+    },
+    "difference:InformationD1": {
+      "refused_or_status_changed": 20
+    },
+    "difference:Katz": {
+      "refused_or_status_changed": 20
+    },
+    "difference:LZ76_Witness": {
+      "refused_or_status_changed": 20
+    },
+    "difference:LevinaBickel": {
+      "refused_or_status_changed": 20
+    },
+    "difference:LocalPCA": {
+      "refused_or_status_changed": 20
+    },
+    "difference:MFA_Dim": {
+      "refused_or_status_changed": 20
+    },
+    "difference:MaxLyapunov": {
+      "refused_or_status_changed": 20
+    },
+    "difference:MultifractalDeltaAlpha": {
+      "refused_or_status_changed": 20
+    },
+    "difference:PCAIntrinsic95": {
+      "refused_or_status_changed": 20
+    },
+    "difference:PermutationEntropy": {
+      "refused_or_status_changed": 20
+    },
+    "difference:Petrosian": {
+      "refused_or_status_changed": 20
+    },
+    "difference:SampleEn": {
+      "refused_or_status_changed": 20
+    },
+    "difference:Sevcik": {
+      "refused_or_status_changed": 20
+    },
+    "difference:SingularityFmax": {
+      "refused_or_status_changed": 20
+    },
+    "difference:SpectralBeta": {
+      "refused_or_status_changed": 20
+    },
+    "difference:SpectralDimension": {
+      "refused_or_status_changed": 20
+    },
+    "difference:SpectralDimensionBruteInfo": {
+      "refused_or_status_changed": 20
+    },
+    "difference:SpectralR2": {
+      "refused_or_status_changed": 20
+    },
+    "difference:SpectralRegime": {
+      "refused_or_status_changed": 20
+    },
+    "difference:TwoNN": {
+      "refused_or_status_changed": 20
+    },
+    "difference:VisibilityGraph": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:BoxCounting": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:CorrelationD2": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:DFA_Dim": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:FisherInfo": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:GraphDimension": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:Higuchi": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:Hurst": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:HurstRS_Raw": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:InformationD1": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:Katz": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:LZ76_Witness": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:LevinaBickel": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:LocalPCA": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:MFA_Dim": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:MaxLyapunov": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:MultifractalDeltaAlpha": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:PCAIntrinsic95": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:PermutationEntropy": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:Petrosian": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:SampleEn": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:Sevcik": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:SingularityFmax": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:SpectralBeta": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:SpectralDimension": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:SpectralDimensionBruteInfo": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:SpectralR2": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:SpectralRegime": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:TwoNN": {
+      "refused_or_status_changed": 20
+    },
+    "unbleached:VisibilityGraph": {
+      "refused_or_status_changed": 20
+    }
+  },
+  "statuses_by_field": {
+    "bleached:32:BoxCounting": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:CorrelationD2": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:DFA_Dim": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:FisherInfo": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:GraphDimension": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:Higuchi": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:Hurst": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:HurstRS_Raw": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:InformationD1": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:Katz": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:LZ76_Witness": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:LevinaBickel": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:LocalPCA": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:MFA_Dim": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:MaxLyapunov": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:MultifractalDeltaAlpha": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:PCAIntrinsic95": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:PermutationEntropy": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:Petrosian": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:SampleEn": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:Sevcik": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:SingularityFmax": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:SpectralBeta": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:SpectralDimension": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:SpectralDimensionBruteInfo": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:SpectralR2": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:SpectralRegime": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:TwoNN": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:32:VisibilityGraph": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "bleached:64:BoxCounting": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:CorrelationD2": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:DFA_Dim": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:FisherInfo": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:GraphDimension": {
+      "AVAILABLE_POINT": 18,
+      "NON_ESTIMABLE": 2
+    },
+    "bleached:64:Higuchi": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:Hurst": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:HurstRS_Raw": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:InformationD1": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:Katz": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:LZ76_Witness": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:LevinaBickel": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:LocalPCA": {
+      "AVAILABLE_POINT": 14,
+      "NON_ESTIMABLE": 6
+    },
+    "bleached:64:MFA_Dim": {
+      "AVAILABLE_POINT": 2,
+      "NON_ESTIMABLE": 18
+    },
+    "bleached:64:MaxLyapunov": {
+      "NON_ESTIMABLE": 20
+    },
+    "bleached:64:MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:PCAIntrinsic95": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:PermutationEntropy": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:Petrosian": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:SampleEn": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:Sevcik": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:SingularityFmax": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:SpectralBeta": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:SpectralDimension": {
+      "NON_ESTIMABLE": 20
+    },
+    "bleached:64:SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:SpectralR2": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:SpectralRegime": {
+      "AVAILABLE_CATEGORY": 20
+    },
+    "bleached:64:TwoNN": {
+      "AVAILABLE_POINT": 20
+    },
+    "bleached:64:VisibilityGraph": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:32:BoxCounting": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:CorrelationD2": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:DFA_Dim": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:FisherInfo": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:GraphDimension": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:Higuchi": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:Hurst": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:HurstRS_Raw": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:InformationD1": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:Katz": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:LZ76_Witness": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:LevinaBickel": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:LocalPCA": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:MFA_Dim": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:MaxLyapunov": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:MultifractalDeltaAlpha": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:PCAIntrinsic95": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:PermutationEntropy": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:Petrosian": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:SampleEn": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:Sevcik": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:SingularityFmax": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:SpectralBeta": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:SpectralDimension": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:SpectralDimensionBruteInfo": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:SpectralR2": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:SpectralRegime": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:TwoNN": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:32:VisibilityGraph": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "difference:64:BoxCounting": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:CorrelationD2": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:DFA_Dim": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:FisherInfo": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:GraphDimension": {
+      "AVAILABLE_POINT": 19,
+      "NON_ESTIMABLE": 1
+    },
+    "difference:64:Higuchi": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:Hurst": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:HurstRS_Raw": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:InformationD1": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:Katz": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:LZ76_Witness": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:LevinaBickel": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:LocalPCA": {
+      "AVAILABLE_POINT": 17,
+      "NON_ESTIMABLE": 3
+    },
+    "difference:64:MFA_Dim": {
+      "AVAILABLE_POINT": 7,
+      "NON_ESTIMABLE": 13
+    },
+    "difference:64:MaxLyapunov": {
+      "NON_ESTIMABLE": 20
+    },
+    "difference:64:MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:PCAIntrinsic95": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:PermutationEntropy": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:Petrosian": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:SampleEn": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:Sevcik": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:SingularityFmax": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:SpectralBeta": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:SpectralDimension": {
+      "NON_ESTIMABLE": 20
+    },
+    "difference:64:SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:SpectralR2": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:SpectralRegime": {
+      "AVAILABLE_CATEGORY": 20
+    },
+    "difference:64:TwoNN": {
+      "AVAILABLE_POINT": 20
+    },
+    "difference:64:VisibilityGraph": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:32:BoxCounting": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:CorrelationD2": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:DFA_Dim": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:FisherInfo": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:GraphDimension": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:Higuchi": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:Hurst": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:HurstRS_Raw": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:InformationD1": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:Katz": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:LZ76_Witness": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:LevinaBickel": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:LocalPCA": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:MFA_Dim": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:MaxLyapunov": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:MultifractalDeltaAlpha": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:PCAIntrinsic95": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:PermutationEntropy": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:Petrosian": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:SampleEn": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:Sevcik": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:SingularityFmax": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:SpectralBeta": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:SpectralDimension": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:SpectralDimensionBruteInfo": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:SpectralR2": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:SpectralRegime": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:TwoNN": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:32:VisibilityGraph": {
+      "REFUSED_PREFLIGHT": 20
+    },
+    "unbleached:64:BoxCounting": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:CorrelationD2": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:DFA_Dim": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:FisherInfo": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:GraphDimension": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:Higuchi": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:Hurst": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:HurstRS_Raw": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:InformationD1": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:Katz": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:LZ76_Witness": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:LevinaBickel": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:LocalPCA": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:MFA_Dim": {
+      "AVAILABLE_POINT": 9,
+      "NON_ESTIMABLE": 11
+    },
+    "unbleached:64:MaxLyapunov": {
+      "NON_ESTIMABLE": 20
+    },
+    "unbleached:64:MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:PCAIntrinsic95": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:PermutationEntropy": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:Petrosian": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:SampleEn": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:Sevcik": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:SingularityFmax": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:SpectralBeta": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:SpectralDimension": {
+      "NON_ESTIMABLE": 20
+    },
+    "unbleached:64:SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:SpectralR2": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:SpectralRegime": {
+      "AVAILABLE_CATEGORY": 20
+    },
+    "unbleached:64:TwoNN": {
+      "AVAILABLE_POINT": 20
+    },
+    "unbleached:64:VisibilityGraph": {
+      "AVAILABLE_POINT": 20
+    }
+  },
+  "typed_slots": 3480
+}

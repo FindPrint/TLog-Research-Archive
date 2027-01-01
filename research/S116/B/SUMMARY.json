@@ -1,0 +1,275 @@
+{
+  "finite_lambda": {
+    "by_ratio": [
+      {
+        "cells": 108,
+        "lambda_over_gap": 1.0,
+        "max_A": 6.509617940153068e+17,
+        "median_abs_deviation": 100.63900722685659,
+        "within_10_percent": 0
+      },
+      {
+        "cells": 108,
+        "lambda_over_gap": 0.01,
+        "max_A": 7730238962069393.0,
+        "median_abs_deviation": 0.07236756828773616,
+        "within_10_percent": 57
+      },
+      {
+        "cells": 108,
+        "lambda_over_gap": 0.0001,
+        "max_A": 77435469927586.4,
+        "median_abs_deviation": 0.00019484781409029317,
+        "within_10_percent": 78
+      },
+      {
+        "cells": 108,
+        "lambda_over_gap": 1e-06,
+        "max_A": 774368018987.1655,
+        "median_abs_deviation": 1.4177234941570305e-08,
+        "within_10_percent": 89
+      },
+      {
+        "cells": 108,
+        "lambda_over_gap": 1e-08,
+        "max_A": 7743681522.844377,
+        "median_abs_deviation": 1.0447198661722723e-13,
+        "within_10_percent": 98
+      }
+    ],
+    "cells": 540,
+    "checks": 1620,
+    "max_relative_quadrature_difference": 4.9747927294237674e-14,
+    "max_relative_tail_bound": 5.503741490726337e-28,
+    "worst": [
+      256,
+      0.5,
+      10,
+      0,
+      1.0,
+      6.509617940153068e+17,
+      0.8549927402187059,
+      1.983614777812837e+22,
+      3.2795669501190747e-53
+    ]
+  },
+  "replays": {
+    "finite_lambda.json": "1fdf6f94941390eb3fd2887c6067c8926c7e0a32ee3da3049fd4f201cb0fcb5d",
+    "results.json": "e8d8ab749519de88be8559f36d0464905e7a58d7b1199ef9e87edad2abdb062a"
+  },
+  "results": {
+    "bands": {
+      "band_cells": 2160,
+      "exact_alias_cells": 54,
+      "interval_cases": 17280,
+      "interval_covered": 17280,
+      "interval_decisive": 13777,
+      "interval_false_certain": 0,
+      "interval_indeterminate": 3503,
+      "marginal_raw_negative": 144,
+      "max_corrected_slope_error": 1.9539925233402755e-14,
+      "raw_false_finite_positive_B": 138,
+      "raw_sign_mismatch": 282,
+      "worst_observed_error_over_bound": 0.9999582388385047
+    },
+    "checks": 32481,
+    "empirical_validation": false,
+    "horizon": {
+      "horizon_cases": 1920,
+      "max_log_quadrature_error": 4.04121180963557e-13,
+      "small_rW_count": 480,
+      "small_rW_within_10pct": 480
+    },
+    "lattice": {
+      "by_T": [
+        {
+          "T": 1.0,
+          "cells": 360,
+          "continuum_within_point1": 40,
+          "median_absolute_continuum_error": 0.3385672546960157,
+          "negative_B_positive_observed": 1,
+          "plateau_within_point1": 0
+        },
+        {
+          "T": 4.0,
+          "cells": 360,
+          "continuum_within_point1": 170,
+          "median_absolute_continuum_error": 0.11504736148228645,
+          "negative_B_positive_observed": 44,
+          "plateau_within_point1": 1
+        },
+        {
+          "T": 16.0,
+          "cells": 360,
+          "continuum_within_point1": 93,
+          "median_absolute_continuum_error": 1.9347434330914575,
+          "negative_B_positive_observed": 158,
+          "plateau_within_point1": 117
+        },
+        {
+          "T": 64.0,
+          "cells": 360,
+          "continuum_within_point1": 74,
+          "median_absolute_continuum_error": 3.4021195602007817,
+          "negative_B_positive_observed": 202,
+          "plateau_within_point1": 210
+        },
+        {
+          "T": 256.0,
+          "cells": 360,
+          "continuum_within_point1": 30,
+          "median_absolute_continuum_error": 3.999768545274642,
+          "negative_B_positive_observed": 240,
+          "plateau_within_point1": 273
+        },
+        {
+          "T": 1024.0,
+          "cells": 360,
+          "continuum_within_point1": 26,
+          "median_absolute_continuum_error": 3.999999999999999,
+          "negative_B_positive_observed": 258,
+          "plateau_within_point1": 325
+        },
+        {
+          "T": 4096.0,
+          "cells": 360,
+          "continuum_within_point1": 0,
+          "median_absolute_continuum_error": 4.0,
+          "negative_B_positive_observed": 276,
+          "plateau_within_point1": 333
+        },
+        {
+          "T": 16384.0,
+          "cells": 360,
+          "continuum_within_point1": 0,
+          "median_absolute_continuum_error": 4.249931911269165,
+          "negative_B_positive_observed": 276,
+          "plateau_within_point1": 360
+        },
+        {
+          "T": 65536.0,
+          "cells": 360,
+          "continuum_within_point1": 0,
+          "median_absolute_continuum_error": 4.2499999999999964,
+          "negative_B_positive_observed": 276,
+          "plateau_within_point1": 360
+        }
+      ],
+      "cells": 3240,
+      "example_D4_p1_L64": [
+        [
+          64,
+          2.0,
+          4,
+          1,
+          1.0,
+          0.0,
+          -0.20057225415574587,
+          -21.945296732704325
+        ],
+        [
+          64,
+          2.0,
+          4,
+          1,
+          4.0,
+          0.0,
+          -0.03519372335216343,
+          -21.781237099501453
+        ],
+        [
+          64,
+          2.0,
+          4,
+          1,
+          16.0,
+          0.0,
+          -0.008280408337053872,
+          -21.125789759723403
+        ],
+        [
+          64,
+          2.0,
+          4,
+          1,
+          64.0,
+          0.0,
+          0.06036562221000772,
+          -18.519482164104467
+        ],
+        [
+          64,
+          2.0,
+          4,
+          1,
+          256.0,
+          0.0,
+          1.690679333169125,
+          -8.670032304948263
+        ],
+        [
+          64,
+          2.0,
+          4,
+          1,
+          1024.0,
+          0.0,
+          1.9999552011342128,
+          1.9810770113866252
+        ],
+        [
+          64,
+          2.0,
+          4,
+          1,
+          4096.0,
+          0.0,
+          2.0000000000000004,
+          1.9999999999999973
+        ],
+        [
+          64,
+          2.0,
+          4,
+          1,
+          16384.0,
+          0.0,
+          2.0000000000000004,
+          2.0
+        ],
+        [
+          64,
+          2.0,
+          4,
+          1,
+          65536.0,
+          0.0,
+          2.0000000000000004,
+          2.0
+        ]
+      ],
+      "false_positive_B_cases": 1726,
+      "matrix_expm_independent_cases": 27,
+      "max_gauss_order_slope_delta": 4.618527782440651e-14,
+      "max_matrix_expm_slope_delta": 2.5623947408348613e-13,
+      "worst_continuum_mismatch": [
+        256,
+        0.5,
+        10,
+        1,
+        1024.0,
+        -18.0,
+        2.0000000000000053,
+        2.0
+      ]
+    },
+    "method": "conditional synthetic finite-horizon and finite-periodic-lattice",
+    "reference4_universal": false,
+    "software_changed": false,
+    "versions": {
+      "numpy": "2.3.5",
+      "python": "3.12.16",
+      "scipy": "1.17.0"
+    }
+  }
+}

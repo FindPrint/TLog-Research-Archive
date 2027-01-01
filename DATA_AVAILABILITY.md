@@ -1,3 +1,7 @@
+# S116 — disponibilité
+
+Sources FRAP référencées; données brutes tierces non redistribuées. Agrégats et scripts publics, mesures synthétiques complètes dans le ZIP de release. [Rapport S116](research/S116/README_S116.md) · [Archives](research/S116/ASSETS.md).
+
 # S115 — disponibilité
 
 Sources réelles référencées; levures et écologie accès brut bloqué, Oxford accessible pour recherche privée; aucun original tiers redistribué. Simulations et scripts publics. [Rapport S115](research/S115/README_S115.md) · [Archives](research/S115/ASSETS.md).

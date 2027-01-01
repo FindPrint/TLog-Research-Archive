@@ -1,0 +1,137 @@
+{
+  "build_exact_replay": true,
+  "bytes": 1064954,
+  "candidate_sha256": "d221539f811ad866bb6b75ebd41e17f7b725100894f22bf4ce515369561723f5",
+  "historical": {
+    "S94": {
+      "all_passed": true,
+      "passed": 1581,
+      "total": 1581
+    },
+    "S95": {
+      "all_passed": true,
+      "passed": 418,
+      "total": 418
+    },
+    "S95_native": {
+      "all_passed": true,
+      "passed": 11,
+      "total": 11
+    }
+  },
+  "independent_regression": {
+    "S115_actual_bound_checks": 222,
+    "S115_conflicts": {
+      "LevinaBickel": 1,
+      "TwoNN": 64
+    },
+    "S115_fields_exact_replayed": 3219,
+    "S115_unique_full_output_parity": 111,
+    "added_functions": [
+      "_s116_embedding_dimension_check",
+      "_s116_embedding_selftest"
+    ],
+    "candidate_sha256": "d221539f811ad866bb6b75ebd41e17f7b725100894f22bf4ce515369561723f5",
+    "changed_functions": [
+      "_h8_response_atlas",
+      "_h8_svg_pages",
+      "_h8_window_report",
+      "main",
+      "s57_qualified_battery",
+      "v25_manifest",
+      "v30_capabilities"
+    ],
+    "checks_by_category": {
+      "C8 window exposes stored diagnostic": 6,
+      "H8 CLI exact old numeric and all remaining output": 1,
+      "H8 SVG no recomputation": 1,
+      "S115 flags reproduced": 1,
+      "S115 nominated witness": 1,
+      "all SVG XML parses": 6,
+      "amber SVG and explicit conflict": 1,
+      "atlas class diagnostic exact": 11,
+      "atlas field diagnostic exact": 22,
+      "atlas profile endpoint qualified": 28,
+      "atlas unrelated field excluded": 297,
+      "autonomous isolated copy": 1,
+      "f3 actual cloud bound": 32,
+      "f3 varied actual embedding full parity": 16,
+      "field SVG page": 1,
+      "functions preserved": 1,
+      "joint CLI exact historical numeric/metadata parity": 1,
+      "native actual cloud bound": 8,
+      "native full parity": 4,
+      "only diagnostic and tests added": 1,
+      "only diagnostic integration changed": 1,
+      "parent hash": 1,
+      "preflight refusal": 6,
+      "qualified-battery cli S115 witness": 1,
+      "qualified-battery cli numeric parity": 1,
+      "refusal neither below nor above": 12,
+      "registry exact": 1,
+      "section inventory": 1,
+      "source seals": 1,
+      "theory and registry hashes": 1,
+      "theory exact": 1,
+      "unique frozen profiles": 1
+    },
+    "explicit_assertions": 468,
+    "parent_sha256": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be",
+    "scientific_certification": false,
+    "witness": {
+      "diagnostics": {
+        "LevinaBickel": {
+          "ambient_dimension": 6,
+          "basis": "CONSTRUCTED_EMBEDDING_COORDINATE_COUNT_NOT_EFFECTIVE_RANK",
+          "comparison_tolerance": "NONE_STRICT_REPRESENTED_VALUES",
+          "excess": 0.0,
+          "historical_status_changed": false,
+          "numerical_bound_conflict": false,
+          "physical_qualification": "NOT_ESTABLISHED",
+          "status": "BELOW_EMBEDDING_AMBIENT_BOUND",
+          "uncertainty_calibrated": false,
+          "value_clipped": false
+        },
+        "TwoNN": {
+          "ambient_dimension": 6,
+          "basis": "CONSTRUCTED_EMBEDDING_COORDINATE_COUNT_NOT_EFFECTIVE_RANK",
+          "comparison_tolerance": "NONE_STRICT_REPRESENTED_VALUES",
+          "excess": 7.4229523987850605,
+          "historical_status_changed": false,
+          "numerical_bound_conflict": true,
+          "physical_qualification": "NOT_ESTABLISHED",
+          "status": "ABOVE_EMBEDDING_AMBIENT_BOUND",
+          "uncertainty_calibrated": false,
+          "value_clipped": false
+        }
+      },
+      "flags": [
+        "TwoNN"
+      ],
+      "hash": "0df06e9dae53e05ebd4ad0186a7109c60414e3219cf62ad8e5fdcc0eb98c48e6",
+      "key": [
+        2,
+        0.08,
+        0.5,
+        512,
+        "point"
+      ]
+    }
+  },
+  "lines": 26077,
+  "parent_sha256": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be",
+  "physical_certification": false,
+  "registry_verified": true,
+  "sections": 25,
+  "selftest_all": {
+    "passed": 306,
+    "total": 306
+  },
+  "selftest_unified": {
+    "passed": 257,
+    "total": 257
+  },
+  "theory_verified": true,
+  "verified": true,
+  "version": "3.5.1-candidate-s116-c8-embedding-support"
+}

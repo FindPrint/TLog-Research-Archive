@@ -1,0 +1,293 @@
+{
+  "group_aggregates": {
+    "FRAP1 AMB-1 mNG constitutive": {
+      "Fourier_profile": {
+        "log_slope": 2.796442667849026,
+        "n_positive": 67,
+        "n_refused": 0,
+        "n_source_rows": 67,
+        "rank_corr": 0.7359326362838217
+      },
+      "ROI_difference": {
+        "log_slope": 2.6461014316879106,
+        "n_positive": 67,
+        "n_refused": 0,
+        "n_source_rows": 67,
+        "rank_corr": 0.7592385665256606
+      }
+    },
+    "FRAP2 E. coli mNG constitutive": {
+      "Fourier_profile": {
+        "log_slope": 2.0341087884380626,
+        "n_positive": 81,
+        "n_refused": 0,
+        "n_source_rows": 81,
+        "rank_corr": 0.5712801541065506
+      },
+      "ROI_difference": {
+        "log_slope": 1.7257377972081869,
+        "n_positive": 81,
+        "n_refused": 0,
+        "n_source_rows": 81,
+        "rank_corr": 0.544629146680057
+      }
+    },
+    "FRAP3 AMB-1 mNG Inducible_0p1mM IPTG": {
+      "Fourier_profile": {
+        "log_slope": 1.119258215085447,
+        "n_positive": 63,
+        "n_refused": 0,
+        "n_source_rows": 63,
+        "rank_corr": 0.3607430875576037
+      },
+      "ROI_difference": {
+        "log_slope": 1.0864008171595798,
+        "n_positive": 63,
+        "n_refused": 0,
+        "n_source_rows": 63,
+        "rank_corr": 0.3218125960061444
+      }
+    },
+    "FRAP4 AMB-1 mNG Inducible_0p5mM IPTG": {
+      "Fourier_profile": {
+        "log_slope": 1.9865503080676192,
+        "n_positive": 64,
+        "n_refused": 0,
+        "n_source_rows": 64,
+        "rank_corr": 0.7684981684981683
+      },
+      "ROI_difference": {
+        "log_slope": 1.814841793500821,
+        "n_positive": 64,
+        "n_refused": 0,
+        "n_source_rows": 64,
+        "rank_corr": 0.6871794871794871
+      }
+    },
+    "FRAP5 AMB-1 mNG Inducible_1p0mM IPTG": {
+      "Fourier_profile": {
+        "log_slope": 1.8673828241318156,
+        "n_positive": 64,
+        "n_refused": 0,
+        "n_source_rows": 64,
+        "rank_corr": 0.5225274725274724
+      },
+      "ROI_difference": {
+        "log_slope": 1.955986012950216,
+        "n_positive": 64,
+        "n_refused": 0,
+        "n_source_rows": 64,
+        "rank_corr": 0.5232600732600732
+      }
+    }
+  },
+  "leave_one_condition_out_descriptive": {
+    "Fourier_profile": {
+      "constant": {
+        "blocks": {
+          "FRAP2 E. coli mNG constitutive": {
+            "log_mae": 1.2857684657547377,
+            "log_rmse": 1.4686864821422985,
+            "n": 81,
+            "train_slope": 0.0
+          },
+          "FRAP3 AMB-1 mNG Inducible_0p1mM IPTG": {
+            "log_mae": 0.6387714730346202,
+            "log_rmse": 0.7502275644302365,
+            "n": 63,
+            "train_slope": 0.0
+          },
+          "FRAP4 AMB-1 mNG Inducible_0p5mM IPTG": {
+            "log_mae": 0.549470733557372,
+            "log_rmse": 0.6895026287341304,
+            "n": 64,
+            "train_slope": 0.0
+          },
+          "FRAP5 AMB-1 mNG Inducible_1p0mM IPTG": {
+            "log_mae": 0.5485032342694163,
+            "log_rmse": 0.6836269928212897,
+            "n": 64,
+            "train_slope": 0.0
+          }
+        },
+        "condition_balanced_log_mae": 0.7556284766540367,
+        "log_mae": 0.7891918473096664,
+        "log_rmse": 0.9972680883519238,
+        "n": 272
+      },
+      "free_power": {
+        "blocks": {
+          "FRAP2 E. coli mNG constitutive": {
+            "log_mae": 0.8144310137608514,
+            "log_rmse": 0.9869545172620663,
+            "n": 81,
+            "train_slope": 1.5833648451876954
+          },
+          "FRAP3 AMB-1 mNG Inducible_0p1mM IPTG": {
+            "log_mae": 0.44624406577828407,
+            "log_rmse": 0.6156677270901398,
+            "n": 63,
+            "train_slope": 2.3356418130663577
+          },
+          "FRAP4 AMB-1 mNG Inducible_0p5mM IPTG": {
+            "log_mae": 0.31341598275352334,
+            "log_rmse": 0.41228320245303157,
+            "n": 64,
+            "train_slope": 2.2987122466076917
+          },
+          "FRAP5 AMB-1 mNG Inducible_1p0mM IPTG": {
+            "log_mae": 0.3984035610926107,
+            "log_rmse": 0.4794862739474255,
+            "n": 64,
+            "train_slope": 2.3932784241209326
+          }
+        },
+        "condition_balanced_log_mae": 0.49312365584631734,
+        "log_mae": 0.5133777171500493,
+        "log_rmse": 0.6869930528575546,
+        "n": 272
+      },
+      "geometry_L_squared": {
+        "blocks": {
+          "FRAP2 E. coli mNG constitutive": {
+            "log_mae": 0.7201509953524043,
+            "log_rmse": 0.906099344544675,
+            "n": 81,
+            "train_slope": 2.0
+          },
+          "FRAP3 AMB-1 mNG Inducible_0p1mM IPTG": {
+            "log_mae": 0.4502898799684691,
+            "log_rmse": 0.6142530480990044,
+            "n": 63,
+            "train_slope": 2.0
+          },
+          "FRAP4 AMB-1 mNG Inducible_0p5mM IPTG": {
+            "log_mae": 0.3168153464864792,
+            "log_rmse": 0.4167854849004808,
+            "n": 64,
+            "train_slope": 2.0
+          },
+          "FRAP5 AMB-1 mNG Inducible_1p0mM IPTG": {
+            "log_mae": 0.3844256146016053,
+            "log_rmse": 0.4587403536107703,
+            "n": 64,
+            "train_slope": 2.0
+          }
+        },
+        "condition_balanced_log_mae": 0.46792045910223945,
+        "log_mae": 0.4837496859235137,
+        "log_rmse": 0.6498257945325948,
+        "n": 272
+      }
+    },
+    "ROI_difference": {
+      "constant": {
+        "blocks": {
+          "FRAP2 E. coli mNG constitutive": {
+            "log_mae": 1.0898308277396251,
+            "log_rmse": 1.2677906924663132,
+            "n": 81,
+            "train_slope": 0.0
+          },
+          "FRAP3 AMB-1 mNG Inducible_0p1mM IPTG": {
+            "log_mae": 0.6334323749454089,
+            "log_rmse": 0.7514183159434038,
+            "n": 63,
+            "train_slope": 0.0
+          },
+          "FRAP4 AMB-1 mNG Inducible_0p5mM IPTG": {
+            "log_mae": 0.5287997007719487,
+            "log_rmse": 0.6556540604143543,
+            "n": 64,
+            "train_slope": 0.0
+          },
+          "FRAP5 AMB-1 mNG Inducible_1p0mM IPTG": {
+            "log_mae": 0.5452249203360535,
+            "log_rmse": 0.6883720126719802,
+            "n": 64,
+            "train_slope": 0.0
+          }
+        },
+        "condition_balanced_log_mae": 0.6993219559482591,
+        "log_mae": 0.7239710015418476,
+        "log_rmse": 0.9066779610327189,
+        "n": 272
+      },
+      "free_power": {
+        "blocks": {
+          "FRAP2 E. coli mNG constitutive": {
+            "log_mae": 0.6485903162300332,
+            "log_rmse": 0.7893912418027398,
+            "n": 81,
+            "train_slope": 1.5260626852890973
+          },
+          "FRAP3 AMB-1 mNG Inducible_0p1mM IPTG": {
+            "log_mae": 0.4758504130042527,
+            "log_rmse": 0.6299233026519375,
+            "n": 63,
+            "train_slope": 2.1073355019239264
+          },
+          "FRAP4 AMB-1 mNG Inducible_0p5mM IPTG": {
+            "log_mae": 0.31369093590658664,
+            "log_rmse": 0.432821995662474,
+            "n": 64,
+            "train_slope": 2.0935559904432006
+          },
+          "FRAP5 AMB-1 mNG Inducible_1p0mM IPTG": {
+            "log_mae": 0.41089075771385253,
+            "log_rmse": 0.49638798885564217,
+            "n": 64,
+            "train_slope": 2.143106454464711
+          }
+        },
+        "condition_balanced_log_mae": 0.46225560571368124,
+        "log_mae": 0.47385154421179676,
+        "log_rmse": 0.6160593812834939,
+        "n": 272
+      },
+      "geometry_L_squared": {
+        "blocks": {
+          "FRAP2 E. coli mNG constitutive": {
+            "log_mae": 0.5600706266065818,
+            "log_rmse": 0.7053153253120181,
+            "n": 81,
+            "train_slope": 2.0
+          },
+          "FRAP3 AMB-1 mNG Inducible_0p1mM IPTG": {
+            "log_mae": 0.4772200902241364,
+            "log_rmse": 0.6295622866893605,
+            "n": 63,
+            "train_slope": 2.0
+          },
+          "FRAP4 AMB-1 mNG Inducible_0p5mM IPTG": {
+            "log_mae": 0.3139006683876133,
+            "log_rmse": 0.43233292991472927,
+            "n": 64,
+            "train_slope": 2.0
+          },
+          "FRAP5 AMB-1 mNG Inducible_1p0mM IPTG": {
+            "log_mae": 0.40698984753168943,
+            "log_rmse": 0.49021321653358363,
+            "n": 64,
+            "train_slope": 2.0
+          }
+        },
+        "condition_balanced_log_mae": 0.43954530818750526,
+        "log_mae": 0.4469396303606216,
+        "log_rmse": 0.5834958710677907,
+        "n": 272
+      }
+    }
+  },
+  "n_positive_rows_across_two_methods": 678,
+  "pairwise_same_cell_claim_refused_no_ids": true,
+  "pilot_group_excluded_cv": true,
+  "qualifications": {
+    "confirmatory_test": false,
+    "culture_ids_certified": false,
+    "reference4_eligible": false,
+    "transport_ground_truth_independent": false
+  },
+  "source": "10.5683/SP3/D7SBYN",
+  "table_receipt_sha256": "d537d31fabe109cca569efc8efa28c86c13a3bcfb6f14270e285173f99b0a019"
+}

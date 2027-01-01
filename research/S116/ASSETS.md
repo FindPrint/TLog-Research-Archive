@@ -1,0 +1,3 @@
+# S116 — Archives
+
+[Rapport](README_S116.md) · [ZIP public](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s116-recovery-embedding-evidence/S116_Recovery_Embedding_Public.zip) — 1686555 octets, 95 entrées, SHA256 `f86e6d8442b77249a78746a305b143b1bd950d56fe55fef4da48ca343746530f`. [Monolithe V3.5.1 .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s116-recovery-embedding-evidence/TLog_V3_5_1_Universel_Candidate.py) — SHA256 `d221539f811ad866bb6b75ebd41e17f7b725100894f22bf4ce515369561723f5`. Le ZIP inclut les mesures synthétiques exhaustives et la carte des paires, gardées hors de l’arbre Git pour préserver la légèreté. Aucune donnée tierce brute redistribuée.
