@@ -1,3 +1,7 @@
+# État S110 — V3.5.0 candidate technique
+
+[Monolithe unique .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s110-conditional-observability-evidence/TLog_V3_5_0_Universel_Candidate.py), SHA-256 `8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be`. Contrats C8 et référence conditionnels, atlas signé et visualisations opt-in ; V3.4.6 préservée. Pas de promotion scientifique. [Rapport S110](../research/S110/README_S110.md).
+
 # État S104 — V3.4.6 candidate technique
 
 V3.2.5-S68 reste la référence historique, V3.4.5 gelée pour les expériences S104. [V3.4.6 autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s104-physical-identifiability-evidence/TLog_V3_4_6_Universel_Candidate.py), SHA-256 `1d2e15c6c97559083a6dd50e5cf5cfb5cedd947bbaafd8905038df4a4f4f9cbb`. Aucun changement de la théorie originale, aucune promotion scientifique. [Rapport S104](../research/S104/README_S104.md).

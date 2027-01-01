@@ -1,0 +1,27 @@
+--- response_atlas_R0.py
++++ response_atlas_R1.py
+@@ -357,9 +357,9 @@
+             body.extend([
+                 f'<rect x="20" y="{y}" width="1498" height="29" rx="4" fill="{palette(status)}">'
+                 f'<title>{escape(status)}</title></rect>',
+-                text(29, y + 20, label, chars=91, size=13),
+-                text(733, y + 20, status, chars=35, size=12, bold=True),
+-                text(1006, y + 20, detail, chars=71, size=12),
++                text(29, y + 20, label, chars=50, size=13),
++                text(733, y + 20, status, chars=26, size=11, bold=True),
++                text(1006, y + 20, detail, chars=40, size=12),
+             ])
+         body.append(text(25, height - 16,
+                          "Conditionnel/descriptif ; aucune preuve physique, causalité, prédiction ni indépendance certifiée.",
+@@ -429,9 +429,9 @@
+                      cal["status"]))
+         if "slope_interval" in cal:
+             rows.extend([
+-                ("Δ pente avec ancre déclarée ; ln b/b₀ > 0", interval(cal["slope_interval"]),
++                ("Signe de T avec ancre ; ln b/b₀ > 0", "Δ pente : " + interval(cal["slope_interval"]),
+                  cal["sign_if_log_scale_positive"]),
+-                ("Orientation inverse ; ln b/b₀ < 0", interval(cal["slope_interval"]),
++                ("Signe de T inverse ; ln b/b₀ < 0", "Δ pente inchangée : " + interval(cal["slope_interval"]),
+                  cal["sign_if_log_scale_negative"]),
+                 ("Ancre et références candidates compatibles", f'{interval(cal.get("anchor_interval"))} ; {cal.get("candidate_intersections")}',
+                  cal.get("candidate_intersection_status", "DECLARED_ONLY")),

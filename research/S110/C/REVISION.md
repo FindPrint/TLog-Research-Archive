@@ -1,0 +1,3 @@
+# Révision S110-C R1
+
+R0 a réussi tous les contrôles numériques et structurels. L'inspection visuelle Inkscape a toutefois montré un chevauchement possible de longues étiquettes et une légende de l'orientation inverse de la tension pouvant être confondue avec le signe de la pente. Avant publication, R1 réduit les longueurs visibles de trois colonnes et clarifie la distinction entre signe de T orienté et intervalle de pente (inchangé par inversion de l'orientation). Les titres XML gardent les chaînes intégrales. Aucune modification du JSON atlas, des masques, des résultats numériques A/B ni des critères des tests initiaux. Source, tests et archive R0 restent sous R0, avec les empreintes originales documentées. Rejouer les mêmes contrôles sur la candidate rescellée.

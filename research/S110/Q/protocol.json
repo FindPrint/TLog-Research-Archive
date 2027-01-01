@@ -1,0 +1,22 @@
+{
+  "campaign": "S110 independent software QA (not scientific validation)",
+  "frozen_before_candidate_inspection": true,
+  "seed": 11027156,
+  "frozen_parent_sha256": "1d2e15c6c97559083a6dd50e5cf5cfb5cedd947bbaafd8905038df4a4f4f9cbb",
+  "oracle": {
+    "exact_nodes": "Enumerate feasible query ordinates on a rational grid using total variation on the full refined partition; if a Lipschitz bound is declared, require every adjacent slope to satisfy it. Endpoints of this enumeration are exact for the chosen grid; additional off-grid endpoint witnesses independently test attainability.",
+    "reference": "Compare closed-interval extrema by evaluating all four corners of D,R; evaluate declared reference aliases by exact Fraction arithmetic. An unconstrained independent log-scale coefficient makes every declared R algebraically equivalent. Do not infer a physical reference, identity of real measurements, or calibration from same input.",
+    "atlas": "For an actual H8 single and joint report, inspect corresponding source representations, preserve typed statuses, signs, raw field values, field identities, order, and reference distinction; no chronology from spatial scales; masks stay absent, no sums over unlike fields. Explicit reversal only when mathematically meaningful; identify known algebraic dependencies without interpreting them as information."
+  },
+  "fixed_tests": {
+    "envelope_integer_grid_cases": 160,
+    "queries_per_case": 4,
+    "grid_denominator": 8,
+    "off_grid_threshold_cases": 24,
+    "reference_random_cases": 144,
+    "adversarial": ["malformed scalars", "boolean", "nonfinite", "huge", "missing/unknown keys", "invalid bounds", "invalid order", "outside interval", "future or invalid availability", "cutoff omission with new contract", "independence declaration false/absent", "schema mismatch"],
+    "integration": ["old single and joint API reports compared to parent excluding version only", "old H8 CLI and unmodified typed registry", "AST exact theory literals and all old functions except explicit integration surfaces", "new CLI JSON parse", "suffix invariance", "SVG XML validity and deterministic replay", "SVG manifest byte hash lengths", "input/JSON destination alias", "symlink destination or parent", "existing output", "strict no-physics statuses", "standalone in otherwise empty directory", "verify and native/unified regression as feasible"]
+  },
+  "stop_rules": "Any unmet deterministic claim or numerical discrepancy is a blocking defect until fixed and re-audited. Missing or explicitly unsupported functionality is documented rather than represented as success. A test-run failure or external portability unavailable must remain recorded. External data/physical independence is not verified by declaration.",
+  "revision_policy": "Test adapter names may follow final interface; no dropping cases on inspection. Record any test harness defect/revision and preserve observed failed candidate evidence."
+}

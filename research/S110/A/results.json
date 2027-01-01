@@ -1,0 +1,116 @@
+{
+  "checks": 1372993,
+  "named_refusals": [
+    "nonobject",
+    "schema:INVALID_ENVELOPE_SCHEMA",
+    "schema:INVALID_ENVELOPE_SCHEMA",
+    "schema:INVALID_ENVELOPE_SCHEMA",
+    "nonstring_key",
+    "subclass_key",
+    "points:EXACT_NODES_ONLY_INTERVAL_NODES_UNSUPPORTED",
+    "queries:INVALID_ENVELOPE_QUERY_KEYS",
+    "available_at_exclusive:EXTERNAL_AVAILABILITY_OUTSIDE_DECLARED_PAST",
+    "available_at_exclusive:EXTERNAL_AVAILABILITY_OUTSIDE_DECLARED_PAST",
+    "future_opaque",
+    "invalid_cutoff",
+    "invalid_cutoff",
+    "invalid_cutoff",
+    "invalid_cutoff",
+    "available_at_exclusive:EXTERNAL_AVAILABILITY_OUTSIDE_DECLARED_PAST",
+    "coordinate_provenance:INVALID_ENVELOPE_PROVENANCE",
+    "value_provenance:INVALID_ENVELOPE_PROVENANCE",
+    "variation_provenance:INVALID_ENVELOPE_PROVENANCE",
+    "unknown:INVALID_ENVELOPE_DECLARATION_KEYS",
+    "missing_V",
+    "variation_independence_declared:VARIATION_BOUND_INDEPENDENCE_NOT_DECLARED",
+    "variation_independence_declared:VARIATION_BOUND_INDEPENDENCE_NOT_DECLARED",
+    "lipschitz_bound:INCOMPLETE_LIPSCHITZ_DECLARATION",
+    "L_independence",
+    "points:TWO_TO_128_EXACT_NODES_REQUIRED",
+    "points:TWO_TO_128_EXACT_NODES_REQUIRED",
+    "queries:ONE_TO_128_QUERIES_REQUIRED",
+    "queries:ONE_TO_128_QUERIES_REQUIRED",
+    "points:EXACT_NODES_ONLY_INTERVAL_NODES_UNSUPPORTED",
+    "points:LOG_COORDINATES_NOT_STRICTLY_INCREASING",
+    "points:LOG_COORDINATES_NOT_STRICTLY_INCREASING",
+    "queries:INVALID_ENVELOPE_QUERY_KEYS",
+    "queries:QUERY_OUTSIDE_CLOSED_NODAL_SUPPORT",
+    "queries:QUERY_OUTSIDE_CLOSED_NODAL_SUPPORT",
+    "variation_bound:INVALID_DECLARED_SCALAR_TYPE",
+    "variation_bound:INVALID_DECLARED_SCALAR_TYPE",
+    "variation_bound:INVALID_DECLARED_SCALAR_TYPE",
+    "variation_bound:INVALID_DECLARED_SCALAR_TYPE",
+    "variation_bound:NONFINITE_DECLARED_SCALAR",
+    "variation_bound:NONFINITE_DECLARED_SCALAR",
+    "variation_bound:NONFINITE_DECLARED_SCALAR",
+    "variation_bound:INVALID_EXACT_DECIMAL_LITERAL",
+    "variation_bound:INVALID_EXACT_DECIMAL_LITERAL",
+    "variation_bound:INVALID_EXACT_DECIMAL_LITERAL",
+    "variation_bound:INVALID_EXACT_DECIMAL_LITERAL",
+    "variation_bound:INVALID_EXACT_DECIMAL_LITERAL",
+    "variation_bound:INVALID_EXACT_DECIMAL_LITERAL",
+    "variation_bound:DECLARED_SCALAR_SIZE_LIMIT",
+    "variation_bound:DECLARED_SCALAR_SIZE_LIMIT",
+    "variation_bound:DECLARED_SCALAR_SIZE_LIMIT",
+    "variation_bound:DECLARED_SCALAR_SIZE_LIMIT",
+    "variation_bound:NEGATIVE_DECLARED_BOUND",
+    "variation_bound:VARIATION_BOUND_BELOW_OBSERVED_MINIMUM",
+    "negative_L",
+    "too_small_L"
+  ],
+  "numeric_edges": [
+    "exact_large_coordinate",
+    "decoded_binary_duplicate_refused",
+    "huge_x",
+    "tiny_x",
+    "binary_01",
+    "subnormal",
+    "fractional_outward_exact",
+    "zero_V",
+    "exact_knot",
+    "touches_zero",
+    "marginal_not_joint"
+  ],
+  "physical_validation": false,
+  "random_oracle": {
+    "DEV": {
+      "comparison_counts": {
+        "BV": {
+          "AMBIGUOUS": 345,
+          "EXACT_ZERO": 48,
+          "STRICTLY_NEGATIVE": 48,
+          "STRICTLY_POSITIVE": 39
+        },
+        "BV_LIP": {
+          "AMBIGUOUS": 249,
+          "EXACT_ZERO": 50,
+          "STRICTLY_NEGATIVE": 99,
+          "STRICTLY_POSITIVE": 82
+        }
+      },
+      "exact_count_including_repeated_thresholds": 63,
+      "groups": 48,
+      "strictly_tighter_by_lipschitz_count_including_repeated_thresholds": 303
+    },
+    "HELD": {
+      "comparison_counts": {
+        "BV": {
+          "AMBIGUOUS": 3009,
+          "EXACT_ZERO": 390,
+          "STRICTLY_NEGATIVE": 218,
+          "STRICTLY_POSITIVE": 223
+        },
+        "BV_LIP": {
+          "AMBIGUOUS": 2228,
+          "EXACT_ZERO": 401,
+          "STRICTLY_NEGATIVE": 602,
+          "STRICTLY_POSITIVE": 609
+        }
+      },
+      "exact_count_including_repeated_thresholds": 534,
+      "groups": 384,
+      "strictly_tighter_by_lipschitz_count_including_repeated_thresholds": 2535
+    }
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,180 @@
+{
+  "actual_R1_CLI_AST_audit": {
+    "SVG_pages_exact_replay": 8,
+    "passed": 38,
+    "total": 38
+  },
+  "bytes": 1058004,
+  "candidate_sha256": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be",
+  "distribution": "universal_h8_S110_c8_observability_candidate",
+  "historical_regression_R0": {
+    "candidate_sha256": "9588b8a573b4c91b7a947d1c792b0e385074dacc46a2c3e5a6eb0d767087f908",
+    "results": {
+      "S104": {
+        "passed": 14669,
+        "total": 14669
+      },
+      "S94": {
+        "passed": 1581,
+        "total": 1581
+      },
+      "S95": {
+        "passed": 418,
+        "total": 418
+      },
+      "S95_native": {
+        "passed": 11,
+        "total": 11
+      }
+    },
+    "scope": "Replays of adapted S94/S95/S104 against R0, before SVG label-only revision. All old functions unchanged by R1."
+  },
+  "limitations": [
+    "single environment, no independent hardware qualification",
+    "mathematical and software contracts conditional on external declarations",
+    "R0 full combined native/selftest intentionally superseded by R1 full run; no combined R0 claim"
+  ],
+  "lines": 25963,
+  "no_physical_claim": true,
+  "parent_sha256": "1d2e15c6c97559083a6dd50e5cf5cfb5cedd947bbaafd8905038df4a4f4f9cbb",
+  "registry_verified": true,
+  "revision_audit": {
+    "R0_sha256": "9588b8a573b4c91b7a947d1c792b0e385074dacc46a2c3e5a6eb0d767087f908",
+    "R1_bytes": 1058004,
+    "R1_sha256": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be",
+    "all_other_functions_identical": true,
+    "changed_functions": [
+      "_h8_observability_svg"
+    ],
+    "sections": 25,
+    "verified": true
+  },
+  "sections": 25,
+  "sections_verified": true,
+  "selftest_all": {
+    "F3": {
+      "passed": 9,
+      "total": 9
+    },
+    "extensions": {
+      "S110_conditional_observability": {
+        "all_passed": true,
+        "passed": 12,
+        "total": 12
+      },
+      "S46_integration": {
+        "all_passed": true,
+        "passed": 7,
+        "total": 7
+      },
+      "S47_LB_model_guard": {
+        "all_passed": true,
+        "passed": 5,
+        "total": 5
+      },
+      "S51_D1_grid_metadata": {
+        "all_passed": true,
+        "passed": 6,
+        "total": 6
+      },
+      "S55_additive_contract": {
+        "all_passed": true,
+        "passed": 6,
+        "total": 6
+      },
+      "S57_multiflux": {
+        "all_passed": true,
+        "passed": 17,
+        "total": 17
+      },
+      "S57_qualification": {
+        "all_passed": true,
+        "passed": 10,
+        "total": 10
+      },
+      "S61_prospective": {
+        "all_passed": true,
+        "passed": 4,
+        "total": 4
+      },
+      "S61_stable_separation": {
+        "all_passed": true,
+        "passed": 8,
+        "total": 8
+      },
+      "S62_D2_original_slots": {
+        "all_passed": true,
+        "passed": 6,
+        "total": 6
+      },
+      "S62_qualified_separation": {
+        "all_passed": true,
+        "passed": 8,
+        "total": 8
+      },
+      "S80_unordered_geometry": {
+        "all_passed": true,
+        "passed": 13,
+        "total": 13
+      },
+      "S89_declared_joint_support": {
+        "all_passed": true,
+        "passed": 28,
+        "total": 28
+      },
+      "S90_relative_axis_support": {
+        "all_passed": true,
+        "passed": 12,
+        "total": 12
+      },
+      "S91_h8_primary_analysis": {
+        "all_passed": true,
+        "passed": 11,
+        "total": 11
+      },
+      "S94_declared_scale_contract": {
+        "all_passed": true,
+        "passed": 18,
+        "total": 18
+      },
+      "S95_joint_h8_contract": {
+        "all_passed": true,
+        "passed": 17,
+        "total": 17
+      },
+      "V33_conditional_flow_calibration": {
+        "all_passed": true,
+        "passed": 10,
+        "total": 10
+      },
+      "V33_controlled_preprocessing": {
+        "all_passed": true,
+        "passed": 14,
+        "total": 14
+      }
+    },
+    "fast": {
+      "passed": 24,
+      "total": 24
+    },
+    "native": {
+      "passed": 49,
+      "total": 49
+    },
+    "passed": 294,
+    "total": 294
+  },
+  "selftest_unified": {
+    "passed": 245,
+    "total": 245
+  },
+  "source_seal": {
+    "authenticity": "EXTERNAL_RAW_SHA256_REQUIRED",
+    "canonical_sha256": "ed158da25151a5b6b54997158809f75977436da08076ca2cc5e2d3c3d435770e",
+    "canonicalization": "only _TLOG_SOURCE_SEAL_SHA256's 64 ASCII hex digits zeroed",
+    "expected": "ed158da25151a5b6b54997158809f75977436da08076ca2cc5e2d3c3d435770e",
+    "verified": true
+  },
+  "theory_verified": true,
+  "version": "3.5.0-candidate-s110-c8-observability"
+}

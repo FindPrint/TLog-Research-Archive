@@ -1,0 +1,29 @@
+{
+  "checks": 5888,
+  "fixtures": [
+    {
+      "axis": "time",
+      "pages": 3,
+      "profiles": 116,
+      "sha256": "3885e8247a36dcd4e04c54234eee0f8cc4e99b8cbc8ae65e89b87b9893656855"
+    },
+    {
+      "axis": "scale",
+      "pages": 3,
+      "profiles": 116,
+      "sha256": "4a28116b94dc9762b433980a58bdc9dc0de2b023caaae528e6e141c196d0bd18"
+    },
+    {
+      "axis": "single time",
+      "profiles": 29,
+      "sha256": "64e4f20e6e8b64c8f365e4fe13026bb232454dde0f62f14210870efd40aeea94"
+    },
+    {
+      "axis": "single unordered",
+      "profiles": 29,
+      "sha256": "94d544b4e200ad8a582969522741dfd3da6aecf98a2e15cd716c5cd95bc7f702"
+    }
+  ],
+  "integrated": false,
+  "status": "PASS"
+}
