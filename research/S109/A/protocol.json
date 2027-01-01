@@ -1,0 +1,17 @@
+{
+  "campaign":"S109-A",
+  "objective":"Finite-scale identifiability of signed logarithmic tension under explicitly declared variation and slope bounds; no estimate of physical reference 4",
+  "groups":{"DEV":{"seed":10901,"n":96},"HELD":{"seed":10902,"n":384}},
+  "unit":"One path of 4 exact knot evaluations on t=ln(b/b0), t=0,2,4,6; query at midpoint of one selected cell.",
+  "generator":"Integer knot values in [-6,6], integer slope budget L chosen as ceil(max adjacent absolute increment/2) plus 0..4; total variation budget V=Vmin+2k (k integer 0..6).",
+  "primary_checks":[
+    "Feasibility envelope from independent triangle-inequality variation bound and Lipschitz cones; all integer midpoint candidates in [-30,30] enumerated against path construction; integer envelope edges must be feasible.",
+    "Deterministic construction of both extreme feasible piecewise-linear midpoint paths, preserving all knots, V and L.",
+    "Variation-only interval checked using exact rational endpoints and same finite lattice independent enumeration, without L.",
+    "Knot crossing certificates at midpoint for three predeclared integer levels (-2,0,2): ABOVE/BELOW only when every compatible midpoint coordinate strictly above/below; enumerate candidate signs.",
+    "Jordan positive/negative total variation decomposition for each constructed path; total net increment must agree with knot path; do not claim maximum total variation under combined Lipschitz budget.",
+    "Adversarial omission of slope or variation bounds retained; no false guarantee inferred for unknown bound."
+  ],
+  "stopping":"All groups fixed. No tuning after HELD. Any failure reported; deterministic exact replay.",
+  "scope":"Mathematical constructive validation, not physical inference, no data use, monolith untouched."
+}

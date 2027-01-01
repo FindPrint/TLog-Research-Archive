@@ -1,0 +1,1 @@
+R1: before any CAL/HELD calculations or DEV outcome inspection, completed the prespecified secondary three-arm stress evaluation and C7 first-crossing summary. Measurement generator unchanged; R0 DEV is retained as DEV.json.gz, corresponding unchanged measurements are replayed using R1. No thresholds or data altered.

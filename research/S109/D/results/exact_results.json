@@ -1,0 +1,450 @@
+{
+  "alias": {
+    "fits": {
+      "17/4": {
+        "MAE_test": "28/29",
+        "coefficients": [
+          "1",
+          "11437/2436"
+        ],
+        "det": "1483524"
+      },
+      "2": {
+        "MAE_test": "28/29",
+        "coefficients": [
+          "1",
+          "1489/609"
+        ],
+        "det": "1483524"
+      },
+      "3": {
+        "MAE_test": "28/29",
+        "coefficients": [
+          "1",
+          "2098/609"
+        ],
+        "det": "1483524"
+      },
+      "4": {
+        "MAE_test": "28/29",
+        "coefficients": [
+          "1",
+          "2707/609"
+        ],
+        "det": "1483524"
+      },
+      "5": {
+        "MAE_test": "28/29",
+        "coefficients": [
+          "1",
+          "3316/609"
+        ],
+        "det": "1483524"
+      },
+      "6": {
+        "MAE_test": "28/29",
+        "coefficients": [
+          "1",
+          "3925/609"
+        ],
+        "det": "1483524"
+      }
+    },
+    "held": 21,
+    "held_predictions": {
+      "17/4": [
+        "9680/609",
+        "11440/609",
+        "14960/609",
+        "16379/609",
+        "19357/609",
+        "25313/609",
+        "23078/609",
+        "27274/609",
+        "35666/609",
+        "29777/609",
+        "35191/609",
+        "46019/609",
+        "36476/609",
+        "43108/609",
+        "56372/609",
+        "43175/609",
+        "51025/609",
+        "66725/609",
+        "49874/609",
+        "58942/609",
+        "77078/609"
+      ],
+      "2": [
+        "9680/609",
+        "11440/609",
+        "14960/609",
+        "16379/609",
+        "19357/609",
+        "25313/609",
+        "23078/609",
+        "27274/609",
+        "35666/609",
+        "29777/609",
+        "35191/609",
+        "46019/609",
+        "36476/609",
+        "43108/609",
+        "56372/609",
+        "43175/609",
+        "51025/609",
+        "66725/609",
+        "49874/609",
+        "58942/609",
+        "77078/609"
+      ],
+      "3": [
+        "9680/609",
+        "11440/609",
+        "14960/609",
+        "16379/609",
+        "19357/609",
+        "25313/609",
+        "23078/609",
+        "27274/609",
+        "35666/609",
+        "29777/609",
+        "35191/609",
+        "46019/609",
+        "36476/609",
+        "43108/609",
+        "56372/609",
+        "43175/609",
+        "51025/609",
+        "66725/609",
+        "49874/609",
+        "58942/609",
+        "77078/609"
+      ],
+      "4": [
+        "9680/609",
+        "11440/609",
+        "14960/609",
+        "16379/609",
+        "19357/609",
+        "25313/609",
+        "23078/609",
+        "27274/609",
+        "35666/609",
+        "29777/609",
+        "35191/609",
+        "46019/609",
+        "36476/609",
+        "43108/609",
+        "56372/609",
+        "43175/609",
+        "51025/609",
+        "66725/609",
+        "49874/609",
+        "58942/609",
+        "77078/609"
+      ],
+      "5": [
+        "9680/609",
+        "11440/609",
+        "14960/609",
+        "16379/609",
+        "19357/609",
+        "25313/609",
+        "23078/609",
+        "27274/609",
+        "35666/609",
+        "29777/609",
+        "35191/609",
+        "46019/609",
+        "36476/609",
+        "43108/609",
+        "56372/609",
+        "43175/609",
+        "51025/609",
+        "66725/609",
+        "49874/609",
+        "58942/609",
+        "77078/609"
+      ],
+      "6": [
+        "9680/609",
+        "11440/609",
+        "14960/609",
+        "16379/609",
+        "19357/609",
+        "25313/609",
+        "23078/609",
+        "27274/609",
+        "35666/609",
+        "29777/609",
+        "35191/609",
+        "46019/609",
+        "36476/609",
+        "43108/609",
+        "56372/609",
+        "43175/609",
+        "51025/609",
+        "66725/609",
+        "49874/609",
+        "58942/609",
+        "77078/609"
+      ]
+    },
+    "note": "free log-scale slope absorbs R exactly; 17/4 is a separate external-value example, not fitted to Y",
+    "rank": 2,
+    "train": 28
+  },
+  "calibration": {
+    "hidden": {
+      "2": {
+        "MAE_exact": "371/180",
+        "certified": 2850,
+        "n": 3510,
+        "true_r_in_candidate_set": 780,
+        "truth_covered": 858,
+        "unique_candidate": 1872,
+        "unique_candidate_correct": 156,
+        "wrong": 918
+      },
+      "3": {
+        "MAE_exact": "263/180",
+        "certified": 2820,
+        "n": 3510,
+        "true_r_in_candidate_set": 780,
+        "truth_covered": 1014,
+        "unique_candidate": 1872,
+        "unique_candidate_correct": 156,
+        "wrong": 600
+      },
+      "4": {
+        "MAE_exact": "227/180",
+        "certified": 2820,
+        "n": 3510,
+        "true_r_in_candidate_set": 780,
+        "truth_covered": 1014,
+        "unique_candidate": 1872,
+        "unique_candidate_correct": 156,
+        "wrong": 492
+      },
+      "5": {
+        "MAE_exact": "263/180",
+        "certified": 2820,
+        "n": 3510,
+        "true_r_in_candidate_set": 780,
+        "truth_covered": 1014,
+        "unique_candidate": 1872,
+        "unique_candidate_correct": 156,
+        "wrong": 600
+      },
+      "6": {
+        "MAE_exact": "371/180",
+        "certified": 2850,
+        "n": 3510,
+        "true_r_in_candidate_set": 780,
+        "truth_covered": 858,
+        "unique_candidate": 1872,
+        "unique_candidate_correct": 156,
+        "wrong": 918
+      },
+      "CAL": {
+        "MAE_exact": "28/27",
+        "certified": 2486,
+        "n": 3510,
+        "true_r_in_candidate_set": 780,
+        "truth_covered": 1560,
+        "unique_candidate": 1872,
+        "unique_candidate_correct": 156,
+        "wrong": 250
+      }
+    },
+    "honest": {
+      "2": {
+        "MAE_exact": "371/180",
+        "certified": 1425,
+        "n": 1755,
+        "true_r_in_candidate_set": 1755,
+        "truth_covered": 429,
+        "unique_candidate": 1131,
+        "unique_candidate_correct": 1131,
+        "wrong": 459
+      },
+      "3": {
+        "MAE_exact": "263/180",
+        "certified": 1410,
+        "n": 1755,
+        "true_r_in_candidate_set": 1755,
+        "truth_covered": 507,
+        "unique_candidate": 1131,
+        "unique_candidate_correct": 1131,
+        "wrong": 300
+      },
+      "4": {
+        "MAE_exact": "227/180",
+        "certified": 1410,
+        "n": 1755,
+        "true_r_in_candidate_set": 1755,
+        "truth_covered": 507,
+        "unique_candidate": 1131,
+        "unique_candidate_correct": 1131,
+        "wrong": 246
+      },
+      "5": {
+        "MAE_exact": "263/180",
+        "certified": 1410,
+        "n": 1755,
+        "true_r_in_candidate_set": 1755,
+        "truth_covered": 507,
+        "unique_candidate": 1131,
+        "unique_candidate_correct": 1131,
+        "wrong": 300
+      },
+      "6": {
+        "MAE_exact": "371/180",
+        "certified": 1425,
+        "n": 1755,
+        "true_r_in_candidate_set": 1755,
+        "truth_covered": 429,
+        "unique_candidate": 1131,
+        "unique_candidate_correct": 1131,
+        "wrong": 459
+      },
+      "CAL": {
+        "MAE_exact": "11/27",
+        "certified": 1214,
+        "n": 1755,
+        "true_r_in_candidate_set": 1755,
+        "truth_covered": 1755,
+        "unique_candidate": 1131,
+        "unique_candidate_correct": 1131,
+        "wrong": 0
+      }
+    }
+  },
+  "checks": {
+    "alias_held_predictions": 126,
+    "alias_termwise": 294,
+    "fixed_not_universal": 5,
+    "fixed_oracle": 5265,
+    "global_hidden_falsifier": 1,
+    "global_nominal_calibration": 1,
+    "honest_calibration": 1755,
+    "interval_corners": 31590,
+    "nonnegative_width": 5265,
+    "normal_equations": 12,
+    "point_interval": 31590,
+    "rank2_certificate": 1,
+    "rotor_same_T4": 15
+  },
+  "checks_total": 75920,
+  "rotor_ideal": [
+    {
+      "D_hamiltonian": 4,
+      "M2_ideal": "1",
+      "T4_exact": "0",
+      "regime_model": "LOCALIZED",
+      "t_kicks": 36
+    },
+    {
+      "D_hamiltonian": 4,
+      "M2_ideal": "6",
+      "T4_exact": "0",
+      "regime_model": "CRITICAL",
+      "t_kicks": 36
+    },
+    {
+      "D_hamiltonian": 4,
+      "M2_ideal": "36",
+      "T4_exact": "0",
+      "regime_model": "DIFFUSIVE",
+      "t_kicks": 36
+    },
+    {
+      "D_hamiltonian": 4,
+      "M2_ideal": "1",
+      "T4_exact": "0",
+      "regime_model": "LOCALIZED",
+      "t_kicks": 64
+    },
+    {
+      "D_hamiltonian": 4,
+      "M2_ideal": "8",
+      "T4_exact": "0",
+      "regime_model": "CRITICAL",
+      "t_kicks": 64
+    },
+    {
+      "D_hamiltonian": 4,
+      "M2_ideal": "64",
+      "T4_exact": "0",
+      "regime_model": "DIFFUSIVE",
+      "t_kicks": 64
+    },
+    {
+      "D_hamiltonian": 4,
+      "M2_ideal": "1",
+      "T4_exact": "0",
+      "regime_model": "LOCALIZED",
+      "t_kicks": 100
+    },
+    {
+      "D_hamiltonian": 4,
+      "M2_ideal": "10",
+      "T4_exact": "0",
+      "regime_model": "CRITICAL",
+      "t_kicks": 100
+    },
+    {
+      "D_hamiltonian": 4,
+      "M2_ideal": "100",
+      "T4_exact": "0",
+      "regime_model": "DIFFUSIVE",
+      "t_kicks": 100
+    },
+    {
+      "D_hamiltonian": 4,
+      "M2_ideal": "1",
+      "T4_exact": "0",
+      "regime_model": "LOCALIZED",
+      "t_kicks": 196
+    },
+    {
+      "D_hamiltonian": 4,
+      "M2_ideal": "14",
+      "T4_exact": "0",
+      "regime_model": "CRITICAL",
+      "t_kicks": 196
+    },
+    {
+      "D_hamiltonian": 4,
+      "M2_ideal": "196",
+      "T4_exact": "0",
+      "regime_model": "DIFFUSIVE",
+      "t_kicks": 196
+    },
+    {
+      "D_hamiltonian": 4,
+      "M2_ideal": "1",
+      "T4_exact": "0",
+      "regime_model": "LOCALIZED",
+      "t_kicks": 400
+    },
+    {
+      "D_hamiltonian": 4,
+      "M2_ideal": "20",
+      "T4_exact": "0",
+      "regime_model": "CRITICAL",
+      "t_kicks": 400
+    },
+    {
+      "D_hamiltonian": 4,
+      "M2_ideal": "400",
+      "T4_exact": "0",
+      "regime_model": "DIFFUSIVE",
+      "t_kicks": 400
+    }
+  ],
+  "rows": 31590,
+  "scope": "ANALYTICAL_SYNTHETIC_NOT_PHYSICAL",
+  "worlds": 5265
+}

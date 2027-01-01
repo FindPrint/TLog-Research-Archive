@@ -1,0 +1,22 @@
+{
+  "all_byte_exact": true,
+  "independent_audit": {
+    "geometry_and_physics_not_certified": true,
+    "independent_assertions": 28979,
+    "source_values_checked": 3852,
+    "status": "PASS"
+  },
+  "numpy": "2.3.5",
+  "output_payloads": 7,
+  "python": "3.12.16",
+  "sha256": {
+    "isf_half_decay.csv": "b15c0b06f94867b8581917bb9c9b2234098694a7cb923a01726534017c67e69c",
+    "isf_scale_intervals.csv": "4b3063f78cc9b75763a13821d8e751023f9374937c024eea2bff216eb860aa71",
+    "matched_modalities.csv": "94df50266774671e9dd0a19350beb7002741b21893110ff4bb64b02368931ac1",
+    "msd_intervals.csv": "362a50f195972ee90f728720ae8715a94d591bc469f1ff8c05ff703cbee12ec8",
+    "msd_lags.csv": "ec8923291521319d86f9fd18bf3fde18318e0b8acf79bea303110703d3254e28",
+    "reference_competition.csv": "f56ac6cf175cd41871c311832907b42960c1ab9a8ea44facfcb28bca02d37c6e",
+    "summary.json": "51b3d8cda2b6a24923e2d71bb1677d4eddfa6ec8c59a35de9da7bedafe89b1ed"
+  },
+  "stdout_byte_exact": true
+}

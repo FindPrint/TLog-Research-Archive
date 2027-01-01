@@ -1,0 +1,477 @@
+{
+  "anderson": {
+    "T4_zero_design_contrasts": 588,
+    "actual_design_contrasts": 588,
+    "anchor_time_kicks": 33,
+    "controls_K_epsilon": [
+      [
+        5.1,
+        0.25399999999999995
+      ],
+      [
+        5.5,
+        0.31
+      ],
+      [
+        6.8,
+        0.49200000000000005
+      ],
+      [
+        7.5,
+        0.5900000000000001
+      ],
+      [
+        4.0,
+        0.10000000000000003
+      ],
+      [
+        4.2,
+        0.12800000000000006
+      ],
+      [
+        4.4,
+        0.15600000000000008
+      ],
+      [
+        4.6,
+        0.184
+      ],
+      [
+        4.8,
+        0.21200000000000002
+      ],
+      [
+        5.0,
+        0.24000000000000005
+      ],
+      [
+        5.2,
+        0.26800000000000007
+      ],
+      [
+        5.3,
+        0.282
+      ],
+      [
+        5.4,
+        0.2960000000000001
+      ],
+      [
+        5.5,
+        0.31
+      ],
+      [
+        5.6,
+        0.324
+      ],
+      [
+        5.7,
+        0.33800000000000013
+      ],
+      [
+        5.8,
+        0.35200000000000004
+      ],
+      [
+        6.0,
+        0.38000000000000006
+      ],
+      [
+        6.2,
+        0.4080000000000001
+      ],
+      [
+        6.4,
+        0.4360000000000001
+      ],
+      [
+        6.6,
+        0.464
+      ]
+    ],
+    "dataset": "https://doi.org/10.5281/zenodo.14278774",
+    "decision": "NO_GO_EMPIRICAL_REFERENCE_SELECTION; STRUCTURAL_T4_ALIAS_ONLY",
+    "direct_spatial_axis_count": 1,
+    "gates": {
+      "Q1": "PASS_BYTES_AND_LICENSE",
+      "Q2": "FAIL_REPETITION_IDS_AND_INDEPENDENT_ACQUISITIONS_NOT_RESOLVED_IN_MAT",
+      "Q3": "PASS_DESIGN_ONLY",
+      "Q4": "FAIL_NO_MATCHED_CALIBRATION_CHANNEL_OR_POINTWISE_UNCERTAINTY_ARRAYS_IN_MAT",
+      "Q5": "FAIL_FIXED_SYNTHETIC_D4"
+    },
+    "mat_fields": [
+      "Eps",
+      "K",
+      "kickN",
+      "res"
+    ],
+    "mat_record_fields": [
+      "Eps",
+      "K",
+      "pIndexN",
+      "psi2N",
+      "t"
+    ],
+    "nested_figure_members": [
+      "Fig1-a-nuages.csv",
+      "Fig1-b_and_c.csv",
+      "Fig2-a.csv",
+      "Fig2-b_and_c.csv",
+      "Fig3-a_and_b.csv",
+      "Fig4-a.csv",
+      "Fig4-b.csv",
+      "Fig4-c.csv",
+      "Fig4-d.csv",
+      "Fig4-e.csv",
+      "Fig5-a.csv",
+      "Fig5-b_and_c.csv"
+    ],
+    "outer_zip_members": [
+      "all_data_set.mat",
+      "Figure_data.zip"
+    ],
+    "paper": "https://doi.org/10.1038/s41467-025-57396-3",
+    "posttransient_profiles": 609,
+    "posttransient_times": [
+      33,
+      36,
+      40,
+      44,
+      49,
+      54,
+      59,
+      65,
+      72,
+      79,
+      87,
+      96,
+      106,
+      117,
+      129,
+      142,
+      156,
+      172,
+      190,
+      209,
+      230,
+      254,
+      279,
+      308,
+      339,
+      374,
+      412,
+      454,
+      500
+    ],
+    "profile_rows_range": [
+      856,
+      894
+    ],
+    "profiles_total": 777,
+    "ratios_to_anchor": [
+      [
+        36,
+        33
+      ],
+      [
+        40,
+        33
+      ],
+      [
+        44,
+        33
+      ],
+      [
+        49,
+        33
+      ],
+      [
+        54,
+        33
+      ],
+      [
+        59,
+        33
+      ],
+      [
+        65,
+        33
+      ],
+      [
+        72,
+        33
+      ],
+      [
+        79,
+        33
+      ],
+      [
+        87,
+        33
+      ],
+      [
+        96,
+        33
+      ],
+      [
+        106,
+        33
+      ],
+      [
+        117,
+        33
+      ],
+      [
+        129,
+        33
+      ],
+      [
+        142,
+        33
+      ],
+      [
+        156,
+        33
+      ],
+      [
+        172,
+        33
+      ],
+      [
+        190,
+        33
+      ],
+      [
+        209,
+        33
+      ],
+      [
+        230,
+        33
+      ],
+      [
+        254,
+        33
+      ],
+      [
+        279,
+        33
+      ],
+      [
+        308,
+        33
+      ],
+      [
+        339,
+        33
+      ],
+      [
+        374,
+        33
+      ],
+      [
+        412,
+        33
+      ],
+      [
+        454,
+        33
+      ],
+      [
+        500,
+        33
+      ]
+    ],
+    "sign_by_fixed_R_for_all_K_at_same_b": {
+      "2": 1,
+      "3": 1,
+      "4": 0,
+      "5": -1,
+      "6": -1
+    },
+    "source_records": 21,
+    "synthetic_dimensions": 3,
+    "synthetic_hamiltonian_D": 4,
+    "times_kicks": [
+      1,
+      5,
+      9,
+      13,
+      17,
+      21,
+      25,
+      30,
+      33,
+      36,
+      40,
+      44,
+      49,
+      54,
+      59,
+      65,
+      72,
+      79,
+      87,
+      96,
+      106,
+      117,
+      129,
+      142,
+      156,
+      172,
+      190,
+      209,
+      230,
+      254,
+      279,
+      308,
+      339,
+      374,
+      412,
+      454,
+      500
+    ],
+    "unique_control_design_contrasts": 560,
+    "unique_declared_control_pairs": 20
+  },
+  "boson": {
+    "array_counts": [
+      29,
+      28
+    ],
+    "array_lengths": [
+      {
+        "Vy#1": 13,
+        "Vy#2": 13,
+        "chi_alg#1": 13,
+        "chi_exp#1": 13,
+        "error_palg#1": 13,
+        "error_pexp#1": 13,
+        "fcesti#1": 12,
+        "fcy#1": 13,
+        "fcyerr#1": 13,
+        "g1experrv0#1": 40,
+        "g1experrv30#1": 40,
+        "g1expv0#1": 40,
+        "g1expv30#1": 40,
+        "g1qmcerrv0#1": 18,
+        "g1qmcv0#1": 18,
+        "g1qmcv30#1": 19,
+        "g1qmcv30err#1": 19,
+        "g1v0#1": 45,
+        "g1v10#1": 45,
+        "g1v4#1": 45,
+        "kx#1": 120,
+        "palg_plot#1": 13,
+        "pexp_plot#1": 13,
+        "vesti#1": 12,
+        "xexp#1": 45,
+        "xexpv0#1": 40,
+        "xexpv30#1": 40,
+        "xqmcv0#1": 18,
+        "xqmcv30#1": 19
+      },
+      {
+        "Vy#1": 13,
+        "Vy#2": 13,
+        "chi_alg#1": 13,
+        "chi_exp#1": 13,
+        "error_palg#1": 13,
+        "error_pexp#1": 13,
+        "fcesti#1": 12,
+        "fcy#1": 13,
+        "fcyerr#1": 13,
+        "g1experrv0#1": 40,
+        "g1experrv30#1": 40,
+        "g1expv0#1": 40,
+        "g1expv30#1": 40,
+        "g1qmcerrv0#1": 18,
+        "g1qmcv0#1": 18,
+        "g1qmcv30#1": 19,
+        "g1qmcv30err#1": 19,
+        "g1v0#1": 45,
+        "g1v10#1": 45,
+        "g1v4#1": 45,
+        "palg_plot#1": 13,
+        "pexp_plot#1": 13,
+        "vesti#1": 12,
+        "xexp#1": 45,
+        "xexpv0#1": 40,
+        "xexpv30#1": 40,
+        "xqmcv0#1": 18,
+        "xqmcv30#1": 19
+      }
+    ],
+    "dataset_final": "https://doi.org/10.5281/zenodo.10557145",
+    "dataset_preprint": "https://doi.org/10.5281/zenodo.8167239",
+    "decision": "NO_GO_EMPIRICAL_REFERENCE_SELECTION; SOURCE_QUALIFIED_FOR_FUTURE_EXPLORATORY_SPATIAL_CORRELATION_WORK_ONLY",
+    "gates": {
+      "Q1": "PASS_BYTES_AND_LICENSE",
+      "Q2": "FAIL_NO_INDEPENDENT_ACQUISITION_IDS_IN_PROCESSED_TEXT",
+      "Q3": "PARTIAL_MULTIPLE_SPATIAL_SCALES_AND_LATTICE_DEPTHS_NOT_TIME_SERIES",
+      "Q4": "FAIL_CORRELATION_FROM_MOMENTUM_TRANSFORM_NOT_INDEPENDENT_AND_NO_MATCHED_CALIBRATION_CHANNEL",
+      "Q5": "FAIL_D1_TO_D2_ONLY"
+    },
+    "identical_arrays": [
+      "Vy#1",
+      "Vy#2",
+      "chi_alg#1",
+      "chi_exp#1",
+      "error_palg#1",
+      "error_pexp#1",
+      "fcesti#1",
+      "fcy#1",
+      "fcyerr#1",
+      "g1experrv0#1",
+      "g1experrv30#1",
+      "g1expv0#1",
+      "g1expv30#1",
+      "g1qmcerrv0#1",
+      "g1qmcv0#1",
+      "g1qmcv30#1",
+      "g1qmcv30err#1",
+      "g1v0#1",
+      "g1v10#1",
+      "g1v4#1",
+      "palg_plot#1",
+      "pexp_plot#1",
+      "vesti#1",
+      "xexp#1",
+      "xexpv0#1",
+      "xexpv30#1",
+      "xqmcv0#1",
+      "xqmcv30#1"
+    ],
+    "identical_shared_occurrences": 28,
+    "paper": "https://doi.org/10.1038/s41567-024-02459-3",
+    "shared_named_array_occurrences": 28
+  },
+  "physical_training_or_held_prediction_scores": 0,
+  "scope": "SOURCE_QUALIFICATION_ONLY_NO_FIT_NO_PREDICTION_SCORE",
+  "source_files": [
+    {
+      "file": "anderson_zenodo_api_all_data.zip",
+      "license": "CC-BY-4.0",
+      "provider_md5": "c8b95177d175a0cfc9a5986c1a640357",
+      "sha256": "7ee290cd67c0be625ad49a7cbde902512fda33dd15aac7e2c3220fcbf82a5a04",
+      "size": 12098156,
+      "url": "https://zenodo.org/api/records/14278774/files/all_data.zip/content"
+    },
+    {
+      "file": "boson_zenodo_final_dataset_Dimensional_crossover.txt",
+      "license": "CC-BY-4.0",
+      "provider_md5": "81c98fb6e22469ff56caa6fef50014da",
+      "sha256": "1273d3875aa1b592a60914cbe28242354bc0df8cb9d857d07330406fa287de6c",
+      "size": 15388,
+      "url": "https://zenodo.org/api/records/10557145/files/dataset_Dimensional_crossover.txt/content"
+    },
+    {
+      "file": "boson_zenodo_preprint_exp-data.txt",
+      "license": "CC-BY-4.0",
+      "provider_md5": "4bc735a8497e3f6f1ce5e50d8ae6d3eb",
+      "sha256": "de2a8a8ab27e70276c33c58c8f85dd57618f162d226f0c9729366aca312be562",
+      "size": 8074,
+      "url": "https://zenodo.org/api/records/8167239/files/exp-data.txt/content"
+    }
+  ]
+}

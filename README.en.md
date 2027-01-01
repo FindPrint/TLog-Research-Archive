@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — research laboratory
 
+**S109 — Relative tension and scale changes.** Four strands: finite-scale tension bounds, descriptive reanalysis of physical Janus particles, paired 29-estimator and complementary transverse acquisition tests, and exact reference aliases and physical source qualification (4D Anderson). No joint predictive gain or empirical universal reference established. [Report (FR)](research/S109/README_S109.md) · [Evidence](research/S109/ASSETS.md). V3.4.6 remains frozen.
+
 **S108 — Mathematical foundations and synthesis.** Four strands: observation resolution and geometric aliases, a conditional logarithmic relative identity including jumps and singular variation, role-specificity controls for C1–C8, and a 107-campaign documentary index plus a prospective physical reference-4 test. No universal physical validation or monolith change. [Report (FR)](research/S108/README_S108.md) · [Evidence](research/S108/ASSETS.md). V3.4.6 remains frozen.
 
 **S107 — Geometric replication and real observations.** Geometric ablations with a stronger nonlinear comparator (180 worlds), followed by real hydraulic, static digit-image and multisite PPG benchmarks. No jointly confirmed incremental geometric gain across both models on held sets; chronology remains necessary for certain directional distinctions. V3.4.6 unchanged; no universal reference-4 validation. [Report (FR)](research/S107/README_S107.md) · [Evidence](research/S107/ASSETS.md). V3.4.6 remains frozen.

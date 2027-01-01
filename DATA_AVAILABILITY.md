@@ -1,3 +1,7 @@
+# S109 — disponibilité
+
+Les données synthétiques intégrales et les tableaux physiques dérivés sont disponibles dans les ZIP. Les originaux tiers CC BY 4.0 d’Edinburgh et Zenodo sont vérifiés, référencés et conservés séparément dans la sauvegarde privée ; aucune donnée de source non qualifiée ni donnée humaine individuelle n’est redistribuée. [Rapport S109](research/S109/README_S109.md) · [Archives](research/S109/ASSETS.md).
+
 # S108 — disponibilité
 
 A–C sont synthétiques ou mathématiques; D est un audit du corpus public épinglé et protocole prospectif, aucun signal physique nouveau. Les grandes matrices sont dans les ZIPs en release, les pièces lisibles et recettes dans Git; aucune donnée individuelle humaine ni modèle sérialisé. [Rapport S108](research/S108/README_S108.md) · [Archives](research/S108/ASSETS.md).
