@@ -1,0 +1,10 @@
+--- s105b.py	2027-01-01 07:08:52.333991095 -0500
++++ s105b_r1.py	2027-01-01 07:10:43.447811065 -0500
+@@ -403,6 +403,7 @@
+     dump(HERE/'field_atlas.json.gz',ff);dump(HERE/'oriented_pair_atlas.json.gz',pairs)
+     # Loss under hidden inversion: no new model call necessary; exact sample alias
+     hidden={}
++    y=np.tile([0,1],len(held))  # Prespecified labels of this exact nominal HELD sublot.
+     for key,q in models.items():
+         if not key.startswith('COMP|'):continue
+         pr=np.array(q['predictions']);ordinary=(pr-y)**2

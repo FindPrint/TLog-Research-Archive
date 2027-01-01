@@ -1,0 +1,16 @@
+{
+ "campaign":"S105-A-R0",
+ "scope":"qualification of independent CVES head-up-tilt cohort before any outcomes or model fitting",
+ "frozen_sha256":"1d2e15c6c97559083a6dd50e5cf5cfb5cedd947bbaafd8905038df4a4f4f9cbb",
+ "source":"https://physionet.org/content/cves/1.0.0/",
+ "source_doi":"10.13026/C2DW96",
+ "source_version":"1.0.0",
+ "selection":"Use provider RECORDS index only, select all distinct exact data/head-up-tilt/ records; qualification metadata sample first 8 distinct participant records sorted by SHA256('S105-A-R0:'+relative_record_path), without inspecting outcomes. No waveform unless the semantic gate passes. Existing publicly cited example header may be inspected separately but excluded from qualification sample if not selected.",
+ "gate_1":"Document explicitly independent event onset marker source and values, polarity/bounds, and mapping to passive head-up tilt physical onset (or a known commanded onset with comparable S104 label). Reject ambiguous marker semantics; no waveform-dependent onset, no inferred from responses, no arbitrary threshold.",
+ "gate_2":"Document independent acquisition cohort, same task restrictions as S104; do not identify sit-stand and head-up-tilt as identical merely because both orthostatic; no overlapping exports.",
+ "gate_3":"Explicit WFDB 500Hz sample clock and ABP mmHg, ECG mV, marker units/code, unique channels, finite positive gain, valid sample count and ADC resolution. Additional cerebral Doppler cm/s requires separate unit verification. Header claims not proof of physiological calibration/acquisition alignment.",
+ "gate_4":"At least 10 independently reserved qualified subjects with complete comparable windows and timestamped independent events before inferential external testing. Never infer event from ABP/ECG/Doppler. If gates 1 or 2 fail, stop before waves and report only metadata qualification/evidence; no outcome transfer or new model fitting.",
+ "transfer_if_qualified":"Frozen S104 DEV fit and preprocessing only; use only matching event types S104 baseline -30s/event +8s, lag -6s and original 256/512/1024 samples at 250Hz equivalent time durations. Compare causal/declared anti-alias support versus native 500Hz. No new held fitting, no clinical claims. Complement Doppler exploratory and equal sample-budget only; independent actual tilt angle comparator not assumed.",
+ "privacy":"No raw individual measurements, subject identifiers or headers, individual demographics, or event rows published or put in private GitHub. Public metadata aggregate, protocol, URL, source-document hashes, reproducible scripts and synthetic CSV fixture only. No human waveform download if semantic gate not cleared.",
+ "stop_rule":"If official documents do not identify independent marker encoding or motion timing sufficiently, status NOT_QUALIFIED, zero waveform and no transfer. Metadata sample remains useful for provenance; CSV converter validates decoding but refuses to interpret markers into events."
+}

@@ -1,3 +1,7 @@
+# S105 — 1er janvier 2027
+
+Qualification CVES arrêtée avant les signaux (marqueurs/calibration non qualifiés), triangulation temporelle et transversale sur 172 mondes, acquisition à coût égal et nuls conditionnels, puis seuil gaussien spectral R=2p sous hypothèses stipulées. Aucun gain général des 29 estimateurs supplémentaires ni validation universelle de 4; V3.4.6 reste gelée. [Rapport S105](research/S105/README_S105.md) · [Archives](research/S105/ASSETS.md). Aucun changement logiciel ; aucune donnée individuelle redistribuée.
+
 # S104 — 31 décembre 2026
 
 Les 29 champs et leurs profils signés testés sur 171 mondes, un pilote PRCP à dix sujets, une référence conditionnelle 2/4/6 selon l’observable, des contrôles C7/C8 et un résultat d’identifiabilité exact. V3.4.6 corrige trois défauts numériques (282/282 tests intégrés), sans validation physique universelle ni modification des estimateurs ou de la théorie. [Rapport S104](research/S104/README_S104.md) · [Archives](research/S104/ASSETS.md). Aucune donnée individuelle redistribuée.

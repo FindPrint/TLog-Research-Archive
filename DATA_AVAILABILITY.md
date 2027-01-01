@@ -1,3 +1,7 @@
+# S105 — disponibilité
+
+CVES v1.0.0 (DOI 10.13026/C2DW96) : qualification documentaire, aucun signal humain téléchargé ni analysé. Effectif éligible inconnu. Recette de récupération des métadonnées et conversion CSV locale facultative, exemple fictif uniquement. Les études B–D sont synthétiques et leurs scripts, gels, agrégats et résultats négatifs sont dans les archives publiques. Aucun enregistrement individuel redistribué. [Rapport S105](research/S105/README_S105.md) · [Archives](research/S105/ASSETS.md).
+
 # S104 — disponibilité
 
 Données synthétiques, agrégats non individuels de dix sujets PRCP (PhysioNet, DOI 10.13026/C2PC7R, ODC-BY 1.0), scripts et recette CSV locale. Aucun enregistrement individuel redistribué, y compris dans la sauvegarde GitHub. Les modèles et contrôles sont des résultats expérimentaux, non médicaux. [Rapport S104](research/S104/README_S104.md) · [Archives](research/S104/ASSETS.md).
