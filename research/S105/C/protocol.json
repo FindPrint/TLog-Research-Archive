@@ -1,0 +1,35 @@
+{
+  "study": "S105-C",
+  "design": "finite identifiable target, sequential equal-cost views and stratified exact randomization",
+  "software": "independent synthetic harness; V3.4.6 untouched",
+  "seeds": {"c8_held": 105311, "c7_held": 105321, "audit": 105399},
+  "C8": {
+    "target": "two bits (four distinct states), nuisance context c, polarity p and gain g",
+    "hypotheses": "a,b,c in {0,1}, p in {-1,+1}, g in {1,2}",
+    "baseline": "observed once without cost in every arm; radius 1",
+    "views": ["A", "B", "C", "D", "E", "F"],
+    "budget": 2,
+    "contract": "integer reported values; each reading noise is -1,0,+1 uniform in hard-bound arm; probabilistic arm independently substitutes +/-2 with probability .004 per each of seven potential readings; declared simultaneous coverage lower bound 1 - 7*.004 = .972",
+    "worlds_per_arm": 2400,
+    "arms": ["hard_unknown_context", "hard_correct_context", "prob_unknown_context", "hidden_wrong_context", "hidden_gain_drift", "hidden_sensor_bias"],
+    "methods": ["fixed_pair", "random_pair", "simple_context", "greedy", "adaptive_minimax_two_step"],
+    "decision": "unique target among feasible hypotheses; empty set and multiple targets abstain separately, never silently impute",
+    "fixed_selection": "before draws, minimize lexicographic worst remaining target count, uniform mean remaining target count, alphabetical tie; over baseline readings and unknown/known context states separately; no fitting to held",
+    "simple_context": "D then A (context 0), B (context 1), F if context still ambiguous; if context already declared, A/B then F",
+    "greedy": "one-step minimize worst remaining target cardinality, average target cardinality, alphabetical tie; repeat",
+    "adaptive": "finite two-step Bellman minimax over feasible observation vectors, choose first action minimizing worst remaining target cardinality over both steps, then mean of child worst cardinalities and mean cardinalities, alphabetical tie; second action one-step minimax",
+    "gates": ["all nominal hard-bound true target exclusions zero for every method", "adaptive nominal hard_unknown unique correct rate >= fixed by 5 percentage points", "adaptive nominal hard_unknown unique correct rate >= greedy by 2 percentage points", "adaptive nominal probability arm target coverage >= .972", "hidden failures never interpreted as certificate (report explicit counterexamples, no promotion if retained wrong decisions exist)"]
+  },
+  "C7": {
+    "design": "3 strata of 5 fixed units; treatment allocations 1,2,3, respectively; exact assignment support 500, compared to unstratified choose(15,6)=5005",
+    "worlds_per_arm": 400,
+    "arms": ["global_sharp_null_uniform", "global_sharp_null_hidden_selection", "partial_sharp_null_uniform"],
+    "endpoints": 5,
+    "statistics": "absolute standardized difference of treated/control means; assignment-specific support mean and SD; max across declared five endpoints; exact inclusive tail probabilities; alpha=.05",
+    "partial": "endpoints 0,1 sharp null; endpoints 2,3,4 constant additive effects 0.8,1.2,1.6; exact justification only for subset of sharp-null endpoints with fixed outcomes and unchanged statistic, not arbitrary composite nulls",
+    "hidden_selection": "sample conditional assignment with probability proportional to exp(1.2 * within-stratum latent treated score), latent covaries with endpoint 0",
+    "gates": ["exact conditional global null per-calendar maxT false rejection bound <= .05", "conditional nominal empirical FWER <= .075", "partial-null maxT empirical endpoint-null FWER <= .075", "report hidden selection and naive unstratified failures; neither validates unknown null"]
+  },
+  "replay": "deterministic canonical JSON, two full runs exact; independent audit on smaller benchmark and exhaustive finite response checks",
+  "interpretation": "synthetic finite catalog; no universal calibration, clinical/physical validation, inference from rejection to causal regime, or engine changes"
+}

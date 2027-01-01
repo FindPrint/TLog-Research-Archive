@@ -1,0 +1,1579 @@
+{
+  "C7": {
+    "arms": {
+      "global_sharp_null_hidden_selection": {
+        "conditional_alt_endpoint_detection": [
+          0,
+          0,
+          0
+        ],
+        "conditional_global_rejections": 103,
+        "conditional_true_null_FWER": 103,
+        "exact_sharp_null_calendar_max": null,
+        "exact_sharp_subset_calendar_max": null,
+        "naive_global_rejections": 96,
+        "naive_true_null_FWER": 96,
+        "unadjusted_conditional_true_null_FWER": 224
+      },
+      "global_sharp_null_uniform": {
+        "conditional_alt_endpoint_detection": [
+          0,
+          0,
+          0
+        ],
+        "conditional_global_rejections": 21,
+        "conditional_true_null_FWER": 21,
+        "exact_sharp_null_calendar_max": 0.05,
+        "exact_sharp_subset_calendar_max": null,
+        "naive_global_rejections": 10,
+        "naive_true_null_FWER": 10,
+        "unadjusted_conditional_true_null_FWER": 68
+      },
+      "partial_sharp_null_uniform": {
+        "conditional_alt_endpoint_detection": [
+          78,
+          114,
+          175
+        ],
+        "conditional_global_rejections": 279,
+        "conditional_true_null_FWER": 8,
+        "exact_sharp_null_calendar_max": null,
+        "exact_sharp_subset_calendar_max": 0.05,
+        "naive_global_rejections": 162,
+        "naive_true_null_FWER": 4,
+        "unadjusted_conditional_true_null_FWER": 30
+      }
+    },
+    "conditional_assignments": 500,
+    "exact_calendars_verified": 400,
+    "exact_partial_subset_calendars_verified": 400,
+    "n_per_arm": 400,
+    "naive_assignments": 5005,
+    "quantitative_gates_passed": [
+      true,
+      true,
+      true
+    ]
+  },
+  "C8": {
+    "arms": {
+      "hard_correct_context": {
+        "all_potential_noise_within_declared_radius": 2400,
+        "methods": {
+          "adaptive_minimax_two_step": {
+            "ambiguous": 213,
+            "coverage": 1.0,
+            "decision_rate": 0.91125,
+            "empty": 0,
+            "first_views": {
+              "A": 1488,
+              "B": 912,
+              "C": 0,
+              "D": 0,
+              "E": 0,
+              "F": 0
+            },
+            "mean_target_count": 1.08875,
+            "paths": {
+              "AB": 752,
+              "AC": 476,
+              "AE": 59,
+              "AF": 201,
+              "BA": 122,
+              "BC": 257,
+              "BF": 533
+            },
+            "retained_risk": 0.0,
+            "target_count_total": 2613,
+            "true_hypothesis_excluded": 0,
+            "true_target_excluded": 0,
+            "unique_correct": 2187,
+            "unique_wrong": 0,
+            "wrong_example": null
+          },
+          "fixed_pair": {
+            "ambiguous": 264,
+            "coverage": 1.0,
+            "decision_rate": 0.89,
+            "empty": 0,
+            "first_views": {
+              "A": 1198,
+              "B": 1202,
+              "C": 0,
+              "D": 0,
+              "E": 0,
+              "F": 0
+            },
+            "mean_target_count": 1.11,
+            "paths": {
+              "AF": 1198,
+              "BF": 1202
+            },
+            "retained_risk": 0.0,
+            "target_count_total": 2664,
+            "true_hypothesis_excluded": 0,
+            "true_target_excluded": 0,
+            "unique_correct": 2136,
+            "unique_wrong": 0,
+            "wrong_example": null
+          },
+          "greedy": {
+            "ambiguous": 264,
+            "coverage": 1.0,
+            "decision_rate": 0.89,
+            "empty": 0,
+            "first_views": {
+              "A": 326,
+              "B": 290,
+              "C": 0,
+              "D": 0,
+              "E": 0,
+              "F": 1784
+            },
+            "mean_target_count": 1.11,
+            "paths": {
+              "AB": 326,
+              "BA": 290,
+              "FA": 1517,
+              "FB": 267
+            },
+            "retained_risk": 0.0,
+            "target_count_total": 2664,
+            "true_hypothesis_excluded": 0,
+            "true_target_excluded": 0,
+            "unique_correct": 2136,
+            "unique_wrong": 0,
+            "wrong_example": null
+          },
+          "random_pair": {
+            "ambiguous": 1119,
+            "coverage": 1.0,
+            "decision_rate": 0.53375,
+            "empty": 0,
+            "first_views": {
+              "A": 801,
+              "B": 661,
+              "C": 488,
+              "D": 292,
+              "E": 158,
+              "F": 0
+            },
+            "mean_target_count": 1.62625,
+            "paths": {
+              "AB": 181,
+              "AC": 140,
+              "AD": 152,
+              "AE": 161,
+              "AF": 167,
+              "BC": 147,
+              "BD": 165,
+              "BE": 161,
+              "BF": 188,
+              "CD": 157,
+              "CE": 167,
+              "CF": 164,
+              "DE": 149,
+              "DF": 143,
+              "EF": 158
+            },
+            "retained_risk": 0.0,
+            "target_count_total": 3903,
+            "true_hypothesis_excluded": 0,
+            "true_target_excluded": 0,
+            "unique_correct": 1281,
+            "unique_wrong": 0,
+            "wrong_example": null
+          },
+          "simple_context": {
+            "ambiguous": 1142,
+            "coverage": 1.0,
+            "decision_rate": 0.5241666666666667,
+            "empty": 0,
+            "first_views": {
+              "A": 1202,
+              "B": 1198,
+              "C": 0,
+              "D": 0,
+              "E": 0,
+              "F": 0
+            },
+            "mean_target_count": 1.4758333333333333,
+            "paths": {
+              "AF": 1202,
+              "BF": 1198
+            },
+            "retained_risk": 0.0,
+            "target_count_total": 3542,
+            "true_hypothesis_excluded": 0,
+            "true_target_excluded": 0,
+            "unique_correct": 1258,
+            "unique_wrong": 0,
+            "wrong_example": null
+          }
+        },
+        "n": 2400
+      },
+      "hard_unknown_context": {
+        "all_potential_noise_within_declared_radius": 2400,
+        "methods": {
+          "adaptive_minimax_two_step": {
+            "ambiguous": 779,
+            "coverage": 1.0,
+            "decision_rate": 0.6754166666666667,
+            "empty": 0,
+            "first_views": {
+              "A": 315,
+              "B": 423,
+              "C": 0,
+              "D": 1329,
+              "E": 333,
+              "F": 0
+            },
+            "mean_target_count": 1.3429166666666668,
+            "paths": {
+              "AB": 315,
+              "BA": 15,
+              "BC": 130,
+              "BF": 278,
+              "DA": 469,
+              "DB": 39,
+              "DF": 821,
+              "EA": 134,
+              "EC": 161,
+              "EF": 38
+            },
+            "retained_risk": 0.0,
+            "target_count_total": 3223,
+            "true_hypothesis_excluded": 0,
+            "true_target_excluded": 0,
+            "unique_correct": 1621,
+            "unique_wrong": 0,
+            "wrong_example": null
+          },
+          "fixed_pair": {
+            "ambiguous": 1005,
+            "coverage": 1.0,
+            "decision_rate": 0.58125,
+            "empty": 0,
+            "first_views": {
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 2400,
+              "E": 0,
+              "F": 0
+            },
+            "mean_target_count": 1.4820833333333334,
+            "paths": {
+              "DF": 2400
+            },
+            "retained_risk": 0.0,
+            "target_count_total": 3557,
+            "true_hypothesis_excluded": 0,
+            "true_target_excluded": 0,
+            "unique_correct": 1395,
+            "unique_wrong": 0,
+            "wrong_example": null
+          },
+          "greedy": {
+            "ambiguous": 720,
+            "coverage": 1.0,
+            "decision_rate": 0.7,
+            "empty": 0,
+            "first_views": {
+              "A": 159,
+              "B": 156,
+              "C": 333,
+              "D": 0,
+              "E": 595,
+              "F": 1157
+            },
+            "mean_target_count": 1.3566666666666667,
+            "paths": {
+              "AB": 159,
+              "BA": 156,
+              "CA": 260,
+              "CE": 73,
+              "EC": 334,
+              "ED": 64,
+              "EF": 197,
+              "FA": 106,
+              "FB": 326,
+              "FD": 725
+            },
+            "retained_risk": 0.0,
+            "target_count_total": 3256,
+            "true_hypothesis_excluded": 0,
+            "true_target_excluded": 0,
+            "unique_correct": 1680,
+            "unique_wrong": 0,
+            "wrong_example": null
+          },
+          "random_pair": {
+            "ambiguous": 1435,
+            "coverage": 1.0,
+            "decision_rate": 0.40208333333333335,
+            "empty": 0,
+            "first_views": {
+              "A": 782,
+              "B": 642,
+              "C": 497,
+              "D": 314,
+              "E": 165,
+              "F": 0
+            },
+            "mean_target_count": 1.8920833333333333,
+            "paths": {
+              "AB": 136,
+              "AC": 173,
+              "AD": 148,
+              "AE": 157,
+              "AF": 168,
+              "BC": 178,
+              "BD": 161,
+              "BE": 150,
+              "BF": 153,
+              "CD": 167,
+              "CE": 176,
+              "CF": 154,
+              "DE": 168,
+              "DF": 146,
+              "EF": 165
+            },
+            "retained_risk": 0.0,
+            "target_count_total": 4541,
+            "true_hypothesis_excluded": 0,
+            "true_target_excluded": 0,
+            "unique_correct": 965,
+            "unique_wrong": 0,
+            "wrong_example": null
+          },
+          "simple_context": {
+            "ambiguous": 1779,
+            "coverage": 1.0,
+            "decision_rate": 0.25875,
+            "empty": 0,
+            "first_views": {
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 2400,
+              "E": 0,
+              "F": 0
+            },
+            "mean_target_count": 2.2883333333333336,
+            "paths": {
+              "DA": 1059,
+              "DB": 992,
+              "DF": 349
+            },
+            "retained_risk": 0.0,
+            "target_count_total": 5492,
+            "true_hypothesis_excluded": 0,
+            "true_target_excluded": 0,
+            "unique_correct": 621,
+            "unique_wrong": 0,
+            "wrong_example": null
+          }
+        },
+        "n": 2400
+      },
+      "hidden_gain_drift": {
+        "all_potential_noise_within_declared_radius": 2400,
+        "methods": {
+          "adaptive_minimax_two_step": {
+            "ambiguous": 553,
+            "coverage": 0.6495833333333334,
+            "decision_rate": 0.4995833333333333,
+            "empty": 648,
+            "first_views": {
+              "A": 305,
+              "B": 411,
+              "C": 0,
+              "D": 1333,
+              "E": 351,
+              "F": 0
+            },
+            "mean_target_count": 0.9695833333333334,
+            "paths": {
+              "AB": 305,
+              "BA": 101,
+              "BC": 121,
+              "BF": 189,
+              "DA": 451,
+              "DB": 26,
+              "DF": 856,
+              "EA": 237,
+              "EC": 114
+            },
+            "retained_risk": 0.13427856547122602,
+            "target_count_total": 2327,
+            "true_hypothesis_excluded": 1023,
+            "true_target_excluded": 841,
+            "unique_correct": 1038,
+            "unique_wrong": 161,
+            "wrong_example": {
+              "baseline": 1,
+              "declared_context": null,
+              "hypothesis": [
+                1,
+                0,
+                1,
+                1,
+                1
+              ],
+              "measurements": [
+                [
+                  "D",
+                  6
+                ],
+                [
+                  "A",
+                  2
+                ]
+              ],
+              "reported_target": 1,
+              "truth": 2
+            }
+          },
+          "fixed_pair": {
+            "ambiguous": 976,
+            "coverage": 1.0,
+            "decision_rate": 0.5933333333333334,
+            "empty": 0,
+            "first_views": {
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 2400,
+              "E": 0,
+              "F": 0
+            },
+            "mean_target_count": 1.4545833333333333,
+            "paths": {
+              "DF": 2400
+            },
+            "retained_risk": 0.0,
+            "target_count_total": 3491,
+            "true_hypothesis_excluded": 0,
+            "true_target_excluded": 0,
+            "unique_correct": 1424,
+            "unique_wrong": 0,
+            "wrong_example": null
+          },
+          "greedy": {
+            "ambiguous": 408,
+            "coverage": 0.56375,
+            "decision_rate": 0.44458333333333333,
+            "empty": 925,
+            "first_views": {
+              "A": 161,
+              "B": 144,
+              "C": 351,
+              "D": 0,
+              "E": 608,
+              "F": 1136
+            },
+            "mean_target_count": 0.8045833333333333,
+            "paths": {
+              "AB": 161,
+              "BA": 144,
+              "CA": 329,
+              "CE": 22,
+              "EA": 163,
+              "EC": 234,
+              "ED": 68,
+              "EF": 143,
+              "FA": 100,
+              "FB": 291,
+              "FD": 745
+            },
+            "retained_risk": 0.11433926897844424,
+            "target_count_total": 1931,
+            "true_hypothesis_excluded": 1214,
+            "true_target_excluded": 1047,
+            "unique_correct": 945,
+            "unique_wrong": 122,
+            "wrong_example": {
+              "baseline": 1,
+              "declared_context": null,
+              "hypothesis": [
+                1,
+                0,
+                1,
+                -1,
+                1
+              ],
+              "measurements": [
+                [
+                  "E",
+                  3
+                ],
+                [
+                  "C",
+                  -7
+                ]
+              ],
+              "reported_target": 1,
+              "truth": 2
+            }
+          },
+          "random_pair": {
+            "ambiguous": 554,
+            "coverage": 0.4329166666666666,
+            "decision_rate": 0.275,
+            "empty": 1186,
+            "first_views": {
+              "A": 811,
+              "B": 637,
+              "C": 453,
+              "D": 336,
+              "E": 163,
+              "F": 0
+            },
+            "mean_target_count": 0.7920833333333334,
+            "paths": {
+              "AB": 155,
+              "AC": 167,
+              "AD": 146,
+              "AE": 179,
+              "AF": 164,
+              "BC": 149,
+              "BD": 157,
+              "BE": 162,
+              "BF": 169,
+              "CD": 154,
+              "CE": 140,
+              "CF": 159,
+              "DE": 158,
+              "DF": 178,
+              "EF": 163
+            },
+            "retained_risk": 0.21666666666666667,
+            "target_count_total": 1901,
+            "true_hypothesis_excluded": 1627,
+            "true_target_excluded": 1361,
+            "unique_correct": 517,
+            "unique_wrong": 143,
+            "wrong_example": {
+              "baseline": 2,
+              "declared_context": null,
+              "hypothesis": [
+                0,
+                0,
+                0,
+                -1,
+                1
+              ],
+              "measurements": [
+                [
+                  "A",
+                  4
+                ],
+                [
+                  "F",
+                  0
+                ]
+              ],
+              "reported_target": 1,
+              "truth": 0
+            }
+          },
+          "simple_context": {
+            "ambiguous": 1131,
+            "coverage": 0.7016666666666667,
+            "decision_rate": 0.2520833333333333,
+            "empty": 664,
+            "first_views": {
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 2400,
+              "E": 0,
+              "F": 0
+            },
+            "mean_target_count": 1.4483333333333333,
+            "paths": {
+              "DA": 1001,
+              "DB": 1082,
+              "DF": 317
+            },
+            "retained_risk": 0.04132231404958678,
+            "target_count_total": 3476,
+            "true_hypothesis_excluded": 1012,
+            "true_target_excluded": 716,
+            "unique_correct": 580,
+            "unique_wrong": 25,
+            "wrong_example": {
+              "baseline": 2,
+              "declared_context": null,
+              "hypothesis": [
+                1,
+                1,
+                1,
+                -1,
+                1
+              ],
+              "measurements": [
+                [
+                  "D",
+                  3
+                ],
+                [
+                  "B",
+                  -3
+                ]
+              ],
+              "reported_target": 1,
+              "truth": 3
+            }
+          }
+        },
+        "n": 2400
+      },
+      "hidden_sensor_bias": {
+        "all_potential_noise_within_declared_radius": 2400,
+        "methods": {
+          "adaptive_minimax_two_step": {
+            "ambiguous": 571,
+            "coverage": 0.56375,
+            "decision_rate": 0.48291666666666666,
+            "empty": 670,
+            "first_views": {
+              "A": 298,
+              "B": 415,
+              "C": 0,
+              "D": 1310,
+              "E": 377,
+              "F": 0
+            },
+            "mean_target_count": 0.9704166666666667,
+            "paths": {
+              "AB": 298,
+              "BA": 153,
+              "BC": 148,
+              "BF": 114,
+              "DA": 413,
+              "DB": 30,
+              "DF": 867,
+              "EA": 155,
+              "EC": 174,
+              "EF": 48
+            },
+            "retained_risk": 0.26833477135461603,
+            "target_count_total": 2329,
+            "true_hypothesis_excluded": 1311,
+            "true_target_excluded": 1047,
+            "unique_correct": 848,
+            "unique_wrong": 311,
+            "wrong_example": {
+              "baseline": 0,
+              "declared_context": null,
+              "hypothesis": [
+                0,
+                1,
+                0,
+                1,
+                1
+              ],
+              "measurements": [
+                [
+                  "B",
+                  -4
+                ],
+                [
+                  "C",
+                  3
+                ]
+              ],
+              "reported_target": 0,
+              "truth": 1
+            }
+          },
+          "fixed_pair": {
+            "ambiguous": 990,
+            "coverage": 1.0,
+            "decision_rate": 0.5875,
+            "empty": 0,
+            "first_views": {
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 2400,
+              "E": 0,
+              "F": 0
+            },
+            "mean_target_count": 1.4666666666666666,
+            "paths": {
+              "DF": 2400
+            },
+            "retained_risk": 0.0,
+            "target_count_total": 3520,
+            "true_hypothesis_excluded": 0,
+            "true_target_excluded": 0,
+            "unique_correct": 1410,
+            "unique_wrong": 0,
+            "wrong_example": null
+          },
+          "greedy": {
+            "ambiguous": 634,
+            "coverage": 0.6525000000000001,
+            "decision_rate": 0.48541666666666666,
+            "empty": 601,
+            "first_views": {
+              "A": 142,
+              "B": 156,
+              "C": 377,
+              "D": 0,
+              "E": 598,
+              "F": 1127
+            },
+            "mean_target_count": 1.0683333333333334,
+            "paths": {
+              "AB": 142,
+              "BA": 156,
+              "CA": 290,
+              "CE": 87,
+              "EC": 332,
+              "ED": 82,
+              "EF": 184,
+              "FA": 78,
+              "FB": 302,
+              "FD": 747
+            },
+            "retained_risk": 0.18454935622317598,
+            "target_count_total": 2564,
+            "true_hypothesis_excluded": 968,
+            "true_target_excluded": 834,
+            "unique_correct": 950,
+            "unique_wrong": 215,
+            "wrong_example": {
+              "baseline": -1,
+              "declared_context": null,
+              "hypothesis": [
+                1,
+                1,
+                0,
+                -1,
+                2
+              ],
+              "measurements": [
+                [
+                  "F",
+                  1
+                ],
+                [
+                  "B",
+                  -4
+                ]
+              ],
+              "reported_target": 0,
+              "truth": 3
+            }
+          },
+          "random_pair": {
+            "ambiguous": 942,
+            "coverage": 0.5545833333333333,
+            "decision_rate": 0.3125,
+            "empty": 708,
+            "first_views": {
+              "A": 789,
+              "B": 659,
+              "C": 464,
+              "D": 339,
+              "E": 149,
+              "F": 0
+            },
+            "mean_target_count": 1.2841666666666667,
+            "paths": {
+              "AB": 140,
+              "AC": 156,
+              "AD": 162,
+              "AE": 171,
+              "AF": 160,
+              "BC": 172,
+              "BD": 171,
+              "BE": 168,
+              "BF": 148,
+              "CD": 158,
+              "CE": 156,
+              "CF": 150,
+              "DE": 182,
+              "DF": 157,
+              "EF": 149
+            },
+            "retained_risk": 0.332,
+            "target_count_total": 3082,
+            "true_hypothesis_excluded": 1448,
+            "true_target_excluded": 1069,
+            "unique_correct": 501,
+            "unique_wrong": 249,
+            "wrong_example": {
+              "baseline": -1,
+              "declared_context": null,
+              "hypothesis": [
+                1,
+                1,
+                0,
+                -1,
+                2
+              ],
+              "measurements": [
+                [
+                  "B",
+                  -4
+                ],
+                [
+                  "E",
+                  -1
+                ]
+              ],
+              "reported_target": 0,
+              "truth": 3
+            }
+          },
+          "simple_context": {
+            "ambiguous": 934,
+            "coverage": 0.35083333333333333,
+            "decision_rate": 0.15875,
+            "empty": 1085,
+            "first_views": {
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 2400,
+              "E": 0,
+              "F": 0
+            },
+            "mean_target_count": 1.2091666666666667,
+            "paths": {
+              "DA": 1047,
+              "DB": 1027,
+              "DF": 326
+            },
+            "retained_risk": 0.5616797900262467,
+            "target_count_total": 2902,
+            "true_hypothesis_excluded": 2074,
+            "true_target_excluded": 1558,
+            "unique_correct": 167,
+            "unique_wrong": 214,
+            "wrong_example": {
+              "baseline": 0,
+              "declared_context": null,
+              "hypothesis": [
+                0,
+                1,
+                0,
+                1,
+                1
+              ],
+              "measurements": [
+                [
+                  "D",
+                  1
+                ],
+                [
+                  "A",
+                  3
+                ]
+              ],
+              "reported_target": 2,
+              "truth": 1
+            }
+          }
+        },
+        "n": 2400
+      },
+      "hidden_wrong_context": {
+        "all_potential_noise_within_declared_radius": 2400,
+        "methods": {
+          "adaptive_minimax_two_step": {
+            "ambiguous": 49,
+            "coverage": 0.03374999999999995,
+            "decision_rate": 0.41791666666666666,
+            "empty": 1348,
+            "first_views": {
+              "A": 1946,
+              "B": 454,
+              "C": 0,
+              "D": 0,
+              "E": 0,
+              "F": 0
+            },
+            "mean_target_count": 0.45875,
+            "paths": {
+              "AB": 1537,
+              "AC": 212,
+              "AE": 38,
+              "AF": 159,
+              "BA": 29,
+              "BC": 44,
+              "BF": 381
+            },
+            "retained_risk": 0.938185443668993,
+            "target_count_total": 1101,
+            "true_hypothesis_excluded": 2400,
+            "true_target_excluded": 2319,
+            "unique_correct": 62,
+            "unique_wrong": 941,
+            "wrong_example": {
+              "baseline": 0,
+              "declared_context": 0,
+              "hypothesis": [
+                0,
+                0,
+                1,
+                1,
+                2
+              ],
+              "measurements": [
+                [
+                  "B",
+                  -1
+                ],
+                [
+                  "F",
+                  -4
+                ]
+              ],
+              "reported_target": 1,
+              "truth": 0
+            }
+          },
+          "fixed_pair": {
+            "ambiguous": 117,
+            "coverage": 0.0,
+            "decision_rate": 0.4504166666666667,
+            "empty": 1202,
+            "first_views": {
+              "A": 1172,
+              "B": 1228,
+              "C": 0,
+              "D": 0,
+              "E": 0,
+              "F": 0
+            },
+            "mean_target_count": 0.5479166666666667,
+            "paths": {
+              "AF": 1172,
+              "BF": 1228
+            },
+            "retained_risk": 1.0,
+            "target_count_total": 1315,
+            "true_hypothesis_excluded": 2400,
+            "true_target_excluded": 2400,
+            "unique_correct": 0,
+            "unique_wrong": 1081,
+            "wrong_example": {
+              "baseline": 0,
+              "declared_context": 0,
+              "hypothesis": [
+                0,
+                0,
+                1,
+                1,
+                2
+              ],
+              "measurements": [
+                [
+                  "B",
+                  -1
+                ],
+                [
+                  "F",
+                  -4
+                ]
+              ],
+              "reported_target": 1,
+              "truth": 0
+            }
+          },
+          "greedy": {
+            "ambiguous": 117,
+            "coverage": 0.010000000000000009,
+            "decision_rate": 0.40375,
+            "empty": 1314,
+            "first_views": {
+              "A": 882,
+              "B": 620,
+              "C": 0,
+              "D": 0,
+              "E": 0,
+              "F": 898
+            },
+            "mean_target_count": 0.50125,
+            "paths": {
+              "AB": 882,
+              "BA": 620,
+              "FA": 702,
+              "FB": 196
+            },
+            "retained_risk": 0.9752321981424149,
+            "target_count_total": 1203,
+            "true_hypothesis_excluded": 2400,
+            "true_target_excluded": 2376,
+            "unique_correct": 24,
+            "unique_wrong": 945,
+            "wrong_example": {
+              "baseline": 0,
+              "declared_context": 1,
+              "hypothesis": [
+                0,
+                0,
+                0,
+                -1,
+                1
+              ],
+              "measurements": [
+                [
+                  "A",
+                  0
+                ],
+                [
+                  "B",
+                  -1
+                ]
+              ],
+              "reported_target": 3,
+              "truth": 0
+            }
+          },
+          "random_pair": {
+            "ambiguous": 215,
+            "coverage": 0.06374999999999997,
+            "decision_rate": 0.16583333333333333,
+            "empty": 1787,
+            "first_views": {
+              "A": 767,
+              "B": 684,
+              "C": 515,
+              "D": 290,
+              "E": 144,
+              "F": 0
+            },
+            "mean_target_count": 0.35541666666666666,
+            "paths": {
+              "AB": 166,
+              "AC": 131,
+              "AD": 144,
+              "AE": 154,
+              "AF": 172,
+              "BC": 162,
+              "BD": 168,
+              "BE": 171,
+              "BF": 183,
+              "CD": 168,
+              "CE": 166,
+              "CF": 181,
+              "DE": 134,
+              "DF": 156,
+              "EF": 144
+            },
+            "retained_risk": 0.8467336683417085,
+            "target_count_total": 853,
+            "true_hypothesis_excluded": 2400,
+            "true_target_excluded": 2247,
+            "unique_correct": 61,
+            "unique_wrong": 337,
+            "wrong_example": {
+              "baseline": 0,
+              "declared_context": 1,
+              "hypothesis": [
+                0,
+                0,
+                0,
+                -1,
+                1
+              ],
+              "measurements": [
+                [
+                  "A",
+                  0
+                ],
+                [
+                  "B",
+                  -1
+                ]
+              ],
+              "reported_target": 3,
+              "truth": 0
+            }
+          },
+          "simple_context": {
+            "ambiguous": 434,
+            "coverage": 0.0,
+            "decision_rate": 0.1775,
+            "empty": 1540,
+            "first_views": {
+              "A": 1228,
+              "B": 1172,
+              "C": 0,
+              "D": 0,
+              "E": 0,
+              "F": 0
+            },
+            "mean_target_count": 0.5391666666666667,
+            "paths": {
+              "AF": 1228,
+              "BF": 1172
+            },
+            "retained_risk": 1.0,
+            "target_count_total": 1294,
+            "true_hypothesis_excluded": 2400,
+            "true_target_excluded": 2400,
+            "unique_correct": 0,
+            "unique_wrong": 426,
+            "wrong_example": {
+              "baseline": 0,
+              "declared_context": 1,
+              "hypothesis": [
+                1,
+                0,
+                0,
+                1,
+                1
+              ],
+              "measurements": [
+                [
+                  "B",
+                  0
+                ],
+                [
+                  "F",
+                  4
+                ]
+              ],
+              "reported_target": 3,
+              "truth": 2
+            }
+          }
+        },
+        "n": 2400
+      },
+      "prob_unknown_context": {
+        "all_potential_noise_within_declared_radius": 2345,
+        "methods": {
+          "adaptive_minimax_two_step": {
+            "ambiguous": 807,
+            "coverage": 0.9933333333333333,
+            "decision_rate": 0.66,
+            "empty": 9,
+            "first_views": {
+              "A": 316,
+              "B": 419,
+              "C": 0,
+              "D": 1356,
+              "E": 309,
+              "F": 0
+            },
+            "mean_target_count": 1.3545833333333333,
+            "paths": {
+              "AB": 316,
+              "BA": 14,
+              "BC": 111,
+              "BF": 294,
+              "DA": 495,
+              "DB": 26,
+              "DF": 835,
+              "EA": 121,
+              "EC": 147,
+              "EF": 41
+            },
+            "retained_risk": 0.0031565656565656565,
+            "target_count_total": 3251,
+            "true_hypothesis_excluded": 26,
+            "true_target_excluded": 16,
+            "unique_correct": 1579,
+            "unique_wrong": 5,
+            "wrong_example": {
+              "baseline": 1,
+              "declared_context": null,
+              "hypothesis": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "measurements": [
+                [
+                  "D",
+                  6
+                ],
+                [
+                  "A",
+                  2
+                ]
+              ],
+              "reported_target": 1,
+              "truth": 3
+            }
+          },
+          "fixed_pair": {
+            "ambiguous": 965,
+            "coverage": 0.9933333333333333,
+            "decision_rate": 0.5925,
+            "empty": 13,
+            "first_views": {
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 2400,
+              "E": 0,
+              "F": 0
+            },
+            "mean_target_count": 1.45125,
+            "paths": {
+              "DF": 2400
+            },
+            "retained_risk": 0.0014064697609001407,
+            "target_count_total": 3483,
+            "true_hypothesis_excluded": 28,
+            "true_target_excluded": 16,
+            "unique_correct": 1420,
+            "unique_wrong": 2,
+            "wrong_example": {
+              "baseline": 0,
+              "declared_context": null,
+              "hypothesis": [
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "measurements": [
+                [
+                  "D",
+                  2
+                ],
+                [
+                  "F",
+                  -2
+                ]
+              ],
+              "reported_target": 1,
+              "truth": 0
+            }
+          },
+          "greedy": {
+            "ambiguous": 698,
+            "coverage": 0.9916666666666667,
+            "decision_rate": 0.7033333333333334,
+            "empty": 14,
+            "first_views": {
+              "A": 174,
+              "B": 142,
+              "C": 309,
+              "D": 0,
+              "E": 631,
+              "F": 1144
+            },
+            "mean_target_count": 1.3354166666666667,
+            "paths": {
+              "AB": 174,
+              "BA": 142,
+              "CA": 235,
+              "CE": 74,
+              "EC": 355,
+              "ED": 85,
+              "EF": 191,
+              "FA": 95,
+              "FB": 310,
+              "FD": 739
+            },
+            "retained_risk": 0.002962085308056872,
+            "target_count_total": 3205,
+            "true_hypothesis_excluded": 33,
+            "true_target_excluded": 20,
+            "unique_correct": 1683,
+            "unique_wrong": 5,
+            "wrong_example": {
+              "baseline": 0,
+              "declared_context": null,
+              "hypothesis": [
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "measurements": [
+                [
+                  "F",
+                  -2
+                ],
+                [
+                  "D",
+                  2
+                ]
+              ],
+              "reported_target": 1,
+              "truth": 0
+            }
+          },
+          "random_pair": {
+            "ambiguous": 1391,
+            "coverage": 0.9933333333333333,
+            "decision_rate": 0.41583333333333333,
+            "empty": 11,
+            "first_views": {
+              "A": 802,
+              "B": 690,
+              "C": 460,
+              "D": 314,
+              "E": 134,
+              "F": 0
+            },
+            "mean_target_count": 1.8708333333333333,
+            "paths": {
+              "AB": 153,
+              "AC": 143,
+              "AD": 181,
+              "AE": 180,
+              "AF": 145,
+              "BC": 188,
+              "BD": 152,
+              "BE": 171,
+              "BF": 179,
+              "CD": 142,
+              "CE": 172,
+              "CF": 146,
+              "DE": 164,
+              "DF": 150,
+              "EF": 134
+            },
+            "retained_risk": 0.003006012024048096,
+            "target_count_total": 4490,
+            "true_hypothesis_excluded": 25,
+            "true_target_excluded": 16,
+            "unique_correct": 995,
+            "unique_wrong": 3,
+            "wrong_example": {
+              "baseline": 2,
+              "declared_context": null,
+              "hypothesis": [
+                0,
+                0,
+                1,
+                1,
+                2
+              ],
+              "measurements": [
+                [
+                  "B",
+                  -3
+                ],
+                [
+                  "D",
+                  5
+                ]
+              ],
+              "reported_target": 2,
+              "truth": 0
+            }
+          },
+          "simple_context": {
+            "ambiguous": 1735,
+            "coverage": 0.99125,
+            "decision_rate": 0.27416666666666667,
+            "empty": 7,
+            "first_views": {
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 2400,
+              "E": 0,
+              "F": 0
+            },
+            "mean_target_count": 2.2483333333333335,
+            "paths": {
+              "DA": 989,
+              "DB": 1059,
+              "DF": 352
+            },
+            "retained_risk": 0.010638297872340425,
+            "target_count_total": 5396,
+            "true_hypothesis_excluded": 32,
+            "true_target_excluded": 21,
+            "unique_correct": 651,
+            "unique_wrong": 7,
+            "wrong_example": {
+              "baseline": 0,
+              "declared_context": null,
+              "hypothesis": [
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "measurements": [
+                [
+                  "D",
+                  2
+                ],
+                [
+                  "F",
+                  -2
+                ]
+              ],
+              "reported_target": 1,
+              "truth": 0
+            }
+          }
+        },
+        "n": 2400
+      }
+    },
+    "exact_witness": {
+      "aliases_baseline_A_B": [
+        [
+          [
+            0,
+            0,
+            0,
+            -1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            -1,
+            1
+          ],
+          [
+            1,
+            1,
+            -1
+          ]
+        ]
+      ],
+      "baseline_minimax": [
+        {
+          "baseline": -3,
+          "first_best": "A",
+          "n_hypotheses": 2,
+          "targets": [
+            0,
+            3
+          ],
+          "worst_remaining_targets": 1
+        },
+        {
+          "baseline": -2,
+          "first_best": "A",
+          "n_hypotheses": 4,
+          "targets": [
+            0,
+            3
+          ],
+          "worst_remaining_targets": 1
+        },
+        {
+          "baseline": -1,
+          "first_best": "D",
+          "n_hypotheses": 14,
+          "targets": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "worst_remaining_targets": 2
+        },
+        {
+          "baseline": 0,
+          "first_best": "B",
+          "n_hypotheses": 16,
+          "targets": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "worst_remaining_targets": 2
+        },
+        {
+          "baseline": 1,
+          "first_best": "D",
+          "n_hypotheses": 24,
+          "targets": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "worst_remaining_targets": 3
+        },
+        {
+          "baseline": 2,
+          "first_best": "D",
+          "n_hypotheses": 16,
+          "targets": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "worst_remaining_targets": 2
+        },
+        {
+          "baseline": 3,
+          "first_best": "E",
+          "n_hypotheses": 14,
+          "targets": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "worst_remaining_targets": 2
+        },
+        {
+          "baseline": 4,
+          "first_best": "A",
+          "n_hypotheses": 4,
+          "targets": [
+            0,
+            3
+          ],
+          "worst_remaining_targets": 1
+        },
+        {
+          "baseline": 5,
+          "first_best": "A",
+          "n_hypotheses": 2,
+          "targets": [
+            0,
+            3
+          ],
+          "worst_remaining_targets": 1
+        }
+      ],
+      "fixed_pairs": {
+        "0": [
+          "B",
+          "F"
+        ],
+        "1": [
+          "A",
+          "F"
+        ],
+        "None": [
+          "D",
+          "F"
+        ]
+      }
+    },
+    "gates_passed": [
+      true,
+      true,
+      false,
+      true,
+      false
+    ]
+  },
+  "protocol_sha256": "dc4fd1ad5d2018a8c83491400305d0f84952af1f6c6295ac04097c8efb3808fe"
+}

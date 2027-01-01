@@ -1,0 +1,22 @@
+{
+  "study": "S105-D — Independent Gaussian spectral field: dimensional threshold by order of the stiffness operator",
+  "scope": "Synthetic physical model only; no real field measurements, no physical certification, no monolith change, no fit or adoption of universal 4.",
+  "model": "Independent real Gaussian equilibrium Fourier amplitudes X_k of Hamiltonian H=1/2 sum_k Omega(k)^p X_k^2, k in spherical annulus [1/b,2/b]; dimension D is externally declared by generator. Normalized k-space volume uses d^Dk/S_{D-1}, thus no dimension-dependent fitted normalization.",
+  "observable": "Shell integrated quadratic fluctuation Q_p(b)=integral E[X_k^2] d^Dk/S_{D-1}; sample independent k and independent Gaussian amplitudes at each scale and p. Target log slope R-D for pure scale-invariant operator, R=2p. Define R=infrared fluctuation integrability threshold, NOT upper critical dimension of an interacting universality class.",
+  "train": {"dimensions":[1,3,5,7,9],"orders":[1,2,3],"groups_per_dimension_order":6,"scales":[2,3,5,7],"family":"continuum isotropic","seed":1054101},
+  "held": {"dimensions":[1,2,3,4,5,6,7,8,9,10],"orders":[1,2,3],"groups_per_dimension_order_family":6,"scales":[4,8,16,32],"families":["continuum fresh","anisotropic lattice dispersion"],"seed":1054511},
+  "challenge": {"dimensions":[1,2,3,4,5,6,7,8,9,10],"orders":[1,2],"groups_per_dimension_order":4,"scales":[4,8,16,32],"families":["hidden radial measurement filter |k|^-1"],"seed":1054811},
+  "crossover": {"dimensions":[2,4,6,8,10],"orders":[2,3],"groups_per_dimension_order":4,"scales":[4,8,16,32],"families":["mixed stiffness Omega^p + 0.04 Omega, continuum"],"seed":1054821},
+  "samples_per_shell":4096,
+  "comparators":["fixed R=2,4,6 (slope fixed -1)", "R fitted by mean(slope + D) per p on TRAIN only", "affine slope from TRAIN per p", "alternative common R fitted across p on TRAIN only", "continuum exact known-model slope", "independent quadrature for anisotropic lattice: oracle only, no retraining"],
+  "metric":"OLS slope of log Monte Carlo Q versus log b, equal weights. MAE of held slopes by family and p; fixed signed reference predictions R-D. Bootstrap paired independent worlds (resample within dimension per p/family) 2000 draws, seed 1054117, lower 99% two-sided bound.",
+  "gates":{"G1":"On each of the two held families, for every p each declared R=2p beats both incorrect fixed refs by MAE reduction >= 0.5 and lower 99% paired gain >0.",
+  "G2":"On both held families, for each p training-only free R is within 0.25 of 2p and its held MAE <=0.25; no empirical reference inferred from test.",
+  "G3":"On each held family, for each p continuum known-model MAE <=0.25; all marginal D=2p worlds have absolute slope <=0.25. Oracle quadrature is diagnostic only.",
+  "G4":"For hidden filter challenge, R=2(p+1) beats true underlying 2p in MAE by >=0.5 for both p; declared correction restores underlying absolute slope error <=0.25 in mean. Demonstrates hidden-instrument confounding, not a correction available when filter unknown.",
+  "G5":"On mixed operator challenge, R=2p does not meet 0.25 MAE for either p; report location/scale/model dependence. No selection of a new R using held labels.",
+  "G6":"Independent cumulative observable: at D=2p, independent Monte Carlo integration of total spectral variance over [1/b,1] vs log b, train scales [2,3,5,7] held [4,8,16,32]; train-only two-param affine log model beats train-only log-log power and linear-b models on held log-value MAE by >=0.005 in each p. All independent per scale/order/group. Same field law, independent simulations, not independent physics."},
+  "cumulative": {"groups_per_order":8,"seed":1054991,"samples_per_integral":8192,"split":"fit on aggregate TRAIN mean, evaluate individual independent HELD group across scales; no test intercept refit; fit linear and log models by OLS in Q, power via OLS log Q, invalid nonpositive predictions count and fail gate"},
+  "failure_rule":"Preserve all gates and negatives. A positive result confirms only stipulated Gaussian operator conditional scaling; it cannot prove universal R=4. Hidden gain not corrected unless known. Do not label crossover as a new universal phase. Numerical quadrature exact continuum and independent sphere direction samples for lattice optional.",
+  "replay":"Full second run with same seed, canonical JSON byte equality. Independent audit recomputes slopes, reference fits, continuum formulas, challenge correction, bootstrap and gates from archived aggregate per-world observations."
+}

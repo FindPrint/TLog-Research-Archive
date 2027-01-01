@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.4.6 (S104, correctif métrologique, non promue physiquement). Dernière campagne calculée : S104. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.4.6 (S104, correctif métrologique, non promue physiquement). Dernière campagne calculée : S105. S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **V3.4.2 candidate technique (S95, non promue) :** [Fichier .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py) · [Guide](research/S95/D/GUIDE_V342_FR.md) · [Rapport S95](research/S95/README_S95.md).
 
@@ -14,6 +14,12 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S105 — Validation externe et identifiabilité des observations
+
+Qualification CVES arrêtée avant les signaux (marqueurs/calibration non qualifiés), triangulation temporelle et transversale sur 172 mondes, acquisition à coût égal et nuls conditionnels, puis seuil gaussien spectral R=2p sous hypothèses stipulées. Aucun gain général des 29 estimateurs supplémentaires ni validation universelle de 4; V3.4.6 reste gelée.
+
+[Rapport S105](research/S105/README_S105.md) · [Archives](research/S105/ASSETS.md). · [Monolithe gelé V3.4.6 .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s104-physical-identifiability-evidence/TLog_V3_4_6_Universel_Candidate.py).
 
 ## S104 — Identifiabilité physique et validation indépendante
 

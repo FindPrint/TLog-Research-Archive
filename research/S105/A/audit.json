@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "calibration_conflict_witness": true,
+    "csv_all_48": true,
+    "declared_layout": true,
+    "document_integrity_RECORDS": true,
+    "document_integrity_convert-final.ipynb": true,
+    "document_integrity_day1-day2-protocol.docx": true,
+    "document_integrity_files-and-variables.xlsx": true,
+    "document_integrity_full-study-protocol.docx": true,
+    "frozen_protocol_sha": true,
+    "index_deduplication": true,
+    "metadata_download_no_data_files": true,
+    "metadata_live_replay_exact": true,
+    "metadata_sample_contract": true,
+    "no_angle_in_sample": true,
+    "no_numeric_marker_mapping_in_label_cells": true,
+    "protocol_discrepancies_witness": true,
+    "qualification_same_bytes": true,
+    "refusal_before_waveforms": true,
+    "synthetic_csv_exact": true,
+    "zero_external_29_batteries": true,
+    "zero_external_model_fits": true,
+    "zero_human_event_labels_evaluated": true,
+    "zero_private_or_public_individual_rows_exported": true,
+    "zero_target_outcomes_consumed": true,
+    "zero_waveforms_downloaded": true
+  },
+  "total": 25
+}

@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "all_hard_bound_paths_keep_true_hypothesis": 51840,
+    "bellman_worst_count": 46,
+    "chosen_action_attains_minimax": 46,
+    "conditional_assignment_support": 1,
+    "counts_sum": 30,
+    "coverage_reconcile": 30,
+    "exact_alias_diff_target": 1,
+    "exact_alias_joint_distribution": 1,
+    "exact_rational_adjusted_p": 20000,
+    "exact_size_bound": 8,
+    "exclusion_order": 30,
+    "initial_candidate_set": 23,
+    "path_counts_sum": 30,
+    "response_code": 32,
+    "subset_max_dominance": 8000,
+    "terminal_target_sets": 28476,
+    "unstratified_assignment_support": 1
+  },
+  "input_sha256": "1855d2c0ab32dff172b4d0761b74074bcce44b0bee9642538a3a00fe7dd3ec4f",
+  "pass": true,
+  "total": 108595
+}

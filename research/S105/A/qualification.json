@@ -1,0 +1,68 @@
+{
+  "campaign": "S105-A-R0",
+  "document_checks": {
+    "daily_protocol_tilt80": true,
+    "full_protocol_10min_rest_and_tilt80": true,
+    "full_protocol_active_stand_feet_onset": true,
+    "marker_channel_named_in_spreadsheet": true,
+    "marker_phase_labels": [
+      "baseline",
+      "Valsalva maneuver",
+      "hyperventilation",
+      "Co2 rebreathing",
+      "head-up tilt",
+      "baseline"
+    ],
+    "marker_phase_numeric_codes_present_in_label_cells": false,
+    "notebook_applies_BP100_O2_9_09_CO2_7_74": true,
+    "notebook_exports_500_Hz": true,
+    "notebook_has_no_BFV_times_41_in_head_up_tilt_section": true,
+    "notebook_preserves_marker_as_uninterpreted_signal": true,
+    "spreadsheet_ABP_instrument_rate": "100 HZ",
+    "spreadsheet_TCD_instrument_rate": "50 Hz",
+    "spreadsheet_Windaq_manual_annotation_described": true,
+    "spreadsheet_nominal_supine_rest_before_tilt": "5 min supine rest",
+    "spreadsheet_prescribes_BFV_times_41": true,
+    "spreadsheet_stable_segment_manual_timing_described": true
+  },
+  "eligible_n": "UNKNOWN_NOT_ZERO",
+  "external_29_batteries": 0,
+  "external_model_fits": 0,
+  "gates": {
+    "1_independent_event_mapping": "FAIL_NO_DOCUMENTED_NUMERIC_POLARITY_OR_ORIGIN",
+    "2_task_and_calibration_comparability": "UNRESOLVED_SEPARATE_STUDY_BUT_PROTOCOL_INCONSISTENCY_AND_EXPORT_OVERLAP_CAUTION",
+    "3_declared_header_signal_layout": "PASS_METADATA_ONLY",
+    "4_at_least_10_qualifying_subjects_with_anchored_events": "NOT_TESTED_STOP_GATE_1"
+  },
+  "head_up_tilt_distinct_records": 68,
+  "head_up_tilt_duplicate_entry_excess": 68,
+  "head_up_tilt_index_entries": 136,
+  "header_aggregate_sample_sha256": "d676f109f1536eca9f7f02ffd8140967e00da5c0e90879fa2e1d4e6446311494",
+  "header_format16_and_gain_contract": "PASS",
+  "header_parse_accepted": 8,
+  "header_parse_refused": {},
+  "headers_500hz_10channels": 8,
+  "headers_ECG_mV_ABP_mmHg_bilateral_Doppler_cm_per_s": 8,
+  "headers_declared_angle_channel": 0,
+  "headers_marker_NU": 8,
+  "headers_nominal_duration_at_least_1200_seconds": 8,
+  "human_event_labels_evaluated": 0,
+  "metadata_sample_n": 8,
+  "multiplicity_histogram": {
+    "2": 68
+  },
+  "private_or_public_individual_rows_exported": 0,
+  "protocol_sha256": "32338285293cc713f620cafabec025ae556dfbac233973817e2e0ca0f135e909",
+  "reason": "Event marker value/origin/timing and physical support not independently demonstrated; metadata reveals further ambiguity, not physiological model failure.",
+  "source": "CVES 1.0.0 DOI 10.13026/C2DW96",
+  "source_document_sha256": {
+    "RECORDS": "6d4f65e643142e42a1094512df5d8ad528198502d4a029fc35d479a9b81bc0e6",
+    "conversion/convert-final.ipynb": "35a6454e712fccceeead38315eabcec40abdfc5d696cdd9d20fbf4073e142b8d",
+    "day1-day2-protocol.docx": "7aea51989060c00fb7100aafaa96d3c2dee68e53fce8395db1476d91a7e81a89",
+    "files-and-variables.xlsx": "c6d6ee40e2367c85c24acb80a136350d706a12a422d22818a93c8093334a7c8b",
+    "full-study-protocol.docx": "7cfeb7f28c8e976f030e9d74dd86f1cd2872806314e486ab157aa6aba99644ca"
+  },
+  "status": "NOT_QUALIFIED_STOP_BEFORE_WAVEFORMS",
+  "target_outcomes_consumed": 0,
+  "waveforms_downloaded": 0
+}

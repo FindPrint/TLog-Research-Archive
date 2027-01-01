@@ -1,0 +1,34 @@
+DEV 8 / 32
+DEV 16 / 32
+DEV 24 / 32
+DEV 32 / 32
+CAL 8 / 60
+CAL 16 / 60
+CAL 24 / 60
+CAL 32 / 60
+CAL 40 / 60
+CAL 48 / 60
+CAL 56 / 60
+CAL 60 / 60
+DEV and CAL frozen; begin HELD and NOVEL
+HELD 8 / 64
+HELD 16 / 64
+HELD 24 / 64
+HELD 32 / 64
+HELD 40 / 64
+HELD 48 / 64
+HELD 56 / 64
+HELD 64 / 64
+NOVEL 8 / 16
+NOVEL 16 / 16
+Traceback (most recent call last):
+  File "/workspace/scratch/264ea55f65f0/s105/B/s105b.py", line 441, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/264ea55f65f0/s105/B/s105b.py", line 435, in main
+    results=evaluate(dev,cal,held,novel,fit,scales,nulls);results['C8']['H8_fixtures']=h8_checks()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/264ea55f65f0/s105/B/s105b.py", line 408, in evaluate
+    pr=np.array(q['predictions']);ordinary=(pr-y)**2
+                                               ^
+NameError: name 'y' is not defined
