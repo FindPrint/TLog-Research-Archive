@@ -1,3 +1,7 @@
+# S108 — Fondements mathématiques et synthèse
+
+Quatre volets : résolution et alias dimensionnels continus/discrets/fractals, identité relative logarithmique avec sauts et partie singulière, spécificité contrôlée des rôles C1–C8, index documentaire S1–S107 et protocole physique prospectif de référence 4. Aucune validation universelle ni changement du monolithe V3.4.6. [Rapport](../research/S108/README_S108.md) · [Archives](../research/S108/ASSETS.md).
+
 # S107 — Réplication géométrique et données réelles
 
 Ablations géométriques avec comparateur non linéaire renforcé (180 mondes), puis observations réelles hydraulique, images de chiffres et PPG multi-sites. Les gains locaux ne se confirment pas conjointement dans les deux modèles sur les réserves, et la chronologie demeure nécessaire pour certaines orientations. Aucun changement logiciel ni validation universelle de 4. [Rapport](../research/S107/README_S107.md) · [Archives](../research/S107/ASSETS.md).

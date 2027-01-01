@@ -1,3 +1,7 @@
+# S108 — disponibilité
+
+A–C sont synthétiques ou mathématiques; D est un audit du corpus public épinglé et protocole prospectif, aucun signal physique nouveau. Les grandes matrices sont dans les ZIPs en release, les pièces lisibles et recettes dans Git; aucune donnée individuelle humaine ni modèle sérialisé. [Rapport S108](research/S108/README_S108.md) · [Archives](research/S108/ASSETS.md).
+
 # S107 — disponibilité
 
 UCI hydraulique DOI 10.24432/C5CW21, UCI OptDigits DOI 10.24432/C50P49 et PhysioNet PPG v1.1.0 DOI 10.13026/jpan-6n92 : données réelles, recettes de téléchargement et conversion CSV locales; seules preuves et agrégats autorisés, aucune image individuelle, aucun signal individuel, aucun profil ni modèle sérialisé redistribué. A est synthétique. [Rapport S107](research/S107/README_S107.md) · [Archives](research/S107/ASSETS.md).

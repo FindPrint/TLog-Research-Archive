@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — research laboratory
 
+**S108 — Mathematical foundations and synthesis.** Four strands: observation resolution and geometric aliases, a conditional logarithmic relative identity including jumps and singular variation, role-specificity controls for C1–C8, and a 107-campaign documentary index plus a prospective physical reference-4 test. No universal physical validation or monolith change. [Report (FR)](research/S108/README_S108.md) · [Evidence](research/S108/ASSETS.md). V3.4.6 remains frozen.
+
 **S107 — Geometric replication and real observations.** Geometric ablations with a stronger nonlinear comparator (180 worlds), followed by real hydraulic, static digit-image and multisite PPG benchmarks. No jointly confirmed incremental geometric gain across both models on held sets; chronology remains necessary for certain directional distinctions. V3.4.6 unchanged; no universal reference-4 validation. [Report (FR)](research/S107/README_S107.md) · [Evidence](research/S107/ASSETS.md). V3.4.6 remains frozen.
 
 **S106 — Transverse geometry and dynamics.** Direct unordered geometry atlas in dimensions 1–10, three temporal/transverse/joint views, independent calibration standards and apparent reference, and GE71 qualification stopped before waveforms. Local geometric gain in the stipulated generator, no universal 29-field or reference-4 validation; V3.4.6 frozen. [Report (FR)](research/S106/README_S106.md) · [Evidence](research/S106/ASSETS.md). V3.4.6 remains frozen.
