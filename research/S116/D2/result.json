@@ -1,0 +1,1468 @@
+{
+  "apparent_joint_gain_count": 1,
+  "apparent_joint_gain_subsets": [
+    "C6"
+  ],
+  "availability_by_held_condition": {
+    "glu005": {
+      "available_per_estimator": {
+        "BoxCounting": 8,
+        "CorrelationD2": 8,
+        "DFA_Dim": 8,
+        "FisherInfo": 8,
+        "GraphDimension": 3,
+        "Higuchi": 8,
+        "Hurst": 8,
+        "HurstRS_Raw": 8,
+        "InformationD1": 8,
+        "Katz": 8,
+        "LZ76_Witness": 8,
+        "LevinaBickel": 8,
+        "LocalPCA": 2,
+        "MFA_Dim": 0,
+        "MaxLyapunov": 0,
+        "MultifractalDeltaAlpha": 0,
+        "PCAIntrinsic95": 8,
+        "PermutationEntropy": 8,
+        "Petrosian": 8,
+        "SampleEn": 8,
+        "Sevcik": 8,
+        "SingularityFmax": 0,
+        "SpectralBeta": 8,
+        "SpectralDimension": 0,
+        "SpectralDimensionBruteInfo": 8,
+        "SpectralR2": 8,
+        "SpectralRegime": 8,
+        "TwoNN": 8,
+        "VisibilityGraph": 8
+      },
+      "n": 8
+    },
+    "glu2": {
+      "available_per_estimator": {
+        "BoxCounting": 9,
+        "CorrelationD2": 9,
+        "DFA_Dim": 9,
+        "FisherInfo": 9,
+        "GraphDimension": 4,
+        "Higuchi": 9,
+        "Hurst": 9,
+        "HurstRS_Raw": 9,
+        "InformationD1": 9,
+        "Katz": 9,
+        "LZ76_Witness": 9,
+        "LevinaBickel": 9,
+        "LocalPCA": 1,
+        "MFA_Dim": 0,
+        "MaxLyapunov": 0,
+        "MultifractalDeltaAlpha": 0,
+        "PCAIntrinsic95": 9,
+        "PermutationEntropy": 9,
+        "Petrosian": 9,
+        "SampleEn": 9,
+        "Sevcik": 9,
+        "SingularityFmax": 0,
+        "SpectralBeta": 9,
+        "SpectralDimension": 1,
+        "SpectralDimensionBruteInfo": 9,
+        "SpectralR2": 9,
+        "SpectralRegime": 9,
+        "TwoNN": 9,
+        "VisibilityGraph": 9
+      },
+      "n": 9
+    },
+    "gly2": {
+      "available_per_estimator": {
+        "BoxCounting": 6,
+        "CorrelationD2": 6,
+        "DFA_Dim": 6,
+        "FisherInfo": 6,
+        "GraphDimension": 2,
+        "Higuchi": 6,
+        "Hurst": 6,
+        "HurstRS_Raw": 6,
+        "InformationD1": 6,
+        "Katz": 6,
+        "LZ76_Witness": 6,
+        "LevinaBickel": 6,
+        "LocalPCA": 1,
+        "MFA_Dim": 0,
+        "MaxLyapunov": 0,
+        "MultifractalDeltaAlpha": 0,
+        "PCAIntrinsic95": 6,
+        "PermutationEntropy": 6,
+        "Petrosian": 6,
+        "SampleEn": 6,
+        "Sevcik": 6,
+        "SingularityFmax": 0,
+        "SpectralBeta": 6,
+        "SpectralDimension": 0,
+        "SpectralDimensionBruteInfo": 6,
+        "SpectralR2": 6,
+        "SpectralRegime": 6,
+        "TwoNN": 6,
+        "VisibilityGraph": 6
+      },
+      "n": 6
+    }
+  },
+  "base_model_evaluations": 2,
+  "families": {
+    "C2": [
+      "Higuchi",
+      "Katz",
+      "Petrosian",
+      "Sevcik",
+      "BoxCounting",
+      "DFA_Dim",
+      "PermutationEntropy"
+    ],
+    "C3": [
+      "CorrelationD2",
+      "InformationD1",
+      "TwoNN",
+      "VisibilityGraph",
+      "FisherInfo"
+    ],
+    "C5": [
+      "LevinaBickel",
+      "PCAIntrinsic95",
+      "LocalPCA",
+      "GraphDimension",
+      "MFA_Dim",
+      "LZ76_Witness"
+    ],
+    "C6": [
+      "SpectralBeta",
+      "SpectralR2",
+      "SpectralDimension",
+      "SpectralDimensionBruteInfo",
+      "SpectralRegime",
+      "Hurst",
+      "HurstRS_Raw",
+      "SampleEn",
+      "MaxLyapunov",
+      "MultifractalDeltaAlpha",
+      "SingularityFmax"
+    ]
+  },
+  "held_cells": 23,
+  "independent_held_occasions": 1,
+  "individual": {
+    "BoxCounting": {
+      "ExtraTrees": {
+        "MAE": 0.07237312419636233,
+        "RMSE": 0.1008382269599294,
+        "delta_MAE_vs_BASE": 0.00026458507922645647
+      },
+      "Ridge": {
+        "MAE": 0.0638893774229149,
+        "RMSE": 0.08328397921109339,
+        "delta_MAE_vs_BASE": 0.0002221331938730836
+      }
+    },
+    "CorrelationD2": {
+      "ExtraTrees": {
+        "MAE": 0.0716691468981223,
+        "RMSE": 0.1009891530028235,
+        "delta_MAE_vs_BASE": 0.0009685623774664809
+      },
+      "Ridge": {
+        "MAE": 0.0659455804965074,
+        "RMSE": 0.08525199433992049,
+        "delta_MAE_vs_BASE": -0.001834069879719416
+      }
+    },
+    "DFA_Dim": {
+      "ExtraTrees": {
+        "MAE": 0.07164394701535146,
+        "RMSE": 0.10095593308245568,
+        "delta_MAE_vs_BASE": 0.000993762260237327
+      },
+      "Ridge": {
+        "MAE": 0.06311180223428096,
+        "RMSE": 0.08332579615044734,
+        "delta_MAE_vs_BASE": 0.000999708382507014
+      }
+    },
+    "FisherInfo": {
+      "ExtraTrees": {
+        "MAE": 0.07174667483677297,
+        "RMSE": 0.10064274075226794,
+        "delta_MAE_vs_BASE": 0.0008910344388158159
+      },
+      "Ridge": {
+        "MAE": 0.06352522917376917,
+        "RMSE": 0.0833698174502701,
+        "delta_MAE_vs_BASE": 0.0005862814430188101
+      }
+    },
+    "GraphDimension": {
+      "ExtraTrees": {
+        "MAE": 0.07173136571190239,
+        "RMSE": 0.09977118961701699,
+        "delta_MAE_vs_BASE": 0.0009063435636863931
+      },
+      "Ridge": {
+        "MAE": 0.06599636885648612,
+        "RMSE": 0.0851381254569155,
+        "delta_MAE_vs_BASE": -0.0018848582396981395
+      }
+    },
+    "Higuchi": {
+      "ExtraTrees": {
+        "MAE": 0.0717308394354109,
+        "RMSE": 0.10056545435436066,
+        "delta_MAE_vs_BASE": 0.0009068698401778763
+      },
+      "Ridge": {
+        "MAE": 0.06401924975715169,
+        "RMSE": 0.08272728355226067,
+        "delta_MAE_vs_BASE": 9.22608596362895e-05
+      }
+    },
+    "Hurst": {
+      "ExtraTrees": {
+        "MAE": 0.07185402931699345,
+        "RMSE": 0.10089488709264843,
+        "delta_MAE_vs_BASE": 0.0007836799585953375
+      },
+      "Ridge": {
+        "MAE": 0.06311180223428098,
+        "RMSE": 0.08332579615044734,
+        "delta_MAE_vs_BASE": 0.0009997083825070002
+      }
+    },
+    "HurstRS_Raw": {
+      "ExtraTrees": {
+        "MAE": 0.07207697185318261,
+        "RMSE": 0.10112754481989396,
+        "delta_MAE_vs_BASE": 0.0005607374224061712
+      },
+      "Ridge": {
+        "MAE": 0.06359057568717041,
+        "RMSE": 0.08259739598589287,
+        "delta_MAE_vs_BASE": 0.0005209349296175642
+      }
+    },
+    "InformationD1": {
+      "ExtraTrees": {
+        "MAE": 0.07195373726186055,
+        "RMSE": 0.10107486845471633,
+        "delta_MAE_vs_BASE": 0.0006839720137282318
+      },
+      "Ridge": {
+        "MAE": 0.0640923312742596,
+        "RMSE": 0.08330722291524245,
+        "delta_MAE_vs_BASE": 1.9179342528374832e-05
+      }
+    },
+    "Katz": {
+      "ExtraTrees": {
+        "MAE": 0.07205915099862645,
+        "RMSE": 0.10122263372805264,
+        "delta_MAE_vs_BASE": 0.0005785582769623349
+      },
+      "Ridge": {
+        "MAE": 0.06413010646422909,
+        "RMSE": 0.08315415229919705,
+        "delta_MAE_vs_BASE": -1.8595847441113533e-05
+      }
+    },
+    "LZ76_Witness": {
+      "ExtraTrees": {
+        "MAE": 0.07183090192817632,
+        "RMSE": 0.1004745008806901,
+        "delta_MAE_vs_BASE": 0.0008068073474124665
+      },
+      "Ridge": {
+        "MAE": 0.06463238501211452,
+        "RMSE": 0.08292670401842887,
+        "delta_MAE_vs_BASE": -0.0005208743953265399
+      }
+    },
+    "LevinaBickel": {
+      "ExtraTrees": {
+        "MAE": 0.07275237657457793,
+        "RMSE": 0.10158901956651031,
+        "delta_MAE_vs_BASE": -0.00011466729898915173
+      },
+      "Ridge": {
+        "MAE": 0.06380425660422522,
+        "RMSE": 0.08284165692242637,
+        "delta_MAE_vs_BASE": 0.0003072540125627632
+      }
+    },
+    "LocalPCA": {
+      "ExtraTrees": {
+        "MAE": 0.07266443181446271,
+        "RMSE": 0.10209497473992327,
+        "delta_MAE_vs_BASE": -2.6722538873924506e-05
+      },
+      "Ridge": {
+        "MAE": 0.06456222136309842,
+        "RMSE": 0.08393523988850854,
+        "delta_MAE_vs_BASE": -0.00045071074631043706
+      }
+    },
+    "MFA_Dim": {
+      "ExtraTrees": {
+        "MAE": 0.07263770927558878,
+        "RMSE": 0.10196765221690607,
+        "delta_MAE_vs_BASE": 0.0
+      },
+      "Ridge": {
+        "MAE": 0.06411151061678798,
+        "RMSE": 0.0833252483229322,
+        "delta_MAE_vs_BASE": 0.0
+      }
+    },
+    "MaxLyapunov": {
+      "ExtraTrees": {
+        "MAE": 0.07263770927558878,
+        "RMSE": 0.10196765221690607,
+        "delta_MAE_vs_BASE": 0.0
+      },
+      "Ridge": {
+        "MAE": 0.06411151061678798,
+        "RMSE": 0.0833252483229322,
+        "delta_MAE_vs_BASE": 0.0
+      }
+    },
+    "MultifractalDeltaAlpha": {
+      "ExtraTrees": {
+        "MAE": 0.07263770927558878,
+        "RMSE": 0.10196765221690607,
+        "delta_MAE_vs_BASE": 0.0
+      },
+      "Ridge": {
+        "MAE": 0.06411151061678798,
+        "RMSE": 0.0833252483229322,
+        "delta_MAE_vs_BASE": 0.0
+      }
+    },
+    "PCAIntrinsic95": {
+      "ExtraTrees": {
+        "MAE": 0.07197422824971168,
+        "RMSE": 0.10121223991783918,
+        "delta_MAE_vs_BASE": 0.0006634810258770996
+      },
+      "Ridge": {
+        "MAE": 0.06445735978558298,
+        "RMSE": 0.08398880307978768,
+        "delta_MAE_vs_BASE": -0.00034584916879500105
+      }
+    },
+    "PermutationEntropy": {
+      "ExtraTrees": {
+        "MAE": 0.07420030010582716,
+        "RMSE": 0.1025604589720975,
+        "delta_MAE_vs_BASE": -0.0015625908302383806
+      },
+      "Ridge": {
+        "MAE": 0.06732892797535489,
+        "RMSE": 0.08555570465837911,
+        "delta_MAE_vs_BASE": -0.0032174173585669125
+      }
+    },
+    "Petrosian": {
+      "ExtraTrees": {
+        "MAE": 0.07227176528754434,
+        "RMSE": 0.10116335073134661,
+        "delta_MAE_vs_BASE": 0.0003659439880444454
+      },
+      "Ridge": {
+        "MAE": 0.06410278486361051,
+        "RMSE": 0.0833418260168569,
+        "delta_MAE_vs_BASE": 8.725753177465934e-06
+      }
+    },
+    "SampleEn": {
+      "ExtraTrees": {
+        "MAE": 0.07224438853714632,
+        "RMSE": 0.10087436728629838,
+        "delta_MAE_vs_BASE": 0.0003933207384424625
+      },
+      "Ridge": {
+        "MAE": 0.0652955186246351,
+        "RMSE": 0.08441781131955013,
+        "delta_MAE_vs_BASE": -0.001184008007847126
+      }
+    },
+    "Sevcik": {
+      "ExtraTrees": {
+        "MAE": 0.07155807894071488,
+        "RMSE": 0.1003381986566096,
+        "delta_MAE_vs_BASE": 0.0010796303348739045
+      },
+      "Ridge": {
+        "MAE": 0.06407563639325793,
+        "RMSE": 0.08327490892161529,
+        "delta_MAE_vs_BASE": 3.587422353004688e-05
+      }
+    },
+    "SingularityFmax": {
+      "ExtraTrees": {
+        "MAE": 0.07263770927558878,
+        "RMSE": 0.10196765221690607,
+        "delta_MAE_vs_BASE": 0.0
+      },
+      "Ridge": {
+        "MAE": 0.06411151061678798,
+        "RMSE": 0.0833252483229322,
+        "delta_MAE_vs_BASE": 0.0
+      }
+    },
+    "SpectralBeta": {
+      "ExtraTrees": {
+        "MAE": 0.07142153007692097,
+        "RMSE": 0.10015580813017262,
+        "delta_MAE_vs_BASE": 0.001216179198667816
+      },
+      "Ridge": {
+        "MAE": 0.06451256182627,
+        "RMSE": 0.08422136157862709,
+        "delta_MAE_vs_BASE": -0.00040105120948202844
+      }
+    },
+    "SpectralDimension": {
+      "ExtraTrees": {
+        "MAE": 0.07211255368401538,
+        "RMSE": 0.10089955753763544,
+        "delta_MAE_vs_BASE": 0.0005251555915734007
+      },
+      "Ridge": {
+        "MAE": 0.06413149439810772,
+        "RMSE": 0.08333513411275166,
+        "delta_MAE_vs_BASE": -1.9983781319746208e-05
+      }
+    },
+    "SpectralDimensionBruteInfo": {
+      "ExtraTrees": {
+        "MAE": 0.07186929055172317,
+        "RMSE": 0.10084060637280279,
+        "delta_MAE_vs_BASE": 0.0007684187238656132
+      },
+      "Ridge": {
+        "MAE": 0.06451256182627,
+        "RMSE": 0.08422136157862709,
+        "delta_MAE_vs_BASE": -0.00040105120948202844
+      }
+    },
+    "SpectralR2": {
+      "ExtraTrees": {
+        "MAE": 0.07162261791070247,
+        "RMSE": 0.10104374989087431,
+        "delta_MAE_vs_BASE": 0.0010150913648863114
+      },
+      "Ridge": {
+        "MAE": 0.06374543501588383,
+        "RMSE": 0.08384657155016907,
+        "delta_MAE_vs_BASE": 0.00036607560090415325
+      }
+    },
+    "SpectralRegime": {
+      "ExtraTrees": {
+        "MAE": 0.07153748966961782,
+        "RMSE": 0.1014629623099337,
+        "delta_MAE_vs_BASE": 0.0011002196059709674
+      },
+      "Ridge": {
+        "MAE": 0.06414862628484888,
+        "RMSE": 0.08334381602834916,
+        "delta_MAE_vs_BASE": -3.7115668060902496e-05
+      }
+    },
+    "TwoNN": {
+      "ExtraTrees": {
+        "MAE": 0.07273845212411814,
+        "RMSE": 0.10160514085024151,
+        "delta_MAE_vs_BASE": -0.00010074284852935877
+      },
+      "Ridge": {
+        "MAE": 0.06428800901394699,
+        "RMSE": 0.08344708014816012,
+        "delta_MAE_vs_BASE": -0.00017649839715901117
+      }
+    },
+    "VisibilityGraph": {
+      "ExtraTrees": {
+        "MAE": 0.07101687758579084,
+        "RMSE": 0.10087095050625151,
+        "delta_MAE_vs_BASE": 0.0016208316897979441
+      },
+      "Ridge": {
+        "MAE": 0.0640271170061587,
+        "RMSE": 0.0831940041633227,
+        "delta_MAE_vs_BASE": 8.439361062927142e-05
+      }
+    }
+  },
+  "individual_model_checks": 58,
+  "individual_reproduced": 29,
+  "original_code_sha256": "d7c448159aa7f82fc566333896c6ac003342fb8f71b7ea2e5d96be661ae0d7dd",
+  "original_result_sha256": "8131e7088c574e430b0730c5565f12b3223a63451225477754b8eef81c764649",
+  "protocol_sha256": "d2c7ca5295d45afc428c3436d95c1930c32a8095e49413948f5106d8844087fa",
+  "status": "EXPLORATORY_REUSED_HELD_NO_SELECTION",
+  "subset_model_evaluations": 30,
+  "subsets": {
+    "BASE": {
+      "ExtraTrees": {
+        "MAE": 0.07263770927558878,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.0887589522337525,
+            "delta_MAE": 0.0,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.04612601763695798,
+            "delta_MAE": 0.0,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.09091025612265002,
+            "delta_MAE": 0.0,
+            "n": 6
+          }
+        },
+        "delta_MAE": 0.0
+      },
+      "Ridge": {
+        "MAE": 0.06411151061678798,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08177788216108395,
+            "delta_MAE": 0.0,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.0476833422139127,
+            "delta_MAE": 0.0,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.06519860116203956,
+            "delta_MAE": 0.0,
+            "n": 6
+          }
+        },
+        "delta_MAE": 0.0
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 13,
+        "unavailable": []
+      },
+      "families": [],
+      "number_of_fields": 0
+    },
+    "C2": {
+      "ExtraTrees": {
+        "MAE": 0.0727039115155329,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08618557224453235,
+            "delta_MAE": 0.002573379989220151,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.04896555597197879,
+            "delta_MAE": -0.0028395383350208123,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.09033589719219814,
+            "delta_MAE": 0.0005743589304518792,
+            "n": 6
+          }
+        },
+        "delta_MAE": -6.620223994412144e-05
+      },
+      "Ridge": {
+        "MAE": 0.06628341175503287,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08472916711125189,
+            "delta_MAE": -0.002951284950167943,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.050769943767666276,
+            "delta_MAE": -0.003086601553753579,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.06495927326112406,
+            "delta_MAE": 0.0002393279009154925,
+            "n": 6
+          }
+        },
+        "delta_MAE": -0.0021719011382448916
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 20,
+        "unavailable": []
+      },
+      "families": [
+        "C2"
+      ],
+      "number_of_fields": 7
+    },
+    "C2+C3": {
+      "ExtraTrees": {
+        "MAE": 0.07353854577602596,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08759592779488203,
+            "delta_MAE": 0.0011630244388704802,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.050092041688404976,
+            "delta_MAE": -0.003966024051446998,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.08996512588231602,
+            "delta_MAE": 0.0009451302403340051,
+            "n": 6
+          }
+        },
+        "delta_MAE": -0.0009008365004371799
+      },
+      "Ridge": {
+        "MAE": 0.06806723770377303,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.0844264509985014,
+            "delta_MAE": -0.0026485688374174587,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.054776052193865686,
+            "delta_MAE": -0.007092709979952989,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.06619173157566287,
+            "delta_MAE": -0.000993130413623311,
+            "n": 6
+          }
+        },
+        "delta_MAE": -0.00395572708698505
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 25,
+        "unavailable": []
+      },
+      "families": [
+        "C2",
+        "C3"
+      ],
+      "number_of_fields": 12
+    },
+    "C2+C3+C5": {
+      "ExtraTrees": {
+        "MAE": 0.072013043181692,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08741058976854887,
+            "delta_MAE": 0.0013483624652036313,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.04858648212477463,
+            "delta_MAE": -0.0024604644878166507,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.08662282265125891,
+            "delta_MAE": 0.004287433471391114,
+            "n": 6
+          }
+        },
+        "delta_MAE": 0.0006246660938967891
+      },
+      "Ridge": {
+        "MAE": 0.07002877719926963,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.0880661634083065,
+            "delta_MAE": -0.006288281247222555,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.056197435523025065,
+            "delta_MAE": -0.008514093309112368,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.06672594143492065,
+            "delta_MAE": -0.0015273402728810948,
+            "n": 6
+          }
+        },
+        "delta_MAE": -0.005917266582481651
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 30,
+        "unavailable": [
+          "MFA_Dim"
+        ]
+      },
+      "families": [
+        "C2",
+        "C3",
+        "C5"
+      ],
+      "number_of_fields": 18
+    },
+    "C2+C3+C5+C6": {
+      "ExtraTrees": {
+        "MAE": 0.07250573618563522,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08782543517728628,
+            "delta_MAE": 0.0009335170564662293,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.047618380077792344,
+            "delta_MAE": -0.001492362440834366,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.0894105050251981,
+            "delta_MAE": 0.001499751097451929,
+            "n": 6
+          }
+        },
+        "delta_MAE": 0.00013197308995356594
+      },
+      "Ridge": {
+        "MAE": 0.07218197583313012,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.09110181551823288,
+            "delta_MAE": -0.009323933357148928,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.05396901518831146,
+            "delta_MAE": -0.006285672974398762,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.07427496388688777,
+            "delta_MAE": -0.009076362724848214,
+            "n": 6
+          }
+        },
+        "delta_MAE": -0.008070465216342138
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [
+          "SpectralDimension"
+        ],
+        "numeric_retained": 36,
+        "unavailable": [
+          "MFA_Dim",
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ]
+      },
+      "families": [
+        "C2",
+        "C3",
+        "C5",
+        "C6"
+      ],
+      "number_of_fields": 29
+    },
+    "C2+C3+C6": {
+      "ExtraTrees": {
+        "MAE": 0.07303874494284186,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08807217812587881,
+            "delta_MAE": 0.0006867741078736972,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.04817833981027731,
+            "delta_MAE": -0.0020523221733193334,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.09028477506430611,
+            "delta_MAE": 0.0006254810583439102,
+            "n": 6
+          }
+        },
+        "delta_MAE": -0.00040103566725308015
+      },
+      "Ridge": {
+        "MAE": 0.07102654969839273,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08857787092592354,
+            "delta_MAE": -0.006799988764839587,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.052821769025996196,
+            "delta_MAE": -0.005138426812083499,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.07493195907027982,
+            "delta_MAE": -0.009733357908240259,
+            "n": 6
+          }
+        },
+        "delta_MAE": -0.0069150390816047486
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [
+          "SpectralDimension"
+        ],
+        "numeric_retained": 31,
+        "unavailable": [
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ]
+      },
+      "families": [
+        "C2",
+        "C3",
+        "C6"
+      ],
+      "number_of_fields": 23
+    },
+    "C2+C5": {
+      "ExtraTrees": {
+        "MAE": 0.07214837892993944,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08856563379185606,
+            "delta_MAE": 0.00019331844189644787,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.04834833501059249,
+            "delta_MAE": -0.0022223173736345136,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.08595877165973775,
+            "delta_MAE": 0.00495148446291227,
+            "n": 6
+          }
+        },
+        "delta_MAE": 0.0004893303456493386
+      },
+      "Ridge": {
+        "MAE": 0.06945204102566929,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08563953936055627,
+            "delta_MAE": -0.003861657199472318,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.0557306495798985,
+            "delta_MAE": -0.0080473073659858,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.06845079708114292,
+            "delta_MAE": -0.0032521959191033623,
+            "n": 6
+          }
+        },
+        "delta_MAE": -0.005340530408881314
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 25,
+        "unavailable": [
+          "MFA_Dim"
+        ]
+      },
+      "families": [
+        "C2",
+        "C5"
+      ],
+      "number_of_fields": 13
+    },
+    "C2+C5+C6": {
+      "ExtraTrees": {
+        "MAE": 0.0751087668811639,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.09378666336002821,
+            "delta_MAE": -0.005027711126275702,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.04803870492540092,
+            "delta_MAE": -0.0019126872884429394,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.09080999784298927,
+            "delta_MAE": 0.00010025827966075873,
+            "n": 6
+          }
+        },
+        "delta_MAE": -0.0024710576055751166
+      },
+      "Ridge": {
+        "MAE": 0.07113352812483172,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08813692790559173,
+            "delta_MAE": -0.0063590457445077825,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.0530862581498954,
+            "delta_MAE": -0.005402915935982702,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.07553323337955618,
+            "delta_MAE": -0.010334632217516626,
+            "n": 6
+          }
+        },
+        "delta_MAE": -0.0070220175080437375
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [
+          "SpectralDimension"
+        ],
+        "numeric_retained": 31,
+        "unavailable": [
+          "MFA_Dim",
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ]
+      },
+      "families": [
+        "C2",
+        "C5",
+        "C6"
+      ],
+      "number_of_fields": 24
+    },
+    "C2+C6": {
+      "ExtraTrees": {
+        "MAE": 0.07496496309264787,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.09007159221161731,
+            "delta_MAE": -0.0013126399778648074,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.05078521743288557,
+            "delta_MAE": -0.0046591997959275905,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.09109240942366541,
+            "delta_MAE": -0.00018215330101538363,
+            "n": 6
+          }
+        },
+        "delta_MAE": -0.0023272538170590884
+      },
+      "Ridge": {
+        "MAE": 0.06906323038725246,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08861324531413957,
+            "delta_MAE": -0.006835363153055621,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.048815530984147974,
+            "delta_MAE": -0.0011321887702352776,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.07336809292272635,
+            "delta_MAE": -0.008169491760686792,
+            "n": 6
+          }
+        },
+        "delta_MAE": -0.004951719770464477
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [
+          "SpectralDimension"
+        ],
+        "numeric_retained": 26,
+        "unavailable": [
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ]
+      },
+      "families": [
+        "C2",
+        "C6"
+      ],
+      "number_of_fields": 18
+    },
+    "C3": {
+      "ExtraTrees": {
+        "MAE": 0.07113893635258599,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08749640393870453,
+            "delta_MAE": 0.0012625482950479744,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.0444739847054236,
+            "delta_MAE": 0.0016520329315343751,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.08932640704183821,
+            "delta_MAE": 0.0015838490808118139,
+            "n": 6
+          }
+        },
+        "delta_MAE": 0.0014987729230027946
+      },
+      "Ridge": {
+        "MAE": 0.06464122927298051,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08045697316753515,
+            "delta_MAE": 0.0013209089935487944,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.04952590885260167,
+            "delta_MAE": -0.0018425666386889736,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.06622655137747588,
+            "delta_MAE": -0.0010279502154363213,
+            "n": 6
+          }
+        },
+        "delta_MAE": -0.0005297186561925293
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 18,
+        "unavailable": []
+      },
+      "families": [
+        "C3"
+      ],
+      "number_of_fields": 5
+    },
+    "C3+C5": {
+      "ExtraTrees": {
+        "MAE": 0.07137087841616814,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.09132292668265432,
+            "delta_MAE": -0.002563974448901815,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.043789004025659474,
+            "delta_MAE": 0.0023370136112985038,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.08614095897994956,
+            "delta_MAE": 0.004769297142700468,
+            "n": 6
+          }
+        },
+        "delta_MAE": 0.0012668308594206423
+      },
+      "Ridge": {
+        "MAE": 0.06619366662258008,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08382969835087399,
+            "delta_MAE": -0.0020518161897900428,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.05140655364846198,
+            "delta_MAE": -0.0037232114345492826,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.06485962711269873,
+            "delta_MAE": 0.00033897404934082886,
+            "n": 6
+          }
+        },
+        "delta_MAE": -0.0020821560057921046
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 23,
+        "unavailable": [
+          "MFA_Dim"
+        ]
+      },
+      "families": [
+        "C3",
+        "C5"
+      ],
+      "number_of_fields": 11
+    },
+    "C3+C5+C6": {
+      "ExtraTrees": {
+        "MAE": 0.0702174973634389,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08858683733636322,
+            "delta_MAE": 0.00017211489738928887,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.04378268485358203,
+            "delta_MAE": 0.002343332783375951,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.08537726283099173,
+            "delta_MAE": 0.005532993291658295,
+            "n": 6
+          }
+        },
+        "delta_MAE": 0.002420211912149889
+      },
+      "Ridge": {
+        "MAE": 0.06521048373090302,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08725103899757827,
+            "delta_MAE": -0.005473156836494325,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.045141581562566875,
+            "delta_MAE": 0.0025417606513458216,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.06592642996117364,
+            "delta_MAE": -0.0007278287991340782,
+            "n": 6
+          }
+        },
+        "delta_MAE": -0.00109897311411504
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [
+          "SpectralDimension"
+        ],
+        "numeric_retained": 29,
+        "unavailable": [
+          "MFA_Dim",
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ]
+      },
+      "families": [
+        "C3",
+        "C5",
+        "C6"
+      ],
+      "number_of_fields": 22
+    },
+    "C3+C6": {
+      "ExtraTrees": {
+        "MAE": 0.07269261515670285,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08888383816071832,
+            "delta_MAE": -0.0001248859269658148,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.045809153034062765,
+            "delta_MAE": 0.00031686460289521295,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.0914295110019757,
+            "delta_MAE": -0.0005192548793256785,
+            "n": 6
+          }
+        },
+        "delta_MAE": -5.490588111406458e-05
+      },
+      "Ridge": {
+        "MAE": 0.06414511064489076,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08372865149850216,
+            "delta_MAE": -0.0019507693374182095,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.04378356357307509,
+            "delta_MAE": 0.0038997786408376048,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.06857604344779909,
+            "delta_MAE": -0.0033774422857595354,
+            "n": 6
+          }
+        },
+        "delta_MAE": -3.3600028102778734e-05
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [
+          "SpectralDimension"
+        ],
+        "numeric_retained": 24,
+        "unavailable": [
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ]
+      },
+      "families": [
+        "C3",
+        "C6"
+      ],
+      "number_of_fields": 16
+    },
+    "C5": {
+      "ExtraTrees": {
+        "MAE": 0.0707716647682569,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08847099039291453,
+            "delta_MAE": 0.00028796184083797194,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.04536477269451188,
+            "delta_MAE": 0.0007612449424460946,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.08528290204599755,
+            "delta_MAE": 0.005627354076652477,
+            "n": 6
+          }
+        },
+        "delta_MAE": 0.001866044507331882
+      },
+      "Ridge": {
+        "MAE": 0.06595261756528646,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08221713035773515,
+            "delta_MAE": -0.0004392481966511985,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.051550455336055186,
+            "delta_MAE": -0.003867113122142489,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.06586984385253518,
+            "delta_MAE": -0.0006712426904956215,
+            "n": 6
+          }
+        },
+        "delta_MAE": -0.0018411069484984832
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 18,
+        "unavailable": [
+          "MFA_Dim"
+        ]
+      },
+      "families": [
+        "C5"
+      ],
+      "number_of_fields": 6
+    },
+    "C5+C6": {
+      "ExtraTrees": {
+        "MAE": 0.07197144958209291,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.0906913362491884,
+            "delta_MAE": -0.0019323840154358979,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.044146410145421935,
+            "delta_MAE": 0.0019796074915360423,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.08874915984763872,
+            "delta_MAE": 0.0021610962750113066,
+            "n": 6
+          }
+        },
+        "delta_MAE": 0.0006662596934958742
+      },
+      "Ridge": {
+        "MAE": 0.06570647600071289,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08489144385615874,
+            "delta_MAE": -0.00311356169507479,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.04727015790805645,
+            "delta_MAE": 0.00041318430585624705,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.06778099599910305,
+            "delta_MAE": -0.0025823948370634897,
+            "n": 6
+          }
+        },
+        "delta_MAE": -0.0015949653839249095
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [
+          "SpectralDimension"
+        ],
+        "numeric_retained": 24,
+        "unavailable": [
+          "MFA_Dim",
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ]
+      },
+      "families": [
+        "C5",
+        "C6"
+      ],
+      "number_of_fields": 17
+    },
+    "C6": {
+      "ExtraTrees": {
+        "MAE": 0.06992546049286656,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.08827880009999767,
+            "delta_MAE": 0.0004801521337548381,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.04191938421470047,
+            "delta_MAE": 0.004206633422257508,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.08746345543394089,
+            "delta_MAE": 0.0034468006887091313,
+            "n": 6
+          }
+        },
+        "delta_MAE": 0.002712248782722221
+      },
+      "Ridge": {
+        "MAE": 0.06388992818141334,
+        "by_held_condition": {
+          "glu005": {
+            "MAE": 0.0844320607303016,
+            "delta_MAE": -0.0026541785692176523,
+            "n": 8
+          },
+          "glu2": {
+            "MAE": 0.04277822718846221,
+            "delta_MAE": 0.0049051150254504836,
+            "n": 9
+          },
+          "gly2": {
+            "MAE": 0.06816796960565566,
+            "delta_MAE": -0.002969368443616102,
+            "n": 6
+          }
+        },
+        "delta_MAE": 0.00022158243537463707
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [
+          "SpectralDimension"
+        ],
+        "numeric_retained": 19,
+        "unavailable": [
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ]
+      },
+      "families": [
+        "C6"
+      ],
+      "number_of_fields": 11
+    }
+  },
+  "subsets_tested": 15,
+  "train_cells": 47
+}

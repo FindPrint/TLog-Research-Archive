@@ -1,0 +1,54 @@
+{
+  "cells": 540,
+  "checks": 1620,
+  "max_relative_quadrature_difference": 4.9747927294237674e-14,
+  "max_relative_tail_bound": 5.503741490726337e-28,
+  "by_ratio": [
+    {
+      "lambda_over_gap": 1.0,
+      "cells": 108,
+      "within_10_percent": 0,
+      "median_abs_deviation": 100.63900722685659,
+      "max_A": 6.509617940153068e+17
+    },
+    {
+      "lambda_over_gap": 0.01,
+      "cells": 108,
+      "within_10_percent": 57,
+      "median_abs_deviation": 0.07236756828773616,
+      "max_A": 7730238962069393.0
+    },
+    {
+      "lambda_over_gap": 0.0001,
+      "cells": 108,
+      "within_10_percent": 78,
+      "median_abs_deviation": 0.00019484781409029317,
+      "max_A": 77435469927586.4
+    },
+    {
+      "lambda_over_gap": 1e-06,
+      "cells": 108,
+      "within_10_percent": 89,
+      "median_abs_deviation": 1.4177234941570305e-08,
+      "max_A": 774368018987.1655
+    },
+    {
+      "lambda_over_gap": 1e-08,
+      "cells": 108,
+      "within_10_percent": 98,
+      "median_abs_deviation": 1.0447198661722723e-13,
+      "max_A": 7743681522.844377
+    }
+  ],
+  "worst": [
+    256,
+    0.5,
+    10,
+    0,
+    1.0,
+    6.509617940153068e+17,
+    0.8549927402187059,
+    1.983614777812837e+22,
+    3.2795669501190747e-53
+  ]
+}

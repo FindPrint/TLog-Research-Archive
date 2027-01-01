@@ -1,0 +1,49 @@
+{
+  "MC_checks": 1960,
+  "c10_adopted": false,
+  "exact_replays": {
+    "A/combinations.json": "3e01b6c05a888bef7cf102015aa13875b574b6da61087d67867ceadc9047ab91",
+    "A/intervals.json": "30e530d80d56cf38b50573e17ddcdbc0c39bf1ae7dcf58e7eeab9f3f280ad31b",
+    "A/measurements.json.gz": "9b00a8f9bc88abc9d747c0138b659d57b822896620452a9e4805d1df5f8b5b7b",
+    "A/monte_carlo.json": "509a05f56127a6e5728cc7664b9f163b35841de45aa4900beb5caab81e1617a9",
+    "A/pairs.json.gz": "9f573ddac6e55d8dac43c47b1f447d180b812524b905ba4719af02153f692d0a",
+    "A/pairs_summary.json": "ad3e59bed75836da6e30d531a1b62420a096ea9ad2ba067bc606e6d4281084ab",
+    "A/results_R0.json": "dcdbca71935d638d1576fd7174bbeb7143050a63dfe0a71b85e22b6610b8c612",
+    "A/results_R1.json": "db26913f60eb455b3d079f763aac0ac2eee682ca4fe86e771f3de2156648da75",
+    "B/finite_lambda.json": "1fdf6f94941390eb3fd2887c6067c8926c7e0a32ee3da3049fd4f201cb0fcb5d",
+    "B/results.json": "e8d8ab749519de88be8559f36d0464905e7a58d7b1199ef9e87edad2abdb062a"
+  },
+  "historical": {
+    "S94": {
+      "all_passed": true,
+      "passed": 1581,
+      "total": 1581
+    },
+    "S95": {
+      "all_passed": true,
+      "passed": 418,
+      "total": 418
+    },
+    "S95_native": {
+      "all_passed": true,
+      "passed": 11,
+      "total": 11
+    }
+  },
+  "moment_total_checks": 34101,
+  "monolith_V350_preserved": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be",
+  "monolith_V351": "d221539f811ad866bb6b75ebd41e17f7b725100894f22bf4ce515369561723f5",
+  "pair_checks": 29286,
+  "physical_validation": false,
+  "reference4_universal": false,
+  "scope": "CONDITIONAL_AND_EXPLORATORY_REAL_PILOTS_SOFTWARE_ONLY",
+  "software_tests": {
+    "passed": 306,
+    "total": 306
+  },
+  "source_C_real_cells": 20,
+  "source_D_real_cells": 70,
+  "synthetic_checks": 1276,
+  "synthetic_requests": 3840,
+  "synthetic_unique": 2304
+}

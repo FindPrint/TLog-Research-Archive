@@ -1,3 +1,7 @@
+# S116 — 1er janvier 2027
+
+Retours conditionnels A/B/C/W, 2 304 batteries F3 uniques, 406 paires et Monte Carlo de sous-ensembles ; deux sources réelles FRAP et analyse conditionnelle des 15 familles ; aucun gain universel. V3.5.1 candidate logicielle (306/306) conserve les 29 valeurs et qualifie les conflits de support C8, V3.5.0 et théorie intactes. [Rapport S116](research/S116/README_S116.md) · [Archives](research/S116/ASSETS.md).
+
 # S115 — 1er janvier 2027
 
 Pont conditionnel entre retour temporel et spatial, D/a, TLog et dimensions critiques 2/4/6 selon le moment. 540 requêtes des 29 champs, 111 batteries uniques, alias exacts et conflits de support; qualification réelle levure/élasticité/écologie, aucune validation universelle. V3.5.0 intacte. [Rapport S115](research/S115/README_S115.md) · [Archives](research/S115/ASSETS.md).

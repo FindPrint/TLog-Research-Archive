@@ -1,0 +1,215 @@
+{
+  "method": "conditional synthetic finite-horizon and finite-periodic-lattice",
+  "empirical_validation": false,
+  "reference4_universal": false,
+  "software_changed": false,
+  "checks": 32481,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "horizon": {
+    "horizon_cases": 1920,
+    "max_log_quadrature_error": 4.04121180963557e-13,
+    "small_rW_count": 480,
+    "small_rW_within_10pct": 480
+  },
+  "bands": {
+    "band_cells": 2160,
+    "max_corrected_slope_error": 1.9539925233402755e-14,
+    "raw_sign_mismatch": 282,
+    "raw_false_finite_positive_B": 138,
+    "marginal_raw_negative": 144,
+    "interval_cases": 17280,
+    "interval_covered": 17280,
+    "interval_indeterminate": 3503,
+    "interval_decisive": 13777,
+    "interval_false_certain": 0,
+    "worst_observed_error_over_bound": 0.9999582388385047,
+    "exact_alias_cells": 54
+  },
+  "lattice": {
+    "cells": 3240,
+    "max_gauss_order_slope_delta": 4.618527782440651e-14,
+    "matrix_expm_independent_cases": 27,
+    "max_matrix_expm_slope_delta": 2.5623947408348613e-13,
+    "by_T": [
+      {
+        "T": 1.0,
+        "cells": 360,
+        "continuum_within_point1": 40,
+        "plateau_within_point1": 0,
+        "negative_B_positive_observed": 1,
+        "median_absolute_continuum_error": 0.3385672546960157
+      },
+      {
+        "T": 4.0,
+        "cells": 360,
+        "continuum_within_point1": 170,
+        "plateau_within_point1": 1,
+        "negative_B_positive_observed": 44,
+        "median_absolute_continuum_error": 0.11504736148228645
+      },
+      {
+        "T": 16.0,
+        "cells": 360,
+        "continuum_within_point1": 93,
+        "plateau_within_point1": 117,
+        "negative_B_positive_observed": 158,
+        "median_absolute_continuum_error": 1.9347434330914575
+      },
+      {
+        "T": 64.0,
+        "cells": 360,
+        "continuum_within_point1": 74,
+        "plateau_within_point1": 210,
+        "negative_B_positive_observed": 202,
+        "median_absolute_continuum_error": 3.4021195602007817
+      },
+      {
+        "T": 256.0,
+        "cells": 360,
+        "continuum_within_point1": 30,
+        "plateau_within_point1": 273,
+        "negative_B_positive_observed": 240,
+        "median_absolute_continuum_error": 3.999768545274642
+      },
+      {
+        "T": 1024.0,
+        "cells": 360,
+        "continuum_within_point1": 26,
+        "plateau_within_point1": 325,
+        "negative_B_positive_observed": 258,
+        "median_absolute_continuum_error": 3.999999999999999
+      },
+      {
+        "T": 4096.0,
+        "cells": 360,
+        "continuum_within_point1": 0,
+        "plateau_within_point1": 333,
+        "negative_B_positive_observed": 276,
+        "median_absolute_continuum_error": 4.0
+      },
+      {
+        "T": 16384.0,
+        "cells": 360,
+        "continuum_within_point1": 0,
+        "plateau_within_point1": 360,
+        "negative_B_positive_observed": 276,
+        "median_absolute_continuum_error": 4.249931911269165
+      },
+      {
+        "T": 65536.0,
+        "cells": 360,
+        "continuum_within_point1": 0,
+        "plateau_within_point1": 360,
+        "negative_B_positive_observed": 276,
+        "median_absolute_continuum_error": 4.2499999999999964
+      }
+    ],
+    "false_positive_B_cases": 1726,
+    "example_D4_p1_L64": [
+      [
+        64,
+        2.0,
+        4,
+        1,
+        1.0,
+        0.0,
+        -0.20057225415574587,
+        -21.945296732704325
+      ],
+      [
+        64,
+        2.0,
+        4,
+        1,
+        4.0,
+        0.0,
+        -0.03519372335216343,
+        -21.781237099501453
+      ],
+      [
+        64,
+        2.0,
+        4,
+        1,
+        16.0,
+        0.0,
+        -0.008280408337053872,
+        -21.125789759723403
+      ],
+      [
+        64,
+        2.0,
+        4,
+        1,
+        64.0,
+        0.0,
+        0.06036562221000772,
+        -18.519482164104467
+      ],
+      [
+        64,
+        2.0,
+        4,
+        1,
+        256.0,
+        0.0,
+        1.690679333169125,
+        -8.670032304948263
+      ],
+      [
+        64,
+        2.0,
+        4,
+        1,
+        1024.0,
+        0.0,
+        1.9999552011342128,
+        1.9810770113866252
+      ],
+      [
+        64,
+        2.0,
+        4,
+        1,
+        4096.0,
+        0.0,
+        2.0000000000000004,
+        1.9999999999999973
+      ],
+      [
+        64,
+        2.0,
+        4,
+        1,
+        16384.0,
+        0.0,
+        2.0000000000000004,
+        2.0
+      ],
+      [
+        64,
+        2.0,
+        4,
+        1,
+        65536.0,
+        0.0,
+        2.0000000000000004,
+        2.0
+      ]
+    ],
+    "worst_continuum_mismatch": [
+      256,
+      0.5,
+      10,
+      1,
+      1024.0,
+      -18.0,
+      2.0000000000000053,
+      2.0
+    ]
+  }
+}

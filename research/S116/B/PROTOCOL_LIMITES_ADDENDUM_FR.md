@@ -1,0 +1,6 @@
+# S116-B2 — Contrôle supplémentaire déclaré avant les nouveaux calculs
+
+Après le banc primaire (pas de modification de son protocole), vérifier directement le coefficient du moment amorti infini à L fini, en plus de la pente compensée des bandes. Pour D∈{1,4,10}, a∈{.5,1,1.5,2}, p∈{0,1,2}, L∈{16,64,256}, λ/γ∈{1,.01,.0001,1e−6,1e−8}. Définir A=λ^(p+1) L^D ∫₁∞ t^p q_L(t)^D e^(−λt)dt / Γ(p+1). Chercher exactement A→1 lorsque λ→0 fixé L, sans ajustement des points. 
+- Borne inférieure: Γ(p+1,λ)/Γ(p+1). Borne supérieure: somme binomiale j=0,…,D de C(D,j)(L−1)^j [λ/(λ+jγ)]^(p+1) Γ(p+1,λ+jγ)/Γ(p+1), en développant la borne sur le noyau.
+- Vérification numérique plus stable: isoler le terme plateau analytique, intégrer la correction positive en log t jusqu'à γt=64 (borne résiduelle négligeable vérifiée par la même somme binomiale pour t>64/γ). Deux quadratures indépendantes: Gauss-Legendre segmentée (ordre 96 puis 192), adaptative logarithmique. Seuils fixés: écart relatif 1e−8, respect des bornes avec tolérance numérique 1e−8 relative (pas sur le signe des mesures).
+- Comparer A à 1, seuil 10 % descriptif uniquement. Le fait que A reste loin de 1 dans certaines cellules ne réfute pas la limite, il signale le régime préasymptotique. Ce volet ne valide aucun système réel.
