@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460">
+<rect width="900" height="460" fill="#fff"/>
+<g font-family="Arial,sans-serif" fill="#223143">
+<text x="30" y="36" font-size="23" font-weight="bold">S113 — Erreur de prévision, outils réservés</text>
+<text x="30" y="60" font-size="14">MAE moyenne par cas (mm), plus petit = meilleur. 8 cas HELD.</text>
+<text x="30" y="92" font-weight="bold" font-size="17">Ridge</text>
+<text x="190" y="114" text-anchor="end" font-size="14">Persistance</text>
+<rect x="205" y="100" width="483.9265" height="17" fill="#526b8b"/>
+<text x="698.9265" y="114" font-size="14">0.11168</text>
+<text x="190" y="139" text-anchor="end" font-size="14">Contexte</text>
+<rect x="205" y="125" width="194.1170" height="17" fill="#6c8e8a"/>
+<text x="409.1170" y="139" font-size="14">0.04480</text>
+<text x="190" y="164" text-anchor="end" font-size="14">Résumés</text>
+<rect x="205" y="150" width="176.9439" height="17" fill="#18827b"/>
+<text x="391.9439" y="164" font-size="14">0.04083</text>
+<text x="190" y="189" text-anchor="end" font-size="14">+29 estimateurs</text>
+<rect x="205" y="175" width="194.1872" height="17" fill="#ad7048"/>
+<text x="409.1872" y="189" font-size="14">0.04481</text>
+<text x="190" y="214" text-anchor="end" font-size="14">+ signatures</text>
+<rect x="205" y="200" width="229.1528" height="17" fill="#ae4e5f"/>
+<text x="444.1528" y="214" font-size="14">0.05288</text>
+<text x="30" y="262" font-weight="bold" font-size="17">ExtraTrees</text>
+<text x="190" y="284" text-anchor="end" font-size="14">Persistance</text>
+<rect x="205" y="270" width="483.9265" height="17" fill="#526b8b"/>
+<text x="698.9265" y="284" font-size="14">0.11168</text>
+<text x="190" y="309" text-anchor="end" font-size="14">Contexte</text>
+<rect x="205" y="295" width="202.1770" height="17" fill="#6c8e8a"/>
+<text x="417.1770" y="309" font-size="14">0.04666</text>
+<text x="190" y="334" text-anchor="end" font-size="14">Résumés</text>
+<rect x="205" y="320" width="187.9972" height="17" fill="#18827b"/>
+<text x="402.9972" y="334" font-size="14">0.04338</text>
+<text x="190" y="359" text-anchor="end" font-size="14">+29 estimateurs</text>
+<rect x="205" y="345" width="188.2566" height="17" fill="#ad7048"/>
+<text x="403.2566" y="359" font-size="14">0.04344</text>
+<text x="190" y="384" text-anchor="end" font-size="14">+ signatures</text>
+<rect x="205" y="370" width="207.3693" height="17" fill="#ae4e5f"/>
+<text x="422.3693" y="384" font-size="14">0.04785</text>
+<text x="30" y="436" font-size="14">Pilotage local ; aucune validation externe. V3.5.0 inchangée.</text>
+</g></svg>
