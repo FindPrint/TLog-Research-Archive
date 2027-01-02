@@ -1,0 +1,16 @@
+{
+ "scope":"S119-D new synthetic counterfactual acquisition transfer after real source blocker; never a real replication",
+ "seed":1190417,
+ "monolith_sha256":"4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+ "groups_dev":36,"groups_held":36,"sample_rate":2048,"n":384,
+ "contexts":["C strong R weak","C weak R strong","probe mismatch/fault-order nuisance"],
+ "held_shift":"new geometry of impulse response, change carrier and gain ranges, increased nuisance; balanced contexts and disjoint groups",
+ "target":"assigned paired actuator off/on, independent of generated signals",
+ "cost":"2 signals (A plus R/C), each 384 consecutive samples; all policies receive same three independent scalar probe responses in advance; probe not target signal, no hindsight selection",
+ "policies":["FIX_R","FIX_C","PROBE_MAX gain-to-noise measured without outcome"],
+ "features":["SOUND","PHYS","PHYS29","C2","C3","C5","C6","six family pairs","29 single estimators","SIGNED"],
+ "comparators":"SOUND RMS, crest, kurtosis, centroid, HF fraction; PHYS adds shaft/harmonic/windowed envelope order power, peak-to-peak, skew, lag1; all observed RPM/load and probe values provided equally",
+ "models":"LR C=1 and ET120 minleaf3 deterministic train-only",
+ "primary":"PROBE_MAX vs each fixed policy for PHYS and PHYS29, PHYS29 vs PHYS within policy, SIGNED vs PHYS29 within policy; nominal per-contrast two-sided 99% paired whole-group bootstrap, positive joint in LR+ET; other combinations exploratory individual/families comparisons. No optimization on HELD.",
+ "bootstrap":2000,"no_claim":"no reference4, no true physical regime, no real patient/industrial deployment; synthetic transfer falsification only"
+}

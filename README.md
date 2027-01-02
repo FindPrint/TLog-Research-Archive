@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.0 (S117, catalogue inverse multi-niveau/question, non promue physiquement). Dernière campagne calculée : S118 (découverte inverse multifidélité et questions signées). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.0 (S117, catalogue inverse multi-niveau/question, non promue physiquement). Dernière campagne calculée : S119 (généralisation des bornes, dépendances et acquisition). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **V3.4.2 candidate technique (S95, non promue) :** [Fichier .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py) · [Guide](research/S95/D/GUIDE_V342_FR.md) · [Rapport S95](research/S95/README_S95.md).
 
@@ -14,6 +14,10 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S119 — Généralisation des bornes, dépendances et acquisition
+
+Deux nouveaux catalogues multifidélité sûrs sous hypothèses, chronométrages LIVE, dépendances et cascades des 29, acquisition à coûts complets, qualification vibration, références marginales 2 et 4 selon l'observable et théorème de projection partielle. Aucune loi universelle confirmée. V3.6.0 reste gelée. [Rapport S119](research/S119/README_S119.md) · [Archives](research/S119/ASSETS.md).
 
 ## S118 — Découverte inverse multifidélité et questions signées
 

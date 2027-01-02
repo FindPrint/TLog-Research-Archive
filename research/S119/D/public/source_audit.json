@@ -1,0 +1,82 @@
+{
+  "acoustic_prospect": {
+    "decision": "acoustic-only prospect, not strict qualified vibration source; no raw downloaded",
+    "doi": "10.5281/zenodo.3384388",
+    "landing": "https://zenodo.org/records/3384388",
+    "license": "CC BY-SA4.0",
+    "note": "manufacturer-recorded machine acoustic anomalies, 4 public model IDs/type, 8 microphones, 16 kHz, factory backgrounds mixed; individual unit identities within models and physical vibration targets not certified, original zip 6.9\u201310.9 GB each; not equivalent to bearing vibration",
+    "title": "MIMII"
+  },
+  "decision": "NO_NEW_REAL_RESERVE_CONSUMED; perform synthetic counterfactual transfer only",
+  "other_source": {
+    "decision": "NOT_QUALIFIED_FOR_STRICT_EXTERNAL_CONFIRMATION_ON_COMPARABLE_ENDPOINT; insufficient independent runs for robust split; no raw downloaded",
+    "landing": "https://data.nasa.gov/dataset/ims-bearings",
+    "license_metadata": "https://www.usa.gov/government-works; originally University of Cincinnati so third-party rights not assumed",
+    "physical_context": "three common-stand run-to-failure experiments, multiple concurrent bearings in each; bearing IDs alone do not certify independent stand, load, run or sensor history; terminal failure versus early snapshots not same endpoint as matched explicit damage state",
+    "provider": "University of Cincinnati / NASA PCoE",
+    "source_resource": "https://data.nasa.gov/dataset/ims-bearings/resource/7adad32f-5984-4a38-b1e3-e0dd2e462dc8",
+    "title": "IMS Bearings"
+  },
+  "primary": {
+    "article": "https://doi.org/10.1016/j.dib.2023.109327",
+    "authors": [
+      "Mert Sehri",
+      "Patrick Dumond"
+    ],
+    "axis": "42 kHz, 10 seconds/record; sparse stage chronology, not continuous lifetime",
+    "controls": "1750 rpm nominal; 400 N for healthy/inner/outer/cage, ball-fault records 0 N; require within-bearing comparable load lookup before including ball faults",
+    "decision": "NO_GO_RAW_ACCESS_AND_STAGE_CONTROL_QUALIFICATION",
+    "doi": "10.17632/y2px5tg92h.5",
+    "download_attempts": [
+      {
+        "body": "{\"error\":400}",
+        "http": 200,
+        "url": "https://data.mendeley.com/public-api/datasets/y2px5tg92h/files?version=5"
+      },
+      {
+        "http": 404,
+        "url": "https://data.mendeley.com/public-api/datasets/y2px5tg92h/folders?version=5"
+      },
+      {
+        "method": "ordinary public API request, various documented-style folder parameters",
+        "result": "403; no access obtained"
+      }
+    ],
+    "future_plan": "if authorized raw access and independent stage endpoint confirmed, fixed split at bearing ID, at least 3 DEV and 2 HELD per retained fault stratum (e.g. all IDs 1\u20133/4\u20135, 6\u20138/9\u201310, 16\u201318/19\u201320), all stages of every bearing kept together, ball group only if matched load proven; 2 sensors with same sample count, contiguous windows nonoverlap within each recording, aggregate loss by bearing first, no raw republishing by default.",
+    "landing": "https://data.mendeley.com/datasets/y2px5tg92h/5",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "metadata_html": {
+      "bytes": 130558,
+      "http": 200,
+      "sha256": "58e1c54469ac4de92db1c101c9beb1bfd5454cdadaa8788df468ca0b646bdf99"
+    },
+    "official_author_repository": "https://github.com/Mert-Sehri/University-of-Ottawa-Bearing-Dataset-UORED-VAFCLS-",
+    "physical_units": "20 indexed bearings, 5 per terminal fault type; 3 recorded health states each, not 60 independent bearings",
+    "raw_downloaded": 0,
+    "signals": [
+      "accelerometer",
+      "microphone",
+      "load cell",
+      "Hall speed",
+      "thermocouples"
+    ],
+    "target": "reported healthy/developing/fault stages and terminal fault type; exact stage decision criteria/independent laboratory verification not certified by inspected descriptions",
+    "title": "University of Ottawa Rolling-element Dataset \u2013 Vibration and Acoustic Faults under Constant Load and Speed conditions (UORED-VAFCLS)"
+  },
+  "reserved_Paderborn": "untouched, no request nor downloads",
+  "xjtu_sy": {
+    "author_repo": "https://github.com/WangBiaoXJTU/xjtu-sy-bearing-datasets",
+    "decision": "prospective terminal fault-element study possible only after license/access/support verification; not confirmation of staged physical diagnosis; no raw acquired",
+    "documented_permission": "public use to validate rolling-element bearing prognostics algorithms with citation; no explicit named redistribution licence found in author metadata",
+    "download": "author points to bundled XJTU-SY_Bearing_Datasets.zip via Google Drive, Dropbox, MediaFire, MEGA, Baidu; no small individual official raw CSV in inspected author repo; no multi-GB archive acquired",
+    "paper": "https://doi.org/10.1109/TR.2018.2882682",
+    "physical_units": "15 distinct bearings, 5 each at 2100rpm/12kN,2250rpm/11kN,2400rpm/10kN",
+    "potential_independent_target": "terminal fault element from teardown photos, requires stratified unit-disjoint support by defect type and load; not same target as bearing damage event or remaining useful life",
+    "primary": "https://biaowang.tech/xjtu-sy-bearing-datasets/",
+    "signals": "horizontal and vertical PCB352C33 accelerometers",
+    "target": "terminal photographs and fault-element table available; no independent repeated event time measurement certified from source metadata; endpoint of run-to-failure should not be used as independent acceleration event without corroboration",
+    "time": "25.6kHz, 32768 samples per acquisition every 60s",
+    "title": "XJTU-SY Bearing Datasets"
+  }
+}

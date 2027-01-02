@@ -1,0 +1,972 @@
+{
+  "acquisition_diagnostic": null,
+  "automatic_regime": null,
+  "candidate_meta_roles": {
+    "C10_candidate": "DECLARED_ACQUISITION_DISCRIMINATION_NOT_HISTORICAL_CLASS",
+    "C8_candidate": "CONDITIONAL_FINITE_REFERENCE_OBSERVABILITY_AND_SEPARABILITY",
+    "C9_candidate": "DECLARED_MEASUREMENT_METROLOGY_RESOLUTION_QUALIFICATION_NOT_HISTORICAL_CLASS",
+    "historical_C8_scope": "OBSERVABILITY_AND_METROLOGICAL_QUALIFICATION_RETAINED"
+  },
+  "catalog": {
+    "available_at_exclusive": 4,
+    "complete_physical_catalog_verified": false,
+    "freeze_independently_verified": false,
+    "frozen_before_observation_declared": true,
+    "hypotheses": [
+      {
+        "id": "h0",
+        "labels": {
+          "amplitude": "0.8",
+          "gain": "1.2",
+          "mechanism": "BI"
+        },
+        "qualified_prediction_count": 12
+      },
+      {
+        "id": "h1",
+        "labels": {
+          "amplitude": "1.2",
+          "gain": "0.8",
+          "mechanism": "BI"
+        },
+        "qualified_prediction_count": 12
+      },
+      {
+        "id": "h2",
+        "labels": {
+          "amplitude": "0.8",
+          "gain": "0.8",
+          "mechanism": "MONO"
+        },
+        "qualified_prediction_count": 12
+      },
+      {
+        "id": "h3",
+        "labels": {
+          "amplitude": "1.2",
+          "gain": "1.2",
+          "mechanism": "BI"
+        },
+        "qualified_prediction_count": 12
+      }
+    ],
+    "id": "G2-fixture",
+    "prediction_packets": "DECLARED_INPUT_AUTHORITATIVE_NOT_DUPLICATED",
+    "provenance": "fixed catalogue states, logical coarse/robust packets"
+  },
+  "causal_inference": "NOT_ESTABLISHED",
+  "coordinates": [
+    {
+      "definition": {
+        "backend": "external",
+        "field": null,
+        "id": "coarse0",
+        "kind": "numeric",
+        "level": "macro",
+        "quantity_type": "synthetic signed response",
+        "role": "probe",
+        "scale": "declared index 0",
+        "support": "same qualified logical observation reused, not independent",
+        "unit": "synthetic unit"
+      },
+      "id": "coarse0",
+      "observation": {
+        "available_at_exclusive": 128,
+        "bound": [
+          {
+            "denominator": "36028797018963968",
+            "numerator": "-1108653879124053"
+          },
+          {
+            "denominator": "36028797018963968",
+            "numerator": "1053073942013785"
+          }
+        ],
+        "declared_status": "declared_bound",
+        "independence_declared": false,
+        "provenance": "same synthetic observation logical duplication",
+        "resolution_declared": true,
+        "status": "DECLARED_BOUND_CONDITIONAL"
+      }
+    },
+    {
+      "definition": {
+        "backend": "external",
+        "field": null,
+        "id": "coarse1",
+        "kind": "numeric",
+        "level": "macro",
+        "quantity_type": "synthetic signed response",
+        "role": "probe",
+        "scale": "declared index 1",
+        "support": "same qualified logical observation reused, not independent",
+        "unit": "synthetic unit"
+      },
+      "id": "coarse1",
+      "observation": {
+        "available_at_exclusive": 128,
+        "bound": [
+          {
+            "denominator": "144115188075855872",
+            "numerator": "-4487160678284527"
+          },
+          {
+            "denominator": "144115188075855872",
+            "numerator": "4159750606266825"
+          }
+        ],
+        "declared_status": "declared_bound",
+        "independence_declared": false,
+        "provenance": "same synthetic observation logical duplication",
+        "resolution_declared": true,
+        "status": "DECLARED_BOUND_CONDITIONAL"
+      }
+    },
+    {
+      "definition": {
+        "backend": "external",
+        "field": null,
+        "id": "coarse11",
+        "kind": "numeric",
+        "level": "micro",
+        "quantity_type": "synthetic signed response",
+        "role": "probe",
+        "scale": "declared index 11",
+        "support": "same qualified logical observation reused, not independent",
+        "unit": "synthetic unit"
+      },
+      "id": "coarse11",
+      "observation": {
+        "available_at_exclusive": 128,
+        "bound": [
+          {
+            "denominator": "9007199254740992",
+            "numerator": "-758691852106695"
+          },
+          {
+            "denominator": "18014398509481984",
+            "numerator": "-436519793644471"
+          }
+        ],
+        "declared_status": "declared_bound",
+        "independence_declared": false,
+        "provenance": "same synthetic observation logical duplication",
+        "resolution_declared": true,
+        "status": "DECLARED_BOUND_CONDITIONAL"
+      }
+    },
+    {
+      "definition": {
+        "backend": "external",
+        "field": null,
+        "id": "coarse12",
+        "kind": "numeric",
+        "level": "micro",
+        "quantity_type": "synthetic signed response",
+        "role": "probe",
+        "scale": "declared index 12",
+        "support": "same qualified logical observation reused, not independent",
+        "unit": "synthetic unit"
+      },
+      "id": "coarse12",
+      "observation": {
+        "available_at_exclusive": 128,
+        "bound": [
+          {
+            "denominator": "36028797018963968",
+            "numerator": "-3922208619354671"
+          },
+          {
+            "denominator": "36028797018963968",
+            "numerator": "-1760480798216833"
+          }
+        ],
+        "declared_status": "declared_bound",
+        "independence_declared": false,
+        "provenance": "same synthetic observation logical duplication",
+        "resolution_declared": true,
+        "status": "DECLARED_BOUND_CONDITIONAL"
+      }
+    },
+    {
+      "definition": {
+        "backend": "external",
+        "field": null,
+        "id": "coarse6",
+        "kind": "numeric",
+        "level": "meso",
+        "quantity_type": "synthetic signed response",
+        "role": "probe",
+        "scale": "declared index 6",
+        "support": "same qualified logical observation reused, not independent",
+        "unit": "synthetic unit"
+      },
+      "id": "coarse6",
+      "observation": {
+        "available_at_exclusive": 128,
+        "bound": [
+          {
+            "denominator": "72057594037927936",
+            "numerator": "-2728752280706913"
+          },
+          {
+            "denominator": "288230376151711744",
+            "numerator": "6378813446275053"
+          }
+        ],
+        "declared_status": "declared_bound",
+        "independence_declared": false,
+        "provenance": "same synthetic observation logical duplication",
+        "resolution_declared": true,
+        "status": "DECLARED_BOUND_CONDITIONAL"
+      }
+    },
+    {
+      "definition": {
+        "backend": "external",
+        "field": null,
+        "id": "coarse7",
+        "kind": "numeric",
+        "level": "meso",
+        "quantity_type": "synthetic signed response",
+        "role": "probe",
+        "scale": "declared index 7",
+        "support": "same qualified logical observation reused, not independent",
+        "unit": "synthetic unit"
+      },
+      "id": "coarse7",
+      "observation": {
+        "available_at_exclusive": 128,
+        "bound": [
+          {
+            "denominator": "144115188075855872",
+            "numerator": "-5993559858577793"
+          },
+          {
+            "denominator": "144115188075855872",
+            "numerator": "2653351425973559"
+          }
+        ],
+        "declared_status": "declared_bound",
+        "independence_declared": false,
+        "provenance": "same synthetic observation logical duplication",
+        "resolution_declared": true,
+        "status": "DECLARED_BOUND_CONDITIONAL"
+      }
+    },
+    {
+      "definition": {
+        "backend": "external",
+        "field": null,
+        "id": "robust0",
+        "kind": "numeric",
+        "level": "macro",
+        "quantity_type": "synthetic signed response",
+        "role": "probe",
+        "scale": "declared index 0",
+        "support": "same qualified logical observation reused, not independent",
+        "unit": "synthetic unit"
+      },
+      "id": "robust0",
+      "observation": {
+        "available_at_exclusive": 128,
+        "bound": [
+          {
+            "denominator": "36028797018963968",
+            "numerator": "-1108653879124053"
+          },
+          {
+            "denominator": "36028797018963968",
+            "numerator": "1053073942013785"
+          }
+        ],
+        "declared_status": "declared_bound",
+        "independence_declared": false,
+        "provenance": "same synthetic observation logical duplication",
+        "resolution_declared": true,
+        "status": "DECLARED_BOUND_CONDITIONAL"
+      }
+    },
+    {
+      "definition": {
+        "backend": "external",
+        "field": null,
+        "id": "robust1",
+        "kind": "numeric",
+        "level": "macro",
+        "quantity_type": "synthetic signed response",
+        "role": "probe",
+        "scale": "declared index 1",
+        "support": "same qualified logical observation reused, not independent",
+        "unit": "synthetic unit"
+      },
+      "id": "robust1",
+      "observation": {
+        "available_at_exclusive": 128,
+        "bound": [
+          {
+            "denominator": "144115188075855872",
+            "numerator": "-4487160678284527"
+          },
+          {
+            "denominator": "144115188075855872",
+            "numerator": "4159750606266825"
+          }
+        ],
+        "declared_status": "declared_bound",
+        "independence_declared": false,
+        "provenance": "same synthetic observation logical duplication",
+        "resolution_declared": true,
+        "status": "DECLARED_BOUND_CONDITIONAL"
+      }
+    },
+    {
+      "definition": {
+        "backend": "external",
+        "field": null,
+        "id": "robust11",
+        "kind": "numeric",
+        "level": "micro",
+        "quantity_type": "synthetic signed response",
+        "role": "probe",
+        "scale": "declared index 11",
+        "support": "same qualified logical observation reused, not independent",
+        "unit": "synthetic unit"
+      },
+      "id": "robust11",
+      "observation": {
+        "available_at_exclusive": 128,
+        "bound": [
+          {
+            "denominator": "9007199254740992",
+            "numerator": "-758691852106695"
+          },
+          {
+            "denominator": "18014398509481984",
+            "numerator": "-436519793644471"
+          }
+        ],
+        "declared_status": "declared_bound",
+        "independence_declared": false,
+        "provenance": "same synthetic observation logical duplication",
+        "resolution_declared": true,
+        "status": "DECLARED_BOUND_CONDITIONAL"
+      }
+    },
+    {
+      "definition": {
+        "backend": "external",
+        "field": null,
+        "id": "robust12",
+        "kind": "numeric",
+        "level": "micro",
+        "quantity_type": "synthetic signed response",
+        "role": "probe",
+        "scale": "declared index 12",
+        "support": "same qualified logical observation reused, not independent",
+        "unit": "synthetic unit"
+      },
+      "id": "robust12",
+      "observation": {
+        "available_at_exclusive": 128,
+        "bound": [
+          {
+            "denominator": "36028797018963968",
+            "numerator": "-3922208619354671"
+          },
+          {
+            "denominator": "36028797018963968",
+            "numerator": "-1760480798216833"
+          }
+        ],
+        "declared_status": "declared_bound",
+        "independence_declared": false,
+        "provenance": "same synthetic observation logical duplication",
+        "resolution_declared": true,
+        "status": "DECLARED_BOUND_CONDITIONAL"
+      }
+    },
+    {
+      "definition": {
+        "backend": "external",
+        "field": null,
+        "id": "robust6",
+        "kind": "numeric",
+        "level": "meso",
+        "quantity_type": "synthetic signed response",
+        "role": "probe",
+        "scale": "declared index 6",
+        "support": "same qualified logical observation reused, not independent",
+        "unit": "synthetic unit"
+      },
+      "id": "robust6",
+      "observation": {
+        "available_at_exclusive": 128,
+        "bound": [
+          {
+            "denominator": "72057594037927936",
+            "numerator": "-2728752280706913"
+          },
+          {
+            "denominator": "288230376151711744",
+            "numerator": "6378813446275053"
+          }
+        ],
+        "declared_status": "declared_bound",
+        "independence_declared": false,
+        "provenance": "same synthetic observation logical duplication",
+        "resolution_declared": true,
+        "status": "DECLARED_BOUND_CONDITIONAL"
+      }
+    },
+    {
+      "definition": {
+        "backend": "external",
+        "field": null,
+        "id": "robust7",
+        "kind": "numeric",
+        "level": "meso",
+        "quantity_type": "synthetic signed response",
+        "role": "probe",
+        "scale": "declared index 7",
+        "support": "same qualified logical observation reused, not independent",
+        "unit": "synthetic unit"
+      },
+      "id": "robust7",
+      "observation": {
+        "available_at_exclusive": 128,
+        "bound": [
+          {
+            "denominator": "144115188075855872",
+            "numerator": "-5993559858577793"
+          },
+          {
+            "denominator": "144115188075855872",
+            "numerator": "2653351425973559"
+          }
+        ],
+        "declared_status": "declared_bound",
+        "independence_declared": false,
+        "provenance": "same synthetic observation logical duplication",
+        "resolution_declared": true,
+        "status": "DECLARED_BOUND_CONDITIONAL"
+      }
+    }
+  ],
+  "cutoff_exclusive": 128,
+  "historical_29_fields_unchanged": true,
+  "historical_classes_unchanged": true,
+  "historical_reference4_unchanged": true,
+  "independence_verified": false,
+  "joint_prediction_dependencies_verified": false,
+  "mc_diagnostic": {
+    "draws": 1,
+    "exact_catalog_enumerated": true,
+    "method": "DETERMINISTIC_SHA256_PSEUDORANDOM_RANK_WITHOUT_REPLACEMENT",
+    "probability_estimated": false,
+    "sampled_catalog_ids": [
+      "h3"
+    ],
+    "seed": 119,
+    "used_to_prune": false,
+    "views": {
+      "macro": {
+        "complete_not_excluded_coverage": false,
+        "computational_scope": "SUBSET_DIAGNOSTIC_NOT_PROBABILITY",
+        "exact_coverage_ratio": {
+          "denominator": 2,
+          "numerator": 0
+        },
+        "exact_not_excluded_count": 2,
+        "missed_count": 2,
+        "missed_exact_not_excluded_ids": [
+          "h0",
+          "h1"
+        ],
+        "missed_labels": {
+          "amplitude": [
+            "0.8",
+            "1.2"
+          ],
+          "gain": [
+            "0.8",
+            "1.2"
+          ],
+          "mechanism": [
+            "BI"
+          ]
+        },
+        "sample_count": 0,
+        "sample_not_excluded_ids": [],
+        "sampled_labels": {
+          "amplitude": [],
+          "gain": [],
+          "mechanism": []
+        }
+      },
+      "meso": {
+        "complete_not_excluded_coverage": false,
+        "computational_scope": "SUBSET_DIAGNOSTIC_NOT_PROBABILITY",
+        "exact_coverage_ratio": {
+          "denominator": 2,
+          "numerator": 0
+        },
+        "exact_not_excluded_count": 2,
+        "missed_count": 2,
+        "missed_exact_not_excluded_ids": [
+          "h0",
+          "h1"
+        ],
+        "missed_labels": {
+          "amplitude": [
+            "0.8",
+            "1.2"
+          ],
+          "gain": [
+            "0.8",
+            "1.2"
+          ],
+          "mechanism": [
+            "BI"
+          ]
+        },
+        "sample_count": 0,
+        "sample_not_excluded_ids": [],
+        "sampled_labels": {
+          "amplitude": [],
+          "gain": [],
+          "mechanism": []
+        }
+      },
+      "micro": {
+        "complete_not_excluded_coverage": false,
+        "computational_scope": "SUBSET_DIAGNOSTIC_NOT_PROBABILITY",
+        "exact_coverage_ratio": {
+          "denominator": 2,
+          "numerator": 0
+        },
+        "exact_not_excluded_count": 2,
+        "missed_count": 2,
+        "missed_exact_not_excluded_ids": [
+          "h0",
+          "h1"
+        ],
+        "missed_labels": {
+          "amplitude": [
+            "0.8",
+            "1.2"
+          ],
+          "gain": [
+            "0.8",
+            "1.2"
+          ],
+          "mechanism": [
+            "BI"
+          ]
+        },
+        "sample_count": 0,
+        "sample_not_excluded_ids": [],
+        "sampled_labels": {
+          "amplitude": [],
+          "gain": [],
+          "mechanism": []
+        }
+      }
+    }
+  },
+  "physical_qualification": "NOT_ESTABLISHED",
+  "posterior_probability": null,
+  "prediction_validated": false,
+  "questions": [
+    "amplitude",
+    "gain",
+    "mechanism"
+  ],
+  "schema": "tlog-finite-inverse-result-v1",
+  "scope": "EXACT_CONDITIONAL_COMPATIBILITY_IN_DECLARED_RECTANGULAR_CATALOG",
+  "uncertainty_calibrated": false,
+  "views": {
+    "macro": {
+      "all_hypotheses": [
+        {
+          "disjoint_coordinates": [],
+          "id": "h0",
+          "overlap_count": 12,
+          "status": "COMPATIBLE_ALL_DECLARED_COORDINATES_TESTED",
+          "unresolved_coordinates": []
+        },
+        {
+          "disjoint_coordinates": [],
+          "id": "h1",
+          "overlap_count": 12,
+          "status": "COMPATIBLE_ALL_DECLARED_COORDINATES_TESTED",
+          "unresolved_coordinates": []
+        },
+        {
+          "disjoint_coordinates": [
+            "coarse11",
+            "coarse12",
+            "robust11",
+            "robust12"
+          ],
+          "id": "h2",
+          "overlap_count": 8,
+          "status": "EXCLUDED_BY_QUALIFIED_DISJOINT_BOUND",
+          "unresolved_coordinates": []
+        },
+        {
+          "disjoint_coordinates": [
+            "coarse0",
+            "coarse1",
+            "coarse11",
+            "coarse12",
+            "coarse6",
+            "coarse7",
+            "robust0",
+            "robust1",
+            "robust11",
+            "robust12",
+            "robust6",
+            "robust7"
+          ],
+          "id": "h3",
+          "overlap_count": 0,
+          "status": "EXCLUDED_BY_QUALIFIED_DISJOINT_BOUND",
+          "unresolved_coordinates": []
+        }
+      ],
+      "coordinates": [
+        "coarse0",
+        "coarse1",
+        "robust0",
+        "robust1"
+      ],
+      "excluded_ids": [
+        "h2",
+        "h3"
+      ],
+      "extends": [
+        "meso"
+      ],
+      "fully_tested_compatible_ids": [
+        "h0",
+        "h1"
+      ],
+      "id": "macro",
+      "included_coordinates": [
+        "coarse0",
+        "coarse1",
+        "coarse11",
+        "coarse12",
+        "coarse6",
+        "coarse7",
+        "robust0",
+        "robust1",
+        "robust11",
+        "robust12",
+        "robust6",
+        "robust7"
+      ],
+      "not_excluded_ids": [
+        "h0",
+        "h1"
+      ],
+      "physical_qualification": "NOT_ESTABLISHED",
+      "questions": {
+        "amplitude": {
+          "label_members": {
+            "0.8": [
+              "h0"
+            ],
+            "1.2": [
+              "h1"
+            ]
+          },
+          "labels": [
+            "0.8",
+            "1.2"
+          ],
+          "physical_certification": false,
+          "status": "AMBIGUOUS_LABEL_SET"
+        },
+        "gain": {
+          "label_members": {
+            "0.8": [
+              "h1"
+            ],
+            "1.2": [
+              "h0"
+            ]
+          },
+          "labels": [
+            "0.8",
+            "1.2"
+          ],
+          "physical_certification": false,
+          "status": "AMBIGUOUS_LABEL_SET"
+        },
+        "mechanism": {
+          "label_members": {
+            "BI": [
+              "h0",
+              "h1"
+            ]
+          },
+          "labels": [
+            "BI"
+          ],
+          "physical_certification": false,
+          "status": "CONDITIONAL_SINGLE_LABEL_NOT_CERTIFIED"
+        }
+      },
+      "status": "AMBIGUOUS_FINITE_COMPATIBILITY_SET",
+      "unresolved_not_excluded_ids": []
+    },
+    "meso": {
+      "all_hypotheses": [
+        {
+          "disjoint_coordinates": [],
+          "id": "h0",
+          "overlap_count": 8,
+          "status": "COMPATIBLE_ALL_DECLARED_COORDINATES_TESTED",
+          "unresolved_coordinates": []
+        },
+        {
+          "disjoint_coordinates": [],
+          "id": "h1",
+          "overlap_count": 8,
+          "status": "COMPATIBLE_ALL_DECLARED_COORDINATES_TESTED",
+          "unresolved_coordinates": []
+        },
+        {
+          "disjoint_coordinates": [
+            "coarse11",
+            "coarse12",
+            "robust11",
+            "robust12"
+          ],
+          "id": "h2",
+          "overlap_count": 4,
+          "status": "EXCLUDED_BY_QUALIFIED_DISJOINT_BOUND",
+          "unresolved_coordinates": []
+        },
+        {
+          "disjoint_coordinates": [
+            "coarse11",
+            "coarse12",
+            "coarse6",
+            "coarse7",
+            "robust11",
+            "robust12",
+            "robust6",
+            "robust7"
+          ],
+          "id": "h3",
+          "overlap_count": 0,
+          "status": "EXCLUDED_BY_QUALIFIED_DISJOINT_BOUND",
+          "unresolved_coordinates": []
+        }
+      ],
+      "coordinates": [
+        "coarse6",
+        "coarse7",
+        "robust6",
+        "robust7"
+      ],
+      "excluded_ids": [
+        "h2",
+        "h3"
+      ],
+      "extends": [
+        "micro"
+      ],
+      "fully_tested_compatible_ids": [
+        "h0",
+        "h1"
+      ],
+      "id": "meso",
+      "included_coordinates": [
+        "coarse11",
+        "coarse12",
+        "coarse6",
+        "coarse7",
+        "robust11",
+        "robust12",
+        "robust6",
+        "robust7"
+      ],
+      "not_excluded_ids": [
+        "h0",
+        "h1"
+      ],
+      "physical_qualification": "NOT_ESTABLISHED",
+      "questions": {
+        "amplitude": {
+          "label_members": {
+            "0.8": [
+              "h0"
+            ],
+            "1.2": [
+              "h1"
+            ]
+          },
+          "labels": [
+            "0.8",
+            "1.2"
+          ],
+          "physical_certification": false,
+          "status": "AMBIGUOUS_LABEL_SET"
+        },
+        "gain": {
+          "label_members": {
+            "0.8": [
+              "h1"
+            ],
+            "1.2": [
+              "h0"
+            ]
+          },
+          "labels": [
+            "0.8",
+            "1.2"
+          ],
+          "physical_certification": false,
+          "status": "AMBIGUOUS_LABEL_SET"
+        },
+        "mechanism": {
+          "label_members": {
+            "BI": [
+              "h0",
+              "h1"
+            ]
+          },
+          "labels": [
+            "BI"
+          ],
+          "physical_certification": false,
+          "status": "CONDITIONAL_SINGLE_LABEL_NOT_CERTIFIED"
+        }
+      },
+      "status": "AMBIGUOUS_FINITE_COMPATIBILITY_SET",
+      "unresolved_not_excluded_ids": []
+    },
+    "micro": {
+      "all_hypotheses": [
+        {
+          "disjoint_coordinates": [],
+          "id": "h0",
+          "overlap_count": 4,
+          "status": "COMPATIBLE_ALL_DECLARED_COORDINATES_TESTED",
+          "unresolved_coordinates": []
+        },
+        {
+          "disjoint_coordinates": [],
+          "id": "h1",
+          "overlap_count": 4,
+          "status": "COMPATIBLE_ALL_DECLARED_COORDINATES_TESTED",
+          "unresolved_coordinates": []
+        },
+        {
+          "disjoint_coordinates": [
+            "coarse11",
+            "coarse12",
+            "robust11",
+            "robust12"
+          ],
+          "id": "h2",
+          "overlap_count": 0,
+          "status": "EXCLUDED_BY_QUALIFIED_DISJOINT_BOUND",
+          "unresolved_coordinates": []
+        },
+        {
+          "disjoint_coordinates": [
+            "coarse11",
+            "coarse12",
+            "robust11",
+            "robust12"
+          ],
+          "id": "h3",
+          "overlap_count": 0,
+          "status": "EXCLUDED_BY_QUALIFIED_DISJOINT_BOUND",
+          "unresolved_coordinates": []
+        }
+      ],
+      "coordinates": [
+        "coarse11",
+        "coarse12",
+        "robust11",
+        "robust12"
+      ],
+      "excluded_ids": [
+        "h2",
+        "h3"
+      ],
+      "extends": [],
+      "fully_tested_compatible_ids": [
+        "h0",
+        "h1"
+      ],
+      "id": "micro",
+      "included_coordinates": [
+        "coarse11",
+        "coarse12",
+        "robust11",
+        "robust12"
+      ],
+      "not_excluded_ids": [
+        "h0",
+        "h1"
+      ],
+      "physical_qualification": "NOT_ESTABLISHED",
+      "questions": {
+        "amplitude": {
+          "label_members": {
+            "0.8": [
+              "h0"
+            ],
+            "1.2": [
+              "h1"
+            ]
+          },
+          "labels": [
+            "0.8",
+            "1.2"
+          ],
+          "physical_certification": false,
+          "status": "AMBIGUOUS_LABEL_SET"
+        },
+        "gain": {
+          "label_members": {
+            "0.8": [
+              "h1"
+            ],
+            "1.2": [
+              "h0"
+            ]
+          },
+          "labels": [
+            "0.8",
+            "1.2"
+          ],
+          "physical_certification": false,
+          "status": "AMBIGUOUS_LABEL_SET"
+        },
+        "mechanism": {
+          "label_members": {
+            "BI": [
+              "h0",
+              "h1"
+            ]
+          },
+          "labels": [
+            "BI"
+          ],
+          "physical_certification": false,
+          "status": "CONDITIONAL_SINGLE_LABEL_NOT_CERTIFIED"
+        }
+      },
+      "status": "AMBIGUOUS_FINITE_COMPATIBILITY_SET",
+      "unresolved_not_excluded_ids": []
+    }
+  }
+}

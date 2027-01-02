@@ -1,3 +1,7 @@
+# S119 — Généralisation et acquisition
+
+Deux nouveaux catalogues multifidélité sûrs sous hypothèses, chronométrages LIVE, dépendances et cascades des 29, acquisition à coûts complets, qualification vibration, références marginales 2 et 4 selon l'observable et théorème de projection partielle. Aucune loi universelle confirmée. V3.6.0 reste gelée. [Rapport](../research/S119/README_S119.md) · [Archives](../research/S119/ASSETS.md).
+
 # S118 — Découverte inverse multifidélité
 
 Criblage Fast/Robust conditionnel du catalogue fini, quatre questions signées, Ising classique/transverse et vibrations simulées : calcul et acquisition complémentaires utiles dans certaines conditions, sans preuve universelle des 29 ni de la référence 4. V3.6.0 et théorie intactes. [Rapport](../research/S118/README_S118.md) · [Archives](../research/S118/ASSETS.md).

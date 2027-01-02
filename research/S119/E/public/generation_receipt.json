@@ -1,0 +1,181 @@
+{
+  "exact_encoding_selfchecks": 216,
+  "pair_data_axes": [
+    "independent_block",
+    "pair within block",
+    "physical_endpoint",
+    "observable_S_sync_or_O_async"
+  ],
+  "pair_data_sha256": "991661ccf2e04c950f05209c865d4b233d127b3fab8a21250cdfc029d7e2767d",
+  "pair_data_shapes": {
+    "D1_DEV": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D1_HELD": [
+      16,
+      32,
+      5,
+      2
+    ],
+    "D2_DEV": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D2_HELD": [
+      16,
+      32,
+      5,
+      2
+    ],
+    "D3_DEV": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D3_HELD": [
+      16,
+      32,
+      5,
+      2
+    ],
+    "D4_DEV": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D4_HELD": [
+      16,
+      32,
+      5,
+      2
+    ],
+    "D5_DEV": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D5_HELD": [
+      16,
+      32,
+      5,
+      2
+    ],
+    "D5_aniso_DEV": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D5_aniso_HELD": [
+      16,
+      32,
+      5,
+      2
+    ],
+    "D5_cadence4_DEV": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D5_cadence4_HELD": [
+      16,
+      32,
+      5,
+      2
+    ],
+    "D5_projection3_DEV": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D5_projection3_HELD": [
+      16,
+      32,
+      5,
+      2
+    ],
+    "D6_DEV": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D6_HELD": [
+      16,
+      32,
+      5,
+      2
+    ]
+  },
+  "pair_simulations": 5376,
+  "physical_conditions": {
+    "D1": [
+      1.0
+    ],
+    "D2": [
+      0.5,
+      0.5
+    ],
+    "D3": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "D4": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "D5": [
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2
+    ],
+    "D5_aniso": [
+      0.2495,
+      0.2495,
+      0.2495,
+      0.2495,
+      0.002
+    ],
+    "D6": [
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666
+    ]
+  },
+  "physical_time_modelled_not_measured": true,
+  "projection_and_cadence_views_are_paired_not_new_worlds": true,
+  "protocol_sha256": "4716ca8e42d129efe94421bd779cf8eeb110919efb6e97c69f280e8646bc09ac",
+  "refused_pairs": {},
+  "transport_data_sha256": "2c165401cb615e56020f645fcd99cd84a3fd196badae4598da5f627a42d315b1",
+  "transport_endpoints_cohort_per_condition": 4096,
+  "transport_path_29_exploratory_per_condition": 8,
+  "views": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D5_aniso",
+    "D5_projection3",
+    "D5_cadence4"
+  ]
+}

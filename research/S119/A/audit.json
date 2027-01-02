@@ -1,0 +1,52 @@
+{
+  "G1": {
+    "aggregate": {
+      "hidden": {
+        "safe_empty": 16,
+        "spent": 4644864,
+        "sum_safe": 0,
+        "worlds": 16
+      },
+      "nominal": {
+        "safe_empty": 0,
+        "spent": 19080320,
+        "sum_safe": 492,
+        "worlds": 64
+      },
+      "off": {
+        "safe_empty": 16,
+        "spent": 4648192,
+        "sum_safe": 0,
+        "worlds": 16
+      }
+    },
+    "all_held_certified_replay": true,
+    "checks": 1361,
+    "states": 1152
+  },
+  "G2": {
+    "aggregate": {
+      "hidden": {
+        "safe_empty": 16,
+        "spent": 36709824,
+        "sum_safe": 0,
+        "worlds": 16
+      },
+      "nominal": {
+        "safe_empty": 0,
+        "spent": 186910272,
+        "sum_safe": 222,
+        "worlds": 64
+      },
+      "off": {
+        "safe_empty": 16,
+        "spent": 48340224,
+        "sum_safe": 0,
+        "worlds": 16
+      }
+    },
+    "all_held_certified_replay": true,
+    "checks": 5393,
+    "states": 5184
+  }
+}

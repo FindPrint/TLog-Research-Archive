@@ -1,0 +1,229 @@
+{
+  "A": {
+    "cli_witness": "CLI_REAL_ENTRY_POINT_TESTED_ONLY",
+    "data": {
+      "aggregates_rechecked": 450,
+      "manifest_entries": 3,
+      "results": {
+        "G1": {
+          "checks_claimed": 167297,
+          "full_cost": 958464,
+          "hidden_worlds": 16,
+          "min_enclosure_slack": 1.9984014443252818e-13,
+          "nominal_fast_50_all": {
+            "extra_states": 0,
+            "incomplete": 0,
+            "spent": 19080320,
+            "sum_safe": 492
+          },
+          "nominal_worlds": 64,
+          "off_worlds": 16
+        },
+        "G2": {
+          "checks_claimed": 196097,
+          "full_cost": 12718080,
+          "hidden_worlds": 16,
+          "min_enclosure_slack": 5.556925454508477e-09,
+          "nominal_fast_50_all": {
+            "extra_states": 0,
+            "incomplete": 0,
+            "spent": 186910272,
+            "sum_safe": 222
+          },
+          "nominal_worlds": 64,
+          "off_worlds": 16
+        },
+        "timing_runs": 480,
+        "timing_scope": "LIVE selected row calls, warmed shared parameters/oracle tables prepared outside time; timing not a speed guarantee"
+      }
+    },
+    "gain_bias_additional": {
+      "G1": {
+        "fast_complete": 24,
+        "fast_full_equal_oracle": 24,
+        "nonempty_fast": 24,
+        "nonempty_oracle": 24,
+        "true_gain_measurement_refutes": 24,
+        "true_state_excluded": 24,
+        "worlds": 24,
+        "wrong_amplitude_singleton": 24,
+        "wrong_gain_singleton": 24
+      },
+      "G2": {
+        "fast_complete": 24,
+        "fast_full_equal_oracle": 24,
+        "nonempty_fast": 24,
+        "nonempty_oracle": 24,
+        "true_gain_measurement_refutes": 24,
+        "true_state_excluded": 24,
+        "worlds": 24,
+        "wrong_amplitude_singleton": 24,
+        "wrong_gain_singleton": 24
+      }
+    },
+    "replay_4_scientific_files_exact": true,
+    "status": "PASS"
+  },
+  "C": {
+    "cli_integration": {
+      "core_sha256": "4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+      "exact_cli_replays": 2,
+      "future_joint_refused": true,
+      "future_retains_ids": true,
+      "independent_external_support": false,
+      "joint_h8_bare_parity": true,
+      "physical": "NOT_ESTABLISHED",
+      "scope": "synthetic H8 separate support; no catalogue fit from 29 estimates",
+      "standalone_exact_initial": true
+    },
+    "data": {
+      "manifest_entries": 4,
+      "results": {
+        "R0": {
+          "by_scenario": {
+            "hidden_bias": 1440,
+            "masked": 1440,
+            "nominal": 1440,
+            "wrong_context": 1440
+          },
+          "replay_exact": true,
+          "rows": 5760
+        },
+        "R1": {
+          "by_scenario": {
+            "hidden_bias": 1440,
+            "masked": 1440,
+            "nominal": 1440,
+            "wrong_context": 1440
+          },
+          "replay_exact": true,
+          "rows": 5760
+        }
+      },
+      "trace_updates_independently_rechecked": 20289
+    },
+    "status": "PASS"
+  },
+  "D": {
+    "batteries": 432,
+    "contrasts_group_bootstrap_recomputed": 98,
+    "fields": 12528,
+    "groups_verified": 72,
+    "paired_rows": 144,
+    "primary_joint_pass": 0,
+    "primary_joint_total": 10,
+    "probe_picks": {
+      "0": {
+        "C": 12
+      },
+      "1": {
+        "R": 12
+      },
+      "2": {
+        "C": 12
+      }
+    },
+    "replay_exact_files": 3,
+    "scores_models_recomputed": 102,
+    "status": "PASS"
+  },
+  "E": {
+    "additional_audit": {
+      "Skellam_kernel_max_relative_error": 8.829336035027246e-15,
+      "direct_collision_counts_checked": 2880,
+      "first_pair_each_block_direct_overlap_views": 288,
+      "independent_assertions": 3693,
+      "measurement_sha256": "9401e1df4097935defdce1ca6c9b455d7d94f47bace1cc7263f510a1d0e9b33d",
+      "projection_X1_29_slots_compared_equal": 696,
+      "results_sha256": "b25a5b40314fc68bfce085ee66c1e9f2ce06041605f117d5e926ea99412b6244"
+    },
+    "data": {
+      "conditions_recomputed": 9,
+      "manifest_entries": 1,
+      "paired_observation_checks": {
+        "DEV": {
+          "cadence_strict": 1137,
+          "pairs": 256,
+          "projection_strict": 1583
+        },
+        "HELD": {
+          "cadence_strict": 2340,
+          "pairs": 512,
+          "projection_strict": 2978
+        }
+      },
+      "physical_claim": false,
+      "reference_rank": {
+        "O_async:baselines": {
+          "analytic_kernel_log_MAE": 0.02887632570692829,
+          "constant": 1.487824423291099,
+          "free_power_DEV_grid": 0.09920609958477765
+        },
+        "O_async:declared_spatial": {
+          "R2": 0.8213884792631464,
+          "R3": 0.4744685930038009,
+          "R4": 0.05374355642692019,
+          "R5": 0.5464743153085747,
+          "R6": 1.1183336964022288
+        },
+        "O_async:independent_spectral_DEV": {
+          "R2": 0.8241228594076341,
+          "R3": 0.47898145191835084,
+          "R4": 0.05452200281842412,
+          "R5": 0.5377065685505951,
+          "R6": 1.1077915756500119
+        },
+        "O_async:observed_spatial": {
+          "R2": 0.8213884792631464,
+          "R3": 0.4744685930038009,
+          "R4": 0.05374355642692019,
+          "R5": 0.5464743153085747,
+          "R6": 1.1183336964022288
+        },
+        "S_sync:baselines": {
+          "analytic_kernel_log_MAE": 0.01336212770210602,
+          "constant": 0.31317405740172205,
+          "free_power_DEV_grid": 0.028158970060917162
+        },
+        "S_sync:declared_spatial": {
+          "R2": 0.025482597859334436,
+          "R3": 0.18667370418104565,
+          "R4": 0.4296608419592673,
+          "R5": 0.7275005544742887,
+          "R6": 1.077476502108598
+        },
+        "S_sync:independent_spectral_DEV": {
+          "R2": 0.025650991106824058,
+          "R3": 0.1855039378962325,
+          "R4": 0.4278814206724734,
+          "R5": 0.7249987627176049,
+          "R6": 1.0739538299613682
+        },
+        "S_sync:observed_spatial": {
+          "R2": 0.025482597859334436,
+          "R3": 0.18667370418104565,
+          "R4": 0.4296608419592673,
+          "R5": 0.7275005544742887,
+          "R6": 1.077476502108598
+        }
+      }
+    },
+    "status": "PASS"
+  },
+  "F": {
+    "data": {
+      "admissible_exact_sets": 248832,
+      "early_unique": 3960,
+      "independent_bitmask_enumeration": {
+        "AMBIGUITY_PROVEN": 24180,
+        "CATALOGUE_REFUTED": 243,
+        "COMPATIBILITY_UNVERIFIED": 7533,
+        "CONDITIONAL_SINGLE_LABEL": 6303,
+        "QUESTION_UNRESOLVED": 20790
+      },
+      "manifest_entries": 4
+    },
+    "status": "PASS"
+  },
+  "scope": "cross-review S119 A,C,D,E,F; excludes own B; no real physical certification or publication"
+}

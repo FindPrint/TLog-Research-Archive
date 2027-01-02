@@ -1,0 +1,109 @@
+{
+  "F": {
+    "admissible_exact_sets_enumerated": 248832,
+    "cases": 59049,
+    "conditional_singleton_before_completion": 3960,
+    "invalid_contract_counterexamples": [
+      {
+        "certificate_false_outside_contract": true,
+        "labels": [
+          0,
+          1
+        ],
+        "lower": [
+          0
+        ],
+        "outside_exact": [
+          0,
+          1
+        ],
+        "upper": [
+          0
+        ]
+      },
+      {
+        "certificate_false_outside_contract": true,
+        "labels": [
+          0,
+          1
+        ],
+        "lower": [
+          0
+        ],
+        "outside_exact": [
+          1
+        ],
+        "upper": [
+          0
+        ]
+      },
+      {
+        "certificate_false_outside_contract": true,
+        "labels": [
+          0,
+          1,
+          0
+        ],
+        "lower": [
+          0
+        ],
+        "outside_exact": [],
+        "upper": [
+          0,
+          2
+        ]
+      }
+    ],
+    "label_count": 3,
+    "monolith_changed": false,
+    "n": 5,
+    "physical_certified": false,
+    "protocol_sha256": "2b8e23a8fc6191ce53fb0ee5edee0e1bd2736bd69453807b589e0a479f76c4d9",
+    "status_counts": {
+      "AMBIGUITY_PROVEN": 24180,
+      "CATALOGUE_REFUTED": 243,
+      "COMPATIBILITY_UNVERIFIED": 7533,
+      "CONDITIONAL_SINGLE_LABEL": 6303,
+      "QUESTION_UNRESOLVED": 20790
+    },
+    "two_question_witness": {
+      "question_a": "CONDITIONAL_SINGLE_LABEL",
+      "question_b": "QUESTION_UNRESOLVED"
+    },
+    "upper_singleton_without_lower_witness": 2343
+  },
+  "child_archives": {
+    "A": {
+      "entries": 36,
+      "manifest_entries": 35,
+      "sha256": "f384b8fbb37cac5a5ff05dcaa2d405f5cea7c37f56d550ce16201dc03b21ffaf"
+    },
+    "B": {
+      "entries": 5,
+      "manifest_entries": 4,
+      "sha256": "99e843dfd391b0964af5a1950b64eebd3b50fd6a4910f1cd2336a6d52eab2d68"
+    },
+    "C": {
+      "entries": 29,
+      "manifest_entries": 28,
+      "sha256": "a98564ce597c8f74aeadb9002d2827e836885c2eff47c1abdd2471fa915e4317"
+    },
+    "D": {
+      "entries": 12,
+      "manifest_entries": 11,
+      "sha256": "9f7e253fd9362fbb1f6bbc984b18b607695b2fd9134ef85fa30050140cf43cef"
+    },
+    "E": {
+      "entries": 17,
+      "manifest_entries": 16,
+      "sha256": "a86df10d6d6f04659cd9260f679c7ccf4223e0f43dc5c16c2fcf59d98b956230"
+    }
+  },
+  "comparison_sha256": "04b61506b93c5fe12b3faedc82d7d0783ca856855ee4227af57a9e7646b8a7ef",
+  "core_sha256": "4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+  "cross_review_scope": "Independent A,C,D,E,F; B replay verified by root",
+  "cross_review_sha256": "7b49074e40d681c5a88e844433b615e695e753378881535975cacdadf9d2cacb",
+  "parent_commit": "b982a7d1af45bd99b61dcd3924e40b5967572f0b",
+  "root_byte_checks": "A DEV/results/gain_bias, B result/derived, C summaries/rows both reserves, D all result files, F and figure",
+  "scope": "Conditional synthetic research and external-data qualification, no physical universal certification"
+}

@@ -1,0 +1,68 @@
+{
+  "checks": 26,
+  "monolith_sha256": "4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+  "notes": "same observations logical coarse and robust packets; no independence or new scheduling layer",
+  "status": "CLI_REAL_ENTRY_POINT_TESTED_ONLY",
+  "views": {
+    "G1": {
+      "full": {
+        "complete": [
+          "h0",
+          "h1"
+        ],
+        "mc_missed": [
+          "h0",
+          "h1"
+        ],
+        "retained": [
+          "h0",
+          "h1"
+        ],
+        "status": "AMBIGUOUS_FINITE_COMPATIBILITY_SET"
+      },
+      "partial": {
+        "complete": [],
+        "mc_missed": [
+          "h0",
+          "h1"
+        ],
+        "retained": [
+          "h0",
+          "h1",
+          "h3"
+        ],
+        "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+      }
+    },
+    "G2": {
+      "full": {
+        "complete": [
+          "h0",
+          "h1"
+        ],
+        "mc_missed": [
+          "h0",
+          "h1"
+        ],
+        "retained": [
+          "h0",
+          "h1"
+        ],
+        "status": "AMBIGUOUS_FINITE_COMPATIBILITY_SET"
+      },
+      "partial": {
+        "complete": [],
+        "mc_missed": [
+          "h0",
+          "h1"
+        ],
+        "retained": [
+          "h0",
+          "h1",
+          "h3"
+        ],
+        "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+      }
+    }
+  }
+}
