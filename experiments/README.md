@@ -1,3 +1,7 @@
+# S123 — Dynamique intrinsèque et référentiel
+
+S123 formalise les conditions d'identifiabilité des contributions intrinsèque, collective et instrumentale, compare les 29 champs sur lectures appariées, examine les invariances 1D–10D et les références conditionnelles 2/4/6, et teste les marqueurs fluorescents co-observés à coût égal. Les résultats négatifs, les erreurs de repère cachées et la limite de résolution sont conservés. L'apport du repère dépend de l'échelle ; aucune attribution physique universelle ni adoption automatique dans V3.6.1. [Rapport](../research/S123/README_S123.md) · [Archives](../research/S123/ASSETS.md).
+
 # S122 — Calibration, direction et acquisition
 
 S122 sépare la rareté résolue de la sous-résolution, démontre des alias exacts d'orientation et de cadence, teste les politiques inverses à plafond égal et étudie une source membranaire indépendante avec un complément exploratoire sur la dérive. Les gains locaux des 29 champs ne se transfèrent pas à tous les mécanismes; le poids stationnaire w est conditionnel, le Monte-Carlo ne surpasse pas la politique simple, et la référence 4 reste non démontrée universellement. V3.6.1 inchangée. [Rapport](../research/S122/README_S122.md) · [Archives](../research/S122/ASSETS.md).

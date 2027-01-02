@@ -1,0 +1,179 @@
+{
+  "independent_checks": {
+    "alias_observed": 7,
+    "alias_target": 7,
+    "annihilator": 544,
+    "basis_count": 192,
+    "contrast_dimension": 192,
+    "interval_reconstruction": 1782,
+    "lag_bound": 48,
+    "lag_truth": 48,
+    "naive_gate": 48,
+    "orientation_norm_target_identical": 18,
+    "orientation_observation_alias": 18,
+    "orientation_rank": 63,
+    "orientation_signed_target_alias": 18,
+    "rank": 192,
+    "sign_gate": 1782,
+    "target": 3552,
+    "unqualified_reference_wrong_sign": 1
+  },
+  "n_assertions": 8512,
+  "outside_reference_support": {
+    "actual_target": "1/4",
+    "declared_error": "1/8",
+    "observed_x": "1/4",
+    "reference_z": "1",
+    "true_I": "0",
+    "wrong_interval": [
+      "-7/8",
+      "-5/8"
+    ]
+  },
+  "unknown_orientation_aliases": [
+    {
+      "d": 2,
+      "group": "O",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "d": 2,
+      "group": "SO",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "d": 3,
+      "group": "O",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "d": 3,
+      "group": "SO",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "d": 4,
+      "group": "O",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "d": 4,
+      "group": "SO",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "d": 5,
+      "group": "O",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "d": 5,
+      "group": "SO",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "d": 6,
+      "group": "O",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "d": 6,
+      "group": "SO",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "d": 7,
+      "group": "O",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "d": 7,
+      "group": "SO",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "d": 8,
+      "group": "O",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "d": 8,
+      "group": "SO",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "d": 9,
+      "group": "O",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "d": 9,
+      "group": "SO",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "d": 10,
+      "group": "O",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "d": 10,
+      "group": "SO",
+      "sign_first_coordinate": [
+        "1/2",
+        "-1/2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6114 @@
+{
+  "assertions": 57608,
+  "counts": {
+    "cost": 35100,
+    "optimal_dominates": 150,
+    "partition": 650,
+    "redundancy": 54,
+    "truth_included": 21600,
+    "worlds": 54
+  },
+  "rows": {
+    "absent:A:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:A:1": {
+      "greedy": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 31.333333333333332,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 21.333333333333332,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 36,
+        "acquisition_cost": 1.0,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:A:2": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 36.666666666666664,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 26.666666666666668,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 23,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 31,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 36,
+        "acquisition_cost": 2.0,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:A:3": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 36.666666666666664,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 26.666666666666668,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 0,
+        "acquisition_cost": 2.6296296296296298,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:A:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 36.666666666666664,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 26.666666666666668,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 0,
+        "acquisition_cost": 2.3333333333333335,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:C:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:C:1": {
+      "greedy": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 31.333333333333332,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 21.333333333333332,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:C:2": {
+      "greedy": {
+        "abstain": 50,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 51.925925925925924,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 50,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.25925925925926,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 46,
+        "acquisition_cost": 2.0,
+        "correct": 8,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 2.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 42,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:C:3": {
+      "greedy": {
+        "abstain": 42,
+        "acquisition_cost": 2.8518518518518516,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 56.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 42,
+        "acquisition_cost": 2.8518518518518516,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 39.333333333333336,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 42,
+        "acquisition_cost": 2.8333333333333335,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 42,
+        "acquisition_cost": 2.7037037037037037,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:C:4": {
+      "greedy": {
+        "abstain": 42,
+        "acquisition_cost": 2.8518518518518516,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 56.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 42,
+        "acquisition_cost": 2.814814814814815,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 36.148148148148145,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 42,
+        "acquisition_cost": 2.9074074074074074,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 42,
+        "acquisition_cost": 2.7037037037037037,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:I:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:I:1": {
+      "greedy": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 31.333333333333332,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 21.333333333333332,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 52,
+        "acquisition_cost": 1.0,
+        "correct": 2,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:I:2": {
+      "greedy": {
+        "abstain": 50,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 51.925925925925924,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 46,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 8,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 32.888888888888886,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 47,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 7,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 2.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 42,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:I:3": {
+      "greedy": {
+        "abstain": 42,
+        "acquisition_cost": 2.8518518518518516,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 56.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 42,
+        "acquisition_cost": 2.814814814814815,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 37.77777777777778,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 42,
+        "acquisition_cost": 2.888888888888889,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 42,
+        "acquisition_cost": 2.7037037037037037,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:I:4": {
+      "greedy": {
+        "abstain": 42,
+        "acquisition_cost": 2.8518518518518516,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 56.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 42,
+        "acquisition_cost": 2.814814814814815,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 37.77777777777778,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 42,
+        "acquisition_cost": 2.7962962962962963,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 42,
+        "acquisition_cost": 2.7037037037037037,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:common:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:common:1": {
+      "greedy": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 31.333333333333332,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 21.333333333333332,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 44,
+        "acquisition_cost": 1.0,
+        "correct": 10,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 36,
+        "acquisition_cost": 1.0,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:common:2": {
+      "greedy": {
+        "abstain": 12,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 42,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 36.666666666666664,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 12,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 42,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 26.666666666666668,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 38,
+        "acquisition_cost": 1.8888888888888888,
+        "correct": 16,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 36,
+        "acquisition_cost": 2.0,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:common:3": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 37.407407407407405,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 27.40740740740741,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 0,
+        "acquisition_cost": 2.685185185185185,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:common:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 37.407407407407405,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 27.40740740740741,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 0,
+        "acquisition_cost": 2.4444444444444446,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:joint:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:joint:1": {
+      "greedy": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 31.333333333333332,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 21.333333333333332,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:joint:2": {
+      "greedy": {
+        "abstain": 50,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 51.925925925925924,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 46,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 8,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 30.666666666666668,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 46,
+        "acquisition_cost": 1.962962962962963,
+        "correct": 8,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 2.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 42,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:joint:3": {
+      "greedy": {
+        "abstain": 42,
+        "acquisition_cost": 2.8518518518518516,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 56.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 42,
+        "acquisition_cost": 2.814814814814815,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 37.77777777777778,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 42,
+        "acquisition_cost": 2.8518518518518516,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 42,
+        "acquisition_cost": 2.7037037037037037,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "absent:joint:4": {
+      "greedy": {
+        "abstain": 42,
+        "acquisition_cost": 2.8518518518518516,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 56.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 42,
+        "acquisition_cost": 2.814814814814815,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 37.77777777777778,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 42,
+        "acquisition_cost": 2.7962962962962963,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 42,
+        "acquisition_cost": 2.7037037037037037,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:A:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:A:1": {
+      "greedy": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 52,
+        "acquisition_cost": 1.0,
+        "correct": 2,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 36,
+        "acquisition_cost": 1.0,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:A:2": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 62.888888888888886,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 46.22222222222222,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 22,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 32,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 36,
+        "acquisition_cost": 2.0,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:A:3": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 62.888888888888886,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 46.22222222222222,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 25,
+        "acquisition_cost": 2.685185185185185,
+        "correct": 29,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:A:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 62.888888888888886,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 46.22222222222222,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 6,
+        "acquisition_cost": 2.814814814814815,
+        "correct": 48,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:C:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:C:1": {
+      "greedy": {
+        "abstain": 37,
+        "acquisition_cost": 1.0,
+        "correct": 17,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 37,
+        "acquisition_cost": 1.0,
+        "correct": 17,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 52,
+        "acquisition_cost": 1.0,
+        "correct": 2,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 38,
+        "acquisition_cost": 1.0,
+        "correct": 16,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:C:2": {
+      "greedy": {
+        "abstain": 36,
+        "acquisition_cost": 1.6851851851851851,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 77.55555555555556,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 36,
+        "acquisition_cost": 1.6851851851851851,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 55.7037037037037,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 41,
+        "acquisition_cost": 1.8888888888888888,
+        "correct": 13,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 2.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 36,
+        "acquisition_cost": 1.7037037037037037,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:C:3": {
+      "greedy": {
+        "abstain": 29,
+        "acquisition_cost": 2.3518518518518516,
+        "correct": 25,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 92.88888888888889,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 29,
+        "acquisition_cost": 2.3518518518518516,
+        "correct": 25,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 67.03703703703704,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 35,
+        "acquisition_cost": 2.685185185185185,
+        "correct": 19,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 33,
+        "acquisition_cost": 2.3703703703703702,
+        "correct": 21,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:C:4": {
+      "greedy": {
+        "abstain": 22,
+        "acquisition_cost": 2.888888888888889,
+        "correct": 32,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 97.48148148148148,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 23,
+        "acquisition_cost": 2.888888888888889,
+        "correct": 31,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 70.74074074074075,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 31,
+        "acquisition_cost": 3.3703703703703702,
+        "correct": 23,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 34,
+        "acquisition_cost": 3.7777777777777777,
+        "correct": 20,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 19,
+        "acquisition_cost": 2.9814814814814814,
+        "correct": 35,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:I:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:I:1": {
+      "greedy": {
+        "abstain": 41,
+        "acquisition_cost": 1.0,
+        "correct": 13,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 41,
+        "acquisition_cost": 1.0,
+        "correct": 13,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 48,
+        "acquisition_cost": 1.0,
+        "correct": 6,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 42,
+        "acquisition_cost": 1.0,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:I:2": {
+      "greedy": {
+        "abstain": 40,
+        "acquisition_cost": 1.7592592592592593,
+        "correct": 14,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 80.07407407407408,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 40,
+        "acquisition_cost": 1.7592592592592593,
+        "correct": 14,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 57.925925925925924,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 43,
+        "acquisition_cost": 1.8888888888888888,
+        "correct": 11,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 2.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 41,
+        "acquisition_cost": 1.7777777777777777,
+        "correct": 13,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:I:3": {
+      "greedy": {
+        "abstain": 31,
+        "acquisition_cost": 2.5,
+        "correct": 23,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 96.74074074074075,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 30,
+        "acquisition_cost": 2.5,
+        "correct": 24,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 68.64814814814815,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 39,
+        "acquisition_cost": 2.685185185185185,
+        "correct": 15,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 38,
+        "acquisition_cost": 2.537037037037037,
+        "correct": 16,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:I:4": {
+      "greedy": {
+        "abstain": 23,
+        "acquisition_cost": 3.074074074074074,
+        "correct": 31,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 101.88888888888889,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 23,
+        "acquisition_cost": 3.0,
+        "correct": 31,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 73.66666666666667,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 29,
+        "acquisition_cost": 3.4074074074074074,
+        "correct": 25,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 34,
+        "acquisition_cost": 3.7777777777777777,
+        "correct": 20,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 19,
+        "acquisition_cost": 3.240740740740741,
+        "correct": 35,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:common:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:common:1": {
+      "greedy": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 52,
+        "acquisition_cost": 1.0,
+        "correct": 2,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 51,
+        "acquisition_cost": 1.0,
+        "correct": 3,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:common:2": {
+      "greedy": {
+        "abstain": 12,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 42,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 62.888888888888886,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 12,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 42,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 46.22222222222222,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 34,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 20,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 36,
+        "acquisition_cost": 2.0,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 45,
+        "acquisition_cost": 1.9444444444444444,
+        "correct": 9,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:common:3": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 65.11111111111111,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 48.44444444444444,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 35,
+        "acquisition_cost": 2.8703703703703702,
+        "correct": 19,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 18,
+        "acquisition_cost": 2.7777777777777777,
+        "correct": 36,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:common:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 65.11111111111111,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 48.44444444444444,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 14,
+        "acquisition_cost": 3.0555555555555554,
+        "correct": 40,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 3.111111111111111,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:joint:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:joint:1": {
+      "greedy": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 53,
+        "acquisition_cost": 1.0,
+        "correct": 1,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 51,
+        "acquisition_cost": 1.0,
+        "correct": 3,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:joint:2": {
+      "greedy": {
+        "abstain": 50,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 93.4074074074074,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 46,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 8,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 57.48148148148148,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 50,
+        "acquisition_cost": 1.9814814814814814,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 2.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 46,
+        "acquisition_cost": 1.9444444444444444,
+        "correct": 8,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:joint:3": {
+      "greedy": {
+        "abstain": 37,
+        "acquisition_cost": 2.8518518518518516,
+        "correct": 17,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 105.62962962962963,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 31,
+        "acquisition_cost": 2.7222222222222223,
+        "correct": 23,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 70.01851851851852,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 40,
+        "acquisition_cost": 2.814814814814815,
+        "correct": 14,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 42,
+        "acquisition_cost": 2.7962962962962963,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "bounded:joint:4": {
+      "greedy": {
+        "abstain": 29,
+        "acquisition_cost": 3.537037037037037,
+        "correct": 25,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 110.37037037037037,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 25,
+        "acquisition_cost": 3.3333333333333335,
+        "correct": 29,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 73.87037037037037,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 30,
+        "acquisition_cost": 3.388888888888889,
+        "correct": 24,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 34,
+        "acquisition_cost": 3.7777777777777777,
+        "correct": 20,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 19,
+        "acquisition_cost": 3.574074074074074,
+        "correct": 35,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_bias:A:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_bias:A:1": {
+      "greedy": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 52,
+        "acquisition_cost": 1.0,
+        "correct": 2,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 28
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 36,
+        "acquisition_cost": 1.0,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_bias:A:2": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 62.888888888888886,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 46.22222222222222,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 24,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 30,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 52
+      },
+      "redundant": {
+        "abstain": 36,
+        "acquisition_cost": 2.0,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_bias:A:3": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 62.888888888888886,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 46.22222222222222,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 22,
+        "acquisition_cost": 2.4074074074074074,
+        "correct": 28,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 22
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_bias:A:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 62.888888888888886,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 46.22222222222222,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 7,
+        "acquisition_cost": 2.3703703703703702,
+        "correct": 36,
+        "false": 11,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 26
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_bias:C:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_bias:C:1": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 52,
+        "acquisition_cost": 1.0,
+        "correct": 2,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 16
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_bias:C:2": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 14,
+        "acquisition_cost": 1.6296296296296295,
+        "correct": 38,
+        "false": 2,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 48
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 2.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_bias:C:3": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 5,
+        "acquisition_cost": 1.7962962962962963,
+        "correct": 44,
+        "false": 5,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 36
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_bias:C:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 3,
+        "acquisition_cost": 2.2037037037037037,
+        "correct": 39,
+        "false": 12,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 35
+      },
+      "redundant": {
+        "abstain": 6,
+        "acquisition_cost": 3.7777777777777777,
+        "correct": 12,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 12
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_bias:I:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_bias:I:1": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 50,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 4
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 50,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 4
+      },
+      "random": {
+        "abstain": 34,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 20,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 32
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 4,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 50,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      }
+    },
+    "hidden_bias:I:2": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 50,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 4
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 50,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 4
+      },
+      "random": {
+        "abstain": 22,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 10,
+        "false": 22,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 31
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 2.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 4,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 50,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      }
+    },
+    "hidden_bias:I:3": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 50,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 4
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 50,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 4
+      },
+      "random": {
+        "abstain": 15,
+        "acquisition_cost": 2.1296296296296298,
+        "correct": 13,
+        "false": 26,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 25
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 4,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 50,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      }
+    },
+    "hidden_bias:I:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 50,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 4
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 50,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 4
+      },
+      "random": {
+        "abstain": 5,
+        "acquisition_cost": 1.9814814814814814,
+        "correct": 8,
+        "false": 41,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 8
+      },
+      "redundant": {
+        "abstain": 6,
+        "acquisition_cost": 3.7777777777777777,
+        "correct": 12,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 12
+      },
+      "simple": {
+        "abstain": 4,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 50,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      }
+    },
+    "hidden_bias:common:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_bias:common:1": {
+      "greedy": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 52,
+        "acquisition_cost": 1.0,
+        "correct": 2,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 34
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      }
+    },
+    "hidden_bias:common:2": {
+      "greedy": {
+        "abstain": 12,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 42,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 62.888888888888886,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 12,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 42,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 46.22222222222222,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 29,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 22,
+        "false": 3,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 46
+      },
+      "redundant": {
+        "abstain": 36,
+        "acquisition_cost": 2.0,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 12,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 0,
+        "false": 42,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      }
+    },
+    "hidden_bias:common:3": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 65.11111111111111,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 48.44444444444444,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 17,
+        "acquisition_cost": 2.574074074074074,
+        "correct": 14,
+        "false": 23,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 13
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 12,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 0,
+        "false": 42,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      }
+    },
+    "hidden_bias:common:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 65.11111111111111,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 48.44444444444444,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 15,
+        "acquisition_cost": 2.5185185185185186,
+        "correct": 32,
+        "false": 7,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 16
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 12,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 0,
+        "false": 42,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      }
+    },
+    "hidden_bias:joint:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_bias:joint:1": {
+      "greedy": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 28
+      },
+      "random": {
+        "abstain": 52,
+        "acquisition_cost": 1.0,
+        "correct": 2,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 48
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      }
+    },
+    "hidden_bias:joint:2": {
+      "greedy": {
+        "abstain": 50,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 93.4074074074074,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 42,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 8,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 57.48148148148148,
+        "retained": 32
+      },
+      "random": {
+        "abstain": 50,
+        "acquisition_cost": 1.962962962962963,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 48
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 2.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 18,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 0,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      }
+    },
+    "hidden_bias:joint:3": {
+      "greedy": {
+        "abstain": 24,
+        "acquisition_cost": 2.8518518518518516,
+        "correct": 12,
+        "false": 18,
+        "n": 54,
+        "plan_evaluations": 105.62962962962963,
+        "retained": 24
+      },
+      "mc": {
+        "abstain": 10,
+        "acquisition_cost": 2.3703703703703702,
+        "correct": 18,
+        "false": 26,
+        "n": 54,
+        "plan_evaluations": 58.51851851851852,
+        "retained": 24
+      },
+      "random": {
+        "abstain": 22,
+        "acquisition_cost": 2.685185185185185,
+        "correct": 8,
+        "false": 24,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 14
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 12,
+        "acquisition_cost": 2.037037037037037,
+        "correct": 0,
+        "false": 42,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      }
+    },
+    "hidden_bias:joint:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 3.2962962962962963,
+        "correct": 12,
+        "false": 42,
+        "n": 54,
+        "plan_evaluations": 107.85185185185185,
+        "retained": 12
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 2.5555555555555554,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 59.48148148148148,
+        "retained": 18
+      },
+      "random": {
+        "abstain": 8,
+        "acquisition_cost": 2.6481481481481484,
+        "correct": 29,
+        "false": 17,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 29
+      },
+      "redundant": {
+        "abstain": 6,
+        "acquisition_cost": 3.7777777777777777,
+        "correct": 12,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 12
+      },
+      "simple": {
+        "abstain": 12,
+        "acquisition_cost": 2.037037037037037,
+        "correct": 0,
+        "false": 42,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      }
+    },
+    "hidden_flip:A:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:A:1": {
+      "greedy": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 18,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 50
+      },
+      "mc": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 18,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 50
+      },
+      "random": {
+        "abstain": 52,
+        "acquisition_cost": 1.0,
+        "correct": 2,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 36,
+        "acquisition_cost": 1.0,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:A:2": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 62.888888888888886,
+        "retained": 18
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 46.22222222222222,
+        "retained": 18
+      },
+      "random": {
+        "abstain": 22,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 16,
+        "false": 16,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 22
+      },
+      "redundant": {
+        "abstain": 36,
+        "acquisition_cost": 2.0,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 18
+      }
+    },
+    "hidden_flip:A:3": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 62.888888888888886,
+        "retained": 18
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 46.22222222222222,
+        "retained": 18
+      },
+      "random": {
+        "abstain": 15,
+        "acquisition_cost": 2.388888888888889,
+        "correct": 30,
+        "false": 9,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 34
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 18
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 18
+      }
+    },
+    "hidden_flip:A:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 62.888888888888886,
+        "retained": 18
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 46.22222222222222,
+        "retained": 18
+      },
+      "random": {
+        "abstain": 2,
+        "acquisition_cost": 2.4074074074074074,
+        "correct": 24,
+        "false": 28,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 14
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 18
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 18
+      }
+    },
+    "hidden_flip:C:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:C:1": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 50,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 50
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 50,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 50
+      },
+      "random": {
+        "abstain": 52,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 2,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 52
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:C:2": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 50,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 50
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 50,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 50
+      },
+      "random": {
+        "abstain": 16,
+        "acquisition_cost": 1.6296296296296295,
+        "correct": 36,
+        "false": 2,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 36
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 2.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:C:3": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 50,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 50
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 50,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 50
+      },
+      "random": {
+        "abstain": 2,
+        "acquisition_cost": 1.7962962962962963,
+        "correct": 51,
+        "false": 1,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 40
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 0,
+        "false": 12,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:C:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 50,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 50
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 50,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 50
+      },
+      "random": {
+        "abstain": 11,
+        "acquisition_cost": 2.1666666666666665,
+        "correct": 33,
+        "false": 10,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 12
+      },
+      "redundant": {
+        "abstain": 12,
+        "acquisition_cost": 3.7777777777777777,
+        "correct": 18,
+        "false": 24,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:I:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:I:1": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 50,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 50
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 50,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 50
+      },
+      "random": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 48
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:I:2": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 50,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 50
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 50,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 50
+      },
+      "random": {
+        "abstain": 23,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 27,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 40
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 2.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:I:3": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 50,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 50
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 50,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 50
+      },
+      "random": {
+        "abstain": 15,
+        "acquisition_cost": 2.1296296296296298,
+        "correct": 36,
+        "false": 3,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 34
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 0,
+        "false": 12,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:I:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 50,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 50
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 50,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 50
+      },
+      "random": {
+        "abstain": 2,
+        "acquisition_cost": 1.9074074074074074,
+        "correct": 50,
+        "false": 2,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 28
+      },
+      "redundant": {
+        "abstain": 12,
+        "acquisition_cost": 3.7777777777777777,
+        "correct": 30,
+        "false": 12,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:common:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:common:1": {
+      "greedy": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 18,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 50
+      },
+      "mc": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 18,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 50
+      },
+      "random": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 42
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:common:2": {
+      "greedy": {
+        "abstain": 12,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 18,
+        "false": 24,
+        "n": 54,
+        "plan_evaluations": 62.888888888888886,
+        "retained": 30
+      },
+      "mc": {
+        "abstain": 12,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 18,
+        "false": 24,
+        "n": 54,
+        "plan_evaluations": 46.22222222222222,
+        "retained": 30
+      },
+      "random": {
+        "abstain": 23,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 19,
+        "false": 12,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 24
+      },
+      "redundant": {
+        "abstain": 36,
+        "acquisition_cost": 2.0,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:common:3": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 65.11111111111111,
+        "retained": 18
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 48.44444444444444,
+        "retained": 18
+      },
+      "random": {
+        "abstain": 13,
+        "acquisition_cost": 2.4074074074074074,
+        "correct": 30,
+        "false": 11,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 18
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 18
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:common:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 65.11111111111111,
+        "retained": 18
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 48.44444444444444,
+        "retained": 18
+      },
+      "random": {
+        "abstain": 4,
+        "acquisition_cost": 2.4074074074074074,
+        "correct": 44,
+        "false": 6,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 44
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 18
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:joint:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:joint:1": {
+      "greedy": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 50
+      },
+      "mc": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 50
+      },
+      "random": {
+        "abstain": 52,
+        "acquisition_cost": 1.0,
+        "correct": 2,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 30
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:joint:2": {
+      "greedy": {
+        "abstain": 50,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 0,
+        "false": 4,
+        "n": 54,
+        "plan_evaluations": 93.4074074074074,
+        "retained": 50
+      },
+      "mc": {
+        "abstain": 42,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 4,
+        "false": 8,
+        "n": 54,
+        "plan_evaluations": 57.48148148148148,
+        "retained": 46
+      },
+      "random": {
+        "abstain": 50,
+        "acquisition_cost": 1.962962962962963,
+        "correct": 2,
+        "false": 2,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 40
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 2.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 12,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 42,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "hidden_flip:joint:3": {
+      "greedy": {
+        "abstain": 24,
+        "acquisition_cost": 2.8518518518518516,
+        "correct": 18,
+        "false": 12,
+        "n": 54,
+        "plan_evaluations": 105.62962962962963,
+        "retained": 30
+      },
+      "mc": {
+        "abstain": 10,
+        "acquisition_cost": 2.4074074074074074,
+        "correct": 26,
+        "false": 18,
+        "n": 54,
+        "plan_evaluations": 58.74074074074074,
+        "retained": 30
+      },
+      "random": {
+        "abstain": 15,
+        "acquisition_cost": 2.5555555555555554,
+        "correct": 28,
+        "false": 11,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 34
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 0,
+        "false": 12,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 2.1481481481481484,
+        "correct": 42,
+        "false": 12,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 42
+      }
+    },
+    "hidden_flip:joint:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 3.2962962962962963,
+        "correct": 18,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 107.85185185185185,
+        "retained": 18
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 2.5925925925925926,
+        "correct": 26,
+        "false": 28,
+        "n": 54,
+        "plan_evaluations": 59.7037037037037,
+        "retained": 26
+      },
+      "random": {
+        "abstain": 2,
+        "acquisition_cost": 2.685185185185185,
+        "correct": 28,
+        "false": 24,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 28
+      },
+      "redundant": {
+        "abstain": 12,
+        "acquisition_cost": 3.7777777777777777,
+        "correct": 6,
+        "false": 36,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 0
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 2.1481481481481484,
+        "correct": 42,
+        "false": 12,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 42
+      }
+    },
+    "nominal:A:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:A:1": {
+      "greedy": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 52,
+        "acquisition_cost": 1.0,
+        "correct": 2,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 36,
+        "acquisition_cost": 1.0,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:A:2": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 62.888888888888886,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 46.22222222222222,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 22,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 32,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 36,
+        "acquisition_cost": 2.0,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:A:3": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 62.888888888888886,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 46.22222222222222,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 17,
+        "acquisition_cost": 2.5,
+        "correct": 37,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:A:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 62.888888888888886,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 46.22222222222222,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 2,
+        "acquisition_cost": 2.5555555555555554,
+        "correct": 52,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:C:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:C:1": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 52,
+        "acquisition_cost": 1.0,
+        "correct": 2,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:C:2": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 0,
+        "acquisition_cost": 2.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 16,
+        "acquisition_cost": 1.6296296296296295,
+        "correct": 38,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 2.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:C:3": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 0,
+        "acquisition_cost": 3.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 0,
+        "acquisition_cost": 1.7962962962962963,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:C:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 0,
+        "acquisition_cost": 3.7777777777777777,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 0,
+        "acquisition_cost": 2.2777777777777777,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 3.7777777777777777,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:I:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:I:1": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:I:2": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 0,
+        "acquisition_cost": 2.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 21,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 33,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 2.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:I:3": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 0,
+        "acquisition_cost": 3.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 12,
+        "acquisition_cost": 2.1296296296296298,
+        "correct": 42,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:I:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 0,
+        "acquisition_cost": 3.7777777777777777,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 0,
+        "acquisition_cost": 1.9814814814814814,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 3.7777777777777777,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:common:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:common:1": {
+      "greedy": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 32,
+        "acquisition_cost": 1.0,
+        "correct": 22,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:common:2": {
+      "greedy": {
+        "abstain": 12,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 42,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 62.888888888888886,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 12,
+        "acquisition_cost": 1.5925925925925926,
+        "correct": 42,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 46.22222222222222,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 0,
+        "acquisition_cost": 1.6666666666666667,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 27,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 27,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 36,
+        "acquisition_cost": 2.0,
+        "correct": 18,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:common:3": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 65.11111111111111,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 48.44444444444444,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 7,
+        "acquisition_cost": 2.5925925925925926,
+        "correct": 47,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:common:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 65.11111111111111,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 1.8148148148148149,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 48.44444444444444,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 0,
+        "acquisition_cost": 2.4814814814814814,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 2.6666666666666665,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:joint:0": {
+      "greedy": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 54,
+        "acquisition_cost": 0.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:joint:1": {
+      "greedy": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 52.22222222222222,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 35.55555555555556,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 52,
+        "acquisition_cost": 1.0,
+        "correct": 2,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 1.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 50,
+        "acquisition_cost": 1.0,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:joint:2": {
+      "greedy": {
+        "abstain": 50,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 93.4074074074074,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 42,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 57.48148148148148,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 12,
+        "acquisition_cost": 2.0,
+        "correct": 42,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 50,
+        "acquisition_cost": 1.962962962962963,
+        "correct": 4,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 54,
+        "acquisition_cost": 2.0,
+        "correct": 0,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 12,
+        "acquisition_cost": 1.9259259259259258,
+        "correct": 42,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:joint:3": {
+      "greedy": {
+        "abstain": 24,
+        "acquisition_cost": 2.8518518518518516,
+        "correct": 30,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 105.62962962962963,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 10,
+        "acquisition_cost": 2.4074074074074074,
+        "correct": 44,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 58.74074074074074,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 0,
+        "acquisition_cost": 3.0,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 14,
+        "acquisition_cost": 2.6296296296296298,
+        "correct": 40,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 42,
+        "acquisition_cost": 3.0,
+        "correct": 12,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 2.1481481481481484,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    },
+    "nominal:joint:4": {
+      "greedy": {
+        "abstain": 0,
+        "acquisition_cost": 3.2962962962962963,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 107.85185185185185,
+        "retained": 54
+      },
+      "mc": {
+        "abstain": 0,
+        "acquisition_cost": 2.5925925925925926,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 59.7037037037037,
+        "retained": 54
+      },
+      "optimal": {
+        "abstain": 0,
+        "acquisition_cost": 3.7777777777777777,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "random": {
+        "abstain": 0,
+        "acquisition_cost": 2.685185185185185,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "redundant": {
+        "abstain": 0,
+        "acquisition_cost": 3.7777777777777777,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      },
+      "simple": {
+        "abstain": 0,
+        "acquisition_cost": 2.1481481481481484,
+        "correct": 54,
+        "false": 0,
+        "n": 54,
+        "plan_evaluations": 0.0,
+        "retained": 54
+      }
+    }
+  },
+  "scope": "54 finite explicitly enumerated states, exact observer catalogue; plans assume point model, no physical truth outside model"
+}

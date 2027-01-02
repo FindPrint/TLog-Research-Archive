@@ -1,0 +1,21 @@
+{
+  "assertions": 13060,
+  "checks": {
+    "availability": 66,
+    "calibration": 12,
+    "capped_canonical_reversal_complete": 280,
+    "exact_shell_digest": 240,
+    "exact_shell_h": 120,
+    "geometry_metadata": 6160,
+    "independent_core_checks": 600,
+    "loss_refusals": 980,
+    "mae": 60,
+    "method_names": 1540,
+    "rank_exact": 1260,
+    "reference_fixed_mae": 80,
+    "retained_hash": 1540,
+    "return_dimension": 120,
+    "world_count": 2
+  },
+  "scope": "independent arithmetic/reaggregation and representative actual core calls; no third-party raw"
+}

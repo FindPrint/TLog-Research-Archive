@@ -1,0 +1,93 @@
+{
+  "cross_audit": {
+    "B_spot": 2400,
+    "general": 546855,
+    "scope": "independent structure, score and actual core spot checks; not full refit"
+  },
+  "frozen_core": {
+    "sha256": "b965636e249a198dde78e9c6182f468d920836d666207fdd7279ecf3dda13732",
+    "version": "V3.6.1"
+  },
+  "parent": "aae7140f0d64869145d52507281481dc4f925066",
+  "root": {
+    "CLI": {
+      "assertions": 180,
+      "exact_replay": true
+    },
+    "figure_replay": true,
+    "inverse": {
+      "R0_invalid_harness_retained": true,
+      "assertions": 57608,
+      "exact_replay": true
+    }
+  },
+  "scope": "separate scientific protocols and audits; not newly certified physical laws or causal inferences",
+  "volets": {
+    "A": {
+      "archives": [
+        {
+          "members": 8,
+          "name": "S123_A_Reference_Frame_Exact_Public.zip",
+          "sha256": "054c134def862cfe5a134d77fec72583d747967b050d6eb0549a4b79a15e3b4a",
+          "size": 33898
+        }
+      ],
+      "audit": "A/public/audit.json",
+      "audit_sha256": "d8139ecba80a1340c5cce6e7caa10dca98daf32248c62734d3a0f97d54729894"
+    },
+    "B": {
+      "archives": [
+        {
+          "members": 33,
+          "name": "S123_B_Three_Reference_Frames_Private.zip",
+          "sha256": "18df441f1fea46cff89e6b28b39bcd4f47a957b79deebc334337425f99f05c4b",
+          "size": 7397110
+        },
+        {
+          "members": 33,
+          "name": "S123_B_Three_Reference_Frames_Public.zip",
+          "sha256": "18df441f1fea46cff89e6b28b39bcd4f47a957b79deebc334337425f99f05c4b",
+          "size": 7397110
+        }
+      ],
+      "audit": "B/public/audit.json",
+      "audit_sha256": "20b7f3a4690a39f5e2bc1c3a6dfcb2ae6249c62822b390a792b831198ae64a87"
+    },
+    "C": {
+      "archives": [
+        {
+          "members": 21,
+          "name": "S123_C_Frame_Invariance_Private.zip",
+          "sha256": "40692e2d63c1c804d69c04af3c3b3d83ac3e74b8d1f1a995a920682eeee8ac72",
+          "size": 483883
+        },
+        {
+          "members": 13,
+          "name": "S123_C_Frame_Invariance_Public.zip",
+          "sha256": "cd18a32b086357170c36f1404299eb8c86e7053e2275dda9d42a837539cc9359",
+          "size": 319147
+        }
+      ],
+      "audit": "C/public/audit.json",
+      "audit_sha256": "bce6dd6323c0761be66e9526677770cd20cee0689335bf59b9ba78fd298a15ea"
+    },
+    "D": {
+      "archives": [
+        {
+          "members": 13,
+          "name": "S123_D_Fiducial_Reference_Backup.zip",
+          "sha256": "4f3c820c3e2b2cc6787c724ac8a46d26c0c00f07e92002e6cc3f9bef4878e73c",
+          "size": 104770
+        },
+        {
+          "members": 10,
+          "name": "S123_D_Fiducial_Reference_Public.zip",
+          "sha256": "0aa6c1354c965b3d061c6716413a080978952231807c21a0094630f863b6e1ca",
+          "size": 59461
+        }
+      ],
+      "audit": "D/public/audit.json",
+      "audit_sha256": "7fa391ed4ce634fdec57fade032f2162446890cb45fc0dacf4817437b5f56237"
+    }
+  }
+}

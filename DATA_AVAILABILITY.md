@@ -1,3 +1,7 @@
+# S123 — disponibilité
+
+A–C et inverse sont entièrement synthétiques, régénérables. D utilise les localisations publiques d'un film de microscopie E. coli RNA polymérase et marqueurs de Martens et al. DOI 10.3389/fbinf.2021.817254. Aucun fichier source ou trajectoire brute tierce redistribué ; code, provenance et résultats dérivés. Une seule acquisition et des blocs dépendant du même film, pas une cohorte externe ni une attribution causale. Les sept blocs refusés et les résultats négatifs restent archivés. [Rapport S123](research/S123/README_S123.md) · [Archives](research/S123/ASSETS.md).
+
 # S122 — disponibilité
 
 Les volets A–C et les bancs exacts sont synthétiques et régénérables. D et DX utilisent un supplément scientifique public de Jahl & Parthasarathy (DOI 10.1016/j.bpj.2021.11.020). Seuls scripts, provenance, paramètres et résultats dérivés sont inclus; aucun fichier source tiers ni trajectoire brute redistribués. DX réutilise la réserve D déjà consultée et est exploratoire. Les 18 enregistrements refusés pour cadence restent refusés. Aucune donnée personnelle. [Rapport S122](research/S122/README_S122.md) · [Archives](research/S122/ASSETS.md).

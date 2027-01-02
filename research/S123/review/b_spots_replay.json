@@ -1,0 +1,12 @@
+{
+  "assertions": 2400,
+  "checks": {
+    "actual_F3": 34,
+    "actual_field": 986,
+    "brier": 636,
+    "confusion": 636,
+    "missing": 2,
+    "prediction_rows": 106
+  },
+  "scope": "representative actual F3 call plus all held metrics rederived from scored probability vectors; no refit"
+}

@@ -1,0 +1,81 @@
+{
+  "assertions": 546855,
+  "checks": {
+    "A_annihilator_count": 192,
+    "A_interval": 1782,
+    "A_lag": 48,
+    "A_rank": 192,
+    "A_replay": 1,
+    "A_rotation": 63,
+    "A_sign": 1782,
+    "A_targets": 4096,
+    "B_29": 2916,
+    "B_counts": 1,
+    "B_field_status": 84564,
+    "B_finite": 50065,
+    "B_group": 54,
+    "B_raw_exact_alias": 54,
+    "B_replay": 1,
+    "C_collapse": 140,
+    "C_count": 1540,
+    "C_finite": 8400,
+    "C_geometry_keys": 1,
+    "C_projection": 140,
+    "C_replay": 1,
+    "C_shell_best": 8,
+    "C_shell_exact": 120,
+    "C_shell_mae": 80,
+    "C_shell_slope": 120,
+    "D_block_support": 10,
+    "D_blocks": 1,
+    "D_cell_support": 160,
+    "D_common_blocks": 4,
+    "D_counts": 1,
+    "D_gain": 4,
+    "D_macro": 24,
+    "D_moments": 288,
+    "root_admission": 51496,
+    "root_cli_oracle": 24,
+    "root_cli_replay": 9,
+    "root_decision": 175500,
+    "root_declared_bound": 21600,
+    "root_no_causal": 4,
+    "root_observable_history_nonleak": 51496,
+    "root_optimal": 25,
+    "root_planner_no_latent_name": 1,
+    "root_policy_rec": 51496,
+    "root_replay": 1,
+    "root_summary": 2600,
+    "root_terminal": 35100,
+    "root_world_grid": 650
+  },
+  "scope": {
+    "A": {
+      "nonidentified": 1763,
+      "targets": 4096
+    },
+    "B": {
+      "batteries": 2916,
+      "groups": 54,
+      "slots": 84564
+    },
+    "C": {
+      "best_HELD": [
+        "2",
+        "4",
+        "6"
+      ],
+      "rows": 1540,
+      "shell_rows": 120
+    },
+    "D": {
+      "qualified": 48,
+      "raw_not_accessed": true,
+      "refused": 112
+    },
+    "root": {
+      "decisions": 35100,
+      "histories_unique": 5352
+    }
+  }
+}
