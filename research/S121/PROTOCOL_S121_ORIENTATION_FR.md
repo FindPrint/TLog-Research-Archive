@@ -1,0 +1,3 @@
+# Extension indépendante après l'identité de rencontre
+
+Protocole avant calcul : sur les mêmes graphes rationnels gelés, comparer chacun des retours (diagonale P^t et P*^t) pour t=0…16, et les flux stationnaires signés J(i,j)=π_iP(i,j)−π_jP(j,i). Vérifier l'égalité exacte des retours et l'inversion exacte de J sous renversement. Les tests concernent le même graphe, donc pas d'indépendance statistique nouvelle. Témoins dirigés : au moins un flux non nul doit changer de signe malgré l'égalité intégrale de tous les retours. Pour les graphes réversibles J=0. Aucune déclaration de chaos ou causalité ; la dimension de retour ne permet pas à elle seule d'identifier le sens de circulation.

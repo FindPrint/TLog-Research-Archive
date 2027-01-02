@@ -1,0 +1,288 @@
+{
+  "29_paths_per_condition": 4,
+  "conditions": {
+    "cycle128_k4": [
+      "cycle128",
+      4,
+      "corner",
+      "symmetric"
+    ],
+    "gasket_m3_k3": [
+      "gasket_m3",
+      3,
+      "corner",
+      "symmetric"
+    ],
+    "gasket_m4_k1": [
+      "gasket_m4",
+      1,
+      "corner",
+      "symmetric"
+    ],
+    "gasket_m4_k1_normalized": [
+      "gasket_m4",
+      1,
+      "corner",
+      "normalized"
+    ],
+    "gasket_m4_k2": [
+      "gasket_m4",
+      2,
+      "corner",
+      "symmetric"
+    ],
+    "gasket_m4_k2_stationary_independent": [
+      "gasket_m4",
+      2,
+      "independent_uniform",
+      "symmetric"
+    ],
+    "gasket_m4_k3": [
+      "gasket_m4",
+      3,
+      "corner",
+      "symmetric"
+    ],
+    "gasket_m4_k4": [
+      "gasket_m4",
+      4,
+      "corner",
+      "symmetric"
+    ],
+    "gasket_m6_k1": [
+      "gasket_m6",
+      1,
+      "corner",
+      "symmetric"
+    ],
+    "gasket_m6_k2": [
+      "gasket_m6",
+      2,
+      "corner",
+      "symmetric"
+    ],
+    "gasket_m6_k3": [
+      "gasket_m6",
+      3,
+      "corner",
+      "symmetric"
+    ],
+    "gasket_m6_k3_common_uniform": [
+      "gasket_m6",
+      3,
+      "common_uniform",
+      "symmetric"
+    ],
+    "gasket_m6_k4": [
+      "gasket_m6",
+      4,
+      "corner",
+      "symmetric"
+    ]
+  },
+  "encoding_checks": 16,
+  "endpoint_walkers_per_condition": 2048,
+  "graph_sha256": "82db94806fcb1d27966f0bc9a522cb479992b613367d801ccdb843a4399229e7",
+  "graphs": {
+    "cycle128": {
+      "degree2": 128,
+      "degree4": 0,
+      "edges": 128,
+      "vertices": 128
+    },
+    "gasket_m3": {
+      "degree2": 3,
+      "degree4": 39,
+      "edges": 81,
+      "vertices": 42
+    },
+    "gasket_m4": {
+      "degree2": 3,
+      "degree4": 120,
+      "edges": 243,
+      "vertices": 123
+    },
+    "gasket_m6": {
+      "degree2": 3,
+      "degree4": 1092,
+      "edges": 2187,
+      "vertices": 1095
+    }
+  },
+  "independent_pairs": 4992,
+  "pair_sha256": "2231c1cb52085c75a6c69ba4c3d4b5b64bb73181437dbbb90951f9d373d28eb0",
+  "pair_shapes": {
+    "cycle128_k4_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "cycle128_k4_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "gasket_m3_k3_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "gasket_m3_k3_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "gasket_m4_k1_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "gasket_m4_k1_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "gasket_m4_k1_normalized_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "gasket_m4_k1_normalized_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "gasket_m4_k1_normalized_weighted_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "gasket_m4_k1_normalized_weighted_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "gasket_m4_k2_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "gasket_m4_k2_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "gasket_m4_k2_stationary_independent_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "gasket_m4_k2_stationary_independent_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "gasket_m4_k3_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "gasket_m4_k3_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "gasket_m4_k4_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "gasket_m4_k4_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "gasket_m6_k1_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "gasket_m6_k1_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "gasket_m6_k2_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "gasket_m6_k2_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "gasket_m6_k3_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "gasket_m6_k3_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "gasket_m6_k3_common_uniform_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "gasket_m6_k3_common_uniform_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "gasket_m6_k4_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "gasket_m6_k4_HELD": [
+      16,
+      16,
+      5,
+      2
+    ]
+  },
+  "protocol_sha256": "b413acfbaefdc1eaf5afa3a09773154bd9b5b2542ea96cdf5b3625943fb5b129",
+  "time_is_model_index": true,
+  "transport_sha256": "8426968e52c07c95cf993419d95b903576d78a15e6f6ffe8eec1b3849117599a",
+  "weighted_view_not_independent": true
+}

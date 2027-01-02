@@ -1,0 +1,589 @@
+{
+  "assertions": 256991,
+  "checks": {
+    "answer": 56688,
+    "available_action": 14172,
+    "budget": 14172,
+    "certificate": 56688,
+    "decision_count": 2,
+    "endpoint": 4000,
+    "engine_charges": 4000,
+    "exact_charges": 4000,
+    "exact_replay": 4,
+    "fast_charges": 4000,
+    "lower_oracle": 14172,
+    "matched_prefix": 1600,
+    "measurement_charges": 4000,
+    "monotone_coordinates": 14172,
+    "monotone_refinement": 14172,
+    "no_false_valid": 9355,
+    "question_stop": 984,
+    "retained_truth": 9598,
+    "sandwich": 13040,
+    "total": 4000,
+    "upper_oracle": 14172
+  },
+  "question_stop_vs_all": {
+    "hidden_swap|fixed|10500|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 83523
+    },
+    "hidden_swap|fixed|10500|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 83523
+    },
+    "hidden_swap|fixed|4200|False": {
+      "final_answer_lost": 11,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 12518
+    },
+    "hidden_swap|fixed|4200|True": {
+      "final_answer_lost": 11,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 12518
+    },
+    "hidden_swap|mc_plan|10500|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 19,
+      "saved_sum": 130514
+    },
+    "hidden_swap|mc_plan|10500|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 19,
+      "saved_sum": 131821
+    },
+    "hidden_swap|mc_plan|4200|False": {
+      "final_answer_lost": 11,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 13991
+    },
+    "hidden_swap|mc_plan|4200|True": {
+      "final_answer_lost": 11,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 14302
+    },
+    "hidden_swap|random|10500|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 12,
+      "saved_sum": 83258
+    },
+    "hidden_swap|random|10500|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 14,
+      "saved_sum": 83710
+    },
+    "hidden_swap|random|4200|False": {
+      "final_answer_lost": 11,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 12638
+    },
+    "hidden_swap|random|4200|True": {
+      "final_answer_lost": 11,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 12730
+    },
+    "hidden_swap|simple|10500|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 19,
+      "saved_sum": 101178
+    },
+    "hidden_swap|simple|10500|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 19,
+      "saved_sum": 115594
+    },
+    "hidden_swap|simple|4200|False": {
+      "final_answer_lost": 11,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 12674
+    },
+    "hidden_swap|simple|4200|True": {
+      "final_answer_lost": 11,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 12774
+    },
+    "limited|fixed|10500|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 83329
+    },
+    "limited|fixed|10500|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 83329
+    },
+    "limited|fixed|4200|False": {
+      "final_answer_lost": 11,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 12518
+    },
+    "limited|fixed|4200|True": {
+      "final_answer_lost": 11,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 12518
+    },
+    "limited|mc_plan|10500|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 16,
+      "saved_sum": 112303
+    },
+    "limited|mc_plan|10500|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 16,
+      "saved_sum": 112303
+    },
+    "limited|mc_plan|4200|False": {
+      "final_answer_lost": 11,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 13458
+    },
+    "limited|mc_plan|4200|True": {
+      "final_answer_lost": 11,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 13458
+    },
+    "limited|random|10500|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 15,
+      "saved_sum": 85542
+    },
+    "limited|random|10500|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 15,
+      "saved_sum": 85542
+    },
+    "limited|random|4200|False": {
+      "final_answer_lost": 11,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 12562
+    },
+    "limited|random|4200|True": {
+      "final_answer_lost": 11,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 12562
+    },
+    "limited|simple|10500|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 16,
+      "saved_sum": 93683
+    },
+    "limited|simple|10500|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 16,
+      "saved_sum": 93683
+    },
+    "limited|simple|4200|False": {
+      "final_answer_lost": 11,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 12574
+    },
+    "limited|simple|4200|True": {
+      "final_answer_lost": 11,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 12574
+    },
+    "nominal|fixed|10500|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 10,
+      "saved_sum": 75838
+    },
+    "nominal|fixed|10500|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 10,
+      "saved_sum": 75838
+    },
+    "nominal|fixed|4200|False": {
+      "final_answer_lost": 10,
+      "first_same": 20,
+      "n": 20,
+      "saved": 10,
+      "saved_sum": 11380
+    },
+    "nominal|fixed|4200|True": {
+      "final_answer_lost": 10,
+      "first_same": 20,
+      "n": 20,
+      "saved": 10,
+      "saved_sum": 11380
+    },
+    "nominal|mc_plan|10500|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 18,
+      "saved_sum": 121343
+    },
+    "nominal|mc_plan|10500|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 18,
+      "saved_sum": 122165
+    },
+    "nominal|mc_plan|4200|False": {
+      "final_answer_lost": 10,
+      "first_same": 20,
+      "n": 20,
+      "saved": 10,
+      "saved_sum": 12298
+    },
+    "nominal|mc_plan|4200|True": {
+      "final_answer_lost": 10,
+      "first_same": 20,
+      "n": 20,
+      "saved": 10,
+      "saved_sum": 12476
+    },
+    "nominal|random|10500|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 13,
+      "saved_sum": 61782
+    },
+    "nominal|random|10500|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 15,
+      "saved_sum": 70455
+    },
+    "nominal|random|4200|False": {
+      "final_answer_lost": 10,
+      "first_same": 20,
+      "n": 20,
+      "saved": 10,
+      "saved_sum": 11484
+    },
+    "nominal|random|4200|True": {
+      "final_answer_lost": 10,
+      "first_same": 20,
+      "n": 20,
+      "saved": 10,
+      "saved_sum": 11576
+    },
+    "nominal|simple|10500|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 18,
+      "saved_sum": 96235
+    },
+    "nominal|simple|10500|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 18,
+      "saved_sum": 110595
+    },
+    "nominal|simple|4200|False": {
+      "final_answer_lost": 10,
+      "first_same": 20,
+      "n": 20,
+      "saved": 10,
+      "saved_sum": 11510
+    },
+    "nominal|simple|4200|True": {
+      "final_answer_lost": 10,
+      "first_same": 20,
+      "n": 20,
+      "saved": 10,
+      "saved_sum": 11570
+    },
+    "unequal_resolution|fixed|10500|False": {
+      "final_answer_lost": 7,
+      "first_same": 20,
+      "n": 20,
+      "saved": 7,
+      "saved_sum": 43434
+    },
+    "unequal_resolution|fixed|10500|True": {
+      "final_answer_lost": 7,
+      "first_same": 20,
+      "n": 20,
+      "saved": 7,
+      "saved_sum": 43434
+    },
+    "unequal_resolution|fixed|4200|False": {
+      "final_answer_lost": 7,
+      "first_same": 20,
+      "n": 20,
+      "saved": 7,
+      "saved_sum": 7966
+    },
+    "unequal_resolution|fixed|4200|True": {
+      "final_answer_lost": 7,
+      "first_same": 20,
+      "n": 20,
+      "saved": 7,
+      "saved_sum": 7966
+    },
+    "unequal_resolution|mc_plan|10500|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 77020
+    },
+    "unequal_resolution|mc_plan|10500|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 77877
+    },
+    "unequal_resolution|mc_plan|4200|False": {
+      "final_answer_lost": 7,
+      "first_same": 20,
+      "n": 20,
+      "saved": 7,
+      "saved_sum": 8855
+    },
+    "unequal_resolution|mc_plan|4200|True": {
+      "final_answer_lost": 7,
+      "first_same": 20,
+      "n": 20,
+      "saved": 7,
+      "saved_sum": 9064
+    },
+    "unequal_resolution|random|10500|False": {
+      "final_answer_lost": 6,
+      "first_same": 20,
+      "n": 20,
+      "saved": 9,
+      "saved_sum": 32551
+    },
+    "unequal_resolution|random|10500|True": {
+      "final_answer_lost": 7,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 51931
+    },
+    "unequal_resolution|random|4200|False": {
+      "final_answer_lost": 7,
+      "first_same": 20,
+      "n": 20,
+      "saved": 7,
+      "saved_sum": 8064
+    },
+    "unequal_resolution|random|4200|True": {
+      "final_answer_lost": 7,
+      "first_same": 20,
+      "n": 20,
+      "saved": 7,
+      "saved_sum": 8204
+    },
+    "unequal_resolution|simple|10500|False": {
+      "final_answer_lost": 11,
+      "first_same": 20,
+      "n": 20,
+      "saved": 11,
+      "saved_sum": 38594
+    },
+    "unequal_resolution|simple|10500|True": {
+      "final_answer_lost": 14,
+      "first_same": 20,
+      "n": 20,
+      "saved": 14,
+      "saved_sum": 47357
+    },
+    "unequal_resolution|simple|4200|False": {
+      "final_answer_lost": 7,
+      "first_same": 20,
+      "n": 20,
+      "saved": 7,
+      "saved_sum": 8018
+    },
+    "unequal_resolution|simple|4200|True": {
+      "final_answer_lost": 7,
+      "first_same": 20,
+      "n": 20,
+      "saved": 7,
+      "saved_sum": 8058
+    },
+    "unqualified_joint|fixed|10500|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 0,
+      "saved_sum": 0
+    },
+    "unqualified_joint|fixed|10500|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 0,
+      "saved_sum": 0
+    },
+    "unqualified_joint|fixed|4200|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 0,
+      "saved_sum": 0
+    },
+    "unqualified_joint|fixed|4200|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 0,
+      "saved_sum": 0
+    },
+    "unqualified_joint|mc_plan|10500|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 0,
+      "saved_sum": 0
+    },
+    "unqualified_joint|mc_plan|10500|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 0,
+      "saved_sum": 0
+    },
+    "unqualified_joint|mc_plan|4200|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 0,
+      "saved_sum": 0
+    },
+    "unqualified_joint|mc_plan|4200|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 0,
+      "saved_sum": 0
+    },
+    "unqualified_joint|random|10500|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 0,
+      "saved_sum": 0
+    },
+    "unqualified_joint|random|10500|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 0,
+      "saved_sum": 0
+    },
+    "unqualified_joint|random|4200|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 0,
+      "saved_sum": 0
+    },
+    "unqualified_joint|random|4200|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 0,
+      "saved_sum": 0
+    },
+    "unqualified_joint|simple|10500|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 0,
+      "saved_sum": 0
+    },
+    "unqualified_joint|simple|10500|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 0,
+      "saved_sum": 0
+    },
+    "unqualified_joint|simple|4200|False": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 0,
+      "saved_sum": 0
+    },
+    "unqualified_joint|simple|4200|True": {
+      "final_answer_lost": 0,
+      "first_same": 20,
+      "n": 20,
+      "saved": 0,
+      "saved_sum": 0
+    }
+  },
+  "scope": "independent interval oracle for generated bounds; not proof of physical envelopes"
+}

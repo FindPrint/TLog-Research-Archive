@@ -1,0 +1,34 @@
+{
+  "R0_corrected_identical": true,
+  "all_exact": true,
+  "assertions": 547,
+  "checks": {
+    "MSD_direct": 60,
+    "exact_id_frame_pairs": 30,
+    "exact_replay": 3,
+    "held4_not_pseudoreps": 1,
+    "macro_droplet_equal_weight": 2,
+    "pair_count": 60,
+    "prefix_only_empirical": 90,
+    "prefix_only_gaussian": 90,
+    "return_direct": 180,
+    "same_cutoff": 10,
+    "source_integrity": 10,
+    "technical_guard_zero_impact": 1,
+    "unique_integer_keys": 10
+  },
+  "files": {
+    "droplet_R1_results.json": {
+      "bytes": 76297,
+      "sha256": "b81c763618c0b0106e690afb0e561e733df64a29cf098bce1e9aceb446fa106c"
+    },
+    "droplet_qualification.json": {
+      "bytes": 6372,
+      "sha256": "7741943f7406a181eac456a190da4aaacc5e948ae1f1c949d25bf2d7916a6116"
+    },
+    "granular_qualification.json": {
+      "bytes": 33009,
+      "sha256": "38a12f2a9084908acaa72c62354e41d7a8c08cb82995f1f3dc15ef0b4c33d6d1"
+    }
+  }
+}

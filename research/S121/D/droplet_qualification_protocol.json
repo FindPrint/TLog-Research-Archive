@@ -1,0 +1,9 @@
+{
+ "source":"https://faculty.college.emory.edu/sites/weeks/data/hunter/index.html",
+ "doi":"10.1103/PhysRevLett.112.218302",
+ "published_conditions":"phi0.33 3D and phi0.46 2D midplane, high outer viscosity15.2mPa s or low5.7mPa s; physical droplet radii in file names and dt from source table. 19 droplets total, bidisperse tracked large particles radius1.08um, raw tracks already bulk translation/rotation removed.",
+ "scope":"qualification only before any held return/transport scores; cannot interpret 2D versus3D effect independent of concentration, cannot recover raw drift, not independent laboratory cohort",
+ "split":"each phi×viscosity cell: sort by declared radius; take second-smallest and largest as held if at least4 units; rest DEV. All tracks of same droplet kept together. Reserve not used until geometry, unit and track support qualified. No fitting during qualification.",
+ "geometry":"parse coordinates and integer t,id, check finite, frame gaps retained. Verify within each DEV droplet maximum pairwise spatial diameter <= 2R + 2*large_radius for generous tracking tolerance, and declared coordinate range consistent with units; if fails no physical calibration and no held outcome read. Report identifiers and archive CRC/hash all source files as provenance, source license direct attribution; no raw redistribution.",
+ "source_recording":"Check primary paper methods for independently prepared droplets, measurements of radii, localization accuracy/frame cadence, correction for drift/rotation. If independent unit or spatial calibration not certified, report NO-GO rather than compute results."
+}

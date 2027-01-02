@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "calibration_independent_check": 60,
+    "context_coupling": 20,
+    "exact_observation_alias": 60,
+    "graph_metric_recalculated": 2,
+    "logistic_recurrence": 20,
+    "non_time_temporal_refusal": 348,
+    "reaction_aggregate_recomputed": 3190,
+    "representative_direct_F3_fields": 696,
+    "sensor_latent_ref_check": 40
+  },
+  "max_calibration_residual": 2.220446049250313e-16,
+  "raw_sha256": "a4dd0d7c383759e77ecaa73c9f919c73a97019e57eee5c6a14c8cf74fcddacb5",
+  "scope": "independent raw-derived alias and field response audit, no model refit"
+}
