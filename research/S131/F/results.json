@@ -1,0 +1,90 @@
+{
+  "conditional_identification": {
+    "D": {
+      "max": 4,
+      "min": 4,
+      "total": 120,
+      "unique": 0
+    },
+    "D & beta": {
+      "max": 1,
+      "min": 1,
+      "total": 120,
+      "unique": 120
+    },
+    "a": {
+      "max": 10,
+      "min": 10,
+      "total": 120,
+      "unique": 0
+    },
+    "a & D": {
+      "max": 1,
+      "min": 1,
+      "total": 120,
+      "unique": 120
+    },
+    "a & D & beta": {
+      "max": 1,
+      "min": 1,
+      "total": 120,
+      "unique": 120
+    },
+    "a & beta": {
+      "max": 1,
+      "min": 1,
+      "total": 120,
+      "unique": 120
+    },
+    "beta": {
+      "max": 4,
+      "min": 1,
+      "total": 120,
+      "unique": 26
+    },
+    "response_only": {
+      "max": 40,
+      "min": 40,
+      "total": 120,
+      "unique": 0
+    }
+  },
+  "distinct_response_signatures": 3,
+  "exact_assertions": 9180,
+  "examples": {
+    "nu_2_same_response": [
+      {
+        "D": 1,
+        "R_q1": 1,
+        "a": 1,
+        "beta": 1
+      },
+      {
+        "D": 4,
+        "R_q1": 4,
+        "a": 2,
+        "beta": 0
+      },
+      {
+        "D": 6,
+        "R_q1": 6,
+        "a": 3,
+        "beta": 0
+      },
+      {
+        "D": 10,
+        "R_q1": 10,
+        "a": 6,
+        "beta": 2
+      }
+    ]
+  },
+  "models": 120,
+  "qualification": "EXACT_CONSTRUCTIVE_COUNTEREXAMPLE_NOT_PHYSICAL_VALIDATION",
+  "sign_comparison": {
+    "comparisons": 600,
+    "identical": 192,
+    "opposite": 252,
+    "zero_mismatch": 156
+  }
+}

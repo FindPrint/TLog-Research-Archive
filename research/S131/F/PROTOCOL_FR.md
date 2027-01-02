@@ -1,0 +1,7 @@
+# S131-F — Attention à l'identifiabilité du spectre de réponse
+
+Complément algébrique au protocole A (sans consommation de ses réserves). Question : les moments de retour de tous ordres, mesurés avec précision arbitraire, suffisent-ils à identifier séparément dimension géométrique D, exposant de transport a et exposant d'excitation β ?
+
+Construction déterministe, sans apprentissage. Sur une grille de taux r_j=2^(6j), j=-2,…,2, représenter le même spectre de taux par k_j=2^(6j/a), avec a∈{1,2,3,6}. La masse de chaque bande logarithmique, normalisée à k=1, est k_j^(D+β). Tester ν=(D+β)/a∈{1,2,3}, D entier de 1 à 10 et β=aν−D. Tests exacts rationnels, q∈{0,…,4}, λ∈{1/16,1/4,1,4,16} : R(q,λ)=Σ poids_j/(λ+r_j)^(q+1). Bandes de même largeur en log-taux, les constantes globales de normalisation sont fixées par la masse à k=1. Le but n'est pas une reproduction de données physiques, mais une preuve constructive de non-identifiabilité dans cette classe de mesures.
+
+Comparaison : nombre de représentations compatibles avec l'ensemble exact des moments ; puis avec l'information indépendante de a, D ou β, et les paires de ces mesures. Prédiction : ajouter d'autres q/λ ne lève pas l'alias ; deux paramètres indépendants identifient le troisième dans cette construction, sous les hypothèses déclarées. Vérifier la cohérence R_q=(q+1)a−β sur chaque représentation et la différence D−R_q=a(ν−q−1). Comparer le signe structurel à D−4. Aucune p-valeur ni extrapolation empirique ; aucune modification de V3.6.5.

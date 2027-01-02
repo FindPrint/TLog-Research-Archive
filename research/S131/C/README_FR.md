@@ -1,0 +1,38 @@
+# S131-C — MC causal conditionnel/non causal et coût de planification
+**Verdict :** un choix d'acquisition complémentaire peut améliorer la compatibilité de plusieurs questions, mais l'avantage général de Monte-Carlo demeure non démontré. Une simple paire d'interventions explique l'essentiel du gain, pour environ la moitié du coût. Les erreurs instrumentales cachées et catalogues ouverts interdisent toute certification causale automatique.
+
+## Modèle et contrat
+SCM synthétique T(x,c)=a x+b c x²+E, axe x, contrôle c, cible T, flux gT; a,b∈{-1,0,1}, g∈{1,2}. Avec exogènes dépendantes E=Z/g−aX−bCX², tous états partagent une observation passive Z; aucune méthode déterministe n'y identifie causalement les coefficients. Sous interventions déclarées, les bras partagent l'exogène de bloc, avec erreurs instrumentales indépendantes; les contrastes conditionnels permettent d'estimer réponse impaire a et interaction paire b. Les lectures centrées par bras sont des contrastes simulés idéaux, pas une reconstruction de tous les exogènes ni un dispositif réel. Les mesures O, P/M/Q/N, A/B/G sont décrites dans protocole. C7 nul structurel, C8 identifiabilité, C9 bornes/gain, C10 choix d'acquisition; C1–C6 ne sont pas redéfinies ni testées au complet. Pas de 29 estimateurs sur quatre lectures. La causalité est une propriété du SCM conditionnel, nullement une sortie physique du monolithe.
+
+Budget max commun 800 unités simulées (acquisition + une unité par comparaison état-action de planification), 12 lectures; coût non assimilable à un coût réel, à un prix, ni au temps CPU. Les politiques peuvent dépenser moins. U possible, L intersection exacte, K contenance de toute boîte d'observation dans boîte exacte. Pour plusieurs questions, U réduit peut ne plus avoir de K et ne suffit pas au certificat. Aucun MC ne prune les candidats réels; un UNKNOWN explicite bloque la certification. Une boîte K correctement déclarée ne prouve pas l'identité physique.
+
+## R0 — défaut découvert et préservation
+64 groupes et 1152 mondes, 16 CAL/32 HELD/16 stress; graine13139751, gel avant génération. R0 archivé au complet, y compris résultats, audit et défaut. **Ne pas interpréter R0 comme confirmation scientifique du planificateur.** Le balayage de frontières flottantes recompose les bornes par addition-soustraction; pour O, .08+.025=0.10500000000000001 puis −.025=0.08000000000000002 > .08. Les deux frontières fermées sont perdues et worst=0 alors que 28 labels projetés possibles. Cela attribue score artificiel .28 à O, une observation non informative, et conduit la plupart des politiques adaptatives à l'acquérir. Témoin reproductible `boundary_witness.py`, `boundary_witness.json`. L'audit R0 reproduisait les mêmes conventions flottantes, d'où la nécessité d'un contrôle indépendant d'arithmétique. Les décisions U/L/K sur valeurs effectivement observées sont conservées, mais les politiques de sélection R0 ne sont pas adoptées. 
+R0: MC8 226/576, greedy227/576, FIX_MAIN122/576; chiffres uniquement historiques et non confirmatoires en raison du défaut. Aucune donnée de cette réserve n'a servi à ajuster un seuil.
+
+## R1 — gel correctif puis nouvelle réserve indépendante
+Graine13149751, gel `R1/GEL.sha256` avant génération. **Nouvelle réserve**, pas une réanalyse de R0. Arithmétique rationnelle exacte sur valeurs décimales sérialisées, balayage aux frontières fermées. Contrôle indépendant Decimal avec milieux de cellules et témoin O (28). Ajout préalable de comparateurs FIX_PAIR M,N et FIX_PAIR_G M,N,G pour expliquer le gain.
+| Politique | Correct joint /576 | Faux joint | Lectures | Coût total moyen |
+|---|---:|---:|---:|---:|
+| FIX_SIMPLE | 94 |0|12|700|
+| FIX_MAIN |121|0|12|540|
+| FIX_PAIR |207|0|8|360|
+| FIX_PAIR_G |121|0|12|540|
+| GREEDY |222|0|12|714.3|
+| MC4 |209|0|12|639.4|
+| MC8 |222|0|12|716.4|
+| MC8_PRIOR |220|0|12|717.1|
+| MC8_DUP |220|0|12|715.0|
+
+MC8–FIX_MAIN +17.53pp, CI98.333% [13.54;21.88]; GREEDY–FIX_MAIN +17.53pp [13.54;21.53], MC8–GREEDY 0pp [−1.04;1.04]; deux portes sur trois, aucune fausse certification sur HELD. Supériorité MC8 vs exact non démontrée. Le choix adaptatif MC8 n'apporte que 15 réponses jointes supplémentaires vs paire fixe, pour 356.4 unités supplémentaires en moyenne, quasi double du coût. L'IC95 secondaire non ajusté +2.60pp [1.04;4.34] ne constituait pas une porte primaire; pas de préférence opérationnelle générale sans coût d'erreur/d'abstention et acquisition réelle. MC8 dépense 548,75 en acquisition et 167,61 en planification, exact 539,72 + 174,62. La paire résout par ailleurs les questions partielles a, b et nullité 234/576 chacune contre seulement 222/576 pour MC8/exact. La réponse dépend donc de la question, pas d'un score moyen. Les deux contrastes M,N mesurent des combinaisons complémentaires de a,b; leurs valeurs permettent parfois aussi de retrouver g par support discret, sans mesure de G.
+
+### Pourquoi une acquisition supplémentaire peut détériorer la certification
+Sur 576 cas, ajout de l'étalon G à la paire réduit ou conserve U systématiquement, mais détruit K dans 113 cas au total et fait perdre 97 joints correctement certifiés (17 nominal/60 wide/13 outer/7 missing). Il ajoute 11 gains, net −86. En wide, δ_G=.14 > rayon .08 rend K impossible (0/144 boîtes G contenantes), même si L reste possible; 60/144 joints de la paire deviennent 0/144. En outer, L disparaît aussi dans 8 cas. Donc davantage d'information n'est pas synonyme de meilleur certificat intégral, le problème vient de la résolution/calibration et du type de certificat. La mesure G n'est pas inutile physiquement: une calibration plus précise, indépendante, pourrait lever le doute dans d'autres cas. Au lieu d'imposer trois acquisitions, l'instrument doit tester si le bénéfice attendu justifie le risque métrologique et le coût.
+
+### Falsification ouverte 
+Gain main inversé caché : MC8 24/72 faux joints, GREEDY32/72, FIX_PAIR34/72, FIX_SIMPLE auxiliaire0/72 (26/72 corrects). Dépendance exogène interventionnelle cachée: MC8/GREEDY 0 joint correct, mais pas de faux joints (incompatibilité); cela n'est pas une garantie générale de détection. Hors catalogue a=.5: 4/72 faux joints pour MC8/GREEDY et paire, malgré états déclarés complets; lorsque l'incomplétude est déclarée, UNKNOWN conservé et aucune réponse. 
+Calibration statistique: maximum groupe sur actions/états, CAL max (rang16/16), 32/32 groupes HELD couverts, 4/16 stress. Échangeabilité supposée seulement pour le mélange nominal déclaré; aucune garantie stress. Couverture statistique distincte de K, non preuve de causalité. 
+
+## Intégrité et rejeu
+Source V3.6.5 SHA a5dcc2ec8caac7b99e383d6e70b168e8bbde14208114178bf6bfe500ca612ce4, aucune modification. R0/R1 séparés, scripts et preuves synthétiques, rapport et manifeste. R1 audit indépendant Decimal/SCM et appels réels finite_inverse_catalog avec cinq questions: moteur retourne causal_inference=NOT_ESTABLISHED, sans élagage MC. 
+Dans chacun des dossiers (public/R1 respectivement public), `python run.py --core /chemin/TLog_V3_6_5_Universel_Candidate.py --output evidence_replay.json`; `python analyze.py --evidence evidence_replay.json --output summary_replay.json`; `python audit.py --core /chemin/... --evidence evidence_replay.json --summary summary_replay.json --output audit_replay.json`. En R1: `python describe.py --evidence evidence_replay.json --output descriptive_replay.json`. En R0: `python boundary_witness.py boundary_witness_replay.json`. Comparer aux JSON archivés. Les archives privées contiennent en plus source gelée et replays; publiables uniquement données synthétiques, aucune information individuelle externe.

@@ -1,0 +1,75 @@
+{
+  "additional_G_joint_gains": {
+    "missing": 5,
+    "nominal": 4,
+    "outer": 2,
+    "wide": 0
+  },
+  "additional_G_joint_losses": {
+    "missing": 7,
+    "nominal": 17,
+    "outer": 13,
+    "wide": 60
+  },
+  "assertions": 102133,
+  "held_cost": {
+    "FIX_MAIN": 540,
+    "FIX_PAIR": 360,
+    "FIX_PAIR_G": 540,
+    "FIX_SIMPLE": 700,
+    "GREEDY": 714.3420138888889,
+    "MC4": 639.4166666666666,
+    "MC8": 716.3611111111111,
+    "MC8_DUP": 714.9861111111111,
+    "MC8_PRIOR": 717.1388888888889,
+    "OBS": 100,
+    "RANDOM": 547.5
+  },
+  "held_joint_counts": {
+    "FIX_MAIN": {
+      "joint_correct": 121,
+      "joint_false": 0
+    },
+    "FIX_PAIR": {
+      "joint_correct": 207,
+      "joint_false": 0
+    },
+    "FIX_PAIR_G": {
+      "joint_correct": 121,
+      "joint_false": 0
+    },
+    "FIX_SIMPLE": {
+      "joint_correct": 94,
+      "joint_false": 0
+    },
+    "GREEDY": {
+      "joint_correct": 222,
+      "joint_false": 0
+    },
+    "MC4": {
+      "joint_correct": 209,
+      "joint_false": 0
+    },
+    "MC8": {
+      "joint_correct": 222,
+      "joint_false": 0
+    },
+    "MC8_DUP": {
+      "joint_correct": 220,
+      "joint_false": 0
+    },
+    "MC8_PRIOR": {
+      "joint_correct": 220,
+      "joint_false": 0
+    },
+    "OBS": {
+      "joint_correct": 0,
+      "joint_false": 0
+    },
+    "RANDOM": {
+      "joint_correct": 62,
+      "joint_false": 0
+    }
+  },
+  "scope": "Synthetic conditional certificate; additional measurement narrows U but may reduce K; not real intervention."
+}

@@ -1,0 +1,221 @@
+{
+  "C_G_loss": {
+    "missing": {
+      "gained_correct_when_G": 5,
+      "loss_correct_G_empty_K": 7,
+      "lost_correct_when_G": 7,
+      "pair_G_correct": 50,
+      "pair_correct": 52
+    },
+    "nominal": {
+      "gained_correct_when_G": 4,
+      "loss_correct_G_empty_K": 17,
+      "lost_correct_when_G": 17,
+      "pair_G_correct": 46,
+      "pair_correct": 59
+    },
+    "outer": {
+      "gained_correct_when_G": 2,
+      "loss_correct_G_empty_K": 13,
+      "lost_correct_when_G": 13,
+      "pair_G_correct": 25,
+      "pair_correct": 36
+    },
+    "wide": {
+      "gained_correct_when_G": 0,
+      "loss_correct_G_empty_K": 60,
+      "lost_correct_when_G": 60,
+      "pair_G_correct": 0,
+      "pair_correct": 60
+    }
+  },
+  "C_O_exact_score": [
+    0.0,
+    28,
+    28.0,
+    0.0
+  ],
+  "C_R1_HELD_joint": {
+    "FIX_MAIN": 121,
+    "FIX_PAIR": 207,
+    "FIX_PAIR_G": 121,
+    "FIX_SIMPLE": 94,
+    "GREEDY": 222,
+    "MC4": 209,
+    "MC8": 222,
+    "MC8_DUP": 220,
+    "MC8_PRIOR": 220,
+    "OBS": 0,
+    "RANDOM": 62
+  },
+  "C_R1_contrasts": [
+    {
+      "CI": [
+        0.13541666666666666,
+        0.21875
+      ],
+      "P": "MC8",
+      "Q": "FIX_MAIN",
+      "delta": 0.17534722222222224,
+      "gate": true
+    },
+    {
+      "CI": [
+        0.13541666666666669,
+        0.2152777777777778
+      ],
+      "P": "GREEDY",
+      "Q": "FIX_MAIN",
+      "delta": 0.1753472222222222,
+      "gate": true
+    },
+    {
+      "CI": [
+        -0.010416666666666666,
+        0.010416666666666666
+      ],
+      "P": "MC8",
+      "Q": "GREEDY",
+      "delta": 0.0,
+      "gate": false
+    }
+  ],
+  "C_R1_source_sha": "a99d9c45cc0a25a3a26b9bd2783269c524a29702c8990d2aba8857653f6fd1c6",
+  "F_identifiability": {
+    "D": {
+      "max": 4,
+      "min": 4,
+      "total": 120,
+      "unique": 0
+    },
+    "D & beta": {
+      "max": 1,
+      "min": 1,
+      "total": 120,
+      "unique": 120
+    },
+    "a": {
+      "max": 10,
+      "min": 10,
+      "total": 120,
+      "unique": 0
+    },
+    "a & D": {
+      "max": 1,
+      "min": 1,
+      "total": 120,
+      "unique": 120
+    },
+    "a & D & beta": {
+      "max": 1,
+      "min": 1,
+      "total": 120,
+      "unique": 120
+    },
+    "a & beta": {
+      "max": 1,
+      "min": 1,
+      "total": 120,
+      "unique": 120
+    },
+    "beta": {
+      "max": 4,
+      "min": 1,
+      "total": 120,
+      "unique": 26
+    },
+    "response_only": {
+      "max": 40,
+      "min": 40,
+      "total": 120,
+      "unique": 0
+    }
+  },
+  "F_sign_comparison": {
+    "comparisons": 600,
+    "identical": 192,
+    "opposite": 252,
+    "zero_mismatch": 156
+  },
+  "F_single_moment_values": [
+    "2.5",
+    "4158.515869140625",
+    "16777154.48437506"
+  ],
+  "F_spatial_supports": {
+    "1": [
+      "1/4096",
+      "4096"
+    ],
+    "2": [
+      "1/64",
+      "64"
+    ],
+    "3": [
+      "1/16",
+      "16"
+    ],
+    "6": [
+      "1/4",
+      "4"
+    ]
+  },
+  "F_unit_total_moment_values": [
+    "0.0006008148198954899",
+    "0.0002478063468025482",
+    "0.00024413879851068084"
+  ],
+  "checks": {
+    "C_CAL_coverage": 3,
+    "C_CAL_rank": 1,
+    "C_CAL_width": 1,
+    "C_O_alias": 64,
+    "C_O_boundary": 3,
+    "C_O_initial": 1,
+    "C_O_no_answer": 864,
+    "C_O_outside": 2,
+    "C_O_pseudo_K": 3,
+    "C_O_score": 1,
+    "C_R1_actual_O_score": 1,
+    "C_answer": 9504,
+    "C_bootstrap": 3,
+    "C_budget": 9504,
+    "C_budget_counts": 9504,
+    "C_correct": 9504,
+    "C_delta": 3,
+    "C_extra_K_subset": 576,
+    "C_extra_U_subset": 576,
+    "C_false": 9504,
+    "C_gate": 3,
+    "C_groups": 1,
+    "C_no_repeated": 24661,
+    "C_no_wrong_HELD": 6336,
+    "C_projection": 9504,
+    "C_same_prefix": 576,
+    "C_set_nesting": 24661,
+    "C_source": 1,
+    "C_states": 64,
+    "C_summary_abstain": 99,
+    "C_summary_correct": 99,
+    "C_summary_cost": 396,
+    "C_summary_false": 99,
+    "C_summary_n": 99,
+    "C_trace": 24661,
+    "C_unknown": 792,
+    "R_identity": 600,
+    "all_finite_band": 1,
+    "alternative_total_mass": 1,
+    "canonical_distinct": 1,
+    "identification_count": 8,
+    "k_support_distinct": 1,
+    "manifest": 8,
+    "models": 1,
+    "normalization": 120,
+    "paired_expression": 3,
+    "rate_mass": 120,
+    "sign_counts": 1,
+    "single_moment_distinct": 1
+  },
+  "scope": "F exact alternative canonical proof; C-R1 all U/L/K and budgets, projected scores; no full planning replay",
+  "total": 142540
+}

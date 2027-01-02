@@ -1,0 +1,143 @@
+{
+  "alias_case": {
+    "DECLARED_TRANSFER": {
+      "C7_sha": "adbb5074defd5fbbffe3454234974a80829874e464df8fa3b5fb69aaeb3a0c91",
+      "acquisition": [
+        {
+          "coordinate": "a",
+          "status": "ALREADY_QUALIFIED_OBSERVATION"
+        },
+        {
+          "coordinate": "d",
+          "status": "ALREADY_QUALIFIED_OBSERVATION"
+        }
+      ],
+      "base_sha": "916b570d787e851b12e9ea1cc814c380a8a4b8bf9290769fa744817546177501",
+      "class_mc_status": "CONDITIONAL_SINGLE_COMBINATION_NOT_CERTIFIED",
+      "legacy": [
+        "H02"
+      ],
+      "uncertainty": [
+        "H02",
+        "H05",
+        "H08"
+      ]
+    },
+    "HIDDEN_TRANSFER": {
+      "C7_sha": "adbb5074defd5fbbffe3454234974a80829874e464df8fa3b5fb69aaeb3a0c91",
+      "acquisition": [
+        {
+          "coordinate": "a",
+          "status": "ALREADY_QUALIFIED_OBSERVATION"
+        },
+        {
+          "coordinate": "d",
+          "status": "ALREADY_QUALIFIED_OBSERVATION"
+        }
+      ],
+      "base_sha": "916b570d787e851b12e9ea1cc814c380a8a4b8bf9290769fa744817546177501",
+      "class_mc_status": "CONDITIONAL_SINGLE_COMBINATION_NOT_CERTIFIED",
+      "legacy": [
+        "H02"
+      ],
+      "uncertainty": [
+        "H02"
+      ]
+    },
+    "NOMINAL": {
+      "C7_sha": "adbb5074defd5fbbffe3454234974a80829874e464df8fa3b5fb69aaeb3a0c91",
+      "acquisition": [
+        {
+          "coordinate": "a",
+          "status": "ALREADY_QUALIFIED_OBSERVATION"
+        },
+        {
+          "coordinate": "d",
+          "status": "ALREADY_QUALIFIED_OBSERVATION"
+        }
+      ],
+      "base_sha": "916b570d787e851b12e9ea1cc814c380a8a4b8bf9290769fa744817546177501",
+      "class_mc_status": "CONDITIONAL_SINGLE_COMBINATION_NOT_CERTIFIED",
+      "legacy": [
+        "H05"
+      ],
+      "uncertainty": [
+        "H05"
+      ]
+    }
+  },
+  "capabilities": {
+    "H8": [
+      "--h8",
+      "--analyze"
+    ],
+    "class_mc": {
+      "max_draws": 16384,
+      "max_queries": 16,
+      "no_causal_effect_estimated": true,
+      "no_physical_probability": true,
+      "nulls_separate": true,
+      "sampling": "uniform finite catalog rows with replacement; exact comparator",
+      "schema": "tlog-class-mc-v1",
+      "scope": "Declared C1-C6 class combinations across views, roles, scales and questions"
+    },
+    "inverse": [
+      "--inverse-catalog",
+      "--h8 observability.inverse_catalog"
+    ],
+    "multiflux": {
+      "C7": "role nulls, joint multiplicity, no calibrated pair-profile test",
+      "C8": "declared numerical support only",
+      "no_automatic_dimension_or_reference": true,
+      "schema": "tlog-h8-multiflux-v1",
+      "scope": "exact declared common prefix, explicit axis/target/control/flux roles, H8 role reports and signed scale profiles"
+    },
+    "observability": {
+      "C7": "no new null or calibrated uncertainty",
+      "C8": "external bound provenance and availability declared, not independently verified",
+      "components": [
+        "envelope",
+        "reference",
+        "atlas",
+        "inverse_catalog",
+        "reference_frame",
+        "response_fluctuation"
+      ],
+      "no_automatic_dimension_or_reference": true,
+      "reference_frame": {
+        "neighbor_fields": [
+          "TwoNN",
+          "LevinaBickel"
+        ],
+        "no_rank_inference": true,
+        "no_transform": true,
+        "schema": "tlog-h8-reference-frame-v1",
+        "scope": "Declared C8 frame and metric lineage only, C9/C10 candidate roles"
+      },
+      "requires_explicit_cutoff": true,
+      "response_fluctuation": {
+        "no_physical_certification": true,
+        "schema": "tlog-h8-response-fluctuation-v1",
+        "scope": "declared finite symmetric OU, independent response and fluctuation outer bounds"
+      },
+      "schema": "tlog-h8-observability-v1",
+      "scope": "optional conditional metrology; external declarations and report-only response atlas; no physical or causal certification"
+    },
+    "uncertainty_contract": {
+      "automatic_widening": false,
+      "class_union_coverage_inferred": false,
+      "coordinate_check_limit": 16384,
+      "instrument_and_statistical_bounds_distinct": true,
+      "schema": "tlog-finite-inverse-uncertainty-v1",
+      "scope": "exact finite hypothesis box intersection/containment under declared metadata"
+    }
+  },
+  "joint_C7": {
+    "available": 98,
+    "family_size": 112,
+    "method": "HOLM_ALL_DECLARED_ROLE_WINDOW_REP_FIELD_NULL_TESTS",
+    "pair_profile_nulls": "NOT_CALIBRATED",
+    "physical_test_calibration": "NOT_ESTABLISHED"
+  },
+  "joint_Holm_checks": 112
+}

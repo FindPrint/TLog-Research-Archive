@@ -1,3 +1,7 @@
+# S131 — disponibilité
+
+A/B/C/E/F : simulations et constructions mathématiques originales. D : DANDI 001790 v0.260921.2038 (CC BY 4.0), provenance et résultats agrégés seulement ; aucune trace ou prédiction individuelle redistribuée, y compris dans la sauvegarde privée. [Rapport S131](research/S131/README_S131.md) · [Archives](research/S131/ASSETS.md).
+
 # S130 — disponibilité
 
 A/B/C/E/F : données synthétiques, identités et tests logiciels. D : données électrophysiologiques murines, DANDI 001455 version 0.250625.2239 (CC BY 4.0). Sources, sélection et empreintes documentées, résultats de groupe agrégés ; pas d'enregistrements sources individuels ni de lignes individuelles redistribués dans les dépôts. ZIP volumineux et rejeux archivés ; sauvegarde privée distincte. [Rapport S130](research/S130/README_S130.md) · [Archives](research/S130/ASSETS.md).

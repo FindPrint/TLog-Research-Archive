@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.5 (S130, contrat de réponse/fluctuation déclaré, non promue physiquement). Dernière campagne calculée : S130 (instrument de réponse conditionnel). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.5 (S130, contrat de réponse/fluctuation déclaré, non promue physiquement). Dernière campagne calculée : S131 (identifiabilité des mécanismes). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **V3.6.5 candidate logicielle actuelle (S130) :** [Téléchargement .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s130-conditional-response-instrument-evidence/TLog_V3_6_5_Universel_Candidate.py) · [Guide](research/S130/E/README_S130_E_FR.md) · [Rapport S130](research/S130/README_S130.md).
 
@@ -16,6 +16,10 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S131 — Identifiabilité des mécanismes
+
+S131 teste l’identifiabilité des mécanismes : référence conditionnelle de transport/excitation, alias du retour même exact, réponses des 29 estimateurs et acquisition complémentaire sous coût. Le MC n’a pas d’avantage général face aux comparateurs simples/greedy ; les données vasculaires murines ne confirment pas un gain conjoint des 29. L’audit C8–C10 révèle des différences de portée à expliciter. V3.6.5 et la théorie historique restent intactes. [Rapport S131](research/S131/README_S131.md) · [Archives](research/S131/ASSETS.md).
 
 ## S130 — Instrument de réponse conditionnel
 

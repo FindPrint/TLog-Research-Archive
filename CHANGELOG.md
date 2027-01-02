@@ -1,3 +1,7 @@
+# S131 — 2 janvier 2027
+
+S131 teste l’identifiabilité des mécanismes : référence conditionnelle de transport/excitation, alias du retour même exact, réponses des 29 estimateurs et acquisition complémentaire sous coût. Le MC n’a pas d’avantage général face aux comparateurs simples/greedy ; les données vasculaires murines ne confirment pas un gain conjoint des 29. L’audit C8–C10 révèle des différences de portée à expliciter. V3.6.5 et la théorie historique restent intactes. [Rapport S131](research/S131/README_S131.md) · [Archives](research/S131/ASSETS.md).
+
 # S130 — 2 janvier 2027
 
 S130 introduit un instrument conditionnel de comparaison réponse–fluctuations : la référence d'un moment spectral dépend du transport et de l'excitation (R_q=(q+1)a−β). Les oppositions de signes dépendent du retard et de l'oscillation ; acquisition complémentaire prometteuse, pas d'avantage universel des 29 ni du MC. Validation murine locale sans gain conjoint. V3.6.5 candidate logicielle optionnelle, 382/382 tests intégrés et 333/333 unifiés, théorie/registre historiques conservés. [Rapport S130](research/S130/README_S130.md) · [Archives](research/S130/ASSETS.md).

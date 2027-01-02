@@ -1,0 +1,601 @@
+{
+  "files": [
+    {
+      "asset_id": "23370a09-0e4a-4ec0-9f9c-28bcea83e068",
+      "blob": "d6d77b0c-4aa1-4c4f-9dbb-92723326d848",
+      "created": "2026-09-21T20:23:45.636824Z",
+      "index": 0,
+      "modified": "2026-09-21T20:38:22.110358Z",
+      "path": "sub-001/sub-001_ses-20250114T135300_image.nwb",
+      "size": 1178904,
+      "split": "PILOT",
+      "zarr": null
+    },
+    {
+      "asset_id": "e4ffe254-8a23-412f-8ba6-1074a5fe7619",
+      "blob": "28cd2bdf-11e3-4c82-a0d9-de63399fe297",
+      "created": "2026-09-21T20:23:45.600145Z",
+      "index": 1,
+      "modified": "2026-09-21T20:38:22.101407Z",
+      "path": "sub-002/sub-002_ses-20241220T122700_image.nwb",
+      "size": 1178920,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "46cd417b-4323-45c4-9ab6-1b9b839ecfe6",
+      "blob": "71df3d3b-cceb-4bef-af3e-a277378915f1",
+      "created": "2026-09-21T20:23:45.781450Z",
+      "index": 2,
+      "modified": "2026-09-21T20:38:22.119145Z",
+      "path": "sub-002/sub-002_ses-20250114T115000_image.nwb",
+      "size": 1178920,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "4a0e7dc0-79c0-43ba-a8e1-685787e6392e",
+      "blob": "41ee3502-697f-4367-8da3-e6a5b45ced06",
+      "created": "2026-09-21T20:23:45.578660Z",
+      "index": 3,
+      "modified": "2026-09-21T20:38:22.091828Z",
+      "path": "sub-002/sub-002_ses-20250208T134700_image.nwb",
+      "size": 1178888,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "1ba506dd-10f2-40e6-8b61-0eb442e288e1",
+      "blob": "d8c4a11f-bbfb-4287-bd69-76c9a57a94ac",
+      "created": "2026-09-21T20:23:45.559391Z",
+      "index": 4,
+      "modified": "2026-09-21T20:38:22.080894Z",
+      "path": "sub-002/sub-002_ses-20250215T154500_image.nwb",
+      "size": 1178888,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "e330f357-5eda-447a-9af5-bf9a291196bd",
+      "blob": "7a8b32a6-be8a-41fa-aacc-93fcde172b3e",
+      "created": "2026-09-21T20:23:47.141636Z",
+      "index": 5,
+      "modified": "2026-09-21T20:38:22.146990Z",
+      "path": "sub-003/sub-003_ses-20250115T123400_image.nwb",
+      "size": 1178888,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "b23a4d35-1159-4f33-b13b-9b137ceedb11",
+      "blob": "5861c519-651b-46ec-8713-51c612f43bfd",
+      "created": "2026-09-21T20:23:47.064437Z",
+      "index": 6,
+      "modified": "2026-09-21T20:38:22.127809Z",
+      "path": "sub-003/sub-003_ses-20250212T120400_image.nwb",
+      "size": 1178888,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "7a665e00-0818-4825-bfe3-b8fcb317e064",
+      "blob": "ce775994-3a04-41f0-985a-15f56ee257e9",
+      "created": "2026-09-21T20:23:47.089983Z",
+      "index": 7,
+      "modified": "2026-09-21T20:38:22.136657Z",
+      "path": "sub-003/sub-003_ses-20250225T115100_image.nwb",
+      "size": 1167768,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "fdf171f3-2e7b-4c10-a6c6-7833d9895ab8",
+      "blob": "45436e5a-bf83-40e7-9b22-f4ea75f63dfb",
+      "created": "2026-09-21T20:23:47.199119Z",
+      "index": 8,
+      "modified": "2026-09-21T20:38:22.155723Z",
+      "path": "sub-003/sub-003_ses-20250305T112500_image.nwb",
+      "size": 1178904,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "4166facf-fc6c-40b3-ab3f-77d157627bea",
+      "blob": "ef131a07-b34c-4634-bb31-ca2f3562e3e9",
+      "created": "2026-09-21T20:23:47.262841Z",
+      "index": 9,
+      "modified": "2026-09-21T20:38:22.164385Z",
+      "path": "sub-004/sub-004_ses-20250117T115700_image.nwb",
+      "size": 1178408,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "73ff777d-2a73-4c78-9b11-1358dc5c3f5b",
+      "blob": "13e6ef3f-c7a1-4b58-8c22-5fe106a474f6",
+      "created": "2026-09-21T20:23:48.507890Z",
+      "index": 10,
+      "modified": "2026-09-21T20:38:22.172907Z",
+      "path": "sub-004/sub-004_ses-20250215T132800_image.nwb",
+      "size": 1178888,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "0472a111-4737-4d65-90a6-49cebb9603c3",
+      "blob": "263867fd-5164-488f-ab63-b271d2537f31",
+      "created": "2026-09-21T20:23:48.709926Z",
+      "index": 11,
+      "modified": "2026-09-21T20:38:22.197876Z",
+      "path": "sub-004/sub-004_ses-20250226T164300_image.nwb",
+      "size": 1178904,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "cb8bfbf7-d326-4485-8f74-8b99873eee0c",
+      "blob": "a1f215ee-1823-4ba9-9bdb-ec38aacde1a1",
+      "created": "2026-09-21T20:23:48.682640Z",
+      "index": 12,
+      "modified": "2026-09-21T20:38:22.181489Z",
+      "path": "sub-004/sub-004_ses-20250305T143700_image.nwb",
+      "size": 1178904,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "801b4990-4e19-48fb-a0ca-2d680c82cacd",
+      "blob": "c407eb6c-ce33-4343-83c5-2c240a25a2f7",
+      "created": "2026-09-21T20:23:48.703110Z",
+      "index": 13,
+      "modified": "2026-09-21T20:38:22.189967Z",
+      "path": "sub-004/sub-004_ses-20250307T132600_image.nwb",
+      "size": 1178904,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "83f5f3b5-8c53-4d0f-8564-da818cc55ee6",
+      "blob": "1591663c-de3c-45ed-99db-7ee3d9d9ff42",
+      "created": "2026-09-21T20:23:48.827516Z",
+      "index": 14,
+      "modified": "2026-09-21T20:38:22.205604Z",
+      "path": "sub-005/sub-005_ses-20250728T111400_image.nwb",
+      "size": 1254720,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "8b0901a0-6284-456f-b2b4-eb9d798ea333",
+      "blob": "b0374596-639c-4690-afe9-9c89d9e1c489",
+      "created": "2026-09-21T20:23:49.823999Z",
+      "index": 15,
+      "modified": "2026-09-21T20:38:22.213443Z",
+      "path": "sub-005/sub-005_ses-20250801T113000_image.nwb",
+      "size": 1274064,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "34f22879-9a29-4660-95e6-fbf6f21fafdd",
+      "blob": "27e83e57-16b2-4d9f-98fc-2703c6d284f5",
+      "created": "2026-09-21T20:23:50.132574Z",
+      "index": 16,
+      "modified": "2026-09-21T20:38:22.222111Z",
+      "path": "sub-006/sub-006_ses-20250724T112100_image.nwb",
+      "size": 1247152,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "ee473921-37a2-4483-ae50-b05a11917cb5",
+      "blob": "6e2b6352-6c19-4eea-9b8b-6377ae19af8a",
+      "created": "2026-09-21T20:23:50.173422Z",
+      "index": 17,
+      "modified": "2026-09-21T20:38:22.230457Z",
+      "path": "sub-006/sub-006_ses-20250729T111300_image.nwb",
+      "size": 1254624,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "fb677db5-00d1-4c16-a442-b8a4ede9a87b",
+      "blob": "5a1f205c-3868-4602-bd6b-9942ee115b1b",
+      "created": "2026-09-21T20:23:50.231555Z",
+      "index": 18,
+      "modified": "2026-09-21T20:38:22.238427Z",
+      "path": "sub-006/sub-006_ses-20250804T114000_image.nwb",
+      "size": 1299856,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "dce7025c-9442-45e3-90b8-d5ae2bede5c0",
+      "blob": "24314553-402d-4d5e-a77a-0385a3183631",
+      "created": "2026-09-21T20:23:50.267216Z",
+      "index": 19,
+      "modified": "2026-09-21T20:38:22.245855Z",
+      "path": "sub-006/sub-006_ses-20250812T130800_image.nwb",
+      "size": 1299856,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "6f28a0c7-4c79-46b9-9e84-62c0ef58344f",
+      "blob": "5a63faa3-4a52-4851-baa8-eebb9f771f12",
+      "created": "2026-09-21T20:23:50.811441Z",
+      "index": 20,
+      "modified": "2026-09-21T20:38:22.253370Z",
+      "path": "sub-007/sub-007_ses-20250722T124900_image.nwb",
+      "size": 1299856,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "6b962e0c-30c6-4188-b4b9-b15181859cc6",
+      "blob": "e5d7cf6d-1560-428f-b456-be59dcff43c3",
+      "created": "2026-09-21T20:23:51.529308Z",
+      "index": 21,
+      "modified": "2026-09-21T20:38:22.260841Z",
+      "path": "sub-007/sub-007_ses-20250725T130000_image.nwb",
+      "size": 1299856,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "da5b7689-969f-4422-89e6-beb462758472",
+      "blob": "b6cdf3e1-160c-4545-8ddd-c8edef0a229c",
+      "created": "2026-09-21T20:23:51.704493Z",
+      "index": 22,
+      "modified": "2026-09-21T20:38:22.290186Z",
+      "path": "sub-007/sub-007_ses-20250731T113100_image.nwb",
+      "size": 1273552,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "40de744c-1437-49bc-a61d-405813029b43",
+      "blob": "701bb747-b79b-4000-a76b-8c1b3a94ba3c",
+      "created": "2026-09-21T20:23:51.660192Z",
+      "index": 23,
+      "modified": "2026-09-21T20:38:22.269025Z",
+      "path": "sub-007/sub-007_ses-20250807T091200_image.nwb",
+      "size": 1288592,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "631f8bdb-8f13-420f-bde2-dfec40b30011",
+      "blob": "59fdccf0-de0a-4b2d-8abe-7cf94b922007",
+      "created": "2026-09-21T20:23:51.671546Z",
+      "index": 24,
+      "modified": "2026-09-21T20:38:22.279890Z",
+      "path": "sub-007/sub-007_ses-20250906T123100_image.nwb",
+      "size": 1299856,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "4ddc7378-3125-425f-927c-c09d0e977038",
+      "blob": "d40e4d6e-e30c-4de9-b16f-b324f993f547",
+      "created": "2026-09-21T20:23:51.821286Z",
+      "index": 25,
+      "modified": "2026-09-21T20:38:22.299181Z",
+      "path": "sub-007/sub-007_ses-20250918T133000_image.nwb",
+      "size": 1299856,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "cc5d505f-57d7-4f24-a6ed-8f872e643a92",
+      "blob": "961102ad-ebaa-4323-8df7-a9fd69c8f291",
+      "created": "2026-09-21T20:23:52.891182Z",
+      "index": 26,
+      "modified": "2026-09-21T20:38:22.307613Z",
+      "path": "sub-008/sub-008_ses-20250806T101900_image.nwb",
+      "size": 1299856,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "8e97863a-b98d-4020-975b-643f1a384c5a",
+      "blob": "61c33392-2c5f-4c2f-9d23-a458f5fcb686",
+      "created": "2026-09-21T20:23:53.042702Z",
+      "index": 27,
+      "modified": "2026-09-21T20:38:22.316500Z",
+      "path": "sub-008/sub-008_ses-20250906T142800_image.nwb",
+      "size": 513976,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "c26b2267-7851-4f79-a19a-4893bb213c5f",
+      "blob": "8101f722-af8b-4c3d-90d1-5e9a14373ac0",
+      "created": "2026-09-21T20:23:53.195991Z",
+      "index": 28,
+      "modified": "2026-09-21T20:38:22.334755Z",
+      "path": "sub-008/sub-008_ses-20250918T153800_image.nwb",
+      "size": 1299856,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "cf122d9b-4517-494e-bc75-b7a468d14cd1",
+      "blob": "23cf33fb-1360-43cd-9e7f-a85d666ba156",
+      "created": "2026-09-21T20:23:53.154101Z",
+      "index": 29,
+      "modified": "2026-09-21T20:38:22.325480Z",
+      "path": "sub-009/sub-009_ses-20250812T105500_image.nwb",
+      "size": 1299856,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "68cc58d8-d9ad-4144-be9a-3a2c2601db1e",
+      "blob": "4c1228a8-e132-46fb-843e-4c558a20ee48",
+      "created": "2026-09-21T20:23:53.205668Z",
+      "index": 30,
+      "modified": "2026-09-21T20:38:22.343436Z",
+      "path": "sub-009/sub-009_ses-20250906T163200_image.nwb",
+      "size": 1299856,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "87a2e06f-1e2d-4b37-89ac-c225cc8688fa",
+      "blob": "39723d73-3a74-4e00-bf95-8ab351dea136",
+      "created": "2026-09-21T20:23:53.962382Z",
+      "index": 31,
+      "modified": "2026-09-21T20:38:22.352081Z",
+      "path": "sub-009/sub-009_ses-20250918T174200_image.nwb",
+      "size": 1299856,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "295bdc84-a57e-4574-89dd-2455ea0677c4",
+      "blob": "20204cec-c83f-4ab0-bc22-51ab6224cb0e",
+      "created": "2026-09-21T20:23:54.481787Z",
+      "index": 32,
+      "modified": "2026-09-21T20:38:22.360499Z",
+      "path": "sub-010/sub-010_ses-20250908T123900_image.nwb",
+      "size": 1299856,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "034421f1-36f2-4deb-99fc-f03ef0ef032b",
+      "blob": "3b38ed44-630f-43c9-9118-eac56df2a4f5",
+      "created": "2026-09-21T20:23:54.596613Z",
+      "index": 33,
+      "modified": "2026-09-21T20:38:22.379622Z",
+      "path": "sub-010/sub-010_ses-20250920T123600_image.nwb",
+      "size": 1299856,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "98df48f6-c316-4c77-bfd4-65e2e3b37409",
+      "blob": "a8b54b29-f3fa-4905-ba15-8ea69bdd86e3",
+      "created": "2026-09-21T20:23:54.532702Z",
+      "index": 34,
+      "modified": "2026-09-21T20:38:22.370230Z",
+      "path": "sub-011/sub-011_ses-20250908T144000_image.nwb",
+      "size": 1299856,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "c74de489-12cb-4217-aa15-709b20166bc1",
+      "blob": "50bcbfcc-78b8-4f4e-8a4d-f56eeba1edc5",
+      "created": "2026-09-21T20:23:54.613172Z",
+      "index": 35,
+      "modified": "2026-09-21T20:38:22.388178Z",
+      "path": "sub-011/sub-011_ses-20250920T144000_image.nwb",
+      "size": 1299856,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "ffa1b1a2-ad66-48bb-bcd9-6ab34c2c198c",
+      "blob": "2a91b5d4-1b07-4bcb-9c07-23ed603f2521",
+      "created": "2026-09-21T20:23:54.854970Z",
+      "index": 36,
+      "modified": "2026-09-21T20:38:22.396124Z",
+      "path": "sub-012/sub-012_ses-20250908T163900_image.nwb",
+      "size": 1299856,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "5a506bf0-cb93-429a-8428-900ec6f1d511",
+      "blob": "03cdc3ac-ee4a-4073-996f-67362a1e8905",
+      "created": "2026-09-21T20:23:55.963118Z",
+      "index": 37,
+      "modified": "2026-09-21T20:38:22.412864Z",
+      "path": "sub-012/sub-012_ses-20250920T164300_image.nwb",
+      "size": 1299856,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "a6ee45dc-f6a1-47ae-9a98-c61ea800c555",
+      "blob": "a90ae011-a1ab-4c05-a978-67c508984921",
+      "created": "2026-09-21T20:23:55.959908Z",
+      "index": 38,
+      "modified": "2026-09-21T20:38:22.404513Z",
+      "path": "sub-013/sub-013_ses-20260112T130100_image.nwb",
+      "size": 1299792,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "7df28d10-d33d-40fe-9bb1-f0f618afd9c5",
+      "blob": "13af78ed-5aec-49ba-8198-18fc74b8795f",
+      "created": "2026-09-21T20:23:56.067627Z",
+      "index": 39,
+      "modified": "2026-09-21T20:38:22.422035Z",
+      "path": "sub-013/sub-013_ses-20260115T102500_image.nwb",
+      "size": 1299792,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "c0667925-ddbf-4cd3-8d83-4207e04e7487",
+      "blob": "2bb9481d-1d5b-4d30-bcf5-fab4ece137dd",
+      "created": "2026-09-21T20:23:56.082911Z",
+      "index": 40,
+      "modified": "2026-09-21T20:38:22.430367Z",
+      "path": "sub-014/sub-014_ses-20260112T150300_image.nwb",
+      "size": 1299792,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "7cad0618-2273-47cd-90a9-77a14bb4494b",
+      "blob": "7e6b7812-47e0-4090-bcde-c52c8202563f",
+      "created": "2026-09-21T20:23:56.101511Z",
+      "index": 41,
+      "modified": "2026-09-21T20:38:22.438935Z",
+      "path": "sub-014/sub-014_ses-20260115T134700_image.nwb",
+      "size": 1299792,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "fe9fab6a-2d67-4091-b61d-3ee81a54e9dc",
+      "blob": "4187b4c5-08d9-4b66-9a3a-d0d3f12881de",
+      "created": "2026-09-21T20:23:57.421997Z",
+      "index": 42,
+      "modified": "2026-09-21T20:38:22.455554Z",
+      "path": "sub-015/sub-015_ses-20260112T170100_image.nwb",
+      "size": 1299792,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "ce4fb3b2-2270-42d3-8c70-c185f55230e2",
+      "blob": "79bbc238-696b-46e6-b9f0-6982f64f76b7",
+      "created": "2026-09-21T20:23:57.334719Z",
+      "index": 43,
+      "modified": "2026-09-21T20:38:22.447431Z",
+      "path": "sub-015/sub-015_ses-20260115T154800_image.nwb",
+      "size": 1178840,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "8a0bdda7-48da-44ec-8a5a-e7a080a45b62",
+      "blob": "e232f25d-3474-4abc-8db1-6c94001a3aa1",
+      "created": "2026-09-21T20:23:57.535318Z",
+      "index": 44,
+      "modified": "2026-09-21T20:38:22.463479Z",
+      "path": "sub-016/sub-016_ses-20260113T114300_image.nwb",
+      "size": 1299792,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "8bcf1a89-9e6d-4a1e-9d92-7e5b0c2f31aa",
+      "blob": "6448ea7b-ef10-4782-aef8-33ae4262a097",
+      "created": "2026-09-21T20:23:57.627743Z",
+      "index": 45,
+      "modified": "2026-09-21T20:38:22.480401Z",
+      "path": "sub-016/sub-016_ses-20260116T104600_image.nwb",
+      "size": 1299792,
+      "split": "TRAIN",
+      "zarr": null
+    },
+    {
+      "asset_id": "5ddf9f65-b67c-4bcd-81f2-da779a41e322",
+      "blob": "32930c1a-7284-42d8-8522-a1803e623ec1",
+      "created": "2026-09-21T20:23:57.606848Z",
+      "index": 46,
+      "modified": "2026-09-21T20:38:22.471798Z",
+      "path": "sub-017/sub-017_ses-20260113T134100_image.nwb",
+      "size": 1299792,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "814bfc26-c7c3-4dca-b303-45d7d447fbce",
+      "blob": "2533c3af-034a-4fe2-a131-338855b4610e",
+      "created": "2026-09-21T20:23:58.452419Z",
+      "index": 47,
+      "modified": "2026-09-21T20:38:22.488231Z",
+      "path": "sub-017/sub-017_ses-20260116T124600_image.nwb",
+      "size": 1203872,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "4adc6460-c114-4e38-a9e1-f47dd7eba149",
+      "blob": "b440aa5b-1c54-4a2a-8036-2b861183d72e",
+      "created": "2026-09-21T20:23:58.544823Z",
+      "index": 48,
+      "modified": "2026-09-21T20:38:22.496492Z",
+      "path": "sub-018/sub-018_ses-20260113T160200_image.nwb",
+      "size": 1299792,
+      "split": "HELD",
+      "zarr": null
+    },
+    {
+      "asset_id": "b902c9fa-a999-4778-81bc-55c3d9c740e0",
+      "blob": "606caaa0-67aa-4512-a187-6c7398f483be",
+      "created": "2026-09-21T20:23:58.655422Z",
+      "index": 49,
+      "modified": "2026-09-21T20:38:22.505892Z",
+      "path": "sub-018/sub-018_ses-20260116T144600_image.nwb",
+      "size": 1299792,
+      "split": "HELD",
+      "zarr": null
+    }
+  ],
+  "selection": "all files, pilot whole subject001 excluded, remaining subject prefixes rank SHA256(s131-d-reserve-2027|subject) first10 TRAIN last7 HELD",
+  "source": {
+    "access": [
+      {
+        "schemaKey": "AccessRequirements",
+        "status": "dandi:OpenAccess"
+      }
+    ],
+    "assetsSummary": {
+      "approach": [],
+      "dataStandard": [
+        {
+          "identifier": "RRID:SCR_015242",
+          "name": "Neurodata Without Borders (NWB)",
+          "schemaKey": "StandardsType"
+        }
+      ],
+      "measurementTechnique": [
+        {
+          "name": "analytical technique",
+          "schemaKey": "MeasurementTechniqueType"
+        }
+      ],
+      "numberOfBytes": 62077840,
+      "numberOfFiles": 50,
+      "numberOfSubjects": 18,
+      "schemaKey": "AssetsSummary",
+      "species": [
+        {
+          "identifier": "http://purl.obolibrary.org/obo/NCBITaxon_10090",
+          "name": "Mus musculus - House mouse",
+          "schemaKey": "SpeciesType"
+        }
+      ],
+      "variableMeasured": [
+        "ProcessingModule"
+      ]
+    },
+    "citation": "Tang, Rockwell (2026) Visual gamma stimulation causes prolonged enhancement of low-frequency blood flow oscillations across superficial cortical regions in mice (Version 0.260921.2038) [Data set]. DANDI Archive. https://doi.org/10.48324/dandi.001790/0.260921.2038",
+    "doi": "10.48324/dandi.001790/0.260921.2038",
+    "license": [
+      "spdx:CC-BY-4.0"
+    ],
+    "name": "Visual gamma stimulation causes prolonged enhancement of low-frequency blood flow oscillations across superficial cortical regions in mice",
+    "url": "https://dandiarchive.org/dandiset/001790/0.260921.2038",
+    "version": "0.260921.2038"
+  }
+}
