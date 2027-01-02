@@ -1,3 +1,7 @@
+# S135 — 2 janvier 2027
+
+S135 montre que la métrique transportée et un plan de sélection des points commun sont nécessaires pour distinguer variation physique et observation. Quatre portes métrologiques conditionnelles B passent avec corrections externes connues ; les acquisitions complémentaires discriminent les alias synthétiques mais les 29 et les cascades signées ne sont pas confirmés. Sur un banc thermique réel, C2 et C6 apportent des gains locaux, avec couverture fragile et sans validation externe de dimension critique. Les références conjointes restent conditionnelles. V3.6.7 inchangée. [Rapport S135](research/S135/README_S135.md) · [Archives](research/S135/ASSETS.md).
+
 # S134 — 2 janvier 2027
 
 S134 établit la dépendance structurelle des profils R1–10, teste les références conditionnelles conjointes, l'information de géométrie multivariée et les MC sous coût déclaré. Les pendules réels illustrent le dépassement de support et la distinction entre géométrie et plongement. V3.6.7 candidate : alignement métrologique explicite natif/F3, sonde F3 opt-in, références numériques conditionnelles, vraies lignes conjointes avec gardes ; 401/401 tests complets, 352/352 unifiés, 29 et théorie préservés. Aucun régime physique certifié. [Rapport S134](research/S134/README_S134.md) · [Archives](research/S134/ASSETS.md).

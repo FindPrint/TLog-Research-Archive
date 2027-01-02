@@ -1,0 +1,1050 @@
+{
+  "assertions": 1125,
+  "counts": {
+    "budget": 45,
+    "canonical_points_unique": 45,
+    "fixed_id_distance_matrix": 45,
+    "fixed_id_estimator": 90,
+    "grid": 45,
+    "independent_estimator_approx": 360,
+    "lb_positive": 135,
+    "manifest": 5,
+    "matched_original_exact": 90,
+    "ratio_positive": 135,
+    "row_permutation_ids": 45,
+    "sample_jaccard_exact": 45,
+    "source_replay_bytes": 1,
+    "summary_estimate": 30,
+    "summary_jaccard": 9
+  },
+  "max_estimator_absolute_error_vs_export": 5.329070518200751e-15,
+  "max_fixed_id_pair_distance_error": 1.7763568394002505e-15,
+  "rows": [
+    {
+      "D": 2,
+      "distance_max_error": 0.0,
+      "fixed": {
+        "LevinaBickel": 2.023839732243456,
+        "TwoNN": 1.9387722064713702
+      },
+      "id_overlap": 192,
+      "jaccard": 1.0,
+      "n": 192,
+      "original": {
+        "LevinaBickel": 2.023839732243456,
+        "TwoNN": 1.938772206471371
+      },
+      "seed": 135010,
+      "transformed": {
+        "LevinaBickel": 2.023839732243456,
+        "TwoNN": 1.9387722064713702
+      }
+    },
+    {
+      "D": 2,
+      "distance_max_error": 0.0,
+      "fixed": {
+        "LevinaBickel": 2.1018444188167957,
+        "TwoNN": 1.9548753941436816
+      },
+      "id_overlap": 192,
+      "jaccard": 1.0,
+      "n": 192,
+      "original": {
+        "LevinaBickel": 2.1018444188167957,
+        "TwoNN": 1.9548753941436814
+      },
+      "seed": 135011,
+      "transformed": {
+        "LevinaBickel": 2.1018444188167957,
+        "TwoNN": 1.9548753941436816
+      }
+    },
+    {
+      "D": 2,
+      "distance_max_error": 0.0,
+      "fixed": {
+        "LevinaBickel": 2.111796041331609,
+        "TwoNN": 2.38157386450837
+      },
+      "id_overlap": 192,
+      "jaccard": 1.0,
+      "n": 192,
+      "original": {
+        "LevinaBickel": 2.111796041331609,
+        "TwoNN": 2.38157386450837
+      },
+      "seed": 135012,
+      "transformed": {
+        "LevinaBickel": 2.111796041331609,
+        "TwoNN": 2.38157386450837
+      }
+    },
+    {
+      "D": 2,
+      "distance_max_error": 0.0,
+      "fixed": {
+        "LevinaBickel": 2.0419167283488893,
+        "TwoNN": 2.100311887170763
+      },
+      "id_overlap": 345,
+      "jaccard": 0.696969696969697,
+      "n": 512,
+      "original": {
+        "LevinaBickel": 2.0419167283488893,
+        "TwoNN": 2.1003118871707636
+      },
+      "seed": 135013,
+      "transformed": {
+        "LevinaBickel": 2.0587051166868986,
+        "TwoNN": 2.139528919474537
+      }
+    },
+    {
+      "D": 2,
+      "distance_max_error": 0.0,
+      "fixed": {
+        "LevinaBickel": 2.134135228426005,
+        "TwoNN": 2.0522498855281257
+      },
+      "id_overlap": 338,
+      "jaccard": 0.6733067729083665,
+      "n": 512,
+      "original": {
+        "LevinaBickel": 2.134135228426005,
+        "TwoNN": 2.052249885528126
+      },
+      "seed": 135014,
+      "transformed": {
+        "LevinaBickel": 2.1077360686594946,
+        "TwoNN": 2.0560300484179184
+      }
+    },
+    {
+      "D": 2,
+      "distance_max_error": 0.0,
+      "fixed": {
+        "LevinaBickel": 2.047541993012827,
+        "TwoNN": 2.020365961581471
+      },
+      "id_overlap": 346,
+      "jaccard": 0.7004048582995951,
+      "n": 512,
+      "original": {
+        "LevinaBickel": 2.047541993012827,
+        "TwoNN": 2.0203659615814704
+      },
+      "seed": 135015,
+      "transformed": {
+        "LevinaBickel": 2.0614801988990767,
+        "TwoNN": 2.081336616363842
+      }
+    },
+    {
+      "D": 2,
+      "distance_max_error": 0.0,
+      "fixed": {
+        "LevinaBickel": 1.9038393096554886,
+        "TwoNN": 1.984568414388024
+      },
+      "id_overlap": 186,
+      "jaccard": 0.28440366972477066,
+      "n": 1024,
+      "original": {
+        "LevinaBickel": 1.9038393096554886,
+        "TwoNN": 1.9845684143880247
+      },
+      "seed": 135016,
+      "transformed": {
+        "LevinaBickel": 2.040193854284972,
+        "TwoNN": 1.8764651280392024
+      }
+    },
+    {
+      "D": 2,
+      "distance_max_error": 0.0,
+      "fixed": {
+        "LevinaBickel": 1.9963992127240815,
+        "TwoNN": 1.9446387328966408
+      },
+      "id_overlap": 174,
+      "jaccard": 0.26126126126126126,
+      "n": 1024,
+      "original": {
+        "LevinaBickel": 1.9963992127240815,
+        "TwoNN": 1.9446387328966415
+      },
+      "seed": 135017,
+      "transformed": {
+        "LevinaBickel": 2.058904896058287,
+        "TwoNN": 2.0308896873383326
+      }
+    },
+    {
+      "D": 2,
+      "distance_max_error": 0.0,
+      "fixed": {
+        "LevinaBickel": 1.9805723390433736,
+        "TwoNN": 1.9856209084140266
+      },
+      "id_overlap": 184,
+      "jaccard": 0.2804878048780488,
+      "n": 1024,
+      "original": {
+        "LevinaBickel": 1.9805723390433736,
+        "TwoNN": 1.9856209084140273
+      },
+      "seed": 135018,
+      "transformed": {
+        "LevinaBickel": 2.0743717623929263,
+        "TwoNN": 1.9765577216379033
+      }
+    },
+    {
+      "D": 4,
+      "distance_max_error": 8.881784197001252e-16,
+      "fixed": {
+        "LevinaBickel": 3.984892587565502,
+        "TwoNN": 3.655770220405255
+      },
+      "id_overlap": 192,
+      "jaccard": 1.0,
+      "n": 192,
+      "original": {
+        "LevinaBickel": 3.984892587565502,
+        "TwoNN": 3.6557702204052545
+      },
+      "seed": 135019,
+      "transformed": {
+        "LevinaBickel": 3.984892587565502,
+        "TwoNN": 3.655770220405255
+      }
+    },
+    {
+      "D": 4,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 4.0082856238301945,
+        "TwoNN": 4.016143493797997
+      },
+      "id_overlap": 192,
+      "jaccard": 1.0,
+      "n": 192,
+      "original": {
+        "LevinaBickel": 4.008285623830195,
+        "TwoNN": 4.016143493797997
+      },
+      "seed": 135020,
+      "transformed": {
+        "LevinaBickel": 4.0082856238301945,
+        "TwoNN": 4.016143493797997
+      }
+    },
+    {
+      "D": 4,
+      "distance_max_error": 8.881784197001252e-16,
+      "fixed": {
+        "LevinaBickel": 3.9544205590109796,
+        "TwoNN": 4.080450353017483
+      },
+      "id_overlap": 192,
+      "jaccard": 1.0,
+      "n": 192,
+      "original": {
+        "LevinaBickel": 3.9544205590109787,
+        "TwoNN": 4.080450353017482
+      },
+      "seed": 135021,
+      "transformed": {
+        "LevinaBickel": 3.9544205590109796,
+        "TwoNN": 4.080450353017483
+      }
+    },
+    {
+      "D": 4,
+      "distance_max_error": 8.881784197001252e-16,
+      "fixed": {
+        "LevinaBickel": 4.049491790361452,
+        "TwoNN": 4.006774006094763
+      },
+      "id_overlap": 339,
+      "jaccard": 0.6766467065868264,
+      "n": 512,
+      "original": {
+        "LevinaBickel": 4.049491790361452,
+        "TwoNN": 4.006774006094762
+      },
+      "seed": 135022,
+      "transformed": {
+        "LevinaBickel": 3.9931556486185924,
+        "TwoNN": 3.9422332077725115
+      }
+    },
+    {
+      "D": 4,
+      "distance_max_error": 8.881784197001252e-16,
+      "fixed": {
+        "LevinaBickel": 3.935531645899469,
+        "TwoNN": 3.8012078977810173
+      },
+      "id_overlap": 340,
+      "jaccard": 0.68,
+      "n": 512,
+      "original": {
+        "LevinaBickel": 3.935531645899469,
+        "TwoNN": 3.8012078977810173
+      },
+      "seed": 135023,
+      "transformed": {
+        "LevinaBickel": 3.9864250064061095,
+        "TwoNN": 3.6536140957641536
+      }
+    },
+    {
+      "D": 4,
+      "distance_max_error": 8.881784197001252e-16,
+      "fixed": {
+        "LevinaBickel": 3.9820445291949325,
+        "TwoNN": 4.0003559525172
+      },
+      "id_overlap": 345,
+      "jaccard": 0.696969696969697,
+      "n": 512,
+      "original": {
+        "LevinaBickel": 3.9820445291949325,
+        "TwoNN": 4.000355952517201
+      },
+      "seed": 135024,
+      "transformed": {
+        "LevinaBickel": 4.036981384239314,
+        "TwoNN": 3.7935448441763904
+      }
+    },
+    {
+      "D": 4,
+      "distance_max_error": 8.881784197001252e-16,
+      "fixed": {
+        "LevinaBickel": 4.083269846123064,
+        "TwoNN": 3.922066379574697
+      },
+      "id_overlap": 188,
+      "jaccard": 0.2883435582822086,
+      "n": 1024,
+      "original": {
+        "LevinaBickel": 4.083269846123064,
+        "TwoNN": 3.922066379574698
+      },
+      "seed": 135025,
+      "transformed": {
+        "LevinaBickel": 4.002960441851697,
+        "TwoNN": 4.315550055172222
+      }
+    },
+    {
+      "D": 4,
+      "distance_max_error": 8.881784197001252e-16,
+      "fixed": {
+        "LevinaBickel": 4.028587554307291,
+        "TwoNN": 3.770294917352524
+      },
+      "id_overlap": 171,
+      "jaccard": 0.2556053811659193,
+      "n": 1024,
+      "original": {
+        "LevinaBickel": 4.028587554307291,
+        "TwoNN": 3.7702949173525235
+      },
+      "seed": 135026,
+      "transformed": {
+        "LevinaBickel": 3.911884291552778,
+        "TwoNN": 4.085312118414157
+      }
+    },
+    {
+      "D": 4,
+      "distance_max_error": 8.881784197001252e-16,
+      "fixed": {
+        "LevinaBickel": 4.018178481553271,
+        "TwoNN": 3.921776985381732
+      },
+      "id_overlap": 171,
+      "jaccard": 0.2556053811659193,
+      "n": 1024,
+      "original": {
+        "LevinaBickel": 4.018178481553271,
+        "TwoNN": 3.9217769853817313
+      },
+      "seed": 135027,
+      "transformed": {
+        "LevinaBickel": 4.099213570095741,
+        "TwoNN": 3.7753837568146835
+      }
+    },
+    {
+      "D": 6,
+      "distance_max_error": 8.881784197001252e-16,
+      "fixed": {
+        "LevinaBickel": 5.822379564149391,
+        "TwoNN": 5.848489404765254
+      },
+      "id_overlap": 192,
+      "jaccard": 1.0,
+      "n": 192,
+      "original": {
+        "LevinaBickel": 5.822379564149391,
+        "TwoNN": 5.848489404765255
+      },
+      "seed": 135028,
+      "transformed": {
+        "LevinaBickel": 5.822379564149391,
+        "TwoNN": 5.848489404765254
+      }
+    },
+    {
+      "D": 6,
+      "distance_max_error": 8.881784197001252e-16,
+      "fixed": {
+        "LevinaBickel": 5.6705445898222235,
+        "TwoNN": 6.954747282688856
+      },
+      "id_overlap": 192,
+      "jaccard": 1.0,
+      "n": 192,
+      "original": {
+        "LevinaBickel": 5.670544589822225,
+        "TwoNN": 6.954747282688858
+      },
+      "seed": 135029,
+      "transformed": {
+        "LevinaBickel": 5.6705445898222235,
+        "TwoNN": 6.954747282688856
+      }
+    },
+    {
+      "D": 6,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 5.685174346212484,
+        "TwoNN": 6.622709612256956
+      },
+      "id_overlap": 192,
+      "jaccard": 1.0,
+      "n": 192,
+      "original": {
+        "LevinaBickel": 5.685174346212484,
+        "TwoNN": 6.622709612256957
+      },
+      "seed": 135030,
+      "transformed": {
+        "LevinaBickel": 5.685174346212484,
+        "TwoNN": 6.622709612256956
+      }
+    },
+    {
+      "D": 6,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 5.9148929159176,
+        "TwoNN": 6.2387655105372115
+      },
+      "id_overlap": 346,
+      "jaccard": 0.7004048582995951,
+      "n": 512,
+      "original": {
+        "LevinaBickel": 5.9148929159176005,
+        "TwoNN": 6.238765510537212
+      },
+      "seed": 135031,
+      "transformed": {
+        "LevinaBickel": 5.9322672477579,
+        "TwoNN": 5.990831103201503
+      }
+    },
+    {
+      "D": 6,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 5.725360771227344,
+        "TwoNN": 6.269836849628011
+      },
+      "id_overlap": 345,
+      "jaccard": 0.696969696969697,
+      "n": 512,
+      "original": {
+        "LevinaBickel": 5.725360771227344,
+        "TwoNN": 6.269836849628011
+      },
+      "seed": 135032,
+      "transformed": {
+        "LevinaBickel": 5.654186609766195,
+        "TwoNN": 6.171847760346794
+      }
+    },
+    {
+      "D": 6,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 5.70805786495394,
+        "TwoNN": 5.724083928947604
+      },
+      "id_overlap": 347,
+      "jaccard": 0.7038539553752535,
+      "n": 512,
+      "original": {
+        "LevinaBickel": 5.70805786495394,
+        "TwoNN": 5.724083928947604
+      },
+      "seed": 135033,
+      "transformed": {
+        "LevinaBickel": 5.801167508584774,
+        "TwoNN": 6.009564015210571
+      }
+    },
+    {
+      "D": 6,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 5.919031845235003,
+        "TwoNN": 5.866566323527769
+      },
+      "id_overlap": 174,
+      "jaccard": 0.26126126126126126,
+      "n": 1024,
+      "original": {
+        "LevinaBickel": 5.919031845235003,
+        "TwoNN": 5.866566323527768
+      },
+      "seed": 135034,
+      "transformed": {
+        "LevinaBickel": 5.615453051335176,
+        "TwoNN": 5.57725920436342
+      }
+    },
+    {
+      "D": 6,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 5.988044354086319,
+        "TwoNN": 5.168251597635711
+      },
+      "id_overlap": 171,
+      "jaccard": 0.2556053811659193,
+      "n": 1024,
+      "original": {
+        "LevinaBickel": 5.988044354086319,
+        "TwoNN": 5.1682515976357095
+      },
+      "seed": 135035,
+      "transformed": {
+        "LevinaBickel": 5.998021259629141,
+        "TwoNN": 5.575066142263929
+      }
+    },
+    {
+      "D": 6,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 5.755304120356836,
+        "TwoNN": 5.904305955801801
+      },
+      "id_overlap": 168,
+      "jaccard": 0.25,
+      "n": 1024,
+      "original": {
+        "LevinaBickel": 5.755304120356838,
+        "TwoNN": 5.904305955801801
+      },
+      "seed": 135036,
+      "transformed": {
+        "LevinaBickel": 5.865570439993099,
+        "TwoNN": 6.71222181115323
+      }
+    },
+    {
+      "D": 8,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 7.035636164377147,
+        "TwoNN": 6.783480835904419
+      },
+      "id_overlap": 192,
+      "jaccard": 1.0,
+      "n": 192,
+      "original": {
+        "LevinaBickel": 7.035636164377146,
+        "TwoNN": 6.783480835904421
+      },
+      "seed": 135037,
+      "transformed": {
+        "LevinaBickel": 7.035636164377147,
+        "TwoNN": 6.783480835904419
+      }
+    },
+    {
+      "D": 8,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 6.858882072291794,
+        "TwoNN": 7.866705541712533
+      },
+      "id_overlap": 192,
+      "jaccard": 1.0,
+      "n": 192,
+      "original": {
+        "LevinaBickel": 6.858882072291794,
+        "TwoNN": 7.8667055417125304
+      },
+      "seed": 135038,
+      "transformed": {
+        "LevinaBickel": 6.858882072291794,
+        "TwoNN": 7.866705541712533
+      }
+    },
+    {
+      "D": 8,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 7.179813456107223,
+        "TwoNN": 8.43633833728864
+      },
+      "id_overlap": 192,
+      "jaccard": 1.0,
+      "n": 192,
+      "original": {
+        "LevinaBickel": 7.179813456107224,
+        "TwoNN": 8.436338337288639
+      },
+      "seed": 135039,
+      "transformed": {
+        "LevinaBickel": 7.179813456107223,
+        "TwoNN": 8.43633833728864
+      }
+    },
+    {
+      "D": 8,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 7.282813556478438,
+        "TwoNN": 7.607142409203575
+      },
+      "id_overlap": 344,
+      "jaccard": 0.6935483870967742,
+      "n": 512,
+      "original": {
+        "LevinaBickel": 7.28281355647844,
+        "TwoNN": 7.6071424092035755
+      },
+      "seed": 135040,
+      "transformed": {
+        "LevinaBickel": 7.1947451497677095,
+        "TwoNN": 7.36126435031883
+      }
+    },
+    {
+      "D": 8,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 7.086992554583585,
+        "TwoNN": 7.07045129346095
+      },
+      "id_overlap": 349,
+      "jaccard": 0.7107942973523421,
+      "n": 512,
+      "original": {
+        "LevinaBickel": 7.086992554583585,
+        "TwoNN": 7.07045129346095
+      },
+      "seed": 135041,
+      "transformed": {
+        "LevinaBickel": 7.2827738135147255,
+        "TwoNN": 7.6640631151336835
+      }
+    },
+    {
+      "D": 8,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 7.383613487180103,
+        "TwoNN": 8.148809869927073
+      },
+      "id_overlap": 343,
+      "jaccard": 0.6901408450704225,
+      "n": 512,
+      "original": {
+        "LevinaBickel": 7.383613487180102,
+        "TwoNN": 8.14880986992707
+      },
+      "seed": 135042,
+      "transformed": {
+        "LevinaBickel": 7.3610081131675145,
+        "TwoNN": 7.821610641798323
+      }
+    },
+    {
+      "D": 8,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 7.357239042507786,
+        "TwoNN": 6.851842289915914
+      },
+      "id_overlap": 169,
+      "jaccard": 0.2518628912071535,
+      "n": 1024,
+      "original": {
+        "LevinaBickel": 7.357239042507786,
+        "TwoNN": 6.851842289915915
+      },
+      "seed": 135043,
+      "transformed": {
+        "LevinaBickel": 7.312883297378885,
+        "TwoNN": 7.471286915525044
+      }
+    },
+    {
+      "D": 8,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 7.184297067508264,
+        "TwoNN": 7.473989948010192
+      },
+      "id_overlap": 179,
+      "jaccard": 0.2708018154311649,
+      "n": 1024,
+      "original": {
+        "LevinaBickel": 7.184297067508264,
+        "TwoNN": 7.473989948010189
+      },
+      "seed": 135044,
+      "transformed": {
+        "LevinaBickel": 7.335712320013214,
+        "TwoNN": 7.536808979257318
+      }
+    },
+    {
+      "D": 8,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 7.42273278465239,
+        "TwoNN": 8.07339153232007
+      },
+      "id_overlap": 183,
+      "jaccard": 0.2785388127853881,
+      "n": 1024,
+      "original": {
+        "LevinaBickel": 7.42273278465239,
+        "TwoNN": 8.07339153232007
+      },
+      "seed": 135045,
+      "transformed": {
+        "LevinaBickel": 7.529409419318156,
+        "TwoNN": 7.5689478684480465
+      }
+    },
+    {
+      "D": 10,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 8.019599559192788,
+        "TwoNN": 7.932843160541015
+      },
+      "id_overlap": 192,
+      "jaccard": 1.0,
+      "n": 192,
+      "original": {
+        "LevinaBickel": 8.019599559192786,
+        "TwoNN": 7.932843160541018
+      },
+      "seed": 135046,
+      "transformed": {
+        "LevinaBickel": 8.019599559192788,
+        "TwoNN": 7.932843160541015
+      }
+    },
+    {
+      "D": 10,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 8.219041567377669,
+        "TwoNN": 8.950831310588805
+      },
+      "id_overlap": 192,
+      "jaccard": 1.0,
+      "n": 192,
+      "original": {
+        "LevinaBickel": 8.219041567377669,
+        "TwoNN": 8.950831310588809
+      },
+      "seed": 135047,
+      "transformed": {
+        "LevinaBickel": 8.219041567377669,
+        "TwoNN": 8.950831310588805
+      }
+    },
+    {
+      "D": 10,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 8.680393801379447,
+        "TwoNN": 8.762612067593727
+      },
+      "id_overlap": 192,
+      "jaccard": 1.0,
+      "n": 192,
+      "original": {
+        "LevinaBickel": 8.680393801379447,
+        "TwoNN": 8.762612067593725
+      },
+      "seed": 135048,
+      "transformed": {
+        "LevinaBickel": 8.680393801379447,
+        "TwoNN": 8.762612067593727
+      }
+    },
+    {
+      "D": 10,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 8.689300193875722,
+        "TwoNN": 9.324059561698009
+      },
+      "id_overlap": 350,
+      "jaccard": 0.7142857142857143,
+      "n": 512,
+      "original": {
+        "LevinaBickel": 8.689300193875722,
+        "TwoNN": 9.32405956169801
+      },
+      "seed": 135049,
+      "transformed": {
+        "LevinaBickel": 8.549327683715441,
+        "TwoNN": 9.424694560216194
+      }
+    },
+    {
+      "D": 10,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 8.850079374809901,
+        "TwoNN": 9.735122560664216
+      },
+      "id_overlap": 345,
+      "jaccard": 0.696969696969697,
+      "n": 512,
+      "original": {
+        "LevinaBickel": 8.850079374809903,
+        "TwoNN": 9.735122560664214
+      },
+      "seed": 135050,
+      "transformed": {
+        "LevinaBickel": 8.839592323444743,
+        "TwoNN": 10.064959888981688
+      }
+    },
+    {
+      "D": 10,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 8.88981735234593,
+        "TwoNN": 10.532531555524676
+      },
+      "id_overlap": 342,
+      "jaccard": 0.6867469879518072,
+      "n": 512,
+      "original": {
+        "LevinaBickel": 8.88981735234593,
+        "TwoNN": 10.532531555524676
+      },
+      "seed": 135051,
+      "transformed": {
+        "LevinaBickel": 8.973917621988189,
+        "TwoNN": 10.62227184842098
+      }
+    },
+    {
+      "D": 10,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 8.833594204746346,
+        "TwoNN": 8.944525937177074
+      },
+      "id_overlap": 176,
+      "jaccard": 0.26506024096385544,
+      "n": 1024,
+      "original": {
+        "LevinaBickel": 8.833594204746346,
+        "TwoNN": 8.944525937177074
+      },
+      "seed": 135052,
+      "transformed": {
+        "LevinaBickel": 8.557020351156245,
+        "TwoNN": 9.3311660801857
+      }
+    },
+    {
+      "D": 10,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 8.603865251980695,
+        "TwoNN": 9.604196383765567
+      },
+      "id_overlap": 171,
+      "jaccard": 0.2556053811659193,
+      "n": 1024,
+      "original": {
+        "LevinaBickel": 8.603865251980693,
+        "TwoNN": 9.604196383765567
+      },
+      "seed": 135053,
+      "transformed": {
+        "LevinaBickel": 8.757174146586816,
+        "TwoNN": 9.935026723330283
+      }
+    },
+    {
+      "D": 10,
+      "distance_max_error": 1.7763568394002505e-15,
+      "fixed": {
+        "LevinaBickel": 8.636808320618618,
+        "TwoNN": 9.73516379045705
+      },
+      "id_overlap": 191,
+      "jaccard": 0.2942989214175655,
+      "n": 1024,
+      "original": {
+        "LevinaBickel": 8.636808320618618,
+        "TwoNN": 9.735163790457047
+      },
+      "seed": 135054,
+      "transformed": {
+        "LevinaBickel": 8.684118584428447,
+        "TwoNN": 9.013089922434267
+      }
+    }
+  ],
+  "scope": "synthetic declared cap (no inference of physical dimension or metric verification); independent lex ordering and cdist math, same declared RNG and exact source hashes",
+  "summary": {
+    "1024": {
+      "LevinaBickel": {
+        "crossings_R1_R10": {
+          "1": 0,
+          "10": 0,
+          "2": 3,
+          "3": 0,
+          "4": 1,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0
+        },
+        "gt_005": 12,
+        "matched_max_difference": 1.7763568394002505e-15,
+        "max_difference": 0.3035787938998302,
+        "pairs": 15
+      },
+      "TwoNN": {
+        "crossings_R1_R10": {
+          "1": 0,
+          "10": 0,
+          "2": 1,
+          "3": 0,
+          "4": 2,
+          "5": 0,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        },
+        "gt_005": 14,
+        "matched_max_difference": 2.6645352591003757e-15,
+        "max_difference": 0.8079158553514274,
+        "pairs": 15
+      },
+      "jaccard_mean": 0.26724945079175705,
+      "jaccard_min": 0.25,
+      "worlds": 15
+    },
+    "192": {
+      "LevinaBickel": {
+        "crossings_R1_R10": {
+          "1": 0,
+          "10": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0
+        },
+        "gt_005": 0,
+        "matched_max_difference": 2.6645352591003757e-15,
+        "max_difference": 2.6645352591003757e-15,
+        "pairs": 15
+      },
+      "TwoNN": {
+        "crossings_R1_R10": {
+          "1": 0,
+          "10": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0
+        },
+        "gt_005": 0,
+        "matched_max_difference": 5.329070518200751e-15,
+        "max_difference": 5.329070518200751e-15,
+        "pairs": 15
+      },
+      "jaccard_mean": 1.0,
+      "jaccard_min": 1.0,
+      "worlds": 15
+    },
+    "512": {
+      "LevinaBickel": {
+        "crossings_R1_R10": {
+          "1": 0,
+          "10": 0,
+          "2": 0,
+          "3": 0,
+          "4": 2,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0
+        },
+        "gt_005": 9,
+        "matched_max_difference": 1.7763568394002505e-15,
+        "max_difference": 0.19578125893113807,
+        "pairs": 15
+      },
+      "TwoNN": {
+        "crossings_R1_R10": {
+          "1": 0,
+          "10": 1,
+          "2": 0,
+          "3": 0,
+          "4": 2,
+          "5": 0,
+          "6": 2,
+          "7": 0,
+          "8": 1,
+          "9": 0
+        },
+        "gt_005": 13,
+        "matched_max_difference": 3.552713678800501e-15,
+        "max_difference": 0.5936118216727335,
+        "pairs": 15
+      },
+      "jaccard_mean": 0.6945341447403656,
+      "jaccard_min": 0.6733067729083665,
+      "worlds": 15
+    }
+  }
+}

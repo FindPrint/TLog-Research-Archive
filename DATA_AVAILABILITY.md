@@ -1,3 +1,7 @@
+# S135 — disponibilité
+
+A/B/C/F : constructions, données et résultats synthétiques ; D : provenance de la source Thermal Fluid Predictor (licence CC BY 4.0 déclarée par les auteurs), scripts et seuls agrégats. Aucune donnée tierce brute ni donnée individuelle dans les archives publiques et privées. Le banc thermique unique ne constitue pas une validation externe intersites. [Rapport S135](research/S135/README_S135.md) · [Archives](research/S135/ASSETS.md).
+
 # S134 — disponibilité
 
 A/B/C/E/F : constructions, simulations et code de recherche. D : données de pendules du dépôt auteur MIT Kaheman et al., DOI 10.1016/j.ohx.2023.e00465, uniquement provenance, scripts et agrégats. Aucune donnée brute tierce ou donnée individuelle dans publication publique ou sauvegarde privée. [Rapport S134](research/S134/README_S134.md) · [Archives](research/S134/ASSETS.md).

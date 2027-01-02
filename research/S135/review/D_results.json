@@ -1,0 +1,47 @@
+{
+  "assertions": 792,
+  "counts": {
+    "battery_count": 1,
+    "comparison_base": 45,
+    "comparison_counts": 5,
+    "comparison_new": 45,
+    "direct_metric": 15,
+    "direct_state_count": 9,
+    "direct_state_scores": 9,
+    "factorial": 1,
+    "finite_schema": 120,
+    "git_blob": 1,
+    "header": 120,
+    "name_schema": 120,
+    "no_split_overlap": 1,
+    "positive_time": 119,
+    "qualified_rows": 1,
+    "relative_gain": 45,
+    "source_audit_count": 7,
+    "source_bytes": 1,
+    "source_crc": 1,
+    "source_md5": 1,
+    "split_gate": 4,
+    "statuses": 1,
+    "unique_run_id": 120
+  },
+  "scope": "independent csv parser, cadence, counts, direct-surface comparator and recomputed aggregate score contrasts; no model refit, no raw source bytes or individual measurements emitted; same instrument, no independently verified source calibration or exchangeability",
+  "source_aggregate_counts": {
+    "identical_feature_prefix_pairs": 0,
+    "identical_file_pairs": 0,
+    "inlet_equals_reference_rows": 33,
+    "nonpositive_time_intervals": 499,
+    "records": 120,
+    "rows": 144000,
+    "surface_equals_reference_rows": 4
+  },
+  "source_commit": "0b65f41c7b9c9fc490c6c1899b310af2a7d691ff",
+  "source_results_sha256": "ebece8a73c32fe0bbbf88090e31ebc3ebdb93a7ec1884fb5624097b2ea638b00",
+  "source_sha256": "6b4e72dc06f630f41a52218320304efe3ca0842309de4cd1c810c239884d2cd8",
+  "split_counts": {
+    "CAL_qualified": 24,
+    "DEV_qualified": 72,
+    "HELD_qualified": 23,
+    "HELD_refused": 1
+  }
+}

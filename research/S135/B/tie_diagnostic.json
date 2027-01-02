@@ -1,0 +1,199 @@
+{
+  "cases": [
+    {
+      "context": [
+        5,
+        192,
+        "quant",
+        "native_inverse"
+      ],
+      "different_eligible_rows": 1,
+      "grid": null,
+      "max_radius_abs_difference": 1.1102230246251565e-16,
+      "native_cKDTree_valid": 190,
+      "oracle_cdist_valid": 189
+    },
+    {
+      "context": [
+        7,
+        192,
+        "quant",
+        "native_raw"
+      ],
+      "different_eligible_rows": 1,
+      "grid": {
+        "exact_grid_regression": 2.904251597347425,
+        "tie_status_difference_cdist": 0,
+        "tie_status_difference_kdtree": 1,
+        "valid_exact_grid": 190
+      },
+      "max_radius_abs_difference": 5.551115123125783e-17,
+      "native_cKDTree_valid": 191,
+      "oracle_cdist_valid": 190
+    },
+    {
+      "context": [
+        12,
+        192,
+        "quant",
+        "native_raw"
+      ],
+      "different_eligible_rows": 2,
+      "grid": {
+        "exact_grid_regression": 2.5502445768304134,
+        "tie_status_difference_cdist": 6,
+        "tie_status_difference_kdtree": 8,
+        "valid_exact_grid": 180
+      },
+      "max_radius_abs_difference": 1.3877787807814457e-17,
+      "native_cKDTree_valid": 188,
+      "oracle_cdist_valid": 186
+    },
+    {
+      "context": [
+        14,
+        192,
+        "quant",
+        "native_raw"
+      ],
+      "different_eligible_rows": 1,
+      "grid": {
+        "exact_grid_regression": 3.8663130989756707,
+        "tie_status_difference_cdist": 2,
+        "tie_status_difference_kdtree": 1,
+        "valid_exact_grid": 188
+      },
+      "max_radius_abs_difference": 2.7755575615628914e-17,
+      "native_cKDTree_valid": 189,
+      "oracle_cdist_valid": 190
+    },
+    {
+      "context": [
+        17,
+        96,
+        "quant",
+        "native_raw"
+      ],
+      "different_eligible_rows": 1,
+      "grid": {
+        "exact_grid_regression": 3.583494202673933,
+        "tie_status_difference_cdist": 1,
+        "tie_status_difference_kdtree": 2,
+        "valid_exact_grid": 94
+      },
+      "max_radius_abs_difference": 2.7755575615628914e-17,
+      "native_cKDTree_valid": 96,
+      "oracle_cdist_valid": 95
+    },
+    {
+      "context": [
+        19,
+        192,
+        "quant",
+        "native_raw"
+      ],
+      "different_eligible_rows": 1,
+      "grid": {
+        "exact_grid_regression": 4.25996306700896,
+        "tie_status_difference_cdist": 1,
+        "tie_status_difference_kdtree": 0,
+        "valid_exact_grid": 190
+      },
+      "max_radius_abs_difference": 2.7755575615628914e-17,
+      "native_cKDTree_valid": 190,
+      "oracle_cdist_valid": 191
+    },
+    {
+      "context": [
+        27,
+        192,
+        "quant",
+        "native_raw"
+      ],
+      "different_eligible_rows": 1,
+      "grid": {
+        "exact_grid_regression": 3.541256051950834,
+        "tie_status_difference_cdist": 3,
+        "tie_status_difference_kdtree": 2,
+        "valid_exact_grid": 188
+      },
+      "max_radius_abs_difference": 1.3877787807814457e-17,
+      "native_cKDTree_valid": 190,
+      "oracle_cdist_valid": 191
+    },
+    {
+      "context": [
+        28,
+        192,
+        "quant",
+        "native_raw"
+      ],
+      "different_eligible_rows": 1,
+      "grid": {
+        "exact_grid_regression": 4.109751544042589,
+        "tie_status_difference_cdist": 1,
+        "tie_status_difference_kdtree": 2,
+        "valid_exact_grid": 189
+      },
+      "max_radius_abs_difference": 5.551115123125783e-17,
+      "native_cKDTree_valid": 191,
+      "oracle_cdist_valid": 190
+    },
+    {
+      "context": [
+        33,
+        192,
+        "quant",
+        "native_raw"
+      ],
+      "different_eligible_rows": 1,
+      "grid": {
+        "exact_grid_regression": 2.6884169139205776,
+        "tie_status_difference_cdist": 0,
+        "tie_status_difference_kdtree": 1,
+        "valid_exact_grid": 189
+      },
+      "max_radius_abs_difference": 1.3877787807814457e-17,
+      "native_cKDTree_valid": 190,
+      "oracle_cdist_valid": 189
+    },
+    {
+      "context": [
+        36,
+        96,
+        "quant",
+        "native_raw"
+      ],
+      "different_eligible_rows": 1,
+      "grid": {
+        "exact_grid_regression": 4.1291220828428,
+        "tie_status_difference_cdist": 0,
+        "tie_status_difference_kdtree": 1,
+        "valid_exact_grid": 95
+      },
+      "max_radius_abs_difference": 2.7755575615628914e-17,
+      "native_cKDTree_valid": 96,
+      "oracle_cdist_valid": 95
+    },
+    {
+      "context": [
+        39,
+        192,
+        "quant",
+        "native_raw"
+      ],
+      "different_eligible_rows": 1,
+      "grid": {
+        "exact_grid_regression": 3.5482579060319486,
+        "tie_status_difference_cdist": 3,
+        "tie_status_difference_kdtree": 4,
+        "valid_exact_grid": 188
+      },
+      "max_radius_abs_difference": 2.7755575615628914e-17,
+      "native_cKDTree_valid": 192,
+      "oracle_cdist_valid": 191
+    }
+  ],
+  "scope": "post-result diagnostic of exact-grid ties and represented binary distances; no gate change, no alternate engine adoption",
+  "sum_different_eligible_rows": 12
+}

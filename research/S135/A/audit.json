@@ -1,0 +1,101 @@
+{
+  "G3": true,
+  "actual_V367_spots": 32,
+  "checks": {
+    "CG_similarity": 243,
+    "Weyl": 180,
+    "actual_op": 180,
+    "actual_spot": 32,
+    "alias_rank_high": 9,
+    "alias_rank_low": 9,
+    "alias_same_observed": 9,
+    "author_metric": 243,
+    "core_sha": 1,
+    "diagnostic_bounds": 1200,
+    "empirical_white": 243,
+    "equivariance_inverse": 243,
+    "frozen_calibration": 243,
+    "joint_pairs": 120,
+    "joint_reference_difference": 594,
+    "joint_sign": 1440,
+    "joint_subset": 1800,
+    "joint_vertex_feasible": 594,
+    "native_metric_equivariance": 486,
+    "native_status": 486,
+    "physical_alias_white": 243,
+    "physical_bounds": 600,
+    "physical_raw": 243,
+    "position_bound": 180,
+    "pseudoinverse_on_support": 243,
+    "rank_base": 81,
+    "rank_lower": 180,
+    "rank_qualified": 90,
+    "rank_view": 243,
+    "row_projector": 243,
+    "singular_values": 180,
+    "spec_metric": 243,
+    "true_rank": 180
+  },
+  "inverse_metric_error_max": 3.412095888028002e-15,
+  "joint_reductions": 636,
+  "new_signs_vs_box": 42,
+  "projector_error_max": 3.4213940715539634e-13,
+  "rank_alias_witnesses": [
+    {
+      "D": 2,
+      "max_pos_error": 0.0035355339059327385,
+      "rank_high": 2,
+      "rank_low": 1
+    },
+    {
+      "D": 3,
+      "max_pos_error": 0.0040824829046386315,
+      "rank_high": 3,
+      "rank_low": 1
+    },
+    {
+      "D": 4,
+      "max_pos_error": 0.004330127018922194,
+      "rank_high": 4,
+      "rank_low": 1
+    },
+    {
+      "D": 5,
+      "max_pos_error": 0.004472135954999581,
+      "rank_high": 5,
+      "rank_low": 1
+    },
+    {
+      "D": 6,
+      "max_pos_error": 0.004564354645876385,
+      "rank_high": 6,
+      "rank_low": 1
+    },
+    {
+      "D": 7,
+      "max_pos_error": 0.004629100498862758,
+      "rank_high": 7,
+      "rank_low": 1
+    },
+    {
+      "D": 8,
+      "max_pos_error": 0.004677071733467427,
+      "rank_high": 8,
+      "rank_low": 1
+    },
+    {
+      "D": 9,
+      "max_pos_error": 0.004714045207910318,
+      "rank_high": 9,
+      "rank_low": 1
+    },
+    {
+      "D": 10,
+      "max_pos_error": 0.004743416490252571,
+      "rank_high": 10,
+      "rank_low": 1
+    }
+  ],
+  "source_sha": "a131708b88c99bdb76ad0ae0c7e83cbd9e84ef422ecd8dd5efc4a5cfabe967ff",
+  "total": 11304
+}
