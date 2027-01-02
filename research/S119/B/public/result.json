@@ -1,0 +1,3743 @@
+{
+  "batteries_unique": 1536,
+  "battery_requests_semantic": 4480,
+  "checks": {
+    "all_scales_all_29_exact_alias": 64,
+    "paired_system_and_sensor_intervention": 32
+  },
+  "core_sha256": "4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+  "dependency_pruned_executed": true,
+  "dev_groups": 16,
+  "held_groups": 16,
+  "identity_max_residual": {
+    "Hurst__DFA_Dim": 0.0,
+    "SpectralDimensionBruteInfo__SpectralBeta": 0.0,
+    "SpectralDimension__SpectralDimensionBruteInfo": 0.0
+  },
+  "identity_results": {
+    "Hurst__DFA_Dim": {
+      "pass": 1536,
+      "tested": 1536
+    },
+    "SpectralDimensionBruteInfo__SpectralBeta": {
+      "pass": 1536,
+      "tested": 1536
+    },
+    "SpectralDimension__SpectralDimensionBruteInfo": {
+      "not_jointly_available": 1451,
+      "pass": 85,
+      "tested": 85
+    }
+  },
+  "lag_observation": {
+    "D": {
+      "conditional_lag48_median": 0.9055057597859271,
+      "context_negative_median": -0.9068553873125899,
+      "context_positive_median": 0.8953300375642512,
+      "correct_observable_direction_count": 16,
+      "max_lag48_count": 16,
+      "permuted_context_lag48_median": 0.04740925972310932,
+      "unconditioned_lag48_median": 0.030300573355908716
+    },
+    "H": {
+      "conditional_lag48_median": 0.9055057597859271,
+      "context_negative_median": -0.9068553873125899,
+      "context_positive_median": 0.8953300375642512,
+      "correct_observable_direction_count": 16,
+      "max_lag48_count": 16,
+      "permuted_context_lag48_median": 0.04740925972310932,
+      "unconditioned_lag48_median": 0.030300573355908716
+    },
+    "I": {
+      "conditional_lag48_median": 0.9055057597859271,
+      "context_negative_median": -0.9068553873125899,
+      "context_positive_median": 0.8953300375642512,
+      "correct_observable_direction_count": 16,
+      "max_lag48_count": 16,
+      "permuted_context_lag48_median": 0.04740925972310932,
+      "unconditioned_lag48_median": 0.030300573355908716
+    },
+    "N": {
+      "collider_conditioned_median": -0.5040289086184194,
+      "collider_unconditional_median": -0.005720137940352927,
+      "conditional_lag48_median": -0.02451252222665402,
+      "context_negative_median": 0.06959910322516369,
+      "context_positive_median": -0.038810691624554285,
+      "correct_observable_direction_count": 7,
+      "max_lag48_count": 3,
+      "permuted_context_lag48_median": -0.01357618342408037,
+      "unconditioned_lag48_median": -0.01625647317493705
+    },
+    "R": {
+      "conditional_lag48_median": 0.9055057597859271,
+      "context_negative_median": -0.9068553873125899,
+      "context_positive_median": 0.8953300375642512,
+      "correct_observable_direction_count": 16,
+      "max_lag48_count": 16,
+      "permuted_context_lag48_median": 0.04740925972310932,
+      "unconditioned_lag48_median": 0.030300573355908716
+    }
+  },
+  "model_results": {
+    "OBS_XY": {
+      "ET": {
+        "CAL_Brier": {
+          "BASE": 0.00010742187499999999,
+          "C2": 1.627604166666655e-05,
+          "C2+C3": 5.0781250000000004e-05,
+          "C2+C3+C5": 2.7126736111111113e-05,
+          "C2+C3+C5+C6": 2.7126736111110994e-05,
+          "C2+C3+C6": 3.255208333333322e-05,
+          "C2+C5": 4.3402777777777664e-05,
+          "C2+C5+C6": 1.0850694444444443e-05,
+          "C2+C6": 3.797743055555555e-05,
+          "C3": 5.086263020833276e-06,
+          "C3+C5": 0.0003665500217013889,
+          "C3+C5+C6": 0.00010880533854166661,
+          "C3+C6": 2.2718641493055526e-05,
+          "C5": 9.358723958333333e-05,
+          "C5+C6": 0.00016276041666666668,
+          "C6": 9.155273437499999e-05,
+          "DEPENDENCY_PRUNED": 8.273654513888874e-05,
+          "IND_BoxCounting": 9.011501736111123e-05,
+          "IND_CorrelationD2": 9.011501736111123e-05,
+          "IND_DFA_Dim": 0.0001226671006944445,
+          "IND_FisherInfo": 9.011501736111123e-05,
+          "IND_GraphDimension": 6.442599826388888e-05,
+          "IND_Higuchi": 3.255208333333333e-05,
+          "IND_Hurst": 8.013237847222235e-05,
+          "IND_HurstRS_Raw": 0.00011270217722505683,
+          "IND_InformationD1": 9.011501736111123e-05,
+          "IND_Katz": 3.255208333333333e-05,
+          "IND_LZ76_Witness": 0.00015496148003472221,
+          "IND_LevinaBickel": 9.011501736111123e-05,
+          "IND_LocalPCA": 6.103515625000001e-05,
+          "IND_MFA_Dim": 7.052951388888888e-05,
+          "IND_MaxLyapunov": 5.425347222222222e-06,
+          "IND_MultifractalDeltaAlpha": 5.425347222222222e-06,
+          "IND_PCAIntrinsic95": 7.709418402777778e-05,
+          "IND_PermutationEntropy": 9.554036458333346e-05,
+          "IND_Petrosian": 7.188585069444455e-05,
+          "IND_SampleEn": 8.360460069444457e-05,
+          "IND_Sevcik": 0.0002712673611111107,
+          "IND_SingularityFmax": 5.425347222222222e-06,
+          "IND_SpectralBeta": 8.477105034722233e-05,
+          "IND_SpectralDimension": 5.425347222222222e-06,
+          "IND_SpectralDimensionBruteInfo": 8.114963107638897e-05,
+          "IND_SpectralR2": 5.961100260416663e-05,
+          "IND_SpectralRegime": 1.0850694444444443e-05,
+          "IND_TwoNN": 9.011501736111123e-05,
+          "IND_VisibilityGraph": 9.011501736111123e-05
+        },
+        "HELD": {
+          "BASE": {
+            "Brier": 9.095933702256962e-05,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.0003485785590277775,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "C3": {
+            "Brier": 0.00012342664930555555,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "DEPENDENCY_PRUNED": {
+            "Brier": 0.0002679036458333335,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          }
+        },
+        "selected_DEV": "C3"
+      },
+      "LR": {
+        "CAL_Brier": {
+          "BASE": 0.014739952788815994,
+          "C2": 0.0032930234142902843,
+          "C2+C3": 0.005827446231450553,
+          "C2+C3+C5": 0.0062125467159435946,
+          "C2+C3+C5+C6": 0.0038199606534657948,
+          "C2+C3+C6": 0.00303395307366998,
+          "C2+C5": 0.00481226894980198,
+          "C2+C5+C6": 0.0029590045981931334,
+          "C2+C6": 0.002010038936076993,
+          "C3": 0.019238644590477253,
+          "C3+C5": 0.007263720214589614,
+          "C3+C5+C6": 0.0034921205527042643,
+          "C3+C6": 0.0033143634650824164,
+          "C5": 0.005654573014918427,
+          "C5+C6": 0.0027654134013121033,
+          "C6": 0.002249412028401179,
+          "DEPENDENCY_PRUNED": 0.004136454090400683,
+          "IND_BoxCounting": 0.01369640599409142,
+          "IND_CorrelationD2": 0.022040047570270067,
+          "IND_DFA_Dim": 0.00815058064587318,
+          "IND_FisherInfo": 0.017290419942958456,
+          "IND_GraphDimension": 0.012652372105046591,
+          "IND_Higuchi": 0.006715035753101432,
+          "IND_Hurst": 0.008150580645873182,
+          "IND_HurstRS_Raw": 0.007026296981802483,
+          "IND_InformationD1": 0.013820066795392444,
+          "IND_Katz": 0.006413915884742123,
+          "IND_LZ76_Witness": 0.0074679194183621955,
+          "IND_LevinaBickel": 0.01918601021261561,
+          "IND_LocalPCA": 0.01442229596983704,
+          "IND_MFA_Dim": 0.019023428042656436,
+          "IND_MaxLyapunov": 0.011891193882884779,
+          "IND_MultifractalDeltaAlpha": 0.017437902515182804,
+          "IND_PCAIntrinsic95": 0.008467563527783517,
+          "IND_PermutationEntropy": 0.016916245520845325,
+          "IND_Petrosian": 0.011870845060958316,
+          "IND_SampleEn": 0.013521961213751188,
+          "IND_Sevcik": 0.008100038726776523,
+          "IND_SingularityFmax": 0.016372150130275133,
+          "IND_SpectralBeta": 0.01064702291929638,
+          "IND_SpectralDimension": 0.014403270950603762,
+          "IND_SpectralDimensionBruteInfo": 0.01064702291929638,
+          "IND_SpectralR2": 0.007971822553053272,
+          "IND_SpectralRegime": 0.014058121381470001,
+          "IND_TwoNN": 0.02163370516196774,
+          "IND_VisibilityGraph": 0.016807900549627556
+        },
+        "HELD": {
+          "BASE": {
+            "Brier": 0.008924595697352032,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.0035059272572764274,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "C2+C6": {
+            "Brier": 0.0023144429010908247,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "DEPENDENCY_PRUNED": {
+            "Brier": 0.0035715556608787655,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          }
+        },
+        "selected_DEV": "C2+C6"
+      }
+    },
+    "OBS_YX": {
+      "ET": {
+        "CAL_Brier": {
+          "BASE": 3.342013888888893e-05,
+          "C2": 1.6276041666666666e-05,
+          "C2+C3": 0.0,
+          "C2+C3+C5": 0.0,
+          "C2+C3+C5+C6": 6.578233506944443e-05,
+          "C2+C3+C6": 8.680555555555552e-05,
+          "C2+C5": 5.425347222222222e-06,
+          "C2+C5+C6": 2.1701388888888968e-05,
+          "C2+C6": 2.170138888888885e-05,
+          "C3": 7.42594401041666e-05,
+          "C3+C5": 0.0,
+          "C3+C5+C6": 6.61214192708333e-05,
+          "C3+C6": 0.000146484375,
+          "C5": 6.747775607638884e-05,
+          "C5+C6": 1.6615125868055544e-05,
+          "C6": 0.00016276041666666668,
+          "DEPENDENCY_PRUNED": 8.138020833333334e-05,
+          "IND_BoxCounting": 2.95902866354875e-05,
+          "IND_CorrelationD2": 2.8912118232709735e-05,
+          "IND_DFA_Dim": 1.755702642746913e-05,
+          "IND_FisherInfo": 2.8912118232709735e-05,
+          "IND_GraphDimension": 3.48442925347222e-05,
+          "IND_Higuchi": 1.797146267361107e-05,
+          "IND_Hurst": 2.8573034031320858e-05,
+          "IND_HurstRS_Raw": 2.8912118232709735e-05,
+          "IND_InformationD1": 2.8912118232709735e-05,
+          "IND_Katz": 0.0,
+          "IND_LZ76_Witness": 3.594292534722224e-05,
+          "IND_LevinaBickel": 2.8912118232709735e-05,
+          "IND_LocalPCA": 3.48442925347222e-05,
+          "IND_MFA_Dim": 3.3569335937499976e-05,
+          "IND_MaxLyapunov": 3.357536410108033e-05,
+          "IND_MultifractalDeltaAlpha": 2.5892469618055593e-05,
+          "IND_PCAIntrinsic95": 2.8912118232709735e-05,
+          "IND_PermutationEntropy": 1.755702642746913e-05,
+          "IND_Petrosian": 1.695421006944443e-05,
+          "IND_SampleEn": 2.8573034031320848e-05,
+          "IND_Sevcik": 2.5770399305555572e-05,
+          "IND_SingularityFmax": 4.0025499131944486e-05,
+          "IND_SpectralBeta": 1.6954210069444435e-05,
+          "IND_SpectralDimension": 2.000596788194446e-05,
+          "IND_SpectralDimensionBruteInfo": 1.695421006944443e-05,
+          "IND_SpectralR2": 1.695421006944443e-05,
+          "IND_SpectralRegime": 7.310655381944443e-06,
+          "IND_TwoNN": 2.8912118232709735e-05,
+          "IND_VisibilityGraph": 2.8912118232709735e-05
+        },
+        "HELD": {
+          "BASE": {
+            "Brier": 0.0005182634518470292,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "C2+C3": {
+            "Brier": 0.00035264756944444444,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.00037841796874999996,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "DEPENDENCY_PRUNED": {
+            "Brier": 0.0006109449598524306,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          }
+        },
+        "selected_DEV": "C2+C3"
+      },
+      "LR": {
+        "CAL_Brier": {
+          "BASE": 0.0013867574521028716,
+          "C2": 4.291368956643906e-05,
+          "C2+C3": 6.334278392415982e-05,
+          "C2+C3+C5": 3.876945195923502e-05,
+          "C2+C3+C5+C6": 2.8076170330846934e-05,
+          "C2+C3+C6": 4.5065085282610634e-05,
+          "C2+C5": 2.9269746814866964e-05,
+          "C2+C5+C6": 2.2389847090506804e-05,
+          "C2+C6": 3.466504372456368e-05,
+          "C3": 0.002311652029844805,
+          "C3+C5": 0.00101951923132136,
+          "C3+C5+C6": 0.00015010215944824076,
+          "C3+C6": 0.0003656918530008875,
+          "C5": 0.0007311135586422458,
+          "C5+C6": 0.00010838742289579011,
+          "C6": 0.0002394835612884416,
+          "DEPENDENCY_PRUNED": 2.965748484292553e-05,
+          "IND_BoxCounting": 0.0013929106782609214,
+          "IND_CorrelationD2": 0.0021280170190254594,
+          "IND_DFA_Dim": 0.0008761689191402522,
+          "IND_FisherInfo": 0.0014996751457332382,
+          "IND_GraphDimension": 0.0015330443450781851,
+          "IND_Higuchi": 8.681086958795666e-05,
+          "IND_Hurst": 0.0008761689191402522,
+          "IND_HurstRS_Raw": 0.00096161311440478,
+          "IND_InformationD1": 0.0016195785754586655,
+          "IND_Katz": 0.0004249139788234847,
+          "IND_LZ76_Witness": 0.00024800805367913826,
+          "IND_LevinaBickel": 0.0018544185165566798,
+          "IND_LocalPCA": 0.002153649211130767,
+          "IND_MFA_Dim": 0.0016094620299674169,
+          "IND_MaxLyapunov": 0.0011565596947489367,
+          "IND_MultifractalDeltaAlpha": 0.0012471154710790822,
+          "IND_PCAIntrinsic95": 0.0006656182458790426,
+          "IND_PermutationEntropy": 0.001390297900480257,
+          "IND_Petrosian": 0.001330357139984453,
+          "IND_SampleEn": 0.0010426149124760184,
+          "IND_Sevcik": 0.0004920610353470622,
+          "IND_SingularityFmax": 0.0013461330925783222,
+          "IND_SpectralBeta": 0.001224681047492436,
+          "IND_SpectralDimension": 0.001373235163576799,
+          "IND_SpectralDimensionBruteInfo": 0.001224681047492436,
+          "IND_SpectralR2": 0.000982866691708152,
+          "IND_SpectralRegime": 0.0013540279205444257,
+          "IND_TwoNN": 0.0015144675596293646,
+          "IND_VisibilityGraph": 0.001393607496838996
+        },
+        "HELD": {
+          "BASE": {
+            "Brier": 0.0018621684578340636,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.00036072060531365394,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "C2+C5+C6": {
+            "Brier": 0.00034733904489983537,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "DEPENDENCY_PRUNED": {
+            "Brier": 0.0003544446352532817,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          }
+        },
+        "selected_DEV": "C2+C5+C6"
+      }
+    },
+    "PHYS_XY": {
+      "ET": {
+        "CAL_Brier": {
+          "BASE": 0.13334526909722222,
+          "C2": 0.1333351417824074,
+          "C2+C3": 0.13333897569444447,
+          "C2+C3+C5": 0.13333634741512346,
+          "C2+C3+C5+C6": 0.13333634741512346,
+          "C2+C3+C6": 0.13333695023148148,
+          "C2+C5": 0.13333815586419753,
+          "C2+C5+C6": 0.13333453896604938,
+          "C2+C6": 0.1333375530478395,
+          "C3": 0.133333898473669,
+          "C3+C5": 0.13337406111352237,
+          "C3+C5+C6": 0.13334881365740742,
+          "C3+C6": 0.1333358576268326,
+          "C5": 0.13334373191550924,
+          "C5+C6": 0.1333514178240741,
+          "C6": 0.133343505859375,
+          "DEPENDENCY_PRUNED": 0.13334252628279322,
+          "IND_BoxCounting": 0.1333433461130401,
+          "IND_CorrelationD2": 0.1333433461130401,
+          "IND_DFA_Dim": 0.13334696301118826,
+          "IND_FisherInfo": 0.1333433461130401,
+          "IND_GraphDimension": 0.1333404917775849,
+          "IND_Higuchi": 0.13333695023148148,
+          "IND_Hurst": 0.13334223693094135,
+          "IND_HurstRS_Raw": 0.13334585579746944,
+          "IND_InformationD1": 0.1333433461130401,
+          "IND_Katz": 0.13333695023148148,
+          "IND_LZ76_Witness": 0.13335552451051313,
+          "IND_LevinaBickel": 0.1333433461130401,
+          "IND_LocalPCA": 0.13334011501736112,
+          "IND_MFA_Dim": 0.13334116994598766,
+          "IND_MaxLyapunov": 0.13333393614969138,
+          "IND_MultifractalDeltaAlpha": 0.13333393614969138,
+          "IND_PCAIntrinsic95": 0.13334138695987655,
+          "IND_PermutationEntropy": 0.13334394892939813,
+          "IND_Petrosian": 0.13334132065007717,
+          "IND_SampleEn": 0.13334262273341052,
+          "IND_Sevcik": 0.13336347415123456,
+          "IND_SingularityFmax": 0.13333393614969138,
+          "IND_SpectralBeta": 0.13334275233892748,
+          "IND_SpectralDimension": 0.13333393614969138,
+          "IND_SpectralDimensionBruteInfo": 0.1333425669728974,
+          "IND_SpectralR2": 0.13333995677806715,
+          "IND_SpectralRegime": 0.13333453896604938,
+          "IND_TwoNN": 0.1333433461130401,
+          "IND_VisibilityGraph": 0.1333433461130401
+        },
+        "HELD": {
+          "BASE": {
+            "Brier": 0.13334343992633585,
+            "accuracy": 0.8,
+            "alias_probability_maxdiff": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.1333720642843364,
+            "accuracy": 0.8,
+            "alias_probability_maxdiff": 0.0
+          },
+          "C3": {
+            "Brier": 0.1333470474054784,
+            "accuracy": 0.8,
+            "alias_probability_maxdiff": 0.0
+          },
+          "DEPENDENCY_PRUNED": {
+            "Brier": 0.1333631004050926,
+            "accuracy": 0.8,
+            "alias_probability_maxdiff": 0.0
+          }
+        },
+        "selected_DEV": "C3"
+      },
+      "LR": {
+        "CAL_Brier": {
+          "BASE": 0.15505876135757599,
+          "C2": 0.14658751023131072,
+          "C2+C3": 0.1467824673989264,
+          "C2+C3+C5": 0.14442241411925857,
+          "C2+C3+C5+C6": 0.13813260858570794,
+          "C2+C3+C6": 0.1399234137940873,
+          "C2+C5": 0.14108517597649434,
+          "C2+C5+C6": 0.13636838262953804,
+          "C2+C6": 0.13922340140543685,
+          "C3": 0.1520494852366057,
+          "C3+C5": 0.15177429554436844,
+          "C3+C5+C6": 0.13825814257681784,
+          "C3+C6": 0.1404144756155969,
+          "C5": 0.15057675526755784,
+          "C5+C6": 0.13632344538251065,
+          "C6": 0.14033468322713782,
+          "DEPENDENCY_PRUNED": 0.139482205157693,
+          "IND_BoxCounting": 0.15417678454726064,
+          "IND_CorrelationD2": 0.16955545958189955,
+          "IND_DFA_Dim": 0.14762718077194942,
+          "IND_FisherInfo": 0.1461930808169137,
+          "IND_GraphDimension": 0.15423342199826715,
+          "IND_Higuchi": 0.14742267460954178,
+          "IND_Hurst": 0.1476271807719494,
+          "IND_HurstRS_Raw": 0.15172490402936187,
+          "IND_InformationD1": 0.15780401988370368,
+          "IND_Katz": 0.15330504946616347,
+          "IND_LZ76_Witness": 0.1467929262123562,
+          "IND_LevinaBickel": 0.16185787991636175,
+          "IND_LocalPCA": 0.15121392396799646,
+          "IND_MFA_Dim": 0.15329906816981148,
+          "IND_MaxLyapunov": 0.15555542802702152,
+          "IND_MultifractalDeltaAlpha": 0.152786083537247,
+          "IND_PCAIntrinsic95": 0.1483360140194602,
+          "IND_PermutationEntropy": 0.15618469240781005,
+          "IND_Petrosian": 0.16020883929230295,
+          "IND_SampleEn": 0.15653374538687506,
+          "IND_Sevcik": 0.15481483086152564,
+          "IND_SingularityFmax": 0.15464921449592267,
+          "IND_SpectralBeta": 0.1498931529319436,
+          "IND_SpectralDimension": 0.15614233501021782,
+          "IND_SpectralDimensionBruteInfo": 0.14989315293194366,
+          "IND_SpectralR2": 0.1496797324190478,
+          "IND_SpectralRegime": 0.15831648038339757,
+          "IND_TwoNN": 0.15252546673747464,
+          "IND_VisibilityGraph": 0.15132588925149548
+        },
+        "HELD": {
+          "BASE": {
+            "Brier": 0.13868018963620768,
+            "accuracy": 0.8,
+            "alias_probability_maxdiff": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.1436258592070328,
+            "accuracy": 0.8,
+            "alias_probability_maxdiff": 0.0
+          },
+          "C5+C6": {
+            "Brier": 0.1419191434308528,
+            "accuracy": 0.8,
+            "alias_probability_maxdiff": 0.0
+          },
+          "DEPENDENCY_PRUNED": {
+            "Brier": 0.1424710665117345,
+            "accuracy": 0.8,
+            "alias_probability_maxdiff": 0.0
+          }
+        },
+        "selected_DEV": "C5+C6"
+      }
+    },
+    "PHYS_YX": {
+      "ET": {
+        "CAL_Brier": {
+          "BASE": 3.342013888888893e-05,
+          "C2": 1.6276041666666666e-05,
+          "C2+C3": 0.0,
+          "C2+C3+C5": 0.0,
+          "C2+C3+C5+C6": 6.578233506944443e-05,
+          "C2+C3+C6": 8.680555555555552e-05,
+          "C2+C5": 5.425347222222222e-06,
+          "C2+C5+C6": 2.1701388888888968e-05,
+          "C2+C6": 2.170138888888885e-05,
+          "C3": 7.42594401041666e-05,
+          "C3+C5": 0.0,
+          "C3+C5+C6": 6.61214192708333e-05,
+          "C3+C6": 0.000146484375,
+          "C5": 6.747775607638884e-05,
+          "C5+C6": 1.6615125868055544e-05,
+          "C6": 0.00016276041666666668,
+          "DEPENDENCY_PRUNED": 8.138020833333334e-05,
+          "IND_BoxCounting": 2.95902866354875e-05,
+          "IND_CorrelationD2": 2.8912118232709735e-05,
+          "IND_DFA_Dim": 1.755702642746913e-05,
+          "IND_FisherInfo": 2.8912118232709735e-05,
+          "IND_GraphDimension": 3.48442925347222e-05,
+          "IND_Higuchi": 1.797146267361107e-05,
+          "IND_Hurst": 2.8573034031320858e-05,
+          "IND_HurstRS_Raw": 2.8912118232709735e-05,
+          "IND_InformationD1": 2.8912118232709735e-05,
+          "IND_Katz": 0.0,
+          "IND_LZ76_Witness": 3.594292534722224e-05,
+          "IND_LevinaBickel": 2.8912118232709735e-05,
+          "IND_LocalPCA": 3.48442925347222e-05,
+          "IND_MFA_Dim": 3.3569335937499976e-05,
+          "IND_MaxLyapunov": 3.357536410108033e-05,
+          "IND_MultifractalDeltaAlpha": 2.5892469618055593e-05,
+          "IND_PCAIntrinsic95": 2.8912118232709735e-05,
+          "IND_PermutationEntropy": 1.755702642746913e-05,
+          "IND_Petrosian": 1.695421006944443e-05,
+          "IND_SampleEn": 2.8573034031320848e-05,
+          "IND_Sevcik": 2.5770399305555572e-05,
+          "IND_SingularityFmax": 4.0025499131944486e-05,
+          "IND_SpectralBeta": 1.6954210069444435e-05,
+          "IND_SpectralDimension": 2.000596788194446e-05,
+          "IND_SpectralDimensionBruteInfo": 1.695421006944443e-05,
+          "IND_SpectralR2": 1.695421006944443e-05,
+          "IND_SpectralRegime": 7.310655381944443e-06,
+          "IND_TwoNN": 2.8912118232709735e-05,
+          "IND_VisibilityGraph": 2.8912118232709735e-05
+        },
+        "HELD": {
+          "BASE": {
+            "Brier": 0.0005182634518470292,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "C2+C3": {
+            "Brier": 0.00035264756944444444,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.00037841796874999996,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "DEPENDENCY_PRUNED": {
+            "Brier": 0.0006109449598524306,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          }
+        },
+        "selected_DEV": "C2+C3"
+      },
+      "LR": {
+        "CAL_Brier": {
+          "BASE": 0.0013867574521028716,
+          "C2": 4.291368956643906e-05,
+          "C2+C3": 6.334278392415982e-05,
+          "C2+C3+C5": 3.876945195923502e-05,
+          "C2+C3+C5+C6": 2.8076170330846934e-05,
+          "C2+C3+C6": 4.5065085282610634e-05,
+          "C2+C5": 2.9269746814866964e-05,
+          "C2+C5+C6": 2.2389847090506804e-05,
+          "C2+C6": 3.466504372456368e-05,
+          "C3": 0.002311652029844805,
+          "C3+C5": 0.00101951923132136,
+          "C3+C5+C6": 0.00015010215944824076,
+          "C3+C6": 0.0003656918530008875,
+          "C5": 0.0007311135586422458,
+          "C5+C6": 0.00010838742289579011,
+          "C6": 0.0002394835612884416,
+          "DEPENDENCY_PRUNED": 2.965748484292553e-05,
+          "IND_BoxCounting": 0.0013929106782609214,
+          "IND_CorrelationD2": 0.0021280170190254594,
+          "IND_DFA_Dim": 0.0008761689191402522,
+          "IND_FisherInfo": 0.0014996751457332382,
+          "IND_GraphDimension": 0.0015330443450781851,
+          "IND_Higuchi": 8.681086958795666e-05,
+          "IND_Hurst": 0.0008761689191402522,
+          "IND_HurstRS_Raw": 0.00096161311440478,
+          "IND_InformationD1": 0.0016195785754586655,
+          "IND_Katz": 0.0004249139788234847,
+          "IND_LZ76_Witness": 0.00024800805367913826,
+          "IND_LevinaBickel": 0.0018544185165566798,
+          "IND_LocalPCA": 0.002153649211130767,
+          "IND_MFA_Dim": 0.0016094620299674169,
+          "IND_MaxLyapunov": 0.0011565596947489367,
+          "IND_MultifractalDeltaAlpha": 0.0012471154710790822,
+          "IND_PCAIntrinsic95": 0.0006656182458790426,
+          "IND_PermutationEntropy": 0.001390297900480257,
+          "IND_Petrosian": 0.001330357139984453,
+          "IND_SampleEn": 0.0010426149124760184,
+          "IND_Sevcik": 0.0004920610353470622,
+          "IND_SingularityFmax": 0.0013461330925783222,
+          "IND_SpectralBeta": 0.001224681047492436,
+          "IND_SpectralDimension": 0.001373235163576799,
+          "IND_SpectralDimensionBruteInfo": 0.001224681047492436,
+          "IND_SpectralR2": 0.000982866691708152,
+          "IND_SpectralRegime": 0.0013540279205444257,
+          "IND_TwoNN": 0.0015144675596293646,
+          "IND_VisibilityGraph": 0.001393607496838996
+        },
+        "HELD": {
+          "BASE": {
+            "Brier": 0.0018621684578340636,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.00036072060531365394,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "C2+C5+C6": {
+            "Brier": 0.00034733904489983537,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          },
+          "DEPENDENCY_PRUNED": {
+            "Brier": 0.0003544446352532817,
+            "accuracy": 1.0,
+            "alias_probability_maxdiff": 0.0
+          }
+        },
+        "selected_DEV": "C2+C5+C6"
+      }
+    }
+  },
+  "network": {
+    "cascades_by_mode": {
+      "D": {
+        "all_pairs_X_lead": 433,
+        "all_pairs_Y_lead": 222,
+        "all_pairs_available": 878,
+        "all_pairs_tie": 223,
+        "same_field_X_lead": 22,
+        "same_field_Y_lead": 14,
+        "same_field_exact_lag_one_X_to_Y": 9,
+        "same_field_exact_lag_one_Y_to_X": 5,
+        "same_field_incomplete": 415,
+        "same_field_pairs": 49,
+        "same_field_tie": 13
+      },
+      "H": {
+        "all_pairs_X_lead": 433,
+        "all_pairs_Y_lead": 222,
+        "all_pairs_available": 878,
+        "all_pairs_tie": 223,
+        "same_field_X_lead": 22,
+        "same_field_Y_lead": 14,
+        "same_field_exact_lag_one_X_to_Y": 9,
+        "same_field_exact_lag_one_Y_to_X": 5,
+        "same_field_incomplete": 415,
+        "same_field_pairs": 49,
+        "same_field_tie": 13
+      },
+      "I": {
+        "all_pairs_X_lead": 433,
+        "all_pairs_Y_lead": 222,
+        "all_pairs_available": 878,
+        "all_pairs_tie": 223,
+        "same_field_X_lead": 22,
+        "same_field_Y_lead": 14,
+        "same_field_exact_lag_one_X_to_Y": 9,
+        "same_field_exact_lag_one_Y_to_X": 5,
+        "same_field_incomplete": 415,
+        "same_field_pairs": 49,
+        "same_field_tie": 13
+      },
+      "N": {
+        "all_pairs_X_lead": 109,
+        "all_pairs_Y_lead": 102,
+        "all_pairs_available": 282,
+        "all_pairs_tie": 71,
+        "same_field_X_lead": 9,
+        "same_field_Y_lead": 1,
+        "same_field_exact_lag_one_X_to_Y": 2,
+        "same_field_exact_lag_one_Y_to_X": 1,
+        "same_field_incomplete": 451,
+        "same_field_pairs": 13,
+        "same_field_tie": 3
+      },
+      "R": {
+        "all_pairs_X_lead": 235,
+        "all_pairs_Y_lead": 362,
+        "all_pairs_available": 836,
+        "all_pairs_tie": 239,
+        "same_field_X_lead": 18,
+        "same_field_Y_lead": 16,
+        "same_field_exact_lag_one_X_to_Y": 8,
+        "same_field_exact_lag_one_Y_to_X": 7,
+        "same_field_incomplete": 415,
+        "same_field_pairs": 49,
+        "same_field_tie": 15
+      }
+    },
+    "cross_field_edges_pooled_descriptive_only": {
+      "BoxCounting->BoxCounting": {
+        "X_lead": 1,
+        "Y_lead": 6,
+        "co_crossing_pairs": 8,
+        "tie": 1
+      },
+      "BoxCounting->CorrelationD2": {
+        "X_lead": 1,
+        "Y_lead": 1,
+        "co_crossing_pairs": 2,
+        "tie": 0
+      },
+      "BoxCounting->DFA_Dim": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "BoxCounting->GraphDimension": {
+        "X_lead": 0,
+        "Y_lead": 2,
+        "co_crossing_pairs": 2,
+        "tie": 0
+      },
+      "BoxCounting->Higuchi": {
+        "X_lead": 6,
+        "Y_lead": 2,
+        "co_crossing_pairs": 9,
+        "tie": 1
+      },
+      "BoxCounting->Hurst": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "BoxCounting->HurstRS_Raw": {
+        "X_lead": 1,
+        "Y_lead": 7,
+        "co_crossing_pairs": 10,
+        "tie": 2
+      },
+      "BoxCounting->InformationD1": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "BoxCounting->Katz": {
+        "X_lead": 3,
+        "Y_lead": 2,
+        "co_crossing_pairs": 5,
+        "tie": 0
+      },
+      "BoxCounting->LZ76_Witness": {
+        "X_lead": 1,
+        "Y_lead": 4,
+        "co_crossing_pairs": 5,
+        "tie": 0
+      },
+      "BoxCounting->LevinaBickel": {
+        "X_lead": 1,
+        "Y_lead": 7,
+        "co_crossing_pairs": 8,
+        "tie": 0
+      },
+      "BoxCounting->PCAIntrinsic95": {
+        "X_lead": 0,
+        "Y_lead": 8,
+        "co_crossing_pairs": 8,
+        "tie": 0
+      },
+      "BoxCounting->PermutationEntropy": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "BoxCounting->Petrosian": {
+        "X_lead": 0,
+        "Y_lead": 2,
+        "co_crossing_pairs": 2,
+        "tie": 0
+      },
+      "BoxCounting->SampleEn": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "BoxCounting->Sevcik": {
+        "X_lead": 4,
+        "Y_lead": 2,
+        "co_crossing_pairs": 6,
+        "tie": 0
+      },
+      "BoxCounting->SpectralBeta": {
+        "X_lead": 0,
+        "Y_lead": 4,
+        "co_crossing_pairs": 4,
+        "tie": 0
+      },
+      "BoxCounting->SpectralDimensionBruteInfo": {
+        "X_lead": 0,
+        "Y_lead": 4,
+        "co_crossing_pairs": 4,
+        "tie": 0
+      },
+      "BoxCounting->SpectralR2": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "BoxCounting->TwoNN": {
+        "X_lead": 3,
+        "Y_lead": 4,
+        "co_crossing_pairs": 7,
+        "tie": 0
+      },
+      "CorrelationD2->BoxCounting": {
+        "X_lead": 4,
+        "Y_lead": 7,
+        "co_crossing_pairs": 14,
+        "tie": 3
+      },
+      "CorrelationD2->CorrelationD2": {
+        "X_lead": 7,
+        "Y_lead": 3,
+        "co_crossing_pairs": 15,
+        "tie": 5
+      },
+      "CorrelationD2->DFA_Dim": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "CorrelationD2->FisherInfo": {
+        "X_lead": 1,
+        "Y_lead": 1,
+        "co_crossing_pairs": 6,
+        "tie": 4
+      },
+      "CorrelationD2->GraphDimension": {
+        "X_lead": 0,
+        "Y_lead": 2,
+        "co_crossing_pairs": 3,
+        "tie": 1
+      },
+      "CorrelationD2->Higuchi": {
+        "X_lead": 6,
+        "Y_lead": 10,
+        "co_crossing_pairs": 19,
+        "tie": 3
+      },
+      "CorrelationD2->Hurst": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "CorrelationD2->HurstRS_Raw": {
+        "X_lead": 4,
+        "Y_lead": 12,
+        "co_crossing_pairs": 16,
+        "tie": 0
+      },
+      "CorrelationD2->InformationD1": {
+        "X_lead": 3,
+        "Y_lead": 0,
+        "co_crossing_pairs": 11,
+        "tie": 8
+      },
+      "CorrelationD2->Katz": {
+        "X_lead": 6,
+        "Y_lead": 5,
+        "co_crossing_pairs": 15,
+        "tie": 4
+      },
+      "CorrelationD2->LZ76_Witness": {
+        "X_lead": 0,
+        "Y_lead": 8,
+        "co_crossing_pairs": 10,
+        "tie": 2
+      },
+      "CorrelationD2->LevinaBickel": {
+        "X_lead": 4,
+        "Y_lead": 2,
+        "co_crossing_pairs": 10,
+        "tie": 4
+      },
+      "CorrelationD2->PCAIntrinsic95": {
+        "X_lead": 4,
+        "Y_lead": 3,
+        "co_crossing_pairs": 18,
+        "tie": 11
+      },
+      "CorrelationD2->PermutationEntropy": {
+        "X_lead": 1,
+        "Y_lead": 6,
+        "co_crossing_pairs": 8,
+        "tie": 1
+      },
+      "CorrelationD2->Petrosian": {
+        "X_lead": 0,
+        "Y_lead": 2,
+        "co_crossing_pairs": 6,
+        "tie": 4
+      },
+      "CorrelationD2->SampleEn": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 4,
+        "tie": 3
+      },
+      "CorrelationD2->Sevcik": {
+        "X_lead": 9,
+        "Y_lead": 6,
+        "co_crossing_pairs": 19,
+        "tie": 4
+      },
+      "CorrelationD2->SpectralBeta": {
+        "X_lead": 3,
+        "Y_lead": 10,
+        "co_crossing_pairs": 16,
+        "tie": 3
+      },
+      "CorrelationD2->SpectralDimensionBruteInfo": {
+        "X_lead": 3,
+        "Y_lead": 10,
+        "co_crossing_pairs": 16,
+        "tie": 3
+      },
+      "CorrelationD2->SpectralR2": {
+        "X_lead": 0,
+        "Y_lead": 7,
+        "co_crossing_pairs": 13,
+        "tie": 6
+      },
+      "CorrelationD2->TwoNN": {
+        "X_lead": 6,
+        "Y_lead": 3,
+        "co_crossing_pairs": 17,
+        "tie": 8
+      },
+      "CorrelationD2->VisibilityGraph": {
+        "X_lead": 2,
+        "Y_lead": 1,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "DFA_Dim->BoxCounting": {
+        "X_lead": 6,
+        "Y_lead": 3,
+        "co_crossing_pairs": 12,
+        "tie": 3
+      },
+      "DFA_Dim->CorrelationD2": {
+        "X_lead": 8,
+        "Y_lead": 3,
+        "co_crossing_pairs": 11,
+        "tie": 0
+      },
+      "DFA_Dim->DFA_Dim": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "DFA_Dim->FisherInfo": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "DFA_Dim->GraphDimension": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "DFA_Dim->Higuchi": {
+        "X_lead": 4,
+        "Y_lead": 4,
+        "co_crossing_pairs": 9,
+        "tie": 1
+      },
+      "DFA_Dim->Hurst": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "DFA_Dim->HurstRS_Raw": {
+        "X_lead": 0,
+        "Y_lead": 4,
+        "co_crossing_pairs": 7,
+        "tie": 3
+      },
+      "DFA_Dim->InformationD1": {
+        "X_lead": 7,
+        "Y_lead": 0,
+        "co_crossing_pairs": 8,
+        "tie": 1
+      },
+      "DFA_Dim->Katz": {
+        "X_lead": 7,
+        "Y_lead": 0,
+        "co_crossing_pairs": 7,
+        "tie": 0
+      },
+      "DFA_Dim->LZ76_Witness": {
+        "X_lead": 2,
+        "Y_lead": 3,
+        "co_crossing_pairs": 5,
+        "tie": 0
+      },
+      "DFA_Dim->LevinaBickel": {
+        "X_lead": 7,
+        "Y_lead": 3,
+        "co_crossing_pairs": 10,
+        "tie": 0
+      },
+      "DFA_Dim->PCAIntrinsic95": {
+        "X_lead": 4,
+        "Y_lead": 6,
+        "co_crossing_pairs": 10,
+        "tie": 0
+      },
+      "DFA_Dim->PermutationEntropy": {
+        "X_lead": 3,
+        "Y_lead": 1,
+        "co_crossing_pairs": 4,
+        "tie": 0
+      },
+      "DFA_Dim->Petrosian": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 4,
+        "tie": 3
+      },
+      "DFA_Dim->SampleEn": {
+        "X_lead": 3,
+        "Y_lead": 0,
+        "co_crossing_pairs": 6,
+        "tie": 3
+      },
+      "DFA_Dim->Sevcik": {
+        "X_lead": 4,
+        "Y_lead": 3,
+        "co_crossing_pairs": 7,
+        "tie": 0
+      },
+      "DFA_Dim->SpectralBeta": {
+        "X_lead": 6,
+        "Y_lead": 6,
+        "co_crossing_pairs": 16,
+        "tie": 4
+      },
+      "DFA_Dim->SpectralDimensionBruteInfo": {
+        "X_lead": 6,
+        "Y_lead": 6,
+        "co_crossing_pairs": 16,
+        "tie": 4
+      },
+      "DFA_Dim->SpectralR2": {
+        "X_lead": 1,
+        "Y_lead": 6,
+        "co_crossing_pairs": 7,
+        "tie": 0
+      },
+      "DFA_Dim->TwoNN": {
+        "X_lead": 13,
+        "Y_lead": 0,
+        "co_crossing_pairs": 13,
+        "tie": 0
+      },
+      "DFA_Dim->VisibilityGraph": {
+        "X_lead": 3,
+        "Y_lead": 1,
+        "co_crossing_pairs": 4,
+        "tie": 0
+      },
+      "FisherInfo->BoxCounting": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 3,
+        "tie": 3
+      },
+      "FisherInfo->CorrelationD2": {
+        "X_lead": 3,
+        "Y_lead": 0,
+        "co_crossing_pairs": 4,
+        "tie": 1
+      },
+      "FisherInfo->DFA_Dim": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "FisherInfo->GraphDimension": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "FisherInfo->Higuchi": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 3,
+        "tie": 3
+      },
+      "FisherInfo->Hurst": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "FisherInfo->HurstRS_Raw": {
+        "X_lead": 1,
+        "Y_lead": 3,
+        "co_crossing_pairs": 6,
+        "tie": 2
+      },
+      "FisherInfo->InformationD1": {
+        "X_lead": 3,
+        "Y_lead": 0,
+        "co_crossing_pairs": 6,
+        "tie": 3
+      },
+      "FisherInfo->Katz": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 2,
+        "tie": 2
+      },
+      "FisherInfo->LZ76_Witness": {
+        "X_lead": 2,
+        "Y_lead": 0,
+        "co_crossing_pairs": 3,
+        "tie": 1
+      },
+      "FisherInfo->LevinaBickel": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "FisherInfo->PCAIntrinsic95": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "FisherInfo->PermutationEntropy": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 4,
+        "tie": 3
+      },
+      "FisherInfo->Petrosian": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 1
+      },
+      "FisherInfo->SampleEn": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "FisherInfo->Sevcik": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 2,
+        "tie": 2
+      },
+      "FisherInfo->SpectralBeta": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 2,
+        "tie": 2
+      },
+      "FisherInfo->SpectralDimensionBruteInfo": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 2,
+        "tie": 2
+      },
+      "FisherInfo->SpectralR2": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 2,
+        "tie": 2
+      },
+      "FisherInfo->TwoNN": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "FisherInfo->VisibilityGraph": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "GraphDimension->BoxCounting": {
+        "X_lead": 3,
+        "Y_lead": 0,
+        "co_crossing_pairs": 4,
+        "tie": 1
+      },
+      "GraphDimension->FisherInfo": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "GraphDimension->Higuchi": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "GraphDimension->HurstRS_Raw": {
+        "X_lead": 0,
+        "Y_lead": 4,
+        "co_crossing_pairs": 4,
+        "tie": 0
+      },
+      "GraphDimension->LevinaBickel": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 4,
+        "tie": 1
+      },
+      "GraphDimension->PCAIntrinsic95": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 8,
+        "tie": 5
+      },
+      "GraphDimension->SampleEn": {
+        "X_lead": 4,
+        "Y_lead": 1,
+        "co_crossing_pairs": 5,
+        "tie": 0
+      },
+      "GraphDimension->Sevcik": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 3,
+        "tie": 3
+      },
+      "GraphDimension->SpectralBeta": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "GraphDimension->SpectralDimensionBruteInfo": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "GraphDimension->SpectralR2": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 4,
+        "tie": 3
+      },
+      "GraphDimension->TwoNN": {
+        "X_lead": 3,
+        "Y_lead": 0,
+        "co_crossing_pairs": 4,
+        "tie": 1
+      },
+      "GraphDimension->VisibilityGraph": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 4,
+        "tie": 3
+      },
+      "Higuchi->BoxCounting": {
+        "X_lead": 9,
+        "Y_lead": 2,
+        "co_crossing_pairs": 17,
+        "tie": 6
+      },
+      "Higuchi->CorrelationD2": {
+        "X_lead": 11,
+        "Y_lead": 1,
+        "co_crossing_pairs": 14,
+        "tie": 2
+      },
+      "Higuchi->FisherInfo": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 6,
+        "tie": 6
+      },
+      "Higuchi->GraphDimension": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "Higuchi->Higuchi": {
+        "X_lead": 9,
+        "Y_lead": 2,
+        "co_crossing_pairs": 15,
+        "tie": 4
+      },
+      "Higuchi->HurstRS_Raw": {
+        "X_lead": 4,
+        "Y_lead": 0,
+        "co_crossing_pairs": 13,
+        "tie": 9
+      },
+      "Higuchi->InformationD1": {
+        "X_lead": 9,
+        "Y_lead": 1,
+        "co_crossing_pairs": 10,
+        "tie": 0
+      },
+      "Higuchi->Katz": {
+        "X_lead": 9,
+        "Y_lead": 3,
+        "co_crossing_pairs": 13,
+        "tie": 1
+      },
+      "Higuchi->LZ76_Witness": {
+        "X_lead": 1,
+        "Y_lead": 2,
+        "co_crossing_pairs": 6,
+        "tie": 3
+      },
+      "Higuchi->LevinaBickel": {
+        "X_lead": 6,
+        "Y_lead": 0,
+        "co_crossing_pairs": 10,
+        "tie": 4
+      },
+      "Higuchi->LocalPCA": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "Higuchi->PCAIntrinsic95": {
+        "X_lead": 7,
+        "Y_lead": 2,
+        "co_crossing_pairs": 19,
+        "tie": 10
+      },
+      "Higuchi->PermutationEntropy": {
+        "X_lead": 4,
+        "Y_lead": 0,
+        "co_crossing_pairs": 6,
+        "tie": 2
+      },
+      "Higuchi->Petrosian": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 6,
+        "tie": 5
+      },
+      "Higuchi->SampleEn": {
+        "X_lead": 7,
+        "Y_lead": 1,
+        "co_crossing_pairs": 8,
+        "tie": 0
+      },
+      "Higuchi->Sevcik": {
+        "X_lead": 12,
+        "Y_lead": 3,
+        "co_crossing_pairs": 16,
+        "tie": 1
+      },
+      "Higuchi->SpectralBeta": {
+        "X_lead": 10,
+        "Y_lead": 0,
+        "co_crossing_pairs": 16,
+        "tie": 6
+      },
+      "Higuchi->SpectralDimensionBruteInfo": {
+        "X_lead": 10,
+        "Y_lead": 0,
+        "co_crossing_pairs": 16,
+        "tie": 6
+      },
+      "Higuchi->SpectralR2": {
+        "X_lead": 7,
+        "Y_lead": 1,
+        "co_crossing_pairs": 11,
+        "tie": 3
+      },
+      "Higuchi->TwoNN": {
+        "X_lead": 13,
+        "Y_lead": 1,
+        "co_crossing_pairs": 15,
+        "tie": 1
+      },
+      "Higuchi->VisibilityGraph": {
+        "X_lead": 4,
+        "Y_lead": 2,
+        "co_crossing_pairs": 7,
+        "tie": 1
+      },
+      "Hurst->BoxCounting": {
+        "X_lead": 6,
+        "Y_lead": 3,
+        "co_crossing_pairs": 12,
+        "tie": 3
+      },
+      "Hurst->CorrelationD2": {
+        "X_lead": 8,
+        "Y_lead": 3,
+        "co_crossing_pairs": 11,
+        "tie": 0
+      },
+      "Hurst->DFA_Dim": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "Hurst->FisherInfo": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "Hurst->GraphDimension": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "Hurst->Higuchi": {
+        "X_lead": 4,
+        "Y_lead": 4,
+        "co_crossing_pairs": 9,
+        "tie": 1
+      },
+      "Hurst->Hurst": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "Hurst->HurstRS_Raw": {
+        "X_lead": 0,
+        "Y_lead": 4,
+        "co_crossing_pairs": 7,
+        "tie": 3
+      },
+      "Hurst->InformationD1": {
+        "X_lead": 7,
+        "Y_lead": 0,
+        "co_crossing_pairs": 8,
+        "tie": 1
+      },
+      "Hurst->Katz": {
+        "X_lead": 7,
+        "Y_lead": 0,
+        "co_crossing_pairs": 7,
+        "tie": 0
+      },
+      "Hurst->LZ76_Witness": {
+        "X_lead": 2,
+        "Y_lead": 3,
+        "co_crossing_pairs": 5,
+        "tie": 0
+      },
+      "Hurst->LevinaBickel": {
+        "X_lead": 7,
+        "Y_lead": 3,
+        "co_crossing_pairs": 10,
+        "tie": 0
+      },
+      "Hurst->PCAIntrinsic95": {
+        "X_lead": 4,
+        "Y_lead": 6,
+        "co_crossing_pairs": 10,
+        "tie": 0
+      },
+      "Hurst->PermutationEntropy": {
+        "X_lead": 3,
+        "Y_lead": 1,
+        "co_crossing_pairs": 4,
+        "tie": 0
+      },
+      "Hurst->Petrosian": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 4,
+        "tie": 3
+      },
+      "Hurst->SampleEn": {
+        "X_lead": 3,
+        "Y_lead": 0,
+        "co_crossing_pairs": 6,
+        "tie": 3
+      },
+      "Hurst->Sevcik": {
+        "X_lead": 4,
+        "Y_lead": 3,
+        "co_crossing_pairs": 7,
+        "tie": 0
+      },
+      "Hurst->SpectralBeta": {
+        "X_lead": 6,
+        "Y_lead": 6,
+        "co_crossing_pairs": 16,
+        "tie": 4
+      },
+      "Hurst->SpectralDimensionBruteInfo": {
+        "X_lead": 6,
+        "Y_lead": 6,
+        "co_crossing_pairs": 16,
+        "tie": 4
+      },
+      "Hurst->SpectralR2": {
+        "X_lead": 1,
+        "Y_lead": 6,
+        "co_crossing_pairs": 7,
+        "tie": 0
+      },
+      "Hurst->TwoNN": {
+        "X_lead": 13,
+        "Y_lead": 0,
+        "co_crossing_pairs": 13,
+        "tie": 0
+      },
+      "Hurst->VisibilityGraph": {
+        "X_lead": 3,
+        "Y_lead": 1,
+        "co_crossing_pairs": 4,
+        "tie": 0
+      },
+      "HurstRS_Raw->BoxCounting": {
+        "X_lead": 1,
+        "Y_lead": 6,
+        "co_crossing_pairs": 7,
+        "tie": 0
+      },
+      "HurstRS_Raw->CorrelationD2": {
+        "X_lead": 7,
+        "Y_lead": 0,
+        "co_crossing_pairs": 7,
+        "tie": 0
+      },
+      "HurstRS_Raw->FisherInfo": {
+        "X_lead": 1,
+        "Y_lead": 3,
+        "co_crossing_pairs": 7,
+        "tie": 3
+      },
+      "HurstRS_Raw->GraphDimension": {
+        "X_lead": 3,
+        "Y_lead": 0,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "HurstRS_Raw->Higuchi": {
+        "X_lead": 3,
+        "Y_lead": 1,
+        "co_crossing_pairs": 7,
+        "tie": 3
+      },
+      "HurstRS_Raw->HurstRS_Raw": {
+        "X_lead": 2,
+        "Y_lead": 4,
+        "co_crossing_pairs": 9,
+        "tie": 3
+      },
+      "HurstRS_Raw->InformationD1": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "HurstRS_Raw->Katz": {
+        "X_lead": 3,
+        "Y_lead": 0,
+        "co_crossing_pairs": 6,
+        "tie": 3
+      },
+      "HurstRS_Raw->LZ76_Witness": {
+        "X_lead": 2,
+        "Y_lead": 3,
+        "co_crossing_pairs": 6,
+        "tie": 1
+      },
+      "HurstRS_Raw->LevinaBickel": {
+        "X_lead": 2,
+        "Y_lead": 9,
+        "co_crossing_pairs": 11,
+        "tie": 0
+      },
+      "HurstRS_Raw->LocalPCA": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "HurstRS_Raw->PCAIntrinsic95": {
+        "X_lead": 1,
+        "Y_lead": 9,
+        "co_crossing_pairs": 12,
+        "tie": 2
+      },
+      "HurstRS_Raw->PermutationEntropy": {
+        "X_lead": 1,
+        "Y_lead": 1,
+        "co_crossing_pairs": 4,
+        "tie": 2
+      },
+      "HurstRS_Raw->Petrosian": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 5,
+        "tie": 4
+      },
+      "HurstRS_Raw->Sevcik": {
+        "X_lead": 3,
+        "Y_lead": 0,
+        "co_crossing_pairs": 6,
+        "tie": 3
+      },
+      "HurstRS_Raw->SpectralBeta": {
+        "X_lead": 5,
+        "Y_lead": 3,
+        "co_crossing_pairs": 9,
+        "tie": 1
+      },
+      "HurstRS_Raw->SpectralDimensionBruteInfo": {
+        "X_lead": 5,
+        "Y_lead": 3,
+        "co_crossing_pairs": 9,
+        "tie": 1
+      },
+      "HurstRS_Raw->SpectralR2": {
+        "X_lead": 5,
+        "Y_lead": 0,
+        "co_crossing_pairs": 6,
+        "tie": 1
+      },
+      "HurstRS_Raw->TwoNN": {
+        "X_lead": 5,
+        "Y_lead": 3,
+        "co_crossing_pairs": 9,
+        "tie": 1
+      },
+      "HurstRS_Raw->VisibilityGraph": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 5,
+        "tie": 4
+      },
+      "InformationD1->BoxCounting": {
+        "X_lead": 7,
+        "Y_lead": 2,
+        "co_crossing_pairs": 9,
+        "tie": 0
+      },
+      "InformationD1->CorrelationD2": {
+        "X_lead": 7,
+        "Y_lead": 1,
+        "co_crossing_pairs": 15,
+        "tie": 7
+      },
+      "InformationD1->DFA_Dim": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "InformationD1->FisherInfo": {
+        "X_lead": 2,
+        "Y_lead": 4,
+        "co_crossing_pairs": 6,
+        "tie": 0
+      },
+      "InformationD1->GraphDimension": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 4,
+        "tie": 1
+      },
+      "InformationD1->Higuchi": {
+        "X_lead": 4,
+        "Y_lead": 4,
+        "co_crossing_pairs": 13,
+        "tie": 5
+      },
+      "InformationD1->Hurst": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "InformationD1->HurstRS_Raw": {
+        "X_lead": 5,
+        "Y_lead": 5,
+        "co_crossing_pairs": 10,
+        "tie": 0
+      },
+      "InformationD1->InformationD1": {
+        "X_lead": 5,
+        "Y_lead": 0,
+        "co_crossing_pairs": 11,
+        "tie": 6
+      },
+      "InformationD1->Katz": {
+        "X_lead": 3,
+        "Y_lead": 7,
+        "co_crossing_pairs": 12,
+        "tie": 2
+      },
+      "InformationD1->LZ76_Witness": {
+        "X_lead": 2,
+        "Y_lead": 7,
+        "co_crossing_pairs": 11,
+        "tie": 2
+      },
+      "InformationD1->LevinaBickel": {
+        "X_lead": 4,
+        "Y_lead": 1,
+        "co_crossing_pairs": 7,
+        "tie": 2
+      },
+      "InformationD1->LocalPCA": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "InformationD1->PCAIntrinsic95": {
+        "X_lead": 8,
+        "Y_lead": 3,
+        "co_crossing_pairs": 16,
+        "tie": 5
+      },
+      "InformationD1->PermutationEntropy": {
+        "X_lead": 1,
+        "Y_lead": 5,
+        "co_crossing_pairs": 8,
+        "tie": 2
+      },
+      "InformationD1->Petrosian": {
+        "X_lead": 0,
+        "Y_lead": 2,
+        "co_crossing_pairs": 5,
+        "tie": 3
+      },
+      "InformationD1->SampleEn": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "InformationD1->Sevcik": {
+        "X_lead": 1,
+        "Y_lead": 4,
+        "co_crossing_pairs": 10,
+        "tie": 5
+      },
+      "InformationD1->SpectralBeta": {
+        "X_lead": 4,
+        "Y_lead": 2,
+        "co_crossing_pairs": 11,
+        "tie": 5
+      },
+      "InformationD1->SpectralDimensionBruteInfo": {
+        "X_lead": 4,
+        "Y_lead": 2,
+        "co_crossing_pairs": 11,
+        "tie": 5
+      },
+      "InformationD1->SpectralR2": {
+        "X_lead": 7,
+        "Y_lead": 1,
+        "co_crossing_pairs": 11,
+        "tie": 3
+      },
+      "InformationD1->TwoNN": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 12,
+        "tie": 9
+      },
+      "InformationD1->VisibilityGraph": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "Katz->BoxCounting": {
+        "X_lead": 9,
+        "Y_lead": 1,
+        "co_crossing_pairs": 16,
+        "tie": 6
+      },
+      "Katz->CorrelationD2": {
+        "X_lead": 9,
+        "Y_lead": 2,
+        "co_crossing_pairs": 12,
+        "tie": 1
+      },
+      "Katz->FisherInfo": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 7,
+        "tie": 7
+      },
+      "Katz->GraphDimension": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "Katz->Higuchi": {
+        "X_lead": 10,
+        "Y_lead": 3,
+        "co_crossing_pairs": 16,
+        "tie": 3
+      },
+      "Katz->HurstRS_Raw": {
+        "X_lead": 3,
+        "Y_lead": 1,
+        "co_crossing_pairs": 14,
+        "tie": 10
+      },
+      "Katz->InformationD1": {
+        "X_lead": 9,
+        "Y_lead": 1,
+        "co_crossing_pairs": 10,
+        "tie": 0
+      },
+      "Katz->Katz": {
+        "X_lead": 10,
+        "Y_lead": 2,
+        "co_crossing_pairs": 12,
+        "tie": 0
+      },
+      "Katz->LZ76_Witness": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 6,
+        "tie": 3
+      },
+      "Katz->LevinaBickel": {
+        "X_lead": 6,
+        "Y_lead": 1,
+        "co_crossing_pairs": 10,
+        "tie": 3
+      },
+      "Katz->PCAIntrinsic95": {
+        "X_lead": 11,
+        "Y_lead": 2,
+        "co_crossing_pairs": 19,
+        "tie": 6
+      },
+      "Katz->PermutationEntropy": {
+        "X_lead": 5,
+        "Y_lead": 1,
+        "co_crossing_pairs": 7,
+        "tie": 1
+      },
+      "Katz->Petrosian": {
+        "X_lead": 2,
+        "Y_lead": 1,
+        "co_crossing_pairs": 7,
+        "tie": 4
+      },
+      "Katz->SampleEn": {
+        "X_lead": 8,
+        "Y_lead": 0,
+        "co_crossing_pairs": 8,
+        "tie": 0
+      },
+      "Katz->Sevcik": {
+        "X_lead": 13,
+        "Y_lead": 2,
+        "co_crossing_pairs": 15,
+        "tie": 0
+      },
+      "Katz->SpectralBeta": {
+        "X_lead": 13,
+        "Y_lead": 0,
+        "co_crossing_pairs": 17,
+        "tie": 4
+      },
+      "Katz->SpectralDimensionBruteInfo": {
+        "X_lead": 13,
+        "Y_lead": 0,
+        "co_crossing_pairs": 17,
+        "tie": 4
+      },
+      "Katz->SpectralR2": {
+        "X_lead": 6,
+        "Y_lead": 0,
+        "co_crossing_pairs": 10,
+        "tie": 4
+      },
+      "Katz->TwoNN": {
+        "X_lead": 13,
+        "Y_lead": 0,
+        "co_crossing_pairs": 13,
+        "tie": 0
+      },
+      "Katz->VisibilityGraph": {
+        "X_lead": 3,
+        "Y_lead": 2,
+        "co_crossing_pairs": 5,
+        "tie": 0
+      },
+      "LZ76_Witness->BoxCounting": {
+        "X_lead": 7,
+        "Y_lead": 6,
+        "co_crossing_pairs": 16,
+        "tie": 3
+      },
+      "LZ76_Witness->CorrelationD2": {
+        "X_lead": 10,
+        "Y_lead": 0,
+        "co_crossing_pairs": 10,
+        "tie": 0
+      },
+      "LZ76_Witness->FisherInfo": {
+        "X_lead": 1,
+        "Y_lead": 3,
+        "co_crossing_pairs": 7,
+        "tie": 3
+      },
+      "LZ76_Witness->GraphDimension": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 1
+      },
+      "LZ76_Witness->Higuchi": {
+        "X_lead": 9,
+        "Y_lead": 3,
+        "co_crossing_pairs": 13,
+        "tie": 1
+      },
+      "LZ76_Witness->HurstRS_Raw": {
+        "X_lead": 4,
+        "Y_lead": 6,
+        "co_crossing_pairs": 13,
+        "tie": 3
+      },
+      "LZ76_Witness->InformationD1": {
+        "X_lead": 9,
+        "Y_lead": 0,
+        "co_crossing_pairs": 9,
+        "tie": 0
+      },
+      "LZ76_Witness->Katz": {
+        "X_lead": 9,
+        "Y_lead": 0,
+        "co_crossing_pairs": 10,
+        "tie": 1
+      },
+      "LZ76_Witness->LZ76_Witness": {
+        "X_lead": 1,
+        "Y_lead": 3,
+        "co_crossing_pairs": 5,
+        "tie": 1
+      },
+      "LZ76_Witness->LevinaBickel": {
+        "X_lead": 1,
+        "Y_lead": 3,
+        "co_crossing_pairs": 10,
+        "tie": 6
+      },
+      "LZ76_Witness->PCAIntrinsic95": {
+        "X_lead": 5,
+        "Y_lead": 6,
+        "co_crossing_pairs": 17,
+        "tie": 6
+      },
+      "LZ76_Witness->PermutationEntropy": {
+        "X_lead": 5,
+        "Y_lead": 0,
+        "co_crossing_pairs": 5,
+        "tie": 0
+      },
+      "LZ76_Witness->Petrosian": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 4,
+        "tie": 3
+      },
+      "LZ76_Witness->SampleEn": {
+        "X_lead": 6,
+        "Y_lead": 0,
+        "co_crossing_pairs": 6,
+        "tie": 0
+      },
+      "LZ76_Witness->Sevcik": {
+        "X_lead": 10,
+        "Y_lead": 0,
+        "co_crossing_pairs": 13,
+        "tie": 3
+      },
+      "LZ76_Witness->SpectralBeta": {
+        "X_lead": 10,
+        "Y_lead": 6,
+        "co_crossing_pairs": 16,
+        "tie": 0
+      },
+      "LZ76_Witness->SpectralDimensionBruteInfo": {
+        "X_lead": 10,
+        "Y_lead": 6,
+        "co_crossing_pairs": 16,
+        "tie": 0
+      },
+      "LZ76_Witness->SpectralR2": {
+        "X_lead": 4,
+        "Y_lead": 3,
+        "co_crossing_pairs": 10,
+        "tie": 3
+      },
+      "LZ76_Witness->TwoNN": {
+        "X_lead": 7,
+        "Y_lead": 0,
+        "co_crossing_pairs": 13,
+        "tie": 6
+      },
+      "LZ76_Witness->VisibilityGraph": {
+        "X_lead": 4,
+        "Y_lead": 0,
+        "co_crossing_pairs": 4,
+        "tie": 0
+      },
+      "LevinaBickel->BoxCounting": {
+        "X_lead": 11,
+        "Y_lead": 3,
+        "co_crossing_pairs": 17,
+        "tie": 3
+      },
+      "LevinaBickel->CorrelationD2": {
+        "X_lead": 7,
+        "Y_lead": 1,
+        "co_crossing_pairs": 9,
+        "tie": 1
+      },
+      "LevinaBickel->DFA_Dim": {
+        "X_lead": 1,
+        "Y_lead": 1,
+        "co_crossing_pairs": 2,
+        "tie": 0
+      },
+      "LevinaBickel->FisherInfo": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 6,
+        "tie": 6
+      },
+      "LevinaBickel->GraphDimension": {
+        "X_lead": 2,
+        "Y_lead": 0,
+        "co_crossing_pairs": 2,
+        "tie": 0
+      },
+      "LevinaBickel->Higuchi": {
+        "X_lead": 3,
+        "Y_lead": 4,
+        "co_crossing_pairs": 12,
+        "tie": 5
+      },
+      "LevinaBickel->Hurst": {
+        "X_lead": 1,
+        "Y_lead": 1,
+        "co_crossing_pairs": 2,
+        "tie": 0
+      },
+      "LevinaBickel->HurstRS_Raw": {
+        "X_lead": 5,
+        "Y_lead": 7,
+        "co_crossing_pairs": 13,
+        "tie": 1
+      },
+      "LevinaBickel->InformationD1": {
+        "X_lead": 7,
+        "Y_lead": 1,
+        "co_crossing_pairs": 8,
+        "tie": 0
+      },
+      "LevinaBickel->Katz": {
+        "X_lead": 6,
+        "Y_lead": 3,
+        "co_crossing_pairs": 10,
+        "tie": 1
+      },
+      "LevinaBickel->LZ76_Witness": {
+        "X_lead": 2,
+        "Y_lead": 3,
+        "co_crossing_pairs": 7,
+        "tie": 2
+      },
+      "LevinaBickel->LevinaBickel": {
+        "X_lead": 4,
+        "Y_lead": 0,
+        "co_crossing_pairs": 11,
+        "tie": 7
+      },
+      "LevinaBickel->PCAIntrinsic95": {
+        "X_lead": 9,
+        "Y_lead": 1,
+        "co_crossing_pairs": 13,
+        "tie": 3
+      },
+      "LevinaBickel->PermutationEntropy": {
+        "X_lead": 2,
+        "Y_lead": 1,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "LevinaBickel->Petrosian": {
+        "X_lead": 1,
+        "Y_lead": 2,
+        "co_crossing_pairs": 8,
+        "tie": 5
+      },
+      "LevinaBickel->SampleEn": {
+        "X_lead": 7,
+        "Y_lead": 0,
+        "co_crossing_pairs": 9,
+        "tie": 2
+      },
+      "LevinaBickel->Sevcik": {
+        "X_lead": 9,
+        "Y_lead": 3,
+        "co_crossing_pairs": 13,
+        "tie": 1
+      },
+      "LevinaBickel->SpectralBeta": {
+        "X_lead": 13,
+        "Y_lead": 1,
+        "co_crossing_pairs": 17,
+        "tie": 3
+      },
+      "LevinaBickel->SpectralDimensionBruteInfo": {
+        "X_lead": 13,
+        "Y_lead": 1,
+        "co_crossing_pairs": 17,
+        "tie": 3
+      },
+      "LevinaBickel->SpectralR2": {
+        "X_lead": 3,
+        "Y_lead": 1,
+        "co_crossing_pairs": 6,
+        "tie": 2
+      },
+      "LevinaBickel->TwoNN": {
+        "X_lead": 6,
+        "Y_lead": 0,
+        "co_crossing_pairs": 10,
+        "tie": 4
+      },
+      "LevinaBickel->VisibilityGraph": {
+        "X_lead": 5,
+        "Y_lead": 0,
+        "co_crossing_pairs": 5,
+        "tie": 0
+      },
+      "LocalPCA->Higuchi": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "LocalPCA->HurstRS_Raw": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "LocalPCA->PCAIntrinsic95": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 3,
+        "tie": 3
+      },
+      "LocalPCA->Sevcik": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 3,
+        "tie": 3
+      },
+      "LocalPCA->SpectralBeta": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "LocalPCA->SpectralDimensionBruteInfo": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "LocalPCA->SpectralR2": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 3,
+        "tie": 3
+      },
+      "LocalPCA->TwoNN": {
+        "X_lead": 3,
+        "Y_lead": 0,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "PCAIntrinsic95->BoxCounting": {
+        "X_lead": 7,
+        "Y_lead": 3,
+        "co_crossing_pairs": 14,
+        "tie": 4
+      },
+      "PCAIntrinsic95->CorrelationD2": {
+        "X_lead": 6,
+        "Y_lead": 0,
+        "co_crossing_pairs": 9,
+        "tie": 3
+      },
+      "PCAIntrinsic95->DFA_Dim": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "PCAIntrinsic95->FisherInfo": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "PCAIntrinsic95->GraphDimension": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "PCAIntrinsic95->Higuchi": {
+        "X_lead": 6,
+        "Y_lead": 2,
+        "co_crossing_pairs": 16,
+        "tie": 8
+      },
+      "PCAIntrinsic95->Hurst": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "PCAIntrinsic95->HurstRS_Raw": {
+        "X_lead": 2,
+        "Y_lead": 3,
+        "co_crossing_pairs": 15,
+        "tie": 10
+      },
+      "PCAIntrinsic95->InformationD1": {
+        "X_lead": 6,
+        "Y_lead": 0,
+        "co_crossing_pairs": 7,
+        "tie": 1
+      },
+      "PCAIntrinsic95->Katz": {
+        "X_lead": 9,
+        "Y_lead": 2,
+        "co_crossing_pairs": 13,
+        "tie": 2
+      },
+      "PCAIntrinsic95->LZ76_Witness": {
+        "X_lead": 2,
+        "Y_lead": 3,
+        "co_crossing_pairs": 7,
+        "tie": 2
+      },
+      "PCAIntrinsic95->LevinaBickel": {
+        "X_lead": 4,
+        "Y_lead": 6,
+        "co_crossing_pairs": 10,
+        "tie": 0
+      },
+      "PCAIntrinsic95->LocalPCA": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 1
+      },
+      "PCAIntrinsic95->PCAIntrinsic95": {
+        "X_lead": 5,
+        "Y_lead": 7,
+        "co_crossing_pairs": 20,
+        "tie": 8
+      },
+      "PCAIntrinsic95->PermutationEntropy": {
+        "X_lead": 5,
+        "Y_lead": 1,
+        "co_crossing_pairs": 7,
+        "tie": 1
+      },
+      "PCAIntrinsic95->Petrosian": {
+        "X_lead": 0,
+        "Y_lead": 2,
+        "co_crossing_pairs": 7,
+        "tie": 5
+      },
+      "PCAIntrinsic95->SampleEn": {
+        "X_lead": 5,
+        "Y_lead": 0,
+        "co_crossing_pairs": 5,
+        "tie": 0
+      },
+      "PCAIntrinsic95->Sevcik": {
+        "X_lead": 9,
+        "Y_lead": 2,
+        "co_crossing_pairs": 13,
+        "tie": 2
+      },
+      "PCAIntrinsic95->SpectralBeta": {
+        "X_lead": 7,
+        "Y_lead": 0,
+        "co_crossing_pairs": 15,
+        "tie": 8
+      },
+      "PCAIntrinsic95->SpectralDimensionBruteInfo": {
+        "X_lead": 7,
+        "Y_lead": 0,
+        "co_crossing_pairs": 15,
+        "tie": 8
+      },
+      "PCAIntrinsic95->SpectralR2": {
+        "X_lead": 7,
+        "Y_lead": 1,
+        "co_crossing_pairs": 12,
+        "tie": 4
+      },
+      "PCAIntrinsic95->TwoNN": {
+        "X_lead": 7,
+        "Y_lead": 3,
+        "co_crossing_pairs": 10,
+        "tie": 0
+      },
+      "PCAIntrinsic95->VisibilityGraph": {
+        "X_lead": 2,
+        "Y_lead": 1,
+        "co_crossing_pairs": 6,
+        "tie": 3
+      },
+      "PermutationEntropy->BoxCounting": {
+        "X_lead": 6,
+        "Y_lead": 3,
+        "co_crossing_pairs": 9,
+        "tie": 0
+      },
+      "PermutationEntropy->CorrelationD2": {
+        "X_lead": 1,
+        "Y_lead": 1,
+        "co_crossing_pairs": 5,
+        "tie": 3
+      },
+      "PermutationEntropy->DFA_Dim": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "PermutationEntropy->FisherInfo": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 1
+      },
+      "PermutationEntropy->GraphDimension": {
+        "X_lead": 0,
+        "Y_lead": 2,
+        "co_crossing_pairs": 2,
+        "tie": 0
+      },
+      "PermutationEntropy->Higuchi": {
+        "X_lead": 3,
+        "Y_lead": 5,
+        "co_crossing_pairs": 14,
+        "tie": 6
+      },
+      "PermutationEntropy->Hurst": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "PermutationEntropy->HurstRS_Raw": {
+        "X_lead": 0,
+        "Y_lead": 4,
+        "co_crossing_pairs": 10,
+        "tie": 6
+      },
+      "PermutationEntropy->InformationD1": {
+        "X_lead": 4,
+        "Y_lead": 0,
+        "co_crossing_pairs": 4,
+        "tie": 0
+      },
+      "PermutationEntropy->Katz": {
+        "X_lead": 0,
+        "Y_lead": 5,
+        "co_crossing_pairs": 11,
+        "tie": 6
+      },
+      "PermutationEntropy->LZ76_Witness": {
+        "X_lead": 0,
+        "Y_lead": 4,
+        "co_crossing_pairs": 5,
+        "tie": 1
+      },
+      "PermutationEntropy->LevinaBickel": {
+        "X_lead": 3,
+        "Y_lead": 3,
+        "co_crossing_pairs": 6,
+        "tie": 0
+      },
+      "PermutationEntropy->PCAIntrinsic95": {
+        "X_lead": 3,
+        "Y_lead": 4,
+        "co_crossing_pairs": 10,
+        "tie": 3
+      },
+      "PermutationEntropy->PermutationEntropy": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 1
+      },
+      "PermutationEntropy->Petrosian": {
+        "X_lead": 0,
+        "Y_lead": 4,
+        "co_crossing_pairs": 4,
+        "tie": 0
+      },
+      "PermutationEntropy->Sevcik": {
+        "X_lead": 3,
+        "Y_lead": 5,
+        "co_crossing_pairs": 11,
+        "tie": 3
+      },
+      "PermutationEntropy->SpectralBeta": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 13,
+        "tie": 10
+      },
+      "PermutationEntropy->SpectralDimensionBruteInfo": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 13,
+        "tie": 10
+      },
+      "PermutationEntropy->SpectralR2": {
+        "X_lead": 3,
+        "Y_lead": 3,
+        "co_crossing_pairs": 10,
+        "tie": 4
+      },
+      "PermutationEntropy->TwoNN": {
+        "X_lead": 7,
+        "Y_lead": 4,
+        "co_crossing_pairs": 11,
+        "tie": 0
+      },
+      "PermutationEntropy->VisibilityGraph": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "Petrosian->BoxCounting": {
+        "X_lead": 11,
+        "Y_lead": 0,
+        "co_crossing_pairs": 14,
+        "tie": 3
+      },
+      "Petrosian->CorrelationD2": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 2,
+        "tie": 2
+      },
+      "Petrosian->FisherInfo": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 3,
+        "tie": 3
+      },
+      "Petrosian->GraphDimension": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 1
+      },
+      "Petrosian->Higuchi": {
+        "X_lead": 7,
+        "Y_lead": 0,
+        "co_crossing_pairs": 12,
+        "tie": 5
+      },
+      "Petrosian->HurstRS_Raw": {
+        "X_lead": 2,
+        "Y_lead": 1,
+        "co_crossing_pairs": 12,
+        "tie": 9
+      },
+      "Petrosian->InformationD1": {
+        "X_lead": 3,
+        "Y_lead": 1,
+        "co_crossing_pairs": 4,
+        "tie": 0
+      },
+      "Petrosian->Katz": {
+        "X_lead": 4,
+        "Y_lead": 3,
+        "co_crossing_pairs": 11,
+        "tie": 4
+      },
+      "Petrosian->LZ76_Witness": {
+        "X_lead": 1,
+        "Y_lead": 3,
+        "co_crossing_pairs": 5,
+        "tie": 1
+      },
+      "Petrosian->LevinaBickel": {
+        "X_lead": 6,
+        "Y_lead": 0,
+        "co_crossing_pairs": 10,
+        "tie": 4
+      },
+      "Petrosian->PCAIntrinsic95": {
+        "X_lead": 6,
+        "Y_lead": 0,
+        "co_crossing_pairs": 13,
+        "tie": 7
+      },
+      "Petrosian->PermutationEntropy": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "Petrosian->Petrosian": {
+        "X_lead": 2,
+        "Y_lead": 3,
+        "co_crossing_pairs": 6,
+        "tie": 1
+      },
+      "Petrosian->SampleEn": {
+        "X_lead": 4,
+        "Y_lead": 0,
+        "co_crossing_pairs": 5,
+        "tie": 1
+      },
+      "Petrosian->Sevcik": {
+        "X_lead": 3,
+        "Y_lead": 3,
+        "co_crossing_pairs": 8,
+        "tie": 2
+      },
+      "Petrosian->SpectralBeta": {
+        "X_lead": 5,
+        "Y_lead": 3,
+        "co_crossing_pairs": 11,
+        "tie": 3
+      },
+      "Petrosian->SpectralDimensionBruteInfo": {
+        "X_lead": 5,
+        "Y_lead": 3,
+        "co_crossing_pairs": 11,
+        "tie": 3
+      },
+      "Petrosian->SpectralR2": {
+        "X_lead": 4,
+        "Y_lead": 0,
+        "co_crossing_pairs": 7,
+        "tie": 3
+      },
+      "Petrosian->TwoNN": {
+        "X_lead": 10,
+        "Y_lead": 0,
+        "co_crossing_pairs": 10,
+        "tie": 0
+      },
+      "Petrosian->VisibilityGraph": {
+        "X_lead": 3,
+        "Y_lead": 1,
+        "co_crossing_pairs": 5,
+        "tie": 1
+      },
+      "SampleEn->BoxCounting": {
+        "X_lead": 3,
+        "Y_lead": 3,
+        "co_crossing_pairs": 9,
+        "tie": 3
+      },
+      "SampleEn->CorrelationD2": {
+        "X_lead": 4,
+        "Y_lead": 0,
+        "co_crossing_pairs": 4,
+        "tie": 0
+      },
+      "SampleEn->FisherInfo": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "SampleEn->GraphDimension": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "SampleEn->Higuchi": {
+        "X_lead": 3,
+        "Y_lead": 1,
+        "co_crossing_pairs": 5,
+        "tie": 1
+      },
+      "SampleEn->HurstRS_Raw": {
+        "X_lead": 0,
+        "Y_lead": 2,
+        "co_crossing_pairs": 2,
+        "tie": 0
+      },
+      "SampleEn->InformationD1": {
+        "X_lead": 3,
+        "Y_lead": 0,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "SampleEn->Katz": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "SampleEn->LZ76_Witness": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "SampleEn->LevinaBickel": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 5,
+        "tie": 4
+      },
+      "SampleEn->PCAIntrinsic95": {
+        "X_lead": 2,
+        "Y_lead": 4,
+        "co_crossing_pairs": 6,
+        "tie": 0
+      },
+      "SampleEn->PermutationEntropy": {
+        "X_lead": 0,
+        "Y_lead": 3,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "SampleEn->Petrosian": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "SampleEn->SampleEn": {
+        "X_lead": 5,
+        "Y_lead": 3,
+        "co_crossing_pairs": 9,
+        "tie": 1
+      },
+      "SampleEn->Sevcik": {
+        "X_lead": 6,
+        "Y_lead": 1,
+        "co_crossing_pairs": 8,
+        "tie": 1
+      },
+      "SampleEn->SpectralBeta": {
+        "X_lead": 1,
+        "Y_lead": 6,
+        "co_crossing_pairs": 7,
+        "tie": 0
+      },
+      "SampleEn->SpectralDimensionBruteInfo": {
+        "X_lead": 1,
+        "Y_lead": 6,
+        "co_crossing_pairs": 7,
+        "tie": 0
+      },
+      "SampleEn->SpectralR2": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "SampleEn->TwoNN": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "Sevcik->BoxCounting": {
+        "X_lead": 9,
+        "Y_lead": 1,
+        "co_crossing_pairs": 17,
+        "tie": 7
+      },
+      "Sevcik->CorrelationD2": {
+        "X_lead": 9,
+        "Y_lead": 3,
+        "co_crossing_pairs": 13,
+        "tie": 1
+      },
+      "Sevcik->FisherInfo": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 7,
+        "tie": 7
+      },
+      "Sevcik->GraphDimension": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "Sevcik->Higuchi": {
+        "X_lead": 10,
+        "Y_lead": 4,
+        "co_crossing_pairs": 17,
+        "tie": 3
+      },
+      "Sevcik->HurstRS_Raw": {
+        "X_lead": 4,
+        "Y_lead": 1,
+        "co_crossing_pairs": 16,
+        "tie": 11
+      },
+      "Sevcik->InformationD1": {
+        "X_lead": 9,
+        "Y_lead": 0,
+        "co_crossing_pairs": 9,
+        "tie": 0
+      },
+      "Sevcik->Katz": {
+        "X_lead": 10,
+        "Y_lead": 4,
+        "co_crossing_pairs": 14,
+        "tie": 0
+      },
+      "Sevcik->LZ76_Witness": {
+        "X_lead": 0,
+        "Y_lead": 7,
+        "co_crossing_pairs": 8,
+        "tie": 1
+      },
+      "Sevcik->LevinaBickel": {
+        "X_lead": 6,
+        "Y_lead": 3,
+        "co_crossing_pairs": 12,
+        "tie": 3
+      },
+      "Sevcik->LocalPCA": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 1
+      },
+      "Sevcik->PCAIntrinsic95": {
+        "X_lead": 10,
+        "Y_lead": 4,
+        "co_crossing_pairs": 20,
+        "tie": 6
+      },
+      "Sevcik->PermutationEntropy": {
+        "X_lead": 5,
+        "Y_lead": 2,
+        "co_crossing_pairs": 7,
+        "tie": 0
+      },
+      "Sevcik->Petrosian": {
+        "X_lead": 2,
+        "Y_lead": 1,
+        "co_crossing_pairs": 6,
+        "tie": 3
+      },
+      "Sevcik->SampleEn": {
+        "X_lead": 7,
+        "Y_lead": 2,
+        "co_crossing_pairs": 9,
+        "tie": 0
+      },
+      "Sevcik->Sevcik": {
+        "X_lead": 14,
+        "Y_lead": 4,
+        "co_crossing_pairs": 18,
+        "tie": 0
+      },
+      "Sevcik->SpectralBeta": {
+        "X_lead": 14,
+        "Y_lead": 1,
+        "co_crossing_pairs": 19,
+        "tie": 4
+      },
+      "Sevcik->SpectralDimensionBruteInfo": {
+        "X_lead": 14,
+        "Y_lead": 1,
+        "co_crossing_pairs": 19,
+        "tie": 4
+      },
+      "Sevcik->SpectralR2": {
+        "X_lead": 7,
+        "Y_lead": 2,
+        "co_crossing_pairs": 13,
+        "tie": 4
+      },
+      "Sevcik->TwoNN": {
+        "X_lead": 14,
+        "Y_lead": 2,
+        "co_crossing_pairs": 16,
+        "tie": 0
+      },
+      "Sevcik->VisibilityGraph": {
+        "X_lead": 3,
+        "Y_lead": 1,
+        "co_crossing_pairs": 4,
+        "tie": 0
+      },
+      "SpectralBeta->BoxCounting": {
+        "X_lead": 7,
+        "Y_lead": 9,
+        "co_crossing_pairs": 16,
+        "tie": 0
+      },
+      "SpectralBeta->CorrelationD2": {
+        "X_lead": 11,
+        "Y_lead": 2,
+        "co_crossing_pairs": 14,
+        "tie": 1
+      },
+      "SpectralBeta->DFA_Dim": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "SpectralBeta->FisherInfo": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 6,
+        "tie": 6
+      },
+      "SpectralBeta->GraphDimension": {
+        "X_lead": 2,
+        "Y_lead": 1,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "SpectralBeta->Higuchi": {
+        "X_lead": 0,
+        "Y_lead": 13,
+        "co_crossing_pairs": 17,
+        "tie": 4
+      },
+      "SpectralBeta->Hurst": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "SpectralBeta->HurstRS_Raw": {
+        "X_lead": 3,
+        "Y_lead": 8,
+        "co_crossing_pairs": 14,
+        "tie": 3
+      },
+      "SpectralBeta->InformationD1": {
+        "X_lead": 9,
+        "Y_lead": 0,
+        "co_crossing_pairs": 10,
+        "tie": 1
+      },
+      "SpectralBeta->Katz": {
+        "X_lead": 0,
+        "Y_lead": 8,
+        "co_crossing_pairs": 13,
+        "tie": 5
+      },
+      "SpectralBeta->LZ76_Witness": {
+        "X_lead": 2,
+        "Y_lead": 8,
+        "co_crossing_pairs": 10,
+        "tie": 0
+      },
+      "SpectralBeta->LevinaBickel": {
+        "X_lead": 5,
+        "Y_lead": 4,
+        "co_crossing_pairs": 13,
+        "tie": 4
+      },
+      "SpectralBeta->LocalPCA": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "SpectralBeta->PCAIntrinsic95": {
+        "X_lead": 4,
+        "Y_lead": 7,
+        "co_crossing_pairs": 16,
+        "tie": 5
+      },
+      "SpectralBeta->PermutationEntropy": {
+        "X_lead": 2,
+        "Y_lead": 1,
+        "co_crossing_pairs": 9,
+        "tie": 6
+      },
+      "SpectralBeta->Petrosian": {
+        "X_lead": 1,
+        "Y_lead": 6,
+        "co_crossing_pairs": 8,
+        "tie": 1
+      },
+      "SpectralBeta->SampleEn": {
+        "X_lead": 2,
+        "Y_lead": 4,
+        "co_crossing_pairs": 9,
+        "tie": 3
+      },
+      "SpectralBeta->Sevcik": {
+        "X_lead": 3,
+        "Y_lead": 11,
+        "co_crossing_pairs": 18,
+        "tie": 4
+      },
+      "SpectralBeta->SpectralBeta": {
+        "X_lead": 8,
+        "Y_lead": 8,
+        "co_crossing_pairs": 21,
+        "tie": 5
+      },
+      "SpectralBeta->SpectralDimensionBruteInfo": {
+        "X_lead": 8,
+        "Y_lead": 8,
+        "co_crossing_pairs": 21,
+        "tie": 5
+      },
+      "SpectralBeta->SpectralR2": {
+        "X_lead": 5,
+        "Y_lead": 6,
+        "co_crossing_pairs": 12,
+        "tie": 1
+      },
+      "SpectralBeta->TwoNN": {
+        "X_lead": 5,
+        "Y_lead": 3,
+        "co_crossing_pairs": 14,
+        "tie": 6
+      },
+      "SpectralBeta->VisibilityGraph": {
+        "X_lead": 5,
+        "Y_lead": 0,
+        "co_crossing_pairs": 6,
+        "tie": 1
+      },
+      "SpectralDimensionBruteInfo->BoxCounting": {
+        "X_lead": 7,
+        "Y_lead": 9,
+        "co_crossing_pairs": 16,
+        "tie": 0
+      },
+      "SpectralDimensionBruteInfo->CorrelationD2": {
+        "X_lead": 11,
+        "Y_lead": 2,
+        "co_crossing_pairs": 14,
+        "tie": 1
+      },
+      "SpectralDimensionBruteInfo->DFA_Dim": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "SpectralDimensionBruteInfo->FisherInfo": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 6,
+        "tie": 6
+      },
+      "SpectralDimensionBruteInfo->GraphDimension": {
+        "X_lead": 2,
+        "Y_lead": 1,
+        "co_crossing_pairs": 3,
+        "tie": 0
+      },
+      "SpectralDimensionBruteInfo->Higuchi": {
+        "X_lead": 0,
+        "Y_lead": 13,
+        "co_crossing_pairs": 17,
+        "tie": 4
+      },
+      "SpectralDimensionBruteInfo->Hurst": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "SpectralDimensionBruteInfo->HurstRS_Raw": {
+        "X_lead": 3,
+        "Y_lead": 8,
+        "co_crossing_pairs": 14,
+        "tie": 3
+      },
+      "SpectralDimensionBruteInfo->InformationD1": {
+        "X_lead": 9,
+        "Y_lead": 0,
+        "co_crossing_pairs": 10,
+        "tie": 1
+      },
+      "SpectralDimensionBruteInfo->Katz": {
+        "X_lead": 0,
+        "Y_lead": 8,
+        "co_crossing_pairs": 13,
+        "tie": 5
+      },
+      "SpectralDimensionBruteInfo->LZ76_Witness": {
+        "X_lead": 2,
+        "Y_lead": 8,
+        "co_crossing_pairs": 10,
+        "tie": 0
+      },
+      "SpectralDimensionBruteInfo->LevinaBickel": {
+        "X_lead": 5,
+        "Y_lead": 4,
+        "co_crossing_pairs": 13,
+        "tie": 4
+      },
+      "SpectralDimensionBruteInfo->LocalPCA": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "SpectralDimensionBruteInfo->PCAIntrinsic95": {
+        "X_lead": 4,
+        "Y_lead": 7,
+        "co_crossing_pairs": 16,
+        "tie": 5
+      },
+      "SpectralDimensionBruteInfo->PermutationEntropy": {
+        "X_lead": 2,
+        "Y_lead": 1,
+        "co_crossing_pairs": 9,
+        "tie": 6
+      },
+      "SpectralDimensionBruteInfo->Petrosian": {
+        "X_lead": 1,
+        "Y_lead": 6,
+        "co_crossing_pairs": 8,
+        "tie": 1
+      },
+      "SpectralDimensionBruteInfo->SampleEn": {
+        "X_lead": 2,
+        "Y_lead": 4,
+        "co_crossing_pairs": 9,
+        "tie": 3
+      },
+      "SpectralDimensionBruteInfo->Sevcik": {
+        "X_lead": 3,
+        "Y_lead": 11,
+        "co_crossing_pairs": 18,
+        "tie": 4
+      },
+      "SpectralDimensionBruteInfo->SpectralBeta": {
+        "X_lead": 8,
+        "Y_lead": 8,
+        "co_crossing_pairs": 21,
+        "tie": 5
+      },
+      "SpectralDimensionBruteInfo->SpectralDimensionBruteInfo": {
+        "X_lead": 8,
+        "Y_lead": 8,
+        "co_crossing_pairs": 21,
+        "tie": 5
+      },
+      "SpectralDimensionBruteInfo->SpectralR2": {
+        "X_lead": 5,
+        "Y_lead": 6,
+        "co_crossing_pairs": 12,
+        "tie": 1
+      },
+      "SpectralDimensionBruteInfo->TwoNN": {
+        "X_lead": 5,
+        "Y_lead": 3,
+        "co_crossing_pairs": 14,
+        "tie": 6
+      },
+      "SpectralDimensionBruteInfo->VisibilityGraph": {
+        "X_lead": 5,
+        "Y_lead": 0,
+        "co_crossing_pairs": 6,
+        "tie": 1
+      },
+      "SpectralR2->BoxCounting": {
+        "X_lead": 9,
+        "Y_lead": 6,
+        "co_crossing_pairs": 17,
+        "tie": 2
+      },
+      "SpectralR2->CorrelationD2": {
+        "X_lead": 10,
+        "Y_lead": 1,
+        "co_crossing_pairs": 13,
+        "tie": 2
+      },
+      "SpectralR2->FisherInfo": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 6,
+        "tie": 6
+      },
+      "SpectralR2->GraphDimension": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "SpectralR2->Higuchi": {
+        "X_lead": 6,
+        "Y_lead": 6,
+        "co_crossing_pairs": 13,
+        "tie": 1
+      },
+      "SpectralR2->HurstRS_Raw": {
+        "X_lead": 1,
+        "Y_lead": 8,
+        "co_crossing_pairs": 13,
+        "tie": 4
+      },
+      "SpectralR2->InformationD1": {
+        "X_lead": 9,
+        "Y_lead": 0,
+        "co_crossing_pairs": 9,
+        "tie": 0
+      },
+      "SpectralR2->Katz": {
+        "X_lead": 3,
+        "Y_lead": 2,
+        "co_crossing_pairs": 10,
+        "tie": 5
+      },
+      "SpectralR2->LZ76_Witness": {
+        "X_lead": 1,
+        "Y_lead": 4,
+        "co_crossing_pairs": 6,
+        "tie": 1
+      },
+      "SpectralR2->LevinaBickel": {
+        "X_lead": 4,
+        "Y_lead": 0,
+        "co_crossing_pairs": 10,
+        "tie": 6
+      },
+      "SpectralR2->LocalPCA": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 1
+      },
+      "SpectralR2->PCAIntrinsic95": {
+        "X_lead": 3,
+        "Y_lead": 6,
+        "co_crossing_pairs": 13,
+        "tie": 4
+      },
+      "SpectralR2->PermutationEntropy": {
+        "X_lead": 1,
+        "Y_lead": 2,
+        "co_crossing_pairs": 7,
+        "tie": 4
+      },
+      "SpectralR2->Petrosian": {
+        "X_lead": 0,
+        "Y_lead": 5,
+        "co_crossing_pairs": 6,
+        "tie": 1
+      },
+      "SpectralR2->SampleEn": {
+        "X_lead": 3,
+        "Y_lead": 4,
+        "co_crossing_pairs": 7,
+        "tie": 0
+      },
+      "SpectralR2->Sevcik": {
+        "X_lead": 7,
+        "Y_lead": 5,
+        "co_crossing_pairs": 16,
+        "tie": 4
+      },
+      "SpectralR2->SpectralBeta": {
+        "X_lead": 7,
+        "Y_lead": 7,
+        "co_crossing_pairs": 17,
+        "tie": 3
+      },
+      "SpectralR2->SpectralDimensionBruteInfo": {
+        "X_lead": 7,
+        "Y_lead": 7,
+        "co_crossing_pairs": 17,
+        "tie": 3
+      },
+      "SpectralR2->SpectralR2": {
+        "X_lead": 4,
+        "Y_lead": 4,
+        "co_crossing_pairs": 8,
+        "tie": 0
+      },
+      "SpectralR2->TwoNN": {
+        "X_lead": 7,
+        "Y_lead": 0,
+        "co_crossing_pairs": 13,
+        "tie": 6
+      },
+      "SpectralR2->VisibilityGraph": {
+        "X_lead": 5,
+        "Y_lead": 1,
+        "co_crossing_pairs": 6,
+        "tie": 0
+      },
+      "TwoNN->BoxCounting": {
+        "X_lead": 7,
+        "Y_lead": 4,
+        "co_crossing_pairs": 12,
+        "tie": 1
+      },
+      "TwoNN->CorrelationD2": {
+        "X_lead": 7,
+        "Y_lead": 2,
+        "co_crossing_pairs": 11,
+        "tie": 2
+      },
+      "TwoNN->FisherInfo": {
+        "X_lead": 1,
+        "Y_lead": 3,
+        "co_crossing_pairs": 4,
+        "tie": 0
+      },
+      "TwoNN->GraphDimension": {
+        "X_lead": 0,
+        "Y_lead": 2,
+        "co_crossing_pairs": 4,
+        "tie": 2
+      },
+      "TwoNN->Higuchi": {
+        "X_lead": 3,
+        "Y_lead": 8,
+        "co_crossing_pairs": 14,
+        "tie": 3
+      },
+      "TwoNN->HurstRS_Raw": {
+        "X_lead": 4,
+        "Y_lead": 10,
+        "co_crossing_pairs": 17,
+        "tie": 3
+      },
+      "TwoNN->InformationD1": {
+        "X_lead": 10,
+        "Y_lead": 1,
+        "co_crossing_pairs": 11,
+        "tie": 0
+      },
+      "TwoNN->Katz": {
+        "X_lead": 0,
+        "Y_lead": 7,
+        "co_crossing_pairs": 10,
+        "tie": 3
+      },
+      "TwoNN->LZ76_Witness": {
+        "X_lead": 0,
+        "Y_lead": 5,
+        "co_crossing_pairs": 8,
+        "tie": 3
+      },
+      "TwoNN->LevinaBickel": {
+        "X_lead": 0,
+        "Y_lead": 2,
+        "co_crossing_pairs": 6,
+        "tie": 4
+      },
+      "TwoNN->LocalPCA": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "TwoNN->PCAIntrinsic95": {
+        "X_lead": 7,
+        "Y_lead": 5,
+        "co_crossing_pairs": 12,
+        "tie": 0
+      },
+      "TwoNN->PermutationEntropy": {
+        "X_lead": 2,
+        "Y_lead": 5,
+        "co_crossing_pairs": 7,
+        "tie": 0
+      },
+      "TwoNN->Petrosian": {
+        "X_lead": 0,
+        "Y_lead": 6,
+        "co_crossing_pairs": 7,
+        "tie": 1
+      },
+      "TwoNN->SampleEn": {
+        "X_lead": 4,
+        "Y_lead": 1,
+        "co_crossing_pairs": 5,
+        "tie": 0
+      },
+      "TwoNN->Sevcik": {
+        "X_lead": 6,
+        "Y_lead": 10,
+        "co_crossing_pairs": 16,
+        "tie": 0
+      },
+      "TwoNN->SpectralBeta": {
+        "X_lead": 1,
+        "Y_lead": 8,
+        "co_crossing_pairs": 11,
+        "tie": 2
+      },
+      "TwoNN->SpectralDimensionBruteInfo": {
+        "X_lead": 1,
+        "Y_lead": 8,
+        "co_crossing_pairs": 11,
+        "tie": 2
+      },
+      "TwoNN->SpectralR2": {
+        "X_lead": 0,
+        "Y_lead": 4,
+        "co_crossing_pairs": 7,
+        "tie": 3
+      },
+      "TwoNN->TwoNN": {
+        "X_lead": 6,
+        "Y_lead": 2,
+        "co_crossing_pairs": 16,
+        "tie": 8
+      },
+      "TwoNN->VisibilityGraph": {
+        "X_lead": 0,
+        "Y_lead": 4,
+        "co_crossing_pairs": 4,
+        "tie": 0
+      },
+      "VisibilityGraph->GraphDimension": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 1
+      },
+      "VisibilityGraph->Higuchi": {
+        "X_lead": 4,
+        "Y_lead": 1,
+        "co_crossing_pairs": 9,
+        "tie": 4
+      },
+      "VisibilityGraph->HurstRS_Raw": {
+        "X_lead": 0,
+        "Y_lead": 1,
+        "co_crossing_pairs": 6,
+        "tie": 5
+      },
+      "VisibilityGraph->Katz": {
+        "X_lead": 4,
+        "Y_lead": 1,
+        "co_crossing_pairs": 5,
+        "tie": 0
+      },
+      "VisibilityGraph->LZ76_Witness": {
+        "X_lead": 0,
+        "Y_lead": 4,
+        "co_crossing_pairs": 4,
+        "tie": 0
+      },
+      "VisibilityGraph->PCAIntrinsic95": {
+        "X_lead": 3,
+        "Y_lead": 0,
+        "co_crossing_pairs": 4,
+        "tie": 1
+      },
+      "VisibilityGraph->PermutationEntropy": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 2,
+        "tie": 1
+      },
+      "VisibilityGraph->Petrosian": {
+        "X_lead": 1,
+        "Y_lead": 1,
+        "co_crossing_pairs": 2,
+        "tie": 0
+      },
+      "VisibilityGraph->SampleEn": {
+        "X_lead": 1,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 0
+      },
+      "VisibilityGraph->Sevcik": {
+        "X_lead": 3,
+        "Y_lead": 1,
+        "co_crossing_pairs": 5,
+        "tie": 1
+      },
+      "VisibilityGraph->SpectralBeta": {
+        "X_lead": 1,
+        "Y_lead": 1,
+        "co_crossing_pairs": 5,
+        "tie": 3
+      },
+      "VisibilityGraph->SpectralDimensionBruteInfo": {
+        "X_lead": 1,
+        "Y_lead": 1,
+        "co_crossing_pairs": 5,
+        "tie": 3
+      },
+      "VisibilityGraph->SpectralR2": {
+        "X_lead": 3,
+        "Y_lead": 1,
+        "co_crossing_pairs": 4,
+        "tie": 0
+      },
+      "VisibilityGraph->TwoNN": {
+        "X_lead": 6,
+        "Y_lead": 0,
+        "co_crossing_pairs": 6,
+        "tie": 0
+      },
+      "VisibilityGraph->VisibilityGraph": {
+        "X_lead": 0,
+        "Y_lead": 0,
+        "co_crossing_pairs": 1,
+        "tie": 1
+      }
+    },
+    "oppositions_by_mode_flux_scale": {
+      "D_X192": {
+        "co_crossing_pairs": 1479,
+        "not_numeric_or_threshold": 32,
+        "opposite_exact_identity_pairs": 31,
+        "opposite_not_explained_by_listed_identity": 647,
+        "opposite_pairs": 678
+      },
+      "D_X48": {
+        "co_crossing_pairs": 479,
+        "not_numeric_or_threshold": 108,
+        "opposite_exact_identity_pairs": 17,
+        "opposite_not_explained_by_listed_identity": 211,
+        "opposite_pairs": 228
+      },
+      "D_X96": {
+        "co_crossing_pairs": 1153,
+        "not_numeric_or_threshold": 32,
+        "opposite_exact_identity_pairs": 26,
+        "opposite_not_explained_by_listed_identity": 491,
+        "opposite_pairs": 517
+      },
+      "D_Y192": {
+        "co_crossing_pairs": 68,
+        "not_numeric_or_threshold": 32,
+        "opposite_not_explained_by_listed_identity": 27,
+        "opposite_pairs": 27
+      },
+      "D_Y48": {
+        "co_crossing_pairs": 34,
+        "not_numeric_or_threshold": 96,
+        "opposite_exact_identity_pairs": 2,
+        "opposite_not_explained_by_listed_identity": 19,
+        "opposite_pairs": 21
+      },
+      "D_Y96": {
+        "co_crossing_pairs": 48,
+        "not_numeric_or_threshold": 32,
+        "opposite_exact_identity_pairs": 4,
+        "opposite_not_explained_by_listed_identity": 19,
+        "opposite_pairs": 23
+      },
+      "H_X192": {
+        "co_crossing_pairs": 1479,
+        "not_numeric_or_threshold": 32,
+        "opposite_exact_identity_pairs": 31,
+        "opposite_not_explained_by_listed_identity": 647,
+        "opposite_pairs": 678
+      },
+      "H_X48": {
+        "co_crossing_pairs": 479,
+        "not_numeric_or_threshold": 108,
+        "opposite_exact_identity_pairs": 17,
+        "opposite_not_explained_by_listed_identity": 211,
+        "opposite_pairs": 228
+      },
+      "H_X96": {
+        "co_crossing_pairs": 1153,
+        "not_numeric_or_threshold": 32,
+        "opposite_exact_identity_pairs": 26,
+        "opposite_not_explained_by_listed_identity": 491,
+        "opposite_pairs": 517
+      },
+      "H_Y192": {
+        "co_crossing_pairs": 68,
+        "not_numeric_or_threshold": 32,
+        "opposite_not_explained_by_listed_identity": 27,
+        "opposite_pairs": 27
+      },
+      "H_Y48": {
+        "co_crossing_pairs": 34,
+        "not_numeric_or_threshold": 96,
+        "opposite_exact_identity_pairs": 2,
+        "opposite_not_explained_by_listed_identity": 19,
+        "opposite_pairs": 21
+      },
+      "H_Y96": {
+        "co_crossing_pairs": 48,
+        "not_numeric_or_threshold": 32,
+        "opposite_exact_identity_pairs": 4,
+        "opposite_not_explained_by_listed_identity": 19,
+        "opposite_pairs": 23
+      },
+      "I_X192": {
+        "co_crossing_pairs": 1479,
+        "not_numeric_or_threshold": 32,
+        "opposite_exact_identity_pairs": 31,
+        "opposite_not_explained_by_listed_identity": 647,
+        "opposite_pairs": 678
+      },
+      "I_X48": {
+        "co_crossing_pairs": 479,
+        "not_numeric_or_threshold": 108,
+        "opposite_exact_identity_pairs": 17,
+        "opposite_not_explained_by_listed_identity": 211,
+        "opposite_pairs": 228
+      },
+      "I_X96": {
+        "co_crossing_pairs": 1153,
+        "not_numeric_or_threshold": 32,
+        "opposite_exact_identity_pairs": 26,
+        "opposite_not_explained_by_listed_identity": 491,
+        "opposite_pairs": 517
+      },
+      "I_Y192": {
+        "co_crossing_pairs": 68,
+        "not_numeric_or_threshold": 32,
+        "opposite_not_explained_by_listed_identity": 27,
+        "opposite_pairs": 27
+      },
+      "I_Y48": {
+        "co_crossing_pairs": 34,
+        "not_numeric_or_threshold": 96,
+        "opposite_exact_identity_pairs": 2,
+        "opposite_not_explained_by_listed_identity": 19,
+        "opposite_pairs": 21
+      },
+      "I_Y96": {
+        "co_crossing_pairs": 48,
+        "not_numeric_or_threshold": 32,
+        "opposite_exact_identity_pairs": 4,
+        "opposite_not_explained_by_listed_identity": 19,
+        "opposite_pairs": 23
+      },
+      "N_X192": {
+        "co_crossing_pairs": 93,
+        "not_numeric_or_threshold": 32,
+        "opposite_exact_identity_pairs": 5,
+        "opposite_not_explained_by_listed_identity": 37,
+        "opposite_pairs": 42
+      },
+      "N_X48": {
+        "co_crossing_pairs": 38,
+        "not_numeric_or_threshold": 96,
+        "opposite_exact_identity_pairs": 2,
+        "opposite_not_explained_by_listed_identity": 19,
+        "opposite_pairs": 21
+      },
+      "N_X96": {
+        "co_crossing_pairs": 60,
+        "not_numeric_or_threshold": 32,
+        "opposite_exact_identity_pairs": 1,
+        "opposite_not_explained_by_listed_identity": 32,
+        "opposite_pairs": 33
+      },
+      "N_Y192": {
+        "co_crossing_pairs": 37,
+        "not_numeric_or_threshold": 32,
+        "opposite_exact_identity_pairs": 4,
+        "opposite_not_explained_by_listed_identity": 16,
+        "opposite_pairs": 20
+      },
+      "N_Y48": {
+        "co_crossing_pairs": 25,
+        "not_numeric_or_threshold": 96,
+        "opposite_not_explained_by_listed_identity": 11,
+        "opposite_pairs": 11
+      },
+      "N_Y96": {
+        "co_crossing_pairs": 19,
+        "not_numeric_or_threshold": 32,
+        "opposite_exact_identity_pairs": 1,
+        "opposite_not_explained_by_listed_identity": 8,
+        "opposite_pairs": 9
+      },
+      "R_X192": {
+        "co_crossing_pairs": 57,
+        "not_numeric_or_threshold": 32,
+        "opposite_not_explained_by_listed_identity": 21,
+        "opposite_pairs": 21
+      },
+      "R_X48": {
+        "co_crossing_pairs": 43,
+        "not_numeric_or_threshold": 96,
+        "opposite_exact_identity_pairs": 4,
+        "opposite_not_explained_by_listed_identity": 22,
+        "opposite_pairs": 26
+      },
+      "R_X96": {
+        "co_crossing_pairs": 57,
+        "not_numeric_or_threshold": 32,
+        "opposite_exact_identity_pairs": 4,
+        "opposite_not_explained_by_listed_identity": 25,
+        "opposite_pairs": 29
+      },
+      "R_Y192": {
+        "co_crossing_pairs": 1504,
+        "not_numeric_or_threshold": 32,
+        "opposite_exact_identity_pairs": 30,
+        "opposite_not_explained_by_listed_identity": 686,
+        "opposite_pairs": 716
+      },
+      "R_Y48": {
+        "co_crossing_pairs": 451,
+        "not_numeric_or_threshold": 108,
+        "opposite_exact_identity_pairs": 7,
+        "opposite_not_explained_by_listed_identity": 204,
+        "opposite_pairs": 211
+      },
+      "R_Y96": {
+        "co_crossing_pairs": 1201,
+        "not_numeric_or_threshold": 32,
+        "opposite_exact_identity_pairs": 25,
+        "opposite_not_explained_by_listed_identity": 526,
+        "opposite_pairs": 551
+      }
+    },
+    "verified_identity_pairs": [
+      [
+        "DFA_Dim",
+        "Hurst"
+      ],
+      [
+        "SpectralBeta",
+        "SpectralDimension"
+      ],
+      [
+        "SpectralBeta",
+        "SpectralDimensionBruteInfo"
+      ],
+      [
+        "SpectralDimension",
+        "SpectralDimensionBruteInfo"
+      ]
+    ]
+  },
+  "physical_reference4_not_tested": true,
+  "protocol_sha256": "6dc33f87290a0a71d686c64da887d3a69c926cf1538cf18223d5cd078ca086fc",
+  "real_causality_not_established": true,
+  "s116_code_sha256": "d7c448159aa7f82fc566333896c6ac003342fb8f71b7ea2e5d96be661ae0d7dd",
+  "seed": 1190201,
+  "worlds": 160
+}

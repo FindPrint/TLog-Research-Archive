@@ -1,0 +1,3113 @@
+{
+  "G1": {
+    "N": 1152,
+    "alias_pair": [
+      [
+        "OSC",
+        0.09,
+        0.4,
+        0.0,
+        0.8,
+        1.2,
+        0.0,
+        0.0
+      ],
+      [
+        "OSC",
+        0.09,
+        6.683185307179587,
+        0.0,
+        1.2,
+        0.8,
+        0.0,
+        0.0
+      ]
+    ],
+    "budgets": {
+      "0.25": 239616,
+      "0.5": 479232,
+      "0.75": 718848
+    },
+    "checks_total": 167297,
+    "choices": {
+      "0.25": {
+        "K": 8,
+        "order": "strat",
+        "score": [
+          355,
+          6514,
+          7660800
+        ]
+      },
+      "0.5": {
+        "K": 8,
+        "order": "strat",
+        "score": [
+          0,
+          0,
+          9629184
+        ]
+      },
+      "0.75": {
+        "K": 8,
+        "order": "strat",
+        "score": [
+          0,
+          0,
+          9629184
+        ]
+      }
+    },
+    "enclosures": {
+      "2": {
+        "coordinates": 73728,
+        "max_exact_minus_upper": -1.9984014443252818e-13,
+        "max_lower_minus_exact": -1.9984014443252818e-13,
+        "mean_width": 0.12289493886352885
+      },
+      "4": {
+        "coordinates": 73728,
+        "max_exact_minus_upper": -1.9984014443252818e-13,
+        "max_lower_minus_exact": -1.9984014443252818e-13,
+        "mean_width": 0.24911947014815672
+      },
+      "8": {
+        "coordinates": 73728,
+        "max_exact_minus_upper": -1.999511667349907e-13,
+        "max_lower_minus_exact": -1.999511667349907e-13,
+        "mean_width": 0.34525168065869816
+      }
+    },
+    "full_cost": 958464,
+    "held_worlds": 96,
+    "local_50_fast": {
+      "all": {
+        "extra_states": 0,
+        "incomplete": 0
+      },
+      "macro": {
+        "extra_states": 574,
+        "incomplete": 27
+      },
+      "meso": {
+        "extra_states": 2128,
+        "incomplete": 60
+      },
+      "micro": {
+        "extra_states": 6130,
+        "incomplete": 64
+      },
+      "micro_meso": {
+        "extra_states": 1230,
+        "incomplete": 57
+      }
+    },
+    "max_alias_error": 8.881784197001252e-16,
+    "nominal": {
+      "0.25": {
+        "EXACT": {
+          "extra_states": 0,
+          "incomplete": 0,
+          "naive_empty_false": 0,
+          "questions": {
+            "A": {
+              "complete_decided": 29,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "M": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 29,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "omega": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "phase": {
+              "complete_decided": 32,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 61341696,
+          "sum_safe": 492,
+          "worlds": 64
+        },
+        "FAST_ROBUST": {
+          "extra_states": 12926,
+          "incomplete": 64,
+          "naive_empty_false": 0,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "omega": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "phase": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 15321600,
+          "sum_safe": 13418,
+          "worlds": 64
+        },
+        "MC_UNIFORM": {
+          "extra_states": 54942,
+          "incomplete": 64,
+          "naive_empty_false": 18,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 9,
+              "naive_wrong_singleton": 2
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 9,
+              "naive_wrong_singleton": 2
+            },
+            "lambda": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "omega": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 13,
+              "naive_wrong_singleton": 7
+            },
+            "phase": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 8,
+              "naive_wrong_singleton": 7
+            }
+          },
+          "spent": 15335424,
+          "sum_safe": 55434,
+          "worlds": 64
+        },
+        "ROBUST_CHEAP_FIRST": {
+          "extra_states": 54942,
+          "incomplete": 64,
+          "naive_empty_false": 18,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 8,
+              "naive_wrong_singleton": 2
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 8,
+              "naive_wrong_singleton": 2
+            },
+            "lambda": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "omega": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 18,
+              "naive_wrong_singleton": 9
+            },
+            "phase": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 10,
+              "naive_wrong_singleton": 7
+            }
+          },
+          "spent": 15335424,
+          "sum_safe": 55434,
+          "worlds": 64
+        },
+        "ROBUST_STRATIFIED": {
+          "extra_states": 54942,
+          "incomplete": 64,
+          "naive_empty_false": 18,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 8,
+              "naive_wrong_singleton": 2
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 8,
+              "naive_wrong_singleton": 2
+            },
+            "lambda": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "omega": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 18,
+              "naive_wrong_singleton": 9
+            },
+            "phase": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 10,
+              "naive_wrong_singleton": 7
+            }
+          },
+          "spent": 15335424,
+          "sum_safe": 55434,
+          "worlds": 64
+        }
+      },
+      "0.5": {
+        "EXACT": {
+          "extra_states": 0,
+          "incomplete": 0,
+          "naive_empty_false": 0,
+          "questions": {
+            "A": {
+              "complete_decided": 29,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "M": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 29,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "omega": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "phase": {
+              "complete_decided": 32,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 61341696,
+          "sum_safe": 492,
+          "worlds": 64
+        },
+        "FAST_ROBUST": {
+          "extra_states": 0,
+          "incomplete": 0,
+          "naive_empty_false": 0,
+          "questions": {
+            "A": {
+              "complete_decided": 29,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "M": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 29,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "omega": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "phase": {
+              "complete_decided": 32,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 19080320,
+          "sum_safe": 492,
+          "worlds": 64
+        },
+        "MC_UNIFORM": {
+          "extra_states": 36622,
+          "incomplete": 64,
+          "naive_empty_false": 5,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 9,
+              "naive_wrong_singleton": 6
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 9,
+              "naive_wrong_singleton": 6
+            },
+            "lambda": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "omega": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 14,
+              "naive_wrong_singleton": 9
+            },
+            "phase": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 1,
+              "naive_wrong_singleton": 1
+            }
+          },
+          "spent": 30670848,
+          "sum_safe": 37114,
+          "worlds": 64
+        },
+        "ROBUST_CHEAP_FIRST": {
+          "extra_states": 36620,
+          "incomplete": 64,
+          "naive_empty_false": 8,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 5,
+              "naive_wrong_singleton": 2
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 5,
+              "naive_wrong_singleton": 2
+            },
+            "lambda": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "omega": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 14,
+              "naive_wrong_singleton": 8
+            },
+            "phase": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 1,
+              "naive_wrong_singleton": 1
+            }
+          },
+          "spent": 30670848,
+          "sum_safe": 37112,
+          "worlds": 64
+        },
+        "ROBUST_STRATIFIED": {
+          "extra_states": 36620,
+          "incomplete": 64,
+          "naive_empty_false": 8,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 5,
+              "naive_wrong_singleton": 2
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 5,
+              "naive_wrong_singleton": 2
+            },
+            "lambda": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "omega": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 14,
+              "naive_wrong_singleton": 8
+            },
+            "phase": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 1,
+              "naive_wrong_singleton": 1
+            }
+          },
+          "spent": 30670848,
+          "sum_safe": 37112,
+          "worlds": 64
+        }
+      },
+      "0.75": {
+        "EXACT": {
+          "extra_states": 0,
+          "incomplete": 0,
+          "naive_empty_false": 0,
+          "questions": {
+            "A": {
+              "complete_decided": 29,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "M": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 29,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "omega": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "phase": {
+              "complete_decided": 32,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 61341696,
+          "sum_safe": 492,
+          "worlds": 64
+        },
+        "FAST_ROBUST": {
+          "extra_states": 0,
+          "incomplete": 0,
+          "naive_empty_false": 0,
+          "questions": {
+            "A": {
+              "complete_decided": 29,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "M": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 29,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "omega": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "phase": {
+              "complete_decided": 32,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 19080320,
+          "sum_safe": 492,
+          "worlds": 64
+        },
+        "MC_UNIFORM": {
+          "extra_states": 18319,
+          "incomplete": 64,
+          "naive_empty_false": 0,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 3,
+              "naive_wrong_singleton": 2
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 3,
+              "naive_wrong_singleton": 2
+            },
+            "lambda": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "omega": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 6,
+              "naive_wrong_singleton": 5
+            },
+            "phase": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 46006272,
+          "sum_safe": 18811,
+          "worlds": 64
+        },
+        "ROBUST_CHEAP_FIRST": {
+          "extra_states": 18307,
+          "incomplete": 64,
+          "naive_empty_false": 2,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 4,
+              "naive_wrong_singleton": 2
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 4,
+              "naive_wrong_singleton": 2
+            },
+            "lambda": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "omega": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 10,
+              "naive_wrong_singleton": 3
+            },
+            "phase": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 46006272,
+          "sum_safe": 18799,
+          "worlds": 64
+        },
+        "ROBUST_STRATIFIED": {
+          "extra_states": 18307,
+          "incomplete": 64,
+          "naive_empty_false": 2,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 4,
+              "naive_wrong_singleton": 2
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 4,
+              "naive_wrong_singleton": 2
+            },
+            "lambda": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "lambda_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "omega": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 10,
+              "naive_wrong_singleton": 3
+            },
+            "phase": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 46006272,
+          "sum_safe": 18799,
+          "worlds": 64
+        }
+      }
+    },
+    "off_hidden_50": {
+      "hidden": {
+        "EXACT": {
+          "extra_states": 0,
+          "safe_empty": 16,
+          "spent": 15335424
+        },
+        "FAST_ROBUST": {
+          "extra_states": 0,
+          "safe_empty": 16,
+          "spent": 4644864
+        }
+      },
+      "off": {
+        "EXACT": {
+          "extra_states": 0,
+          "safe_empty": 16,
+          "spent": 15335424
+        },
+        "FAST_ROBUST": {
+          "extra_states": 0,
+          "safe_empty": 16,
+          "spent": 4648192
+        }
+      }
+    },
+    "signed_25_fast_vs_mc": {
+      "A": [
+        0,
+        64,
+        0
+      ],
+      "M": [
+        0,
+        64,
+        0
+      ],
+      "c": [
+        0,
+        64,
+        0
+      ],
+      "d": [
+        0,
+        64,
+        0
+      ],
+      "delta_sign": [
+        0,
+        64,
+        0
+      ],
+      "gain": [
+        0,
+        64,
+        0
+      ],
+      "lambda": [
+        0,
+        64,
+        0
+      ],
+      "lambda_sign": [
+        0,
+        64,
+        0
+      ],
+      "omega": [
+        0,
+        64,
+        0
+      ],
+      "phase": [
+        0,
+        64,
+        0
+      ]
+    }
+  },
+  "G2": {
+    "N": 5184,
+    "alias_pair": [
+      [
+        "BI",
+        0.6,
+        0.5,
+        2.0,
+        64,
+        0.5,
+        0.8,
+        1.2,
+        0.0,
+        0.015
+      ],
+      [
+        "BI",
+        0.6,
+        0.5,
+        2.0,
+        64,
+        0.5,
+        1.2,
+        0.8,
+        0.0,
+        0.015
+      ]
+    ],
+    "budgets": {
+      "0.25": 3179520,
+      "0.5": 6359040,
+      "0.75": 9538560
+    },
+    "checks_total": 196097,
+    "choices": {
+      "0.25": {
+        "K": 16,
+        "order": "strat",
+        "score": [
+          85,
+          782,
+          89771648
+        ]
+      },
+      "0.5": {
+        "K": 16,
+        "order": "strat",
+        "score": [
+          0,
+          0,
+          92613760
+        ]
+      },
+      "0.75": {
+        "K": 16,
+        "order": "strat",
+        "score": [
+          0,
+          0,
+          92613760
+        ]
+      }
+    },
+    "enclosures": {
+      "16": {
+        "coordinates": 331776,
+        "max_exact_minus_upper": -1.6932690746068735e-08,
+        "max_lower_minus_exact": -1.6932690746068735e-08,
+        "mean_width": 0.3345668468292733
+      },
+      "4": {
+        "coordinates": 331776,
+        "max_exact_minus_upper": -5.556925454508477e-09,
+        "max_lower_minus_exact": -5.556925454508477e-09,
+        "mean_width": 0.0933847593567419
+      },
+      "8": {
+        "coordinates": 331776,
+        "max_exact_minus_upper": -1.0918833767692426e-08,
+        "max_lower_minus_exact": -1.0872793863164754e-08,
+        "mean_width": 0.19462134667959613
+      }
+    },
+    "full_cost": 12718080,
+    "held_worlds": 96,
+    "local_50_fast": {
+      "all": {
+        "extra_states": 0,
+        "incomplete": 0
+      },
+      "macro": {
+        "extra_states": 24774,
+        "incomplete": 64
+      },
+      "meso": {
+        "extra_states": 45336,
+        "incomplete": 64
+      },
+      "micro": {
+        "extra_states": 41239,
+        "incomplete": 64
+      },
+      "micro_meso": {
+        "extra_states": 23371,
+        "incomplete": 64
+      }
+    },
+    "max_alias_error": 0.0,
+    "nominal": {
+      "0.25": {
+        "EXACT": {
+          "extra_states": 0,
+          "incomplete": 0,
+          "naive_empty_false": 0,
+          "questions": {
+            "A": {
+              "complete_decided": 31,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "L": {
+              "complete_decided": 37,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "M": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "N": {
+              "complete_decided": 32,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W_s_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 31,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "s": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "z0": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 813957120,
+          "sum_safe": 222,
+          "worlds": 64
+        },
+        "FAST_ROBUST": {
+          "extra_states": 2166,
+          "incomplete": 19,
+          "naive_empty_false": 0,
+          "questions": {
+            "A": {
+              "complete_decided": 24,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "L": {
+              "complete_decided": 26,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "M": {
+              "complete_decided": 45,
+              "logical_singleton_with_witness": 14,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "N": {
+              "complete_decided": 16,
+              "logical_singleton_with_witness": 2,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W": {
+              "complete_decided": 45,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W_s_sign": {
+              "complete_decided": 45,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 45,
+              "logical_singleton_with_witness": 4,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 45,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 45,
+              "logical_singleton_with_witness": 4,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 24,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "s": {
+              "complete_decided": 45,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "z0": {
+              "complete_decided": 45,
+              "logical_singleton_with_witness": 8,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 179375232,
+          "sum_safe": 2388,
+          "worlds": 64
+        },
+        "MC_UNIFORM": {
+          "extra_states": 248629,
+          "incomplete": 64,
+          "naive_empty_false": 24,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 10,
+              "naive_wrong_singleton": 5
+            },
+            "L": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 12,
+              "naive_wrong_singleton": 3
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "N": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 18,
+              "naive_wrong_singleton": 11
+            },
+            "W": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W_s_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 10,
+              "naive_wrong_singleton": 5
+            },
+            "s": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "z0": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 203400000,
+          "sum_safe": 248851,
+          "worlds": 64
+        },
+        "ROBUST_CHEAP_FIRST": {
+          "extra_states": 181695,
+          "incomplete": 64,
+          "naive_empty_false": 16,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 3,
+              "naive_wrong_singleton": 3
+            },
+            "L": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 10,
+              "naive_wrong_singleton": 4
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "N": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 12,
+              "naive_wrong_singleton": 10
+            },
+            "W": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W_s_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 3,
+              "naive_wrong_singleton": 3
+            },
+            "s": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "z0": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 203452416,
+          "sum_safe": 181917,
+          "worlds": 64
+        },
+        "ROBUST_STRATIFIED": {
+          "extra_states": 248666,
+          "incomplete": 64,
+          "naive_empty_false": 27,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 14,
+              "naive_wrong_singleton": 10
+            },
+            "L": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 12,
+              "naive_wrong_singleton": 5
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "N": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 13,
+              "naive_wrong_singleton": 6
+            },
+            "W": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W_s_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 14,
+              "naive_wrong_singleton": 10
+            },
+            "s": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "z0": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 203489280,
+          "sum_safe": 248888,
+          "worlds": 64
+        }
+      },
+      "0.5": {
+        "EXACT": {
+          "extra_states": 0,
+          "incomplete": 0,
+          "naive_empty_false": 0,
+          "questions": {
+            "A": {
+              "complete_decided": 31,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "L": {
+              "complete_decided": 37,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "M": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "N": {
+              "complete_decided": 32,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W_s_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 31,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "s": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "z0": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 813957120,
+          "sum_safe": 222,
+          "worlds": 64
+        },
+        "FAST_ROBUST": {
+          "extra_states": 0,
+          "incomplete": 0,
+          "naive_empty_false": 0,
+          "questions": {
+            "A": {
+              "complete_decided": 31,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "L": {
+              "complete_decided": 37,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "M": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "N": {
+              "complete_decided": 32,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W_s_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 31,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "s": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "z0": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 186910272,
+          "sum_safe": 222,
+          "worlds": 64
+        },
+        "MC_UNIFORM": {
+          "extra_states": 165653,
+          "incomplete": 64,
+          "naive_empty_false": 11,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 15,
+              "naive_wrong_singleton": 7
+            },
+            "L": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 10,
+              "naive_wrong_singleton": 1
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "N": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 11,
+              "naive_wrong_singleton": 6
+            },
+            "W": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W_s_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 15,
+              "naive_wrong_singleton": 7
+            },
+            "s": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "z0": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 406875520,
+          "sum_safe": 165875,
+          "worlds": 64
+        },
+        "ROBUST_CHEAP_FIRST": {
+          "extra_states": 97774,
+          "incomplete": 64,
+          "naive_empty_false": 6,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 2,
+              "naive_wrong_singleton": 1
+            },
+            "L": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 6,
+              "naive_wrong_singleton": 3
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "N": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 3,
+              "naive_false_singleton": 10,
+              "naive_wrong_singleton": 7
+            },
+            "W": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W_s_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 2,
+              "naive_wrong_singleton": 1
+            },
+            "s": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "z0": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 406876160,
+          "sum_safe": 97996,
+          "worlds": 64
+        },
+        "ROBUST_STRATIFIED": {
+          "extra_states": 165782,
+          "incomplete": 64,
+          "naive_empty_false": 11,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 12,
+              "naive_wrong_singleton": 7
+            },
+            "L": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 9,
+              "naive_wrong_singleton": 5
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "N": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 10,
+              "naive_wrong_singleton": 7
+            },
+            "W": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W_s_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 12,
+              "naive_wrong_singleton": 7
+            },
+            "s": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "z0": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 406978560,
+          "sum_safe": 166004,
+          "worlds": 64
+        }
+      },
+      "0.75": {
+        "EXACT": {
+          "extra_states": 0,
+          "incomplete": 0,
+          "naive_empty_false": 0,
+          "questions": {
+            "A": {
+              "complete_decided": 31,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "L": {
+              "complete_decided": 37,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "M": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "N": {
+              "complete_decided": 32,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W_s_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 31,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "s": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "z0": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 813957120,
+          "sum_safe": 222,
+          "worlds": 64
+        },
+        "FAST_ROBUST": {
+          "extra_states": 0,
+          "incomplete": 0,
+          "naive_empty_false": 0,
+          "questions": {
+            "A": {
+              "complete_decided": 31,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "L": {
+              "complete_decided": 37,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "M": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "N": {
+              "complete_decided": 32,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W_s_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 31,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "s": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "z0": {
+              "complete_decided": 64,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 186910272,
+          "sum_safe": 222,
+          "worlds": 64
+        },
+        "MC_UNIFORM": {
+          "extra_states": 82681,
+          "incomplete": 64,
+          "naive_empty_false": 4,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 7,
+              "naive_wrong_singleton": 3
+            },
+            "L": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 3,
+              "naive_wrong_singleton": 1
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "N": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 6,
+              "naive_wrong_singleton": 3
+            },
+            "W": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W_s_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 7,
+              "naive_wrong_singleton": 3
+            },
+            "s": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "z0": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 610390400,
+          "sum_safe": 82903,
+          "worlds": 64
+        },
+        "ROBUST_CHEAP_FIRST": {
+          "extra_states": 48922,
+          "incomplete": 64,
+          "naive_empty_false": 2,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 3,
+              "naive_wrong_singleton": 2
+            },
+            "L": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 1,
+              "naive_wrong_singleton": 1
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "N": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 7,
+              "naive_false_singleton": 2,
+              "naive_wrong_singleton": 2
+            },
+            "W": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W_s_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 3,
+              "naive_wrong_singleton": 2
+            },
+            "s": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "z0": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 610283520,
+          "sum_safe": 49144,
+          "worlds": 64
+        },
+        "ROBUST_STRATIFIED": {
+          "extra_states": 82894,
+          "incomplete": 64,
+          "naive_empty_false": 1,
+          "questions": {
+            "A": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 9,
+              "naive_wrong_singleton": 6
+            },
+            "L": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 3,
+              "naive_wrong_singleton": 1
+            },
+            "M": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "N": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 4,
+              "naive_wrong_singleton": 3
+            },
+            "W": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "W_s_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "c": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "d": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "delta_sign": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "gain": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 9,
+              "naive_wrong_singleton": 6
+            },
+            "s": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            },
+            "z0": {
+              "complete_decided": 0,
+              "logical_singleton_with_witness": 0,
+              "naive_false_singleton": 0,
+              "naive_wrong_singleton": 0
+            }
+          },
+          "spent": 610467840,
+          "sum_safe": 83116,
+          "worlds": 64
+        }
+      }
+    },
+    "off_hidden_50": {
+      "hidden": {
+        "EXACT": {
+          "extra_states": 0,
+          "safe_empty": 16,
+          "spent": 203489280
+        },
+        "FAST_ROBUST": {
+          "extra_states": 0,
+          "safe_empty": 16,
+          "spent": 36709824
+        }
+      },
+      "off": {
+        "EXACT": {
+          "extra_states": 0,
+          "safe_empty": 16,
+          "spent": 203489280
+        },
+        "FAST_ROBUST": {
+          "extra_states": 0,
+          "safe_empty": 16,
+          "spent": 48340224
+        }
+      }
+    },
+    "signed_25_fast_vs_mc": {
+      "A": [
+        24,
+        40,
+        0
+      ],
+      "L": [
+        26,
+        38,
+        0
+      ],
+      "M": [
+        62,
+        2,
+        0
+      ],
+      "N": [
+        40,
+        24,
+        0
+      ],
+      "W": [
+        48,
+        16,
+        0
+      ],
+      "W_s_sign": [
+        45,
+        19,
+        0
+      ],
+      "c": [
+        50,
+        14,
+        0
+      ],
+      "d": [
+        45,
+        19,
+        0
+      ],
+      "delta_sign": [
+        49,
+        15,
+        0
+      ],
+      "gain": [
+        24,
+        40,
+        0
+      ],
+      "s": [
+        48,
+        16,
+        0
+      ],
+      "z0": [
+        53,
+        11,
+        0
+      ]
+    }
+  },
+  "audit": {
+    "G1": {
+      "aggregate": {
+        "hidden": {
+          "safe_empty": 16,
+          "spent": 4644864,
+          "sum_safe": 0,
+          "worlds": 16
+        },
+        "nominal": {
+          "safe_empty": 0,
+          "spent": 19080320,
+          "sum_safe": 492,
+          "worlds": 64
+        },
+        "off": {
+          "safe_empty": 16,
+          "spent": 4648192,
+          "sum_safe": 0,
+          "worlds": 16
+        }
+      },
+      "all_held_certified_replay": true,
+      "checks": 1361,
+      "states": 1152
+    },
+    "G2": {
+      "aggregate": {
+        "hidden": {
+          "safe_empty": 16,
+          "spent": 36709824,
+          "sum_safe": 0,
+          "worlds": 16
+        },
+        "nominal": {
+          "safe_empty": 0,
+          "spent": 186910272,
+          "sum_safe": 222,
+          "worlds": 64
+        },
+        "off": {
+          "safe_empty": 16,
+          "spent": 48340224,
+          "sum_safe": 0,
+          "worlds": 16
+        }
+      },
+      "all_held_certified_replay": true,
+      "checks": 5393,
+      "states": 5184
+    }
+  },
+  "bias_counts": {
+    "G1": {
+      "fast_complete": 24,
+      "fast_full_equal_oracle": 24,
+      "nonempty_fast": 24,
+      "nonempty_oracle": 24,
+      "true_gain_measurement_refutes": 24,
+      "true_state_excluded": 24,
+      "worlds": 24,
+      "wrong_amplitude_singleton": 24,
+      "wrong_gain_singleton": 24
+    },
+    "G2": {
+      "fast_complete": 24,
+      "fast_full_equal_oracle": 24,
+      "nonempty_fast": 24,
+      "nonempty_oracle": 24,
+      "true_gain_measurement_refutes": 24,
+      "true_state_excluded": 24,
+      "worlds": 24,
+      "wrong_amplitude_singleton": 24,
+      "wrong_gain_singleton": 24
+    }
+  },
+  "checks_total": 372094,
+  "cli_audit": {
+    "checks": 26,
+    "monolith_sha256": "4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+    "notes": "same observations logical coarse and robust packets; no independence or new scheduling layer",
+    "status": "CLI_REAL_ENTRY_POINT_TESTED_ONLY",
+    "views": {
+      "G1": {
+        "full": {
+          "complete": [
+            "h0",
+            "h1"
+          ],
+          "mc_missed": [
+            "h0",
+            "h1"
+          ],
+          "retained": [
+            "h0",
+            "h1"
+          ],
+          "status": "AMBIGUOUS_FINITE_COMPATIBILITY_SET"
+        },
+        "partial": {
+          "complete": [],
+          "mc_missed": [
+            "h0",
+            "h1"
+          ],
+          "retained": [
+            "h0",
+            "h1",
+            "h3"
+          ],
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        }
+      },
+      "G2": {
+        "full": {
+          "complete": [
+            "h0",
+            "h1"
+          ],
+          "mc_missed": [
+            "h0",
+            "h1"
+          ],
+          "retained": [
+            "h0",
+            "h1"
+          ],
+          "status": "AMBIGUOUS_FINITE_COMPATIBILITY_SET"
+        },
+        "partial": {
+          "complete": [],
+          "mc_missed": [
+            "h0",
+            "h1"
+          ],
+          "retained": [
+            "h0",
+            "h1",
+            "h3"
+          ],
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        }
+      }
+    }
+  },
+  "exact_replays": {
+    "G1_DEV.json": "3f571d9f3fa173e6fda29715962af3054c7319ce0eb2600ddd6784d14c844c4a",
+    "G1_results.json": "d6a80e6c60ee59b865f2986d87845c44080db753816694911e72d1878138e036",
+    "G2_DEV.json": "8dc37698546c3972d0f0a31a91be06167263157a98fdba64394a7ef7fac8aee9",
+    "G2_results.json": "e8b966682f0b06d816e48a033244a8ee118966794ad4907ba49cb1fe0177ab06",
+    "gain_bias.json": "cc1d06fb34eca6b7faf417c83ae41f35cf3596491c3cddcb2512fc14deaaf27b"
+  },
+  "timing_checks": 1824,
+  "timing_summary": [
+    {
+      "budget": "0.5",
+      "cpu_ms_median": 6.187489,
+      "evaluation_wall_ms_median": 5.549739,
+      "filter_projection_wall_ms_median": 0.578894,
+      "generator": "G1",
+      "median_spent": 479232.0,
+      "method": "ROBUST_STRATIFIED",
+      "planning_wall_ms_median": 0.0217525,
+      "runs": 24,
+      "wall_ms_max": 21.240613,
+      "wall_ms_median": 6.188798,
+      "wall_ms_min": 5.234171
+    },
+    {
+      "budget": "0.5",
+      "cpu_ms_median": 6.015324,
+      "evaluation_wall_ms_median": 5.411238,
+      "filter_projection_wall_ms_median": 0.5604315,
+      "generator": "G1",
+      "median_spent": 479232.0,
+      "method": "ROBUST_CHEAP_FIRST",
+      "planning_wall_ms_median": 0.021527499999999998,
+      "runs": 24,
+      "wall_ms_max": 11.310087,
+      "wall_ms_median": 6.0251535,
+      "wall_ms_min": 4.379882
+    },
+    {
+      "budget": "0.5",
+      "cpu_ms_median": 6.301313,
+      "evaluation_wall_ms_median": 5.646495,
+      "filter_projection_wall_ms_median": 0.537057,
+      "generator": "G1",
+      "median_spent": 479232.0,
+      "method": "MC_UNIFORM",
+      "planning_wall_ms_median": 0.0210315,
+      "runs": 24,
+      "wall_ms_max": 11.10766,
+      "wall_ms_median": 6.302613,
+      "wall_ms_min": 4.671327
+    },
+    {
+      "budget": "0.5",
+      "cpu_ms_median": 4.2300535,
+      "evaluation_wall_ms_median": 3.365256,
+      "filter_projection_wall_ms_median": 0.628079,
+      "generator": "G1",
+      "median_spent": 296960.0,
+      "method": "FAST_ROBUST",
+      "planning_wall_ms_median": 0.13247799999999998,
+      "runs": 24,
+      "wall_ms_max": 7.436076,
+      "wall_ms_median": 4.242191,
+      "wall_ms_min": 3.327607
+    },
+    {
+      "budget": "0.5",
+      "cpu_ms_median": 11.100475,
+      "evaluation_wall_ms_median": 10.468495,
+      "filter_projection_wall_ms_median": 0.5597015,
+      "generator": "G1",
+      "median_spent": 958464.0,
+      "method": "EXACT",
+      "planning_wall_ms_median": 0.019028000000000003,
+      "runs": 24,
+      "wall_ms_max": 15.101902,
+      "wall_ms_median": 11.101686,
+      "wall_ms_min": 9.768048
+    },
+    {
+      "budget": "0.75",
+      "cpu_ms_median": 8.8024195,
+      "evaluation_wall_ms_median": 8.0810545,
+      "filter_projection_wall_ms_median": 0.6012230000000001,
+      "generator": "G1",
+      "median_spent": 718848.0,
+      "method": "ROBUST_STRATIFIED",
+      "planning_wall_ms_median": 0.022794000000000002,
+      "runs": 24,
+      "wall_ms_max": 21.223398,
+      "wall_ms_median": 8.8039735,
+      "wall_ms_min": 7.582566
+    },
+    {
+      "budget": "0.75",
+      "cpu_ms_median": 8.703463,
+      "evaluation_wall_ms_median": 8.132941500000001,
+      "filter_projection_wall_ms_median": 0.5888095,
+      "generator": "G1",
+      "median_spent": 718848.0,
+      "method": "ROBUST_CHEAP_FIRST",
+      "planning_wall_ms_median": 0.0226735,
+      "runs": 24,
+      "wall_ms_max": 29.710533,
+      "wall_ms_median": 8.720495,
+      "wall_ms_min": 6.686156
+    },
+    {
+      "budget": "0.75",
+      "cpu_ms_median": 9.1254755,
+      "evaluation_wall_ms_median": 8.5503895,
+      "filter_projection_wall_ms_median": 0.5694144999999999,
+      "generator": "G1",
+      "median_spent": 718848.0,
+      "method": "MC_UNIFORM",
+      "planning_wall_ms_median": 0.020305499999999997,
+      "runs": 24,
+      "wall_ms_max": 31.635089,
+      "wall_ms_median": 9.126266999999999,
+      "wall_ms_min": 6.290695
+    },
+    {
+      "budget": "0.75",
+      "cpu_ms_median": 4.30888,
+      "evaluation_wall_ms_median": 3.5137555000000003,
+      "filter_projection_wall_ms_median": 0.6216135,
+      "generator": "G1",
+      "median_spent": 296960.0,
+      "method": "FAST_ROBUST",
+      "planning_wall_ms_median": 0.1342715,
+      "runs": 24,
+      "wall_ms_max": 9.242623,
+      "wall_ms_median": 4.310175,
+      "wall_ms_min": 3.405582
+    },
+    {
+      "budget": "0.75",
+      "cpu_ms_median": 11.8411475,
+      "evaluation_wall_ms_median": 10.970689,
+      "filter_projection_wall_ms_median": 0.5646985,
+      "generator": "G1",
+      "median_spent": 958464.0,
+      "method": "EXACT",
+      "planning_wall_ms_median": 0.0219325,
+      "runs": 24,
+      "wall_ms_max": 43.934977,
+      "wall_ms_median": 11.842387,
+      "wall_ms_min": 9.684384
+    },
+    {
+      "budget": "0.5",
+      "cpu_ms_median": 54.2403595,
+      "evaluation_wall_ms_median": 52.2024945,
+      "filter_projection_wall_ms_median": 1.7588275,
+      "generator": "G2",
+      "median_spent": 6359040.0,
+      "method": "ROBUST_STRATIFIED",
+      "planning_wall_ms_median": 0.05698,
+      "runs": 24,
+      "wall_ms_max": 112.508796,
+      "wall_ms_median": 54.245225500000004,
+      "wall_ms_min": 47.544093
+    },
+    {
+      "budget": "0.5",
+      "cpu_ms_median": 54.3815995,
+      "evaluation_wall_ms_median": 52.1832815,
+      "filter_projection_wall_ms_median": 1.8416095000000001,
+      "generator": "G2",
+      "median_spent": 6357440.0,
+      "method": "ROBUST_CHEAP_FIRST",
+      "planning_wall_ms_median": 0.059699,
+      "runs": 24,
+      "wall_ms_max": 245.004221,
+      "wall_ms_median": 54.409941,
+      "wall_ms_min": 46.403412
+    },
+    {
+      "budget": "0.5",
+      "cpu_ms_median": 55.4769825,
+      "evaluation_wall_ms_median": 53.4703505,
+      "filter_projection_wall_ms_median": 1.7514745,
+      "generator": "G2",
+      "median_spent": 6358208.0,
+      "method": "MC_UNIFORM",
+      "planning_wall_ms_median": 0.0540105,
+      "runs": 24,
+      "wall_ms_max": 179.307777,
+      "wall_ms_median": 55.482937,
+      "wall_ms_min": 47.194501
+    },
+    {
+      "budget": "0.5",
+      "cpu_ms_median": 57.366563,
+      "evaluation_wall_ms_median": 53.767848,
+      "filter_projection_wall_ms_median": 2.4347250000000003,
+      "generator": "G2",
+      "median_spent": 3245664.0,
+      "method": "FAST_ROBUST",
+      "planning_wall_ms_median": 0.606331,
+      "runs": 24,
+      "wall_ms_max": 331.062527,
+      "wall_ms_median": 57.452979,
+      "wall_ms_min": 46.806613
+    },
+    {
+      "budget": "0.5",
+      "cpu_ms_median": 118.7327485,
+      "evaluation_wall_ms_median": 116.131719,
+      "filter_projection_wall_ms_median": 1.9931260000000002,
+      "generator": "G2",
+      "median_spent": 12718080.0,
+      "method": "EXACT",
+      "planning_wall_ms_median": 0.045528,
+      "runs": 24,
+      "wall_ms_max": 210.051195,
+      "wall_ms_median": 118.8283275,
+      "wall_ms_min": 107.705015
+    },
+    {
+      "budget": "0.75",
+      "cpu_ms_median": 93.7468505,
+      "evaluation_wall_ms_median": 91.40081649999999,
+      "filter_projection_wall_ms_median": 2.104371,
+      "generator": "G2",
+      "median_spent": 9538560.0,
+      "method": "ROBUST_STRATIFIED",
+      "planning_wall_ms_median": 0.059399,
+      "runs": 24,
+      "wall_ms_max": 332.357111,
+      "wall_ms_median": 93.754937,
+      "wall_ms_min": 71.986622
+    },
+    {
+      "budget": "0.75",
+      "cpu_ms_median": 84.25742299999999,
+      "evaluation_wall_ms_median": 82.199329,
+      "filter_projection_wall_ms_median": 1.9622855000000001,
+      "generator": "G2",
+      "median_spent": 9535680.0,
+      "method": "ROBUST_CHEAP_FIRST",
+      "planning_wall_ms_median": 0.057425500000000004,
+      "runs": 24,
+      "wall_ms_max": 239.300679,
+      "wall_ms_median": 84.2799305,
+      "wall_ms_min": 70.388996
+    },
+    {
+      "budget": "0.75",
+      "cpu_ms_median": 94.2000725,
+      "evaluation_wall_ms_median": 92.26183800000001,
+      "filter_projection_wall_ms_median": 1.897794,
+      "generator": "G2",
+      "median_spent": 9538080.0,
+      "method": "MC_UNIFORM",
+      "planning_wall_ms_median": 0.059449,
+      "runs": 24,
+      "wall_ms_max": 372.59483,
+      "wall_ms_median": 94.2143695,
+      "wall_ms_min": 80.193135
+    },
+    {
+      "budget": "0.75",
+      "cpu_ms_median": 53.116859500000004,
+      "evaluation_wall_ms_median": 49.9283035,
+      "filter_projection_wall_ms_median": 2.459798,
+      "generator": "G2",
+      "median_spent": 3245664.0,
+      "method": "FAST_ROBUST",
+      "planning_wall_ms_median": 0.7295050000000001,
+      "runs": 24,
+      "wall_ms_max": 128.74477,
+      "wall_ms_median": 53.238798,
+      "wall_ms_min": 44.244319
+    },
+    {
+      "budget": "0.75",
+      "cpu_ms_median": 117.0955875,
+      "evaluation_wall_ms_median": 114.37614400000001,
+      "filter_projection_wall_ms_median": 1.930098,
+      "generator": "G2",
+      "median_spent": 12718080.0,
+      "method": "EXACT",
+      "planning_wall_ms_median": 0.04389,
+      "runs": 24,
+      "wall_ms_max": 295.187426,
+      "wall_ms_median": 117.1116205,
+      "wall_ms_min": 104.134651
+    }
+  ]
+}

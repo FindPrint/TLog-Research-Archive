@@ -1,0 +1,46 @@
+{
+  "checks": {
+    "72_groups": 1,
+    "all_models": 1,
+    "artifact_replay_exact": 3,
+    "brier_recomputed": 102,
+    "held_only": 7344,
+    "held_rows_each_model": 102,
+    "matched_probes_and_controls": 72,
+    "numeric_or_categorical": 12528,
+    "pick_probe_only": 144,
+    "probability": 7344,
+    "raw_hash": 432,
+    "registry29": 432,
+    "split": 72,
+    "three_acquisitions": 144,
+    "three_probes": 144,
+    "two_targets": 72,
+    "unique_prediction": 7344
+  },
+  "environment": {
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.17.0"
+  },
+  "files": [
+    {
+      "bytes": 217474,
+      "name": "cells.json.gz",
+      "sha256": "0dc474bb3d1dc4036e11c493b36c404282d21e07acc4b9c948431ccbddd8c7ae"
+    },
+    {
+      "bytes": 89020,
+      "name": "predictions.json.gz",
+      "sha256": "5acee0282a858a7bc9c0a1eb05b18108e892a7da7ee2e8da424fa052f70718d8"
+    },
+    {
+      "bytes": 49503,
+      "name": "results.json",
+      "sha256": "1be79c1e056968931616031ebe7a8e670b7dfb44213e9e6e6292e93231a0a050"
+    }
+  ],
+  "replay_equal": true,
+  "total_checks": 36281
+}

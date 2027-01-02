@@ -1,0 +1,568 @@
+{
+  "catalog": {
+    "available_at_exclusive": 4,
+    "frozen_before_observation_declared": true,
+    "hypotheses": [
+      {
+        "id": "h0",
+        "labels": {
+          "amplitude": "0.8",
+          "gain": "1.2",
+          "mechanism": "OSC"
+        },
+        "predictions": {
+          "coarse0": {
+            "bounds": [
+              0.9599999999997999,
+              0.9600000000001998
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          },
+          "coarse1": {
+            "bounds": [
+              -0.06248430742528848,
+              0.8773739378605789
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          },
+          "coarse16": {
+            "bounds": [
+              0.08930289434810398,
+              0.089302894348504
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          },
+          "coarse17": {
+            "bounds": [
+              -0.13217043868274048,
+              0.2078742406235668
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          },
+          "coarse8": {
+            "bounds": [
+              -0.27478728366474997,
+              -0.27478728366434996
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          },
+          "coarse9": {
+            "bounds": [
+              -0.4270637435742235,
+              0.19329109491578714
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "h1",
+        "labels": {
+          "amplitude": "1.2",
+          "gain": "0.8",
+          "mechanism": "OSC"
+        },
+        "predictions": {
+          "coarse0": {
+            "bounds": [
+              0.9599999999997999,
+              0.9600000000001998
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          },
+          "coarse1": {
+            "bounds": [
+              -0.8773739378605789,
+              0.8773739378605789
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          },
+          "coarse16": {
+            "bounds": [
+              0.08930289434810396,
+              0.08930289434850397
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          },
+          "coarse17": {
+            "bounds": [
+              -0.2078742406235668,
+              0.2078742406235668
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          },
+          "coarse8": {
+            "bounds": [
+              -0.27478728366474986,
+              -0.27478728366434985
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          },
+          "coarse9": {
+            "bounds": [
+              -0.4270637435742235,
+              0.4270637435742235
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "h2",
+        "labels": {
+          "amplitude": "0.8",
+          "gain": "0.8",
+          "mechanism": "RELAX"
+        },
+        "predictions": {
+          "coarse0": {
+            "bounds": [
+              0.64,
+              0.64
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          },
+          "coarse1": {
+            "bounds": [
+              0.6160238925977983,
+              0.6160238925977983
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          },
+          "coarse16": {
+            "bounds": [
+              0.34555194348944984,
+              0.34555194348944984
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          },
+          "coarse17": {
+            "bounds": [
+              0.33225847106576517,
+              0.33225847106576517
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          },
+          "coarse8": {
+            "bounds": [
+              0.47117333526926897,
+              0.47117333526926897
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          },
+          "coarse9": {
+            "bounds": [
+              0.45338864764003056,
+              0.45338864764003056
+            ],
+            "provenance": "declared model coarse",
+            "status": "declared_bound"
+          },
+          "robust0": {
+            "bounds": [
+              0.64,
+              0.64
+            ],
+            "provenance": "declared model robust",
+            "status": "declared_bound"
+          },
+          "robust1": {
+            "bounds": [
+              0.6160238925977983,
+              0.6160238925977983
+            ],
+            "provenance": "declared model robust",
+            "status": "declared_bound"
+          },
+          "robust16": {
+            "bounds": [
+              0.34555194348944984,
+              0.34555194348944984
+            ],
+            "provenance": "declared model robust",
+            "status": "declared_bound"
+          },
+          "robust17": {
+            "bounds": [
+              0.33225847106576517,
+              0.33225847106576517
+            ],
+            "provenance": "declared model robust",
+            "status": "declared_bound"
+          },
+          "robust8": {
+            "bounds": [
+              0.47117333526926897,
+              0.47117333526926897
+            ],
+            "provenance": "declared model robust",
+            "status": "declared_bound"
+          },
+          "robust9": {
+            "bounds": [
+              0.45338864764003056,
+              0.45338864764003056
+            ],
+            "provenance": "declared model robust",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "h3",
+        "labels": {
+          "amplitude": "1.2",
+          "gain": "1.2",
+          "mechanism": "OSC"
+        },
+        "predictions": {}
+      }
+    ],
+    "id": "G1-fixture",
+    "provenance": "fixed catalogue states, logical coarse/robust packets"
+  },
+  "coordinates": [
+    {
+      "backend": "external",
+      "field": null,
+      "id": "coarse0",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "synthetic signed response",
+      "role": "probe",
+      "scale": "declared index 0",
+      "support": "same qualified logical observation reused, not independent",
+      "unit": "synthetic unit"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "coarse1",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "synthetic signed response",
+      "role": "probe",
+      "scale": "declared index 1",
+      "support": "same qualified logical observation reused, not independent",
+      "unit": "synthetic unit"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "coarse8",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "synthetic signed response",
+      "role": "probe",
+      "scale": "declared index 8",
+      "support": "same qualified logical observation reused, not independent",
+      "unit": "synthetic unit"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "coarse9",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "synthetic signed response",
+      "role": "probe",
+      "scale": "declared index 9",
+      "support": "same qualified logical observation reused, not independent",
+      "unit": "synthetic unit"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "coarse16",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "synthetic signed response",
+      "role": "probe",
+      "scale": "declared index 16",
+      "support": "same qualified logical observation reused, not independent",
+      "unit": "synthetic unit"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "coarse17",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "synthetic signed response",
+      "role": "probe",
+      "scale": "declared index 17",
+      "support": "same qualified logical observation reused, not independent",
+      "unit": "synthetic unit"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "robust0",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "synthetic signed response",
+      "role": "probe",
+      "scale": "declared index 0",
+      "support": "same qualified logical observation reused, not independent",
+      "unit": "synthetic unit"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "robust1",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "synthetic signed response",
+      "role": "probe",
+      "scale": "declared index 1",
+      "support": "same qualified logical observation reused, not independent",
+      "unit": "synthetic unit"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "robust8",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "synthetic signed response",
+      "role": "probe",
+      "scale": "declared index 8",
+      "support": "same qualified logical observation reused, not independent",
+      "unit": "synthetic unit"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "robust9",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "synthetic signed response",
+      "role": "probe",
+      "scale": "declared index 9",
+      "support": "same qualified logical observation reused, not independent",
+      "unit": "synthetic unit"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "robust16",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "synthetic signed response",
+      "role": "probe",
+      "scale": "declared index 16",
+      "support": "same qualified logical observation reused, not independent",
+      "unit": "synthetic unit"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "robust17",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "synthetic signed response",
+      "role": "probe",
+      "scale": "declared index 17",
+      "support": "same qualified logical observation reused, not independent",
+      "unit": "synthetic unit"
+    }
+  ],
+  "cutoff_exclusive": 128,
+  "mc": {
+    "draws": 1,
+    "seed": 119
+  },
+  "observations": {
+    "coarse0": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0.9299999999999998,
+        0.9899999999999999
+      ],
+      "independence_declared": false,
+      "provenance": "same synthetic observation logical duplication",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "coarse1": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0.7270661733382889,
+        0.787066173338289
+      ],
+      "independence_declared": false,
+      "provenance": "same synthetic observation logical duplication",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "coarse16": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0.05930289434830399,
+        0.11930289434830399
+      ],
+      "independence_declared": false,
+      "provenance": "same synthetic observation logical duplication",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "coarse17": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0.02341232021360075,
+        0.08341232021360075
+      ],
+      "independence_declared": false,
+      "provenance": "same synthetic observation logical duplication",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "coarse8": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        -0.30478728366455,
+        -0.24478728366454997
+      ],
+      "independence_declared": false,
+      "provenance": "same synthetic observation logical duplication",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "coarse9": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        -0.1878348850369788,
+        -0.1278348850369788
+      ],
+      "independence_declared": false,
+      "provenance": "same synthetic observation logical duplication",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "robust0": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0.9299999999999998,
+        0.9899999999999999
+      ],
+      "independence_declared": false,
+      "provenance": "same synthetic observation logical duplication",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "robust1": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0.7270661733382889,
+        0.787066173338289
+      ],
+      "independence_declared": false,
+      "provenance": "same synthetic observation logical duplication",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "robust16": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0.05930289434830399,
+        0.11930289434830399
+      ],
+      "independence_declared": false,
+      "provenance": "same synthetic observation logical duplication",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "robust17": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0.02341232021360075,
+        0.08341232021360075
+      ],
+      "independence_declared": false,
+      "provenance": "same synthetic observation logical duplication",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "robust8": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        -0.30478728366455,
+        -0.24478728366454997
+      ],
+      "independence_declared": false,
+      "provenance": "same synthetic observation logical duplication",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "robust9": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        -0.1878348850369788,
+        -0.1278348850369788
+      ],
+      "independence_declared": false,
+      "provenance": "same synthetic observation logical duplication",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    }
+  },
+  "questions": [
+    "mechanism",
+    "amplitude",
+    "gain"
+  ],
+  "schema": "tlog-finite-inverse-v1",
+  "views": [
+    {
+      "coordinates": [
+        "coarse0",
+        "coarse1",
+        "robust0",
+        "robust1"
+      ],
+      "extends": [],
+      "id": "micro"
+    },
+    {
+      "coordinates": [
+        "coarse8",
+        "coarse9",
+        "robust8",
+        "robust9"
+      ],
+      "extends": [
+        "micro"
+      ],
+      "id": "meso"
+    },
+    {
+      "coordinates": [
+        "coarse16",
+        "coarse17",
+        "robust16",
+        "robust17"
+      ],
+      "extends": [
+        "meso"
+      ],
+      "id": "macro"
+    }
+  ]
+}

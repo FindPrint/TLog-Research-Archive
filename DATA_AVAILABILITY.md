@@ -1,3 +1,7 @@
+# S119 — disponibilité
+
+Simulations externes et dérivés synthétiques dans le ZIP. Ottawa, IMS, XJTU-SY et MIMII audités sans réserve réelle qualifiée/consommée ; aucune donnée brute tierce ni personnelle redistribuée. Paderborn reste intacte pour le suivi séparé. [Rapport S119](research/S119/README_S119.md) · [Archives](research/S119/ASSETS.md).
+
 # S118 — disponibilité
 
 Simulations externes et dérivés numériques synthétiques dans l'archive. Qualification CWRU : accès réel constaté, indépendance et droits de redistribution non vérifiés ; aucune valeur analysée ni fichier redistribué. Simulation-tlog épinglé et audité sans redistribuer les notebooks. [Rapport S118](research/S118/README_S118.md) · [Archives](research/S118/ASSETS.md).
