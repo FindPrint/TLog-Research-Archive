@@ -1,0 +1,68 @@
+{
+  "MAE_mV": {
+    "direct/ET": 0.14889061137530993,
+    "direct/Ridge": 0.10588967289406499,
+    "exp": 0.3018217831386685,
+    "persist": 4.1062844517047035,
+    "union/ET": 0.15009746148471578,
+    "union/Ridge": 0.09246907669100819
+  },
+  "assertions": 1332,
+  "checks": {
+    "29_registry": 30,
+    "MAE": 6,
+    "R0_R1_aggregate_exact": 1,
+    "R0_R1_detail_exact": 1,
+    "asset_count": 1,
+    "asset_uniqueness": 1,
+    "battery_counts": 1,
+    "bytes": 13,
+    "dataset_version": 1,
+    "descriptive_gate_fail": 1,
+    "direct_feature": 270,
+    "direct_schema": 10,
+    "disjoint_target": 10,
+    "field_value": 870,
+    "license_open": 1,
+    "metadata_selection": 13,
+    "official_SHA256": 13,
+    "pilot_excluded": 1,
+    "qualification": 12,
+    "qualification_counts": 1,
+    "qualified_split": 10,
+    "ranked_pulse": 10,
+    "refit_prediction": 4,
+    "selection_split": 13,
+    "simple_comparators": 10,
+    "subject_disjoint": 1,
+    "subject_id": 13,
+    "subject_prefix_count": 1,
+    "sweep_counts": 1,
+    "target": 10,
+    "train_only_columns": 2
+  },
+  "dataset": {
+    "doi": "10.48324/dandi.001455/0.250625.2239",
+    "identifier": "DANDI:001455",
+    "license": "CC-BY-4.0",
+    "metadata_assets": 1528,
+    "selected": 13,
+    "subject_prefixes": 424,
+    "version": "0.250625.2239"
+  },
+  "gate_descriptive": false,
+  "nonoverlap_prefix_target": 10,
+  "notes": [
+    "No new source retrieval; private authorized source used read-only, no IDs/rows emitted.",
+    "R0 type schema considered HELD values, corrected in R1 to TRAIN-only. No active test-only category; independent TRAIN-only refits match. R0 and R1 detailed and aggregate results are byte-identical.",
+    "Full-voltage finiteness is post-acquisition qualification, not prospective selection.",
+    "Fixed-grid exponential fit has no explicit noise/resolution refusal in source.",
+    "Same-lab and same voltage sensor, no external cohort/mechanism confirmation."
+  ],
+  "qualified": {
+    "HELD": 3,
+    "TRAIN": 7
+  },
+  "source_digest_count": 13,
+  "train_schema_test_only": 0
+}

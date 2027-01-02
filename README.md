@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.4 (S127, contrat d’incertitude déclaratif, non promue physiquement). Dernière campagne calculée : S129 (frontière physique et dimension spectrale). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.5 (S130, contrat de réponse/fluctuation déclaré, non promue physiquement). Dernière campagne calculée : S130 (instrument de réponse conditionnel). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+
+**V3.6.5 candidate logicielle actuelle (S130) :** [Téléchargement .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s130-conditional-response-instrument-evidence/TLog_V3_6_5_Universel_Candidate.py) · [Guide](research/S130/E/README_S130_E_FR.md) · [Rapport S130](research/S130/README_S130.md).
 
 **V3.4.2 candidate technique (S95, non promue) :** [Fichier .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py) · [Guide](research/S95/D/GUIDE_V342_FR.md) · [Rapport S95](research/S95/README_S95.md).
 
@@ -14,6 +16,10 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S130 — Instrument de réponse conditionnel
+
+S130 introduit un instrument conditionnel de comparaison réponse–fluctuations : la référence d'un moment spectral dépend du transport et de l'excitation (R_q=(q+1)a−β). Les oppositions de signes dépendent du retard et de l'oscillation ; acquisition complémentaire prometteuse, pas d'avantage universel des 29 ni du MC. Validation murine locale sans gain conjoint. V3.6.5 candidate logicielle optionnelle, 382/382 tests intégrés et 333/333 unifiés, théorie/registre historiques conservés. [Rapport S130](research/S130/README_S130.md) · [Archives](research/S130/ASSETS.md).
 
 ## S129 — Frontière physique et dimension spectrale
 

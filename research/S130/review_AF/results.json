@@ -1,0 +1,545 @@
+{
+  "A": {
+    "decisions": 1098,
+    "gamma_tail": 1.2279611284833736e-30,
+    "gates": {
+      "G1": true,
+      "G2": true,
+      "G3": true,
+      "G4": "DOCUMENTED_NOT_CONFIRMATORY"
+    },
+    "groups": 582,
+    "max_independent_Q_error": 1.9895196601282805e-13,
+    "primary_held": [
+      {
+        "certificate": {
+          "errors": 0,
+          "n": 72
+        },
+        "compatible": 90,
+        "coverage": {
+          "D": 90,
+          "a": 90,
+          "beta": 90,
+          "pred_slope": 90,
+          "reference": 90,
+          "response_slope": 90
+        },
+        "model": {
+          "DEV_ratio": {
+            "MAE": 0.00759668695066625,
+            "n": 90,
+            "sign_errors": 0,
+            "sign_n": 72
+          },
+          "R2": {
+            "MAE": 0.7804379157077106,
+            "n": 90,
+            "sign_errors": 24,
+            "sign_n": 72
+          },
+          "R4": {
+            "MAE": 0.8898178306671274,
+            "n": 90,
+            "sign_errors": 24,
+            "sign_n": 72
+          },
+          "R6": {
+            "MAE": 1.6678494470779868,
+            "n": 90,
+            "sign_errors": 24,
+            "sign_n": 72
+          },
+          "conditional": {
+            "MAE": 0.007480009242743615,
+            "n": 90,
+            "sign_errors": 0,
+            "sign_n": 72
+          },
+          "free_per_a": {
+            "MAE": 0.0034266725337708526,
+            "n": 90,
+            "sign_errors": 0,
+            "sign_n": 72
+          },
+          "free_pooled": {
+            "MAE": 0.8161669171516124,
+            "n": 90,
+            "sign_errors": 30,
+            "sign_n": 72
+          }
+        },
+        "n": 90,
+        "qualified_certificate": {
+          "errors": 0,
+          "n": 72
+        },
+        "status": {
+          "PASS_DECLARED_SUPPORT": 90
+        }
+      },
+      {
+        "certificate": {
+          "errors": 0,
+          "n": 48
+        },
+        "compatible": 60,
+        "coverage": {
+          "D": 60,
+          "a": 60,
+          "beta": 60,
+          "pred_slope": 60,
+          "reference": 60,
+          "response_slope": 60
+        },
+        "model": {
+          "DEV_ratio": {
+            "MAE": 0.005536791943171327,
+            "n": 60,
+            "sign_errors": 0,
+            "sign_n": 48
+          },
+          "R2": {
+            "MAE": 0.9337013906887535,
+            "n": 60,
+            "sign_errors": 20,
+            "sign_n": 48
+          },
+          "R4": {
+            "MAE": 0.532765268238221,
+            "n": 60,
+            "sign_errors": 20,
+            "sign_n": 48
+          },
+          "R6": {
+            "MAE": 1.2001666383536178,
+            "n": 60,
+            "sign_errors": 19,
+            "sign_n": 48
+          },
+          "conditional": {
+            "MAE": 0.005406840904062149,
+            "n": 60,
+            "sign_errors": 0,
+            "sign_n": 48
+          },
+          "free_pooled": {
+            "MAE": 0.5631518842736781,
+            "n": 60,
+            "sign_errors": 18,
+            "sign_n": 48
+          }
+        },
+        "n": 60,
+        "qualified_certificate": {
+          "errors": 0,
+          "n": 48
+        },
+        "status": {
+          "PASS_DECLARED_SUPPORT": 60
+        }
+      }
+    ],
+    "qualification_primary": 16,
+    "slots": 18528,
+    "stress": {
+      "CUTOFF_HIDDEN|q1": {
+        "certificate": {
+          "errors": 0,
+          "n": 36
+        },
+        "compatible": 0,
+        "coverage": {
+          "D": 54,
+          "a": 54,
+          "beta": 54,
+          "pred_slope": 54,
+          "reference": 54,
+          "response_slope": 0
+        },
+        "qualified_certificate": {
+          "errors": 0,
+          "n": 0
+        },
+        "status": {
+          "PASS_DECLARED_SUPPORT": 54
+        }
+      },
+      "CUTOFF_KNOWN|q1": {
+        "certificate": {
+          "errors": 0,
+          "n": 0
+        },
+        "compatible": 0,
+        "coverage": {
+          "D": 54,
+          "a": 54,
+          "beta": 54,
+          "pred_slope": 0,
+          "reference": 0,
+          "response_slope": 0
+        },
+        "qualified_certificate": {
+          "errors": 0,
+          "n": 0
+        },
+        "status": {
+          "FINITE_CUTOFF_REFUSE": 54
+        }
+      },
+      "FORCING_DECLARED|q1": {
+        "certificate": {
+          "errors": 0,
+          "n": 54
+        },
+        "compatible": 54,
+        "coverage": {
+          "D": 54,
+          "a": 54,
+          "beta": 54,
+          "pred_slope": 54,
+          "reference": 54,
+          "response_slope": 54
+        },
+        "qualified_certificate": {
+          "errors": 0,
+          "n": 54
+        },
+        "status": {
+          "PASS_DECLARED_SUPPORT": 54
+        }
+      },
+      "FORCING_HIDDEN|q1": {
+        "certificate": {
+          "errors": 18,
+          "n": 36
+        },
+        "compatible": 0,
+        "coverage": {
+          "D": 54,
+          "a": 54,
+          "beta": 0,
+          "pred_slope": 0,
+          "reference": 0,
+          "response_slope": 54
+        },
+        "qualified_certificate": {
+          "errors": 0,
+          "n": 0
+        },
+        "status": {
+          "PASS_DECLARED_SUPPORT": 54
+        }
+      },
+      "GEOMETRY_GAIN_HIDDEN|q1": {
+        "certificate": {
+          "errors": 18,
+          "n": 54
+        },
+        "compatible": 0,
+        "coverage": {
+          "D": 0,
+          "a": 54,
+          "beta": 54,
+          "pred_slope": 0,
+          "reference": 54,
+          "response_slope": 54
+        },
+        "qualified_certificate": {
+          "errors": 0,
+          "n": 0
+        },
+        "status": {
+          "PASS_DECLARED_SUPPORT": 54
+        }
+      },
+      "RESPONSE_GAIN_HIDDEN|q1": {
+        "certificate": {
+          "errors": 0,
+          "n": 36
+        },
+        "compatible": 0,
+        "coverage": {
+          "D": 54,
+          "a": 54,
+          "beta": 54,
+          "pred_slope": 54,
+          "reference": 54,
+          "response_slope": 0
+        },
+        "qualified_certificate": {
+          "errors": 0,
+          "n": 0
+        },
+        "status": {
+          "PASS_DECLARED_SUPPORT": 54
+        }
+      }
+    }
+  },
+  "F": {
+    "group_coverage": [
+      {
+        "groups": 64,
+        "method": "paired",
+        "scope": "pointwise",
+        "simultaneous_cover": 64
+      },
+      {
+        "groups": 64,
+        "method": "separate",
+        "scope": "pointwise",
+        "simultaneous_cover": 64
+      },
+      {
+        "groups": 64,
+        "method": "hidden_unpaired",
+        "scope": "pointwise",
+        "simultaneous_cover": 2
+      },
+      {
+        "groups": 64,
+        "method": "hidden_bias",
+        "scope": "pointwise",
+        "simultaneous_cover": 0
+      },
+      {
+        "groups": 64,
+        "method": "paired",
+        "scope": "family16",
+        "simultaneous_cover": 64
+      },
+      {
+        "groups": 64,
+        "method": "separate",
+        "scope": "family16",
+        "simultaneous_cover": 64
+      },
+      {
+        "groups": 64,
+        "method": "hidden_unpaired",
+        "scope": "family16",
+        "simultaneous_cover": 4
+      },
+      {
+        "groups": 64,
+        "method": "hidden_bias",
+        "scope": "family16",
+        "simultaneous_cover": 0
+      }
+    ],
+    "rows": 8192,
+    "summary_family16": [
+      {
+        "cover": 256,
+        "k": 8,
+        "mae": 0.0022117560127676785,
+        "method": "paired",
+        "n": 256,
+        "scope": "family16",
+        "sign_certified": 64,
+        "wrong": 0
+      },
+      {
+        "cover": 256,
+        "k": 8,
+        "mae": 0.06914919861650032,
+        "method": "separate",
+        "n": 256,
+        "scope": "family16",
+        "sign_certified": 0,
+        "wrong": 0
+      },
+      {
+        "cover": 132,
+        "k": 8,
+        "mae": 0.06914919861650032,
+        "method": "hidden_unpaired",
+        "n": 256,
+        "scope": "family16",
+        "sign_certified": 142,
+        "wrong": 61
+      },
+      {
+        "cover": 256,
+        "k": 8,
+        "mae": 0.045,
+        "method": "hidden_bias",
+        "n": 256,
+        "scope": "family16",
+        "sign_certified": 64,
+        "wrong": 0
+      },
+      {
+        "cover": 256,
+        "k": 32,
+        "mae": 0.0011065821939890577,
+        "method": "paired",
+        "n": 256,
+        "scope": "family16",
+        "sign_certified": 64,
+        "wrong": 0
+      },
+      {
+        "cover": 256,
+        "k": 32,
+        "mae": 0.03237679863699776,
+        "method": "separate",
+        "n": 256,
+        "scope": "family16",
+        "sign_certified": 0,
+        "wrong": 0
+      },
+      {
+        "cover": 132,
+        "k": 32,
+        "mae": 0.03237679863699776,
+        "method": "hidden_unpaired",
+        "n": 256,
+        "scope": "family16",
+        "sign_certified": 159,
+        "wrong": 52
+      },
+      {
+        "cover": 0,
+        "k": 32,
+        "mae": 0.04499999999999999,
+        "method": "hidden_bias",
+        "n": 256,
+        "scope": "family16",
+        "sign_certified": 256,
+        "wrong": 192
+      },
+      {
+        "cover": 256,
+        "k": 128,
+        "mae": 0.0005709029766978672,
+        "method": "paired",
+        "n": 256,
+        "scope": "family16",
+        "sign_certified": 64,
+        "wrong": 0
+      },
+      {
+        "cover": 256,
+        "k": 128,
+        "mae": 0.01827405841644087,
+        "method": "separate",
+        "n": 256,
+        "scope": "family16",
+        "sign_certified": 0,
+        "wrong": 0
+      },
+      {
+        "cover": 128,
+        "k": 128,
+        "mae": 0.01827405841644087,
+        "method": "hidden_unpaired",
+        "n": 256,
+        "scope": "family16",
+        "sign_certified": 169,
+        "wrong": 47
+      },
+      {
+        "cover": 0,
+        "k": 128,
+        "mae": 0.04499999999999999,
+        "method": "hidden_bias",
+        "n": 256,
+        "scope": "family16",
+        "sign_certified": 256,
+        "wrong": 192
+      },
+      {
+        "cover": 256,
+        "k": 512,
+        "mae": 0.0002647973319106867,
+        "method": "paired",
+        "n": 256,
+        "scope": "family16",
+        "sign_certified": 192,
+        "wrong": 0
+      },
+      {
+        "cover": 256,
+        "k": 512,
+        "mae": 0.009431033780950109,
+        "method": "separate",
+        "n": 256,
+        "scope": "family16",
+        "sign_certified": 0,
+        "wrong": 0
+      },
+      {
+        "cover": 112,
+        "k": 512,
+        "mae": 0.009431033780950109,
+        "method": "hidden_unpaired",
+        "n": 256,
+        "scope": "family16",
+        "sign_certified": 189,
+        "wrong": 43
+      },
+      {
+        "cover": 0,
+        "k": 512,
+        "mae": 0.045,
+        "method": "hidden_bias",
+        "n": 256,
+        "scope": "family16",
+        "sign_certified": 256,
+        "wrong": 192
+      }
+    ]
+  },
+  "assertions": 50657,
+  "checks": {
+    "A_DEV_fit": 3,
+    "A_DEV_per_a": 9,
+    "A_GKW_axis": 1218,
+    "A_GKW_reconstruction": 1218,
+    "A_Q_absent": 7,
+    "A_Q_adaptive_integral": 1098,
+    "A_Q_axes": 1098,
+    "A_c_rng": 582,
+    "A_certificates": 1098,
+    "A_cover": 1098,
+    "A_decisions": 1,
+    "A_evidence_hash": 1,
+    "A_forcing_exact_alias": 288,
+    "A_gates": 1,
+    "A_group_counts": 1,
+    "A_group_unique": 1,
+    "A_interval_D": 1098,
+    "A_interval_a": 1098,
+    "A_interval_beta": 1098,
+    "A_interval_response_slope": 1098,
+    "A_observed_Q_MAE": 109,
+    "A_prediction_bounds": 1044,
+    "A_predictions_no_Q": 1044,
+    "A_refusal": 54,
+    "A_score_MAE": 116,
+    "A_score_cert": 36,
+    "A_score_cover": 108,
+    "A_score_n": 18,
+    "A_slots": 1,
+    "A_status": 1098,
+    "A_tail_bound": 1,
+    "A_truth_formula": 1098,
+    "A_truth_grid": 582,
+    "F_SPD": 12,
+    "F_decision": 8192,
+    "F_group_summary": 8,
+    "F_independent_probe": 384,
+    "F_interval": 8192,
+    "F_rad": 8192,
+    "F_rows": 1,
+    "F_spectral_bound": 12,
+    "F_summary": 32,
+    "F_truth": 8192,
+    "manifest_GEL.sha256": 2,
+    "manifest_GEL_PROTOCOL.sha256": 1,
+    "manifest_SHA256SUMS.txt": 12,
+    "manifest_SOURCE_GEL.sha256": 2
+  }
+}

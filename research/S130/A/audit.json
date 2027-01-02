@@ -1,0 +1,76 @@
+{
+  "aliases": [
+    {
+      "D1": 2.0,
+      "D2": 2.7,
+      "a": 1.0,
+      "beta1": 0.7,
+      "beta2": 0.0,
+      "same_p": 2.7
+    },
+    {
+      "D1": 4.0,
+      "D2": 4.7,
+      "a": 2.0,
+      "beta1": 0.7,
+      "beta2": 0.0,
+      "same_p": 2.35
+    },
+    {
+      "D1": 6.0,
+      "D2": 6.7,
+      "a": 3.0,
+      "beta1": 0.7,
+      "beta2": 0.0,
+      "same_p": 2.2333333333333334
+    }
+  ],
+  "checks": {
+    "LP": 558,
+    "LP_status": 18,
+    "alias_exact_exponent": 3,
+    "bounded_error": 1218,
+    "certificate": 1098,
+    "coherence": 1098,
+    "coverage": 6588,
+    "cutoff_wrong_positive": 1,
+    "decisions": 1,
+    "direct_shell": 183,
+    "finite_cutoff": 54,
+    "fit_dev": 6,
+    "groups": 2,
+    "noise_exact": 1218,
+    "pred_bounds": 1044,
+    "pred_point": 1044,
+    "qualified": 1098,
+    "ref_bounds": 1044,
+    "s_truth": 1098,
+    "seed_rate": 582,
+    "slots": 1,
+    "source": 1,
+    "split_counts": 1,
+    "summary": 18,
+    "summary_MAE": 116,
+    "summary_coverage": 108,
+    "tail_bound": 1,
+    "tail_recomputed": 1
+  },
+  "direct_shell_spots": {
+    "CAL": 72,
+    "CUTOFF_HIDDEN": 36,
+    "CUTOFF_KNOWN": 36,
+    "DEV": 144,
+    "FORCING_DECLARED": 36,
+    "FORCING_HIDDEN": 36,
+    "GEOMETRY_GAIN_HIDDEN": 36,
+    "HELD": 180,
+    "RESPONSE_GAIN_HIDDEN": 36,
+    "TRANSFER": 120
+  },
+  "hidden_cutoff_positive_false_asymptotic": 18,
+  "lp_calls": 558,
+  "max_direct_log_error": 1.5631940186722204e-13,
+  "results_sha": "34845dad3e3ab547dd45c207f054b92c6821e59234b97a7ea78cbb53eb014e10",
+  "source_sha": "c0881537912c95954885f39d176a6872ba83c8a9cb6e9f06819e61f23d67548d",
+  "total": 18203
+}

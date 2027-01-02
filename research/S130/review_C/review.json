@@ -1,0 +1,125 @@
+{
+  "archives": [
+    {
+      "bytes": 1512364,
+      "members": 17,
+      "name": "S130_C_Conditional_Multiquestion_Private.zip",
+      "sha256": "0471dc6b1ff0195f97f5fafaef1e1cf89d0ee2858679091fb1437f3225f47613"
+    },
+    {
+      "bytes": 605694,
+      "members": 12,
+      "name": "S130_C_Conditional_Multiquestion_Public.zip",
+      "sha256": "db21362920cbc7f2e5f8d4b1f60b2438ef86d96a5583c130df835253b510b4f0"
+    }
+  ],
+  "calibration": {
+    "0": {
+      "covered": 12,
+      "n": 12
+    },
+    "1": {
+      "covered": 22,
+      "n": 24
+    },
+    "2": {
+      "covered": 2,
+      "n": 12
+    }
+  },
+  "checks": {
+    "API_K": 16,
+    "API_L": 16,
+    "API_MC": 16,
+    "API_U": 16,
+    "API_causal": 16,
+    "CRC": 2,
+    "HELD_no_false": 3456,
+    "K_L_U": 14144,
+    "admissible": 14144,
+    "alias_O": 48,
+    "answers": 5184,
+    "archive_manifest": 30,
+    "archive_public_match": 24,
+    "archive_unique": 2,
+    "author_replay": 3,
+    "bootstrap": 3,
+    "budget": 5184,
+    "cal_coverage": 3,
+    "cal_rank": 1,
+    "cal_score": 48,
+    "cal_scores": 1,
+    "cal_width": 1,
+    "choice_spot": 524,
+    "contexts": 48,
+    "contrast": 6912,
+    "core": 1,
+    "correct": 5184,
+    "cost": 5184,
+    "delta": 3,
+    "false": 5184,
+    "fixed_policy": 4032,
+    "freeze_manifest": 13,
+    "gate": 3,
+    "group_unique": 1,
+    "groups": 1,
+    "incomplete": 432,
+    "path": 5184,
+    "planning_evals": 5184,
+    "policy_count": 768,
+    "projection": 5184,
+    "random_policy": 1728,
+    "readings": 5184,
+    "retention": 5184,
+    "rng_arm": 6912,
+    "rng_reads": 6912,
+    "scope_safe": 29,
+    "score_spot": 4200,
+    "source": 1,
+    "states": 48,
+    "summary_abstain": 81,
+    "summary_correct": 81,
+    "summary_cost": 243,
+    "summary_false": 81,
+    "summary_n": 81,
+    "summary_retention": 81,
+    "trace_sets": 14144,
+    "truth": 768,
+    "truth_poison": 360,
+    "unused_observation_poison": 216
+  },
+  "contrasts": [
+    {
+      "CI": [
+        0.018229166666666668,
+        0.0859375
+      ],
+      "P": "MC8",
+      "Q": "FIX_MAIN",
+      "delta": 0.052083333333333336,
+      "gate": true
+    },
+    {
+      "CI": [
+        0.026041666666666668,
+        0.046875
+      ],
+      "P": "EXACT",
+      "Q": "FIX_MAIN",
+      "delta": 0.041666666666666664,
+      "gate": true
+    },
+    {
+      "CI": [
+        -0.013020833333333334,
+        0.041666666666666664
+      ],
+      "P": "MC8",
+      "Q": "EXACT",
+      "delta": 0.010416666666666666,
+      "gate": false
+    }
+  ],
+  "scope": "independent set, RNG, summary and score spots; actual API 16 calls; no full simulation rerun",
+  "total": 132534
+}
