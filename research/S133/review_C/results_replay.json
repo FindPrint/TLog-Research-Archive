@@ -1,0 +1,1726 @@
+{
+  "HELD": {
+    "FIX_CAL": {
+      "abstained": [
+        552,
+        472,
+        552,
+        480,
+        552
+      ],
+      "acq": 540.0,
+      "correct": [
+        408,
+        488,
+        408,
+        480,
+        408
+      ],
+      "false": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "n": 960,
+      "planning": 0.0,
+      "readings": 24.0,
+      "stop": {
+        "fixed": 960
+      },
+      "total": 540.0,
+      "truth_retained": 960
+    },
+    "FIX_CUT": {
+      "abstained": [
+        880,
+        576,
+        880,
+        576,
+        880
+      ],
+      "acq": 540.0,
+      "correct": [
+        80,
+        384,
+        80,
+        384,
+        80
+      ],
+      "false": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "n": 960,
+      "planning": 0.0,
+      "readings": 24.0,
+      "stop": {
+        "fixed": 960
+      },
+      "total": 540.0,
+      "truth_retained": 960
+    },
+    "FIX_Q": {
+      "abstained": [
+        864,
+        456,
+        864,
+        456,
+        864
+      ],
+      "acq": 540.0,
+      "correct": [
+        96,
+        504,
+        96,
+        504,
+        96
+      ],
+      "false": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "n": 960,
+      "planning": 0.0,
+      "readings": 24.0,
+      "stop": {
+        "fixed": 960
+      },
+      "total": 540.0,
+      "truth_retained": 960
+    },
+    "FIX_RED": {
+      "abstained": [
+        880,
+        576,
+        880,
+        576,
+        880
+      ],
+      "acq": 540.0,
+      "correct": [
+        80,
+        384,
+        80,
+        384,
+        80
+      ],
+      "false": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "n": 960,
+      "planning": 0.0,
+      "readings": 24.0,
+      "stop": {
+        "fixed": 960
+      },
+      "total": 540.0,
+      "truth_retained": 960
+    },
+    "GREEDY": {
+      "abstained": [
+        179,
+        83,
+        179,
+        91,
+        179
+      ],
+      "acq": 330.5625,
+      "correct": [
+        781,
+        877,
+        781,
+        869,
+        781
+      ],
+      "false": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "n": 960,
+      "planning": 262.0,
+      "readings": 14.691666666666666,
+      "stop": {
+        "budget": 2,
+        "nonpositive": 958
+      },
+      "total": 592.5625,
+      "truth_retained": 960
+    },
+    "MC4": {
+      "abstained": [
+        313,
+        180,
+        313,
+        186,
+        313
+      ],
+      "acq": 341.8125,
+      "correct": [
+        647,
+        780,
+        647,
+        774,
+        647
+      ],
+      "false": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "n": 960,
+      "planning": 80.75,
+      "readings": 15.191666666666666,
+      "stop": {
+        "nonpositive": 960
+      },
+      "total": 422.5625,
+      "truth_retained": 960
+    },
+    "MC8": {
+      "abstained": [
+        239,
+        143,
+        239,
+        151,
+        239
+      ],
+      "acq": 358.6875,
+      "correct": [
+        721,
+        817,
+        721,
+        809,
+        721
+      ],
+      "false": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "n": 960,
+      "planning": 165.48333333333332,
+      "readings": 15.941666666666666,
+      "stop": {
+        "no_acquisition_after_planning": 130,
+        "nonpositive": 830
+      },
+      "total": 524.1708333333333,
+      "truth_retained": 960
+    },
+    "MC8_FORM": {
+      "abstained": [
+        615,
+        122,
+        615,
+        123,
+        615
+      ],
+      "acq": 242.375,
+      "correct": [
+        345,
+        838,
+        345,
+        837,
+        345
+      ],
+      "false": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "n": 960,
+      "planning": 135.6,
+      "readings": 10.783333333333333,
+      "stop": {
+        "budget": 1,
+        "no_acquisition_after_planning": 36,
+        "nonpositive": 923
+      },
+      "total": 377.975,
+      "truth_retained": 960
+    },
+    "OBS_R1": {
+      "abstained": [
+        839,
+        421,
+        839,
+        421,
+        857
+      ],
+      "acq": 180.0,
+      "correct": [
+        121,
+        539,
+        121,
+        539,
+        103
+      ],
+      "false": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "n": 960,
+      "planning": 0.0,
+      "readings": 8.0,
+      "stop": {
+        "fixed": 960
+      },
+      "total": 180.0,
+      "truth_retained": 960
+    },
+    "RANDOM": {
+      "abstained": [
+        700,
+        555,
+        664,
+        558,
+        700
+      ],
+      "acq": 695.625,
+      "correct": [
+        260,
+        405,
+        296,
+        402,
+        260
+      ],
+      "false": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "n": 960,
+      "planning": 0.0,
+      "readings": 32.0,
+      "stop": {
+        "budget": 390,
+        "limit": 570
+      },
+      "total": 695.625,
+      "truth_retained": 960
+    }
+  },
+  "all_HELD_truth_retained": 9600,
+  "assertions": 328855,
+  "checks": {
+    "CAL_rank": 1,
+    "DEV_CAL_no_policy": 720,
+    "HELD_guarantees": 9600,
+    "K_L_U_trace": 39643,
+    "STOP_last": 5137,
+    "admissible": 34506,
+    "aggregate_policy_table": 90,
+    "answer_flags": 14400,
+    "answers": 14400,
+    "budget": 14400,
+    "context": 72,
+    "coverage_CAL": 4,
+    "data_hash": 1,
+    "fixed_sequence": 18720,
+    "group_calibration": 72,
+    "group_count": 1,
+    "instrument_bound": 17280,
+    "instrument_coverage": 13440,
+    "local_coverage_summary": 8,
+    "nonadaptive_debit": 23970,
+    "observations": 2160,
+    "open_catalogue": 1200,
+    "planning_debit": 15673,
+    "policies": 1440,
+    "protocol": 1,
+    "quantized_observation": 17280,
+    "random_choice": 5250,
+    "raw_signal_model": 17280,
+    "score_choice": 15399,
+    "score_menu": 15399,
+    "split_sizes": 1,
+    "stop_budget": 645,
+    "stop_empty": 422,
+    "stop_fixed": 7200,
+    "stop_limit": 996,
+    "stop_no_action": 274,
+    "stop_noacq": 274,
+    "stop_nonpositive": 4863,
+    "three_gates": 1,
+    "truth": 2160,
+    "truth_retained": 14400,
+    "world_count": 72
+  },
+  "contrasts": [
+    {
+      "CI": [
+        0.3416666666666667,
+        0.3416666666666667
+      ],
+      "P": "FIX_CAL",
+      "Q": "FIX_RED",
+      "difference": 0.3416666666666667,
+      "gate": true,
+      "question": 4
+    },
+    {
+      "CI": [
+        0.27708333333333335,
+        0.375
+      ],
+      "P": "MC8",
+      "Q": "FIX_CAL",
+      "difference": 0.3260416666666667,
+      "gate": true,
+      "question": 4
+    },
+    {
+      "CI": [
+        -0.07291666666666667,
+        0.09895833333333334
+      ],
+      "P": "MC8_FORM",
+      "Q": "MC8",
+      "difference": 0.021875,
+      "gate": false,
+      "question": 1
+    }
+  ],
+  "scope": "Independent sets/costs/STOP/summary; scores choice audited all steps, score numerical derivation already separate by primary audit; no physical claim.",
+  "stop_counts": {
+    "budget": 645,
+    "empty": 422,
+    "fixed": 7200,
+    "limit": 996,
+    "no_acquisition_after_planning": 274,
+    "nonpositive": 4863
+  },
+  "stress": {
+    "hidden_cadence": {
+      "FIX_CAL": {
+        "abstained": [
+          106,
+          106,
+          106,
+          106,
+          106
+        ],
+        "acq": 540.0,
+        "correct": [
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 24.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 540.0,
+        "truth_retained": 23
+      },
+      "FIX_CUT": {
+        "abstained": [
+          116,
+          112,
+          116,
+          112,
+          116
+        ],
+        "acq": 540.0,
+        "correct": [
+          4,
+          8,
+          4,
+          8,
+          4
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 24.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 540.0,
+        "truth_retained": 21
+      },
+      "FIX_Q": {
+        "abstained": [
+          104,
+          36,
+          104,
+          36,
+          104
+        ],
+        "acq": 540.0,
+        "correct": [
+          16,
+          84,
+          16,
+          84,
+          16
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 24.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 540.0,
+        "truth_retained": 120
+      },
+      "FIX_RED": {
+        "abstained": [
+          116,
+          111,
+          116,
+          111,
+          116
+        ],
+        "acq": 540.0,
+        "correct": [
+          4,
+          9,
+          4,
+          9,
+          4
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 24.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 540.0,
+        "truth_retained": 23
+      },
+      "GREEDY": {
+        "abstained": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "acq": 336.0,
+        "correct": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 261.6,
+        "readings": 14.933333333333334,
+        "stop": {
+          "nonpositive": 120
+        },
+        "total": 597.6,
+        "truth_retained": 120
+      },
+      "MC4": {
+        "abstained": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "acq": 336.0,
+        "correct": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 80.8,
+        "readings": 14.933333333333334,
+        "stop": {
+          "nonpositive": 120
+        },
+        "total": 416.8,
+        "truth_retained": 120
+      },
+      "MC8": {
+        "abstained": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "acq": 336.0,
+        "correct": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 161.6,
+        "readings": 14.933333333333334,
+        "stop": {
+          "nonpositive": 120
+        },
+        "total": 497.6,
+        "truth_retained": 120
+      },
+      "MC8_FORM": {
+        "abstained": [
+          51,
+          0,
+          51,
+          0,
+          51
+        ],
+        "acq": 265.5,
+        "correct": [
+          69,
+          120,
+          69,
+          120,
+          69
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 142.8,
+        "readings": 11.8,
+        "stop": {
+          "nonpositive": 120
+        },
+        "total": 408.3,
+        "truth_retained": 120
+      },
+      "OBS_R1": {
+        "abstained": [
+          104,
+          36,
+          104,
+          36,
+          104
+        ],
+        "acq": 180.0,
+        "correct": [
+          16,
+          84,
+          16,
+          84,
+          16
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 8.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 180.0,
+        "truth_retained": 120
+      },
+      "RANDOM": {
+        "abstained": [
+          105,
+          103,
+          105,
+          103,
+          105
+        ],
+        "acq": 690.0,
+        "correct": [
+          9,
+          17,
+          15,
+          17,
+          9
+        ],
+        "false": [
+          6,
+          0,
+          0,
+          0,
+          6
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 32.0,
+        "stop": {
+          "budget": 60,
+          "limit": 60
+        },
+        "total": 690.0,
+        "truth_retained": 20
+      }
+    },
+    "hidden_gain": {
+      "FIX_CAL": {
+        "abstained": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "acq": 540.0,
+        "correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 24.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 540.0,
+        "truth_retained": 0
+      },
+      "FIX_CUT": {
+        "abstained": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "acq": 540.0,
+        "correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 24.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 540.0,
+        "truth_retained": 0
+      },
+      "FIX_Q": {
+        "abstained": [
+          112,
+          64,
+          112,
+          64,
+          112
+        ],
+        "acq": 540.0,
+        "correct": [
+          4,
+          0,
+          4,
+          0,
+          0
+        ],
+        "false": [
+          4,
+          56,
+          4,
+          56,
+          8
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 24.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 540.0,
+        "truth_retained": 0
+      },
+      "FIX_RED": {
+        "abstained": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "acq": 540.0,
+        "correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 24.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 540.0,
+        "truth_retained": 0
+      },
+      "GREEDY": {
+        "abstained": [
+          68,
+          68,
+          68,
+          68,
+          68
+        ],
+        "acq": 252.0,
+        "correct": [
+          4,
+          0,
+          48,
+          0,
+          0
+        ],
+        "false": [
+          48,
+          52,
+          4,
+          52,
+          52
+        ],
+        "n": 120,
+        "planning": 249.76666666666668,
+        "readings": 11.2,
+        "stop": {
+          "empty": 68,
+          "nonpositive": 52
+        },
+        "total": 501.76666666666665,
+        "truth_retained": 0
+      },
+      "MC4": {
+        "abstained": [
+          95,
+          95,
+          95,
+          95,
+          95
+        ],
+        "acq": 288.0,
+        "correct": [
+          1,
+          0,
+          24,
+          0,
+          0
+        ],
+        "false": [
+          24,
+          25,
+          1,
+          25,
+          25
+        ],
+        "n": 120,
+        "planning": 54.1,
+        "readings": 12.8,
+        "stop": {
+          "empty": 94,
+          "nonpositive": 26
+        },
+        "total": 342.1,
+        "truth_retained": 0
+      },
+      "MC8": {
+        "abstained": [
+          69,
+          69,
+          69,
+          69,
+          69
+        ],
+        "acq": 279.0,
+        "correct": [
+          3,
+          0,
+          48,
+          0,
+          0
+        ],
+        "false": [
+          48,
+          51,
+          3,
+          51,
+          51
+        ],
+        "n": 120,
+        "planning": 115.6,
+        "readings": 12.4,
+        "stop": {
+          "empty": 69,
+          "nonpositive": 51
+        },
+        "total": 394.6,
+        "truth_retained": 0
+      },
+      "MC8_FORM": {
+        "abstained": [
+          112,
+          64,
+          112,
+          64,
+          112
+        ],
+        "acq": 180.0,
+        "correct": [
+          4,
+          0,
+          4,
+          0,
+          0
+        ],
+        "false": [
+          4,
+          56,
+          4,
+          56,
+          8
+        ],
+        "n": 120,
+        "planning": 90.13333333333334,
+        "readings": 8.0,
+        "stop": {
+          "empty": 64,
+          "nonpositive": 56
+        },
+        "total": 270.1333333333333,
+        "truth_retained": 0
+      },
+      "OBS_R1": {
+        "abstained": [
+          112,
+          64,
+          112,
+          64,
+          112
+        ],
+        "acq": 180.0,
+        "correct": [
+          4,
+          0,
+          4,
+          0,
+          0
+        ],
+        "false": [
+          4,
+          56,
+          4,
+          56,
+          8
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 8.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 180.0,
+        "truth_retained": 0
+      },
+      "RANDOM": {
+        "abstained": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "acq": 705.0,
+        "correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 32.0,
+        "stop": {
+          "budget": 30,
+          "limit": 90
+        },
+        "total": 705.0,
+        "truth_retained": 0
+      }
+    },
+    "incomplete": {
+      "FIX_CAL": {
+        "abstained": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "acq": 540.0,
+        "correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 24.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 540.0,
+        "truth_retained": 80
+      },
+      "FIX_CUT": {
+        "abstained": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "acq": 540.0,
+        "correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 24.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 540.0,
+        "truth_retained": 80
+      },
+      "FIX_Q": {
+        "abstained": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "acq": 540.0,
+        "correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 24.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 540.0,
+        "truth_retained": 80
+      },
+      "FIX_RED": {
+        "abstained": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "acq": 540.0,
+        "correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 24.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 540.0,
+        "truth_retained": 80
+      },
+      "GREEDY": {
+        "abstained": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "acq": 480.0,
+        "correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 196.66666666666666,
+        "readings": 21.333333333333332,
+        "stop": {
+          "budget": 88,
+          "nonpositive": 32
+        },
+        "total": 676.6666666666666,
+        "truth_retained": 80
+      },
+      "MC4": {
+        "abstained": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "acq": 585.0,
+        "correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 94.73333333333333,
+        "readings": 26.0,
+        "stop": {
+          "limit": 66,
+          "nonpositive": 54
+        },
+        "total": 679.7333333333333,
+        "truth_retained": 80
+      },
+      "MC8": {
+        "abstained": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "acq": 489.0,
+        "correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 190.0,
+        "readings": 21.733333333333334,
+        "stop": {
+          "no_acquisition_after_planning": 93,
+          "nonpositive": 27
+        },
+        "total": 679.0,
+        "truth_retained": 80
+      },
+      "MC8_FORM": {
+        "abstained": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "acq": 246.0,
+        "correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 136.8,
+        "readings": 10.933333333333334,
+        "stop": {
+          "no_acquisition_after_planning": 6,
+          "nonpositive": 114
+        },
+        "total": 382.8,
+        "truth_retained": 80
+      },
+      "OBS_R1": {
+        "abstained": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "acq": 180.0,
+        "correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 8.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 180.0,
+        "truth_retained": 80
+      },
+      "RANDOM": {
+        "abstained": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "acq": 705.0,
+        "correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 32.0,
+        "stop": {
+          "budget": 30,
+          "limit": 90
+        },
+        "total": 705.0,
+        "truth_retained": 80
+      }
+    },
+    "outside": {
+      "FIX_CAL": {
+        "abstained": [
+          60,
+          60,
+          60,
+          60,
+          60
+        ],
+        "acq": 540.0,
+        "correct": [
+          60,
+          60,
+          60,
+          60,
+          60
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 24.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 540.0,
+        "truth_retained": 60
+      },
+      "FIX_CUT": {
+        "abstained": [
+          112,
+          96,
+          112,
+          96,
+          112
+        ],
+        "acq": 540.0,
+        "correct": [
+          8,
+          24,
+          8,
+          24,
+          8
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 24.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 540.0,
+        "truth_retained": 60
+      },
+      "FIX_Q": {
+        "abstained": [
+          110,
+          94,
+          110,
+          94,
+          112
+        ],
+        "acq": 540.0,
+        "correct": [
+          10,
+          26,
+          10,
+          26,
+          8
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 24.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 540.0,
+        "truth_retained": 60
+      },
+      "FIX_RED": {
+        "abstained": [
+          112,
+          96,
+          112,
+          96,
+          112
+        ],
+        "acq": 540.0,
+        "correct": [
+          8,
+          24,
+          8,
+          24,
+          8
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 24.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 540.0,
+        "truth_retained": 60
+      },
+      "GREEDY": {
+        "abstained": [
+          51,
+          51,
+          51,
+          51,
+          51
+        ],
+        "acq": 412.5,
+        "correct": [
+          69,
+          66,
+          69,
+          66,
+          66
+        ],
+        "false": [
+          0,
+          3,
+          0,
+          3,
+          3
+        ],
+        "n": 120,
+        "planning": 270.84166666666664,
+        "readings": 18.333333333333332,
+        "stop": {
+          "budget": 44,
+          "empty": 7,
+          "nonpositive": 69
+        },
+        "total": 683.3416666666667,
+        "truth_retained": 60
+      },
+      "MC4": {
+        "abstained": [
+          45,
+          54,
+          45,
+          54,
+          54
+        ],
+        "acq": 411.0,
+        "correct": [
+          70,
+          62,
+          75,
+          62,
+          60
+        ],
+        "false": [
+          5,
+          4,
+          0,
+          4,
+          6
+        ],
+        "n": 120,
+        "planning": 82.0,
+        "readings": 18.266666666666666,
+        "stop": {
+          "empty": 41,
+          "nonpositive": 79
+        },
+        "total": 493.0,
+        "truth_retained": 60
+      },
+      "MC8": {
+        "abstained": [
+          53,
+          53,
+          35,
+          53,
+          53
+        ],
+        "acq": 411.0,
+        "correct": [
+          55,
+          60,
+          85,
+          60,
+          54
+        ],
+        "false": [
+          12,
+          7,
+          0,
+          7,
+          13
+        ],
+        "n": 120,
+        "planning": 166.4,
+        "readings": 18.266666666666666,
+        "stop": {
+          "empty": 35,
+          "no_acquisition_after_planning": 9,
+          "nonpositive": 76
+        },
+        "total": 577.4,
+        "truth_retained": 60
+      },
+      "MC8_FORM": {
+        "abstained": [
+          76,
+          55,
+          76,
+          55,
+          76
+        ],
+        "acq": 313.5,
+        "correct": [
+          44,
+          61,
+          44,
+          61,
+          42
+        ],
+        "false": [
+          0,
+          4,
+          0,
+          4,
+          2
+        ],
+        "n": 120,
+        "planning": 138.0,
+        "readings": 13.933333333333334,
+        "stop": {
+          "empty": 44,
+          "nonpositive": 76
+        },
+        "total": 451.5,
+        "truth_retained": 60
+      },
+      "OBS_R1": {
+        "abstained": [
+          106,
+          96,
+          106,
+          96,
+          112
+        ],
+        "acq": 180.0,
+        "correct": [
+          14,
+          24,
+          14,
+          24,
+          8
+        ],
+        "false": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 8.0,
+        "stop": {
+          "fixed": 120
+        },
+        "total": 180.0,
+        "truth_retained": 60
+      },
+      "RANDOM": {
+        "abstained": [
+          71,
+          68,
+          71,
+          68,
+          72
+        ],
+        "acq": 720.0,
+        "correct": [
+          49,
+          51,
+          49,
+          51,
+          47
+        ],
+        "false": [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "n": 120,
+        "planning": 0.0,
+        "readings": 32.0,
+        "stop": {
+          "limit": 120
+        },
+        "total": 720.0,
+        "truth_retained": 60
+      }
+    }
+  }
+}

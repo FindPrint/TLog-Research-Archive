@@ -1,0 +1,1499 @@
+{
+  "assertions": 825,
+  "counts": {
+    "DEV_frames_sum": 702,
+    "DEV_particles_sum": 8825,
+    "DEV_qualified": 2,
+    "DEV_requested": 2,
+    "DEV_rows": 1933148,
+    "HELD_frames_sum": 1090,
+    "HELD_particles_sum": 16999,
+    "HELD_qualified": 3,
+    "HELD_requested": 3,
+    "HELD_rows": 4451502
+  },
+  "protocol_sha256": "fc47dc4daf98d497f59d3fda8f7c894035c53c069bb3b93d1d202d042f119b65",
+  "status": "conditional stress no independent transport calibration",
+  "summary": {
+    "DEV|0.06": {
+      "aggregate": {
+        "block_sd_1": {
+          "groups_available": 2,
+          "mean": 0.003759361330223857
+        },
+        "block_sd_16": {
+          "groups_available": 2,
+          "mean": 0.01288689924926056
+        },
+        "block_sd_2": {
+          "groups_available": 2,
+          "mean": 0.005053385828419122
+        },
+        "block_sd_32": {
+          "groups_available": 1,
+          "mean": 0.021993352411134044
+        },
+        "block_sd_4": {
+          "groups_available": 2,
+          "mean": 0.00479413527218298
+        },
+        "block_sd_8": {
+          "groups_available": 2,
+          "mean": 0.008550130969038425
+        },
+        "empirical_mae": {
+          "groups_available": 1,
+          "mean": 0.024793787099470027
+        },
+        "gaussian_mae": {
+          "groups_available": 1,
+          "mean": 0.12110554974570746
+        },
+        "hits_1": {
+          "groups_available": 2,
+          "mean": 37162.0
+        },
+        "hits_16": {
+          "groups_available": 2,
+          "mean": 1545.5
+        },
+        "hits_2": {
+          "groups_available": 2,
+          "mean": 21469.0
+        },
+        "hits_32": {
+          "groups_available": 1,
+          "mean": 714.0
+        },
+        "hits_4": {
+          "groups_available": 2,
+          "mean": 11232.5
+        },
+        "hits_8": {
+          "groups_available": 2,
+          "mean": 5171.5
+        },
+        "msd_alpha": {
+          "groups_available": 1,
+          "mean": 0.294378131006277
+        },
+        "p_1": {
+          "groups_available": 2,
+          "mean": 0.10612042754911793
+        },
+        "p_16": {
+          "groups_available": 2,
+          "mean": 0.06802720338150646
+        },
+        "p_2": {
+          "groups_available": 2,
+          "mean": 0.09334013888685642
+        },
+        "p_32": {
+          "groups_available": 1,
+          "mean": 0.08535564853556485
+        },
+        "p_4": {
+          "groups_available": 2,
+          "mean": 0.0839266659186091
+        },
+        "p_8": {
+          "groups_available": 2,
+          "mean": 0.07720260180707347
+        },
+        "pairs_1": {
+          "groups_available": 2,
+          "mean": 286789.5
+        },
+        "pairs_16": {
+          "groups_available": 2,
+          "mean": 21162.0
+        },
+        "pairs_2": {
+          "groups_available": 2,
+          "mean": 184430.0
+        },
+        "pairs_32": {
+          "groups_available": 1,
+          "mean": 8365.0
+        },
+        "pairs_4": {
+          "groups_available": 2,
+          "mean": 109101.5
+        },
+        "pairs_8": {
+          "groups_available": 2,
+          "mean": 54225.5
+        },
+        "power_gaussian_mae": {
+          "groups_available": 1,
+          "mean": 0.09033794122631672
+        },
+        "prefix_alpha": {
+          "groups_available": 1,
+          "mean": 0.3695946532334942
+        },
+        "q0.5_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 0.8594164491457663
+        },
+        "q0.5_ratio1": {
+          "groups_available": 1,
+          "mean": 2.5762301269179226
+        },
+        "q0.5_ratio2": {
+          "groups_available": 1,
+          "mean": 2.1651848937017415
+        },
+        "q0_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 0.5275583879431107
+        },
+        "q0_ratio1": {
+          "groups_available": 1,
+          "mean": 1.829648055618774
+        },
+        "q0_ratio2": {
+          "groups_available": 1,
+          "mean": 1.5698705235179862
+        },
+        "q1_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 1.1915496312047429
+        },
+        "q1_ratio1": {
+          "groups_available": 1,
+          "mean": 3.6281313406702793
+        },
+        "q1_ratio2": {
+          "groups_available": 1,
+          "mean": 2.9873345317537816
+        },
+        "q2_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 1.8595819834291296
+        },
+        "q2_ratio1": {
+          "groups_available": 1,
+          "mean": 7.205410244583993
+        },
+        "q2_ratio2": {
+          "groups_available": 1,
+          "mean": 5.722076706935366
+        },
+        "return_slope": {
+          "groups_available": 1,
+          "mean": 0.2706537573207272
+        }
+      },
+      "gates": {
+        "all_three": 0,
+        "cells": 11,
+        "count": 11,
+        "groups": 2,
+        "long_all_three": 0,
+        "long_cells": 7,
+        "no_pairs": 1,
+        "resolution": 0,
+        "small": 6,
+        "small_count": 6
+      },
+      "groups": 2
+    },
+    "DEV|0.1": {
+      "aggregate": {
+        "block_sd_1": {
+          "groups_available": 2,
+          "mean": 0.009559521066506224
+        },
+        "block_sd_16": {
+          "groups_available": 2,
+          "mean": 0.023475702695703683
+        },
+        "block_sd_2": {
+          "groups_available": 2,
+          "mean": 0.011817804479397462
+        },
+        "block_sd_32": {
+          "groups_available": 1,
+          "mean": 0.038182041947516426
+        },
+        "block_sd_4": {
+          "groups_available": 2,
+          "mean": 0.01155498226510224
+        },
+        "block_sd_8": {
+          "groups_available": 2,
+          "mean": 0.014540216804191
+        },
+        "empirical_mae": {
+          "groups_available": 1,
+          "mean": 0.057167721006638264
+        },
+        "gaussian_mae": {
+          "groups_available": 1,
+          "mean": 0.34278834128713265
+        },
+        "hits_1": {
+          "groups_available": 2,
+          "mean": 98375.5
+        },
+        "hits_16": {
+          "groups_available": 2,
+          "mean": 4527.5
+        },
+        "hits_2": {
+          "groups_available": 2,
+          "mean": 58581.0
+        },
+        "hits_32": {
+          "groups_available": 1,
+          "mean": 2487.0
+        },
+        "hits_4": {
+          "groups_available": 2,
+          "mean": 31289.5
+        },
+        "hits_8": {
+          "groups_available": 2,
+          "mean": 14743.0
+        },
+        "msd_alpha": {
+          "groups_available": 1,
+          "mean": 0.294378131006277
+        },
+        "p_1": {
+          "groups_available": 2,
+          "mean": 0.2854183179450064
+        },
+        "p_16": {
+          "groups_available": 2,
+          "mean": 0.19996803424991802
+        },
+        "p_2": {
+          "groups_available": 2,
+          "mean": 0.25914756811019873
+        },
+        "p_32": {
+          "groups_available": 1,
+          "mean": 0.29731022115959355
+        },
+        "p_4": {
+          "groups_available": 2,
+          "mean": 0.23727518879996498
+        },
+        "p_8": {
+          "groups_available": 2,
+          "mean": 0.2233975046459253
+        },
+        "pairs_1": {
+          "groups_available": 2,
+          "mean": 286789.5
+        },
+        "pairs_16": {
+          "groups_available": 2,
+          "mean": 21162.0
+        },
+        "pairs_2": {
+          "groups_available": 2,
+          "mean": 184430.0
+        },
+        "pairs_32": {
+          "groups_available": 1,
+          "mean": 8365.0
+        },
+        "pairs_4": {
+          "groups_available": 2,
+          "mean": 109101.5
+        },
+        "pairs_8": {
+          "groups_available": 2,
+          "mean": 54225.5
+        },
+        "power_gaussian_mae": {
+          "groups_available": 1,
+          "mean": 0.22552152688778968
+        },
+        "prefix_alpha": {
+          "groups_available": 1,
+          "mean": 0.3695946532334942
+        },
+        "q0.5_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 0.927974789827226
+        },
+        "q0.5_ratio1": {
+          "groups_available": 1,
+          "mean": 2.6442024955717542
+        },
+        "q0.5_ratio2": {
+          "groups_available": 1,
+          "mean": 2.4195463738370258
+        },
+        "q0_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 0.5888061298312415
+        },
+        "q0_ratio1": {
+          "groups_available": 1,
+          "mean": 1.8770363056774555
+        },
+        "q0_ratio2": {
+          "groups_available": 1,
+          "mean": 1.7296484155479035
+        },
+        "q1_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 1.2674153023181178
+        },
+        "q1_ratio1": {
+          "groups_available": 1,
+          "mean": 3.725600726019793
+        },
+        "q1_ratio2": {
+          "groups_available": 1,
+          "mean": 3.3858415841632694
+        },
+        "q2_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 1.9484672510490255
+        },
+        "q2_ratio1": {
+          "groups_available": 1,
+          "mean": 7.405071379808715
+        },
+        "q2_ratio2": {
+          "groups_available": 1,
+          "mean": 6.651014603719687
+        },
+        "return_slope": {
+          "groups_available": 1,
+          "mean": 0.16031207402455608
+        }
+      },
+      "gates": {
+        "all_three": 4,
+        "cells": 11,
+        "count": 11,
+        "groups": 2,
+        "long_all_three": 3,
+        "long_cells": 7,
+        "no_pairs": 1,
+        "resolution": 11,
+        "small": 4,
+        "small_count": 4
+      },
+      "groups": 2
+    },
+    "DEV|0.2": {
+      "aggregate": {
+        "block_sd_1": {
+          "groups_available": 2,
+          "mean": 0.011846910886719624
+        },
+        "block_sd_16": {
+          "groups_available": 2,
+          "mean": 0.022549737830517405
+        },
+        "block_sd_2": {
+          "groups_available": 2,
+          "mean": 0.014249897353463707
+        },
+        "block_sd_32": {
+          "groups_available": 1,
+          "mean": 0.034487372845198844
+        },
+        "block_sd_4": {
+          "groups_available": 2,
+          "mean": 0.01554581340085397
+        },
+        "block_sd_8": {
+          "groups_available": 2,
+          "mean": 0.014447418537664904
+        },
+        "empirical_mae": {
+          "groups_available": 1,
+          "mean": 0.054921681103819786
+        },
+        "gaussian_mae": {
+          "groups_available": 1,
+          "mean": 0.672764668823993
+        },
+        "hits_1": {
+          "groups_available": 2,
+          "mean": 213056.5
+        },
+        "hits_16": {
+          "groups_available": 2,
+          "mean": 11457.0
+        },
+        "hits_2": {
+          "groups_available": 2,
+          "mean": 132121.0
+        },
+        "hits_32": {
+          "groups_available": 1,
+          "mean": 6345.0
+        },
+        "hits_4": {
+          "groups_available": 2,
+          "mean": 73644.5
+        },
+        "hits_8": {
+          "groups_available": 2,
+          "mean": 35045.5
+        },
+        "msd_alpha": {
+          "groups_available": 1,
+          "mean": 0.294378131006277
+        },
+        "p_1": {
+          "groups_available": 2,
+          "mean": 0.6638368303275699
+        },
+        "p_16": {
+          "groups_available": 2,
+          "mean": 0.5149297969406874
+        },
+        "p_2": {
+          "groups_available": 2,
+          "mean": 0.6290238817200837
+        },
+        "p_32": {
+          "groups_available": 1,
+          "mean": 0.7585176329946205
+        },
+        "p_4": {
+          "groups_available": 2,
+          "mean": 0.5938499424074255
+        },
+        "p_8": {
+          "groups_available": 2,
+          "mean": 0.5621117450238444
+        },
+        "pairs_1": {
+          "groups_available": 2,
+          "mean": 286789.5
+        },
+        "pairs_16": {
+          "groups_available": 2,
+          "mean": 21162.0
+        },
+        "pairs_2": {
+          "groups_available": 2,
+          "mean": 184430.0
+        },
+        "pairs_32": {
+          "groups_available": 1,
+          "mean": 8365.0
+        },
+        "pairs_4": {
+          "groups_available": 2,
+          "mean": 109101.5
+        },
+        "pairs_8": {
+          "groups_available": 2,
+          "mean": 54225.5
+        },
+        "power_gaussian_mae": {
+          "groups_available": 1,
+          "mean": 0.24899259133117824
+        },
+        "prefix_alpha": {
+          "groups_available": 1,
+          "mean": 0.3695946532334942
+        },
+        "q0.5_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 0.985884162650712
+        },
+        "q0.5_ratio1": {
+          "groups_available": 1,
+          "mean": 2.7306605388049228
+        },
+        "q0.5_ratio2": {
+          "groups_available": 1,
+          "mean": 2.6306337579497177
+        },
+        "q0_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 0.6423834825036905
+        },
+        "q0_ratio1": {
+          "groups_available": 1,
+          "mean": 1.9345827907284627
+        },
+        "q0_ratio2": {
+          "groups_available": 1,
+          "mean": 1.8680129527442684
+        },
+        "q1_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 1.3295322964738703
+        },
+        "q1_ratio1": {
+          "groups_available": 1,
+          "mean": 3.8547075018606582
+        },
+        "q1_ratio2": {
+          "groups_available": 1,
+          "mean": 3.705319403539293
+        },
+        "q2_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 2.0177956402581154
+        },
+        "q2_ratio1": {
+          "groups_available": 1,
+          "mean": 7.686126489339748
+        },
+        "q2_ratio2": {
+          "groups_available": 1,
+          "mean": 7.36084202229401
+        },
+        "return_slope": {
+          "groups_available": 1,
+          "mean": 0.075905325616899
+        }
+      },
+      "gates": {
+        "all_three": 0,
+        "cells": 11,
+        "count": 11,
+        "groups": 2,
+        "long_all_three": 0,
+        "long_cells": 7,
+        "no_pairs": 1,
+        "resolution": 11,
+        "small": 0,
+        "small_count": 0
+      },
+      "groups": 2
+    },
+    "DEV|0.4": {
+      "aggregate": {
+        "block_sd_1": {
+          "groups_available": 2,
+          "mean": 0.005691851407437982
+        },
+        "block_sd_16": {
+          "groups_available": 2,
+          "mean": 0.012377630483159438
+        },
+        "block_sd_2": {
+          "groups_available": 2,
+          "mean": 0.006999777599928105
+        },
+        "block_sd_32": {
+          "groups_available": 1,
+          "mean": 0.004462274217793994
+        },
+        "block_sd_4": {
+          "groups_available": 2,
+          "mean": 0.008791904658458928
+        },
+        "block_sd_8": {
+          "groups_available": 2,
+          "mean": 0.00801548554901357
+        },
+        "empirical_mae": {
+          "groups_available": 1,
+          "mean": 0.008951952480314412
+        },
+        "gaussian_mae": {
+          "groups_available": 1,
+          "mean": 0.4467686110046408
+        },
+        "hits_1": {
+          "groups_available": 2,
+          "mean": 274710.0
+        },
+        "hits_16": {
+          "groups_available": 2,
+          "mean": 17517.5
+        },
+        "hits_2": {
+          "groups_available": 2,
+          "mean": 173903.5
+        },
+        "hits_32": {
+          "groups_available": 1,
+          "mean": 8106.0
+        },
+        "hits_4": {
+          "groups_available": 2,
+          "mean": 100475.5
+        },
+        "hits_8": {
+          "groups_available": 2,
+          "mean": 48567.0
+        },
+        "msd_alpha": {
+          "groups_available": 1,
+          "mean": 0.294378131006277
+        },
+        "p_1": {
+          "groups_available": 2,
+          "mean": 0.9401453118401635
+        },
+        "p_16": {
+          "groups_available": 2,
+          "mean": 0.8134238861168532
+        },
+        "p_2": {
+          "groups_available": 2,
+          "mean": 0.9183525638826613
+        },
+        "p_32": {
+          "groups_available": 1,
+          "mean": 0.9690376569037656
+        },
+        "p_4": {
+          "groups_available": 2,
+          "mean": 0.8929417902220338
+        },
+        "p_8": {
+          "groups_available": 2,
+          "mean": 0.8593687443199023
+        },
+        "pairs_1": {
+          "groups_available": 2,
+          "mean": 286789.5
+        },
+        "pairs_16": {
+          "groups_available": 2,
+          "mean": 21162.0
+        },
+        "pairs_2": {
+          "groups_available": 2,
+          "mean": 184430.0
+        },
+        "pairs_32": {
+          "groups_available": 1,
+          "mean": 8365.0
+        },
+        "pairs_4": {
+          "groups_available": 2,
+          "mean": 109101.5
+        },
+        "pairs_8": {
+          "groups_available": 2,
+          "mean": 54225.5
+        },
+        "power_gaussian_mae": {
+          "groups_available": 1,
+          "mean": 0.01221354082437659
+        },
+        "prefix_alpha": {
+          "groups_available": 1,
+          "mean": 0.3695946532334942
+        },
+        "q0.5_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 1.0307849722529432
+        },
+        "q0.5_ratio1": {
+          "groups_available": 1,
+          "mean": 2.814227491345794
+        },
+        "q0.5_ratio2": {
+          "groups_available": 1,
+          "mean": 2.792346121919755
+        },
+        "q0_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 0.684832722902213
+        },
+        "q0_ratio1": {
+          "groups_available": 1,
+          "mean": 1.9906025159097034
+        },
+        "q0_ratio2": {
+          "groups_available": 1,
+          "mean": 1.9763033032221775
+        },
+        "q1_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 1.3767717716074277
+        },
+        "q1_ratio1": {
+          "groups_available": 1,
+          "mean": 3.9787053346655803
+        },
+        "q1_ratio2": {
+          "groups_available": 1,
+          "mean": 3.9455449026350515
+        },
+        "q2_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 2.06894951618608
+        },
+        "q2_ratio1": {
+          "groups_available": 1,
+          "mean": 7.953407753600856
+        },
+        "q2_ratio2": {
+          "groups_available": 1,
+          "mean": 7.8797686736070975
+        },
+        "return_slope": {
+          "groups_available": 1,
+          "mean": 0.012522315879792321
+        }
+      },
+      "gates": {
+        "all_three": 0,
+        "cells": 11,
+        "count": 11,
+        "groups": 2,
+        "long_all_three": 0,
+        "long_cells": 7,
+        "no_pairs": 1,
+        "resolution": 11,
+        "small": 0,
+        "small_count": 0
+      },
+      "groups": 2
+    },
+    "HELD|0.06": {
+      "aggregate": {
+        "block_sd_1": {
+          "groups_available": 3,
+          "mean": 0.00969958745322102
+        },
+        "block_sd_16": {
+          "groups_available": 3,
+          "mean": 0.021760505846164523
+        },
+        "block_sd_2": {
+          "groups_available": 3,
+          "mean": 0.012755374632070776
+        },
+        "block_sd_32": {
+          "groups_available": 1,
+          "mean": 0.029389943105521704
+        },
+        "block_sd_4": {
+          "groups_available": 3,
+          "mean": 0.010432924114571416
+        },
+        "block_sd_8": {
+          "groups_available": 3,
+          "mean": 0.01464478620103662
+        },
+        "empirical_mae": {
+          "groups_available": 1,
+          "mean": 0.016300233220373925
+        },
+        "gaussian_mae": {
+          "groups_available": 1,
+          "mean": 0.24242741370630494
+        },
+        "hits_1": {
+          "groups_available": 3,
+          "mean": 250472.66666666666
+        },
+        "hits_16": {
+          "groups_available": 3,
+          "mean": 18624.666666666668
+        },
+        "hits_2": {
+          "groups_available": 3,
+          "mean": 157033.66666666666
+        },
+        "hits_32": {
+          "groups_available": 1,
+          "mean": 5707.0
+        },
+        "hits_4": {
+          "groups_available": 3,
+          "mean": 89362.66666666667
+        },
+        "hits_8": {
+          "groups_available": 3,
+          "mean": 40603.0
+        },
+        "msd_alpha": {
+          "groups_available": 1,
+          "mean": 0.15463936692406807
+        },
+        "p_1": {
+          "groups_available": 3,
+          "mean": 0.5785150251946334
+        },
+        "p_16": {
+          "groups_available": 3,
+          "mean": 0.45926130053375563
+        },
+        "p_2": {
+          "groups_available": 3,
+          "mean": 0.5454672946069546
+        },
+        "p_32": {
+          "groups_available": 1,
+          "mean": 0.23398933989339893
+        },
+        "p_4": {
+          "groups_available": 3,
+          "mean": 0.516649479942873
+        },
+        "p_8": {
+          "groups_available": 3,
+          "mean": 0.49732484181414466
+        },
+        "pairs_1": {
+          "groups_available": 3,
+          "mean": 435937.3333333333
+        },
+        "pairs_16": {
+          "groups_available": 3,
+          "mean": 42121.333333333336
+        },
+        "pairs_2": {
+          "groups_available": 3,
+          "mean": 290450.0
+        },
+        "pairs_32": {
+          "groups_available": 1,
+          "mean": 24390.0
+        },
+        "pairs_4": {
+          "groups_available": 3,
+          "mean": 174208.33333333334
+        },
+        "pairs_8": {
+          "groups_available": 3,
+          "mean": 84741.33333333333
+        },
+        "power_gaussian_mae": {
+          "groups_available": 1,
+          "mean": 0.13155880495414365
+        },
+        "prefix_alpha": {
+          "groups_available": 1,
+          "mean": 0.24953810469512058
+        },
+        "q0.5_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 0.9687050609481012
+        },
+        "q0.5_ratio1": {
+          "groups_available": 1,
+          "mean": 2.64332267157921
+        },
+        "q0.5_ratio2": {
+          "groups_available": 1,
+          "mean": 2.625767957186049
+        },
+        "q0_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 0.6231943266678202
+        },
+        "q0_ratio1": {
+          "groups_available": 1,
+          "mean": 1.877737243461906
+        },
+        "q0_ratio2": {
+          "groups_available": 1,
+          "mean": 1.8521019722120742
+        },
+        "q1_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 1.3142682347373391
+        },
+        "q1_ratio1": {
+          "groups_available": 1,
+          "mean": 3.7218561950033573
+        },
+        "q1_ratio2": {
+          "groups_available": 1,
+          "mean": 3.7221964905557554
+        },
+        "q2_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 2.0057317584874212
+        },
+        "q2_ratio1": {
+          "groups_available": 1,
+          "mean": 7.389315871337409
+        },
+        "q2_ratio2": {
+          "groups_available": 1,
+          "mean": 7.4739852774099775
+        },
+        "return_slope": {
+          "groups_available": 1,
+          "mean": 0.09521309163377674
+        }
+      },
+      "gates": {
+        "all_three": 0,
+        "cells": 16,
+        "count": 16,
+        "groups": 3,
+        "long_all_three": 0,
+        "long_cells": 10,
+        "no_pairs": 2,
+        "resolution": 0,
+        "small": 0,
+        "small_count": 0
+      },
+      "groups": 3
+    },
+    "HELD|0.1": {
+      "aggregate": {
+        "block_sd_1": {
+          "groups_available": 3,
+          "mean": 0.0044931866979093715
+        },
+        "block_sd_16": {
+          "groups_available": 3,
+          "mean": 0.017290688105919997
+        },
+        "block_sd_2": {
+          "groups_available": 3,
+          "mean": 0.00492948941310417
+        },
+        "block_sd_32": {
+          "groups_available": 1,
+          "mean": 0.04063486306020297
+        },
+        "block_sd_4": {
+          "groups_available": 3,
+          "mean": 0.005036853324287108
+        },
+        "block_sd_8": {
+          "groups_available": 3,
+          "mean": 0.009267322995511293
+        },
+        "empirical_mae": {
+          "groups_available": 1,
+          "mean": 0.013741623699035713
+        },
+        "gaussian_mae": {
+          "groups_available": 1,
+          "mean": 0.4989121588698683
+        },
+        "hits_1": {
+          "groups_available": 3,
+          "mean": 359023.0
+        },
+        "hits_16": {
+          "groups_available": 3,
+          "mean": 31135.0
+        },
+        "hits_2": {
+          "groups_available": 3,
+          "mean": 234033.66666666666
+        },
+        "hits_32": {
+          "groups_available": 1,
+          "mean": 12935.0
+        },
+        "hits_4": {
+          "groups_available": 3,
+          "mean": 137509.33333333334
+        },
+        "hits_8": {
+          "groups_available": 3,
+          "mean": 64724.333333333336
+        },
+        "msd_alpha": {
+          "groups_available": 1,
+          "mean": 0.15463936692406807
+        },
+        "p_1": {
+          "groups_available": 3,
+          "mean": 0.8260858802423416
+        },
+        "p_16": {
+          "groups_available": 3,
+          "mean": 0.7554512136837955
+        },
+        "p_2": {
+          "groups_available": 3,
+          "mean": 0.8088055998480913
+        },
+        "p_32": {
+          "groups_available": 1,
+          "mean": 0.5303403034030341
+        },
+        "p_4": {
+          "groups_available": 3,
+          "mean": 0.7907663646422902
+        },
+        "p_8": {
+          "groups_available": 3,
+          "mean": 0.7799863701452656
+        },
+        "pairs_1": {
+          "groups_available": 3,
+          "mean": 435937.3333333333
+        },
+        "pairs_16": {
+          "groups_available": 3,
+          "mean": 42121.333333333336
+        },
+        "pairs_2": {
+          "groups_available": 3,
+          "mean": 290450.0
+        },
+        "pairs_32": {
+          "groups_available": 1,
+          "mean": 24390.0
+        },
+        "pairs_4": {
+          "groups_available": 3,
+          "mean": 174208.33333333334
+        },
+        "pairs_8": {
+          "groups_available": 3,
+          "mean": 84741.33333333333
+        },
+        "power_gaussian_mae": {
+          "groups_available": 1,
+          "mean": 0.17244704565982516
+        },
+        "prefix_alpha": {
+          "groups_available": 1,
+          "mean": 0.24953810469512058
+        },
+        "q0.5_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 0.9983980172539861
+        },
+        "q0.5_ratio1": {
+          "groups_available": 1,
+          "mean": 2.732202805011593
+        },
+        "q0.5_ratio2": {
+          "groups_available": 1,
+          "mean": 2.69578074145092
+        },
+        "q0_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 0.6530478985559176
+        },
+        "q0_ratio1": {
+          "groups_available": 1,
+          "mean": 1.9351460646698841
+        },
+        "q0_ratio2": {
+          "groups_available": 1,
+          "mean": 1.907727966900308
+        },
+        "q1_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 1.3438107996549238
+        },
+        "q1_ratio1": {
+          "groups_available": 1,
+          "mean": 3.85788525275583
+        },
+        "q1_ratio2": {
+          "groups_available": 1,
+          "mean": 3.8095170704601156
+        },
+        "q2_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 2.0350286857684936
+        },
+        "q2_ratio1": {
+          "groups_available": 1,
+          "mean": 7.695778318255549
+        },
+        "q2_ratio2": {
+          "groups_available": 1,
+          "mean": 7.609408661407957
+        },
+        "return_slope": {
+          "groups_available": 1,
+          "mean": 0.05733156802088067
+        }
+      },
+      "gates": {
+        "all_three": 0,
+        "cells": 16,
+        "count": 16,
+        "groups": 3,
+        "long_all_three": 0,
+        "long_cells": 10,
+        "no_pairs": 2,
+        "resolution": 16,
+        "small": 0,
+        "small_count": 0
+      },
+      "groups": 3
+    },
+    "HELD|0.2": {
+      "aggregate": {
+        "block_sd_1": {
+          "groups_available": 3,
+          "mean": 0.0013587248704452985
+        },
+        "block_sd_16": {
+          "groups_available": 3,
+          "mean": 0.006020575550121656
+        },
+        "block_sd_2": {
+          "groups_available": 3,
+          "mean": 0.0013571523393500408
+        },
+        "block_sd_32": {
+          "groups_available": 1,
+          "mean": 0.0267811190515767
+        },
+        "block_sd_4": {
+          "groups_available": 3,
+          "mean": 0.001838306668627025
+        },
+        "block_sd_8": {
+          "groups_available": 3,
+          "mean": 0.002322266016558341
+        },
+        "empirical_mae": {
+          "groups_available": 1,
+          "mean": 0.008509349384987958
+        },
+        "gaussian_mae": {
+          "groups_available": 1,
+          "mean": 0.6234039870180287
+        },
+        "hits_1": {
+          "groups_available": 3,
+          "mean": 427161.6666666667
+        },
+        "hits_16": {
+          "groups_available": 3,
+          "mean": 40558.666666666664
+        },
+        "hits_2": {
+          "groups_available": 3,
+          "mean": 283755.0
+        },
+        "hits_32": {
+          "groups_available": 1,
+          "mean": 22198.0
+        },
+        "hits_4": {
+          "groups_available": 3,
+          "mean": 169707.0
+        },
+        "hits_8": {
+          "groups_available": 3,
+          "mean": 82099.0
+        },
+        "msd_alpha": {
+          "groups_available": 1,
+          "mean": 0.15463936692406807
+        },
+        "p_1": {
+          "groups_available": 3,
+          "mean": 0.9801909876678033
+        },
+        "p_16": {
+          "groups_available": 3,
+          "mean": 0.9660923346084314
+        },
+        "p_2": {
+          "groups_available": 3,
+          "mean": 0.9773619975827409
+        },
+        "p_32": {
+          "groups_available": 1,
+          "mean": 0.9101271012710127
+        },
+        "p_4": {
+          "groups_available": 3,
+          "mean": 0.9742960981359623
+        },
+        "p_8": {
+          "groups_available": 3,
+          "mean": 0.9714557844179481
+        },
+        "pairs_1": {
+          "groups_available": 3,
+          "mean": 435937.3333333333
+        },
+        "pairs_16": {
+          "groups_available": 3,
+          "mean": 42121.333333333336
+        },
+        "pairs_2": {
+          "groups_available": 3,
+          "mean": 290450.0
+        },
+        "pairs_32": {
+          "groups_available": 1,
+          "mean": 24390.0
+        },
+        "pairs_4": {
+          "groups_available": 3,
+          "mean": 174208.33333333334
+        },
+        "pairs_8": {
+          "groups_available": 3,
+          "mean": 84741.33333333333
+        },
+        "power_gaussian_mae": {
+          "groups_available": 1,
+          "mean": 0.05117524105173693
+        },
+        "prefix_alpha": {
+          "groups_available": 1,
+          "mean": 0.24953810469512058
+        },
+        "q0.5_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 1.0267180370678288
+        },
+        "q0.5_ratio1": {
+          "groups_available": 1,
+          "mean": 2.8015377691855305
+        },
+        "q0.5_ratio2": {
+          "groups_available": 1,
+          "mean": 2.7822712886328147
+        },
+        "q0_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 0.6807409945892047
+        },
+        "q0_ratio1": {
+          "groups_available": 1,
+          "mean": 1.98220331140945
+        },
+        "q0_ratio2": {
+          "groups_available": 1,
+          "mean": 1.9685022602622404
+        },
+        "q1_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 1.3727280386984155
+        },
+        "q1_ratio1": {
+          "groups_available": 1,
+          "mean": 3.959675933969989
+        },
+        "q1_ratio2": {
+          "groups_available": 1,
+          "mean": 3.932572887143934
+        },
+        "q2_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 2.0649436638606344
+        },
+        "q2_ratio1": {
+          "groups_available": 1,
+          "mean": 7.911770535350099
+        },
+        "q2_ratio2": {
+          "groups_available": 1,
+          "mean": 7.858028405067583
+        },
+        "return_slope": {
+          "groups_available": 1,
+          "mean": 0.01789940546432394
+        }
+      },
+      "gates": {
+        "all_three": 0,
+        "cells": 16,
+        "count": 16,
+        "groups": 3,
+        "long_all_three": 0,
+        "long_cells": 10,
+        "no_pairs": 2,
+        "resolution": 16,
+        "small": 0,
+        "small_count": 0
+      },
+      "groups": 3
+    },
+    "HELD|0.4": {
+      "aggregate": {
+        "block_sd_1": {
+          "groups_available": 3,
+          "mean": 0.0001452908537811857
+        },
+        "block_sd_16": {
+          "groups_available": 3,
+          "mean": 0.00118743422398417
+        },
+        "block_sd_2": {
+          "groups_available": 3,
+          "mean": 0.0001231880154461015
+        },
+        "block_sd_32": {
+          "groups_available": 1,
+          "mean": 0.00610557263687979
+        },
+        "block_sd_4": {
+          "groups_available": 3,
+          "mean": 0.00030996963230715114
+        },
+        "block_sd_8": {
+          "groups_available": 3,
+          "mean": 0.0003563283788780405
+        },
+        "empirical_mae": {
+          "groups_available": 1,
+          "mean": 0.0011914998090499784
+        },
+        "gaussian_mae": {
+          "groups_available": 1,
+          "mean": 0.28839328040656587
+        },
+        "hits_1": {
+          "groups_available": 3,
+          "mean": 435540.0
+        },
+        "hits_16": {
+          "groups_available": 3,
+          "mean": 42026.333333333336
+        },
+        "hits_2": {
+          "groups_available": 3,
+          "mean": 290168.6666666667
+        },
+        "hits_32": {
+          "groups_available": 1,
+          "mean": 24214.0
+        },
+        "hits_4": {
+          "groups_available": 3,
+          "mean": 173999.33333333334
+        },
+        "hits_8": {
+          "groups_available": 3,
+          "mean": 84599.33333333333
+        },
+        "msd_alpha": {
+          "groups_available": 1,
+          "mean": 0.15463936692406807
+        },
+        "p_1": {
+          "groups_available": 3,
+          "mean": 0.9991070466636027
+        },
+        "p_16": {
+          "groups_available": 3,
+          "mean": 0.9979868180300749
+        },
+        "p_2": {
+          "groups_available": 3,
+          "mean": 0.9990506322474656
+        },
+        "p_32": {
+          "groups_available": 1,
+          "mean": 0.9927839278392784
+        },
+        "p_4": {
+          "groups_available": 3,
+          "mean": 0.9988061810982504
+        },
+        "p_8": {
+          "groups_available": 3,
+          "mean": 0.9984839237066981
+        },
+        "pairs_1": {
+          "groups_available": 3,
+          "mean": 435937.3333333333
+        },
+        "pairs_16": {
+          "groups_available": 3,
+          "mean": 42121.333333333336
+        },
+        "pairs_2": {
+          "groups_available": 3,
+          "mean": 290450.0
+        },
+        "pairs_32": {
+          "groups_available": 1,
+          "mean": 24390.0
+        },
+        "pairs_4": {
+          "groups_available": 3,
+          "mean": 174208.33333333334
+        },
+        "pairs_8": {
+          "groups_available": 3,
+          "mean": 84741.33333333333
+        },
+        "power_gaussian_mae": {
+          "groups_available": 1,
+          "mean": 0.0029657665367219255
+        },
+        "prefix_alpha": {
+          "groups_available": 1,
+          "mean": 0.24953810469512058
+        },
+        "q0.5_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 1.0381754603433375
+        },
+        "q0.5_ratio1": {
+          "groups_available": 1,
+          "mean": 2.8252426438959106
+        },
+        "q0.5_ratio2": {
+          "groups_available": 1,
+          "mean": 2.8228772554126635
+        },
+        "q0_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 0.6916730253668745
+        },
+        "q0_ratio1": {
+          "groups_available": 1,
+          "mean": 1.9978819445508302
+        },
+        "q0_ratio2": {
+          "groups_available": 1,
+          "mean": 1.9962261220331534
+        },
+        "q1_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 1.3846819479938097
+        },
+        "q1_ratio1": {
+          "groups_available": 1,
+          "mean": 3.995244305034745
+        },
+        "q1_ratio2": {
+          "groups_available": 1,
+          "mean": 3.9918674977005444
+        },
+        "q2_marginality_logloss": {
+          "groups_available": 1,
+          "mean": 2.077718472439145
+        },
+        "q2_ratio1": {
+          "groups_available": 1,
+          "mean": 7.98965710849601
+        },
+        "q2_ratio2": {
+          "groups_available": 1,
+          "mean": 7.982798994096559
+        },
+        "return_slope": {
+          "groups_available": 1,
+          "mean": 0.0021343065099119476
+        }
+      },
+      "gates": {
+        "all_three": 0,
+        "cells": 16,
+        "count": 16,
+        "groups": 3,
+        "long_all_three": 0,
+        "long_cells": 10,
+        "no_pairs": 2,
+        "resolution": 16,
+        "small": 0,
+        "small_count": 0
+      },
+      "groups": 3
+    }
+  }
+}

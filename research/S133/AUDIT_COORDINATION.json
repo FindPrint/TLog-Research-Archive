@@ -1,0 +1,13 @@
+{
+  "campaign": "S133",
+  "parent": "db319aee4369965e2c9a6a130b1bc5a3d220c068",
+  "monolith_sha256": "6f022d1f9b4152a7476b99f6595702e4814e49656b646dfe536c37bd0e2827ca",
+  "monolith_changed": false,
+  "A": {"audit_assertions": 5715, "replays_exact": 3, "scope": "finite conditional theorem and numerical synthetic witnesses"},
+  "B": {"audit_assertions": 825, "cross_review_assertions": 936, "independent_aggregate_cells": 144, "physical_data_raw_redistributed": false, "qualified_for_marginality": false},
+  "C": {"audit_assertions": 1112739, "parity_assertions": 633, "cross_review_assertions": 328855, "cross_review_parity_assertions": 194, "replays_exact": 5, "gates": "2/3"},
+  "D": {"audit_assertions": 114545, "catalogue_moment_checks": 1200, "cross_review_assertions": 60581, "F3_spot_exact": 16, "replays_exact": 7, "gates": "1/4"},
+  "E": {"author_audit_counter": 28320, "cross_review_assertions": 49666, "independent_integrals": 5600, "cases": 5040, "source_physical_zip_unavailable": true},
+  "scope": "no physical universality, no automatic diagnosis, no observed causal guarantee; all original negative findings retained; real physical B aggregate only, synthetic detailed private evidence",
+  "review_note": "Numerical audits and code replay validate specified computations, not the truth of external physical assumptions."
+}

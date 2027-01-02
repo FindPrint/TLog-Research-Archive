@@ -1,0 +1,87 @@
+{
+  "aliases": {
+    "gap": {
+      "fixed_overlap": 30,
+      "free_overlap": 48,
+      "guaranteed": 30,
+      "n": 60
+    },
+    "small_s": {
+      "fixed_overlap": 75,
+      "free_overlap": 115,
+      "guaranteed": 60,
+      "n": 120
+    }
+  },
+  "bands": {
+    "hidden_violations": 130,
+    "mono": {
+      "certified": 274,
+      "width_mean": 0.7094974641000292
+    },
+    "n": 288,
+    "sharp": {
+      "certified": 283,
+      "width_mean": 0.24289573130660097
+    },
+    "simple": {
+      "certified": 268,
+      "width_mean": 0.8528841236008768
+    }
+  },
+  "coupled": {
+    "nominal": {
+      "CDF": 984,
+      "P": 984,
+      "shell": 480,
+      "weights_CDF": 492,
+      "weights_P": 492,
+      "weights_P_multiplier": 492
+    },
+    "stress": {
+      "CDF": 984,
+      "CDF_viol": 257,
+      "P": 984,
+      "P_viol": 683,
+      "shell": 480,
+      "shell_viol": 311,
+      "weights_CDF": 492,
+      "weights_CDF_viol": 279,
+      "weights_P": 492,
+      "weights_P_multiplier": 492,
+      "weights_P_multiplier_viol": 317,
+      "weights_P_viol": 334
+    }
+  },
+  "gates": {
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": "DESCRIPTIVE",
+    "spatial": true
+  },
+  "iid": {
+    "correlated": {
+      "covered": 0,
+      "delta": 0.1438629633125853,
+      "groups": 512
+    },
+    "iid": {
+      "covered": 512,
+      "delta": 0.1438629633125853,
+      "groups": 512
+    }
+  },
+  "spatial": {
+    "nominal": {
+      "n": 252,
+      "violations": 0,
+      "violations_true_alpha": 0
+    },
+    "stress": {
+      "n": 252,
+      "violations": 8,
+      "violations_true_alpha": 0
+    }
+  }
+}

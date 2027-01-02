@@ -1,0 +1,48 @@
+{
+  "certified_finite_sign": {
+    "mono": 274,
+    "sharp": 283,
+    "simple": 268
+  },
+  "checks": {
+    "D_beta_alias": 1,
+    "actual_alpha": 24,
+    "alias_diff": 180,
+    "alias_free_overlap": 180,
+    "alias_overlap": 180,
+    "aliases": 1,
+    "bands": 1,
+    "coupled_groups": 1,
+    "factor_two_witness": 1,
+    "interior_min": 83,
+    "left_min": 723,
+    "max_root": 288,
+    "monotone": 288,
+    "numeric_opt_checks": 288,
+    "probability": 48,
+    "right_min": 922,
+    "sandwich_counts": 24,
+    "sharp_witness": 288,
+    "simple": 288,
+    "spatial_bad": 24,
+    "spatial_groups": 1,
+    "spatial_observed": 24,
+    "spatial_pass": 504,
+    "spatial_repaired": 504,
+    "spatial_sandwich": 504,
+    "spatial_triangle": 24,
+    "spatial_true": 24,
+    "transport_abstention": 1,
+    "witness_support": 288,
+    "zero_monotonic": 4,
+    "zero_rate": 4
+  },
+  "independent_transport_s_interval": [
+    -0.21052631578947345,
+    0.1904761904761907
+  ],
+  "interior_band_min_count": 83,
+  "sharp_max_independent_error": 2.4180310531640714e-13,
+  "source_sha": "56e11caf7d35bab98a137bf9019f02d2c2b7590b7de4d681a95beee2da39cac6",
+  "total": 5715
+}

@@ -1,0 +1,1 @@
+Premier calcul achevé jusqu'à la sérialisation, mais JSON a refusé un entier numpy dans les compteurs de garde. Aucun résultat intermédiaire consulté ou sauvegardé. Conversion explicite des compteurs en int natif, sans modification des données, seuils ou métriques. Rejeu complet ensuite.

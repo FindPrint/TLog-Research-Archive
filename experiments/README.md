@@ -1,3 +1,7 @@
+# S133 — Marginalité conditionnelle et mesure physique
+
+S133 établit des bornes de localisation du retour et du rapport de moments, ainsi que les inversions dues aux fenêtres spectrales. Sur de nouvelles acquisitions colloïdales réelles 3D, aucun profil réservé ne satisfait la qualification de marginalité. Les bancs des 29 estimateurs et 63 combinaisons distinguent acquisition complémentaire et redondance, et explicitent les limites des MC. Le monolithe V3.6.6 demeure inchangé. [Rapport](../research/S133/README_S133.md) · [Archives](../research/S133/ASSETS.md).
+
 # S132 — Atlas des références conditionnelles
 
 S132 dérive les références critiques canoniques R=pa/(p−2) et leur coïncidence conditionnelle avec les moments de retour. Les bancs 29 estimateurs et MC mettent en évidence les alias, la criticité rare et la dépendance à la qualification de l’acquisition. Les mesures colloïdales réelles ne satisfont pas la garde asymptotique requise ; D2 rétrospectif mesure l'influence de la taille de boîte sans confirmer la marginalité ; cinq sources primaires de tricriticité documentées, pas de validation universelle. V3.6.6 candidate logicielle clarifie les portées C9–MC–C10, 393/393 tests complets, sans nouvelle loi ni changement des décisions historiques. [Rapport](../research/S132/README_S132.md) · [Archives](../research/S132/ASSETS.md).
