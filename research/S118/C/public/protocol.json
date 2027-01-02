@@ -1,0 +1,20 @@
+{
+  "scope":"S118-C controlled synthetic vibration, not physical CWRU validation",
+  "seed":1180301,
+  "monolith_sha256":"4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+  "groups_dev":32,
+  "groups_held":32,
+  "paired_states":[0,1],
+  "sample_rate_hz":2048,
+  "profiles":{"Fast":256,"Robust":512},
+  "axes":{"clock":"simulator dt=1/2048 s","target":"externally assigned fault actuator state, not computed from acceleration","controls":["rotation speed","load"],"flux":["primary A","redundant R independent noise same projection","complementary C distinct projection"]},
+  "fault_mechanisms":["outer-order impulses","inner-order impulses"],
+  "instrument_context":["ordinary","interfering impulses"],
+  "features":{"SOUND":["RMS","crest","kurtosis","centroid","HF fraction"],"PHYS":["SOUND","shaft power fraction","harmonic power fraction","fault-order envelope fraction","skew","peak-to-peak","lag1"],"EST":"29 qualified raw values and availability, categorical one-hot; C2/C3/C5/C6 families","SIGNED":"all numeric paired differences and signs, no average or reorientation"},
+  "models":{"LR":"logistic L2 C=1","ET":"ExtraTrees 120 trees min_samples_leaf=3, seed fixed"},
+  "comparisons":["PHYS29 vs PHYS primary","PHYS29 vs PHYS29 redundant/complementary at same two-sensor cost","SIGNED vs two-sensor PHYS29","C2/C3/C5/C6 and all six pairs vs PHYS"],
+  "primary_gates":"For each profile and each primary contrast, joint two-model positive Brier gain with two-sided 99% paired whole-group bootstrap CI lower bound >0; no post-hoc selection. Descriptive family/field tables only.",
+  "bootstrap":2000,
+  "threshold_Q2":"DEV-only median absolute actuator gain per mechanism, nearest half evaluated descriptively; not a physical bifurcation",
+  "no_claim":"No universal reference4, clinical or predictive-industrial certification; no real recordings redistributed; CWRU not confirmatory due unknown bearing identity and licensing."
+}

@@ -1,0 +1,31 @@
+{
+  "checks": 12,
+  "monolith_sha256": "4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+  "notes": "Same observation deliberately supplied in coarse/robust coordinates as logical completeness gate. No double likelihood, no claims of independence, not integrated Fast scheduler.",
+  "status": "CLI_ACTUAL_ENTRYPOINT_COMPLETE",
+  "views": {
+    "full": {
+      "complete": [
+        "h0"
+      ],
+      "mc_missed": [
+        "h0"
+      ],
+      "retained": [
+        "h0"
+      ],
+      "status": "CONDITIONAL_SINGLETON_NOT_CERTIFIED"
+    },
+    "partial": {
+      "complete": [],
+      "mc_missed": [
+        "h0"
+      ],
+      "retained": [
+        "h0",
+        "h3"
+      ],
+      "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+    }
+  }
+}

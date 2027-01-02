@@ -1,0 +1,33 @@
+{
+  "aggregates": {
+    "alpha_off": {
+      "empty": 4,
+      "exact_count": 1692,
+      "spend": 7602335,
+      "worlds": 12
+    },
+    "hidden_common": {
+      "empty": 9,
+      "exact_count": 724,
+      "spend": 6797974,
+      "worlds": 12
+    },
+    "nominal": {
+      "empty": 0,
+      "exact_count": 15930,
+      "spend": 61638215,
+      "worlds": 96
+    },
+    "support_off": {
+      "empty": 11,
+      "exact_count": 1,
+      "spend": 8554187,
+      "worlds": 12
+    }
+  },
+  "all_high_budget_endpoint_costs_and_sets_match": true,
+  "checked_states": 11520,
+  "held_worlds": 132,
+  "independent_assertions": 11806,
+  "method": "Full ring cosine spectrum; independent partial-index tail, fresh reserve replay, full-view budget proof; no reliance on Fast scheduler order once every surviving state is refined"
+}

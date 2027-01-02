@@ -1,0 +1,54 @@
+{
+  "all_exact": true,
+  "artifacts": [
+    {
+      "file": "results.json",
+      "identical": true,
+      "sha256": "16bfa80712615327905d2b4343b87f227cca4a0c7606262555f8ce030d945b90",
+      "size": 230006
+    },
+    {
+      "file": "cells.json.gz",
+      "identical": true,
+      "sha256": "f992c24f17f9a2f00db66a67d843d09006174f4245023661a432bea390a1dbbd",
+      "size": 378538
+    },
+    {
+      "file": "predictions.json.gz",
+      "identical": true,
+      "sha256": "ebc3926ed29d3894f4a76629b0aa672a97840577224f4a007291437f2ef4e7aa",
+      "size": 69215
+    },
+    {
+      "file": "individual_results.json",
+      "identical": true,
+      "sha256": "9f3fc79a148f987e5a9e3f8ba9a9205b2b55bd80a6d33949769d23463fb60b65",
+      "size": 25298
+    }
+  ],
+  "checks": {
+    "29_unique": 768,
+    "64_held_predictions": 84,
+    "common_controls": 64,
+    "computed_brier": 84,
+    "correct_sample_count": 256,
+    "groups": 1,
+    "held_only": 5376,
+    "paired": 64,
+    "prediction_key_unique": 5376,
+    "q4_counts": 174,
+    "quadrant_counts": 1682,
+    "split": 64,
+    "three_flux": 256,
+    "typed_numeric_or_category": 22272,
+    "valid_probability": 5376,
+    "valid_sha256": 768
+  },
+  "environment": {
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "raw_CWRU_not_included": true
+}

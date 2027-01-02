@@ -1,3 +1,7 @@
+# S118 — disponibilité
+
+Simulations externes et dérivés numériques synthétiques dans l'archive. Qualification CWRU : accès réel constaté, indépendance et droits de redistribution non vérifiés ; aucune valeur analysée ni fichier redistribué. Simulation-tlog épinglé et audité sans redistribuer les notebooks. [Rapport S118](research/S118/README_S118.md) · [Archives](research/S118/ASSETS.md).
+
 # S117 — disponibilité
 
 Source réelle FRAP référencée; données brutes tierces non redistribuées. Agrégats et scripts publics, mesures synthétiques détaillées dans le ZIP. [Rapport S117](research/S117/README_S117.md) · [Archives](research/S117/ASSETS.md).

@@ -1,0 +1,1318 @@
+{
+  "Q3_interventional_and_context": {
+    "declared_XZ_slope_median": 0.8667238598451101,
+    "negative_context_median": -0.8827429460953067,
+    "null_collider_conditioned_median": -0.45674040456325676,
+    "null_unconditional_median": 0.006735407918932344,
+    "permuted_XZ_slope_median": -0.09963026111621863,
+    "pooled_slope_median": 0.12161263974810341,
+    "positive_context_median": 0.917520381793971
+  },
+  "Q4": {
+    "by_mode": {
+      "CTX": {
+        "category_changed": 2,
+        "category_unchanged": 46,
+        "down": 54,
+        "flow_with_opposed_fields": 18,
+        "new_vs_old_disagreement": 122,
+        "numeric_comparable": 1104,
+        "old_proxy_flag": 29,
+        "unavailable": 240,
+        "up": 47,
+        "within_null_threshold": 1003
+      },
+      "EXT": {
+        "category_changed": 1,
+        "category_unchanged": 47,
+        "down": 89,
+        "flow_with_opposed_fields": 30,
+        "new_vs_old_disagreement": 236,
+        "numeric_comparable": 1104,
+        "old_proxy_flag": 145,
+        "unavailable": 240,
+        "up": 68,
+        "within_null_threshold": 947
+      },
+      "I_CTX": {
+        "category_changed": 2,
+        "category_unchanged": 46,
+        "down": 54,
+        "flow_with_opposed_fields": 18,
+        "new_vs_old_disagreement": 122,
+        "numeric_comparable": 1104,
+        "old_proxy_flag": 29,
+        "unavailable": 240,
+        "up": 47,
+        "within_null_threshold": 1003
+      },
+      "I_EXT": {
+        "category_changed": 1,
+        "category_unchanged": 47,
+        "down": 89,
+        "flow_with_opposed_fields": 30,
+        "new_vs_old_disagreement": 236,
+        "numeric_comparable": 1104,
+        "old_proxy_flag": 145,
+        "unavailable": 240,
+        "up": 68,
+        "within_null_threshold": 947
+      },
+      "I_PH": {
+        "category_changed": 9,
+        "category_unchanged": 39,
+        "down": 156,
+        "flow_with_opposed_fields": 30,
+        "new_vs_old_disagreement": 318,
+        "numeric_comparable": 1083,
+        "old_proxy_flag": 290,
+        "unavailable": 261,
+        "up": 78,
+        "within_null_threshold": 849
+      },
+      "NULL": {
+        "category_changed": 2,
+        "category_unchanged": 46,
+        "down": 58,
+        "flow_with_opposed_fields": 18,
+        "new_vs_old_disagreement": 184,
+        "numeric_comparable": 1104,
+        "old_proxy_flag": 145,
+        "unavailable": 240,
+        "up": 45,
+        "within_null_threshold": 1001
+      },
+      "PH": {
+        "category_changed": 9,
+        "category_unchanged": 39,
+        "down": 156,
+        "flow_with_opposed_fields": 30,
+        "new_vs_old_disagreement": 318,
+        "numeric_comparable": 1083,
+        "old_proxy_flag": 290,
+        "unavailable": 261,
+        "up": 78,
+        "within_null_threshold": 849
+      }
+    },
+    "field_threshold": {
+      "X_BoxCounting": 0.16091855722161427,
+      "X_CorrelationD2": 0.8570249122429772,
+      "X_DFA_Dim": 0.4952879466601381,
+      "X_FisherInfo": 0.9941809634872838,
+      "X_GraphDimension": 0.2617035624447852,
+      "X_Higuchi": 0.07434159393675743,
+      "X_Hurst": 0.4952879466601381,
+      "X_HurstRS_Raw": 0.40219488516866814,
+      "X_InformationD1": 1.3549159691272972,
+      "X_Katz": 0.030245576105274948,
+      "X_LZ76_Witness": 0.23270677086338185,
+      "X_LevinaBickel": 2.0095014852886366,
+      "X_LocalPCA": 1.0,
+      "X_MFA_Dim": null,
+      "X_MaxLyapunov": null,
+      "X_MultifractalDeltaAlpha": null,
+      "X_PCAIntrinsic95": 0.5538845314319556,
+      "X_PermutationEntropy": 0.06106664610578057,
+      "X_Petrosian": 0.015104245852312955,
+      "X_SampleEn": 1.3589461276007968,
+      "X_Sevcik": 0.06556125689717043,
+      "X_SingularityFmax": null,
+      "X_SpectralBeta": 1.3586475904024524,
+      "X_SpectralDimension": null,
+      "X_SpectralDimensionBruteInfo": 0.6793237952012262,
+      "X_SpectralR2": 0.29264618881595506,
+      "X_SpectralRegime": null,
+      "X_TwoNN": 3.881670683773331,
+      "X_VisibilityGraph": 0.5005765304904153,
+      "Y_BoxCounting": 0.19837203634387948,
+      "Y_CorrelationD2": 0.9647444216753553,
+      "Y_DFA_Dim": 0.6141427219295965,
+      "Y_FisherInfo": 1.0941454428579922,
+      "Y_GraphDimension": 0.22896750665630608,
+      "Y_Higuchi": 0.1565641936305839,
+      "Y_Hurst": 0.6141427219295965,
+      "Y_HurstRS_Raw": 0.3194624069291379,
+      "Y_InformationD1": 1.2277676401145428,
+      "Y_Katz": 0.03826313966810976,
+      "Y_LZ76_Witness": 0.23270677086338187,
+      "Y_LevinaBickel": 2.371737678419106,
+      "Y_LocalPCA": 1.0,
+      "Y_MFA_Dim": null,
+      "Y_MaxLyapunov": null,
+      "Y_MultifractalDeltaAlpha": null,
+      "Y_PCAIntrinsic95": 0.3553393384810911,
+      "Y_PermutationEntropy": 0.04888121279844418,
+      "Y_Petrosian": 0.011671317878980014,
+      "Y_SampleEn": 1.704345572376655,
+      "Y_Sevcik": 0.07007103232168972,
+      "Y_SingularityFmax": null,
+      "Y_SpectralBeta": 1.0906401573283755,
+      "Y_SpectralDimension": null,
+      "Y_SpectralDimensionBruteInfo": 0.5453200786641877,
+      "Y_SpectralR2": 0.3547977047355872,
+      "Y_SpectralRegime": null,
+      "Y_TwoNN": 2.9601515708429686,
+      "Y_VisibilityGraph": 0.6280159118994353
+    },
+    "old_threshold": {
+      "X": 0.4315908868447062,
+      "Y": 0.4591368539044276
+    },
+    "per_field": {
+      "X_BoxCounting": {
+        "down": 14,
+        "within_null_threshold": 154
+      },
+      "X_CorrelationD2": {
+        "down": 14,
+        "up": 28,
+        "within_null_threshold": 126
+      },
+      "X_DFA_Dim": {
+        "down": 14,
+        "up": 7,
+        "within_null_threshold": 147
+      },
+      "X_FisherInfo": {
+        "down": 7,
+        "up": 14,
+        "within_null_threshold": 147
+      },
+      "X_GraphDimension": {
+        "within_null_threshold": 168
+      },
+      "X_Higuchi": {
+        "down": 14,
+        "up": 7,
+        "within_null_threshold": 147
+      },
+      "X_Hurst": {
+        "down": 7,
+        "up": 14,
+        "within_null_threshold": 147
+      },
+      "X_HurstRS_Raw": {
+        "up": 7,
+        "within_null_threshold": 161
+      },
+      "X_InformationD1": {
+        "down": 14,
+        "up": 7,
+        "within_null_threshold": 147
+      },
+      "X_Katz": {
+        "down": 21,
+        "up": 7,
+        "within_null_threshold": 140
+      },
+      "X_LZ76_Witness": {
+        "down": 7,
+        "up": 35,
+        "within_null_threshold": 126
+      },
+      "X_LevinaBickel": {
+        "up": 7,
+        "within_null_threshold": 161
+      },
+      "X_LocalPCA": {
+        "within_null_threshold": 168
+      },
+      "X_MFA_Dim": {
+        "unavailable": 168
+      },
+      "X_MaxLyapunov": {
+        "unavailable": 168
+      },
+      "X_MultifractalDeltaAlpha": {
+        "unavailable": 168
+      },
+      "X_PCAIntrinsic95": {
+        "within_null_threshold": 168
+      },
+      "X_PermutationEntropy": {
+        "down": 7,
+        "within_null_threshold": 161
+      },
+      "X_Petrosian": {
+        "down": 14,
+        "within_null_threshold": 154
+      },
+      "X_SampleEn": {
+        "up": 7,
+        "within_null_threshold": 161
+      },
+      "X_Sevcik": {
+        "down": 28,
+        "up": 7,
+        "within_null_threshold": 133
+      },
+      "X_SingularityFmax": {
+        "unavailable": 168
+      },
+      "X_SpectralBeta": {
+        "up": 21,
+        "within_null_threshold": 147
+      },
+      "X_SpectralDimension": {
+        "unavailable": 168
+      },
+      "X_SpectralDimensionBruteInfo": {
+        "down": 21,
+        "within_null_threshold": 147
+      },
+      "X_SpectralR2": {
+        "down": 7,
+        "within_null_threshold": 161
+      },
+      "X_SpectralRegime": {
+        "category_unchanged": 168
+      },
+      "X_TwoNN": {
+        "up": 7,
+        "within_null_threshold": 161
+      },
+      "X_VisibilityGraph": {
+        "down": 14,
+        "up": 7,
+        "within_null_threshold": 147
+      },
+      "Y_BoxCounting": {
+        "down": 7,
+        "up": 34,
+        "within_null_threshold": 127
+      },
+      "Y_CorrelationD2": {
+        "down": 23,
+        "up": 17,
+        "within_null_threshold": 128
+      },
+      "Y_DFA_Dim": {
+        "down": 2,
+        "up": 14,
+        "within_null_threshold": 152
+      },
+      "Y_FisherInfo": {
+        "up": 2,
+        "within_null_threshold": 166
+      },
+      "Y_GraphDimension": {
+        "down": 21,
+        "unavailable": 6,
+        "up": 7,
+        "within_null_threshold": 134
+      },
+      "Y_Higuchi": {
+        "down": 49,
+        "up": 3,
+        "within_null_threshold": 116
+      },
+      "Y_Hurst": {
+        "down": 14,
+        "up": 2,
+        "within_null_threshold": 152
+      },
+      "Y_HurstRS_Raw": {
+        "down": 10,
+        "up": 30,
+        "within_null_threshold": 128
+      },
+      "Y_InformationD1": {
+        "down": 15,
+        "up": 5,
+        "within_null_threshold": 148
+      },
+      "Y_Katz": {
+        "down": 56,
+        "up": 4,
+        "within_null_threshold": 108
+      },
+      "Y_LZ76_Witness": {
+        "down": 17,
+        "up": 4,
+        "within_null_threshold": 147
+      },
+      "Y_LevinaBickel": {
+        "down": 1,
+        "up": 8,
+        "within_null_threshold": 159
+      },
+      "Y_LocalPCA": {
+        "unavailable": 36,
+        "within_null_threshold": 132
+      },
+      "Y_MFA_Dim": {
+        "unavailable": 168
+      },
+      "Y_MaxLyapunov": {
+        "unavailable": 168
+      },
+      "Y_MultifractalDeltaAlpha": {
+        "unavailable": 168
+      },
+      "Y_PCAIntrinsic95": {
+        "down": 41,
+        "up": 14,
+        "within_null_threshold": 113
+      },
+      "Y_PermutationEntropy": {
+        "down": 6,
+        "within_null_threshold": 162
+      },
+      "Y_Petrosian": {
+        "down": 40,
+        "up": 20,
+        "within_null_threshold": 108
+      },
+      "Y_SampleEn": {
+        "down": 5,
+        "within_null_threshold": 163
+      },
+      "Y_Sevcik": {
+        "down": 87,
+        "within_null_threshold": 81
+      },
+      "Y_SingularityFmax": {
+        "unavailable": 168
+      },
+      "Y_SpectralBeta": {
+        "down": 25,
+        "up": 22,
+        "within_null_threshold": 121
+      },
+      "Y_SpectralDimension": {
+        "unavailable": 168
+      },
+      "Y_SpectralDimensionBruteInfo": {
+        "down": 22,
+        "up": 25,
+        "within_null_threshold": 121
+      },
+      "Y_SpectralR2": {
+        "down": 8,
+        "up": 17,
+        "within_null_threshold": 143
+      },
+      "Y_SpectralRegime": {
+        "category_changed": 26,
+        "category_unchanged": 142
+      },
+      "Y_TwoNN": {
+        "down": 3,
+        "up": 19,
+        "within_null_threshold": 146
+      },
+      "Y_VisibilityGraph": {
+        "down": 1,
+        "up": 2,
+        "within_null_threshold": 165
+      }
+    }
+  },
+  "alias_exclusive_accuracy_ceiling_balanced_pair": 0.5,
+  "batteries_requested": 1344,
+  "batteries_unique": 336,
+  "checks": {
+    "all_29_observational_exact_pair": 144,
+    "paired_system_and_instrument_ctx": 48,
+    "transversal_permutation": 48
+  },
+  "core_sha256": "4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+  "dev_groups": 24,
+  "fields_requested": 38976,
+  "held_groups": 24,
+  "max_transversal_permutation_error": 4.440892098500626e-16,
+  "protocol_sha256": "8e191951540721137f9c35ef35022de220dda87adbc3215b0a0bdc93be3494ac",
+  "s116_code_sha256": "d7c448159aa7f82fc566333896c6ac003342fb8f71b7ea2e5d96be661ae0d7dd",
+  "scores": {
+    "Q1": {
+      "ET": {
+        "calibration_brier_all_variants": {
+          "BASE": 0.07315858447225203,
+          "C2": 0.073881073629642,
+          "C2+C3": 0.07336083253482133,
+          "C2+C3+C5": 0.0733826304643985,
+          "C2+C3+C5+C6": 0.07313838740016096,
+          "C2+C3+C6": 0.07271251820575701,
+          "C2+C5": 0.07397241608128453,
+          "C2+C5+C6": 0.07317084305264868,
+          "C2+C6": 0.07319118783012546,
+          "C3": 0.07252538020532806,
+          "C3+C5": 0.07347515652530956,
+          "C3+C5+C6": 0.07360962083220153,
+          "C3+C6": 0.0742227920440508,
+          "C5": 0.07347569563294172,
+          "C5+C6": 0.07424424887930639,
+          "C6": 0.07326394316213279,
+          "IND_BoxCounting": 0.07272599053624014,
+          "IND_CorrelationD2": 0.07301933444276147,
+          "IND_DFA_Dim": 0.07321736392220372,
+          "IND_FisherInfo": 0.07331343898753284,
+          "IND_GraphDimension": 0.07427230201718171,
+          "IND_Higuchi": 0.07309643803810587,
+          "IND_Hurst": 0.07334852155948979,
+          "IND_HurstRS_Raw": 0.07307145140990838,
+          "IND_InformationD1": 0.07305517095256794,
+          "IND_Katz": 0.07310716188628022,
+          "IND_LZ76_Witness": 0.07328814233949409,
+          "IND_LevinaBickel": 0.07309123039897795,
+          "IND_LocalPCA": 0.07291220523246708,
+          "IND_MFA_Dim": 0.07315858447225203,
+          "IND_MaxLyapunov": 0.07315858447225203,
+          "IND_MultifractalDeltaAlpha": 0.07315858447225203,
+          "IND_PCAIntrinsic95": 0.07307153956960388,
+          "IND_PermutationEntropy": 0.07306923118277983,
+          "IND_Petrosian": 0.07302902456193705,
+          "IND_SampleEn": 0.07308397234942879,
+          "IND_Sevcik": 0.07402419148178659,
+          "IND_SingularityFmax": 0.07315858447225203,
+          "IND_SpectralBeta": 0.07317654134782427,
+          "IND_SpectralDimension": 0.0734196308008157,
+          "IND_SpectralDimensionBruteInfo": 0.07319682741441484,
+          "IND_SpectralR2": 0.07308945567159156,
+          "IND_SpectralRegime": 0.07285843568293926,
+          "IND_TwoNN": 0.0732218204793905,
+          "IND_VisibilityGraph": 0.0731719488933346,
+          "TRANS_BASE": 0.07264562515848096
+        },
+        "forbidden_target_copy_brier": 0.0,
+        "held": {
+          "BASE": {
+            "Brier": 0.07241599359715882,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.07259809142087342,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          },
+          "C3": {
+            "Brier": 0.07226927176802089,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          },
+          "TRANS_BASE": {
+            "Brier": 0.07494440124480231,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          }
+        },
+        "selected_on_DEV": "C3"
+      },
+      "LR": {
+        "calibration_brier_all_variants": {
+          "BASE": 0.088451504487734,
+          "C2": 0.08081425198043046,
+          "C2+C3": 0.08091612875678846,
+          "C2+C3+C5": 0.07832994732756574,
+          "C2+C3+C5+C6": 0.07724896107700392,
+          "C2+C3+C6": 0.07671117877585587,
+          "C2+C5": 0.07905057729334118,
+          "C2+C5+C6": 0.07837735775722199,
+          "C2+C6": 0.07671525043237502,
+          "C3": 0.09070390276683919,
+          "C3+C5": 0.08166132023268531,
+          "C3+C5+C6": 0.08299069691237003,
+          "C3+C6": 0.08520753067224748,
+          "C5": 0.08200175872854516,
+          "C5+C6": 0.08494591887719695,
+          "C6": 0.08513873186778993,
+          "IND_BoxCounting": 0.08211869871389475,
+          "IND_CorrelationD2": 0.09368813617917679,
+          "IND_DFA_Dim": 0.09057339196259985,
+          "IND_FisherInfo": 0.08765305738421914,
+          "IND_GraphDimension": 0.08305124269699037,
+          "IND_Higuchi": 0.08734888259112347,
+          "IND_Hurst": 0.09057339196259985,
+          "IND_HurstRS_Raw": 0.08822320485103917,
+          "IND_InformationD1": 0.08865050473378679,
+          "IND_Katz": 0.08797520834806785,
+          "IND_LZ76_Witness": 0.08802063952301672,
+          "IND_LevinaBickel": 0.08901897220488772,
+          "IND_LocalPCA": 0.08887313665374315,
+          "IND_MFA_Dim": 0.088451504487734,
+          "IND_MaxLyapunov": 0.088451504487734,
+          "IND_MultifractalDeltaAlpha": 0.088451504487734,
+          "IND_PCAIntrinsic95": 0.08379537442890442,
+          "IND_PermutationEntropy": 0.08706750163292588,
+          "IND_Petrosian": 0.08701647907642217,
+          "IND_SampleEn": 0.08806976823422841,
+          "IND_Sevcik": 0.08829315086614661,
+          "IND_SingularityFmax": 0.088451504487734,
+          "IND_SpectralBeta": 0.08592019277149239,
+          "IND_SpectralDimension": 0.08815058677503045,
+          "IND_SpectralDimensionBruteInfo": 0.08592019277149239,
+          "IND_SpectralR2": 0.08686925723017705,
+          "IND_SpectralRegime": 0.08755049267861995,
+          "IND_TwoNN": 0.08835473920056026,
+          "IND_VisibilityGraph": 0.0881858441723967,
+          "TRANS_BASE": 0.09177774138744667
+        },
+        "forbidden_target_copy_brier": 0.0,
+        "held": {
+          "BASE": {
+            "Brier": 0.08467000389735792,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.0808920684960643,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          },
+          "C2+C3+C6": {
+            "Brier": 0.08354733314684987,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          },
+          "TRANS_BASE": {
+            "Brier": 0.0917041150272701,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          }
+        },
+        "selected_on_DEV": "C2+C3+C6"
+      }
+    },
+    "Q1_observed": {
+      "ET": {
+        "calibration_brier_all_variants": {
+          "BASE": 0.006891264618033059,
+          "C2": 0.00992443196069764,
+          "C2+C3": 0.007549168329596225,
+          "C2+C3+C5": 0.007847621434279733,
+          "C2+C3+C5+C6": 0.0071900579273127905,
+          "C2+C3+C6": 0.0051249364142978635,
+          "C2+C5": 0.010155910102963142,
+          "C2+C5+C6": 0.007027569568874181,
+          "C2+C6": 0.006871838816958664,
+          "C3": 0.004359847209076259,
+          "C3+C5": 0.008689978207925038,
+          "C3+C5+C6": 0.008566591409525948,
+          "C3+C6": 0.011479014591741124,
+          "C5": 0.007809177260417231,
+          "C5+C6": 0.011310560328525428,
+          "C6": 0.007655781411336861,
+          "IND_BoxCounting": 0.005468079169084964,
+          "IND_CorrelationD2": 0.006361391236181973,
+          "IND_DFA_Dim": 0.006915107586726821,
+          "IND_FisherInfo": 0.007284894121545778,
+          "IND_GraphDimension": 0.010602404623907269,
+          "IND_Higuchi": 0.006684337797619051,
+          "IND_Hurst": 0.007709510758461785,
+          "IND_HurstRS_Raw": 0.006580193099478549,
+          "IND_InformationD1": 0.006515071270116847,
+          "IND_Katz": 0.006764094180372213,
+          "IND_LZ76_Witness": 0.007481834049964233,
+          "IND_LevinaBickel": 0.006660333228446805,
+          "IND_LocalPCA": 0.005758866268688359,
+          "IND_MFA_Dim": 0.006891264618033059,
+          "IND_MaxLyapunov": 0.006891264618033059,
+          "IND_MultifractalDeltaAlpha": 0.006891264618033059,
+          "IND_PCAIntrinsic95": 0.006574153424390591,
+          "IND_PermutationEntropy": 0.006612140696845871,
+          "IND_Petrosian": 0.006455632346978143,
+          "IND_SampleEn": 0.006630276857560152,
+          "IND_Sevcik": 0.010279767599003885,
+          "IND_SingularityFmax": 0.006891264618033059,
+          "IND_SpectralBeta": 0.007024127276572008,
+          "IND_SpectralDimension": 0.00788010154872134,
+          "IND_SpectralDimensionBruteInfo": 0.007077868003393486,
+          "IND_SpectralR2": 0.00663887006625567,
+          "IND_SpectralRegime": 0.005702095906360232,
+          "IND_TwoNN": 0.007031081721089558,
+          "IND_VisibilityGraph": 0.0069978685608668035,
+          "TRANS_BASE": 0.005328605302281299
+        },
+        "forbidden_target_copy_brier": 0.0,
+        "held": {
+          "BASE": {
+            "Brier": 0.0038356557375416535,
+            "accuracy": 1.0,
+            "max_alias_probability_difference": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.004712845103284646,
+            "accuracy": 1.0,
+            "max_alias_probability_difference": 0.0
+          },
+          "C3": {
+            "Brier": 0.003206460876761419,
+            "accuracy": 1.0,
+            "max_alias_probability_difference": 0.0
+          },
+          "TRANS_BASE": {
+            "Brier": 0.013975390897995552,
+            "accuracy": 0.9880952380952381,
+            "max_alias_probability_difference": 0.0
+          }
+        },
+        "selected_on_DEV": "C3"
+      },
+      "LR": {
+        "calibration_brier_all_variants": {
+          "BASE": 0.05015066029969817,
+          "C2": 0.023567524863016887,
+          "C2+C3": 0.026913640393272237,
+          "C2+C3+C5": 0.016972273196243098,
+          "C2+C3+C5+C6": 0.0141383657631956,
+          "C2+C3+C6": 0.015682963822043268,
+          "C2+C5": 0.017885139660355178,
+          "C2+C5+C6": 0.01627648115907652,
+          "C2+C6": 0.015248135218117301,
+          "C3": 0.06445282272948667,
+          "C3+C5": 0.03446904974562194,
+          "C3+C5+C6": 0.03791393474288553,
+          "C3+C6": 0.044157169395899434,
+          "C5": 0.03620334721785728,
+          "C5+C6": 0.046238946830320315,
+          "C6": 0.0449106394913491,
+          "IND_BoxCounting": 0.03089341008173254,
+          "IND_CorrelationD2": 0.07163771183966602,
+          "IND_DFA_Dim": 0.057499180633023284,
+          "IND_FisherInfo": 0.048177832619482865,
+          "IND_GraphDimension": 0.03601017148704634,
+          "IND_Higuchi": 0.048714563258197625,
+          "IND_Hurst": 0.057499180633023284,
+          "IND_HurstRS_Raw": 0.04954376478199331,
+          "IND_InformationD1": 0.05142360074178641,
+          "IND_Katz": 0.049286566018164044,
+          "IND_LZ76_Witness": 0.05193163411674029,
+          "IND_LevinaBickel": 0.05221346043098236,
+          "IND_LocalPCA": 0.054703395138369894,
+          "IND_MFA_Dim": 0.05015066029969817,
+          "IND_MaxLyapunov": 0.05015066029969817,
+          "IND_MultifractalDeltaAlpha": 0.05015066029969817,
+          "IND_PCAIntrinsic95": 0.039266581638742956,
+          "IND_PermutationEntropy": 0.04779673592643623,
+          "IND_Petrosian": 0.04735363685352217,
+          "IND_SampleEn": 0.04877585178512801,
+          "IND_Sevcik": 0.04894717228540608,
+          "IND_SingularityFmax": 0.05015066029969817,
+          "IND_SpectralBeta": 0.043224960602612036,
+          "IND_SpectralDimension": 0.04911674674849275,
+          "IND_SpectralDimensionBruteInfo": 0.043224960602612016,
+          "IND_SpectralR2": 0.04624628537546682,
+          "IND_SpectralRegime": 0.04722025829036815,
+          "IND_TwoNN": 0.050694285055181025,
+          "IND_VisibilityGraph": 0.05004092583454605,
+          "TRANS_BASE": 0.06780467896565635
+        },
+        "forbidden_target_copy_brier": 0.0,
+        "held": {
+          "BASE": {
+            "Brier": 0.04242943918494048,
+            "accuracy": 0.9880952380952381,
+            "max_alias_probability_difference": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.0159664114040453,
+            "accuracy": 1.0,
+            "max_alias_probability_difference": 0.0
+          },
+          "TRANS_BASE": {
+            "Brier": 0.06577312378739657,
+            "accuracy": 0.9285714285714286,
+            "max_alias_probability_difference": 0.0
+          }
+        },
+        "selected_on_DEV": "C2+C3+C5+C6"
+      }
+    },
+    "Q2": {
+      "ET": {
+        "calibration_brier_all_variants": {
+          "BASE": 0.07226825677725958,
+          "C2": 0.07167582497176077,
+          "C2+C3": 0.07170842673691603,
+          "C2+C3+C5": 0.07164551729191904,
+          "C2+C3+C5+C6": 0.07197130553713715,
+          "C2+C3+C6": 0.07179640053475611,
+          "C2+C5": 0.07193996190947548,
+          "C2+C5+C6": 0.07185776780020044,
+          "C2+C6": 0.07175228274735716,
+          "C3": 0.07264400960954301,
+          "C3+C5": 0.07253122861144293,
+          "C3+C5+C6": 0.07285661085632893,
+          "C3+C6": 0.07258300416572465,
+          "C5": 0.07248221647806775,
+          "C5+C6": 0.07233347575968217,
+          "C6": 0.07283430492655271,
+          "IND_BoxCounting": 0.07231777244847695,
+          "IND_CorrelationD2": 0.07235893593044548,
+          "IND_DFA_Dim": 0.0723782053925034,
+          "IND_FisherInfo": 0.07228147318265103,
+          "IND_GraphDimension": 0.07238109690090178,
+          "IND_Higuchi": 0.07190090344070002,
+          "IND_Hurst": 0.07229669492179415,
+          "IND_HurstRS_Raw": 0.0725281140785669,
+          "IND_InformationD1": 0.07228305615775679,
+          "IND_Katz": 0.07173442931059038,
+          "IND_LZ76_Witness": 0.07255678110493743,
+          "IND_LevinaBickel": 0.07224746242213301,
+          "IND_LocalPCA": 0.07241641645833474,
+          "IND_MFA_Dim": 0.07226825677725958,
+          "IND_MaxLyapunov": 0.07226825677725958,
+          "IND_MultifractalDeltaAlpha": 0.07226825677725958,
+          "IND_PCAIntrinsic95": 0.07212685025957308,
+          "IND_PermutationEntropy": 0.07247391794419797,
+          "IND_Petrosian": 0.07358242236885247,
+          "IND_SampleEn": 0.07228802544936005,
+          "IND_Sevcik": 0.07209860317256449,
+          "IND_SingularityFmax": 0.07226825677725958,
+          "IND_SpectralBeta": 0.07267222683308634,
+          "IND_SpectralDimension": 0.07223460660538397,
+          "IND_SpectralDimensionBruteInfo": 0.07322327247539719,
+          "IND_SpectralR2": 0.0729264349608426,
+          "IND_SpectralRegime": 0.07216930205829798,
+          "IND_TwoNN": 0.07231192966630477,
+          "IND_VisibilityGraph": 0.07231300985873641,
+          "TRANS_BASE": 0.07582808555770813
+        },
+        "forbidden_target_copy_brier": 0.0,
+        "held": {
+          "BASE": {
+            "Brier": 0.0741556865776031,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          },
+          "C2+C3+C5": {
+            "Brier": 0.07471941059504641,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.07494541474444992,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          },
+          "TRANS_BASE": {
+            "Brier": 0.07262984708288905,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          }
+        },
+        "selected_on_DEV": "C2+C3+C5"
+      },
+      "LR": {
+        "calibration_brier_all_variants": {
+          "BASE": 0.0891362530369422,
+          "C2": 0.07535825273659556,
+          "C2+C3": 0.08041186481211367,
+          "C2+C3+C5": 0.08239965452133745,
+          "C2+C3+C5+C6": 0.08416214747893243,
+          "C2+C3+C6": 0.08020475610077085,
+          "C2+C5": 0.08222805650785747,
+          "C2+C5+C6": 0.08359572426669552,
+          "C2+C6": 0.07870175485640099,
+          "C3": 0.0902002245650189,
+          "C3+C5": 0.08573484647019801,
+          "C3+C5+C6": 0.0886023655336368,
+          "C3+C6": 0.08461853058628106,
+          "C5": 0.08904495025189638,
+          "C5+C6": 0.08907893872254438,
+          "C6": 0.08524219029601392,
+          "IND_BoxCounting": 0.08946621111009455,
+          "IND_CorrelationD2": 0.09037743441233352,
+          "IND_DFA_Dim": 0.0873556516917703,
+          "IND_FisherInfo": 0.08969828475988491,
+          "IND_GraphDimension": 0.08806675688953039,
+          "IND_Higuchi": 0.07758180533772586,
+          "IND_Hurst": 0.0873556516917702,
+          "IND_HurstRS_Raw": 0.09002044994245696,
+          "IND_InformationD1": 0.08949443625859534,
+          "IND_Katz": 0.07909403436788355,
+          "IND_LZ76_Witness": 0.09222616084738933,
+          "IND_LevinaBickel": 0.08599427059274808,
+          "IND_LocalPCA": 0.08698458971798005,
+          "IND_MFA_Dim": 0.0891362530369422,
+          "IND_MaxLyapunov": 0.0891362530369422,
+          "IND_MultifractalDeltaAlpha": 0.0891362530369422,
+          "IND_PCAIntrinsic95": 0.08540627859927533,
+          "IND_PermutationEntropy": 0.08485926612455973,
+          "IND_Petrosian": 0.08626834016372485,
+          "IND_SampleEn": 0.0897316761549091,
+          "IND_Sevcik": 0.08373447467062557,
+          "IND_SingularityFmax": 0.0891362530369422,
+          "IND_SpectralBeta": 0.08082713489351415,
+          "IND_SpectralDimension": 0.08802024892397835,
+          "IND_SpectralDimensionBruteInfo": 0.08082713489351415,
+          "IND_SpectralR2": 0.08281913107090959,
+          "IND_SpectralRegime": 0.08698092756552414,
+          "IND_TwoNN": 0.0871139496344104,
+          "IND_VisibilityGraph": 0.09040165243649707,
+          "TRANS_BASE": 0.08758074001743377
+        },
+        "forbidden_target_copy_brier": 0.0,
+        "held": {
+          "BASE": {
+            "Brier": 0.09045033235880619,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          },
+          "C2": {
+            "Brier": 0.08304503685357403,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.08737318871969015,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          },
+          "TRANS_BASE": {
+            "Brier": 0.0814552835910216,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          }
+        },
+        "selected_on_DEV": "C2"
+      }
+    },
+    "Q2_observed": {
+      "ET": {
+        "calibration_brier_all_variants": {
+          "BASE": 0.0032562524424607398,
+          "C2": 0.000982411400406724,
+          "C2+C3": 0.0013969529197260919,
+          "C2+C3+C5": 0.0008911215853528914,
+          "C2+C3+C5+C6": 0.0020907714808600353,
+          "C2+C3+C6": 0.0014473693691679722,
+          "C2+C5": 0.0020126892316119577,
+          "C2+C5+C6": 0.0016700053114623828,
+          "C2+C6": 0.0013787691312470757,
+          "C3": 0.0037930402092219155,
+          "C3+C5": 0.004622089020896884,
+          "C3+C5+C6": 0.005491476528193954,
+          "C3+C6": 0.004922939155407534,
+          "C5": 0.0041933590850154545,
+          "C5+C6": 0.00415574681530185,
+          "C6": 0.005772520015260573,
+          "IND_BoxCounting": 0.004233714872150912,
+          "IND_CorrelationD2": 0.00430715143717044,
+          "IND_DFA_Dim": 0.004204614966956527,
+          "IND_FisherInfo": 0.004186065402516827,
+          "IND_GraphDimension": 0.0033301431518374535,
+          "IND_Higuchi": 0.0017360194144828893,
+          "IND_Hurst": 0.004452066907905692,
+          "IND_HurstRS_Raw": 0.005473710668956742,
+          "IND_InformationD1": 0.004088900544510135,
+          "IND_Katz": 0.0011548943398250505,
+          "IND_LZ76_Witness": 0.00477395225771774,
+          "IND_LevinaBickel": 0.004103359876936888,
+          "IND_LocalPCA": 0.003969859516020364,
+          "IND_MFA_Dim": 0.0032562524424607398,
+          "IND_MaxLyapunov": 0.0032562524424607398,
+          "IND_MultifractalDeltaAlpha": 0.0032562524424607398,
+          "IND_PCAIntrinsic95": 0.0025379653478661657,
+          "IND_PermutationEntropy": 0.004619134913183199,
+          "IND_Petrosian": 0.008657758508392613,
+          "IND_SampleEn": 0.004348860617328946,
+          "IND_Sevcik": 0.002932800484094929,
+          "IND_SingularityFmax": 0.0032562524424607398,
+          "IND_SpectralBeta": 0.005225242211349034,
+          "IND_SpectralDimension": 0.0029541301655210705,
+          "IND_SpectralDimensionBruteInfo": 0.00577505054782123,
+          "IND_SpectralR2": 0.006133663099364667,
+          "IND_SpectralRegime": 0.002847069518996836,
+          "IND_TwoNN": 0.004079714185608109,
+          "IND_VisibilityGraph": 0.004164386070028212,
+          "TRANS_BASE": 0.017229420781002546
+        },
+        "forbidden_target_copy_brier": 0.0,
+        "held": {
+          "BASE": {
+            "Brier": 0.01094143472413905,
+            "accuracy": 0.9880952380952381,
+            "max_alias_probability_difference": 0.0
+          },
+          "C2+C3+C5": {
+            "Brier": 0.011936782847715256,
+            "accuracy": 0.9880952380952381,
+            "max_alias_probability_difference": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.01373371222714036,
+            "accuracy": 0.9880952380952381,
+            "max_alias_probability_difference": 0.0
+          },
+          "TRANS_BASE": {
+            "Brier": 0.004278298223879222,
+            "accuracy": 1.0,
+            "max_alias_probability_difference": 0.0
+          }
+        },
+        "selected_on_DEV": "C2+C3+C5"
+      },
+      "LR": {
+        "calibration_brier_all_variants": {
+          "BASE": 0.06131816045236799,
+          "C2": 0.00988656603371436,
+          "C2+C3": 0.01333115335712556,
+          "C2+C3+C5": 0.009111946905150964,
+          "C2+C3+C5+C6": 0.007258088512948731,
+          "C2+C3+C6": 0.006804228684240529,
+          "C2+C5": 0.013343908812279337,
+          "C2+C5+C6": 0.009859432208556474,
+          "C2+C6": 0.007452269893167526,
+          "C3": 0.06293371877563728,
+          "C3+C5": 0.019699366669106873,
+          "C3+C5+C6": 0.01360888120346734,
+          "C3+C6": 0.01832525687858681,
+          "C5": 0.03066586626655033,
+          "C5+C6": 0.01873888506547101,
+          "C6": 0.02278945312975767,
+          "IND_BoxCounting": 0.06234990647489691,
+          "IND_CorrelationD2": 0.06423941748480877,
+          "IND_DFA_Dim": 0.05505271699336484,
+          "IND_FisherInfo": 0.062435703868903646,
+          "IND_GraphDimension": 0.056843215442531014,
+          "IND_Higuchi": 0.0205101725791421,
+          "IND_Hurst": 0.055052716993364836,
+          "IND_HurstRS_Raw": 0.06397114243109209,
+          "IND_InformationD1": 0.0614176844695603,
+          "IND_Katz": 0.023274143004079033,
+          "IND_LZ76_Witness": 0.06195765111039837,
+          "IND_LevinaBickel": 0.050895301824115634,
+          "IND_LocalPCA": 0.051381425425693295,
+          "IND_MFA_Dim": 0.06131816045236799,
+          "IND_MaxLyapunov": 0.06131816045236799,
+          "IND_MultifractalDeltaAlpha": 0.06131816045236799,
+          "IND_PCAIntrinsic95": 0.02278680700065277,
+          "IND_PermutationEntropy": 0.043892525456639735,
+          "IND_Petrosian": 0.05207245094883129,
+          "IND_SampleEn": 0.06471991037156265,
+          "IND_Sevcik": 0.036858268762273765,
+          "IND_SingularityFmax": 0.06131816045236799,
+          "IND_SpectralBeta": 0.03351331502315808,
+          "IND_SpectralDimension": 0.05763369558573248,
+          "IND_SpectralDimensionBruteInfo": 0.033513315023158075,
+          "IND_SpectralR2": 0.0283762438311409,
+          "IND_SpectralRegime": 0.05427732561766312,
+          "IND_TwoNN": 0.05341199827097707,
+          "IND_VisibilityGraph": 0.06641233947793106,
+          "TRANS_BASE": 0.05285099887338424
+        },
+        "forbidden_target_copy_brier": 0.0,
+        "held": {
+          "BASE": {
+            "Brier": 0.06530130898853376,
+            "accuracy": 0.9345238095238095,
+            "max_alias_probability_difference": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.02506357027525758,
+            "accuracy": 0.9642857142857143,
+            "max_alias_probability_difference": 0.0
+          },
+          "C2+C3+C6": {
+            "Brier": 0.029477080797384505,
+            "accuracy": 0.9583333333333334,
+            "max_alias_probability_difference": 0.0
+          },
+          "TRANS_BASE": {
+            "Brier": 0.02592870198329424,
+            "accuracy": 0.9880952380952381,
+            "max_alias_probability_difference": 0.0
+          }
+        },
+        "selected_on_DEV": "C2+C3+C6"
+      }
+    },
+    "Q3": {
+      "ET": {
+        "calibration_brier_all_variants": {
+          "BASE": 0.0720517262481216,
+          "C2": 0.07205309240485835,
+          "C2+C3": 0.07227735838982584,
+          "C2+C3+C5": 0.07286098420772287,
+          "C2+C3+C5+C6": 0.07292451061680873,
+          "C2+C3+C6": 0.0723167214522166,
+          "C2+C5": 0.0734982999502246,
+          "C2+C5+C6": 0.07245705604587549,
+          "C2+C6": 0.07263385216489457,
+          "C3": 0.07268400955049162,
+          "C3+C5": 0.0723416105181894,
+          "C3+C5+C6": 0.07313014965320308,
+          "C3+C6": 0.07224816845761121,
+          "C5": 0.07226606107524443,
+          "C5+C6": 0.07260514912112538,
+          "C6": 0.07243330159935792,
+          "IND_BoxCounting": 0.0723107257361495,
+          "IND_CorrelationD2": 0.07238272922830156,
+          "IND_DFA_Dim": 0.07245863487991407,
+          "IND_FisherInfo": 0.07248107572939373,
+          "IND_GraphDimension": 0.07270869508905374,
+          "IND_Higuchi": 0.07236476483949339,
+          "IND_Hurst": 0.07257573810864769,
+          "IND_HurstRS_Raw": 0.07234257735302599,
+          "IND_InformationD1": 0.0723677972210658,
+          "IND_Katz": 0.0724329321436691,
+          "IND_LZ76_Witness": 0.07254210956753217,
+          "IND_LevinaBickel": 0.07235697497586273,
+          "IND_LocalPCA": 0.07225174640556246,
+          "IND_MFA_Dim": 0.0720517262481216,
+          "IND_MaxLyapunov": 0.0720517262481216,
+          "IND_MultifractalDeltaAlpha": 0.0720517262481216,
+          "IND_PCAIntrinsic95": 0.07235143401927156,
+          "IND_PermutationEntropy": 0.07235590236257264,
+          "IND_Petrosian": 0.07246061956050505,
+          "IND_SampleEn": 0.07233190688837023,
+          "IND_Sevcik": 0.07256402569876433,
+          "IND_SingularityFmax": 0.0720517262481216,
+          "IND_SpectralBeta": 0.0724235007148734,
+          "IND_SpectralDimension": 0.07254466659413539,
+          "IND_SpectralDimensionBruteInfo": 0.07245529401629722,
+          "IND_SpectralR2": 0.07241375520205913,
+          "IND_SpectralRegime": 0.07264790206989914,
+          "IND_TwoNN": 0.07244323768913671,
+          "IND_VisibilityGraph": 0.07236900823607076,
+          "TRANS_BASE": 0.07316433175724095
+        },
+        "forbidden_target_copy_brier": 0.0,
+        "held": {
+          "BASE": {
+            "Brier": 0.07264349430114755,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.07285963127970027,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          },
+          "TRANS_BASE": {
+            "Brier": 0.07246348399269492,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          }
+        },
+        "selected_on_DEV": "BASE"
+      },
+      "LR": {
+        "calibration_brier_all_variants": {
+          "BASE": 0.08486091126582886,
+          "C2": 0.08585952446643501,
+          "C2+C3": 0.08872848266285113,
+          "C2+C3+C5": 0.08940083862068267,
+          "C2+C3+C5+C6": 0.0893958750545415,
+          "C2+C3+C6": 0.08936953178898244,
+          "C2+C5": 0.08575783320110254,
+          "C2+C5+C6": 0.08643256090261849,
+          "C2+C6": 0.08690483191267842,
+          "C3": 0.08811166020760806,
+          "C3+C5": 0.08788342719531392,
+          "C3+C5+C6": 0.08789449207585956,
+          "C3+C6": 0.08745617372071288,
+          "C5": 0.08412633542263169,
+          "C5+C6": 0.08514647182513953,
+          "C6": 0.08498096862605917,
+          "IND_BoxCounting": 0.08341257696009345,
+          "IND_CorrelationD2": 0.08510033434377652,
+          "IND_DFA_Dim": 0.08540697743488755,
+          "IND_FisherInfo": 0.08537764486852763,
+          "IND_GraphDimension": 0.08512861330444273,
+          "IND_Higuchi": 0.08436558324552859,
+          "IND_Hurst": 0.08540697743488757,
+          "IND_HurstRS_Raw": 0.08480161510347736,
+          "IND_InformationD1": 0.08510645232318151,
+          "IND_Katz": 0.08486922209419581,
+          "IND_LZ76_Witness": 0.08425927830756363,
+          "IND_LevinaBickel": 0.08467636825332177,
+          "IND_LocalPCA": 0.08497158134634976,
+          "IND_MFA_Dim": 0.08486091126582886,
+          "IND_MaxLyapunov": 0.08486091126582886,
+          "IND_MultifractalDeltaAlpha": 0.08486091126582886,
+          "IND_PCAIntrinsic95": 0.08520879965451138,
+          "IND_PermutationEntropy": 0.08513915375900881,
+          "IND_Petrosian": 0.08608977065001751,
+          "IND_SampleEn": 0.0838978553715822,
+          "IND_Sevcik": 0.08425697374542784,
+          "IND_SingularityFmax": 0.08486091126582886,
+          "IND_SpectralBeta": 0.08572552071506379,
+          "IND_SpectralDimension": 0.08478544770815834,
+          "IND_SpectralDimensionBruteInfo": 0.08572552071506379,
+          "IND_SpectralR2": 0.08457210887012652,
+          "IND_SpectralRegime": 0.08461804344723245,
+          "IND_TwoNN": 0.0849414422016287,
+          "IND_VisibilityGraph": 0.08691305824758298,
+          "TRANS_BASE": 0.08263370411966586
+        },
+        "forbidden_target_copy_brier": 0.0,
+        "held": {
+          "BASE": {
+            "Brier": 0.08108247239166987,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.080120533927839,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          },
+          "TRANS_BASE": {
+            "Brier": 0.07904621803206027,
+            "accuracy": 0.8571428571428571,
+            "max_alias_probability_difference": 0.0
+          }
+        },
+        "selected_on_DEV": "TRANS_BASE"
+      }
+    },
+    "Q3_observed": {
+      "ET": {
+        "calibration_brier_all_variants": {
+          "BASE": 0.0028405370239613695,
+          "C2": 0.002724398389274693,
+          "C2+C3": 0.004422088569223984,
+          "C2+C3+C5": 0.0054506938925950685,
+          "C2+C3+C5+C6": 0.00549306933421517,
+          "C2+C3+C6": 0.00410989674370906,
+          "C2+C5": 0.007895610537328355,
+          "C2+C5+C6": 0.0042125829513973275,
+          "C2+C6": 0.00402986518319712,
+          "C3": 0.005179357769997055,
+          "C3+C5": 0.0032446561032853922,
+          "C3+C5+C6": 0.007775174331678768,
+          "C3+C6": 0.0032372298187628235,
+          "C5": 0.002698457777828394,
+          "C5+C6": 0.0047767111091708515,
+          "C6": 0.004209669002149467,
+          "IND_BoxCounting": 0.003764872648278062,
+          "IND_CorrelationD2": 0.003970445328739137,
+          "IND_DFA_Dim": 0.004000401611020566,
+          "IND_FisherInfo": 0.00406005275012204,
+          "IND_GraphDimension": 0.004735145383488219,
+          "IND_Higuchi": 0.003947716691566673,
+          "IND_Hurst": 0.004249770745248332,
+          "IND_HurstRS_Raw": 0.003941088787222062,
+          "IND_InformationD1": 0.003995557551000725,
+          "IND_Katz": 0.004299874626499907,
+          "IND_LZ76_Witness": 0.00406005275012204,
+          "IND_LevinaBickel": 0.0039018442120771907,
+          "IND_LocalPCA": 0.0030321015176490605,
+          "IND_MFA_Dim": 0.0028405370239613695,
+          "IND_MaxLyapunov": 0.0028405370239613695,
+          "IND_MultifractalDeltaAlpha": 0.0028405370239613695,
+          "IND_PCAIntrinsic95": 0.0038856698846866816,
+          "IND_PermutationEntropy": 0.0039872842040462,
+          "IND_Petrosian": 0.004000401611020566,
+          "IND_SampleEn": 0.0038899155220537295,
+          "IND_Sevcik": 0.004189440778688294,
+          "IND_SingularityFmax": 0.0028405370239613695,
+          "IND_SpectralBeta": 0.0038621152309303375,
+          "IND_SpectralDimension": 0.004088117542300482,
+          "IND_SpectralDimensionBruteInfo": 0.003989806190850183,
+          "IND_SpectralR2": 0.003820048798599301,
+          "IND_SpectralRegime": 0.005312865380527211,
+          "IND_TwoNN": 0.00406005275012204,
+          "IND_VisibilityGraph": 0.00406005275012204,
+          "TRANS_BASE": 0.007430366494419366
+        },
+        "forbidden_target_copy_brier": 0.0,
+        "held": {
+          "BASE": {
+            "Brier": 0.004576759823059515,
+            "accuracy": 1.0,
+            "max_alias_probability_difference": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.006203419577431943,
+            "accuracy": 1.0,
+            "max_alias_probability_difference": 0.0
+          },
+          "C5": {
+            "Brier": 0.006718455475292522,
+            "accuracy": 1.0,
+            "max_alias_probability_difference": 0.0
+          },
+          "TRANS_BASE": {
+            "Brier": 0.004194875850644768,
+            "accuracy": 1.0,
+            "max_alias_probability_difference": 0.0
+          }
+        },
+        "selected_on_DEV": "C5"
+      },
+      "LR": {
+        "calibration_brier_all_variants": {
+          "BASE": 0.03315877466124729,
+          "C2": 0.03133983311046582,
+          "C2+C3": 0.043227841205682724,
+          "C2+C3+C5": 0.04612776970534277,
+          "C2+C3+C5+C6": 0.04609048737612996,
+          "C2+C3+C6": 0.0468117719863353,
+          "C2+C5": 0.03157364028805276,
+          "C2+C5+C6": 0.034510594043461996,
+          "C2+C6": 0.03739644218276097,
+          "C3": 0.047409222070731075,
+          "C3+C5": 0.04451245968985936,
+          "C3+C5+C6": 0.0413334992040072,
+          "C3+C6": 0.04124460388924838,
+          "C5": 0.03210314739196455,
+          "C5+C6": 0.03257719995996611,
+          "C6": 0.03274343062991577,
+          "IND_BoxCounting": 0.027066349820602246,
+          "IND_CorrelationD2": 0.034562518237397984,
+          "IND_DFA_Dim": 0.03441672612808818,
+          "IND_FisherInfo": 0.03459418691193566,
+          "IND_GraphDimension": 0.03378889083654148,
+          "IND_Higuchi": 0.030952811844194985,
+          "IND_Hurst": 0.03441672612808818,
+          "IND_HurstRS_Raw": 0.03315006190553445,
+          "IND_InformationD1": 0.03394310859173606,
+          "IND_Katz": 0.031673685886713425,
+          "IND_LZ76_Witness": 0.031046464978279755,
+          "IND_LevinaBickel": 0.03240387357865348,
+          "IND_LocalPCA": 0.033531505142599845,
+          "IND_MFA_Dim": 0.03315877466124729,
+          "IND_MaxLyapunov": 0.03315877466124729,
+          "IND_MultifractalDeltaAlpha": 0.03315877466124729,
+          "IND_PCAIntrinsic95": 0.034959673358792284,
+          "IND_PermutationEntropy": 0.031565946700988536,
+          "IND_Petrosian": 0.03654194399463257,
+          "IND_SampleEn": 0.029828876854262065,
+          "IND_Sevcik": 0.030248538422239176,
+          "IND_SingularityFmax": 0.03315877466124729,
+          "IND_SpectralBeta": 0.03348071474155796,
+          "IND_SpectralDimension": 0.03286032050970757,
+          "IND_SpectralDimensionBruteInfo": 0.03348071474155796,
+          "IND_SpectralR2": 0.0336040693404566,
+          "IND_SpectralRegime": 0.03221558143388837,
+          "IND_TwoNN": 0.03297506870599603,
+          "IND_VisibilityGraph": 0.042199615839266756,
+          "TRANS_BASE": 0.033992970716360656
+        },
+        "forbidden_target_copy_brier": 0.0,
+        "held": {
+          "BASE": {
+            "Brier": 0.022623838303909564,
+            "accuracy": 0.9761904761904762,
+            "max_alias_probability_difference": 0.0
+          },
+          "C2+C3+C5+C6": {
+            "Brier": 0.019809709837936666,
+            "accuracy": 0.9940476190476191,
+            "max_alias_probability_difference": 0.0
+          },
+          "IND_BoxCounting": {
+            "Brier": 0.021019349354152343,
+            "accuracy": 0.9880952380952381,
+            "max_alias_probability_difference": 0.0
+          },
+          "TRANS_BASE": {
+            "Brier": 0.02409688332096927,
+            "accuracy": 0.9880952380952381,
+            "max_alias_probability_difference": 0.0
+          }
+        },
+        "selected_on_DEV": "IND_BoxCounting"
+      }
+    }
+  },
+  "seed": 1180401,
+  "targets_physical_not_in_features": true,
+  "transversal_order_not_invented": true,
+  "worlds": 336
+}

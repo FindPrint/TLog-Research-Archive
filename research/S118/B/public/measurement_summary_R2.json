@@ -1,0 +1,2512 @@
+{
+  "batteries": 1008,
+  "battery_status": {
+    "0|0|A128|AVAILABLE_DESCRIPTIVE": 36,
+    "0|0|A256|AVAILABLE_DESCRIPTIVE": 36,
+    "0|0|A64|AVAILABLE_DESCRIPTIVE": 36,
+    "0|0|B128|AVAILABLE_DESCRIPTIVE": 36,
+    "0|0|B64|AVAILABLE_DESCRIPTIVE": 36,
+    "0|0|C128|AVAILABLE_DESCRIPTIVE": 36,
+    "0|0|C64|AVAILABLE_DESCRIPTIVE": 36,
+    "0|1|A128|AVAILABLE_DESCRIPTIVE": 36,
+    "0|1|A256|AVAILABLE_DESCRIPTIVE": 36,
+    "0|1|A64|AVAILABLE_DESCRIPTIVE": 36,
+    "0|1|B128|AVAILABLE_DESCRIPTIVE": 36,
+    "0|1|B64|AVAILABLE_DESCRIPTIVE": 36,
+    "0|1|C128|AVAILABLE_DESCRIPTIVE": 36,
+    "0|1|C64|AVAILABLE_DESCRIPTIVE": 36,
+    "1|0|A128|AVAILABLE_DESCRIPTIVE": 36,
+    "1|0|A256|AVAILABLE_DESCRIPTIVE": 36,
+    "1|0|A64|AVAILABLE_DESCRIPTIVE": 36,
+    "1|0|B128|AVAILABLE_DESCRIPTIVE": 36,
+    "1|0|B64|AVAILABLE_DESCRIPTIVE": 36,
+    "1|0|C128|AVAILABLE_DESCRIPTIVE": 36,
+    "1|0|C64|AVAILABLE_DESCRIPTIVE": 36,
+    "1|1|A128|AVAILABLE_DESCRIPTIVE": 36,
+    "1|1|A256|AVAILABLE_DESCRIPTIVE": 36,
+    "1|1|A64|AVAILABLE_DESCRIPTIVE": 36,
+    "1|1|B128|AVAILABLE_DESCRIPTIVE": 36,
+    "1|1|B64|AVAILABLE_DESCRIPTIVE": 36,
+    "1|1|C128|AVAILABLE_DESCRIPTIVE": 36,
+    "1|1|C64|AVAILABLE_DESCRIPTIVE": 36
+  },
+  "core_sha256": "4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+  "data_sha256": "5b322d13cafd7b410871439fd04104d756b6456c9eff8c3fb490f792c4a10bbd",
+  "field_status": {
+    "0|0|A128|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|MFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|MaxLyapunov": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|SpectralDimension": {
+      "AVAILABLE_POINT": 2,
+      "NON_ESTIMABLE": 34
+    },
+    "0|0|A128|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "0|0|A128|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A128|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|MFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|MaxLyapunov": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|SpectralDimension": {
+      "AVAILABLE_POINT": 1,
+      "NON_ESTIMABLE": 35
+    },
+    "0|0|A256|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "0|0|A256|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A256|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|LocalPCA": {
+      "AVAILABLE_POINT": 35,
+      "NON_ESTIMABLE": 1
+    },
+    "0|0|A64|MFA_Dim": {
+      "AVAILABLE_POINT": 32,
+      "NON_ESTIMABLE": 4
+    },
+    "0|0|A64|MaxLyapunov": {
+      "NON_ESTIMABLE": 36
+    },
+    "0|0|A64|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|SpectralDimension": {
+      "AVAILABLE_POINT": 1,
+      "NON_ESTIMABLE": 35
+    },
+    "0|0|A64|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "0|0|A64|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|A64|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|MFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|MaxLyapunov": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|SpectralDimension": {
+      "NON_ESTIMABLE": 36
+    },
+    "0|0|B128|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "0|0|B128|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B128|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|MFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|MaxLyapunov": {
+      "NON_ESTIMABLE": 36
+    },
+    "0|0|B64|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|SpectralDimension": {
+      "AVAILABLE_POINT": 1,
+      "NON_ESTIMABLE": 35
+    },
+    "0|0|B64|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "0|0|B64|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|B64|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|MFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|MaxLyapunov": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|SpectralDimension": {
+      "NON_ESTIMABLE": 36
+    },
+    "0|0|C128|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "0|0|C128|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C128|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|DFA_Dim": {
+      "AVAILABLE_POINT": 35,
+      "NON_ESTIMABLE": 1
+    },
+    "0|0|C64|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|Hurst": {
+      "AVAILABLE_POINT": 35,
+      "NON_ESTIMABLE": 1
+    },
+    "0|0|C64|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|MFA_Dim": {
+      "AVAILABLE_POINT": 33,
+      "NON_ESTIMABLE": 3
+    },
+    "0|0|C64|MaxLyapunov": {
+      "NON_ESTIMABLE": 36
+    },
+    "0|0|C64|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|SpectralDimension": {
+      "AVAILABLE_POINT": 3,
+      "NON_ESTIMABLE": 33
+    },
+    "0|0|C64|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "0|0|C64|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|0|C64|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|MFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|MaxLyapunov": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|SpectralDimension": {
+      "AVAILABLE_POINT": 3,
+      "NON_ESTIMABLE": 33
+    },
+    "0|1|A128|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "0|1|A128|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A128|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|MFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|MaxLyapunov": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|SpectralDimension": {
+      "AVAILABLE_POINT": 2,
+      "NON_ESTIMABLE": 34
+    },
+    "0|1|A256|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "0|1|A256|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A256|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|MFA_Dim": {
+      "AVAILABLE_POINT": 32,
+      "NON_ESTIMABLE": 4
+    },
+    "0|1|A64|MaxLyapunov": {
+      "NON_ESTIMABLE": 36
+    },
+    "0|1|A64|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|SpectralDimension": {
+      "AVAILABLE_POINT": 4,
+      "NON_ESTIMABLE": 32
+    },
+    "0|1|A64|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "0|1|A64|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|A64|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|MFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|MaxLyapunov": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|SpectralDimension": {
+      "NON_ESTIMABLE": 36
+    },
+    "0|1|B128|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "0|1|B128|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B128|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|MFA_Dim": {
+      "AVAILABLE_POINT": 35,
+      "NON_ESTIMABLE": 1
+    },
+    "0|1|B64|MaxLyapunov": {
+      "NON_ESTIMABLE": 36
+    },
+    "0|1|B64|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|SpectralDimension": {
+      "NON_ESTIMABLE": 36
+    },
+    "0|1|B64|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "0|1|B64|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|B64|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|MFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|MaxLyapunov": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|SpectralDimension": {
+      "NON_ESTIMABLE": 36
+    },
+    "0|1|C128|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "0|1|C128|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C128|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|MFA_Dim": {
+      "AVAILABLE_POINT": 32,
+      "NON_ESTIMABLE": 4
+    },
+    "0|1|C64|MaxLyapunov": {
+      "NON_ESTIMABLE": 36
+    },
+    "0|1|C64|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|SpectralDimension": {
+      "AVAILABLE_POINT": 2,
+      "NON_ESTIMABLE": 34
+    },
+    "0|1|C64|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "0|1|C64|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "0|1|C64|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|MFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|MaxLyapunov": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|SpectralDimension": {
+      "AVAILABLE_POINT": 4,
+      "NON_ESTIMABLE": 32
+    },
+    "1|0|A128|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "1|0|A128|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A128|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|MFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|MaxLyapunov": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|SpectralDimension": {
+      "NON_ESTIMABLE": 36
+    },
+    "1|0|A256|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "1|0|A256|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A256|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|GraphDimension": {
+      "AVAILABLE_POINT": 35,
+      "NON_ESTIMABLE": 1
+    },
+    "1|0|A64|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|LocalPCA": {
+      "AVAILABLE_POINT": 33,
+      "NON_ESTIMABLE": 3
+    },
+    "1|0|A64|MFA_Dim": {
+      "AVAILABLE_POINT": 30,
+      "NON_ESTIMABLE": 6
+    },
+    "1|0|A64|MaxLyapunov": {
+      "NON_ESTIMABLE": 36
+    },
+    "1|0|A64|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|SpectralDimension": {
+      "AVAILABLE_POINT": 2,
+      "NON_ESTIMABLE": 34
+    },
+    "1|0|A64|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "1|0|A64|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|A64|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|MFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|MaxLyapunov": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|SpectralDimension": {
+      "NON_ESTIMABLE": 36
+    },
+    "1|0|B128|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "1|0|B128|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B128|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|MFA_Dim": {
+      "AVAILABLE_POINT": 31,
+      "NON_ESTIMABLE": 5
+    },
+    "1|0|B64|MaxLyapunov": {
+      "NON_ESTIMABLE": 36
+    },
+    "1|0|B64|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|SpectralDimension": {
+      "AVAILABLE_POINT": 1,
+      "NON_ESTIMABLE": 35
+    },
+    "1|0|B64|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "1|0|B64|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|B64|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|MFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|MaxLyapunov": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|SpectralDimension": {
+      "NON_ESTIMABLE": 36
+    },
+    "1|0|C128|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "1|0|C128|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C128|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|MFA_Dim": {
+      "AVAILABLE_POINT": 35,
+      "NON_ESTIMABLE": 1
+    },
+    "1|0|C64|MaxLyapunov": {
+      "NON_ESTIMABLE": 36
+    },
+    "1|0|C64|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|SpectralDimension": {
+      "NON_ESTIMABLE": 36
+    },
+    "1|0|C64|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "1|0|C64|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|0|C64|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|MFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|MaxLyapunov": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|SpectralDimension": {
+      "AVAILABLE_POINT": 1,
+      "NON_ESTIMABLE": 35
+    },
+    "1|1|A128|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "1|1|A128|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A128|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|MFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|MaxLyapunov": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|SpectralDimension": {
+      "AVAILABLE_POINT": 3,
+      "NON_ESTIMABLE": 33
+    },
+    "1|1|A256|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "1|1|A256|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A256|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|LocalPCA": {
+      "AVAILABLE_POINT": 34,
+      "NON_ESTIMABLE": 2
+    },
+    "1|1|A64|MFA_Dim": {
+      "AVAILABLE_POINT": 29,
+      "NON_ESTIMABLE": 7
+    },
+    "1|1|A64|MaxLyapunov": {
+      "NON_ESTIMABLE": 36
+    },
+    "1|1|A64|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|SpectralDimension": {
+      "AVAILABLE_POINT": 8,
+      "NON_ESTIMABLE": 28
+    },
+    "1|1|A64|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "1|1|A64|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|A64|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|MFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|MaxLyapunov": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|SpectralDimension": {
+      "NON_ESTIMABLE": 36
+    },
+    "1|1|B128|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "1|1|B128|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B128|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|LocalPCA": {
+      "AVAILABLE_POINT": 35,
+      "NON_ESTIMABLE": 1
+    },
+    "1|1|B64|MFA_Dim": {
+      "AVAILABLE_POINT": 34,
+      "NON_ESTIMABLE": 2
+    },
+    "1|1|B64|MaxLyapunov": {
+      "NON_ESTIMABLE": 36
+    },
+    "1|1|B64|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|SpectralDimension": {
+      "AVAILABLE_POINT": 2,
+      "NON_ESTIMABLE": 34
+    },
+    "1|1|B64|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "1|1|B64|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|B64|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|MFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|MaxLyapunov": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|SpectralDimension": {
+      "NON_ESTIMABLE": 36
+    },
+    "1|1|C128|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "1|1|C128|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C128|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|BoxCounting": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|CorrelationD2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|DFA_Dim": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|FisherInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|GraphDimension": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|Higuchi": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|Hurst": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|HurstRS_Raw": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|InformationD1": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|Katz": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|LZ76_Witness": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|LevinaBickel": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|LocalPCA": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|MFA_Dim": {
+      "AVAILABLE_POINT": 35,
+      "NON_ESTIMABLE": 1
+    },
+    "1|1|C64|MaxLyapunov": {
+      "NON_ESTIMABLE": 36
+    },
+    "1|1|C64|MultifractalDeltaAlpha": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|PCAIntrinsic95": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|PermutationEntropy": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|Petrosian": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|SampleEn": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|Sevcik": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|SingularityFmax": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|SpectralBeta": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|SpectralDimension": {
+      "AVAILABLE_POINT": 2,
+      "NON_ESTIMABLE": 34
+    },
+    "1|1|C64|SpectralDimensionBruteInfo": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|SpectralR2": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|SpectralRegime": {
+      "AVAILABLE_CATEGORY": 36
+    },
+    "1|1|C64|TwoNN": {
+      "AVAILABLE_POINT": 36
+    },
+    "1|1|C64|VisibilityGraph": {
+      "AVAILABLE_POINT": 36
+    }
+  },
+  "n_feature_chains": 144,
+  "physical_time_certified": false,
+  "private_measurements_sha256": "c7776404eaff371db5b25af54be6eddf76dc11a53b41dd556d042ce344f2bf70",
+  "typed_slots": 29232
+}

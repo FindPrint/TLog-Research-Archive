@@ -1,0 +1,903 @@
+{
+  "archive_bytes": 42583446,
+  "archive_sha256": "a335482ff83b6afe2fd1b2d78ff075a8fe733b810384b47d1699be17fa854904",
+  "commit": "c9ff4a3e1099bb64e37279bf0028096688030f7b",
+  "distinct_pairs": 12,
+  "exact_source_pairs": 11,
+  "extensions": {
+    "": 1,
+    ".ipynb": 24,
+    ".md": 1,
+    ".pdf": 24
+  },
+  "file_count": 50,
+  "inventory": [
+    {
+      "bytes": 1067,
+      "name": "LICENSE",
+      "sha256": "e893109f7f685c9fa7996812130dcf7972e2876d3017a5625ee2f7bae56a2a46"
+    },
+    {
+      "bytes": 499134,
+      "name": "ModeFast_Bio-ising2d.ipynb",
+      "sha256": "e285e03e8521dc30a71154f0f178953567acc57e8904074b333e4b605582c54f"
+    },
+    {
+      "bytes": 406120,
+      "name": "ModeFast_Bio-ising2d_.pdf",
+      "sha256": "9aecfd495010103dd520309e914088aa4b5b8fed52445c57c32e4e4cd52d4e25"
+    },
+    {
+      "bytes": 869092,
+      "name": "ModeFast_BioCancer_Tlog.ipynb",
+      "sha256": "d65acee7254c858e1df081a41cdebbd1cc9a27fa46af598c653a03c143496484"
+    },
+    {
+      "bytes": 676078,
+      "name": "ModeFast_BioCancer_Tlog_0_51201700_1784225463.pdf",
+      "sha256": "c2e86a1edceb44bfab7aafe94565b3eff8ea1b09993b9dde3a83b4cc0ea94141"
+    },
+    {
+      "bytes": 635212,
+      "name": "ModeFast_Copie 2 de ising 2D-1.ipynb",
+      "sha256": "a73a3c5978719ee22341c17c0c906c04c5185b0c29b5f5bafaf2c555ffaa7b0f"
+    },
+    {
+      "bytes": 515709,
+      "name": "ModeFast_Copie2deising2D-1_.pdf",
+      "sha256": "c406a3bfa5602bde738850e4ecebbdf6fdf77d5b5117d2cb6c4f9f157e47e696"
+    },
+    {
+      "bytes": 1353266,
+      "name": "ModeFast_Cosmo_Tlog.ipynb",
+      "sha256": "081e1642ab1e1c6d89e2ed75ae3a7f442e26da67528b0f61fe30d0fec3a82846"
+    },
+    {
+      "bytes": 1010481,
+      "name": "ModeFast_Cosmo_Tlog_0_97858500_1784223467.pdf",
+      "sha256": "24850c598c2aecc16fe6b8140a46a7979e8ac4d5bcc7353477b3c33c2cc2ddac"
+    },
+    {
+      "bytes": 691478,
+      "name": "ModeFast_Ising2DQuantique.ipynb",
+      "sha256": "489fd7575e223fd29de607a48e160ae346bde94f98f9e64b38525ad2108410b2"
+    },
+    {
+      "bytes": 523458,
+      "name": "ModeFast_Ising2DQuantique_.pdf",
+      "sha256": "69d11d9f6080398647f3722accd3768f33ba79d8b95aa1ef0e94e47cfcd36352"
+    },
+    {
+      "bytes": 2174672,
+      "name": "ModeFast_Printing_Tlog.ipynb",
+      "sha256": "f7facdb779655e99204c526c0b06a2681b07dde9885b44e5b195fca5836d15fa"
+    },
+    {
+      "bytes": 1430896,
+      "name": "ModeFast_Printing_Tlog_0_17294200_1784303747.pdf",
+      "sha256": "f72fac516f9fb6148f1f83058a45c171320006b9cc79e57d3c349928da773236"
+    },
+    {
+      "bytes": 1027446,
+      "name": "ModeFast_SOUND_LOG v2.0.ipynb",
+      "sha256": "d792423cf43b90928fb0ff272f31c8c5abba54ebc74c878ed8cd63fe3d3bf910"
+    },
+    {
+      "bytes": 762986,
+      "name": "ModeFast_SOUND_LOGv20_0_00863900_1784396003.pdf",
+      "sha256": "ed83860f0372158f7c279487c73eb2755e4482bc6c66b63472c7f2d7f86991f8"
+    },
+    {
+      "bytes": 1425475,
+      "name": "ModeFast_Tlog_Finance.ipynb",
+      "sha256": "9b497a920f54b8d4aa33298cd4ec49827684c4a2f5b52bd062f299d762f39610"
+    },
+    {
+      "bytes": 1041079,
+      "name": "ModeFast_Tlog_Finance_0_99819700_1784217323.pdf",
+      "sha256": "e7a02be1d4839b9029e1c0d004eac6e116583f2fdf17396db251755a1fd86acb"
+    },
+    {
+      "bytes": 1661033,
+      "name": "ModeFast_pharmacovigilance_OWID_Tlog.ipynb",
+      "sha256": "91bc077c156eac740f8711d5896c6f317ba3853952bae0217fcafcf1e662d44c"
+    },
+    {
+      "bytes": 1116821,
+      "name": "ModeFast_pharmacovigilance_OWID_Tlog_0_51444100_1784464733.pdf",
+      "sha256": "a9528cab889451da6de9008033d1a8276a34928d39bafab37cfd860668b23d1e"
+    },
+    {
+      "bytes": 888658,
+      "name": "ModeFast_pharmacovigilance_VAERS_Tlog.ipynb",
+      "sha256": "7fa162751202f936530be6c8cf779635a524da05f4cf9ac02e3b3388d5e3e2a7"
+    },
+    {
+      "bytes": 677328,
+      "name": "ModeFast_pharmacovigilance_VAERS_Tlog_0_53217200_1784403072.pdf",
+      "sha256": "c9fe57469f265fa95c66b803fcde965e5530f8445d1a7212ef704d9bb359fe2b"
+    },
+    {
+      "bytes": 589793,
+      "name": "ModeRobust_Bio-ising2d.ipynb",
+      "sha256": "751823db5a85cd3a460d5d832132ce9c2cda75ce9ee49e6b108d9148caff93a5"
+    },
+    {
+      "bytes": 451490,
+      "name": "ModeRobust_Bio-ising2d_.pdf",
+      "sha256": "126a6eb45a8cc089ad99cb83d4a4869a5d00f5b6383d6bf371694e53da5be541"
+    },
+    {
+      "bytes": 968584,
+      "name": "ModeRobust_BioCancer_Tlog.ipynb",
+      "sha256": "8bf5dfaec3d4b7bc116580a120a3a30ce6ae0a062da1b00d48dc7eeeaeebe659"
+    },
+    {
+      "bytes": 722526,
+      "name": "ModeRobust_BioCancer_Tlog_0_67039800_1784228039.pdf",
+      "sha256": "fae77b32dbed2e54f47dced1726cd81483fd54879dc022da993ddfbc399c745c"
+    },
+    {
+      "bytes": 2031998,
+      "name": "ModeRobust_Climat_Tlog.ipynb",
+      "sha256": "6dc82848b8d5854acfaeda303cd24b03deadf2d49e1a9d5984bb86879a5ca4c0"
+    },
+    {
+      "bytes": 1578447,
+      "name": "ModeRobust_Climat_Tlog_0_55731900_1784228018.pdf",
+      "sha256": "ff8620417314273c5cdfbb0ef3345e092ee468ffda413d8e723131671ec2a7ca"
+    },
+    {
+      "bytes": 1396243,
+      "name": "ModeRobust_Cosmo_Tlog.ipynb",
+      "sha256": "f40af893367feb20e5bec0c5a0e8cd1bfe9569134f5d875bab52a2f028c57b55"
+    },
+    {
+      "bytes": 1031797,
+      "name": "ModeRobust_Cosmo_Tlog_0_33762900_1784223969.pdf",
+      "sha256": "5aa14c1a5363e332ae9c1fb0130a9efa34641bd16203bf128fd5048409c58edc"
+    },
+    {
+      "bytes": 853163,
+      "name": "ModeRobust_Ising2DQuantique.ipynb",
+      "sha256": "188635548a21f65bc8e4c1963e6df0f06d2bb2c511417e2347328dee63665afb"
+    },
+    {
+      "bytes": 646344,
+      "name": "ModeRobust_Ising2DQuantique_0_03823000_1784140224.pdf",
+      "sha256": "90c43881af8903421465e5a2c576556bc19d7479c64c48cc126c0f76a1892b2d"
+    },
+    {
+      "bytes": 1663492,
+      "name": "ModeRobust_MOLECULE_PERSIST_LOG.ipynb",
+      "sha256": "b8532ec0becc7337affdcba7a4985a66caf33af1ed36d278136365cfbd86c6cf"
+    },
+    {
+      "bytes": 1116753,
+      "name": "ModeRobust_MOLECULE_PERSIST_LOG_0_26630500_1784562885.pdf",
+      "sha256": "70dc3448f0b8ff23329ec0cd896786746b36bdee6dc8a44678295728ef40243c"
+    },
+    {
+      "bytes": 2326529,
+      "name": "ModeRobust_Printing_Tlog.ipynb",
+      "sha256": "7d07676559ea868dfb48d5c3dd90b7e669aedd4dcf7e70e96d5ed1984b522aeb"
+    },
+    {
+      "bytes": 1496314,
+      "name": "ModeRobust_Printing_Tlog_0_89982700_1784312534.pdf",
+      "sha256": "61caf77c92ca9d3367ebb2efc18044ddb3b630d1bcd6b34c2e90e5208324f400"
+    },
+    {
+      "bytes": 1032929,
+      "name": "ModeRobust_SOUND_LOG v2.0.ipynb",
+      "sha256": "5ffc7cf19f9f6bec715ee392bf48fb68e86006ca62ccc05774a039591e7e09c3"
+    },
+    {
+      "bytes": 765958,
+      "name": "ModeRobust_SOUND_LOGv20_0_86510000_1784396018.pdf",
+      "sha256": "17c50035e25e53ee2534f5b49cb58d6c18845d9bb3b66983540a0fa38abc37a7"
+    },
+    {
+      "bytes": 1571308,
+      "name": "ModeRobust_Tlog_Finance.ipynb",
+      "sha256": "0e14555360f1d8346426fb31433f3cdb37db39c20eee3019486cb667b1d0dc8a"
+    },
+    {
+      "bytes": 1137251,
+      "name": "ModeRobust_Tlog_Finance_0_94032300_1784218997.pdf",
+      "sha256": "be5d761214a27e72511580151bdd39cd4285eb1746bfd0193437c5e9f34dce1c"
+    },
+    {
+      "bytes": 811252,
+      "name": "ModeRobust_ising 2D-1.ipynb",
+      "sha256": "23140ea998732c06e25cfe0605719098246f1f801392fa9004b2abb79b32aada"
+    },
+    {
+      "bytes": 662570,
+      "name": "ModeRobust_ising2D-1_0_16610900_1784209679.pdf",
+      "sha256": "8482cf65bb400623392b14467ee2211f7c95adce22bcbda37d0e6f03e4a45814"
+    },
+    {
+      "bytes": 1762303,
+      "name": "ModeRobust_pharmacovigilance_OWID_Tlog.ipynb",
+      "sha256": "9c92a0f70c8c82d7922d65d7eeea04d2c2f1e26aa9aa0e0b98715017b5a1565e"
+    },
+    {
+      "bytes": 1156404,
+      "name": "ModeRobust_pharmacovigilance_OWID_Tlog_0_24034500_1784464751.pdf",
+      "sha256": "1b24da590ae489c5fda78e1d852011b672d1c29f5c8fb653ea3bcd92ee942bc6"
+    },
+    {
+      "bytes": 943523,
+      "name": "ModeRobust_pharmacovigilance_VAERS_Tlog.ipynb",
+      "sha256": "1268e7134c8e6dc18ff292c9522b61089c38a88b7ba72ff5d0dff0357820dd97"
+    },
+    {
+      "bytes": 713491,
+      "name": "ModeRobust_pharmacovigilance_VAERS_Tlog_0_60919400_1784464798.pdf",
+      "sha256": "be6ac4eef30eabb30ce767e88f73904ce2cad16cb46c71a10509bdf21d63b6d1"
+    },
+    {
+      "bytes": 1983578,
+      "name": "Modefast_Climat_Tlog.ipynb",
+      "sha256": "802cbaad31b9c88fa88b1ccb6076875798815407c69b66aa4a4e1d5cf3095ca4"
+    },
+    {
+      "bytes": 1549286,
+      "name": "Modefast_Climat_Tlog_0_19047100_1784221641.pdf",
+      "sha256": "7935bda6b6d3fad08320a8457c260a6019b4078105a6377abaddb0ff4746688a"
+    },
+    {
+      "bytes": 17,
+      "name": "README.md",
+      "sha256": "ec317d20706fc7788bbed7371a9e807c6d5f222b962c9803b9f11dc11b8e1405"
+    },
+    {
+      "bytes": 1576817,
+      "name": "modefast_MOLECULE_PERSIST_LOG.ipynb",
+      "sha256": "4925477e99ef7d7374cc9bb93c560e5c44933b64b17f31f18f8472c9dc8a372d"
+    },
+    {
+      "bytes": 1077418,
+      "name": "modefast_MOLECULE_PERSIST_LOG_0_03193100_1784561892.pdf",
+      "sha256": "1c9e2898c66e317a2bbcd310ecedeba44929a6d8200f4a235a88e3647f127a9d"
+    }
+  ],
+  "pairs": [
+    {
+      "fast": {
+        "concatenate_lines": [
+          344
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [],
+        "lines": 376,
+        "name": "ModeFast_Bio-ising2d.ipynb",
+        "normalized_sha256": "07f90785e45d90e61660c78cbfe30b3fd9fe1b2f820dc8cb2bc81f62a4687770",
+        "q4_abs_lines": [
+          279
+        ],
+        "q4_mean_lines": [
+          280
+        ],
+        "source_sha256": "a1db717197f20135b465f4757436b6a1827179f89aae308c7f737a847b22d44b",
+        "threshold_scan_lines": []
+      },
+      "group": "Bio-ising2d.ipynb",
+      "mode_only": true,
+      "robust": {
+        "concatenate_lines": [
+          344
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [],
+        "lines": 376,
+        "name": "ModeRobust_Bio-ising2d.ipynb",
+        "normalized_sha256": "07f90785e45d90e61660c78cbfe30b3fd9fe1b2f820dc8cb2bc81f62a4687770",
+        "q4_abs_lines": [
+          279
+        ],
+        "q4_mean_lines": [
+          280
+        ],
+        "source_sha256": "ba1b97c9a1a9a71a3b0b3f90ee36b5ace89c4d4046dd08ef8da5000420179ed3",
+        "threshold_scan_lines": []
+      }
+    },
+    {
+      "fast": {
+        "concatenate_lines": [
+          317,
+          318,
+          414,
+          423,
+          652
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [],
+        "lines": 706,
+        "name": "ModeFast_BioCancer_Tlog.ipynb",
+        "normalized_sha256": "c6eddc747561e154edccc6d1b9bf8abef6daca217d3443f2c24c96cff680de5c",
+        "q4_abs_lines": [
+          494
+        ],
+        "q4_mean_lines": [
+          495
+        ],
+        "source_sha256": "f94e7eac6275864cd427b5728a45a6d4926719ae404382f7dda3a826fe5df0f0",
+        "threshold_scan_lines": [
+          287
+        ]
+      },
+      "group": "BioCancer_Tlog.ipynb",
+      "mode_only": true,
+      "robust": {
+        "concatenate_lines": [
+          317,
+          318,
+          414,
+          423,
+          652
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [],
+        "lines": 706,
+        "name": "ModeRobust_BioCancer_Tlog.ipynb",
+        "normalized_sha256": "c6eddc747561e154edccc6d1b9bf8abef6daca217d3443f2c24c96cff680de5c",
+        "q4_abs_lines": [
+          494
+        ],
+        "q4_mean_lines": [
+          495
+        ],
+        "source_sha256": "f9ccd79e86de5b1ca3c6092e01280a7962e66d2eb851b85ecb821d48129e1491",
+        "threshold_scan_lines": [
+          287
+        ]
+      }
+    },
+    {
+      "fast": {
+        "concatenate_lines": [
+          269,
+          270,
+          366,
+          375,
+          571
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [
+          160,
+          162,
+          199,
+          200,
+          201,
+          214,
+          215,
+          216
+        ],
+        "lines": 622,
+        "name": "Modefast_Climat_Tlog.ipynb",
+        "normalized_sha256": "6ef8a691ecae0bf73afab9337f0b0c2df31b07fe304a26e38972861a272d0cf6",
+        "q4_abs_lines": [
+          446
+        ],
+        "q4_mean_lines": [
+          447
+        ],
+        "source_sha256": "94a30e40b280d6eaaac46e827b6db1a7a885b98d5c44b9300d79368a43aba9bd",
+        "threshold_scan_lines": [
+          239
+        ]
+      },
+      "group": "Climat_Tlog.ipynb",
+      "mode_only": true,
+      "robust": {
+        "concatenate_lines": [
+          269,
+          270,
+          366,
+          375,
+          571
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [
+          160,
+          162,
+          199,
+          200,
+          201,
+          214,
+          215,
+          216
+        ],
+        "lines": 622,
+        "name": "ModeRobust_Climat_Tlog.ipynb",
+        "normalized_sha256": "6ef8a691ecae0bf73afab9337f0b0c2df31b07fe304a26e38972861a272d0cf6",
+        "q4_abs_lines": [
+          446
+        ],
+        "q4_mean_lines": [
+          447
+        ],
+        "source_sha256": "886e4de054092120acbc6d2ba98bcb8a08dd936e871b655ddca2ac3759d55433",
+        "threshold_scan_lines": [
+          239
+        ]
+      }
+    },
+    {
+      "fast": {
+        "concatenate_lines": [
+          214,
+          215,
+          309,
+          318,
+          521
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [
+          137,
+          138,
+          158,
+          159,
+          160,
+          164,
+          165,
+          166,
+          176
+        ],
+        "lines": 568,
+        "name": "ModeFast_Cosmo_Tlog.ipynb",
+        "normalized_sha256": "55b91064eda02a2325b857a8e3de7ca0b72e13bf3bb1b18d9a47166cd6ea7679",
+        "q4_abs_lines": [
+          389
+        ],
+        "q4_mean_lines": [
+          390
+        ],
+        "source_sha256": "2758aac80131fd3730c6d83da5d9457ba7e88d075d5b79e42e7c3c72b383c72f",
+        "threshold_scan_lines": [
+          189
+        ]
+      },
+      "group": "Cosmo_Tlog.ipynb",
+      "mode_only": true,
+      "robust": {
+        "concatenate_lines": [
+          214,
+          215,
+          309,
+          318,
+          521
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [
+          137,
+          138,
+          158,
+          159,
+          160,
+          164,
+          165,
+          166,
+          176
+        ],
+        "lines": 568,
+        "name": "ModeRobust_Cosmo_Tlog.ipynb",
+        "normalized_sha256": "55b91064eda02a2325b857a8e3de7ca0b72e13bf3bb1b18d9a47166cd6ea7679",
+        "q4_abs_lines": [
+          389
+        ],
+        "q4_mean_lines": [
+          390
+        ],
+        "source_sha256": "88ac3d98c6961506ea009e3c1ed1cc3f9497afa90d60a54f7f3cae6ff3c02904",
+        "threshold_scan_lines": [
+          189
+        ]
+      }
+    },
+    {
+      "fast": {
+        "concatenate_lines": [
+          422
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [],
+        "lines": 459,
+        "name": "ModeFast_Ising2DQuantique.ipynb",
+        "normalized_sha256": "57f7d6feb2e5fbfea970737198461198bbf0156fa4f6745e715b37a6612af6e1",
+        "q4_abs_lines": [
+          361
+        ],
+        "q4_mean_lines": [
+          362
+        ],
+        "source_sha256": "c13a118f662cc7255a634f7b342f7533c6eaf80cbb8898c2ccf6a6f2ce6e0fa9",
+        "threshold_scan_lines": []
+      },
+      "group": "Ising2DQuantique.ipynb",
+      "mode_only": true,
+      "robust": {
+        "concatenate_lines": [
+          422
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [],
+        "lines": 459,
+        "name": "ModeRobust_Ising2DQuantique.ipynb",
+        "normalized_sha256": "57f7d6feb2e5fbfea970737198461198bbf0156fa4f6745e715b37a6612af6e1",
+        "q4_abs_lines": [
+          361
+        ],
+        "q4_mean_lines": [
+          362
+        ],
+        "source_sha256": "a6ea51162db7e97e9738e132bfe9e82f3a6af80c890f7dcb64c68cc21ac805e2",
+        "threshold_scan_lines": []
+      }
+    },
+    {
+      "fast": {
+        "concatenate_lines": [
+          497,
+          498,
+          695,
+          768,
+          779
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [],
+        "lines": 1012,
+        "name": "modefast_MOLECULE_PERSIST_LOG.ipynb",
+        "normalized_sha256": "ea72ee7dee7d8bd7911acf0b442a6b07bd8d840e8e75e2fe4779f914d99a91b4",
+        "q4_abs_lines": [
+          891
+        ],
+        "q4_mean_lines": [
+          892
+        ],
+        "source_sha256": "d5a28bb5a9b4193bf7158e156a9e712eb262376d8ea8f020e30e7fcb4d7ecc2e",
+        "threshold_scan_lines": [
+          465
+        ]
+      },
+      "group": "MOLECULE_PERSIST_LOG.ipynb",
+      "mode_only": true,
+      "robust": {
+        "concatenate_lines": [
+          497,
+          498,
+          695,
+          768,
+          779
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [],
+        "lines": 1012,
+        "name": "ModeRobust_MOLECULE_PERSIST_LOG.ipynb",
+        "normalized_sha256": "ea72ee7dee7d8bd7911acf0b442a6b07bd8d840e8e75e2fe4779f914d99a91b4",
+        "q4_abs_lines": [
+          891
+        ],
+        "q4_mean_lines": [
+          892
+        ],
+        "source_sha256": "e50f9e45750d7ca824f410b6ecebcccd54d4501dffc6097d3c2e6cc4e120f750",
+        "threshold_scan_lines": [
+          465
+        ]
+      }
+    },
+    {
+      "fast": {
+        "concatenate_lines": [
+          246,
+          247,
+          340,
+          349,
+          594
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [],
+        "lines": 655,
+        "name": "ModeFast_Printing_Tlog.ipynb",
+        "normalized_sha256": "ba5ee3ca688c47b9e0f0dee8162019fef2bdb21bbf889ce3005aa474c9ed5156",
+        "q4_abs_lines": [
+          426
+        ],
+        "q4_mean_lines": [
+          427
+        ],
+        "source_sha256": "bae11e6f624af56682152cefc21983335cf80d6f30b93d17eed15becb981f415",
+        "threshold_scan_lines": [
+          216
+        ]
+      },
+      "group": "Printing_Tlog.ipynb",
+      "mode_only": true,
+      "robust": {
+        "concatenate_lines": [
+          246,
+          247,
+          340,
+          349,
+          594
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [],
+        "lines": 655,
+        "name": "ModeRobust_Printing_Tlog.ipynb",
+        "normalized_sha256": "ba5ee3ca688c47b9e0f0dee8162019fef2bdb21bbf889ce3005aa474c9ed5156",
+        "q4_abs_lines": [
+          426
+        ],
+        "q4_mean_lines": [
+          427
+        ],
+        "source_sha256": "77c051d19c6adf67f2e32f92618f49242b53d053ab0cd4bda8998803bb3689ee",
+        "threshold_scan_lines": [
+          216
+        ]
+      }
+    },
+    {
+      "fast": {
+        "concatenate_lines": [
+          332,
+          333,
+          410
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [],
+        "lines": 653,
+        "name": "ModeFast_SOUND_LOG v2.0.ipynb",
+        "normalized_sha256": "8fe675725f16be4012d4e6a4801530bc54d1ed41d4799cf4a7efb3e9a8578198",
+        "q4_abs_lines": [
+          462
+        ],
+        "q4_mean_lines": [
+          463
+        ],
+        "source_sha256": "cb10d68b9e10ac727c87defaf7a866fbe6a30d3dea59aa818c7e476d9318dc29",
+        "threshold_scan_lines": [
+          304
+        ]
+      },
+      "group": "SOUND_LOG v2.0.ipynb",
+      "mode_only": false,
+      "robust": {
+        "concatenate_lines": [
+          334,
+          335,
+          412
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [],
+        "lines": 655,
+        "name": "ModeRobust_SOUND_LOG v2.0.ipynb",
+        "normalized_sha256": "111d7c07a536afc1d6d300d6f71088ca7a84dd9a31e8072447a71fe89b754f78",
+        "q4_abs_lines": [
+          464
+        ],
+        "q4_mean_lines": [
+          465
+        ],
+        "source_sha256": "aa222e2feca537cdf9a9f94112cd209c7544fe8e83fc1e13c80af4903c73693d",
+        "threshold_scan_lines": [
+          306
+        ]
+      }
+    },
+    {
+      "fast": {
+        "concatenate_lines": [
+          188,
+          189,
+          287,
+          296,
+          481
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [
+          132,
+          143
+        ],
+        "lines": 529,
+        "name": "ModeFast_Tlog_Finance.ipynb",
+        "normalized_sha256": "f523613f876dc3170821ed5ed85fd38ec848ba961ae331f2c8333229904c436f",
+        "q4_abs_lines": [
+          367
+        ],
+        "q4_mean_lines": [
+          368
+        ],
+        "source_sha256": "e53fc838abc31eb52df266e71788506d4e6a3949faf9c3f2c43171a4727ddc67",
+        "threshold_scan_lines": [
+          156
+        ]
+      },
+      "group": "Tlog_Finance.ipynb",
+      "mode_only": true,
+      "robust": {
+        "concatenate_lines": [
+          188,
+          189,
+          287,
+          296,
+          481
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [
+          132,
+          143
+        ],
+        "lines": 529,
+        "name": "ModeRobust_Tlog_Finance.ipynb",
+        "normalized_sha256": "f523613f876dc3170821ed5ed85fd38ec848ba961ae331f2c8333229904c436f",
+        "q4_abs_lines": [
+          367
+        ],
+        "q4_mean_lines": [
+          368
+        ],
+        "source_sha256": "4c0e5fb0fa40ad9baa5bff4b994abb5151e6f9949f36f6e1bf56c7e888159fb2",
+        "threshold_scan_lines": [
+          156
+        ]
+      }
+    },
+    {
+      "fast": {
+        "concatenate_lines": [
+          409
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [],
+        "lines": 450,
+        "name": "ModeFast_Copie 2 de ising 2D-1.ipynb",
+        "normalized_sha256": "66548423f6f4378255910989f299a86c66783aac8f1c1615c3e1d8a4867c472a",
+        "q4_abs_lines": [
+          346
+        ],
+        "q4_mean_lines": [
+          347
+        ],
+        "source_sha256": "931d1d9bcde08e8d128bb0936f49d86c32ec1dc9a869a886e6f1f11adc6b35e3",
+        "threshold_scan_lines": []
+      },
+      "group": "ising 2D-1.ipynb",
+      "mode_only": true,
+      "robust": {
+        "concatenate_lines": [
+          409
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [],
+        "lines": 450,
+        "name": "ModeRobust_ising 2D-1.ipynb",
+        "normalized_sha256": "66548423f6f4378255910989f299a86c66783aac8f1c1615c3e1d8a4867c472a",
+        "q4_abs_lines": [
+          346
+        ],
+        "q4_mean_lines": [
+          347
+        ],
+        "source_sha256": "f737beeec69d27e613e580a128fb3777b1807de11bd489500d1cd4e2675895ab",
+        "threshold_scan_lines": []
+      }
+    },
+    {
+      "fast": {
+        "concatenate_lines": [
+          416,
+          417,
+          519,
+          529,
+          843
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [],
+        "lines": 902,
+        "name": "ModeFast_pharmacovigilance_OWID_Tlog.ipynb",
+        "normalized_sha256": "1262371ff07e29c50eda92d8e2de8d40c0b0fbac920245cc10783325fb06db00",
+        "q4_abs_lines": [
+          634
+        ],
+        "q4_mean_lines": [
+          635
+        ],
+        "source_sha256": "8007623314393df0de1312c439b059582c82258b44a5306de0c92cfda8664270",
+        "threshold_scan_lines": [
+          381
+        ]
+      },
+      "group": "pharmacovigilance_OWID_Tlog.ipynb",
+      "mode_only": true,
+      "robust": {
+        "concatenate_lines": [
+          416,
+          417,
+          519,
+          529,
+          843
+        ],
+        "fda_drug_endpoint_lines": [],
+        "future_backfill_lines": [],
+        "lines": 902,
+        "name": "ModeRobust_pharmacovigilance_OWID_Tlog.ipynb",
+        "normalized_sha256": "1262371ff07e29c50eda92d8e2de8d40c0b0fbac920245cc10783325fb06db00",
+        "q4_abs_lines": [
+          634
+        ],
+        "q4_mean_lines": [
+          635
+        ],
+        "source_sha256": "0106d91df1ff99ac49185e6adb5e38cf3a1cf36545fbd38699237eeca55674de",
+        "threshold_scan_lines": [
+          381
+        ]
+      }
+    },
+    {
+      "fast": {
+        "concatenate_lines": [
+          391,
+          392,
+          492,
+          502,
+          796
+        ],
+        "fda_drug_endpoint_lines": [
+          175,
+          183
+        ],
+        "future_backfill_lines": [],
+        "lines": 853,
+        "name": "ModeFast_pharmacovigilance_VAERS_Tlog.ipynb",
+        "normalized_sha256": "7a35c7fbabe766c0a2b32228338851aedbcc1aa6ceaa0a3d2db3e1febef79e62",
+        "q4_abs_lines": [
+          601
+        ],
+        "q4_mean_lines": [
+          602
+        ],
+        "source_sha256": "1423dfa722ede1e07eb8c1666ea8a92fd29218a16aba9018e256821a4379b433",
+        "threshold_scan_lines": [
+          358
+        ]
+      },
+      "group": "pharmacovigilance_VAERS_Tlog.ipynb",
+      "mode_only": true,
+      "robust": {
+        "concatenate_lines": [
+          391,
+          392,
+          492,
+          502,
+          796
+        ],
+        "fda_drug_endpoint_lines": [
+          175,
+          183
+        ],
+        "future_backfill_lines": [],
+        "lines": 853,
+        "name": "ModeRobust_pharmacovigilance_VAERS_Tlog.ipynb",
+        "normalized_sha256": "7a35c7fbabe766c0a2b32228338851aedbcc1aa6ceaa0a3d2db3e1febef79e62",
+        "q4_abs_lines": [
+          601
+        ],
+        "q4_mean_lines": [
+          602
+        ],
+        "source_sha256": "a9381ccb66f1be63fe9aabdd9d58e658c3dd6e6a9c35325ef4560cb51788b1e9",
+        "threshold_scan_lines": [
+          358
+        ]
+      }
+    }
+  ],
+  "uncompressed_bytes": 53005067
+}

@@ -1,0 +1,138 @@
+{
+  "array_shape": [
+    2,
+    2,
+    12,
+    3,
+    2,
+    256,
+    4
+  ],
+  "axes": [
+    "system",
+    "split",
+    "independent_block",
+    "control",
+    "chain_role_feature_or_reference",
+    "Monte_Carlo_measurement",
+    "channel"
+  ],
+  "channels": [
+    "abs_magnetization",
+    "spatial_positive_bond_correlation",
+    "spatial_lowest_mode_intensity",
+    "signed_magnetization"
+  ],
+  "data_sha256": "5b322d13cafd7b410871439fd04104d756b6456c9eff8c3fb490f792c4a10bbd",
+  "n_chains": 288,
+  "n_config_measurements": 73728,
+  "physics_selfchecks": 89,
+  "protocol_sha256": "c6f078d76c54f09ff1697892ee75030e178f51587c1dce091fca8a4ccc927782",
+  "real_time": false,
+  "seed_metadata": [
+    {
+      "K_imaginary": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "K_space": [
+        0.3,
+        0.44068679350977147,
+        0.6
+      ],
+      "L": 16,
+      "M": 1,
+      "beta": [
+        0.3,
+        0.44068679350977147,
+        0.6
+      ],
+      "n_chains": 72,
+      "seed_entropy": 1184107,
+      "seed_spawn_key": [
+        0
+      ],
+      "split": "DEV",
+      "system": "classical"
+    },
+    {
+      "K_imaginary": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "K_space": [
+        0.3,
+        0.44068679350977147,
+        0.6
+      ],
+      "L": 16,
+      "M": 1,
+      "beta": [
+        0.3,
+        0.44068679350977147,
+        0.6
+      ],
+      "n_chains": 72,
+      "seed_entropy": 1184107,
+      "seed_spawn_key": [
+        1
+      ],
+      "split": "HELD",
+      "system": "classical"
+    },
+    {
+      "K_imaginary": [
+        0.3368389968408369,
+        0.5064812046724525,
+        0.842799996660017
+      ],
+      "K_space": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "L": 8,
+      "M": 16,
+      "beta": [
+        2.0,
+        2.0,
+        2.0
+      ],
+      "n_chains": 72,
+      "seed_entropy": 1184107,
+      "seed_spawn_key": [
+        2
+      ],
+      "split": "DEV",
+      "system": "TFIM"
+    },
+    {
+      "K_imaginary": [
+        0.3368389968408369,
+        0.5064812046724525,
+        0.842799996660017
+      ],
+      "K_space": [
+        0.125,
+        0.125,
+        0.125
+      ],
+      "L": 8,
+      "M": 16,
+      "beta": [
+        2.0,
+        2.0,
+        2.0
+      ],
+      "n_chains": 72,
+      "seed_entropy": 1184107,
+      "seed_spawn_key": [
+        3
+      ],
+      "split": "HELD",
+      "system": "TFIM"
+    }
+  ]
+}

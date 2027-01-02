@@ -1,0 +1,120 @@
+{
+  "A": {
+    "aggregates": {
+      "alpha_off": {
+        "empty": 4,
+        "exact_count": 1692,
+        "spend": 7602335,
+        "worlds": 12
+      },
+      "hidden_common": {
+        "empty": 9,
+        "exact_count": 724,
+        "spend": 6797974,
+        "worlds": 12
+      },
+      "nominal": {
+        "empty": 0,
+        "exact_count": 15930,
+        "spend": 61638215,
+        "worlds": 96
+      },
+      "support_off": {
+        "empty": 11,
+        "exact_count": 1,
+        "spend": 8554187,
+        "worlds": 12
+      }
+    },
+    "all_high_budget_endpoint_costs_and_sets_match": true,
+    "checked_states": 11520,
+    "held_worlds": 132,
+    "independent_assertions": 11806,
+    "method": "Full ring cosine spectrum; independent partial-index tail, fresh reserve replay, full-view budget proof; no reliance on Fast scheduler order once every surviving state is refined"
+  },
+  "B": {
+    "R1_core": "1041711de21ffab35a7603b667236c0b0efb534a972abd63c16c4b4d1dd7d1bf",
+    "R2_core": "4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+    "all_field_slots_compared": 29232,
+    "differences": 0,
+    "protocol_differences": [
+      "core_sha256"
+    ],
+    "same_data_sha256": "5b322d13cafd7b410871439fd04104d756b6456c9eff8c3fb490f792c4a10bbd",
+    "whole_measurements_bytes_equal": true
+  },
+  "C": {
+    "all_exact": true,
+    "artifacts": [
+      {
+        "file": "results.json",
+        "identical": true,
+        "sha256": "16bfa80712615327905d2b4343b87f227cca4a0c7606262555f8ce030d945b90",
+        "size": 230006
+      },
+      {
+        "file": "cells.json.gz",
+        "identical": true,
+        "sha256": "f992c24f17f9a2f00db66a67d843d09006174f4245023661a432bea390a1dbbd",
+        "size": 378538
+      },
+      {
+        "file": "predictions.json.gz",
+        "identical": true,
+        "sha256": "ebc3926ed29d3894f4a76629b0aa672a97840577224f4a007291437f2ef4e7aa",
+        "size": 69215
+      },
+      {
+        "file": "individual_results.json",
+        "identical": true,
+        "sha256": "9f3fc79a148f987e5a9e3f8ba9a9205b2b55bd80a6d33949769d23463fb60b65",
+        "size": 25298
+      }
+    ],
+    "checks": {
+      "29_unique": 768,
+      "64_held_predictions": 84,
+      "common_controls": 64,
+      "computed_brier": 84,
+      "correct_sample_count": 256,
+      "groups": 1,
+      "held_only": 5376,
+      "paired": 64,
+      "prediction_key_unique": 5376,
+      "q4_counts": 174,
+      "quadrant_counts": 1682,
+      "split": 64,
+      "three_flux": 256,
+      "typed_numeric_or_category": 22272,
+      "valid_probability": 5376,
+      "valid_sha256": 768
+    },
+    "environment": {
+      "numpy": "2.3.5",
+      "python": "3.12.16",
+      "scipy": "1.17.0",
+      "sklearn": "1.8.0"
+    },
+    "raw_CWRU_not_included": true
+  },
+  "D": {
+    "batteries_requested": 1344,
+    "derived_sha256": "083796cc9b85dcb31201ff182b1f9b6a7d98a0343e79c9f1d2e52b649a18e7a4",
+    "exact_replay": true,
+    "result_sha256": "286783d7a373a74dd75ddb009e92751fb92705aaa7eec96ed6dc328464261b0d",
+    "unique_batteries": 336,
+    "worlds": 336
+  },
+  "core_sha256": "4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+  "history": {
+    "exact_replay": true,
+    "files": 50,
+    "inventory_sha256": "1d2e3bd2530b6f8035a191ef60233d02cd5d98524303ef84856436fef51e0c6f",
+    "mode_only": 11,
+    "pairs": 12
+  },
+  "independent_assertions": 21503,
+  "parent_commit": "4756ef16219de96e65468565c27879255b46da10",
+  "scope": "Synthetic conditional evidence and static historical audit; no real causal or physical universal certification",
+  "svg_sha256": "f63777808b0a7e5c5d33eb2da61c36027d7ea9e192e0a373e496465cd7082a7a"
+}
