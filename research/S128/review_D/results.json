@@ -1,0 +1,71 @@
+{
+  "actual_F3_calls": 80,
+  "actual_V364_calls": 217,
+  "archives": [
+    {
+      "archive_payloads": 28,
+      "bytes": 1078324,
+      "name": "S128_D_Instrument_Reference_Transfer_Private.zip",
+      "sha256": "758e2eddf7737f31cc82a8140e82b07729a6bb25e44489304dd9e2a93a17ca1b"
+    },
+    {
+      "archive_payloads": 17,
+      "bytes": 530377,
+      "name": "S128_D_Instrument_Reference_Transfer_Public.zip",
+      "sha256": "38b980ad8de449771a57c8992fac00e4898ffcd4517cd93cc9cb3f5e9342f95c"
+    }
+  ],
+  "checks": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "G4": 1,
+    "G5": 1,
+    "R0_calibration_exact": 1,
+    "R0_only_rename": 1,
+    "actual_F3_field": 2320,
+    "aggregate_metric": 594,
+    "aggregate_n": 54,
+    "alias_ledger_exact": 1440,
+    "alias_opposite_label": 1440,
+    "calibration_frozen": 1,
+    "core_sha": 1,
+    "coverage_point": 8640,
+    "declared_support_refusal": 36,
+    "exact_outward_calibration_box": 192,
+    "example_import_exact": 1,
+    "frame_decision_invariance": 480,
+    "gel": 1,
+    "instrument_contains_pre": 8640,
+    "real_V364_MC": 216,
+    "real_V364_geometry": 216,
+    "real_no_physical": 216,
+    "recalibrate_center_sd": 32,
+    "recalibrate_rank": 32,
+    "recalibrate_scores": 32,
+    "regen_calibration_raw": 236,
+    "regenerate_context_values": 8640,
+    "replay_audit": 1,
+    "replay_byte_exact": 5,
+    "replay_result": 1,
+    "run_frozen": 1,
+    "sets": 8640,
+    "stat_vs_robust": 8640,
+    "statistical_not_robust": 192,
+    "unknown": 8640,
+    "zip_crc": 2,
+    "zip_hash": 45,
+    "zip_member_set": 2,
+    "zip_public_manifest": 22
+  },
+  "forced_pairs": 1264,
+  "max_frame_shift_corrected_residual": 5.551115123125783e-16,
+  "paired_correct": 1261,
+  "source_hashes": {
+    "ledger": "b5b3b0bf9a97a9e913057ff7a7643f4e61f48552577d89b76fea0c08e36e8f62",
+    "protocol": "516cbc42d74cfcaa757a801debf3636855339b720eb065869384d4bd94da62ce",
+    "results": "f0979d4199f7db0762850d2c451d411cd62604d64d25094075a7a9a8625bf818",
+    "run": "0d9f868b28f61f752f2a9be8c1f98e5ae9e82cc1b1138c7c8b40f053c67af3e6"
+  },
+  "total": 59658
+}

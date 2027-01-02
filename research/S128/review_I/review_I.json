@@ -1,0 +1,28 @@
+{
+  "all_passed": true,
+  "assertions": 43548,
+  "checks": {
+    "determinant_exact": 840,
+    "deterministic_rank1": 72,
+    "deterministic_zero_det": 72,
+    "exact_rank": 840,
+    "gel": 2,
+    "grid_count": 1,
+    "innovation_congruence": 32340,
+    "manifest": 6,
+    "original_assertions": 1,
+    "positive_leading_minor": 4620,
+    "rank1_outer_product": 3072,
+    "reference_sign": 840,
+    "replay_exact": 1,
+    "reported_counts": 1,
+    "row_parameters": 840
+  },
+  "counts": {
+    "deterministic_rank1": 72,
+    "dimensions_above4": 504,
+    "dimensions_below4": 252,
+    "dimensions_equal4": 84
+  },
+  "scope": "independent fraction-free Bareiss determinant, rank via pivoting, innovations congruence, exact stored rows, seal and replay; no finite estimator or physical D inference"
+}

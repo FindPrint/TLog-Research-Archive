@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.4 (S127, contrat d’incertitude déclaratif, non promue physiquement). Dernière campagne calculée : S127 (incertitude conjointe et qualification). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.4 (S127, contrat d’incertitude déclaratif, non promue physiquement). Dernière campagne calculée : S128 (précurseurs signés et acquisition). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **V3.4.2 candidate technique (S95, non promue) :** [Fichier .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py) · [Guide](research/S95/D/GUIDE_V342_FR.md) · [Rapport S95](research/S95/README_S95.md).
 
@@ -14,6 +14,10 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S128 — Précurseurs signés et acquisition
+
+S128 distingue précurseurs signés, ralentissement et acquisition complémentaire. Les gains locaux face au CSD ne franchissent pas les portes conjointes ; la comparaison bruit blanc/substituts/Ising historique à m et τ appariés montre que le franchissement de 4 peut provenir du plongement. V3.6.4 et théorie restent intactes. [Rapport S128](research/S128/README_S128.md) · [Archives](research/S128/ASSETS.md).
 
 ## S127 — Incertitude conjointe et qualification
 

@@ -1,0 +1,44 @@
+{
+  "private/measurements.json": {
+    "bytes": 9013596,
+    "exact": true,
+    "replay": "private/meas_replay.json",
+    "sha256": "76ce2413f9d87ef85bd1f91bdd1c1519772a91a345e283a2bc4f348435aed1ab"
+  },
+  "private/raw.npz": {
+    "bytes": 1446012,
+    "exact": true,
+    "replay": "private/raw_replay.npz",
+    "sha256": "bed2255b850529b1061bf6f776cae4875824ec97c1b139bf07c970297e417209"
+  },
+  "public/ar_control.json": {
+    "bytes": 37037,
+    "exact": true,
+    "replay": "private/ar_replay.json",
+    "sha256": "606aa15dfe04b1c6bd22d21b2e998cb69fa85bcf18d4db0ed0ab83a844c21f19"
+  },
+  "public/audit.json": {
+    "bytes": 721,
+    "exact": true,
+    "replay": "private/audit_replay.json",
+    "sha256": "0c5e8a5c7601d1d7d12f612c487af7f0c290c17d18c92a81b24aa3c0ed62e54b"
+  },
+  "public/diagnostic.json": {
+    "bytes": 13923599,
+    "exact": true,
+    "replay": "private/diagnostic_replay.json",
+    "sha256": "137d94d6b29fe18504606cc54be3eb7ffdc10a2c4c8ca04c6302088fe95e8b24"
+  },
+  "public/measurement_summary.json": {
+    "bytes": 54405,
+    "exact": true,
+    "replay": "private/summary_replay.json",
+    "sha256": "5e51f9834ce1b6fe6f93671d35b7b34bf2df047b3c27fbaa011a0a6dcee472d1"
+  },
+  "public/results.json": {
+    "bytes": 2345655,
+    "exact": true,
+    "replay": "private/results_replay.json",
+    "sha256": "9d80c81a0c930a2ce51d02fc5a467fd6612b15dd7d8149acbe4b6b0c769eafcf"
+  }
+}

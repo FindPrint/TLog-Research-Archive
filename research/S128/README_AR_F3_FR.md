@@ -1,0 +1,18 @@
+# S128-G — Le flux identique ne peut pas être départagé par 29 estimateurs
+Protocole gelé, V3.6.4 inchangée. Le modèle est une illustration synthétique en population gaussienne de la limite mathématique F et de la lecture des signatures réellement calculées. Les deux mondes de chaque groupe utilisent exactement y=u+v : u et v sont deux AR stationnaires indépendants de variances 1 et coefficients .75/.25. Attribuer à u plutôt qu'à v le statut de latent échange signal et instrument sans changer y. La deuxième mesure nominale z=u+w_bas ou z=v+w_haut possède une même loi marginale dans les deux cas, mais ses erreurs sont indépendantes de y et du mode latent. Les covariances croisées peuvent identifier le mode commun. En transfert, z=y (erreur commune cachée) : aucune nouvelle information. Coût déclaré deux flux de même longueur, non coût réel de capteur et d'étalonnage.
+
+48 groupes indépendants (16 DEV, 16 HELD nominal, 16 stress TRANSFER), 96 mondes, 576 batteries demandées, 336 effectivement calculées, 16 704 champs (15 553 points, 576 catégories, 575 non estimables), 30 ajustements. Fenêtres préfixées 128/256/512, deux flux, 29 signatures et masques distincts par flux, aucun moyennage des ancres. Entraînement DEV seul : étendue et médiane, masques et vocabulaire; aucun seuil recalé après réserve. Brier binaire scalaire, précision sur 32 mondes HELD. Toutes les entrées de y et signatures F3 correspondantes dans les deux mondes sont égales exactement; la précision maximale pour un classifieur déterministe sur cette paire est 1/2, le Brier minimum moyen est .25.
+
+| Modèle, n512 | Brier LR HELD | ET HELD | LR exactitude | ET exactitude |
+|---|---:|---:|---:|---:|
+| BASE y | .25000 | .25000 | 16/32 | 16/32 |
+| 29 seuls y | .25000 | .25000 | 16/32 | 16/32 |
+| 29 seuls y,z (batteries marginales) | .26334 | .26049 | 16/32 | 12/32 |
+| JOINT (moments y/z, covariances croisées) | .12497 | .04260 | 32/32 | 32/32 |
+| JOINT + 29 | .13747 | .12239 | 31/32 | 32/32 |
+
+G1, G2, G4 passent, G3 (gain conjoint ≥10% après les 29) échoue. Ce ne sont pas des portes d'adoption physique. Ajouter les 29 aux deux vues augmente le nombre de colonnes de 46 à 335 pour n512, sans gain confirmé. La corrélation croisée est une nouvelle observable dans ce montage et non une manipulation des valeurs pour faire gagner TLog. L'asymétrie certaine porte sur ce que l'instrument mesure : les batteries individuelles ne peuvent résoudre l'alias exact de y. Avec deux capteurs indépendants la structure conjointe peut l'expliquer. En TRANSFER les deux capteurs copient y par construction ; les paires donnent des prédictions exactement identiques pour toutes les méthodes, exactitude 1/2 et risque de confiance inutile (ET JOINT Brier .32001). Cela exige une qualification indépendante du caractère complémentaire d'un capteur et des nuls de dépendance. Pas de vérité causale inférée ; ce contre-exemple montre ce que même un outil universel ne peut pas faire sans nouvelles informations.
+
+Rejeu : `OPENBLAS_NUM_THREADS=1 python ar_f3_alias.py /chemin/TLog_V3_6_4_Universel_Candidate.py rejeu`, comparer input, measurements, ledger et summary JSON. Toutes données synthétiques reproductibles, aucun fichier tiers ni humain. Voir F pour l'identité exacte en population et les effets de cadence, qui ne sont pas automatiquement transposables aux échantillons finis.
+
+Rejeu effectué : les quatre JSON (entrées, mesures, probabilités, résumé) sont identiques à l'octet près. 11 424 contrôles d'assertion dans le calcul auteur, dont parité F3 et prédiction paire. Les scores de Brier de comparaison ne doivent pas être mélangés sans conversion avec la somme binaire des deux carrés.

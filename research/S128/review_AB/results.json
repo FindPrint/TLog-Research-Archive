@@ -1,0 +1,81 @@
+{
+  "archives_A": {
+    "S128_A_Signed_Timing_Private.zip": {
+      "entries": 24,
+      "members": 25,
+      "sha256": "306ca81cede1846dfea5d3f683a8e8341e482191e4ecf0d769e54ac03dfd41c6"
+    },
+    "S128_A_Signed_Timing_Public.zip": {
+      "entries": 14,
+      "members": 15,
+      "sha256": "966391d34442ae63ed5e2472ee57de573b35464cbfe22c3d1ab6ce169b753635"
+    }
+  },
+  "archives_B": {
+    "S128_B_Signed_Monitoring_CSD_Private.zip": {
+      "entries": 26,
+      "members": 27,
+      "sha256": "c18d2e463fd52049d52c5b1507e5ea6c55ff57477f59e128ae83e0a6802f3b12"
+    },
+    "S128_B_Signed_Monitoring_CSD_Public.zip": {
+      "entries": 26,
+      "members": 27,
+      "sha256": "c18d2e463fd52049d52c5b1507e5ea6c55ff57477f59e128ae83e0a6802f3b12"
+    }
+  },
+  "checks": {
+    "A_CAL_only_threshold": 54,
+    "A_acceptance_metrics": 216,
+    "A_chronology": 1368,
+    "A_disjoint_groups": 20,
+    "A_equal_budget_gate": 1,
+    "A_exact_calls": 1,
+    "A_gap_visible": 48,
+    "A_group_bootstrap": 8,
+    "A_group_pairing": 5,
+    "A_initial_not_future_peak": 330,
+    "A_joint_gate": 4,
+    "A_pre_alias_probability_identical": 42,
+    "A_pre_response_reference": 330,
+    "A_probability_metrics": 216,
+    "A_probe_chronology": 342,
+    "A_probe_mean": 330,
+    "A_raw_label_group": 114,
+    "A_right_window_mean": 1320,
+    "A_slot_counts": 1,
+    "B_Brier": 294,
+    "B_CAL_threshold": 98,
+    "B_alarms": 294,
+    "B_chronology": 768,
+    "B_exact_calls": 1,
+    "B_family_selection_CAL_only": 2,
+    "B_group_bootstrap": 16,
+    "B_group_count": 4,
+    "B_group_details": 294,
+    "B_group_metrics": 294,
+    "B_groups_disjoint": 12,
+    "B_joint_gate": 4,
+    "B_lead_allowed": 7056,
+    "B_lead_metrics": 294,
+    "B_model_gate": 8,
+    "B_planned_null_denominator": 294,
+    "B_qualification_any": 768,
+    "B_qualified_count": 294,
+    "B_raw_label_group": 768,
+    "B_right_window_mean": 2244,
+    "B_slot_counts": 1,
+    "B_window_length": 2304,
+    "ZIP_CRC": 4,
+    "ZIP_complete_manifest": 4,
+    "ZIP_entry_exact_source": 90,
+    "ZIP_entry_immutable": 90,
+    "ZIP_no_external_raw": 84,
+    "ZIP_safe_paths": 4,
+    "registry29": 4014,
+    "synthetic_NPZ_records": 6,
+    "synthetic_raw_allowlist": 6,
+    "typed_mask": 116406
+  },
+  "scope": "independent metrics/group/bootstrap/window/field/archive audit, no refit",
+  "total": 141570
+}
