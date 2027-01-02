@@ -1,3 +1,7 @@
+# S117 — 1er janvier 2027
+
+Monte-Carlo inverse exact conditionnel multi-niveau/question, validation locale de K8 sans transfert universel, étude des dépassements de support, MC causal et non causal déclarés. Source FRAP indépendante non-confirmation C6. V3.6.0 candidate logicielle (324/324), catalogue fini optionnel et audit MC; aucune causalité ni référence universelle certifiée. V3.5.1 et théorie intactes. [Rapport S117](research/S117/README_S117.md) · [Archives](research/S117/ASSETS.md).
+
 # S116 — 1er janvier 2027
 
 Retours conditionnels A/B/C/W, 2 304 batteries F3 uniques, 406 paires et Monte Carlo de sous-ensembles ; deux sources réelles FRAP et analyse conditionnelle des 15 familles ; aucun gain universel. V3.5.1 candidate logicielle (306/306) conserve les 29 valeurs et qualifie les conflits de support C8, V3.5.0 et théorie intactes. [Rapport S116](research/S116/README_S116.md) · [Archives](research/S116/ASSETS.md).

@@ -1,0 +1,824 @@
+{
+  "distribution": "3.6.0-candidate-s117-finite-inverse-catalog",
+  "f3_source_version": "7.1.0-candidate-s45",
+  "native": {
+    "version": "3.6.0-candidate-s117-finite-inverse-catalog",
+    "tests": [
+      {
+        "test": "formule_tlog_ref4",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "test": "formule_tlog_neg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "test": "scale_tension_power_law",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "test": "nan_refus_sans_compaction",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "test": "clause_b_sinus_2005_A2",
+        "ok": true,
+        "detail": "(9, (2, 1.1498701272154095))"
+      },
+      {
+        "test": "clause_b_m3_sans_repli",
+        "ok": true,
+        "detail": "1.122985698958209"
+      },
+      {
+        "test": "clause_b_temoin_D",
+        "ok": true,
+        "detail": "(2, 1.1526907950241518)"
+      },
+      {
+        "test": "bruit_blanc_sans_plateau",
+        "ok": true,
+        "detail": "None"
+      },
+      {
+        "test": "lorenz_plateau_A2",
+        "ok": true,
+        "detail": "(4, 1.9890584142011105)"
+      },
+      {
+        "test": "cube_3D_debiaise",
+        "ok": true,
+        "detail": "(2.933, 2.991)"
+      },
+      {
+        "test": "cube_4D_debiaise",
+        "ok": true,
+        "detail": "(3.906, 3.837)"
+      },
+      {
+        "test": "iaaft_spectre",
+        "ok": true,
+        "detail": "1.0"
+      },
+      {
+        "test": "iaaft_marginales",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "test": "resultante_non_moyenne",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "test": "contradiction_nommee",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "test": "c4_gate_bruit_blanc_non_powerlaw",
+        "ok": true,
+        "detail": "NON_APPLICABLE_NON_POWERLAW"
+      },
+      {
+        "test": "voie1_aveuglement",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "test": "exclusions_nommees",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "test": "p_c3_bilateral_sym",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "test": "p_c3_bilateral_extreme",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "test": "axe_externe_memoire_pas_injecte",
+        "ok": true,
+        "detail": "SOLIDE (2.6381s)"
+      },
+      {
+        "test": "determinisme_voie2",
+        "ok": true,
+        "detail": "8fcb82651634"
+      },
+      {
+        "test": "sinusoide_non_bloquee_par_c4",
+        "ok": true,
+        "detail": "('NON_APPLICABLE_NON_POWERLAW', 'saturation')"
+      },
+      {
+        "test": "lorenz_non_bloque_par_c4",
+        "ok": true,
+        "detail": "('NON_APPLICABLE_NON_POWERLAW', 'saturation')"
+      },
+      {
+        "test": "hurst_bm_dfa_corrige",
+        "ok": true,
+        "detail": "0.482"
+      },
+      {
+        "test": "spectral_dim_sinus_none_info_preserved",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "test": "axe_externe_block_permute_bh",
+        "ok": true,
+        "detail": "0.06666666666666667"
+      },
+      {
+        "test": "axe_v22_exhaustif_eq_bruteforce",
+        "ok": true,
+        "detail": "(0.442089, 0.442089, 81)"
+      },
+      {
+        "test": "axe_v22_d_signe_direction",
+        "ok": true,
+        "detail": "(1.804, -2.115)"
+      },
+      {
+        "test": "axe_v22_topk_sparse",
+        "ok": true,
+        "detail": "(0.232, 2.663)"
+      },
+      {
+        "test": "axe_v22_top_fluxes_nommes",
+        "ok": true,
+        "detail": "[('down', -2.12), ('up', 1.8)]"
+      },
+      {
+        "test": "axe_v23_tie_safe",
+        "ok": true,
+        "detail": "(0.5, 0.75, 1.0)"
+      },
+      {
+        "test": "axe_v23_densite_flag_et_correction",
+        "ok": true,
+        "detail": "(0.502, 0.501, 0.5, 9.06)"
+      },
+      {
+        "test": "axe_v23_edge_flag",
+        "ok": true,
+        "detail": "(8.0, True, True)"
+      },
+      {
+        "test": "axe_v23_plateau_metrics",
+        "ok": true,
+        "detail": "(0.066, 0.045, 1.34)"
+      },
+      {
+        "test": "axe_v23_scan_local_sparse",
+        "ok": true,
+        "detail": "(0.701, 2.764, 0.12)"
+      },
+      {
+        "test": "axe_v23_surrogate_lisse",
+        "ok": true,
+        "detail": "0.87"
+      },
+      {
+        "test": "axe_v23_hygiene_flux",
+        "ok": true,
+        "detail": "['chiF_per_site', 'gap']"
+      },
+      {
+        "test": "axe_v23_axe_externe_complet",
+        "ok": true,
+        "detail": "('SOLIDE', 'SOLIDE', 0.5)"
+      },
+      {
+        "test": "axe_v23_non_evaluable",
+        "ok": true,
+        "detail": "(0, 'NON_EVALUABLE', 'NON_EVALUABLE')"
+      },
+      {
+        "test": "axe_v23_flux_constant",
+        "ok": true,
+        "detail": "(1.831, 0.0)"
+      },
+      {
+        "test": "axe_v23_grille_tres_dense",
+        "ok": true,
+        "detail": "(0.5, 99.3, 0.0)"
+      },
+      {
+        "test": "axe_v23_edge_flag_haut",
+        "ok": true,
+        "detail": "(92.0, 'haut')"
+      },
+      {
+        "test": "voie2_cloud_double_analyse_echelle",
+        "ok": true,
+        "detail": "(1.18, 3.62)"
+      },
+      {
+        "test": "voie2_cloud_sous_echantillonnage_parallele",
+        "ok": true,
+        "detail": "([3.3021034284576114, 3.846410662510735], True)"
+      },
+      {
+        "test": "v24_logistique_500_plateau_corrige",
+        "ok": true,
+        "detail": "(1, (2, 1.0292438552952534))"
+      },
+      {
+        "test": "v24_henon_500_plateau_corrige",
+        "ok": true,
+        "detail": "(1, (2, 1.179621580152173))"
+      },
+      {
+        "test": "v24_eckmann_ruelle_filtre_faux_plateau",
+        "ok": true,
+        "detail": "None"
+      },
+      {
+        "test": "v24_axe_default_smooth_surrogate_no_fp",
+        "ok": true,
+        "detail": "0"
+      }
+    ],
+    "passed": 49,
+    "total": 49,
+    "n_fail": 0,
+    "duree_s": 132.836,
+    "all_passed": true
+  },
+  "fast": {
+    "version": "3.6.0-candidate-s117-finite-inverse-catalog",
+    "tests": {
+      "integrity": true,
+      "battery_registry": true,
+      "unrepresentable_span_refusal": true,
+      "levina_equal_radii_abstain": true,
+      "levina_continuous_support": true,
+      "levina_raw_units_1e-240": true,
+      "levina_raw_units_1e-12": true,
+      "levina_raw_units_1e+240": true,
+      "levina_duplicate_support_abstain": true,
+      "levina_unrepresentable_span": true,
+      "stationary_resolution": true,
+      "weak_resolvable": true,
+      "gap_rejected": true,
+      "scan_threshold_maxsep_copy_invariance": true,
+      "scan_threshold_local_copy_invariance": true,
+      "iaaft_marginal": true,
+      "twonn_near_regular_abstain": true,
+      "unit_invariance_sevcik": true,
+      "unit_invariance_box": true,
+      "unit_invariance_hurst_rs": true,
+      "unit_invariance_mfdfa": true,
+      "typed_fields": true,
+      "no_physical_claim": true,
+      "archived_engine_absent": true
+    },
+    "all_passed": true,
+    "passed": 24,
+    "total": 24,
+    "archived_tests_not_executed": [
+      "pipeline_no_empty_success",
+      "pipeline_gap_no_compaction",
+      "pipeline_prefix_fixture"
+    ]
+  },
+  "f3": {
+    "all_passed": true,
+    "total": 9
+  },
+  "shared_formula_registry": true,
+  "extensions": {
+    "S46_integration": {
+      "all_passed": true,
+      "result": {
+        "tests": {
+          "epoch_nanosecond_and_missing_preserved": true,
+          "blank_row_not_compacted": true,
+          "duplicate_names_refused": true,
+          "input_not_overwritten": true,
+          "shared_registry_29": true,
+          "s102_loupe_resolution_rank_separate": true,
+          "new_routes_linked": true
+        },
+        "passed": 7,
+        "total": 7,
+        "all_passed": true
+      }
+    },
+    "S47_LB_model_guard": {
+      "all_passed": true,
+      "result": {
+        "tests": {
+          "native_near_equidistant_refusal": true,
+          "f3_near_equidistant_refusal": true,
+          "ordinary_native_value_retained": true,
+          "ordinary_f3_value_retained": true,
+          "invalid_clouds_remain_unavailable": true
+        },
+        "passed": 5,
+        "total": 5,
+        "all_passed": true
+      }
+    },
+    "S51_D1_grid_metadata": {
+      "all_passed": true,
+      "result": {
+        "tests": {
+          "flat_exact": true,
+          "varying_grid": true,
+          "short_non_estimable": true,
+          "value_preserved": true,
+          "no_physical_verdict": true,
+          "retained_scales": true
+        },
+        "passed": 6,
+        "total": 6,
+        "all_passed": true
+      }
+    },
+    "S55_additive_contract": {
+      "all_passed": true,
+      "result": {
+        "tests": {
+          "no_dimension_for_constant": true,
+          "parameter_propagation": true,
+          "ties_boundary_only": true,
+          "no_inferred_iid_p": true,
+          "no_physical_claim": true,
+          "full_source_seal": true
+        },
+        "passed": 6,
+        "total": 6,
+        "all_passed": true
+      }
+    },
+    "S57_qualification": {
+      "all_passed": true,
+      "result": {
+        "tests": {
+          "native_growth_parity": true,
+          "f3_growth_parity": true,
+          "battery_parity": true,
+          "d2_replay_exact": true,
+          "no_time_for_unordered": true,
+          "gap_refused": true,
+          "resolution_refused": true,
+          "category_has_distinct_kind": true,
+          "fixed_support": true,
+          "full_seal": true
+        },
+        "passed": 10,
+        "total": 10,
+        "all_passed": true
+      }
+    },
+    "S116_embedding_dimension_check": {
+      "all_passed": true,
+      "result": {
+        "tests": {
+          "strict_above": true,
+          "exact_equality": true,
+          "below": true,
+          "no_estimate": true,
+          "no_geometry": true,
+          "bad_geometry": true,
+          "inconsistent_geometry": true,
+          "unrelated_estimand": true,
+          "two_fields_only": true,
+          "values_preserved": true,
+          "no_physical_claim": true,
+          "refusal_named": true
+        },
+        "passed": 12,
+        "total": 12,
+        "all_passed": true
+      }
+    },
+    "S117_finite_inverse_catalog": {
+      "all_passed": true,
+      "result": {
+        "tests": {
+          "closed_interval_ties_retained": true,
+          "unknown_retained": true,
+          "separate_not_implicit_chain": true,
+          "abstain_incomplete": true,
+          "projection_same_set": true,
+          "mc_does_not_prune": true,
+          "permutation_invariance": true,
+          "reproducibility": true,
+          "no_fit_not_new_class": true,
+          "singleton_not_certified": true,
+          "false_singleton_abstain": true,
+          "acquisition_disjoint_and_unknown": true,
+          "unchanged_theory": true,
+          "future_unavailable": true,
+          "inverted_interval": true,
+          "unknown_observation": true,
+          "cyclic_views": true,
+          "mc_overdraw": true
+        },
+        "passed": 18,
+        "total": 18,
+        "all_passed": true,
+        "scope": "software conditional compatibility only"
+      }
+    },
+    "S57_multiflux": {
+      "all_passed": true,
+      "result": {
+        "name": "S57_MULTIFLUX_SUPPORT_V1",
+        "passed": 17,
+        "total": 17,
+        "all_passed": true,
+        "checks": [
+          {
+            "name": "exact_epoch_ns",
+            "passed": true
+          },
+          {
+            "name": "support_exact",
+            "passed": true
+          },
+          {
+            "name": "missing_slot_retained",
+            "passed": true
+          },
+          {
+            "name": "orientation_reversal",
+            "passed": true
+          },
+          {
+            "name": "budget",
+            "passed": true
+          },
+          {
+            "name": "duplicate",
+            "passed": true
+          },
+          {
+            "name": "clock_mismatch",
+            "passed": true
+          },
+          {
+            "name": "unknown_clock",
+            "passed": true
+          },
+          {
+            "name": "unit_mismatch",
+            "passed": true
+          },
+          {
+            "name": "ambiguous_time",
+            "passed": true
+          },
+          {
+            "name": "bad_order",
+            "passed": true
+          },
+          {
+            "name": "unsafe_float",
+            "passed": true
+          },
+          {
+            "name": "mismatched_lengths",
+            "passed": true
+          },
+          {
+            "name": "bool_measurement",
+            "passed": true
+          },
+          {
+            "name": "nonfinite_infinity",
+            "passed": true
+          },
+          {
+            "name": "no_positional_alignment",
+            "passed": true
+          },
+          {
+            "name": "no_causal_promotion",
+            "passed": true
+          }
+        ],
+        "physical_qualification": "NOT_ESTABLISHED"
+      }
+    },
+    "S89_declared_joint_support": {
+      "all_passed": true,
+      "result": {
+        "tests": {
+          "legacy_default_no_new_keys": true,
+          "pairwise_60_joint_zero": true,
+          "missing_and_order_slots": true,
+          "mixed_units_not_harmonized": true,
+          "insufficient_joint": true,
+          "unkeyed_refused": true,
+          "group_refused": true,
+          "support_type_refused": true,
+          "unknown_clock_refused_numeric_counts": true,
+          "partial_clock_refused": true,
+          "different_clocks_refused": true,
+          "exact_mixed_time_units": true,
+          "copy_warning_support_separate": true,
+          "affine_copy_candidate": true,
+          "co_acquisition_not_leakage": true,
+          "no_claim": true,
+          "two_level_affine_not_identified": true,
+          "counts_only_redacts_identifiers_and_values": true,
+          "privacy_caveat": true,
+          "overlapping_roles": true,
+          "unknown_role": true,
+          "invalid_minimum": true,
+          "zero_minimum": true,
+          "no_predictor": true,
+          "duplicate_joint_names": true,
+          "report_scope_invalid": true,
+          "joint_unknown_key": true,
+          "too_many_joint_sets": true
+        },
+        "passed": 28,
+        "total": 28,
+        "all_passed": true,
+        "scope": "software_contracts_only"
+      }
+    },
+    "S90_relative_axis_support": {
+      "all_passed": true,
+      "result": {
+        "tests": {
+          "large_exact_origin_step": true,
+          "integer_skew_not_rounded_away": true,
+          "exact_tolerance_boundary": true,
+          "decimal_epoch_precision": true,
+          "support_overflow_refusal": true,
+          "overflow_report_strict_json": true,
+          "gap_underflow_refusal": true,
+          "missing_mask_not_compacted": true,
+          "no_chronology_from_control": true,
+          "relative_coordinates_preserved": true,
+          "gap_limit_exact": true,
+          "gap_limit_boundary": true
+        },
+        "passed": 12,
+        "total": 12,
+        "all_passed": true,
+        "scope": "software_contracts_only"
+      }
+    },
+    "S91_h8_primary_analysis": {
+      "all_passed": true,
+      "result": {
+        "tests": {
+          "exact_29_mapping": true,
+          "eight_rubrics": true,
+          "all_fields_preserved": true,
+          "no_direct_claim_without_measure": true,
+          "no_automatic_null": true,
+          "s103_svg_read_only_complete": true,
+          "suffix_invariant": true,
+          "reference_4_unchanged": true,
+          "s101_c4_binary64_floor": true,
+          "s101_c4_declared_floor": true,
+          "s101_c4_constant": true
+        },
+        "passed": 11,
+        "total": 11,
+        "all_passed": true,
+        "scope": "software_contracts_only"
+      }
+    },
+    "S94_declared_scale_contract": {
+      "all_passed": true,
+      "result": {
+        "tests": {
+          "three_ordered_external_points": true,
+          "zero_net_nonzero_variation": true,
+          "exact_large_timestamp_span": true,
+          "support_count_distinct_from_b": true,
+          "no_automatic_references": true,
+          "all_fields_preserved": true,
+          "c7_c8_scope": true,
+          "future_refused_without_value_decoding": true,
+          "unit_case_sensitive": true,
+          "incomplete_refused": true,
+          "scale_order_refused": true,
+          "zero_external_refused": true,
+          "axis_span_declared": true,
+          "axis_span_wrong_refused": true,
+          "exact_equal_ratios_zero_variation": true,
+          "s104_stable_close_scale_ratio": true,
+          "s104_lossy_scalar_declaration_refused": true,
+          "s104_rounded_axis_span_refused": true
+        },
+        "passed": 18,
+        "total": 18,
+        "all_passed": true,
+        "scope": "software_contracts_only"
+      }
+    },
+    "S95_joint_h8_contract": {
+      "all_passed": true,
+      "result": {
+        "tests": {
+          "joint_available": true,
+          "all_role_fields": true,
+          "exact_axis_span": true,
+          "all_slots": true,
+          "duplicate_reported": true,
+          "one_signed_profile_per_field_role": true,
+          "directed_orientation_count": true,
+          "explicit_cross_field": true,
+          "all_role_alias_indicators": true,
+          "full_role_vectors": true,
+          "no_physical_claim": true,
+          "reference_4_unchanged": true,
+          "future_refused": true,
+          "missing_refused": true,
+          "duplicate_refused": true,
+          "mismatch_refused": true,
+          "suffix_ignored_before_decode": true
+        },
+        "passed": 17,
+        "total": 17,
+        "all_passed": true,
+        "scope": "software_contracts_only"
+      }
+    },
+    "S110_conditional_observability": {
+      "all_passed": true,
+      "result": {
+        "tests": {
+          "noopt_unchanged": true,
+          "envelope_exact_marginal": true,
+          "reference_alias_and_exact_bounds": true,
+          "no_common_reference_substitution": true,
+          "atlas_present_descriptive": true,
+          "svg_additive_read_only": true,
+          "suffix_not_used": true,
+          "future_external_non_disclosure": true,
+          "explicit_cutoff_required": true,
+          "empty_contract_refused": true,
+          "joint_optin_parity": true,
+          "joint_refusal_preserved": true
+        },
+        "passed": 12,
+        "total": 12,
+        "all_passed": true,
+        "scope": "software_contracts_only"
+      }
+    },
+    "S61_prospective": {
+      "all_passed": true,
+      "result": {
+        "name": "S61_prospective",
+        "checks": {
+          "prefix_exact": true,
+          "physical_window_exact": true,
+          "historical_fields_29": true,
+          "separate_variants": true
+        },
+        "passed": 4,
+        "total": 4,
+        "all_passed": true
+      }
+    },
+    "S61_stable_separation": {
+      "all_passed": true,
+      "result": {
+        "all_passed": true,
+        "passed": 8,
+        "total": 8,
+        "checks": {
+          "dyadic_offset_profile_anddetail": true,
+          "true_zero_vs_sentinel": true,
+          "weighted_local_two_pass": true,
+          "multiaxis_batch_scalar_exact": true,
+          "large_absolute_no_prefix_square": true,
+          "regularized_floor_status": true,
+          "out_of_range_refused": true,
+          "tie_first_and_status": true
+        },
+        "scope": "software_only"
+      }
+    },
+    "S62_D2_original_slots": {
+      "all_passed": true,
+      "result": {
+        "name": "S62_D2_original_slots",
+        "checks": {
+          "stride2": true,
+          "expected_directed": true,
+          "positive_matches": true,
+          "exact_scalar_metadata": true,
+          "slot_time": true,
+          "overlong_refusal": true
+        },
+        "passed": 6,
+        "total": 6,
+        "all_passed": true
+      }
+    },
+    "S62_qualified_separation": {
+      "all_passed": true,
+      "result": {
+        "all_passed": true,
+        "passed": 8,
+        "total": 8,
+        "checks": {
+          "true_zero": true,
+          "constant_refusal": true,
+          "floor_does_not_qualify_resolution": true,
+          "units_converted": true,
+          "units_resolution_not_converted_refusal": true,
+          "weight_support_refusal": true,
+          "subnormal_not_true_zero": true,
+          "lossy_scale_refusal": true
+        },
+        "scope": "metrological_software_only"
+      }
+    },
+    "S80_unordered_geometry": {
+      "all_passed": true,
+      "result": {
+        "tests": {
+          "permutation_419": true,
+          "permutation_420": true,
+          "permutation_421": true,
+          "permutation_422": true,
+          "permutation_768": true,
+          "duplicates_preserved": true,
+          "constant_refused": true,
+          "gap_not_compacted": true,
+          "lossy_int_refused": true,
+          "temporal_refused": true,
+          "theiler_refused": true,
+          "holographic_cloud_not_ignored": true,
+          "holographic_legacy_x": true
+        },
+        "passed": 13,
+        "total": 13,
+        "all_passed": true,
+        "scope": "software_contracts_only"
+      }
+    },
+    "V33_controlled_preprocessing": {
+      "all_passed": true,
+      "result": {
+        "tests": {
+          "raw_preserved": true,
+          "prefix_trajectory": true,
+          "target_not_in_fit": true,
+          "causal_fit_bounds": true,
+          "retro_is_not_prospective": true,
+          "constant_is_safe": true,
+          "gap_slots_preserved": true,
+          "ramp_removed_not_physics": true,
+          "exact_decimal_axis": true,
+          "unresolved_input_refused": true,
+          "same_external_battery_support": true,
+          "null_replay_support": true,
+          "no_null_p_value": true,
+          "no_physical_certification": true
+        },
+        "passed": 14,
+        "total": 14,
+        "all_passed": true,
+        "scope": "software_contracts_only"
+      }
+    },
+    "V33_conditional_flow_calibration": {
+      "all_passed": true,
+      "result": {
+        "tests": {
+          "exact_known_scalar_fit": true,
+          "target_dimension_separate": true,
+          "holdout_no_refit": true,
+          "insufficient_dimensional_anchors": true,
+          "not_physical": true,
+          "theory_reference_preserved": true,
+          "residual_refused": true,
+          "undeclared_geometry_refused": true,
+          "duplicate_group_refused": true,
+          "constant_group_refused": true
+        },
+        "passed": 10,
+        "total": 10,
+        "all_passed": true,
+        "scope": "software_contracts_only"
+      }
+    }
+  },
+  "all_passed": true,
+  "interpretation": "software contracts only; no scientific model acceptance"
+}

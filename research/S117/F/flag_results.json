@@ -1,0 +1,457 @@
+{
+  "cells": 768,
+  "check_count": 3072,
+  "flag_protocol_sha256": "431466efb16f4afc9579b843b57544124ed3f1ed01219da43af7ec1c310f4e87",
+  "held_crosstab": {
+    "f3__d1__acq0": {
+      "lb_above": 0,
+      "lb_available": 48,
+      "lb_raw_above": 0,
+      "n": 48,
+      "two_above": 48,
+      "two_available": 48,
+      "two_raw_above": 48
+    },
+    "f3__d1__acq1": {
+      "lb_above": 0,
+      "lb_available": 48,
+      "lb_raw_above": 0,
+      "n": 48,
+      "two_above": 0,
+      "two_available": 48,
+      "two_raw_above": 0
+    },
+    "f3__d2__acq0": {
+      "lb_above": 0,
+      "lb_available": 48,
+      "lb_raw_above": 0,
+      "n": 48,
+      "two_above": 29,
+      "two_available": 48,
+      "two_raw_above": 29
+    },
+    "f3__d2__acq1": {
+      "lb_above": 0,
+      "lb_available": 48,
+      "lb_raw_above": 0,
+      "n": 48,
+      "two_above": 0,
+      "two_available": 48,
+      "two_raw_above": 0
+    },
+    "native__d1__acq0": {
+      "lb_above": 0,
+      "lb_available": 48,
+      "lb_raw_above": 0,
+      "n": 48,
+      "two_above": 48,
+      "two_available": 48,
+      "two_raw_above": 48
+    },
+    "native__d1__acq1": {
+      "lb_above": 0,
+      "lb_available": 48,
+      "lb_raw_above": 0,
+      "n": 48,
+      "two_above": 0,
+      "two_available": 48,
+      "two_raw_above": 0
+    },
+    "native__d2__acq0": {
+      "lb_above": 0,
+      "lb_available": 48,
+      "lb_raw_above": 0,
+      "n": 48,
+      "two_above": 5,
+      "two_available": 48,
+      "two_raw_above": 5
+    },
+    "native__d2__acq1": {
+      "lb_above": 0,
+      "lb_available": 48,
+      "lb_raw_above": 0,
+      "n": 48,
+      "two_above": 0,
+      "two_available": 48,
+      "two_raw_above": 0
+    }
+  },
+  "measurement_assertions": {
+    "f3_raw_if_offered": 384,
+    "lb_positive_if_offered": 768,
+    "lb_raw_if_offered": 768,
+    "native_raw_if_offered": 384,
+    "native_ties": 384,
+    "native_valid_ratio": 384
+  },
+  "prediction": {
+    "f3__acquisition__extra_trees_96_minleaf4": {
+      "contrasts": {
+        "base__base_flag": {
+          "abs_gain": -0.00026272669554196313,
+          "ci": [
+            -0.0034342628158948296,
+            0.0029169091669800718
+          ],
+          "gain": -0.018349328299965953,
+          "pass_gate": false,
+          "positive_groups": 26
+        },
+        "base_ratio__base_ratio_flag": {
+          "abs_gain": 0.00016974725889950292,
+          "ci": [
+            -0.00036153510511163333,
+            0.0007895598258642491
+          ],
+          "gain": 0.04985661473389021,
+          "pass_gate": false,
+          "positive_groups": 24
+        }
+      },
+      "scores": {
+        "base": {
+          "acc_balanced": 0.9895833333333333,
+          "brier": 0.014318055203276876,
+          "features": 9
+        },
+        "base_flag": {
+          "acc_balanced": 0.9895833333333333,
+          "brier": 0.01458078189881884,
+          "features": 17
+        },
+        "base_ratio": {
+          "acc_balanced": 1.0,
+          "brier": 0.003404708879765088,
+          "features": 22
+        },
+        "base_ratio_flag": {
+          "acc_balanced": 1.0,
+          "brier": 0.0032349616208655844,
+          "features": 30
+        }
+      }
+    },
+    "f3__acquisition__logistic_C1": {
+      "contrasts": {
+        "base__base_flag": {
+          "abs_gain": 0.0013756005746570026,
+          "ci": [
+            -0.0012471228919672258,
+            0.004050268846384446
+          ],
+          "gain": 0.10361141834240407,
+          "pass_gate": false,
+          "positive_groups": 35
+        },
+        "base_ratio__base_ratio_flag": {
+          "abs_gain": 2.8329271927672487e-05,
+          "ci": [
+            -8.863487106759864e-05,
+            0.00017306668954324356
+          ],
+          "gain": 0.011284404241013148,
+          "pass_gate": false,
+          "positive_groups": 32
+        }
+      },
+      "scores": {
+        "base": {
+          "acc_balanced": 0.9947916666666667,
+          "brier": 0.01327653454285379,
+          "features": 9
+        },
+        "base_flag": {
+          "acc_balanced": 0.984375,
+          "brier": 0.011900933968196789,
+          "features": 17
+        },
+        "base_ratio": {
+          "acc_balanced": 1.0,
+          "brier": 0.0025104800681200164,
+          "features": 22
+        },
+        "base_ratio_flag": {
+          "acc_balanced": 1.0,
+          "brier": 0.0024821507961923436,
+          "features": 30
+        }
+      }
+    },
+    "f3__geometry__extra_trees_96_minleaf4": {
+      "contrasts": {
+        "base__base_flag": {
+          "abs_gain": -0.002207904298956204,
+          "ci": [
+            -0.005479670431122454,
+            0.00030687382674493194
+          ],
+          "gain": -0.059259066599092663,
+          "pass_gate": false,
+          "positive_groups": 20
+        },
+        "base_ratio__base_ratio_flag": {
+          "abs_gain": -0.001352496441944657,
+          "ci": [
+            -0.004002666926323462,
+            0.0009963222101821417
+          ],
+          "gain": -0.05840301070074515,
+          "pass_gate": false,
+          "positive_groups": 23
+        }
+      },
+      "scores": {
+        "base": {
+          "acc_balanced": 0.9635416666666667,
+          "brier": 0.03725850617751731,
+          "features": 9
+        },
+        "base_flag": {
+          "acc_balanced": 0.9583333333333333,
+          "brier": 0.03946641047647352,
+          "features": 17
+        },
+        "base_ratio": {
+          "acc_balanced": 0.9739583333333333,
+          "brier": 0.02315799178358798,
+          "features": 22
+        },
+        "base_ratio_flag": {
+          "acc_balanced": 0.9739583333333333,
+          "brier": 0.024510488225532635,
+          "features": 30
+        }
+      }
+    },
+    "f3__geometry__logistic_C1": {
+      "contrasts": {
+        "base__base_flag": {
+          "abs_gain": -0.005917691311676256,
+          "ci": [
+            -0.012998430773326982,
+            0.001871398924803524
+          ],
+          "gain": -0.0638500321920184,
+          "pass_gate": false,
+          "positive_groups": 18
+        },
+        "base_ratio__base_ratio_flag": {
+          "abs_gain": 0.000412182444972029,
+          "ci": [
+            0.0001303475791957474,
+            0.0007186600392329123
+          ],
+          "gain": 0.005933669403906973,
+          "pass_gate": false,
+          "positive_groups": 31
+        }
+      },
+      "scores": {
+        "base": {
+          "acc_balanced": 0.859375,
+          "brier": 0.09268110145786268,
+          "features": 9
+        },
+        "base_flag": {
+          "acc_balanced": 0.875,
+          "brier": 0.09859879276953894,
+          "features": 17
+        },
+        "base_ratio": {
+          "acc_balanced": 0.9114583333333334,
+          "brier": 0.06946501682426579,
+          "features": 22
+        },
+        "base_ratio_flag": {
+          "acc_balanced": 0.90625,
+          "brier": 0.06905283437929376,
+          "features": 30
+        }
+      }
+    },
+    "native__acquisition__extra_trees_96_minleaf4": {
+      "contrasts": {
+        "base__base_flag": {
+          "abs_gain": -0.0004038278875155568,
+          "ci": [
+            -0.00231367560318877,
+            0.0016644265919340618
+          ],
+          "gain": -0.014569591867117152,
+          "pass_gate": false,
+          "positive_groups": 19
+        },
+        "base_ratio__base_ratio_flag": {
+          "abs_gain": -0.0005854247077525492,
+          "ci": [
+            -0.0017692587833114642,
+            0.0002886864656080919
+          ],
+          "gain": -0.04558173008937601,
+          "pass_gate": false,
+          "positive_groups": 13
+        }
+      },
+      "scores": {
+        "base": {
+          "acc_balanced": 0.9635416666666666,
+          "brier": 0.027717172258405975,
+          "features": 9
+        },
+        "base_flag": {
+          "acc_balanced": 0.9635416666666666,
+          "brier": 0.028121000145921532,
+          "features": 17
+        },
+        "base_ratio": {
+          "acc_balanced": 0.984375,
+          "brier": 0.012843406922129916,
+          "features": 22
+        },
+        "base_ratio_flag": {
+          "acc_balanced": 0.984375,
+          "brier": 0.013428831629882466,
+          "features": 30
+        }
+      }
+    },
+    "native__acquisition__logistic_C1": {
+      "contrasts": {
+        "base__base_flag": {
+          "abs_gain": 0.00019229818163926256,
+          "ci": [
+            -0.0006170693342749319,
+            0.001069406943413303
+          ],
+          "gain": 0.008243525541101034,
+          "pass_gate": false,
+          "positive_groups": 20
+        },
+        "base_ratio__base_ratio_flag": {
+          "abs_gain": 2.025854932509125e-05,
+          "ci": [
+            -9.008892057169055e-05,
+            0.00011242658910073236
+          ],
+          "gain": 0.0019520399548086003,
+          "pass_gate": false,
+          "positive_groups": 23
+        }
+      },
+      "scores": {
+        "base": {
+          "acc_balanced": 0.9739583333333334,
+          "brier": 0.023327177271483108,
+          "features": 9
+        },
+        "base_flag": {
+          "acc_balanced": 0.9739583333333334,
+          "brier": 0.02313487908984385,
+          "features": 17
+        },
+        "base_ratio": {
+          "acc_balanced": 0.9947916666666667,
+          "brier": 0.010378142760442433,
+          "features": 22
+        },
+        "base_ratio_flag": {
+          "acc_balanced": 0.9947916666666667,
+          "brier": 0.010357884211117342,
+          "features": 30
+        }
+      }
+    },
+    "native__geometry__extra_trees_96_minleaf4": {
+      "contrasts": {
+        "base__base_flag": {
+          "abs_gain": 0.003292322631630909,
+          "ci": [
+            -0.012859316275992533,
+            0.01928206225687549
+          ],
+          "gain": 0.10558892793826948,
+          "pass_gate": false,
+          "positive_groups": 36
+        },
+        "base_ratio__base_ratio_flag": {
+          "abs_gain": -0.0030845294165650645,
+          "ci": [
+            -0.007537351318011538,
+            0.00027319291825109637
+          ],
+          "gain": -0.39519509987606394,
+          "pass_gate": false,
+          "positive_groups": 18
+        }
+      },
+      "scores": {
+        "base": {
+          "acc_balanced": 0.9739583333333333,
+          "brier": 0.031180566901443506,
+          "features": 9
+        },
+        "base_flag": {
+          "acc_balanced": 0.96875,
+          "brier": 0.027888244269812606,
+          "features": 17
+        },
+        "base_ratio": {
+          "acc_balanced": 0.9947916666666667,
+          "brier": 0.007805080117472093,
+          "features": 22
+        },
+        "base_ratio_flag": {
+          "acc_balanced": 0.9895833333333333,
+          "brier": 0.010889609534037156,
+          "features": 30
+        }
+      }
+    },
+    "native__geometry__logistic_C1": {
+      "contrasts": {
+        "base__base_flag": {
+          "abs_gain": 0.017352069294232164,
+          "ci": [
+            -0.0074327589885683975,
+            0.04472651837800697
+          ],
+          "gain": 0.30383439954825797,
+          "pass_gate": false,
+          "positive_groups": 42
+        },
+        "base_ratio__base_ratio_flag": {
+          "abs_gain": 0.0011184503414332038,
+          "ci": [
+            -0.015564643289861933,
+            0.020232061480726177
+          ],
+          "gain": 0.0366030180844373,
+          "pass_gate": false,
+          "positive_groups": 40
+        }
+      },
+      "scores": {
+        "base": {
+          "acc_balanced": 0.9322916666666667,
+          "brier": 0.05711028547139918,
+          "features": 9
+        },
+        "base_flag": {
+          "acc_balanced": 0.9427083333333333,
+          "brier": 0.03975821617716701,
+          "features": 17
+        },
+        "base_ratio": {
+          "acc_balanced": 0.9583333333333333,
+          "brier": 0.030556232790780208,
+          "features": 22
+        },
+        "base_ratio_flag": {
+          "acc_balanced": 0.953125,
+          "brier": 0.029437782449347,
+          "features": 30
+        }
+      }
+    }
+  }
+}

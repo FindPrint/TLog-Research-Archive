@@ -1,0 +1,18 @@
+{
+  "worlds": 48,
+  "counts": {
+    "primary_nominal_true_retained": 48,
+    "shared_hidden_has_nonempty": 48,
+    "shared_hidden_wrong_lambda_singleton": 48,
+    "shared_hidden_truth_excluded": 48,
+    "shared_hidden_refuted_by_independent_lambda": 48,
+    "clean_geom_D_correct_singleton": 48,
+    "biased_geom_nonempty": 48,
+    "biased_geom_wrong_D_singleton": 48,
+    "biased_geom_refuted_by_second_clean_geom": 48
+  },
+  "checks": 144,
+  "max_exact_alias_float_error": 3.552713678800501e-15,
+  "primary_reserve_disjoint": true,
+  "status": "DESIGNED_ADVERSARIAL_NON_EMPIRICAL"
+}

@@ -1,0 +1,552 @@
+{
+  "N": 11520,
+  "adversarial": {
+    "biased_geom_nonempty": 48,
+    "biased_geom_refuted_by_second_clean_geom": 48,
+    "biased_geom_wrong_D_singleton": 48,
+    "clean_geom_D_correct_singleton": 48,
+    "primary_nominal_true_retained": 48,
+    "shared_hidden_has_nonempty": 48,
+    "shared_hidden_refuted_by_independent_lambda": 48,
+    "shared_hidden_truth_excluded": 48,
+    "shared_hidden_wrong_lambda_singleton": 48
+  },
+  "audit": {
+    "brute_force_acquisition_scores": 1584,
+    "conditional_plan_D": {
+      "decided": 144,
+      "selection_D_geom": 71,
+      "selection_Fourier_.5": 10,
+      "selection_lambda": 44,
+      "selection_log_kappa": 14,
+      "selection_support": 5,
+      "sum_final_questions": 144,
+      "true_state_present_after": 144
+    },
+    "exact_assertions": 2130,
+    "mc_assertions": 24,
+    "method": "Independent direct finite spectral/continuum model, separate inequalities and set projections, brute-force acquisition windows; all matching",
+    "planning_assertions": 158
+  },
+  "checks_total": 6365,
+  "exact_replay_sha256": {
+    "hidden_bias.json": "729718d2ce12c4458d2f39038d8c342a5ebdd1950293f1ce4cc88918ca6fe103",
+    "results.json": "380c4286a240917fbe8d6dd8dd338e76aba4a7225abbf9a99d2c61468acf4fe3"
+  },
+  "nominal_all_mc": {
+    "1024": {
+      "D_false_singleton": 43,
+      "D_wrong_singleton": 29,
+      "R4_wrong_singleton": 12,
+      "draws": 1728,
+      "empty_when_exact_nonempty": 719,
+      "truth_state_missed": 1562
+    },
+    "256": {
+      "D_false_singleton": 32,
+      "D_wrong_singleton": 25,
+      "R4_wrong_singleton": 47,
+      "draws": 1728,
+      "empty_when_exact_nonempty": 840,
+      "truth_state_missed": 1687
+    },
+    "64": {
+      "D_false_singleton": 285,
+      "D_wrong_singleton": 248,
+      "R4_wrong_singleton": 230,
+      "draws": 1728,
+      "empty_when_exact_nonempty": 1064,
+      "truth_state_missed": 1717
+    }
+  },
+  "nominal_exact": {
+    "all": {
+      "mean_set": 145.99305555555554,
+      "singleton": {
+        "A": 144,
+        "D": 64,
+        "L": 73,
+        "M": 144,
+        "P0": 73,
+        "P1": 73,
+        "P2": 73,
+        "R2": 68,
+        "R4": 66,
+        "R6": 66,
+        "alpha": 64,
+        "kappa": 49,
+        "lambda": 119
+      }
+    },
+    "macro": {
+      "mean_set": 147.72222222222223,
+      "singleton": {
+        "A": 144,
+        "D": 61,
+        "L": 70,
+        "M": 140,
+        "P0": 72,
+        "P1": 72,
+        "P2": 73,
+        "R2": 66,
+        "R4": 65,
+        "R6": 65,
+        "alpha": 60,
+        "kappa": 47,
+        "lambda": 116
+      }
+    },
+    "meso": {
+      "mean_set": 146.0625,
+      "singleton": {
+        "A": 144,
+        "D": 63,
+        "L": 65,
+        "M": 144,
+        "P0": 73,
+        "P1": 73,
+        "P2": 73,
+        "R2": 68,
+        "R4": 66,
+        "R6": 65,
+        "alpha": 63,
+        "kappa": 49,
+        "lambda": 118
+      }
+    },
+    "micro": {
+      "mean_set": 244.97916666666666,
+      "singleton": {
+        "A": 137,
+        "D": 44,
+        "L": 32,
+        "M": 70,
+        "P0": 70,
+        "P1": 65,
+        "P2": 71,
+        "R2": 59,
+        "R4": 57,
+        "R6": 63,
+        "alpha": 44,
+        "kappa": 40,
+        "lambda": 82
+      }
+    },
+    "micro_meso": {
+      "mean_set": 146.05555555555554,
+      "singleton": {
+        "A": 144,
+        "D": 64,
+        "L": 66,
+        "M": 144,
+        "P0": 73,
+        "P1": 73,
+        "P2": 73,
+        "R2": 68,
+        "R4": 66,
+        "R6": 66,
+        "alpha": 64,
+        "kappa": 49,
+        "lambda": 119
+      }
+    }
+  },
+  "nominal_plan": {
+    "A": {
+      "exact": {
+        "decided": 144,
+        "measured": 144,
+        "no_choice": 0,
+        "selection_hist": {
+          "D_geom": 55,
+          "Fourier_.5": 10,
+          "Fourier_2": 16,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 44,
+          "log_kappa": 14,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 5
+        },
+        "wrong_conditional_singleton": 0
+      },
+      "fixed_lambda": {
+        "decided": 144,
+        "measured": 144,
+        "no_choice": 0,
+        "selection_hist": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 144,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "wrong_conditional_singleton": 0
+      },
+      "mc256": {
+        "decided": 74,
+        "measured": 74,
+        "no_choice": 70,
+        "selection_hist": {
+          "D_geom": 57,
+          "Fourier_.5": 8,
+          "Fourier_2": 0,
+          "alpha": 2,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 3,
+          "log_kappa": 4,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "wrong_conditional_singleton": 0
+      }
+    },
+    "D": {
+      "exact": {
+        "decided": 144,
+        "measured": 144,
+        "no_choice": 0,
+        "selection_hist": {
+          "D_geom": 71,
+          "Fourier_.5": 10,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 44,
+          "log_kappa": 14,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 5
+        },
+        "wrong_conditional_singleton": 0
+      },
+      "fixed_lambda": {
+        "decided": 64,
+        "measured": 144,
+        "no_choice": 0,
+        "selection_hist": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 144,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "wrong_conditional_singleton": 0
+      },
+      "mc256": {
+        "decided": 65,
+        "measured": 74,
+        "no_choice": 70,
+        "selection_hist": {
+          "D_geom": 64,
+          "Fourier_.5": 1,
+          "Fourier_2": 0,
+          "alpha": 2,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 3,
+          "log_kappa": 4,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "wrong_conditional_singleton": 0
+      }
+    },
+    "M": {
+      "exact": {
+        "decided": 144,
+        "measured": 144,
+        "no_choice": 0,
+        "selection_hist": {
+          "D_geom": 55,
+          "Fourier_.5": 10,
+          "Fourier_2": 16,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 44,
+          "log_kappa": 14,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 5
+        },
+        "wrong_conditional_singleton": 0
+      },
+      "fixed_lambda": {
+        "decided": 144,
+        "measured": 144,
+        "no_choice": 0,
+        "selection_hist": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 144,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "wrong_conditional_singleton": 0
+      },
+      "mc256": {
+        "decided": 74,
+        "measured": 74,
+        "no_choice": 70,
+        "selection_hist": {
+          "D_geom": 57,
+          "Fourier_.5": 8,
+          "Fourier_2": 0,
+          "alpha": 2,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 3,
+          "log_kappa": 4,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "wrong_conditional_singleton": 0
+      }
+    },
+    "R4": {
+      "exact": {
+        "decided": 144,
+        "measured": 144,
+        "no_choice": 0,
+        "selection_hist": {
+          "D_geom": 71,
+          "Fourier_.5": 10,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 44,
+          "log_kappa": 14,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 5
+        },
+        "wrong_conditional_singleton": 0
+      },
+      "fixed_lambda": {
+        "decided": 66,
+        "measured": 144,
+        "no_choice": 0,
+        "selection_hist": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 144,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "wrong_conditional_singleton": 0
+      },
+      "mc256": {
+        "decided": 64,
+        "measured": 74,
+        "no_choice": 70,
+        "selection_hist": {
+          "D_geom": 62,
+          "Fourier_.5": 2,
+          "Fourier_2": 1,
+          "alpha": 2,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 3,
+          "log_kappa": 4,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "wrong_conditional_singleton": 0
+      }
+    },
+    "alpha": {
+      "exact": {
+        "decided": 144,
+        "measured": 144,
+        "no_choice": 0,
+        "selection_hist": {
+          "D_geom": 0,
+          "Fourier_.5": 65,
+          "Fourier_2": 16,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 44,
+          "log_kappa": 14,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 5
+        },
+        "wrong_conditional_singleton": 0
+      },
+      "fixed_lambda": {
+        "decided": 64,
+        "measured": 144,
+        "no_choice": 0,
+        "selection_hist": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 144,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "wrong_conditional_singleton": 0
+      },
+      "mc256": {
+        "decided": 41,
+        "measured": 74,
+        "no_choice": 70,
+        "selection_hist": {
+          "D_geom": 22,
+          "Fourier_.5": 26,
+          "Fourier_2": 6,
+          "alpha": 11,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 3,
+          "log_kappa": 5,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 1
+        },
+        "wrong_conditional_singleton": 0
+      }
+    }
+  },
+  "off_catalogue_all_empty": {
+    "alpha_off": 16,
+    "hidden_bias": 48,
+    "lambda_off": 32,
+    "mechanism_off": 32,
+    "support_off": 31
+  },
+  "rare": [
+    {
+      "B": 64,
+      "K": 1,
+      "empirical_10000": 0.994,
+      "exact_miss": 0.9944444444444445
+    },
+    {
+      "B": 256,
+      "K": 1,
+      "empirical_10000": 0.9785,
+      "exact_miss": 0.9777777777777777
+    },
+    {
+      "B": 1024,
+      "K": 1,
+      "empirical_10000": 0.9079,
+      "exact_miss": 0.9111111111111111
+    },
+    {
+      "B": 64,
+      "K": 2,
+      "empirical_10000": 0.9889,
+      "exact_miss": 0.9889192734708838
+    },
+    {
+      "B": 256,
+      "K": 2,
+      "empirical_10000": 0.9538,
+      "exact_miss": 0.9560474964069026
+    },
+    {
+      "B": 1024,
+      "K": 2,
+      "empirical_10000": 0.8374,
+      "exact_miss": 0.8301164260014855
+    },
+    {
+      "B": 64,
+      "K": 4,
+      "empirical_10000": 0.9769,
+      "exact_miss": 0.9779594319099177
+    },
+    {
+      "B": 256,
+      "K": 4,
+      "empirical_10000": 0.917,
+      "exact_miss": 0.914019600550051
+    },
+    {
+      "B": 1024,
+      "K": 4,
+      "empirical_10000": 0.676,
+      "exact_miss": 0.6890699314675972
+    },
+    {
+      "B": 64,
+      "K": 16,
+      "empirical_10000": 0.9136,
+      "exact_miss": 0.9146672263940813
+    },
+    {
+      "B": 256,
+      "K": 16,
+      "empirical_10000": 0.7026,
+      "exact_miss": 0.6978140253516684
+    },
+    {
+      "B": 1024,
+      "K": 16,
+      "empirical_10000": 0.2245,
+      "exact_miss": 0.2252681099763481
+    },
+    {
+      "B": 64,
+      "K": 64,
+      "empirical_10000": 0.6938,
+      "exact_miss": 0.6994030073350775
+    },
+    {
+      "B": 256,
+      "K": 64,
+      "empirical_10000": 0.242,
+      "exact_miss": 0.23639411429708002
+    },
+    {
+      "B": 1024,
+      "K": 64,
+      "empirical_10000": 0.0033,
+      "exact_miss": 0.0025416893154370434
+    }
+  ],
+  "worlds_adversarial": 48,
+  "worlds_primary": 320
+}

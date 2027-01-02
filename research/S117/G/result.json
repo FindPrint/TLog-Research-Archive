@@ -1,0 +1,3459 @@
+{
+  "cells": 9,
+  "collider_population_coefficient_given_M": -0.5,
+  "max_absolute_identity_error": {
+    "gaussian_observational_alias": 8.881784197001252e-16,
+    "paired_effect": 2.220446049250313e-16
+  },
+  "observational_alias_exact_checks": {
+    "gaussian_arrays": 2304,
+    "measurement_intervention_observed_alias": 2304,
+    "measurement_observational_alias": 2304,
+    "paired_direct_reverse_hidden": 2304,
+    "sensor_pair": 2304
+  },
+  "repetitions_per_cell": 256,
+  "results": {
+    "rho=0.2,n=1024": {
+      "collider_conditional_as_causal": {
+        "bias": -0.5046251538665548,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": -0.5046251538665548,
+        "n": 256,
+        "rmse": 0.5053078901380966,
+        "truth": 0.0
+      },
+      "collider_randomized": {
+        "bias": -0.0006934251906840832,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 0.05078125,
+        "excludes_zero_MC_exact95": [
+          0.027312525005386005,
+          0.08527212595645979
+        ],
+        "excludes_zero_count": 13,
+        "mean_estimate": -0.0006934251906840832,
+        "n": 256,
+        "rmse": 0.03307831901117299,
+        "truth": 0.0
+      },
+      "mediation_conditioned_direct": {
+        "bias": 0.002668559151611621,
+        "coverage95": 0.95703125,
+        "coverage_MC_exact95": [
+          0.9244190662295706,
+          0.9783579593956968
+        ],
+        "coverage_count": 245,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.20266855915161164,
+        "n": 256,
+        "rmse": 0.031746773824708585,
+        "truth": 0.2
+      },
+      "mediation_conditioned_misread_as_total": {
+        "bias": -0.1473314408483884,
+        "coverage95": 0.00390625,
+        "coverage_MC_exact95": [
+          9.889279722355363e-05,
+          0.021570890352533498
+        ],
+        "coverage_count": 1,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.20266855915161164,
+        "n": 256,
+        "rmse": 0.1506893821833301,
+        "truth": 0.35000000000000003
+      },
+      "mediation_observational_total": {
+        "bias": 0.003865491457671206,
+        "coverage95": 0.9453125,
+        "coverage_MC_exact95": [
+          0.9099452021659431,
+          0.9697828246470755
+        ],
+        "coverage_count": 242,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.3538654914576712,
+        "n": 256,
+        "rmse": 0.04057027859822483,
+        "truth": 0.35000000000000003
+      },
+      "negative_control_unconditional": {
+        "bias": -0.0036805856229117145,
+        "coverage95": 0.98046875,
+        "coverage_MC_exact95": [
+          0.9550116788836257,
+          0.9936285795451942
+        ],
+        "coverage_count": 251,
+        "excludes_zero": 0.01953125,
+        "excludes_zero_MC_exact95": [
+          0.006371420454805813,
+          0.04498832111637432
+        ],
+        "excludes_zero_count": 5,
+        "mean_estimate": -0.0036805856229117145,
+        "n": 256,
+        "rmse": 0.02740164931330211,
+        "truth": 0.0
+      },
+      "obs_as_causal_direct": {
+        "bias": -0.003129984387296926,
+        "coverage95": 0.95703125,
+        "coverage_MC_exact95": [
+          0.9244190662295706,
+          0.9783579593956968
+        ],
+        "coverage_count": 245,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.1968700156127031,
+        "n": 256,
+        "rmse": 0.030074851124531957,
+        "truth": 0.2
+      },
+      "obs_as_causal_hidden": {
+        "bias": 0.1968700156127031,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.1968700156127031,
+        "n": 256,
+        "rmse": 0.199129362262937,
+        "truth": 0.0
+      },
+      "obs_as_causal_reverse": {
+        "bias": 0.1968700156127031,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.1968700156127031,
+        "n": 256,
+        "rmse": 0.199129362262937,
+        "truth": 0.0
+      },
+      "randomized_direct": {
+        "bias": 0.00117053731597513,
+        "coverage95": 0.95703125,
+        "coverage_MC_exact95": [
+          0.9244190662295706,
+          0.9783579593956968
+        ],
+        "coverage_count": 245,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.20117053731597515,
+        "n": 256,
+        "rmse": 0.029858935110867495,
+        "truth": 0.2
+      },
+      "randomized_hidden": {
+        "bias": 0.0010842605557277334,
+        "coverage95": 0.95703125,
+        "coverage_MC_exact95": [
+          0.9244190662295706,
+          0.9783579593956968
+        ],
+        "coverage_count": 245,
+        "excludes_zero": 0.04296875,
+        "excludes_zero_MC_exact95": [
+          0.02164204060430318,
+          0.07558093377042933
+        ],
+        "excludes_zero_count": 11,
+        "mean_estimate": 0.0010842605557277334,
+        "n": 256,
+        "rmse": 0.030512647967674077,
+        "truth": 0.0
+      },
+      "randomized_instrument_latent": {
+        "bias": 0.0011946746454275206,
+        "coverage95": 0.95703125,
+        "coverage_MC_exact95": [
+          0.9244190662295706,
+          0.9783579593956968
+        ],
+        "coverage_count": 245,
+        "excludes_zero": 0.04296875,
+        "excludes_zero_MC_exact95": [
+          0.02164204060430318,
+          0.07558093377042933
+        ],
+        "excludes_zero_count": 11,
+        "mean_estimate": 0.0011946746454275206,
+        "n": 256,
+        "rmse": 0.030474648035207677,
+        "truth": 0.0
+      },
+      "randomized_instrument_observed": {
+        "bias": 0.0011946746454275137,
+        "coverage95": 0.95703125,
+        "coverage_MC_exact95": [
+          0.9244190662295706,
+          0.9783579593956968
+        ],
+        "coverage_count": 245,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.2011946746454275,
+        "n": 256,
+        "rmse": 0.03047464803520768,
+        "truth": 0.2
+      },
+      "randomized_mediation_controlled_direct": {
+        "bias": 0.00018819646663650413,
+        "coverage95": 0.9765625,
+        "coverage_MC_exact95": [
+          0.9496870965771851,
+          0.9913513838038377
+        ],
+        "coverage_count": 250,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.20018819646663652,
+        "n": 256,
+        "rmse": 0.028420717459263597,
+        "truth": 0.2
+      },
+      "randomized_mediation_total": {
+        "bias": -0.002080595818743077,
+        "coverage95": 0.97265625,
+        "coverage_MC_exact95": [
+          0.9444754094528574,
+          0.9889372131915019
+        ],
+        "coverage_count": 249,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.347919404181257,
+        "n": 256,
+        "rmse": 0.035854079227047794,
+        "truth": 0.35000000000000003
+      },
+      "randomized_physical_latent": {
+        "bias": 0.0011946746454275137,
+        "coverage95": 0.95703125,
+        "coverage_MC_exact95": [
+          0.9244190662295706,
+          0.9783579593956968
+        ],
+        "coverage_count": 245,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.2011946746454275,
+        "n": 256,
+        "rmse": 0.03047464803520768,
+        "truth": 0.2
+      },
+      "randomized_physical_observed": {
+        "bias": 0.0011946746454275137,
+        "coverage95": 0.95703125,
+        "coverage_MC_exact95": [
+          0.9244190662295706,
+          0.9783579593956968
+        ],
+        "coverage_count": 245,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.2011946746454275,
+        "n": 256,
+        "rmse": 0.03047464803520768,
+        "truth": 0.2
+      },
+      "randomized_reverse": {
+        "bias": 0.0010842605557277339,
+        "coverage95": 0.95703125,
+        "coverage_MC_exact95": [
+          0.9244190662295706,
+          0.9783579593956968
+        ],
+        "coverage_count": 245,
+        "excludes_zero": 0.04296875,
+        "excludes_zero_MC_exact95": [
+          0.02164204060430318,
+          0.07558093377042933
+        ],
+        "excludes_zero_count": 11,
+        "mean_estimate": 0.0010842605557277339,
+        "n": 256,
+        "rmse": 0.030512647967674077,
+        "truth": 0.0
+      },
+      "sensor_recalibration_removed_slope_instrument": {
+        "bias": -3.7947076036992655e-18,
+        "coverage95": 0.14453125,
+        "coverage_MC_exact95": [
+          0.10384866418338656,
+          0.19367285361748135
+        ],
+        "coverage_count": 37,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.2,
+        "n": 256,
+        "rmse": 7.724877709104738e-17,
+        "truth": 0.2
+      },
+      "sensor_recalibration_removed_slope_physical": {
+        "bias": 0.0,
+        "coverage95": 1.0,
+        "coverage_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "coverage_count": 256,
+        "excludes_zero": 0.0,
+        "excludes_zero_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "excludes_zero_count": 0,
+        "mean_estimate": 0.0,
+        "n": 256,
+        "rmse": 0.0,
+        "truth": 0.0
+      }
+    },
+    "rho=0.2,n=256": {
+      "collider_conditional_as_causal": {
+        "bias": -0.5029186386089,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": -0.5029186386089,
+        "n": 256,
+        "rmse": 0.5057211835144302,
+        "truth": 0.0
+      },
+      "collider_randomized": {
+        "bias": 0.0059914027605738,
+        "coverage95": 0.9375,
+        "coverage_MC_exact95": [
+          0.9004864688995705,
+          0.9638572392101775
+        ],
+        "coverage_count": 240,
+        "excludes_zero": 0.0625,
+        "excludes_zero_MC_exact95": [
+          0.03614276078982249,
+          0.0995135311004295
+        ],
+        "excludes_zero_count": 16,
+        "mean_estimate": 0.0059914027605738,
+        "n": 256,
+        "rmse": 0.06330798254941016,
+        "truth": 0.0
+      },
+      "mediation_conditioned_direct": {
+        "bias": -0.001160521879398827,
+        "coverage95": 0.953125,
+        "coverage_MC_exact95": [
+          0.9195509717714485,
+          0.975547656030563
+        ],
+        "coverage_count": 244,
+        "excludes_zero": 0.84375,
+        "excludes_zero_MC_exact95": [
+          0.793367324652285,
+          0.8859662601883874
+        ],
+        "excludes_zero_count": 216,
+        "mean_estimate": 0.1988394781206012,
+        "n": 256,
+        "rmse": 0.0642767018721328,
+        "truth": 0.2
+      },
+      "mediation_conditioned_misread_as_total": {
+        "bias": -0.15116052187939885,
+        "coverage95": 0.359375,
+        "coverage_MC_exact95": [
+          0.3005808716382104,
+          0.421467557602791
+        ],
+        "coverage_count": 92,
+        "excludes_zero": 0.84375,
+        "excludes_zero_MC_exact95": [
+          0.793367324652285,
+          0.8859662601883874
+        ],
+        "excludes_zero_count": 216,
+        "mean_estimate": 0.1988394781206012,
+        "n": 256,
+        "rmse": 0.16425483544595784,
+        "truth": 0.35000000000000003
+      },
+      "mediation_observational_total": {
+        "bias": -0.0018069650792141882,
+        "coverage95": 0.9609375,
+        "coverage_MC_exact95": [
+          0.9293377140998706,
+          0.9811117242805399
+        ],
+        "coverage_count": 246,
+        "excludes_zero": 0.99609375,
+        "excludes_zero_MC_exact95": [
+          0.9784291096474665,
+          0.9999011072027765
+        ],
+        "excludes_zero_count": 255,
+        "mean_estimate": 0.34819303492078585,
+        "n": 256,
+        "rmse": 0.07681821526642275,
+        "truth": 0.35000000000000003
+      },
+      "negative_control_unconditional": {
+        "bias": -0.006982744667472201,
+        "coverage95": 0.95703125,
+        "coverage_MC_exact95": [
+          0.9244190662295706,
+          0.9783579593956968
+        ],
+        "coverage_count": 245,
+        "excludes_zero": 0.04296875,
+        "excludes_zero_MC_exact95": [
+          0.02164204060430318,
+          0.07558093377042933
+        ],
+        "excludes_zero_count": 11,
+        "mean_estimate": -0.006982744667472201,
+        "n": 256,
+        "rmse": 0.06158227055072833,
+        "truth": 0.0
+      },
+      "obs_as_causal_direct": {
+        "bias": -0.004718394190225737,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 0.875,
+        "excludes_zero_MC_exact95": [
+          0.8281400925882194,
+          0.9129062298806971
+        ],
+        "excludes_zero_count": 224,
+        "mean_estimate": 0.19528160580977427,
+        "n": 256,
+        "rmse": 0.06172194953333416,
+        "truth": 0.2
+      },
+      "obs_as_causal_hidden": {
+        "bias": 0.19528160580977427,
+        "coverage95": 0.125,
+        "coverage_MC_exact95": [
+          0.08709377011930289,
+          0.17185990741178064
+        ],
+        "coverage_count": 32,
+        "excludes_zero": 0.875,
+        "excludes_zero_MC_exact95": [
+          0.8281400925882194,
+          0.9129062298806971
+        ],
+        "excludes_zero_count": 224,
+        "mean_estimate": 0.19528160580977427,
+        "n": 256,
+        "rmse": 0.20474921581804692,
+        "truth": 0.0
+      },
+      "obs_as_causal_reverse": {
+        "bias": 0.19528160580977427,
+        "coverage95": 0.125,
+        "coverage_MC_exact95": [
+          0.08709377011930289,
+          0.17185990741178064
+        ],
+        "coverage_count": 32,
+        "excludes_zero": 0.875,
+        "excludes_zero_MC_exact95": [
+          0.8281400925882194,
+          0.9129062298806971
+        ],
+        "excludes_zero_count": 224,
+        "mean_estimate": 0.19528160580977427,
+        "n": 256,
+        "rmse": 0.20474921581804692,
+        "truth": 0.0
+      },
+      "randomized_direct": {
+        "bias": 0.002219818940190733,
+        "coverage95": 0.96875,
+        "coverage_MC_exact95": [
+          0.9393559491280342,
+          0.9864138141028514
+        ],
+        "coverage_count": 248,
+        "excludes_zero": 0.91015625,
+        "excludes_zero_MC_exact95": [
+          0.8682415134528069,
+          0.9421927425179341
+        ],
+        "excludes_zero_count": 233,
+        "mean_estimate": 0.20221981894019075,
+        "n": 256,
+        "rmse": 0.06006414727615806,
+        "truth": 0.2
+      },
+      "randomized_hidden": {
+        "bias": 0.002055001607248382,
+        "coverage95": 0.96875,
+        "coverage_MC_exact95": [
+          0.9393559491280342,
+          0.9864138141028514
+        ],
+        "coverage_count": 248,
+        "excludes_zero": 0.03125,
+        "excludes_zero_MC_exact95": [
+          0.013586185897148498,
+          0.06064405087196582
+        ],
+        "excludes_zero_count": 8,
+        "mean_estimate": 0.002055001607248382,
+        "n": 256,
+        "rmse": 0.06132604376219847,
+        "truth": 0.0
+      },
+      "randomized_instrument_latent": {
+        "bias": 0.0022655932186804364,
+        "coverage95": 0.96875,
+        "coverage_MC_exact95": [
+          0.9393559491280342,
+          0.9864138141028514
+        ],
+        "coverage_count": 248,
+        "excludes_zero": 0.03125,
+        "excludes_zero_MC_exact95": [
+          0.013586185897148498,
+          0.06064405087196582
+        ],
+        "excludes_zero_count": 8,
+        "mean_estimate": 0.0022655932186804364,
+        "n": 256,
+        "rmse": 0.06130271360915306,
+        "truth": 0.0
+      },
+      "randomized_instrument_observed": {
+        "bias": 0.002265593218680427,
+        "coverage95": 0.96875,
+        "coverage_MC_exact95": [
+          0.9393559491280342,
+          0.9864138141028514
+        ],
+        "coverage_count": 248,
+        "excludes_zero": 0.90625,
+        "excludes_zero_MC_exact95": [
+          0.8637215651956615,
+          0.9390060007956679
+        ],
+        "excludes_zero_count": 232,
+        "mean_estimate": 0.20226559321868043,
+        "n": 256,
+        "rmse": 0.061302713609153056,
+        "truth": 0.2
+      },
+      "randomized_mediation_controlled_direct": {
+        "bias": -0.004810164783913537,
+        "coverage95": 0.9296875,
+        "coverage_MC_exact95": [
+          0.8911506533267348,
+          0.9577987580697637
+        ],
+        "coverage_count": 238,
+        "excludes_zero": 0.8828125,
+        "excludes_zero_MC_exact95": [
+          0.8369492830050163,
+          0.9195210898364439
+        ],
+        "excludes_zero_count": 226,
+        "mean_estimate": 0.19518983521608646,
+        "n": 256,
+        "rmse": 0.06375015545058903,
+        "truth": 0.2
+      },
+      "randomized_mediation_total": {
+        "bias": -0.0076316284301569575,
+        "coverage95": 0.93359375,
+        "coverage_MC_exact95": [
+          0.8958044309384742,
+          0.9608432005610229
+        ],
+        "coverage_count": 239,
+        "excludes_zero": 0.98828125,
+        "excludes_zero_MC_exact95": [
+          0.9661367173637085,
+          0.9975767612461274
+        ],
+        "excludes_zero_count": 253,
+        "mean_estimate": 0.34236837156984307,
+        "n": 256,
+        "rmse": 0.08559382735863662,
+        "truth": 0.35000000000000003
+      },
+      "randomized_physical_latent": {
+        "bias": 0.002265593218680427,
+        "coverage95": 0.96875,
+        "coverage_MC_exact95": [
+          0.9393559491280342,
+          0.9864138141028514
+        ],
+        "coverage_count": 248,
+        "excludes_zero": 0.90625,
+        "excludes_zero_MC_exact95": [
+          0.8637215651956615,
+          0.9390060007956679
+        ],
+        "excludes_zero_count": 232,
+        "mean_estimate": 0.20226559321868043,
+        "n": 256,
+        "rmse": 0.061302713609153056,
+        "truth": 0.2
+      },
+      "randomized_physical_observed": {
+        "bias": 0.002265593218680427,
+        "coverage95": 0.96875,
+        "coverage_MC_exact95": [
+          0.9393559491280342,
+          0.9864138141028514
+        ],
+        "coverage_count": 248,
+        "excludes_zero": 0.90625,
+        "excludes_zero_MC_exact95": [
+          0.8637215651956615,
+          0.9390060007956679
+        ],
+        "excludes_zero_count": 232,
+        "mean_estimate": 0.20226559321868043,
+        "n": 256,
+        "rmse": 0.061302713609153056,
+        "truth": 0.2
+      },
+      "randomized_reverse": {
+        "bias": 0.0020550016072483825,
+        "coverage95": 0.96875,
+        "coverage_MC_exact95": [
+          0.9393559491280342,
+          0.9864138141028514
+        ],
+        "coverage_count": 248,
+        "excludes_zero": 0.03125,
+        "excludes_zero_MC_exact95": [
+          0.013586185897148498,
+          0.06064405087196582
+        ],
+        "excludes_zero_count": 8,
+        "mean_estimate": 0.0020550016072483825,
+        "n": 256,
+        "rmse": 0.06132604376219847,
+        "truth": 0.0
+      },
+      "sensor_recalibration_removed_slope_instrument": {
+        "bias": 2.0599841277224584e-18,
+        "coverage95": 0.1640625,
+        "coverage_MC_exact95": [
+          0.12087303997212934,
+          0.21522470984756992
+        ],
+        "coverage_count": 42,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.20000000000000004,
+        "n": 256,
+        "rmse": 7.048615043688688e-17,
+        "truth": 0.2
+      },
+      "sensor_recalibration_removed_slope_physical": {
+        "bias": 0.0,
+        "coverage95": 1.0,
+        "coverage_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "coverage_count": 256,
+        "excludes_zero": 0.0,
+        "excludes_zero_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "excludes_zero_count": 0,
+        "mean_estimate": 0.0,
+        "n": 256,
+        "rmse": 0.0,
+        "truth": 0.0
+      }
+    },
+    "rho=0.2,n=64": {
+      "collider_conditional_as_causal": {
+        "bias": -0.5127926193040271,
+        "coverage95": 0.0078125,
+        "coverage_MC_exact95": [
+          0.0009475342881075704,
+          0.027934914204054754
+        ],
+        "coverage_count": 2,
+        "excludes_zero": 0.9921875,
+        "excludes_zero_MC_exact95": [
+          0.9720650857959452,
+          0.9990524657118924
+        ],
+        "excludes_zero_count": 254,
+        "mean_estimate": -0.5127926193040271,
+        "n": 256,
+        "rmse": 0.5265380900086438,
+        "truth": 0.0
+      },
+      "collider_randomized": {
+        "bias": -0.0017606723246180677,
+        "coverage95": 0.96484375,
+        "coverage_MC_exact95": [
+          0.934313785816128,
+          0.9838005891390429
+        ],
+        "coverage_count": 247,
+        "excludes_zero": 0.03515625,
+        "excludes_zero_MC_exact95": [
+          0.016199410860957122,
+          0.06568621418387195
+        ],
+        "excludes_zero_count": 9,
+        "mean_estimate": -0.0017606723246180677,
+        "n": 256,
+        "rmse": 0.12214573130080968,
+        "truth": 0.0
+      },
+      "mediation_conditioned_direct": {
+        "bias": 0.005555525503400284,
+        "coverage95": 0.97265625,
+        "coverage_MC_exact95": [
+          0.9444754094528574,
+          0.9889372131915019
+        ],
+        "coverage_count": 249,
+        "excludes_zero": 0.3359375,
+        "excludes_zero_MC_exact95": [
+          0.27832903752717936,
+          0.3973965933641619
+        ],
+        "excludes_zero_count": 86,
+        "mean_estimate": 0.20555552550340028,
+        "n": 256,
+        "rmse": 0.1276468606639019,
+        "truth": 0.2
+      },
+      "mediation_conditioned_misread_as_total": {
+        "bias": -0.14444447449659975,
+        "coverage95": 0.8125,
+        "coverage_MC_exact95": [
+          0.7592063158940288,
+          0.8583964862099172
+        ],
+        "coverage_count": 208,
+        "excludes_zero": 0.3359375,
+        "excludes_zero_MC_exact95": [
+          0.27832903752717936,
+          0.3973965933641619
+        ],
+        "excludes_zero_count": 86,
+        "mean_estimate": 0.20555552550340028,
+        "n": 256,
+        "rmse": 0.19268384308584233,
+        "truth": 0.35000000000000003
+      },
+      "mediation_observational_total": {
+        "bias": 0.004458811249166811,
+        "coverage95": 0.94140625,
+        "coverage_MC_exact95": [
+          0.9051991415444257,
+          0.9668381679733287
+        ],
+        "coverage_count": 241,
+        "excludes_zero": 0.6015625,
+        "excludes_zero_MC_exact95": [
+          0.5387453741752992,
+          0.6619993431702311
+        ],
+        "excludes_zero_count": 154,
+        "mean_estimate": 0.35445881124916684,
+        "n": 256,
+        "rmse": 0.16047656643872624,
+        "truth": 0.35000000000000003
+      },
+      "negative_control_unconditional": {
+        "bias": -0.008013486425972025,
+        "coverage95": 0.96484375,
+        "coverage_MC_exact95": [
+          0.934313785816128,
+          0.9838005891390429
+        ],
+        "coverage_count": 247,
+        "excludes_zero": 0.03515625,
+        "excludes_zero_MC_exact95": [
+          0.016199410860957122,
+          0.06568621418387195
+        ],
+        "excludes_zero_count": 9,
+        "mean_estimate": -0.008013486425972025,
+        "n": 256,
+        "rmse": 0.12373830421572009,
+        "truth": 0.0
+      },
+      "obs_as_causal_direct": {
+        "bias": -0.006432187747376719,
+        "coverage95": 0.9609375,
+        "coverage_MC_exact95": [
+          0.9293377140998706,
+          0.9811117242805399
+        ],
+        "coverage_count": 246,
+        "excludes_zero": 0.3359375,
+        "excludes_zero_MC_exact95": [
+          0.27832903752717936,
+          0.3973965933641619
+        ],
+        "excludes_zero_count": 86,
+        "mean_estimate": 0.19356781225262326,
+        "n": 256,
+        "rmse": 0.12410729273432895,
+        "truth": 0.2
+      },
+      "obs_as_causal_hidden": {
+        "bias": 0.19356781225262326,
+        "coverage95": 0.6640625,
+        "coverage_MC_exact95": [
+          0.6026034066358382,
+          0.7216709624728206
+        ],
+        "coverage_count": 170,
+        "excludes_zero": 0.3359375,
+        "excludes_zero_MC_exact95": [
+          0.27832903752717936,
+          0.3973965933641619
+        ],
+        "excludes_zero_count": 86,
+        "mean_estimate": 0.19356781225262326,
+        "n": 256,
+        "rmse": 0.2298472210206026,
+        "truth": 0.0
+      },
+      "obs_as_causal_reverse": {
+        "bias": 0.19356781225262326,
+        "coverage95": 0.6640625,
+        "coverage_MC_exact95": [
+          0.6026034066358382,
+          0.7216709624728206
+        ],
+        "coverage_count": 170,
+        "excludes_zero": 0.3359375,
+        "excludes_zero_MC_exact95": [
+          0.27832903752717936,
+          0.3973965933641619
+        ],
+        "excludes_zero_count": 86,
+        "mean_estimate": 0.19356781225262326,
+        "n": 256,
+        "rmse": 0.2298472210206026,
+        "truth": 0.0
+      },
+      "randomized_direct": {
+        "bias": -0.0014536141479229033,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 0.3203125,
+        "excludes_zero_MC_exact95": [
+          0.2635821538542148,
+          0.3812623183266088
+        ],
+        "excludes_zero_count": 82,
+        "mean_estimate": 0.19854638585207712,
+        "n": 256,
+        "rmse": 0.12588565986532177,
+        "truth": 0.2
+      },
+      "randomized_hidden": {
+        "bias": -0.002522377463832237,
+        "coverage95": 0.9453125,
+        "coverage_MC_exact95": [
+          0.9099452021659431,
+          0.9697828246470755
+        ],
+        "coverage_count": 242,
+        "excludes_zero": 0.0546875,
+        "excludes_zero_MC_exact95": [
+          0.03021717535292447,
+          0.0900547978340569
+        ],
+        "excludes_zero_count": 14,
+        "mean_estimate": -0.002522377463832237,
+        "n": 256,
+        "rmse": 0.13111192175537664,
+        "truth": 0.0
+      },
+      "randomized_instrument_latent": {
+        "bias": -0.0014835887272090158,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 0.05078125,
+        "excludes_zero_MC_exact95": [
+          0.027312525005386005,
+          0.08527212595645979
+        ],
+        "excludes_zero_count": 13,
+        "mean_estimate": -0.0014835887272090158,
+        "n": 256,
+        "rmse": 0.12848151358483237,
+        "truth": 0.0
+      },
+      "randomized_instrument_observed": {
+        "bias": -0.0014835887272090275,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 0.3046875,
+        "excludes_zero_MC_exact95": [
+          0.2489084451604181,
+          0.36505554211196517
+        ],
+        "excludes_zero_count": 78,
+        "mean_estimate": 0.198516411272791,
+        "n": 256,
+        "rmse": 0.12848151358483237,
+        "truth": 0.2
+      },
+      "randomized_mediation_controlled_direct": {
+        "bias": -0.006641919067917031,
+        "coverage95": 0.9609375,
+        "coverage_MC_exact95": [
+          0.9293377140998706,
+          0.9811117242805399
+        ],
+        "coverage_count": 246,
+        "excludes_zero": 0.3515625,
+        "excludes_zero_MC_exact95": [
+          0.2931464455520346,
+          0.4134609234761902
+        ],
+        "excludes_zero_count": 90,
+        "mean_estimate": 0.19335808093208298,
+        "n": 256,
+        "rmse": 0.1252473322244401,
+        "truth": 0.2
+      },
+      "randomized_mediation_total": {
+        "bias": -0.009655666822426152,
+        "coverage95": 0.94140625,
+        "coverage_MC_exact95": [
+          0.9051991415444257,
+          0.9668381679733287
+        ],
+        "coverage_count": 241,
+        "excludes_zero": 0.578125,
+        "excludes_zero_MC_exact95": [
+          0.5150634089390416,
+          0.6393562333139755
+        ],
+        "excludes_zero_count": 148,
+        "mean_estimate": 0.34034433317757384,
+        "n": 256,
+        "rmse": 0.15138158263815424,
+        "truth": 0.35000000000000003
+      },
+      "randomized_physical_latent": {
+        "bias": -0.0014835887272090275,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 0.3046875,
+        "excludes_zero_MC_exact95": [
+          0.2489084451604181,
+          0.36505554211196517
+        ],
+        "excludes_zero_count": 78,
+        "mean_estimate": 0.198516411272791,
+        "n": 256,
+        "rmse": 0.12848151358483237,
+        "truth": 0.2
+      },
+      "randomized_physical_observed": {
+        "bias": -0.0014835887272090275,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 0.3046875,
+        "excludes_zero_MC_exact95": [
+          0.2489084451604181,
+          0.36505554211196517
+        ],
+        "excludes_zero_count": 78,
+        "mean_estimate": 0.198516411272791,
+        "n": 256,
+        "rmse": 0.12848151358483237,
+        "truth": 0.2
+      },
+      "randomized_reverse": {
+        "bias": -0.0025223774638322384,
+        "coverage95": 0.9453125,
+        "coverage_MC_exact95": [
+          0.9099452021659431,
+          0.9697828246470755
+        ],
+        "coverage_count": 242,
+        "excludes_zero": 0.0546875,
+        "excludes_zero_MC_exact95": [
+          0.03021717535292447,
+          0.0900547978340569
+        ],
+        "excludes_zero_count": 14,
+        "mean_estimate": -0.0025223774638322384,
+        "n": 256,
+        "rmse": 0.13111192175537664,
+        "truth": 0.0
+      },
+      "sensor_recalibration_removed_slope_instrument": {
+        "bias": -7.589415207398531e-18,
+        "coverage95": 0.234375,
+        "coverage_MC_exact95": [
+          0.18387802870585904,
+          0.29113555774332106
+        ],
+        "coverage_count": 60,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.2,
+        "n": 256,
+        "rmse": 6.269051597143864e-17,
+        "truth": 0.2
+      },
+      "sensor_recalibration_removed_slope_physical": {
+        "bias": 0.0,
+        "coverage95": 1.0,
+        "coverage_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "coverage_count": 256,
+        "excludes_zero": 0.0,
+        "excludes_zero_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "excludes_zero_count": 0,
+        "mean_estimate": 0.0,
+        "n": 256,
+        "rmse": 0.0,
+        "truth": 0.0
+      }
+    },
+    "rho=0.5,n=1024": {
+      "collider_conditional_as_causal": {
+        "bias": -0.49878032365015534,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": -0.49878032365015534,
+        "n": 256,
+        "rmse": 0.49940914881392084,
+        "truth": 0.0
+      },
+      "collider_randomized": {
+        "bias": 0.0019152864476682419,
+        "coverage95": 0.9375,
+        "coverage_MC_exact95": [
+          0.9004864688995705,
+          0.9638572392101775
+        ],
+        "coverage_count": 240,
+        "excludes_zero": 0.0625,
+        "excludes_zero_MC_exact95": [
+          0.03614276078982249,
+          0.0995135311004295
+        ],
+        "excludes_zero_count": 16,
+        "mean_estimate": 0.0019152864476682419,
+        "n": 256,
+        "rmse": 0.03154858853177777,
+        "truth": 0.0
+      },
+      "mediation_conditioned_direct": {
+        "bias": 0.0034331797235252768,
+        "coverage95": 0.94140625,
+        "coverage_MC_exact95": [
+          0.9051991415444257,
+          0.9668381679733287
+        ],
+        "coverage_count": 241,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.2034331797235253,
+        "n": 256,
+        "rmse": 0.034977111053077825,
+        "truth": 0.2
+      },
+      "mediation_conditioned_misread_as_total": {
+        "bias": -0.3715668202764747,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.2034331797235253,
+        "n": 256,
+        "rmse": 0.3731936675574431,
+        "truth": 0.575
+      },
+      "mediation_observational_total": {
+        "bias": 0.0048534417783091975,
+        "coverage95": 0.9453125,
+        "coverage_MC_exact95": [
+          0.9099452021659431,
+          0.9697828246470755
+        ],
+        "coverage_count": 242,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.5798534417783091,
+        "n": 256,
+        "rmse": 0.03744278156380877,
+        "truth": 0.575
+      },
+      "negative_control_unconditional": {
+        "bias": 0.0005470318101827062,
+        "coverage95": 0.96875,
+        "coverage_MC_exact95": [
+          0.9393559491280342,
+          0.9864138141028514
+        ],
+        "coverage_count": 248,
+        "excludes_zero": 0.03125,
+        "excludes_zero_MC_exact95": [
+          0.013586185897148498,
+          0.06064405087196582
+        ],
+        "excludes_zero_count": 8,
+        "mean_estimate": 0.0005470318101827062,
+        "n": 256,
+        "rmse": 0.030081591423179715,
+        "truth": 0.0
+      },
+      "obs_as_causal_direct": {
+        "bias": 0.0003331188188155172,
+        "coverage95": 0.953125,
+        "coverage_MC_exact95": [
+          0.9195509717714485,
+          0.975547656030563
+        ],
+        "coverage_count": 244,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.5003331188188156,
+        "n": 256,
+        "rmse": 0.02617358064657445,
+        "truth": 0.5
+      },
+      "obs_as_causal_hidden": {
+        "bias": 0.5003331188188156,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.5003331188188156,
+        "n": 256,
+        "rmse": 0.5010171405677437,
+        "truth": 0.0
+      },
+      "obs_as_causal_reverse": {
+        "bias": 0.5003331188188156,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.5003331188188156,
+        "n": 256,
+        "rmse": 0.5010171405677437,
+        "truth": 0.0
+      },
+      "randomized_direct": {
+        "bias": -0.002836105921394742,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.4971638940786053,
+        "n": 256,
+        "rmse": 0.02844306578658141,
+        "truth": 0.5
+      },
+      "randomized_hidden": {
+        "bias": -0.003520138031338102,
+        "coverage95": 0.9375,
+        "coverage_MC_exact95": [
+          0.9004864688995705,
+          0.9638572392101775
+        ],
+        "coverage_count": 240,
+        "excludes_zero": 0.0625,
+        "excludes_zero_MC_exact95": [
+          0.03614276078982249,
+          0.0995135311004295
+        ],
+        "excludes_zero_count": 16,
+        "mean_estimate": -0.003520138031338102,
+        "n": 256,
+        "rmse": 0.03370604601016931,
+        "truth": 0.0
+      },
+      "randomized_instrument_latent": {
+        "bias": -0.0032748530343350898,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 0.05078125,
+        "excludes_zero_MC_exact95": [
+          0.027312525005386005,
+          0.08527212595645979
+        ],
+        "excludes_zero_count": 13,
+        "mean_estimate": -0.0032748530343350898,
+        "n": 256,
+        "rmse": 0.032843223376922026,
+        "truth": 0.0
+      },
+      "randomized_instrument_observed": {
+        "bias": -0.0032748530343350915,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.49672514696566494,
+        "n": 256,
+        "rmse": 0.032843223376922026,
+        "truth": 0.5
+      },
+      "randomized_mediation_controlled_direct": {
+        "bias": 0.0021941026327698654,
+        "coverage95": 0.9375,
+        "coverage_MC_exact95": [
+          0.9004864688995705,
+          0.9638572392101775
+        ],
+        "coverage_count": 240,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.20219410263276988,
+        "n": 256,
+        "rmse": 0.03219844647931928,
+        "truth": 0.2
+      },
+      "randomized_mediation_total": {
+        "bias": 0.0012495272730572206,
+        "coverage95": 0.9453125,
+        "coverage_MC_exact95": [
+          0.9099452021659431,
+          0.9697828246470755
+        ],
+        "coverage_count": 242,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.5762495272730572,
+        "n": 256,
+        "rmse": 0.04018316039316217,
+        "truth": 0.575
+      },
+      "randomized_physical_latent": {
+        "bias": -0.0032748530343350915,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.49672514696566494,
+        "n": 256,
+        "rmse": 0.032843223376922026,
+        "truth": 0.5
+      },
+      "randomized_physical_observed": {
+        "bias": -0.0032748530343350915,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.49672514696566494,
+        "n": 256,
+        "rmse": 0.032843223376922026,
+        "truth": 0.5
+      },
+      "randomized_reverse": {
+        "bias": -0.0035201380313381017,
+        "coverage95": 0.9375,
+        "coverage_MC_exact95": [
+          0.9004864688995705,
+          0.9638572392101775
+        ],
+        "coverage_count": 240,
+        "excludes_zero": 0.0625,
+        "excludes_zero_MC_exact95": [
+          0.03614276078982249,
+          0.0995135311004295
+        ],
+        "excludes_zero_count": 16,
+        "mean_estimate": -0.0035201380313381017,
+        "n": 256,
+        "rmse": 0.03370604601016931,
+        "truth": 0.0
+      },
+      "sensor_recalibration_removed_slope_instrument": {
+        "bias": 4.336808689942018e-19,
+        "coverage95": 0.203125,
+        "coverage_MC_exact95": [
+          0.1555834908998876,
+          0.2576836620084097
+        ],
+        "coverage_count": 52,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.5,
+        "n": 256,
+        "rmse": 1.823358595147555e-16,
+        "truth": 0.5
+      },
+      "sensor_recalibration_removed_slope_physical": {
+        "bias": 0.0,
+        "coverage95": 1.0,
+        "coverage_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "coverage_count": 256,
+        "excludes_zero": 0.0,
+        "excludes_zero_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "excludes_zero_count": 0,
+        "mean_estimate": 0.0,
+        "n": 256,
+        "rmse": 0.0,
+        "truth": 0.0
+      }
+    },
+    "rho=0.5,n=256": {
+      "collider_conditional_as_causal": {
+        "bias": -0.49981991449960506,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": -0.49981991449960506,
+        "n": 256,
+        "rmse": 0.5024578648370499,
+        "truth": 0.0
+      },
+      "collider_randomized": {
+        "bias": -0.0010811141460393301,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 0.05078125,
+        "excludes_zero_MC_exact95": [
+          0.027312525005386005,
+          0.08527212595645979
+        ],
+        "excludes_zero_count": 13,
+        "mean_estimate": -0.0010811141460393301,
+        "n": 256,
+        "rmse": 0.06174094392462977,
+        "truth": 0.0
+      },
+      "mediation_conditioned_direct": {
+        "bias": 0.0006897913185471617,
+        "coverage95": 0.9453125,
+        "coverage_MC_exact95": [
+          0.9099452021659431,
+          0.9697828246470755
+        ],
+        "coverage_count": 242,
+        "excludes_zero": 0.8046875,
+        "excludes_zero_MC_exact95": [
+          0.7507466921246946,
+          0.8514214494091654
+        ],
+        "excludes_zero_count": 206,
+        "mean_estimate": 0.2006897913185472,
+        "n": 256,
+        "rmse": 0.06896021056163389,
+        "truth": 0.2
+      },
+      "mediation_conditioned_misread_as_total": {
+        "bias": -0.37431020868145276,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 0.8046875,
+        "excludes_zero_MC_exact95": [
+          0.7507466921246946,
+          0.8514214494091654
+        ],
+        "excludes_zero_count": 206,
+        "mean_estimate": 0.2006897913185472,
+        "n": 256,
+        "rmse": 0.3806089425536327,
+        "truth": 0.575
+      },
+      "mediation_observational_total": {
+        "bias": 0.0011254919280704204,
+        "coverage95": 0.953125,
+        "coverage_MC_exact95": [
+          0.9195509717714485,
+          0.975547656030563
+        ],
+        "coverage_count": 244,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.5761254919280704,
+        "n": 256,
+        "rmse": 0.07664617442412497,
+        "truth": 0.575
+      },
+      "negative_control_unconditional": {
+        "bias": 0.0002359342497659689,
+        "coverage95": 0.93359375,
+        "coverage_MC_exact95": [
+          0.8958044309384742,
+          0.9608432005610229
+        ],
+        "coverage_count": 239,
+        "excludes_zero": 0.06640625,
+        "excludes_zero_MC_exact95": [
+          0.03915679943897707,
+          0.1041955690615258
+        ],
+        "excludes_zero_count": 17,
+        "mean_estimate": 0.0002359342497659689,
+        "n": 256,
+        "rmse": 0.06169875995607044,
+        "truth": 0.0
+      },
+      "obs_as_causal_direct": {
+        "bias": -0.0011899065444965279,
+        "coverage95": 0.953125,
+        "coverage_MC_exact95": [
+          0.9195509717714485,
+          0.975547656030563
+        ],
+        "coverage_count": 244,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.4988100934555035,
+        "n": 256,
+        "rmse": 0.055977460597200455,
+        "truth": 0.5
+      },
+      "obs_as_causal_hidden": {
+        "bias": 0.4988100934555035,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.4988100934555035,
+        "n": 256,
+        "rmse": 0.5019398067003799,
+        "truth": 0.0
+      },
+      "obs_as_causal_reverse": {
+        "bias": 0.4988100934555035,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.4988100934555035,
+        "n": 256,
+        "rmse": 0.5019398067003799,
+        "truth": 0.0
+      },
+      "randomized_direct": {
+        "bias": -0.0028474851154647977,
+        "coverage95": 0.953125,
+        "coverage_MC_exact95": [
+          0.9195509717714485,
+          0.975547656030563
+        ],
+        "coverage_count": 244,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.49715251488453516,
+        "n": 256,
+        "rmse": 0.05486495088899598,
+        "truth": 0.5
+      },
+      "randomized_hidden": {
+        "bias": -0.0016929024271448308,
+        "coverage95": 0.9375,
+        "coverage_MC_exact95": [
+          0.9004864688995705,
+          0.9638572392101775
+        ],
+        "coverage_count": 240,
+        "excludes_zero": 0.0625,
+        "excludes_zero_MC_exact95": [
+          0.03614276078982249,
+          0.0995135311004295
+        ],
+        "excludes_zero_count": 16,
+        "mean_estimate": -0.0016929024271448308,
+        "n": 256,
+        "rmse": 0.0644254718639741,
+        "truth": 0.0
+      },
+      "randomized_instrument_latent": {
+        "bias": -0.003287992595854102,
+        "coverage95": 0.953125,
+        "coverage_MC_exact95": [
+          0.9195509717714485,
+          0.975547656030563
+        ],
+        "coverage_count": 244,
+        "excludes_zero": 0.046875,
+        "excludes_zero_MC_exact95": [
+          0.02445234396943696,
+          0.08044902822855146
+        ],
+        "excludes_zero_count": 12,
+        "mean_estimate": -0.003287992595854102,
+        "n": 256,
+        "rmse": 0.06335258832967486,
+        "truth": 0.0
+      },
+      "randomized_instrument_observed": {
+        "bias": -0.0032879925958541026,
+        "coverage95": 0.953125,
+        "coverage_MC_exact95": [
+          0.9195509717714485,
+          0.975547656030563
+        ],
+        "coverage_count": 244,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.4967120074041459,
+        "n": 256,
+        "rmse": 0.06335258832967486,
+        "truth": 0.5
+      },
+      "randomized_mediation_controlled_direct": {
+        "bias": -0.000535216397773019,
+        "coverage95": 0.9609375,
+        "coverage_MC_exact95": [
+          0.9293377140998706,
+          0.9811117242805399
+        ],
+        "coverage_count": 246,
+        "excludes_zero": 0.87890625,
+        "excludes_zero_MC_exact95": [
+          0.832538216790846,
+          0.9162203853225371
+        ],
+        "excludes_zero_count": 225,
+        "mean_estimate": 0.199464783602227,
+        "n": 256,
+        "rmse": 0.062015225267972096,
+        "truth": 0.2
+      },
+      "randomized_mediation_total": {
+        "bias": 0.0037506710864153338,
+        "coverage95": 0.9296875,
+        "coverage_MC_exact95": [
+          0.8911506533267348,
+          0.9577987580697637
+        ],
+        "coverage_count": 238,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.5787506710864152,
+        "n": 256,
+        "rmse": 0.08102211369475917,
+        "truth": 0.575
+      },
+      "randomized_physical_latent": {
+        "bias": -0.0032879925958541026,
+        "coverage95": 0.953125,
+        "coverage_MC_exact95": [
+          0.9195509717714485,
+          0.975547656030563
+        ],
+        "coverage_count": 244,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.4967120074041459,
+        "n": 256,
+        "rmse": 0.06335258832967486,
+        "truth": 0.5
+      },
+      "randomized_physical_observed": {
+        "bias": -0.0032879925958541026,
+        "coverage95": 0.953125,
+        "coverage_MC_exact95": [
+          0.9195509717714485,
+          0.975547656030563
+        ],
+        "coverage_count": 244,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.4967120074041459,
+        "n": 256,
+        "rmse": 0.06335258832967486,
+        "truth": 0.5
+      },
+      "randomized_reverse": {
+        "bias": -0.0016929024271448306,
+        "coverage95": 0.9375,
+        "coverage_MC_exact95": [
+          0.9004864688995705,
+          0.9638572392101775
+        ],
+        "coverage_count": 240,
+        "excludes_zero": 0.0625,
+        "excludes_zero_MC_exact95": [
+          0.03614276078982249,
+          0.0995135311004295
+        ],
+        "excludes_zero_count": 16,
+        "mean_estimate": -0.0016929024271448306,
+        "n": 256,
+        "rmse": 0.0644254718639741,
+        "truth": 0.0
+      },
+      "sensor_recalibration_removed_slope_instrument": {
+        "bias": 5.421010862427522e-18,
+        "coverage95": 0.2109375,
+        "coverage_MC_exact95": [
+          0.1626170348757128,
+          0.26608598714375586
+        ],
+        "coverage_count": 54,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.5,
+        "n": 256,
+        "rmse": 1.799101445940667e-16,
+        "truth": 0.5
+      },
+      "sensor_recalibration_removed_slope_physical": {
+        "bias": 0.0,
+        "coverage95": 1.0,
+        "coverage_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "coverage_count": 256,
+        "excludes_zero": 0.0,
+        "excludes_zero_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "excludes_zero_count": 0,
+        "mean_estimate": 0.0,
+        "n": 256,
+        "rmse": 0.0,
+        "truth": 0.0
+      }
+    },
+    "rho=0.5,n=64": {
+      "collider_conditional_as_causal": {
+        "bias": -0.5010261709614838,
+        "coverage95": 0.01171875,
+        "coverage_MC_exact95": [
+          0.0024232387538726603,
+          0.033863282636291465
+        ],
+        "coverage_count": 3,
+        "excludes_zero": 0.98828125,
+        "excludes_zero_MC_exact95": [
+          0.9661367173637085,
+          0.9975767612461274
+        ],
+        "excludes_zero_count": 253,
+        "mean_estimate": -0.5010261709614838,
+        "n": 256,
+        "rmse": 0.5126869909249191,
+        "truth": 0.0
+      },
+      "collider_randomized": {
+        "bias": 0.017884711502944323,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 0.05078125,
+        "excludes_zero_MC_exact95": [
+          0.027312525005386005,
+          0.08527212595645979
+        ],
+        "excludes_zero_count": 13,
+        "mean_estimate": 0.017884711502944323,
+        "n": 256,
+        "rmse": 0.11873195253866116,
+        "truth": 0.0
+      },
+      "mediation_conditioned_direct": {
+        "bias": 0.013321599877152045,
+        "coverage95": 0.94140625,
+        "coverage_MC_exact95": [
+          0.9051991415444257,
+          0.9668381679733287
+        ],
+        "coverage_count": 241,
+        "excludes_zero": 0.31640625,
+        "excludes_zero_MC_exact95": [
+          0.2599067539787089,
+          0.3772175298158079
+        ],
+        "excludes_zero_count": 81,
+        "mean_estimate": 0.21332159987715207,
+        "n": 256,
+        "rmse": 0.14270418818946792,
+        "truth": 0.2
+      },
+      "mediation_conditioned_misread_as_total": {
+        "bias": -0.3616784001228479,
+        "coverage95": 0.28515625,
+        "coverage_MC_exact95": [
+          0.23067395622567077,
+          0.3446905408459564
+        ],
+        "coverage_count": 73,
+        "excludes_zero": 0.31640625,
+        "excludes_zero_MC_exact95": [
+          0.2599067539787089,
+          0.3772175298158079
+        ],
+        "excludes_zero_count": 81,
+        "mean_estimate": 0.21332159987715207,
+        "n": 256,
+        "rmse": 0.38858497837532396,
+        "truth": 0.575
+      },
+      "mediation_observational_total": {
+        "bias": 0.012622554815066404,
+        "coverage95": 0.9296875,
+        "coverage_MC_exact95": [
+          0.8911506533267348,
+          0.9577987580697637
+        ],
+        "coverage_count": 238,
+        "excludes_zero": 0.9609375,
+        "excludes_zero_MC_exact95": [
+          0.9293377140998706,
+          0.9811117242805399
+        ],
+        "excludes_zero_count": 246,
+        "mean_estimate": 0.5876225548150664,
+        "n": 256,
+        "rmse": 0.16213411520725474,
+        "truth": 0.575
+      },
+      "negative_control_unconditional": {
+        "bias": -0.0034114296606261585,
+        "coverage95": 0.95703125,
+        "coverage_MC_exact95": [
+          0.9244190662295706,
+          0.9783579593956968
+        ],
+        "coverage_count": 245,
+        "excludes_zero": 0.04296875,
+        "excludes_zero_MC_exact95": [
+          0.02164204060430318,
+          0.07558093377042933
+        ],
+        "excludes_zero_count": 11,
+        "mean_estimate": -0.0034114296606261585,
+        "n": 256,
+        "rmse": 0.12275178266812367,
+        "truth": 0.0
+      },
+      "obs_as_causal_direct": {
+        "bias": 0.002253606300491944,
+        "coverage95": 0.98046875,
+        "coverage_MC_exact95": [
+          0.9550116788836257,
+          0.9936285795451942
+        ],
+        "coverage_count": 251,
+        "excludes_zero": 0.9921875,
+        "excludes_zero_MC_exact95": [
+          0.9720650857959452,
+          0.9990524657118924
+        ],
+        "excludes_zero_count": 254,
+        "mean_estimate": 0.5022536063004919,
+        "n": 256,
+        "rmse": 0.10319049650600803,
+        "truth": 0.5
+      },
+      "obs_as_causal_hidden": {
+        "bias": 0.5022536063004919,
+        "coverage95": 0.0078125,
+        "coverage_MC_exact95": [
+          0.0009475342881075704,
+          0.027934914204054754
+        ],
+        "coverage_count": 2,
+        "excludes_zero": 0.9921875,
+        "excludes_zero_MC_exact95": [
+          0.9720650857959452,
+          0.9990524657118924
+        ],
+        "excludes_zero_count": 254,
+        "mean_estimate": 0.5022536063004919,
+        "n": 256,
+        "rmse": 0.5127395877730219,
+        "truth": 0.0
+      },
+      "obs_as_causal_reverse": {
+        "bias": 0.5022536063004919,
+        "coverage95": 0.0078125,
+        "coverage_MC_exact95": [
+          0.0009475342881075704,
+          0.027934914204054754
+        ],
+        "coverage_count": 2,
+        "excludes_zero": 0.9921875,
+        "excludes_zero_MC_exact95": [
+          0.9720650857959452,
+          0.9990524657118924
+        ],
+        "excludes_zero_count": 254,
+        "mean_estimate": 0.5022536063004919,
+        "n": 256,
+        "rmse": 0.5127395877730219,
+        "truth": 0.0
+      },
+      "randomized_direct": {
+        "bias": -0.0059594911594095384,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 0.984375,
+        "excludes_zero_MC_exact95": [
+          0.960479243466625,
+          0.9957267275142454
+        ],
+        "excludes_zero_count": 252,
+        "mean_estimate": 0.4940405088405905,
+        "n": 256,
+        "rmse": 0.11002929873985587,
+        "truth": 0.5
+      },
+      "randomized_hidden": {
+        "bias": -0.0033580669797469882,
+        "coverage95": 0.9609375,
+        "coverage_MC_exact95": [
+          0.9293377140998706,
+          0.9811117242805399
+        ],
+        "coverage_count": 246,
+        "excludes_zero": 0.0390625,
+        "excludes_zero_MC_exact95": [
+          0.018888275719460015,
+          0.07066228590012934
+        ],
+        "excludes_zero_count": 10,
+        "mean_estimate": -0.0033580669797469882,
+        "n": 256,
+        "rmse": 0.12807693296779224,
+        "truth": 0.0
+      },
+      "randomized_instrument_latent": {
+        "bias": -0.006881427650236582,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 0.05078125,
+        "excludes_zero_MC_exact95": [
+          0.027312525005386005,
+          0.08527212595645979
+        ],
+        "excludes_zero_count": 13,
+        "mean_estimate": -0.006881427650236582,
+        "n": 256,
+        "rmse": 0.1270508904924031,
+        "truth": 0.0
+      },
+      "randomized_instrument_observed": {
+        "bias": -0.006881427650236579,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 0.953125,
+        "excludes_zero_MC_exact95": [
+          0.9195509717714485,
+          0.975547656030563
+        ],
+        "excludes_zero_count": 244,
+        "mean_estimate": 0.4931185723497634,
+        "n": 256,
+        "rmse": 0.1270508904924031,
+        "truth": 0.5
+      },
+      "randomized_mediation_controlled_direct": {
+        "bias": 0.007618590587461323,
+        "coverage95": 0.95703125,
+        "coverage_MC_exact95": [
+          0.9244190662295706,
+          0.9783579593956968
+        ],
+        "coverage_count": 245,
+        "excludes_zero": 0.37109375,
+        "excludes_zero_MC_exact95": [
+          0.31176394478764446,
+          0.4334462871952223
+        ],
+        "excludes_zero_count": 95,
+        "mean_estimate": 0.20761859058746135,
+        "n": 256,
+        "rmse": 0.12522259807527816,
+        "truth": 0.2
+      },
+      "randomized_mediation_total": {
+        "bias": 0.008347601615862323,
+        "coverage95": 0.91796875,
+        "coverage_MC_exact95": [
+          0.8773394692998049,
+          0.9485049221701864
+        ],
+        "coverage_count": 235,
+        "excludes_zero": 0.94140625,
+        "excludes_zero_MC_exact95": [
+          0.9051991415444257,
+          0.9668381679733287
+        ],
+        "excludes_zero_count": 241,
+        "mean_estimate": 0.5833476016158623,
+        "n": 256,
+        "rmse": 0.16844004840064045,
+        "truth": 0.575
+      },
+      "randomized_physical_latent": {
+        "bias": -0.006881427650236579,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 0.953125,
+        "excludes_zero_MC_exact95": [
+          0.9195509717714485,
+          0.975547656030563
+        ],
+        "excludes_zero_count": 244,
+        "mean_estimate": 0.4931185723497634,
+        "n": 256,
+        "rmse": 0.1270508904924031,
+        "truth": 0.5
+      },
+      "randomized_physical_observed": {
+        "bias": -0.006881427650236579,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 0.953125,
+        "excludes_zero_MC_exact95": [
+          0.9195509717714485,
+          0.975547656030563
+        ],
+        "excludes_zero_count": 244,
+        "mean_estimate": 0.4931185723497634,
+        "n": 256,
+        "rmse": 0.1270508904924031,
+        "truth": 0.5
+      },
+      "randomized_reverse": {
+        "bias": -0.0033580669797469874,
+        "coverage95": 0.9609375,
+        "coverage_MC_exact95": [
+          0.9293377140998706,
+          0.9811117242805399
+        ],
+        "coverage_count": 246,
+        "excludes_zero": 0.0390625,
+        "excludes_zero_MC_exact95": [
+          0.018888275719460015,
+          0.07066228590012934
+        ],
+        "excludes_zero_count": 10,
+        "mean_estimate": -0.0033580669797469874,
+        "n": 256,
+        "rmse": 0.12807693296779224,
+        "truth": 0.0
+      },
+      "sensor_recalibration_removed_slope_instrument": {
+        "bias": 2.168404344971009e-18,
+        "coverage95": 0.234375,
+        "coverage_MC_exact95": [
+          0.18387802870585904,
+          0.29113555774332106
+        ],
+        "coverage_count": 60,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.5,
+        "n": 256,
+        "rmse": 1.619157848017643e-16,
+        "truth": 0.5
+      },
+      "sensor_recalibration_removed_slope_physical": {
+        "bias": 0.0,
+        "coverage95": 1.0,
+        "coverage_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "coverage_count": 256,
+        "excludes_zero": 0.0,
+        "excludes_zero_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "excludes_zero_count": 0,
+        "mean_estimate": 0.0,
+        "n": 256,
+        "rmse": 0.0,
+        "truth": 0.0
+      }
+    },
+    "rho=0.8,n=1024": {
+      "collider_conditional_as_causal": {
+        "bias": -0.5005600541238509,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": -0.5005600541238509,
+        "n": 256,
+        "rmse": 0.5011702053881179,
+        "truth": 0.0
+      },
+      "collider_randomized": {
+        "bias": 0.0027399284564551766,
+        "coverage95": 0.9453125,
+        "coverage_MC_exact95": [
+          0.9099452021659431,
+          0.9697828246470755
+        ],
+        "coverage_count": 242,
+        "excludes_zero": 0.0546875,
+        "excludes_zero_MC_exact95": [
+          0.03021717535292447,
+          0.0900547978340569
+        ],
+        "excludes_zero_count": 14,
+        "mean_estimate": 0.0027399284564551766,
+        "n": 256,
+        "rmse": 0.03146347184709909,
+        "truth": 0.0
+      },
+      "mediation_conditioned_direct": {
+        "bias": -0.00044012549805125516,
+        "coverage95": 0.94140625,
+        "coverage_MC_exact95": [
+          0.9051991415444257,
+          0.9668381679733287
+        ],
+        "coverage_count": 241,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.19955987450194873,
+        "n": 256,
+        "rmse": 0.03845904530226931,
+        "truth": 0.2
+      },
+      "mediation_conditioned_misread_as_total": {
+        "bias": -0.6004401254980514,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.19955987450194873,
+        "n": 256,
+        "rmse": 0.6016703821555649,
+        "truth": 0.8
+      },
+      "mediation_observational_total": {
+        "bias": -0.00248153871054411,
+        "coverage95": 0.9609375,
+        "coverage_MC_exact95": [
+          0.9293377140998706,
+          0.9811117242805399
+        ],
+        "coverage_count": 246,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.7975184612894559,
+        "n": 256,
+        "rmse": 0.03761246449998234,
+        "truth": 0.8
+      },
+      "negative_control_unconditional": {
+        "bias": 0.0006662598517944362,
+        "coverage95": 0.95703125,
+        "coverage_MC_exact95": [
+          0.9244190662295706,
+          0.9783579593956968
+        ],
+        "coverage_count": 245,
+        "excludes_zero": 0.04296875,
+        "excludes_zero_MC_exact95": [
+          0.02164204060430318,
+          0.07558093377042933
+        ],
+        "excludes_zero_count": 11,
+        "mean_estimate": 0.0006662598517944362,
+        "n": 256,
+        "rmse": 0.03167072114811744,
+        "truth": 0.0
+      },
+      "obs_as_causal_direct": {
+        "bias": 0.000349579576750587,
+        "coverage95": 0.9296875,
+        "coverage_MC_exact95": [
+          0.8911506533267348,
+          0.9577987580697637
+        ],
+        "coverage_count": 238,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8003495795767506,
+        "n": 256,
+        "rmse": 0.019305610969822203,
+        "truth": 0.8
+      },
+      "obs_as_causal_hidden": {
+        "bias": 0.8003495795767506,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8003495795767506,
+        "n": 256,
+        "rmse": 0.8005823092835109,
+        "truth": 0.0
+      },
+      "obs_as_causal_reverse": {
+        "bias": 0.8003495795767506,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8003495795767506,
+        "n": 256,
+        "rmse": 0.8005823092835109,
+        "truth": 0.0
+      },
+      "randomized_direct": {
+        "bias": 0.001116573965228102,
+        "coverage95": 0.9453125,
+        "coverage_MC_exact95": [
+          0.9099452021659431,
+          0.9697828246470755
+        ],
+        "coverage_count": 242,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8011165739652281,
+        "n": 256,
+        "rmse": 0.018434883800166373,
+        "truth": 0.8
+      },
+      "randomized_hidden": {
+        "bias": -0.0022172298754483625,
+        "coverage95": 0.9609375,
+        "coverage_MC_exact95": [
+          0.9293377140998706,
+          0.9811117242805399
+        ],
+        "coverage_count": 246,
+        "excludes_zero": 0.0390625,
+        "excludes_zero_MC_exact95": [
+          0.018888275719460015,
+          0.07066228590012934
+        ],
+        "excludes_zero_count": 10,
+        "mean_estimate": -0.0022172298754483625,
+        "n": 256,
+        "rmse": 0.03149997607855634,
+        "truth": 0.0
+      },
+      "randomized_instrument_latent": {
+        "bias": 0.0018609566087135043,
+        "coverage95": 0.9453125,
+        "coverage_MC_exact95": [
+          0.9099452021659431,
+          0.9697828246470755
+        ],
+        "coverage_count": 242,
+        "excludes_zero": 0.0546875,
+        "excludes_zero_MC_exact95": [
+          0.03021717535292447,
+          0.0900547978340569
+        ],
+        "excludes_zero_count": 14,
+        "mean_estimate": 0.0018609566087135043,
+        "n": 256,
+        "rmse": 0.030724806333610633,
+        "truth": 0.0
+      },
+      "randomized_instrument_observed": {
+        "bias": 0.0018609566087135006,
+        "coverage95": 0.9453125,
+        "coverage_MC_exact95": [
+          0.9099452021659431,
+          0.9697828246470755
+        ],
+        "coverage_count": 242,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8018609566087136,
+        "n": 256,
+        "rmse": 0.030724806333610633,
+        "truth": 0.8
+      },
+      "randomized_mediation_controlled_direct": {
+        "bias": 0.0013590048938573545,
+        "coverage95": 0.9375,
+        "coverage_MC_exact95": [
+          0.9004864688995705,
+          0.9638572392101775
+        ],
+        "coverage_count": 240,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.20135900489385739,
+        "n": 256,
+        "rmse": 0.03156558727360513,
+        "truth": 0.2
+      },
+      "randomized_mediation_total": {
+        "bias": -0.0007554749627889223,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.7992445250372112,
+        "n": 256,
+        "rmse": 0.03918927462446433,
+        "truth": 0.8
+      },
+      "randomized_physical_latent": {
+        "bias": 0.0018609566087135006,
+        "coverage95": 0.9453125,
+        "coverage_MC_exact95": [
+          0.9099452021659431,
+          0.9697828246470755
+        ],
+        "coverage_count": 242,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8018609566087136,
+        "n": 256,
+        "rmse": 0.030724806333610633,
+        "truth": 0.8
+      },
+      "randomized_physical_observed": {
+        "bias": 0.0018609566087135006,
+        "coverage95": 0.9453125,
+        "coverage_MC_exact95": [
+          0.9099452021659431,
+          0.9697828246470755
+        ],
+        "coverage_count": 242,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8018609566087136,
+        "n": 256,
+        "rmse": 0.030724806333610633,
+        "truth": 0.8
+      },
+      "randomized_reverse": {
+        "bias": -0.0022172298754483616,
+        "coverage95": 0.9609375,
+        "coverage_MC_exact95": [
+          0.9293377140998706,
+          0.9811117242805399
+        ],
+        "coverage_count": 246,
+        "excludes_zero": 0.0390625,
+        "excludes_zero_MC_exact95": [
+          0.018888275719460015,
+          0.07066228590012934
+        ],
+        "excludes_zero_count": 10,
+        "mean_estimate": -0.0022172298754483616,
+        "n": 256,
+        "rmse": 0.03149997607855634,
+        "truth": 0.0
+      },
+      "sensor_recalibration_removed_slope_instrument": {
+        "bias": -2.8189256484623115e-17,
+        "coverage95": 0.2109375,
+        "coverage_MC_exact95": [
+          0.1626170348757128,
+          0.26608598714375586
+        ],
+        "coverage_count": 54,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8,
+        "n": 256,
+        "rmse": 2.913509263737931e-16,
+        "truth": 0.8
+      },
+      "sensor_recalibration_removed_slope_physical": {
+        "bias": 0.0,
+        "coverage95": 1.0,
+        "coverage_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "coverage_count": 256,
+        "excludes_zero": 0.0,
+        "excludes_zero_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "excludes_zero_count": 0,
+        "mean_estimate": 0.0,
+        "n": 256,
+        "rmse": 0.0,
+        "truth": 0.0
+      }
+    },
+    "rho=0.8,n=256": {
+      "collider_conditional_as_causal": {
+        "bias": -0.4999771736262836,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": -0.4999771736262836,
+        "n": 256,
+        "rmse": 0.5028045783761039,
+        "truth": 0.0
+      },
+      "collider_randomized": {
+        "bias": -0.00045553936854242393,
+        "coverage95": 0.9609375,
+        "coverage_MC_exact95": [
+          0.9293377140998706,
+          0.9811117242805399
+        ],
+        "coverage_count": 246,
+        "excludes_zero": 0.0390625,
+        "excludes_zero_MC_exact95": [
+          0.018888275719460015,
+          0.07066228590012934
+        ],
+        "excludes_zero_count": 10,
+        "mean_estimate": -0.00045553936854242393,
+        "n": 256,
+        "rmse": 0.059633300667986895,
+        "truth": 0.0
+      },
+      "mediation_conditioned_direct": {
+        "bias": -0.0009550812554858304,
+        "coverage95": 0.9453125,
+        "coverage_MC_exact95": [
+          0.9099452021659431,
+          0.9697828246470755
+        ],
+        "coverage_count": 242,
+        "excludes_zero": 0.71484375,
+        "excludes_zero_MC_exact95": [
+          0.6553094591540436,
+          0.7693260437743292
+        ],
+        "excludes_zero_count": 183,
+        "mean_estimate": 0.1990449187445142,
+        "n": 256,
+        "rmse": 0.07812236033756528,
+        "truth": 0.2
+      },
+      "mediation_conditioned_misread_as_total": {
+        "bias": -0.6009550812554858,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 0.71484375,
+        "excludes_zero_MC_exact95": [
+          0.6553094591540436,
+          0.7693260437743292
+        ],
+        "excludes_zero_count": 183,
+        "mean_estimate": 0.1990449187445142,
+        "n": 256,
+        "rmse": 0.6060108915616084,
+        "truth": 0.8
+      },
+      "mediation_observational_total": {
+        "bias": -0.0005926896726179513,
+        "coverage95": 0.96484375,
+        "coverage_MC_exact95": [
+          0.934313785816128,
+          0.9838005891390429
+        ],
+        "coverage_count": 247,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.7994073103273821,
+        "n": 256,
+        "rmse": 0.0757110027531474,
+        "truth": 0.8
+      },
+      "negative_control_unconditional": {
+        "bias": -0.003180610121295075,
+        "coverage95": 0.953125,
+        "coverage_MC_exact95": [
+          0.9195509717714485,
+          0.975547656030563
+        ],
+        "coverage_count": 244,
+        "excludes_zero": 0.046875,
+        "excludes_zero_MC_exact95": [
+          0.02445234396943696,
+          0.08044902822855146
+        ],
+        "excludes_zero_count": 12,
+        "mean_estimate": -0.003180610121295075,
+        "n": 256,
+        "rmse": 0.05996812108009148,
+        "truth": 0.0
+      },
+      "obs_as_causal_direct": {
+        "bias": 0.0014499940999560387,
+        "coverage95": 0.96484375,
+        "coverage_MC_exact95": [
+          0.934313785816128,
+          0.9838005891390429
+        ],
+        "coverage_count": 247,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8014499940999562,
+        "n": 256,
+        "rmse": 0.03686605944881934,
+        "truth": 0.8
+      },
+      "obs_as_causal_hidden": {
+        "bias": 0.8014499940999562,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8014499940999562,
+        "n": 256,
+        "rmse": 0.802296140399051,
+        "truth": 0.0
+      },
+      "obs_as_causal_reverse": {
+        "bias": 0.8014499940999562,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8014499940999562,
+        "n": 256,
+        "rmse": 0.802296140399051,
+        "truth": 0.0
+      },
+      "randomized_direct": {
+        "bias": 0.0027806314910335662,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8027806314910336,
+        "n": 256,
+        "rmse": 0.03780216271901625,
+        "truth": 0.8
+      },
+      "randomized_hidden": {
+        "bias": 0.005970506505555341,
+        "coverage95": 0.9765625,
+        "coverage_MC_exact95": [
+          0.9496870965771851,
+          0.9913513838038377
+        ],
+        "coverage_count": 250,
+        "excludes_zero": 0.0234375,
+        "excludes_zero_MC_exact95": [
+          0.008648616196162343,
+          0.05031290342281495
+        ],
+        "excludes_zero_count": 6,
+        "mean_estimate": 0.005970506505555341,
+        "n": 256,
+        "rmse": 0.05630918620384244,
+        "truth": 0.0
+      },
+      "randomized_instrument_latent": {
+        "bias": 0.0046343858183892726,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 0.05078125,
+        "excludes_zero_MC_exact95": [
+          0.027312525005386005,
+          0.08527212595645979
+        ],
+        "excludes_zero_count": 13,
+        "mean_estimate": 0.0046343858183892726,
+        "n": 256,
+        "rmse": 0.06300360453169376,
+        "truth": 0.0
+      },
+      "randomized_instrument_observed": {
+        "bias": 0.004634385818389269,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8046343858183893,
+        "n": 256,
+        "rmse": 0.06300360453169376,
+        "truth": 0.8
+      },
+      "randomized_mediation_controlled_direct": {
+        "bias": 0.004922483367943935,
+        "coverage95": 0.9375,
+        "coverage_MC_exact95": [
+          0.9004864688995705,
+          0.9638572392101775
+        ],
+        "coverage_count": 240,
+        "excludes_zero": 0.90234375,
+        "excludes_zero_MC_exact95": [
+          0.8592195701659696,
+          0.9358003643543249
+        ],
+        "excludes_zero_count": 231,
+        "mean_estimate": 0.20492248336794394,
+        "n": 256,
+        "rmse": 0.06466442528449808,
+        "truth": 0.2
+      },
+      "randomized_mediation_total": {
+        "bias": 0.005390928636125186,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8053909286361253,
+        "n": 256,
+        "rmse": 0.07866025992340313,
+        "truth": 0.8
+      },
+      "randomized_physical_latent": {
+        "bias": 0.004634385818389269,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8046343858183893,
+        "n": 256,
+        "rmse": 0.06300360453169376,
+        "truth": 0.8
+      },
+      "randomized_physical_observed": {
+        "bias": 0.004634385818389269,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8046343858183893,
+        "n": 256,
+        "rmse": 0.06300360453169376,
+        "truth": 0.8
+      },
+      "randomized_reverse": {
+        "bias": 0.005970506505555341,
+        "coverage95": 0.9765625,
+        "coverage_MC_exact95": [
+          0.9496870965771851,
+          0.9913513838038377
+        ],
+        "coverage_count": 250,
+        "excludes_zero": 0.0234375,
+        "excludes_zero_MC_exact95": [
+          0.008648616196162343,
+          0.05031290342281495
+        ],
+        "excludes_zero_count": 6,
+        "mean_estimate": 0.005970506505555341,
+        "n": 256,
+        "rmse": 0.05630918620384244,
+        "truth": 0.0
+      },
+      "sensor_recalibration_removed_slope_instrument": {
+        "bias": -2.5587171270657905e-17,
+        "coverage95": 0.171875,
+        "coverage_MC_exact95": [
+          0.12774906671862168,
+          0.22378099276497157
+        ],
+        "coverage_count": 44,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8000000000000002,
+        "n": 256,
+        "rmse": 2.5542293723571033e-16,
+        "truth": 0.8
+      },
+      "sensor_recalibration_removed_slope_physical": {
+        "bias": 0.0,
+        "coverage95": 1.0,
+        "coverage_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "coverage_count": 256,
+        "excludes_zero": 0.0,
+        "excludes_zero_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "excludes_zero_count": 0,
+        "mean_estimate": 0.0,
+        "n": 256,
+        "rmse": 0.0,
+        "truth": 0.0
+      }
+    },
+    "rho=0.8,n=64": {
+      "collider_conditional_as_causal": {
+        "bias": -0.49163656345176465,
+        "coverage95": 0.0078125,
+        "coverage_MC_exact95": [
+          0.0009475342881075704,
+          0.027934914204054754
+        ],
+        "coverage_count": 2,
+        "excludes_zero": 0.9921875,
+        "excludes_zero_MC_exact95": [
+          0.9720650857959452,
+          0.9990524657118924
+        ],
+        "excludes_zero_count": 254,
+        "mean_estimate": -0.49163656345176465,
+        "n": 256,
+        "rmse": 0.50443865659635,
+        "truth": 0.0
+      },
+      "collider_randomized": {
+        "bias": -0.007209822453155438,
+        "coverage95": 0.9375,
+        "coverage_MC_exact95": [
+          0.9004864688995705,
+          0.9638572392101775
+        ],
+        "coverage_count": 240,
+        "excludes_zero": 0.0625,
+        "excludes_zero_MC_exact95": [
+          0.03614276078982249,
+          0.0995135311004295
+        ],
+        "excludes_zero_count": 16,
+        "mean_estimate": -0.007209822453155438,
+        "n": 256,
+        "rmse": 0.13385668836350972,
+        "truth": 0.0
+      },
+      "mediation_conditioned_direct": {
+        "bias": 0.003957376304802871,
+        "coverage95": 0.9609375,
+        "coverage_MC_exact95": [
+          0.9293377140998706,
+          0.9811117242805399
+        ],
+        "coverage_count": 246,
+        "excludes_zero": 0.21875,
+        "excludes_zero_MC_exact95": [
+          0.16967800430447136,
+          0.27446140946005493
+        ],
+        "excludes_zero_count": 56,
+        "mean_estimate": 0.20395737630480287,
+        "n": 256,
+        "rmse": 0.1583385789322884,
+        "truth": 0.2
+      },
+      "mediation_conditioned_misread_as_total": {
+        "bias": -0.5960426236951971,
+        "coverage95": 0.06640625,
+        "coverage_MC_exact95": [
+          0.03915679943897707,
+          0.1041955690615258
+        ],
+        "coverage_count": 17,
+        "excludes_zero": 0.21875,
+        "excludes_zero_MC_exact95": [
+          0.16967800430447136,
+          0.27446140946005493
+        ],
+        "excludes_zero_count": 56,
+        "mean_estimate": 0.20395737630480287,
+        "n": 256,
+        "rmse": 0.6167027274242698,
+        "truth": 0.8
+      },
+      "mediation_observational_total": {
+        "bias": -0.009974537227038224,
+        "coverage95": 0.94140625,
+        "coverage_MC_exact95": [
+          0.9051991415444257,
+          0.9668381679733287
+        ],
+        "coverage_count": 241,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.7900254627729619,
+        "n": 256,
+        "rmse": 0.15662511158498707,
+        "truth": 0.8
+      },
+      "negative_control_unconditional": {
+        "bias": -0.001845605187128074,
+        "coverage95": 0.93359375,
+        "coverage_MC_exact95": [
+          0.8958044309384742,
+          0.9608432005610229
+        ],
+        "coverage_count": 239,
+        "excludes_zero": 0.06640625,
+        "excludes_zero_MC_exact95": [
+          0.03915679943897707,
+          0.1041955690615258
+        ],
+        "excludes_zero_count": 17,
+        "mean_estimate": -0.001845605187128074,
+        "n": 256,
+        "rmse": 0.1302934015009316,
+        "truth": 0.0
+      },
+      "obs_as_causal_direct": {
+        "bias": 0.0034361490560648714,
+        "coverage95": 0.921875,
+        "coverage_MC_exact95": [
+          0.8819198752154976,
+          0.9516277084934218
+        ],
+        "coverage_count": 236,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8034361490560649,
+        "n": 256,
+        "rmse": 0.07932166112501227,
+        "truth": 0.8
+      },
+      "obs_as_causal_hidden": {
+        "bias": 0.8034361490560649,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8034361490560649,
+        "n": 256,
+        "rmse": 0.8073349765824192,
+        "truth": 0.0
+      },
+      "obs_as_causal_reverse": {
+        "bias": 0.8034361490560649,
+        "coverage95": 0.0,
+        "coverage_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "coverage_count": 0,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8034361490560649,
+        "n": 256,
+        "rmse": 0.8073349765824192,
+        "truth": 0.0
+      },
+      "randomized_direct": {
+        "bias": 0.0041017489349743745,
+        "coverage95": 0.9296875,
+        "coverage_MC_exact95": [
+          0.8911506533267348,
+          0.9577987580697637
+        ],
+        "coverage_count": 238,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8041017489349744,
+        "n": 256,
+        "rmse": 0.08111912769351,
+        "truth": 0.8
+      },
+      "randomized_hidden": {
+        "bias": 2.0988689176721764e-05,
+        "coverage95": 0.9375,
+        "coverage_MC_exact95": [
+          0.9004864688995705,
+          0.9638572392101775
+        ],
+        "coverage_count": 240,
+        "excludes_zero": 0.0625,
+        "excludes_zero_MC_exact95": [
+          0.03614276078982249,
+          0.0995135311004295
+        ],
+        "excludes_zero_count": 16,
+        "mean_estimate": 2.0988689176721764e-05,
+        "n": 256,
+        "rmse": 0.13303796134419305,
+        "truth": 0.0
+      },
+      "randomized_instrument_latent": {
+        "bias": 0.006836248224957296,
+        "coverage95": 0.9296875,
+        "coverage_MC_exact95": [
+          0.8911506533267348,
+          0.9577987580697637
+        ],
+        "coverage_count": 238,
+        "excludes_zero": 0.0703125,
+        "excludes_zero_MC_exact95": [
+          0.04220124193023629,
+          0.10884934667326522
+        ],
+        "excludes_zero_count": 18,
+        "mean_estimate": 0.006836248224957296,
+        "n": 256,
+        "rmse": 0.13519854615585006,
+        "truth": 0.0
+      },
+      "randomized_instrument_observed": {
+        "bias": 0.006836248224957299,
+        "coverage95": 0.9296875,
+        "coverage_MC_exact95": [
+          0.8911506533267348,
+          0.9577987580697637
+        ],
+        "coverage_count": 238,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8068362482249574,
+        "n": 256,
+        "rmse": 0.13519854615585006,
+        "truth": 0.8
+      },
+      "randomized_mediation_controlled_direct": {
+        "bias": -0.00177961322306748,
+        "coverage95": 0.94921875,
+        "coverage_MC_exact95": [
+          0.9147278740435402,
+          0.9726874749946139
+        ],
+        "coverage_count": 243,
+        "excludes_zero": 0.33984375,
+        "excludes_zero_MC_exact95": [
+          0.28202687278982896,
+          0.40141914171703924
+        ],
+        "excludes_zero_count": 87,
+        "mean_estimate": 0.19822038677693254,
+        "n": 256,
+        "rmse": 0.13004564328864052,
+        "truth": 0.2
+      },
+      "randomized_mediation_total": {
+        "bias": -0.004277247242407746,
+        "coverage95": 0.93359375,
+        "coverage_MC_exact95": [
+          0.8958044309384742,
+          0.9608432005610229
+        ],
+        "coverage_count": 239,
+        "excludes_zero": 0.99609375,
+        "excludes_zero_MC_exact95": [
+          0.9784291096474665,
+          0.9999011072027765
+        ],
+        "excludes_zero_count": 255,
+        "mean_estimate": 0.7957227527575923,
+        "n": 256,
+        "rmse": 0.16573389532958702,
+        "truth": 0.8
+      },
+      "randomized_physical_latent": {
+        "bias": 0.006836248224957299,
+        "coverage95": 0.9296875,
+        "coverage_MC_exact95": [
+          0.8911506533267348,
+          0.9577987580697637
+        ],
+        "coverage_count": 238,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8068362482249574,
+        "n": 256,
+        "rmse": 0.13519854615585006,
+        "truth": 0.8
+      },
+      "randomized_physical_observed": {
+        "bias": 0.006836248224957299,
+        "coverage95": 0.9296875,
+        "coverage_MC_exact95": [
+          0.8911506533267348,
+          0.9577987580697637
+        ],
+        "coverage_count": 238,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8068362482249574,
+        "n": 256,
+        "rmse": 0.13519854615585006,
+        "truth": 0.8
+      },
+      "randomized_reverse": {
+        "bias": 2.0988689176723065e-05,
+        "coverage95": 0.9375,
+        "coverage_MC_exact95": [
+          0.9004864688995705,
+          0.9638572392101775
+        ],
+        "coverage_count": 240,
+        "excludes_zero": 0.0625,
+        "excludes_zero_MC_exact95": [
+          0.03614276078982249,
+          0.0995135311004295
+        ],
+        "excludes_zero_count": 16,
+        "mean_estimate": 2.0988689176723065e-05,
+        "n": 256,
+        "rmse": 0.13303796134419305,
+        "truth": 0.0
+      },
+      "sensor_recalibration_removed_slope_instrument": {
+        "bias": -3.903127820947816e-18,
+        "coverage95": 0.15625,
+        "coverage_MC_exact95": [
+          0.11403373981161255,
+          0.20663267534771498
+        ],
+        "coverage_count": 40,
+        "excludes_zero": 1.0,
+        "excludes_zero_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "excludes_zero_count": 256,
+        "mean_estimate": 0.8000000000000002,
+        "n": 256,
+        "rmse": 2.4893130771491825e-16,
+        "truth": 0.8
+      },
+      "sensor_recalibration_removed_slope_physical": {
+        "bias": 0.0,
+        "coverage95": 1.0,
+        "coverage_MC_exact95": [
+          0.9856936372709606,
+          1.0
+        ],
+        "coverage_count": 256,
+        "excludes_zero": 0.0,
+        "excludes_zero_MC_exact95": [
+          0.0,
+          0.014306362729039375
+        ],
+        "excludes_zero_count": 0,
+        "mean_estimate": 0.0,
+        "n": 256,
+        "rmse": 0.0,
+        "truth": 0.0
+      }
+    }
+  },
+  "scope": "synthetic conditional SCM causal effects only; no real-data causality or instrument identification",
+  "seed": 1170701,
+  "world_repetitions": 2304
+}

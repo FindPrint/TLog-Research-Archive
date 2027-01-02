@@ -1,0 +1,36 @@
+{
+  "A_checks": 6365,
+  "C_cases": 7200,
+  "C_independent_checks": 1200,
+  "D_real_trajectories": 132,
+  "E_S116_exact_batteries": 111,
+  "E_historical_checks": 2010,
+  "E_independent_checks": 12886,
+  "F_checks": 20754,
+  "G_replicates": 2304,
+  "G_structural_checks": 11520,
+  "c10_taxonomy_adopted": false,
+  "causal_certification": false,
+  "exact_replays": {
+    "A/hidden_bias.json": "729718d2ce12c4458d2f39038d8c342a5ebdd1950293f1ce4cc88918ca6fe103",
+    "A/results.json": "380c4286a240917fbe8d6dd8dd338e76aba4a7225abbf9a99d2c61468acf4fe3",
+    "B/measurements.json.gz": "52f8c403f91e02fcfc5fa165251c247af95aa4b00ffb638684a77ddc050afda1",
+    "B/results.json": "6a30e9402e1e18e6a63d42f619bc23d6720fd59ea96b723861f068fb5d0eee8d",
+    "root/inverse_roles_100.json": "082df52444cd65f4d96c41b2429aebe794fe3b2b7a792d062d085f62d88f7118",
+    "root/inverse_roles_200.json": "1aca0ad0120231e494a94093aca747ab8b81e93a5b74188f92172c734f2cf086",
+    "root/inverse_roles_audit.json": "8e73d0dbf89c0dc3e69e4b17b002b00e6021e7cb0e6ef84a7893557ae54d082b"
+  },
+  "monolith_V351_preserved": "d221539f811ad866bb6b75ebd41e17f7b725100894f22bf4ce515369561723f5",
+  "monolith_V360": "4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+  "physical_validation": false,
+  "reference4_universal": false,
+  "role_checks": 28,
+  "scope": "CONDITIONAL_INVERSE_AND_CAUSAL_SIMULATION_REPLICATION_SOFTWARE_ONLY",
+  "software_tests": {
+    "passed": 324,
+    "total": 324
+  },
+  "synthetic_checks": 10872,
+  "synthetic_requests": 5280,
+  "synthetic_unique": 3168
+}

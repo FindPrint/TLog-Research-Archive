@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — research laboratory
 
+**S117 — Multilevel multi-question conditional inverse inference.** Exact catalog feasibility distinguished from MC; independent synthetic K8 replication with transfer failure, real FRAP non-confirmation of C6, support-overshoot mechanism and experimental causal SCMs. V3.6.0 optional finite catalog and MC audit, 324/324 software checks, no physical or causal certification. [Report (FR)](research/S117/README_S117.md) · [Evidence](research/S117/ASSETS.md) · [Standalone candidate](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s117-multilevel-inverse-evidence/TLog_V3_6_0_Universel_Candidate.py).
+
 **S116 — Recovery, combinations and embedding support metrology.** Conditional return identities; two experimental FRAP pilots, 406 pairs and Monte Carlo subsets (exploratory). V3.5.1 retains all 29 outputs and qualifies local intrinsic dimension support, 306/306 software checks; no universal physical validation. [Report (FR)](research/S116/README_S116.md) · [Evidence](research/S116/ASSETS.md) · [Standalone candidate](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s116-recovery-embedding-evidence/TLog_V3_5_1_Universel_Candidate.py).
 
 **S115 — Spatiotemporal recovery and conditional critical dimensions.** Exact recovery and log-ratio identities, moment-dependent thresholds, 29-field support audit; real yeast/elastic/spatial data qualification only. V3.5.0 unchanged. [Report (FR)](research/S115/README_S115.md) · [Evidence](research/S115/ASSETS.md).

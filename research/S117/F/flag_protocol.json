@@ -1,0 +1,19 @@
+{
+ "campaign":"S117-F flag-only prospective extension",
+ "parent_protocol_sha":"0b33d08fc678c6f9075e37fb9a7136be40637cddf3c146efa64399538c589b51",
+ "note":"Frozen after main benchmark results but before generating separate new worlds. All model/feature parameters match main study; only discrimination of raw and qualified exceedance flags isolated.",
+ "seed_start":1170601,
+ "world_seed_offset":12000000,
+ "split_seed_offset":1000000,
+ "groups_dev":48,
+ "groups_held":48,
+ "n":144,"m":6,"theiler":2,"k":10,
+ "variants":["base","base_flag","base_ratio","base_ratio_flag"],
+ "flag_features":["two_qualified_exceeds_m","two_counterfactual_raw_exceeds_m","lb_qualified_exceeds_m","lb_counterfactual_raw_exceeds_m"],
+ "note_unavailable":"False means no exceedance reported, not evidence against dimension; explicit two/lb availability and diagnostic raw availability retained, separately from exceedance flags.",
+ "availability_features":["two_available","two_raw_available","lb_available","lb_raw_available"],
+ "models":["logistic_C1","extra_trees_96_minleaf4"],
+ "targets":["geometry","acquisition"],
+ "gate":"Brier >=5% relative improvement and paired grouped 98.75% CI lower >0 for both models per backend-target (no across-all-families claim)",
+ "bootstrap_reps":4096
+}
