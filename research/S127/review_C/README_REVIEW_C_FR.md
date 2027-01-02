@@ -1,0 +1,8 @@
+# Contre-audit indépendant S127-C
+221 880 assertions, sans import des scripts auteurs : reconstruction directe des rectangles pour les 2 400 mondes et de leurs intersections, reconstitution de L/E/U après chaque action, états/étiquettes, blocage, coût et synthèse, trois contrastes bootstrap groupés à partir des 24 groupes HELD / 1 200 mondes et résumés des stress secondaires. Tous concordent.
+ 
+Les gains sur EXACT sont +10,17 points MC8 (IC 1,996–19,945), +16,00 FIX_MAIN (5,917–25,833) et −25,00 FIX_AUX (−45,833–−8,333). Les deux premières portes gelées passent, mais FIX_MAIN est meilleur que MC8 dans ce catalogue. EXACT optimise le pire nombre d'étiquettes restantes dans U, pas la conservation de L. **L est un témoin conditionnel d'intersection, pas une contenance robuste.** Les facteurs de validité des rectangles, l'indépendance des bruits et l'exhaustivité du catalogue sont déclarés par construction ; ne pas donner un sens physique à ces certificats. Le coût égale 24 paires par politique qualifiée, hors calibration externe, et ne vaut pas égalité de latence ni de qualification instrumentale.
+
+Les stress de gain caché et catalogue incomplet (dont OTHER) confirment un risque de fausse unicité, même avec calcul exact de l'objectif déclaré. Le stress exploratoire par priorité de témoin et pondération reproduit les compteurs publiés ; aucun ne modifie les portes primaires. Le bootstrap de 24 groupes est descriptif conditionnel à ce générateur ; les 1 200 mondes ne constituent pas 1 200 expériences indépendantes. Aucune preuve de causalité physique ni de référence 4. Contre-audit ciblé ; pas de rejeu intégral de l'optimiseur ou de chronométrage.
+
+Rejeu : `python review.py --source ../../C/public --output review.json`.

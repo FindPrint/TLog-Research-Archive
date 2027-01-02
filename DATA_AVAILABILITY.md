@@ -1,3 +1,7 @@
+# S127 — disponibilité
+
+A/B/C/F sont synthétiques; D réutilise la source pression Bury et al., PNAS 2021, CC BY-NC-SA 4.0, agrégats dérivés sous même licence avec attribution. Données brutes tierces et lignes individuelles exclues du public et de la sauvegarde. [Rapport S127](research/S127/README_S127.md) · [Archives](research/S127/ASSETS.md).
+
 # S126 — disponibilité
 
 A/B/C/E et bancs racine synthétiques ; D PhysioNet Simultaneous measurements, provenance et résultats agrégés, aucune donnée brute ou ligne individuelle redistribuée. Le monolithe V3.6.3 reste inchangé. [Rapport S126](research/S126/README_S126.md) · [Archives](research/S126/ASSETS.md).

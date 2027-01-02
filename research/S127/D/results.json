@@ -1,0 +1,367 @@
+{
+  "batteries": 174,
+  "catalogue": {
+    "BASE": {
+      "calibration": {
+        "fixed": {
+          "CAL_groups": 4,
+          "finite": true,
+          "finite_scores": 4,
+          "q": 1.248286973121499,
+          "rank": 4
+        },
+        "forced": {
+          "CAL_groups": 6,
+          "finite": true,
+          "finite_scores": 6,
+          "q": 0.9999999261350809,
+          "rank": 6
+        }
+      },
+      "coordinates": [
+        "D/128/amplitude_lag1",
+        "D/128/ar1_rate",
+        "D/128/ar2_rate",
+        "D/128/lag1",
+        "D/128/lag2",
+        "D/128/mean",
+        "D/128/median_abs_diff",
+        "D/128/peak_ratio",
+        "D/128/sd",
+        "D/128/slope",
+        "D/128/spectral_peak_index_frequency",
+        "D/256/amplitude_lag1",
+        "D/256/ar1_rate",
+        "D/256/ar2_rate",
+        "D/256/lag1",
+        "D/256/lag2",
+        "D/256/mean",
+        "D/256/median_abs_diff",
+        "D/256/peak_ratio",
+        "D/256/sd",
+        "D/256/slope",
+        "D/256/spectral_peak_index_frequency",
+        "D/512/amplitude_lag1",
+        "D/512/ar1_rate",
+        "D/512/ar2_rate",
+        "D/512/lag1",
+        "D/512/lag2",
+        "D/512/mean",
+        "D/512/median_abs_diff",
+        "D/512/peak_ratio",
+        "D/512/sd",
+        "D/512/slope",
+        "D/512/spectral_peak_index_frequency"
+      ],
+      "statistics": [
+        {
+          "ambiguous": 6,
+          "empty": 1,
+          "n": 9,
+          "radius": 0.0,
+          "singleton_correct": 2,
+          "singleton_wrong": 0,
+          "true_possible": 8,
+          "true_robust": 8,
+          "unknown_support": 0
+        },
+        {
+          "ambiguous": 6,
+          "empty": 1,
+          "n": 9,
+          "radius": 0.01,
+          "singleton_correct": 2,
+          "singleton_wrong": 0,
+          "true_possible": 8,
+          "true_robust": 7,
+          "unknown_support": 0
+        },
+        {
+          "ambiguous": 7,
+          "empty": 1,
+          "n": 9,
+          "radius": 0.1,
+          "singleton_correct": 1,
+          "singleton_wrong": 0,
+          "true_possible": 8,
+          "true_robust": 7,
+          "unknown_support": 0
+        }
+      ]
+    },
+    "UNION": {
+      "calibration": {
+        "fixed": {
+          "CAL_groups": 4,
+          "finite": true,
+          "finite_scores": 4,
+          "q": 1.248286973121499,
+          "rank": 4
+        },
+        "forced": {
+          "CAL_groups": 6,
+          "finite": true,
+          "finite_scores": 6,
+          "q": 1.0652635666457806,
+          "rank": 6
+        }
+      },
+      "coordinates": [
+        "D/128/amplitude_lag1",
+        "D/128/ar1_rate",
+        "D/128/ar2_rate",
+        "D/128/lag1",
+        "D/128/lag2",
+        "D/128/mean",
+        "D/128/median_abs_diff",
+        "D/128/peak_ratio",
+        "D/128/sd",
+        "D/128/slope",
+        "D/128/spectral_peak_index_frequency",
+        "D/256/amplitude_lag1",
+        "D/256/ar1_rate",
+        "D/256/ar2_rate",
+        "D/256/lag1",
+        "D/256/lag2",
+        "D/256/mean",
+        "D/256/median_abs_diff",
+        "D/256/peak_ratio",
+        "D/256/sd",
+        "D/256/slope",
+        "D/256/spectral_peak_index_frequency",
+        "D/512/amplitude_lag1",
+        "D/512/ar1_rate",
+        "D/512/ar2_rate",
+        "D/512/lag1",
+        "D/512/lag2",
+        "D/512/mean",
+        "D/512/median_abs_diff",
+        "D/512/peak_ratio",
+        "D/512/sd",
+        "D/512/slope",
+        "D/512/spectral_peak_index_frequency",
+        "F/128/BoxCounting",
+        "F/128/CorrelationD2",
+        "F/128/DFA_Dim",
+        "F/128/FisherInfo",
+        "F/128/GraphDimension",
+        "F/128/Higuchi",
+        "F/128/Hurst",
+        "F/128/HurstRS_Raw",
+        "F/128/InformationD1",
+        "F/128/Katz",
+        "F/128/LZ76_Witness",
+        "F/128/LevinaBickel",
+        "F/128/LocalPCA",
+        "F/128/MFA_Dim",
+        "F/128/MaxLyapunov",
+        "F/128/MultifractalDeltaAlpha",
+        "F/128/PCAIntrinsic95",
+        "F/128/PermutationEntropy",
+        "F/128/Petrosian",
+        "F/128/SampleEn",
+        "F/128/Sevcik",
+        "F/128/SingularityFmax",
+        "F/128/SpectralBeta",
+        "F/128/SpectralDimensionBruteInfo",
+        "F/128/SpectralR2",
+        "F/128/TwoNN",
+        "F/128/VisibilityGraph",
+        "F/256/BoxCounting",
+        "F/256/CorrelationD2",
+        "F/256/DFA_Dim",
+        "F/256/FisherInfo",
+        "F/256/GraphDimension",
+        "F/256/Higuchi",
+        "F/256/Hurst",
+        "F/256/HurstRS_Raw",
+        "F/256/InformationD1",
+        "F/256/Katz",
+        "F/256/LZ76_Witness",
+        "F/256/LevinaBickel",
+        "F/256/LocalPCA",
+        "F/256/MFA_Dim",
+        "F/256/MaxLyapunov",
+        "F/256/MultifractalDeltaAlpha",
+        "F/256/PCAIntrinsic95",
+        "F/256/PermutationEntropy",
+        "F/256/Petrosian",
+        "F/256/SampleEn",
+        "F/256/Sevcik",
+        "F/256/SingularityFmax",
+        "F/256/SpectralBeta",
+        "F/256/SpectralDimensionBruteInfo",
+        "F/256/SpectralR2",
+        "F/256/TwoNN",
+        "F/256/VisibilityGraph",
+        "F/512/BoxCounting",
+        "F/512/CorrelationD2",
+        "F/512/DFA_Dim",
+        "F/512/FisherInfo",
+        "F/512/GraphDimension",
+        "F/512/Higuchi",
+        "F/512/Hurst",
+        "F/512/HurstRS_Raw",
+        "F/512/InformationD1",
+        "F/512/Katz",
+        "F/512/LZ76_Witness",
+        "F/512/LevinaBickel",
+        "F/512/LocalPCA",
+        "F/512/MFA_Dim",
+        "F/512/MaxLyapunov",
+        "F/512/MultifractalDeltaAlpha",
+        "F/512/PCAIntrinsic95",
+        "F/512/PermutationEntropy",
+        "F/512/Petrosian",
+        "F/512/SampleEn",
+        "F/512/Sevcik",
+        "F/512/SingularityFmax",
+        "F/512/SpectralBeta",
+        "F/512/SpectralDimensionBruteInfo",
+        "F/512/SpectralR2",
+        "F/512/TwoNN",
+        "F/512/VisibilityGraph"
+      ],
+      "statistics": [
+        {
+          "ambiguous": 5,
+          "empty": 1,
+          "n": 9,
+          "radius": 0.0,
+          "singleton_correct": 3,
+          "singleton_wrong": 0,
+          "true_possible": 8,
+          "true_robust": 8,
+          "unknown_support": 0
+        },
+        {
+          "ambiguous": 5,
+          "empty": 1,
+          "n": 9,
+          "radius": 0.01,
+          "singleton_correct": 3,
+          "singleton_wrong": 0,
+          "true_possible": 8,
+          "true_robust": 8,
+          "unknown_support": 0
+        },
+        {
+          "ambiguous": 7,
+          "empty": 1,
+          "n": 9,
+          "radius": 0.1,
+          "singleton_correct": 1,
+          "singleton_wrong": 0,
+          "true_possible": 8,
+          "true_robust": 7,
+          "unknown_support": 0
+        }
+      ]
+    }
+  },
+  "descriptive_CSD": {
+    "CAL/fixed": {
+      "512/amplitude_lag1": -0.04523116642323151,
+      "512/lag1": -0.01563400150607902,
+      "512/sd": 9.55583894120706e-05
+    },
+    "CAL/forced": {
+      "512/amplitude_lag1": -0.04348070373360361,
+      "512/lag1": 0.24517060320719297,
+      "512/sd": 0.0005505939766302503
+    },
+    "HELD/fixed": {
+      "512/amplitude_lag1": 0.0025308510316104835,
+      "512/lag1": -0.03851959886528011,
+      "512/sd": -3.075404883057958e-05
+    },
+    "HELD/forced": {
+      "512/amplitude_lag1": -0.11264762605890015,
+      "512/lag1": 0.25617966600714687,
+      "512/sd": 0.0006052785108828205
+    },
+    "TRAIN/fixed": {
+      "512/amplitude_lag1": -0.04619024039411379,
+      "512/lag1": -0.03276774105167693,
+      "512/sd": -8.137307234257547e-05
+    },
+    "TRAIN/forced": {
+      "512/amplitude_lag1": -0.015431279783739609,
+      "512/lag1": 0.2702736571287852,
+      "512/sd": 0.0007358791126061843
+    }
+  },
+  "field_slots": 5046,
+  "field_status_counts": {
+    "AVAILABLE_CATEGORY": 174,
+    "AVAILABLE_POINT": 4698,
+    "NON_ESTIMABLE": 174
+  },
+  "groups_by_split": {
+    "CAL/fixed": 4,
+    "CAL/forced": 6,
+    "HELD/fixed": 3,
+    "HELD/forced": 6,
+    "TRAIN/fixed": 3,
+    "TRAIN/forced": 7
+  },
+  "groups_qualified": 29,
+  "joint_gate": false,
+  "model_scores": {
+    "BASE": {
+      "ET": {
+        "accuracy": 0.8888888888888888,
+        "brier": 0.04825191733277874,
+        "columns": 198,
+        "per_class_brier": {
+          "fixed": 0.13227533411096642,
+          "forced": 0.006240208943684899
+        }
+      },
+      "LR": {
+        "accuracy": 0.8888888888888888,
+        "brier": 0.04149887514393455,
+        "columns": 198,
+        "per_class_brier": {
+          "fixed": 0.12255696572337567,
+          "forced": 0.0009698298542139893
+        }
+      }
+    },
+    "UNION": {
+      "ET": {
+        "accuracy": 0.8888888888888888,
+        "brier": 0.08387963565779322,
+        "columns": 1056,
+        "per_class_brier": {
+          "fixed": 0.21759188616717307,
+          "forced": 0.017023510403103306
+        }
+      },
+      "LR": {
+        "accuracy": 0.8888888888888888,
+        "brier": 0.055737646992558995,
+        "columns": 1056,
+        "per_class_brier": {
+          "fixed": 0.16619124305398217,
+          "forced": 0.000510848961847415
+        }
+      }
+    }
+  },
+  "refusal_reasons": {},
+  "source": {
+    "df_nulls.csv": {
+      "bytes": 4341609,
+      "sha256": "573dd4fa6600195b3ea47fe44d9e7b575201b2d118e1c0e077e3344f48ed6060"
+    },
+    "df_properties.csv": {
+      "bytes": 293,
+      "sha256": "9d4de34f98b5ddacee26a2e19f31b987b1d7b8b88e79b29233be295d03d48c4b"
+    },
+    "df_transitions.csv": {
+      "bytes": 3354801,
+      "sha256": "23291a6b573bb438f24e7347529ac5633cc74961d6559be12982aa919608e750"
+    }
+  }
+}

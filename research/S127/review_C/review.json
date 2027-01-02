@@ -1,0 +1,1145 @@
+{
+  "assertions": 221880,
+  "counts": {
+    "answer": 22000,
+    "correct": 22000,
+    "coverage": 48,
+    "equal_cost": 17600,
+    "false": 22000,
+    "final_sets": 17600,
+    "gate": 3,
+    "groups": 1,
+    "held_groups": 1,
+    "incomplete": 50,
+    "other": 2200,
+    "pairs": 19200,
+    "refusal": 1600,
+    "secondary_weight": 24,
+    "secondary_witness": 24,
+    "source": 1,
+    "summary": 728,
+    "triad": 52800,
+    "truth_label": 22000,
+    "truth_state": 22000
+  },
+  "gates": {
+    "FIX_AUX": {
+      "bounds": [
+        -0.4583333333333333,
+        -0.08333333333333333
+      ],
+      "gain": -0.25
+    },
+    "FIX_MAIN": {
+      "bounds": [
+        0.059166666666666666,
+        0.25833333333333336
+      ],
+      "gain": 0.16
+    },
+    "MC8": {
+      "bounds": [
+        0.019958333333333324,
+        0.19945138888888891
+      ],
+      "gain": 0.10166666666666668
+    }
+  },
+  "held_groups": 24,
+  "held_worlds": 1200,
+  "incomplete": {
+    "DEV|missing": {
+      "blocked": 150,
+      "empty": 48,
+      "ignored_false_unique": 24,
+      "n": 150,
+      "unknown_retained": 150
+    },
+    "DEV|nominal": {
+      "blocked": 150,
+      "empty": 48,
+      "ignored_false_unique": 24,
+      "n": 150,
+      "unknown_retained": 150
+    },
+    "DEV|outer": {
+      "blocked": 150,
+      "empty": 48,
+      "ignored_false_unique": 24,
+      "n": 150,
+      "unknown_retained": 150
+    },
+    "DEV|wide_aux": {
+      "blocked": 150,
+      "empty": 48,
+      "ignored_false_unique": 24,
+      "n": 150,
+      "unknown_retained": 150
+    },
+    "HELD|missing": {
+      "blocked": 300,
+      "empty": 96,
+      "ignored_false_unique": 48,
+      "n": 300,
+      "unknown_retained": 300
+    },
+    "HELD|nominal": {
+      "blocked": 300,
+      "empty": 96,
+      "ignored_false_unique": 48,
+      "n": 300,
+      "unknown_retained": 300
+    },
+    "HELD|outer": {
+      "blocked": 300,
+      "empty": 96,
+      "ignored_false_unique": 48,
+      "n": 300,
+      "unknown_retained": 300
+    },
+    "HELD|wide_aux": {
+      "blocked": 300,
+      "empty": 96,
+      "ignored_false_unique": 48,
+      "n": 300,
+      "unknown_retained": 300
+    },
+    "STRESS|hidden_gain": {
+      "blocked": 200,
+      "empty": 64,
+      "ignored_false_unique": 128,
+      "n": 200,
+      "unknown_retained": 200
+    },
+    "STRESS|outside_gain": {
+      "blocked": 200,
+      "empty": 192,
+      "ignored_false_unique": 0,
+      "n": 200,
+      "unknown_retained": 200
+    }
+  },
+  "scope": "synthetic only; L is intersection witness not robust containment; group bootstrap conditional; no planning objective universally preferred",
+  "secondary": {
+    "stress_weight": {
+      "missing": {
+        "DUPLICATED": {
+          "false_unique": 0,
+          "unique_correct": 125
+        },
+        "EXPLICIT_PRIOR": {
+          "false_unique": 0,
+          "unique_correct": 70
+        },
+        "UNIFORM": {
+          "false_unique": 0,
+          "unique_correct": 75
+        },
+        "different_path_duplicate_vs_uniform": 250,
+        "different_path_prior_vs_uniform": 300,
+        "n": 300
+      },
+      "nominal": {
+        "DUPLICATED": {
+          "false_unique": 0,
+          "unique_correct": 300
+        },
+        "EXPLICIT_PRIOR": {
+          "false_unique": 0,
+          "unique_correct": 300
+        },
+        "UNIFORM": {
+          "false_unique": 0,
+          "unique_correct": 300
+        },
+        "different_path_duplicate_vs_uniform": 0,
+        "different_path_prior_vs_uniform": 100,
+        "n": 300
+      },
+      "outer": {
+        "DUPLICATED": {
+          "false_unique": 0,
+          "unique_correct": 123
+        },
+        "EXPLICIT_PRIOR": {
+          "false_unique": 0,
+          "unique_correct": 112
+        },
+        "UNIFORM": {
+          "false_unique": 0,
+          "unique_correct": 123
+        },
+        "different_path_duplicate_vs_uniform": 40,
+        "different_path_prior_vs_uniform": 260,
+        "n": 300
+      },
+      "wide_aux": {
+        "DUPLICATED": {
+          "false_unique": 0,
+          "unique_correct": 300
+        },
+        "EXPLICIT_PRIOR": {
+          "false_unique": 0,
+          "unique_correct": 300
+        },
+        "UNIFORM": {
+          "false_unique": 0,
+          "unique_correct": 300
+        },
+        "different_path_duplicate_vs_uniform": 100,
+        "different_path_prior_vs_uniform": 100,
+        "n": 300
+      }
+    },
+    "stress_witness": {
+      "HELD|missing": {
+        "correct_unique": 0,
+        "false_unique": 0,
+        "label_truth_retained": 300,
+        "n": 300,
+        "no_witness": 192
+      },
+      "HELD|nominal": {
+        "correct_unique": 300,
+        "false_unique": 0,
+        "label_truth_retained": 300,
+        "n": 300,
+        "no_witness": 0
+      },
+      "HELD|outer": {
+        "correct_unique": 150,
+        "false_unique": 0,
+        "label_truth_retained": 300,
+        "n": 300,
+        "no_witness": 150
+      },
+      "HELD|wide_aux": {
+        "correct_unique": 300,
+        "false_unique": 0,
+        "label_truth_retained": 300,
+        "n": 300,
+        "no_witness": 0
+      },
+      "STRESS|hidden_gain": {
+        "correct_unique": 200,
+        "false_unique": 0,
+        "label_truth_retained": 200,
+        "n": 200,
+        "no_witness": 0
+      },
+      "STRESS|outside_gain": {
+        "correct_unique": 0,
+        "false_unique": 0,
+        "label_truth_retained": 0,
+        "n": 200,
+        "no_witness": 200
+      }
+    }
+  },
+  "summary_counts": {
+    "DEV|missing|EXACT": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 96,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|missing|FIX_AUX": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 96,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|missing|FIX_MAIN": {
+      "correct_unique": 75,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 75,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|missing|MC8": {
+      "correct_unique": 75,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 48,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|missing|MC_PRIOR8": {
+      "correct_unique": 30,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 88,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|missing|MC_ROW_DUP8": {
+      "correct_unique": 45,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 62,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|missing|OBS_ONLY": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|missing|RANDOM": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 83,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|nominal|EXACT": {
+      "correct_unique": 150,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|nominal|FIX_AUX": {
+      "correct_unique": 150,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|nominal|FIX_MAIN": {
+      "correct_unique": 150,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|nominal|MC8": {
+      "correct_unique": 150,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|nominal|MC_PRIOR8": {
+      "correct_unique": 150,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|nominal|MC_ROW_DUP8": {
+      "correct_unique": 150,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|nominal|OBS_ONLY": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|nominal|RANDOM": {
+      "correct_unique": 96,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|outer|EXACT": {
+      "correct_unique": 54,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 96,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 96
+    },
+    "DEV|outer|FIX_AUX": {
+      "correct_unique": 54,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 96,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 96
+    },
+    "DEV|outer|FIX_MAIN": {
+      "correct_unique": 75,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 75,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 75
+    },
+    "DEV|outer|MC8": {
+      "correct_unique": 69,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 81,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 81
+    },
+    "DEV|outer|MC_PRIOR8": {
+      "correct_unique": 56,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 94,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 94
+    },
+    "DEV|outer|MC_ROW_DUP8": {
+      "correct_unique": 53,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 97,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 97
+    },
+    "DEV|outer|OBS_ONLY": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|outer|RANDOM": {
+      "correct_unique": 52,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 98,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 98
+    },
+    "DEV|wide_aux|EXACT": {
+      "correct_unique": 150,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|wide_aux|FIX_AUX": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|wide_aux|FIX_MAIN": {
+      "correct_unique": 150,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|wide_aux|MC8": {
+      "correct_unique": 150,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|wide_aux|MC_PRIOR8": {
+      "correct_unique": 150,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|wide_aux|MC_ROW_DUP8": {
+      "correct_unique": 144,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|wide_aux|OBS_ONLY": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "DEV|wide_aux|RANDOM": {
+      "correct_unique": 36,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 150,
+      "n_worlds": 150,
+      "no_witness": 0,
+      "qualified": 150,
+      "state_truth_retained": 150,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|missing|EXACT": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 192,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|missing|FIX_AUX": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 192,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|missing|FIX_MAIN": {
+      "correct_unique": 150,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 150,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|missing|MC8": {
+      "correct_unique": 110,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 121,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|missing|MC_PRIOR8": {
+      "correct_unique": 109,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 147,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|missing|MC_ROW_DUP8": {
+      "correct_unique": 105,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 142,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|missing|OBS_ONLY": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|missing|RANDOM": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 165,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|nominal|EXACT": {
+      "correct_unique": 300,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|nominal|FIX_AUX": {
+      "correct_unique": 300,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|nominal|FIX_MAIN": {
+      "correct_unique": 300,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|nominal|MC8": {
+      "correct_unique": 300,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|nominal|MC_PRIOR8": {
+      "correct_unique": 300,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|nominal|MC_ROW_DUP8": {
+      "correct_unique": 300,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|nominal|OBS_ONLY": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|nominal|RANDOM": {
+      "correct_unique": 156,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|outer|EXACT": {
+      "correct_unique": 108,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 192,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 192
+    },
+    "HELD|outer|FIX_AUX": {
+      "correct_unique": 108,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 192,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 192
+    },
+    "HELD|outer|FIX_MAIN": {
+      "correct_unique": 150,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 150,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 150
+    },
+    "HELD|outer|MC8": {
+      "correct_unique": 126,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 174,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 174
+    },
+    "HELD|outer|MC_PRIOR8": {
+      "correct_unique": 133,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 167,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 167
+    },
+    "HELD|outer|MC_ROW_DUP8": {
+      "correct_unique": 125,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 175,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 175
+    },
+    "HELD|outer|OBS_ONLY": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|outer|RANDOM": {
+      "correct_unique": 91,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 197,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 189
+    },
+    "HELD|wide_aux|EXACT": {
+      "correct_unique": 300,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|wide_aux|FIX_AUX": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|wide_aux|FIX_MAIN": {
+      "correct_unique": 300,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|wide_aux|MC8": {
+      "correct_unique": 294,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|wide_aux|MC_PRIOR8": {
+      "correct_unique": 300,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|wide_aux|MC_ROW_DUP8": {
+      "correct_unique": 295,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|wide_aux|OBS_ONLY": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "HELD|wide_aux|RANDOM": {
+      "correct_unique": 52,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 300,
+      "n_worlds": 300,
+      "no_witness": 0,
+      "qualified": 300,
+      "state_truth_retained": 300,
+      "upper_single_label_without_witness": 0
+    },
+    "STRESS|hidden_gain|EXACT": {
+      "correct_unique": 200,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 200,
+      "n_worlds": 200,
+      "no_witness": 0,
+      "qualified": 200,
+      "state_truth_retained": 200,
+      "upper_single_label_without_witness": 0
+    },
+    "STRESS|hidden_gain|FIX_AUX": {
+      "correct_unique": 200,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 200,
+      "n_worlds": 200,
+      "no_witness": 0,
+      "qualified": 200,
+      "state_truth_retained": 200,
+      "upper_single_label_without_witness": 0
+    },
+    "STRESS|hidden_gain|FIX_MAIN": {
+      "correct_unique": 8,
+      "empty_upper": 0,
+      "false_unique": 192,
+      "label_truth_retained": 8,
+      "n_worlds": 200,
+      "no_witness": 0,
+      "qualified": 200,
+      "state_truth_retained": 8,
+      "upper_single_label_without_witness": 0
+    },
+    "STRESS|hidden_gain|MC8": {
+      "correct_unique": 160,
+      "empty_upper": 0,
+      "false_unique": 40,
+      "label_truth_retained": 160,
+      "n_worlds": 200,
+      "no_witness": 0,
+      "qualified": 200,
+      "state_truth_retained": 160,
+      "upper_single_label_without_witness": 0
+    },
+    "STRESS|hidden_gain|MC_PRIOR8": {
+      "correct_unique": 160,
+      "empty_upper": 0,
+      "false_unique": 40,
+      "label_truth_retained": 160,
+      "n_worlds": 200,
+      "no_witness": 0,
+      "qualified": 200,
+      "state_truth_retained": 160,
+      "upper_single_label_without_witness": 0
+    },
+    "STRESS|hidden_gain|MC_ROW_DUP8": {
+      "correct_unique": 80,
+      "empty_upper": 0,
+      "false_unique": 120,
+      "label_truth_retained": 80,
+      "n_worlds": 200,
+      "no_witness": 0,
+      "qualified": 200,
+      "state_truth_retained": 80,
+      "upper_single_label_without_witness": 0
+    },
+    "STRESS|hidden_gain|OBS_ONLY": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 200,
+      "n_worlds": 200,
+      "no_witness": 0,
+      "qualified": 200,
+      "state_truth_retained": 200,
+      "upper_single_label_without_witness": 0
+    },
+    "STRESS|hidden_gain|RANDOM": {
+      "correct_unique": 12,
+      "empty_upper": 120,
+      "false_unique": 48,
+      "label_truth_retained": 32,
+      "n_worlds": 200,
+      "no_witness": 120,
+      "qualified": 200,
+      "state_truth_retained": 32,
+      "upper_single_label_without_witness": 0
+    },
+    "STRESS|invalid_declared|EXACT": {
+      "n_worlds": 200
+    },
+    "STRESS|invalid_declared|FIX_AUX": {
+      "n_worlds": 200
+    },
+    "STRESS|invalid_declared|FIX_MAIN": {
+      "n_worlds": 200
+    },
+    "STRESS|invalid_declared|MC8": {
+      "n_worlds": 200
+    },
+    "STRESS|invalid_declared|MC_PRIOR8": {
+      "n_worlds": 200
+    },
+    "STRESS|invalid_declared|MC_ROW_DUP8": {
+      "n_worlds": 200
+    },
+    "STRESS|invalid_declared|OBS_ONLY": {
+      "n_worlds": 200
+    },
+    "STRESS|invalid_declared|RANDOM": {
+      "n_worlds": 200
+    },
+    "STRESS|outside_gain|EXACT": {
+      "correct_unique": 0,
+      "empty_upper": 200,
+      "false_unique": 0,
+      "label_truth_retained": 0,
+      "n_worlds": 200,
+      "no_witness": 200,
+      "qualified": 200,
+      "state_truth_retained": 0,
+      "upper_single_label_without_witness": 0
+    },
+    "STRESS|outside_gain|FIX_AUX": {
+      "correct_unique": 0,
+      "empty_upper": 200,
+      "false_unique": 0,
+      "label_truth_retained": 0,
+      "n_worlds": 200,
+      "no_witness": 200,
+      "qualified": 200,
+      "state_truth_retained": 0,
+      "upper_single_label_without_witness": 0
+    },
+    "STRESS|outside_gain|FIX_MAIN": {
+      "correct_unique": 0,
+      "empty_upper": 200,
+      "false_unique": 0,
+      "label_truth_retained": 0,
+      "n_worlds": 200,
+      "no_witness": 200,
+      "qualified": 200,
+      "state_truth_retained": 0,
+      "upper_single_label_without_witness": 0
+    },
+    "STRESS|outside_gain|MC8": {
+      "correct_unique": 0,
+      "empty_upper": 200,
+      "false_unique": 0,
+      "label_truth_retained": 0,
+      "n_worlds": 200,
+      "no_witness": 200,
+      "qualified": 200,
+      "state_truth_retained": 0,
+      "upper_single_label_without_witness": 0
+    },
+    "STRESS|outside_gain|MC_PRIOR8": {
+      "correct_unique": 0,
+      "empty_upper": 200,
+      "false_unique": 0,
+      "label_truth_retained": 0,
+      "n_worlds": 200,
+      "no_witness": 200,
+      "qualified": 200,
+      "state_truth_retained": 0,
+      "upper_single_label_without_witness": 0
+    },
+    "STRESS|outside_gain|MC_ROW_DUP8": {
+      "correct_unique": 0,
+      "empty_upper": 200,
+      "false_unique": 0,
+      "label_truth_retained": 0,
+      "n_worlds": 200,
+      "no_witness": 200,
+      "qualified": 200,
+      "state_truth_retained": 0,
+      "upper_single_label_without_witness": 0
+    },
+    "STRESS|outside_gain|OBS_ONLY": {
+      "correct_unique": 0,
+      "empty_upper": 0,
+      "false_unique": 0,
+      "label_truth_retained": 200,
+      "n_worlds": 200,
+      "no_witness": 0,
+      "qualified": 200,
+      "state_truth_retained": 0,
+      "upper_single_label_without_witness": 0
+    },
+    "STRESS|outside_gain|RANDOM": {
+      "correct_unique": 12,
+      "empty_upper": 188,
+      "false_unique": 0,
+      "label_truth_retained": 12,
+      "n_worlds": 200,
+      "no_witness": 188,
+      "qualified": 200,
+      "state_truth_retained": 0,
+      "upper_single_label_without_witness": 0
+    }
+  }
+}

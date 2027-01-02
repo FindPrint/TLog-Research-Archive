@@ -1,0 +1,61 @@
+{
+  "catalogue": "class-conditioned min/max rectangle over globally train-complete numeric signed late-early coordinates; global train range >32ULP required. BASE and UNION signed differences. Group maximum nonconformity score across retained coords using global DEV span. Missing group coordinate -> infinite score. CAL per class at level .8, rank ceil((m+1)*.8), if rank above m or score\u221e class unresolved not excluded. No extrapolation guarantee, small CAL/HELD, exchangeability not proven. Test radii 0,.01,.1 times DEV global spans (hypothetical, not measured errors). Possible if no disjoint coordinate under interval; robust if all complete and interval contained, unknown retained. Strong gate +29 Brier improvement >=10% both models, catalog true inclusion >=80% and singleton correct >=BASE; no pvalues, no posthoc selection.",
+  "classical": "per view raw pressure mean, sd, lag1, lag2, AR1 radius-derived per-sample decay if valid, AR2 largest root rate, spectral peak frequency in sample index, spectral peak ratio, lag1 autocorrelation of abs demeaned amplitude, median absolute increments, slope per sample; plus signed late-early changes. For CSD caution because Hopf may oscillate; classical descriptor not certified return.",
+  "core_sha256": "cdad29e3536431c08cfa080cf4b96793baf575ba41c575f4fe096720e7acc5d4",
+  "fields": "actual V3.6.3 F3 29 qualified per view 6 batteries/group, ordered_time dt .0005, declared source processed clock but no independent calibration. All numeric/status/category slots preserved; +29 raw views and signed numeric deltas; no averaging inter-fields. Model matrix train-only normalization median/missing mask, constant/unresolved <=32ULP omitted numerical column, categories train-only one-hot. Fixed Ridge classification logistic C=.2 and ExtraTrees 128 trees/min leaf2/seed127, no tuning. Compare direct BASE, BASE+29 Brier on HELD separately by class; optional signs no new gate.",
+  "groups": "Each original tsid is one recording; not 2 random slices as independent. Fixed first 10 IDs as lower-voltage subset of PNAS study; verify fixed voltage constant and source units; exclude remaining 9 not qualified as stable control. Split by ID specified below; no tuning.",
+  "labels": [
+    "forced",
+    "fixed"
+  ],
+  "privacy": "no source rows or individual recording level evidence public/private; aggregate outputs plus scripts, local detailed for audit only. Source NC research only.",
+  "source_metadata_sha256": "d6540957f63688f21e985529a2a30e71bf937c089401852022743b639a61892f",
+  "splits": {
+    "fixed": {
+      "CAL": [
+        2,
+        5,
+        8,
+        10
+      ],
+      "HELD": [
+        3,
+        6,
+        9
+      ],
+      "TRAIN": [
+        1,
+        4,
+        7
+      ]
+    },
+    "forced": {
+      "CAL": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "HELD": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18
+      ],
+      "TRAIN": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16,
+        19
+      ]
+    }
+  },
+  "support": "2kHz processed pressure axis in seconds; preserve sequence with interval 0.0005\u00b11e-8 and finite samples. Forced use final 2500 points strictly <= visually chosen transition -0.25s; if fewer due rounding allow 2499? NO: use exactly 2400 points before guard, all finite; fixed use 2400 central points. One preselected trajectory segment per original recording. Define early first512, late last512 within 2400; n128/256/512 suffix of early and late blocks, no posttransition measurements in features. Retrospective alignment is selection; no independently timed warning/event or physical critical slowing measured."
+}

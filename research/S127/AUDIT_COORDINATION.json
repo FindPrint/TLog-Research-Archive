@@ -1,0 +1,67 @@
+{
+  "archives": {
+    "S127_A_Group_Uncertainty_Private.zip": {
+      "bytes": 2669068,
+      "sha256": "68850c3c89b20f17e9fed3c01b5365570c7e932926c5526f9e1f12181328de2d"
+    },
+    "S127_A_Group_Uncertainty_Public.zip": {
+      "bytes": 32779,
+      "sha256": "350148ab6598e73adc39e43e7fd43eb152ed6cf5049768859d5c762465a6478d"
+    },
+    "S127_B_Signed_Precursor_CSD_Private.zip": {
+      "bytes": 4571536,
+      "sha256": "acb120a432a3fd23765a4a75dff619094d80d6ddc259cb3e72800c5f2e7c7e9e"
+    },
+    "S127_B_Signed_Precursor_CSD_Public.zip": {
+      "bytes": 4571536,
+      "sha256": "acb120a432a3fd23765a4a75dff619094d80d6ddc259cb3e72800c5f2e7c7e9e"
+    },
+    "S127_C_Inverse_LU_Private.zip": {
+      "bytes": 5685736,
+      "sha256": "c1927a9fa9e80304015f9f0d830419bcbb4384dc5f7303e68d025096ac3e01df"
+    },
+    "S127_C_Inverse_LU_Public.zip": {
+      "bytes": 2602505,
+      "sha256": "161d11e62991fbae9881faa919104f5290418a7ff4724b854380902e3fffefda"
+    },
+    "S127_D_Real_Pressure_CSD_Backup.zip": {
+      "bytes": 23395,
+      "sha256": "17f828e67dd2a53f6849bec8704dec9850f9a06ac56fd8665ce1e2f5039a82ff"
+    },
+    "S127_D_Real_Pressure_CSD_Public.zip": {
+      "bytes": 19929,
+      "sha256": "19054454ceb995e786a6cef1b636b4cc1d606cf3f51d208c08fc5d89e205fa8a"
+    },
+    "S127_E_Uncertainty_Box_Candidate_Private.zip": {
+      "bytes": 423021,
+      "sha256": "e3cd1de7c1665f41ff48cf9a3155d4a96bc8f6a7a8f696dfd04e7a3847c8b697"
+    },
+    "S127_E_Uncertainty_Box_Candidate_Public.zip": {
+      "bytes": 361516,
+      "sha256": "76f8e7e8780739ba7b7a1e9add647e98049246bf5d709c2505ceeabce9a7f38c"
+    }
+  },
+  "candidate_sha256": "d78ab009da529acaa4314c6780284ee75a9424d6ebd9e9b67fb5fefc3f39a83d",
+  "counts": {
+    "A": 503823,
+    "A_cli": 15,
+    "B": 44043,
+    "C": 347038,
+    "D": 822,
+    "E": 1923,
+    "F": 45072,
+    "review_B": 13124,
+    "review_C": 221880,
+    "review_D": 112,
+    "review_E": 4608,
+    "review_F": 3089
+  },
+  "historical_theory_changed": false,
+  "integrated_tests": 372,
+  "parent_sha256": "cdad29e3536431c08cfa080cf4b96793baf575ba41c575f4fe096720e7acc5d4",
+  "physical_validation": false,
+  "real_individual_rows_public_or_backup": false,
+  "scope": "software and conditional numerical checks; not independent empirical trials",
+  "total_assertions": 1185549,
+  "unified_tests": 323
+}

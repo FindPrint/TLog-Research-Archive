@@ -1,0 +1,225 @@
+{
+  "schema": "tlog-finite-inverse-v1",
+  "cutoff_exclusive": 64,
+  "questions": [
+    "q"
+  ],
+  "coordinates": [
+    {
+      "id": "x",
+      "level": "micro",
+      "scale": "micro",
+      "role": "flux",
+      "field": null,
+      "backend": "external",
+      "quantity_type": "fixture",
+      "unit": "u",
+      "kind": "numeric",
+      "support": "s"
+    }
+  ],
+  "observations": {
+    "x": {
+      "status": "declared_bound",
+      "provenance": "fixture",
+      "bounds": [
+        1,
+        2
+      ],
+      "available_at_exclusive": 64,
+      "resolution_declared": true,
+      "independence_declared": false
+    }
+  },
+  "views": [
+    {
+      "id": "v",
+      "coordinates": [
+        "x"
+      ],
+      "extends": []
+    }
+  ],
+  "catalog": {
+    "id": "c",
+    "provenance": "fixture",
+    "available_at_exclusive": 0,
+    "frozen_before_observation_declared": true,
+    "hypotheses": [
+      {
+        "id": "A",
+        "labels": {
+          "q": "same"
+        },
+        "predictions": {
+          "x": {
+            "status": "declared_bound",
+            "provenance": "fixture",
+            "bounds": [
+              0,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "id": "B",
+        "labels": {
+          "q": "same"
+        },
+        "predictions": {
+          "x": {
+            "status": "declared_bound",
+            "provenance": "fixture",
+            "bounds": [
+              2,
+              3
+            ]
+          }
+        }
+      },
+      {
+        "id": "C",
+        "labels": {
+          "q": "C"
+        },
+        "predictions": {
+          "x": {
+            "status": "declared_bound",
+            "provenance": "fixture",
+            "bounds": [
+              3,
+              4
+            ]
+          }
+        }
+      },
+      {
+        "id": "D",
+        "labels": {
+          "q": "D"
+        },
+        "predictions": {}
+      },
+      {
+        "id": "E",
+        "labels": {
+          "q": "E"
+        },
+        "predictions": {
+          "x": {
+            "status": "declared_bound",
+            "provenance": "fixture",
+            "bounds": [
+              0,
+              4
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "uncertainty_contract": {
+    "schema": "tlog-finite-inverse-uncertainty-v1",
+    "available_at_exclusive": 0,
+    "provenance": "synthetic measured interval declarations not real measurements",
+    "catalog_scope_complete_declared": false,
+    "observation_metadata": {
+      "x": {
+        "basis": "instrument_interval",
+        "unit": "u",
+        "support": "s",
+        "provenance": "synthetic fixture"
+      }
+    },
+    "prediction_metadata": {
+      "A": {
+        "x": {
+          "basis": "declared_model_box",
+          "unit": "u",
+          "support": "s",
+          "provenance": "synthetic fixture"
+        }
+      },
+      "B": {
+        "x": {
+          "basis": "declared_model_box",
+          "unit": "u",
+          "support": "s",
+          "provenance": "synthetic fixture"
+        }
+      },
+      "C": {
+        "x": {
+          "basis": "declared_model_box",
+          "unit": "u",
+          "support": "s",
+          "provenance": "synthetic fixture"
+        }
+      },
+      "D": {
+        "x": {
+          "basis": "declared_model_box",
+          "unit": "u",
+          "support": "s",
+          "provenance": "synthetic fixture"
+        }
+      },
+      "E": {
+        "x": {
+          "basis": "group_calibrated_envelope",
+          "unit": "u",
+          "support": "s",
+          "provenance": "synthetic fixture",
+          "calibration": {
+            "group_unit": "independent fixture group",
+            "split_provenance": "synthetic DEV/CAL",
+            "n_calibration_groups": 9,
+            "rank": 8,
+            "alpha": "0.2",
+            "exchangeability_declared": true,
+            "frozen_before_observation_declared": true,
+            "simultaneous_coordinates": [
+              "x"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "class_mc": {
+    "schema": "tlog-class-mc-v1",
+    "available_at_exclusive": 0,
+    "provenance": "fixture declarations",
+    "draws": 4,
+    "seed": 127,
+    "sampling": "uniform_catalog_rows_with_replacement",
+    "catalog_scope_complete_declared": false,
+    "queries": [
+      {
+        "id": "q",
+        "view": "v",
+        "level": "micro",
+        "scale": "micro",
+        "role": "flux",
+        "question": "q",
+        "mode": "noncausal_resampling",
+        "classes_by_hypothesis": {
+          "A": [
+            "C1"
+          ],
+          "B": [
+            "C1"
+          ],
+          "C": [
+            "C2"
+          ],
+          "D": null,
+          "E": [
+            "C4"
+          ]
+        }
+      }
+    ]
+  }
+}
