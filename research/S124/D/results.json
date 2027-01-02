@@ -1,0 +1,809 @@
+{
+  "assertions": 9054,
+  "derived_context_exploratory": {
+    "1120": {
+      "majority_gate_accept": 258,
+      "majority_gate_accept_and_mean_acc_angle_gt10": 19,
+      "mean_gate": 0.46168244406196196,
+      "mean_gravity_change": 55.797561640132606,
+      "mean_gyro_rms": 3.0211707465463684,
+      "mean_mean_acc_angle": 17.24211629258937,
+      "mean_norm_deviation": 2.788281525451029,
+      "windows": 581
+    },
+    "280": {
+      "majority_gate_accept": 1083,
+      "majority_gate_accept_and_mean_acc_angle_gt10": 97,
+      "mean_gate": 0.46401054803943936,
+      "mean_gravity_change": 53.35037798288922,
+      "mean_gyro_rms": 3.000333282998582,
+      "mean_mean_acc_angle": 17.002071212615913,
+      "mean_norm_deviation": 2.7274881180514297,
+      "windows": 2492
+    },
+    "4480": {
+      "majority_gate_accept": 51,
+      "majority_gate_accept_and_mean_acc_angle_gt10": 2,
+      "mean_gate": 0.46743938401048507,
+      "mean_gravity_change": 55.15401372948008,
+      "mean_gyro_rms": 2.847236862862592,
+      "mean_mean_acc_angle": 16.79396759202842,
+      "mean_norm_deviation": 2.672517578992693,
+      "windows": 109
+    }
+  },
+  "file_count": 39,
+  "refused_cells": [
+    {
+      "h": 4480,
+      "reason": {
+        "insufficient_motion": 7,
+        "invalid_quaternion": 0,
+        "nonfinite": 4,
+        "zero_acc": 0
+      },
+      "split": "HELD",
+      "trial": 8,
+      "used": 1
+    },
+    {
+      "h": 4480,
+      "reason": {
+        "insufficient_motion": 11,
+        "invalid_quaternion": 0,
+        "nonfinite": 0,
+        "zero_acc": 0
+      },
+      "split": "HELD",
+      "trial": 14,
+      "used": 1
+    },
+    {
+      "h": 4480,
+      "reason": {
+        "insufficient_motion": 5,
+        "invalid_quaternion": 0,
+        "nonfinite": 5,
+        "zero_acc": 0
+      },
+      "split": "HELD",
+      "trial": 28,
+      "used": 1
+    }
+  ],
+  "rows": 117,
+  "source_files": [
+    {
+      "hash": "ad2cec0390a279953084e1de12dfd8d542af55e4ea187e68e8ebb7c316ecb96b",
+      "n": 56940,
+      "name": "01_undisturbed_slow_rotation_A",
+      "split": "DEV"
+    },
+    {
+      "hash": "2ab69f86aab5fcc018399068baaabc725bb4b53862aefbef70eaf0256da1930a",
+      "n": 53240,
+      "name": "02_undisturbed_slow_rotation_B",
+      "split": "HELD"
+    },
+    {
+      "hash": "8edaa587044d5d6d06a73785f482c66d44ad1eb7b0d50aa2949f238999a14c79",
+      "n": 58412,
+      "name": "03_undisturbed_slow_rotation_C",
+      "split": "DEV"
+    },
+    {
+      "hash": "e414276dc54fd01337a9d26b1c635900e46218f4859f1f011f44dd9994df24e0",
+      "n": 60861,
+      "name": "04_undisturbed_slow_rotation_with_breaks_A",
+      "split": "HELD"
+    },
+    {
+      "hash": "70957bc3e0755c1952115f2b28855b638ff9ee714c75618dd3a89603e4f3a2f2",
+      "n": 59212,
+      "name": "05_undisturbed_slow_rotation_with_breaks_B",
+      "split": "DEV"
+    },
+    {
+      "hash": "61cb32774b40c33d16a172dbe06503b4a3cb0b2d3e9b8eae0df66c313506a8e2",
+      "n": 56380,
+      "name": "06_undisturbed_fast_rotation_A",
+      "split": "HELD"
+    },
+    {
+      "hash": "bc1ed36ec3f8d279a3b81078d229549fd4c55ed8338e42c3bd83ab89146096b5",
+      "n": 52518,
+      "name": "07_undisturbed_fast_rotation_B",
+      "split": "DEV"
+    },
+    {
+      "hash": "18f754d90fc4442dd9b01e116bf2b763d71517098702d77096080657a9460fd3",
+      "n": 55358,
+      "name": "08_undisturbed_fast_rotation_with_breaks_A",
+      "split": "HELD"
+    },
+    {
+      "hash": "355a8bca7c89ba3012a2bad96656bf904d04337dfc2d8e3d50be980eb4e6df28",
+      "n": 53711,
+      "name": "09_undisturbed_fast_rotation_with_breaks_B",
+      "split": "DEV"
+    },
+    {
+      "hash": "eee6293f1d0aaf8d0ac025b873667f6f7697acad318057f4fd6a801fb31c93c1",
+      "n": 55409,
+      "name": "10_undisturbed_slow_translation_A",
+      "split": "HELD"
+    },
+    {
+      "hash": "4a78ec3dd01988c065c53eb3157e34425237f0a4598fba95ab2cc19e2342fe72",
+      "n": 54214,
+      "name": "11_undisturbed_slow_translation_B",
+      "split": "DEV"
+    },
+    {
+      "hash": "4d17e66737ecbbde3ab753e459d72c8f0a619750802f6fdbbd0e7f0c0e2551e8",
+      "n": 56121,
+      "name": "12_undisturbed_slow_translation_C",
+      "split": "HELD"
+    },
+    {
+      "hash": "c5e3943e64f69dd1870b4a64a6880b7b33e14ce884a3eaceab4c4e79085f9591",
+      "n": 70995,
+      "name": "13_undisturbed_slow_translation_with_breaks_A",
+      "split": "DEV"
+    },
+    {
+      "hash": "3e2e18cc1acbd7f9680d4333660484808bac10382a77c41d9089e66bd8132e13",
+      "n": 55402,
+      "name": "14_undisturbed_slow_translation_with_breaks_B",
+      "split": "HELD"
+    },
+    {
+      "hash": "4290740d09dc3e055dd3cc939d083fa55321a9c90c0cb0aa3a6ffc26c4350951",
+      "n": 52556,
+      "name": "15_undisturbed_fast_translation_A",
+      "split": "DEV"
+    },
+    {
+      "hash": "fc97a89ca41c03b7f86793c20d8ce208fe085f8a1cc6e956cce03ebf3fa57c54",
+      "n": 53392,
+      "name": "16_undisturbed_fast_translation_B",
+      "split": "HELD"
+    },
+    {
+      "hash": "56e5c9d8cd91ffea47d2cf5168ba32ff1c64f20bcde88e3c74a94ff05cb2a7d2",
+      "n": 60494,
+      "name": "17_undisturbed_fast_translation_with_breaks_A",
+      "split": "DEV"
+    },
+    {
+      "hash": "7ed161c035cbb48fe9431a51cabb5b2dcab84255fd417b7222159ff72cdeb60d",
+      "n": 53124,
+      "name": "18_undisturbed_fast_translation_with_breaks_B",
+      "split": "HELD"
+    },
+    {
+      "hash": "7568c31fb6fabfb23a2db40f65019165ab7cf39991a0c1c8ef48d3979ba1592d",
+      "n": 88071,
+      "name": "19_undisturbed_slow_combined_240s",
+      "split": "DEV"
+    },
+    {
+      "hash": "a63c7eb5c6a0d3684db498a23d5e90b1fcab7556f7f14b6564ec7d597d9de706",
+      "n": 125874,
+      "name": "20_undisturbed_slow_combined_360s",
+      "split": "HELD"
+    },
+    {
+      "hash": "cb7be66ffc50d7d2b23abaf72a85a76925ea2db36a3fd575998811fcf68c219a",
+      "n": 53612,
+      "name": "21_undisturbed_fast_combined",
+      "split": "DEV"
+    },
+    {
+      "hash": "433ea95d17ec5f4e3dbd66151374bdfa28b80000b2805ae5598743d034fa48f5",
+      "n": 87364,
+      "name": "22_undisturbed_fast_combined_240s",
+      "split": "HELD"
+    },
+    {
+      "hash": "a6d9ee476bd5c0413273e557a0d9d29204c51a900bb1bb3ecc48f01432a164ca",
+      "n": 125867,
+      "name": "23_undisturbed_fast_combined_360s",
+      "split": "DEV"
+    },
+    {
+      "hash": "1246fed1680a882a5f4d0dc2ae16e2db9dc90281fbaf1d486c84db1f27db51fa",
+      "n": 57746,
+      "name": "24_disturbed_tapping_A",
+      "split": "HELD"
+    },
+    {
+      "hash": "38326275bd24d350ce188e8621b42e0598e2cc6b5f7eb8c652052afb8f4ae887",
+      "n": 56494,
+      "name": "25_disturbed_tapping_B",
+      "split": "DEV"
+    },
+    {
+      "hash": "545dda7c8b00548cfa476d53fa7e520bfae98f40ad2dac1b5686f5fda5117735",
+      "n": 57141,
+      "name": "26_disturbed_phone_vibration_A",
+      "split": "HELD"
+    },
+    {
+      "hash": "981473c114256006d74c7513c6482a85ba2df7b4ede8d838a8cc755e17e3009c",
+      "n": 54952,
+      "name": "27_disturbed_phone_vibration_B",
+      "split": "DEV"
+    },
+    {
+      "hash": "a909fb0b89ff454328cdb1151e6b796082b748a4cb5d6b00986a221649ccff42",
+      "n": 52628,
+      "name": "28_disturbed_stationary_magnet_A",
+      "split": "HELD"
+    },
+    {
+      "hash": "0ce63a5f7255e517de271b9cb4349be84ec2ad3c1151c34b16b29637e3a05762",
+      "n": 52444,
+      "name": "29_disturbed_stationary_magnet_B",
+      "split": "DEV"
+    },
+    {
+      "hash": "a2749e93855ca115384c0d998dcdb088a2a6f1d46f743c5f37e5feb9b6ebb753",
+      "n": 50059,
+      "name": "30_disturbed_stationary_magnet_C",
+      "split": "HELD"
+    },
+    {
+      "hash": "8c4bc975757f059728de721468e0d375d124b6b550d0d5a81833d0e68c95c9b2",
+      "n": 49824,
+      "name": "31_disturbed_stationary_magnet_D",
+      "split": "DEV"
+    },
+    {
+      "hash": "1919d236f89947247ccae26e7ad04a543da47686ea3fab6ad6855b7e0402c4f3",
+      "n": 47639,
+      "name": "32_disturbed_attached_magnet_1cm",
+      "split": "HELD"
+    },
+    {
+      "hash": "23681a20515ca56573e81a56f5d8841cb4f55fafc98cac7624d0cac28b76e441",
+      "n": 48279,
+      "name": "33_disturbed_attached_magnet_2cm",
+      "split": "DEV"
+    },
+    {
+      "hash": "b6fc1bc7c858b241cf0cfe5db57c364f8e5e92f44d22f0501a8b95e0d03f0264",
+      "n": 48305,
+      "name": "34_disturbed_attached_magnet_3cm",
+      "split": "HELD"
+    },
+    {
+      "hash": "8832fbbd234a63d45cbbbd8fdd897401a0828028655569a50bbfbdad16f48320",
+      "n": 46885,
+      "name": "35_disturbed_attached_magnet_4cm",
+      "split": "DEV"
+    },
+    {
+      "hash": "0b7ddf1c42decc5ea78e5a5bdd86889dedc73c059d670adedeccb3732b054d86",
+      "n": 46647,
+      "name": "36_disturbed_attached_magnet_5cm",
+      "split": "HELD"
+    },
+    {
+      "hash": "d72fce49c3566e99e3875eb401c730cc330c18694f4a8ac38d30b91b0fcfa03e",
+      "n": 70572,
+      "name": "37_disturbed_office_A",
+      "split": "DEV"
+    },
+    {
+      "hash": "db1cda9dedd1bcb7abef10e53736fe1335e9f6b0cf390c369dd22e166d61a5ab",
+      "n": 81003,
+      "name": "38_disturbed_office_B",
+      "split": "HELD"
+    },
+    {
+      "hash": "f3a1b28627ae75bdc6dfb1d126b6b3d5da4dfb0384a193e514fe2d85b9beff3a",
+      "n": 102678,
+      "name": "39_disturbed_mixed",
+      "split": "DEV"
+    }
+  ],
+  "split_exact_replay": true,
+  "summary": {
+    "DEV/1120": {
+      "fusion_wins": 4,
+      "gate": null,
+      "groups": {
+        "attached_magnet": {
+          "dense_acc": 11.035862751045006,
+          "dense_gyro": 1.1068579864577341,
+          "fusion": 2.1641563740274687,
+          "gated_fusion": 1.501002011932318,
+          "sparse_gyro": 1.4138012484819864
+        },
+        "combined": {
+          "dense_acc": 29.084275099108037,
+          "dense_gyro": 1.5879388364948879,
+          "fusion": 3.8162204133899293,
+          "gated_fusion": 2.472405046922257,
+          "sparse_gyro": 2.009408715417092
+        },
+        "mixed": {
+          "dense_acc": 45.32677099225836,
+          "dense_gyro": 2.312539255348845,
+          "fusion": 3.5607126459633776,
+          "gated_fusion": 2.6289529992152048,
+          "sparse_gyro": 2.9176445276227523
+        },
+        "office_environment": {
+          "dense_acc": 11.818773096899054,
+          "dense_gyro": 1.1491234451776222,
+          "fusion": 1.8340666174696842,
+          "gated_fusion": 1.463584050995649,
+          "sparse_gyro": 1.3626066079313157
+        },
+        "rotation": {
+          "dense_acc": 10.494985903042373,
+          "dense_gyro": 1.999127157842528,
+          "fusion": 1.6666669780922576,
+          "gated_fusion": 1.9953951289184766,
+          "sparse_gyro": 2.355755564818656
+        },
+        "stationary_magnet": {
+          "dense_acc": 35.269272233476855,
+          "dense_gyro": 2.0999958594576498,
+          "fusion": 5.085015913247408,
+          "gated_fusion": 3.159172239319533,
+          "sparse_gyro": 2.701044468464213
+        },
+        "tapping": {
+          "dense_acc": 8.86366159902017,
+          "dense_gyro": 2.173166849981279,
+          "fusion": 1.5430877430072936,
+          "gated_fusion": 2.055395198067087,
+          "sparse_gyro": 2.154560549844866
+        },
+        "translation": {
+          "dense_acc": 36.26661223894611,
+          "dense_gyro": 1.062069649927998,
+          "fusion": 2.9122105868040915,
+          "gated_fusion": 1.7179042224903425,
+          "sparse_gyro": 1.1505559997101829
+        },
+        "vibration": {
+          "dense_acc": 22.64874529304311,
+          "dense_gyro": 2.147923721568314,
+          "fusion": 2.0883252838506494,
+          "gated_fusion": 3.8023248460601913,
+          "sparse_gyro": 2.1632357817955676
+        }
+      },
+      "macro_mean_rmse_deg": {
+        "dense_acc": 23.303121235929247,
+        "dense_gyro": 1.660209593115806,
+        "fusion": 2.74776876713441,
+        "gated_fusion": 2.176820663608118,
+        "sparse_gyro": 1.9618483435136096
+      },
+      "median_rmse_deg": {
+        "dense_acc": 14.249334754642813,
+        "dense_gyro": 1.453422849854527,
+        "fusion": 2.1641563740274687,
+        "gated_fusion": 1.931477312699451,
+        "sparse_gyro": 1.7496960008015923
+      },
+      "qualified": 20,
+      "total": 20,
+      "windows": 605
+    },
+    "DEV/280": {
+      "fusion_wins": 1,
+      "gate": null,
+      "groups": {
+        "attached_magnet": {
+          "dense_acc": 11.769244045951936,
+          "dense_gyro": 1.1683587825825525,
+          "fusion": 2.398771573744054,
+          "gated_fusion": 1.5817482795126958,
+          "sparse_gyro": 1.5254343421946386
+        },
+        "combined": {
+          "dense_acc": 28.46854924944688,
+          "dense_gyro": 1.7718086521707024,
+          "fusion": 3.1732154561989394,
+          "gated_fusion": 2.286420993469377,
+          "sparse_gyro": 2.292225815883502
+        },
+        "mixed": {
+          "dense_acc": 39.21891928101169,
+          "dense_gyro": 1.8555220784241195,
+          "fusion": 2.8278667737337244,
+          "gated_fusion": 2.429859322521898,
+          "sparse_gyro": 2.385603916013904
+        },
+        "office_environment": {
+          "dense_acc": 12.727252629745557,
+          "dense_gyro": 1.3370534654915607,
+          "fusion": 2.173485734393333,
+          "gated_fusion": 1.579162907979017,
+          "sparse_gyro": 1.7375376796478694
+        },
+        "rotation": {
+          "dense_acc": 10.556689294813028,
+          "dense_gyro": 1.666223134825259,
+          "fusion": 1.823059566375435,
+          "gated_fusion": 1.999821888366266,
+          "sparse_gyro": 2.0927669755455045
+        },
+        "stationary_magnet": {
+          "dense_acc": 42.01650721288292,
+          "dense_gyro": 1.896159504118023,
+          "fusion": 3.566501155710263,
+          "gated_fusion": 2.607501109874816,
+          "sparse_gyro": 2.4581523210194702
+        },
+        "tapping": {
+          "dense_acc": 21.900326097497736,
+          "dense_gyro": 0.6684982396669132,
+          "fusion": 1.906535736389366,
+          "gated_fusion": 1.3726304517963595,
+          "sparse_gyro": 0.7520205714310824
+        },
+        "translation": {
+          "dense_acc": 36.77390794572443,
+          "dense_gyro": 0.7039038139807754,
+          "fusion": 2.521018534028631,
+          "gated_fusion": 1.433806422069833,
+          "sparse_gyro": 0.8274880577104902
+        },
+        "vibration": {
+          "dense_acc": 21.683574827101875,
+          "dense_gyro": 0.6034024594887707,
+          "fusion": 1.7666696785946439,
+          "gated_fusion": 1.4695438494820507,
+          "sparse_gyro": 0.6422261569363643
+        }
+      },
+      "macro_mean_rmse_deg": {
+        "dense_acc": 24.419315067916507,
+        "dense_gyro": 1.3527834851517009,
+        "fusion": 2.466206085930411,
+        "gated_fusion": 1.891164671053657,
+        "sparse_gyro": 1.7067513103338716
+      },
+      "median_rmse_deg": {
+        "dense_acc": 18.278111144939132,
+        "dense_gyro": 1.1642392565976918,
+        "fusion": 2.398771573744054,
+        "gated_fusion": 1.5908173081543355,
+        "sparse_gyro": 1.4392519215554005
+      },
+      "qualified": 20,
+      "total": 20,
+      "windows": 2695
+    },
+    "DEV/4480": {
+      "fusion_wins": 14,
+      "gate": null,
+      "groups": {
+        "attached_magnet": {
+          "dense_acc": 11.171638774091813,
+          "dense_gyro": 1.279289729459089,
+          "fusion": 2.216501906449583,
+          "gated_fusion": 1.206775288915059,
+          "sparse_gyro": 1.713092036574249
+        },
+        "combined": {
+          "dense_acc": 21.851786127008978,
+          "dense_gyro": 3.0803596325275335,
+          "fusion": 4.76670634659905,
+          "gated_fusion": 4.899818744704869,
+          "sparse_gyro": 3.4939749622615524
+        },
+        "mixed": {
+          "dense_acc": 68.06813173674749,
+          "dense_gyro": 3.3111690487618195,
+          "fusion": 5.229714731202259,
+          "gated_fusion": 3.7320809616717168,
+          "sparse_gyro": 3.306842736126202
+        },
+        "office_environment": {
+          "dense_acc": 8.237846487760304,
+          "dense_gyro": 2.2620035041834146,
+          "fusion": 1.7476949025871023,
+          "gated_fusion": 1.5179473708443434,
+          "sparse_gyro": 2.4755350324760124
+        },
+        "rotation": {
+          "dense_acc": 8.70731782032782,
+          "dense_gyro": 4.209359807725395,
+          "fusion": 2.0817744951821195,
+          "gated_fusion": 2.775491868687306,
+          "sparse_gyro": 4.460038488093176
+        },
+        "stationary_magnet": {
+          "dense_acc": 14.285508286292005,
+          "dense_gyro": 2.725758744962009,
+          "fusion": 3.0085824115552104,
+          "gated_fusion": 1.3403101870450091,
+          "sparse_gyro": 3.068087612480862
+        },
+        "tapping": {
+          "dense_acc": 8.368861911740685,
+          "dense_gyro": 8.521085422197528,
+          "fusion": 1.7235846896971097,
+          "gated_fusion": 3.654684094016421,
+          "sparse_gyro": 8.247525140925788
+        },
+        "translation": {
+          "dense_acc": 27.079706630768452,
+          "dense_gyro": 2.817412689610844,
+          "fusion": 2.3203511567544655,
+          "gated_fusion": 2.2731592901836066,
+          "sparse_gyro": 2.8596626213477183
+        },
+        "vibration": {
+          "dense_acc": 24.16134810725681,
+          "dense_gyro": 8.540351095181446,
+          "fusion": 2.3236713839304297,
+          "gated_fusion": 7.279358935324847,
+          "sparse_gyro": 8.557433791691869
+        }
+      },
+      "macro_mean_rmse_deg": {
+        "dense_acc": 18.858062818500635,
+        "dense_gyro": 3.6101117356909675,
+        "fusion": 2.7732615243076046,
+        "gated_fusion": 2.947389752603151,
+        "sparse_gyro": 3.818523190598576
+      },
+      "median_rmse_deg": {
+        "dense_acc": 8.303354199750494,
+        "dense_gyro": 2.725758744962009,
+        "fusion": 1.8989474158279638,
+        "gated_fusion": 1.6255592581969407,
+        "sparse_gyro": 3.0944702781145956
+      },
+      "qualified": 20,
+      "total": 20,
+      "windows": 109
+    },
+    "HELD/1120": {
+      "fusion_wins": 4,
+      "gate": false,
+      "groups": {
+        "attached_magnet": {
+          "dense_acc": 12.65224153824446,
+          "dense_gyro": 1.1670489080665056,
+          "fusion": 1.927823176250927,
+          "gated_fusion": 1.5539402719647928,
+          "sparse_gyro": 1.5256517201152997
+        },
+        "combined": {
+          "dense_acc": 18.80790721140417,
+          "dense_gyro": 1.5337377486818353,
+          "fusion": 2.5382795432521283,
+          "gated_fusion": 1.8923214902145358,
+          "sparse_gyro": 1.9374004122922548
+        },
+        "office_environment": {
+          "dense_acc": 14.840008811191076,
+          "dense_gyro": 1.0792858653044144,
+          "fusion": 1.6928792155974148,
+          "gated_fusion": 1.3467580834307042,
+          "sparse_gyro": 1.3127050392670812
+        },
+        "rotation": {
+          "dense_acc": 12.511415056004004,
+          "dense_gyro": 2.0141711611041506,
+          "fusion": 1.6962228420786807,
+          "gated_fusion": 1.9911738522499274,
+          "sparse_gyro": 2.3836318381406434
+        },
+        "stationary_magnet": {
+          "dense_acc": 43.177189440971915,
+          "dense_gyro": 2.5297753891862502,
+          "fusion": 5.8502806850614775,
+          "gated_fusion": 3.412326607594211,
+          "sparse_gyro": 3.152428927054604
+        },
+        "tapping": {
+          "dense_acc": 8.625025406919596,
+          "dense_gyro": 2.547344612339087,
+          "fusion": 1.9874182031231724,
+          "gated_fusion": 2.247546941335369,
+          "sparse_gyro": 3.0014382285514447
+        },
+        "translation": {
+          "dense_acc": 40.04604593501561,
+          "dense_gyro": 1.602391736355252,
+          "fusion": 3.7033662579258406,
+          "gated_fusion": 2.069388747356281,
+          "sparse_gyro": 1.7846592237032979
+        },
+        "vibration": {
+          "dense_acc": 24.03150693863,
+          "dense_gyro": 2.1840303368734046,
+          "fusion": 1.8359002546887706,
+          "gated_fusion": 3.405012784844036,
+          "sparse_gyro": 2.4751306613814767
+        }
+      },
+      "macro_mean_rmse_deg": {
+        "dense_acc": 24.194702577648435,
+        "dense_gyro": 1.7635514284550244,
+        "fusion": 2.8093952798280672,
+        "gated_fusion": 2.135898629837005,
+        "sparse_gyro": 2.1054584862799306
+      },
+      "median_rmse_deg": {
+        "dense_acc": 14.840008811191076,
+        "dense_gyro": 1.879164202763223,
+        "fusion": 1.8589160120356771,
+        "gated_fusion": 1.9882226846076636,
+        "sparse_gyro": 2.1176431304796264
+      },
+      "qualified": 19,
+      "total": 19,
+      "windows": 581
+    },
+    "HELD/280": {
+      "fusion_wins": 0,
+      "gate": false,
+      "groups": {
+        "attached_magnet": {
+          "dense_acc": 13.740245455282917,
+          "dense_gyro": 1.3741422623746207,
+          "fusion": 2.2786873071739273,
+          "gated_fusion": 1.6725679539732454,
+          "sparse_gyro": 1.79878573424876
+        },
+        "combined": {
+          "dense_acc": 17.993069868414505,
+          "dense_gyro": 1.557586340433355,
+          "fusion": 2.3961729213921754,
+          "gated_fusion": 1.9677212741166967,
+          "sparse_gyro": 2.027629917917045
+        },
+        "office_environment": {
+          "dense_acc": 13.879804383766698,
+          "dense_gyro": 1.2907260845402218,
+          "fusion": 1.9315057637992634,
+          "gated_fusion": 1.3366962231030062,
+          "sparse_gyro": 1.661660061303869
+        },
+        "rotation": {
+          "dense_acc": 11.845988196348463,
+          "dense_gyro": 1.8770483477606943,
+          "fusion": 2.1181214328851126,
+          "gated_fusion": 2.278564284856431,
+          "sparse_gyro": 2.3900734763118816
+        },
+        "stationary_magnet": {
+          "dense_acc": 46.2311003501827,
+          "dense_gyro": 2.1324501713920663,
+          "fusion": 3.7648562518479425,
+          "gated_fusion": 2.667277546993933,
+          "sparse_gyro": 2.762152565097959
+        },
+        "tapping": {
+          "dense_acc": 21.12173521623127,
+          "dense_gyro": 1.8443285946465855,
+          "fusion": 1.964268611550009,
+          "gated_fusion": 2.0900364899912427,
+          "sparse_gyro": 2.336698228642089
+        },
+        "translation": {
+          "dense_acc": 37.395103314692335,
+          "dense_gyro": 0.8514017367343156,
+          "fusion": 2.39850778477536,
+          "gated_fusion": 1.5611006676224821,
+          "sparse_gyro": 1.0431823954783976
+        },
+        "vibration": {
+          "dense_acc": 25.22918828294714,
+          "dense_gyro": 1.714549754901903,
+          "fusion": 1.8857226506746512,
+          "gated_fusion": 2.270148297085372,
+          "sparse_gyro": 2.1598198340437444
+        }
+      },
+      "macro_mean_rmse_deg": {
+        "dense_acc": 24.434698633939146,
+        "dense_gyro": 1.4798582273461984,
+        "fusion": 2.3897179973391154,
+        "gated_fusion": 1.9423338416767761,
+        "sparse_gyro": 1.8900161144950267
+      },
+      "median_rmse_deg": {
+        "dense_acc": 17.3086056999481,
+        "dense_gyro": 1.2907260845402218,
+        "fusion": 2.268226725175164,
+        "gated_fusion": 1.9327872036273939,
+        "sparse_gyro": 1.661660061303869
+      },
+      "qualified": 19,
+      "total": 19,
+      "windows": 2492
+    },
+    "HELD/4480": {
+      "fusion_wins": 10,
+      "gate": false,
+      "groups": {
+        "attached_magnet": {
+          "dense_acc": 16.185227346800534,
+          "dense_gyro": 1.606014615661904,
+          "fusion": 1.659133465666775,
+          "gated_fusion": 1.4496025460857547,
+          "sparse_gyro": 1.8384590776899319
+        },
+        "combined": {
+          "dense_acc": 16.020267961726752,
+          "dense_gyro": 2.2729074054515284,
+          "fusion": 2.7536383420073047,
+          "gated_fusion": 2.505750817041336,
+          "sparse_gyro": 2.905037761589699
+        },
+        "office_environment": {
+          "dense_acc": 16.060041559658952,
+          "dense_gyro": 1.7449595423423594,
+          "fusion": 1.531781015478825,
+          "gated_fusion": 1.4493390491054488,
+          "sparse_gyro": 2.013242636759069
+        },
+        "rotation": {
+          "dense_acc": 9.514136310190404,
+          "dense_gyro": 2.8902851177800417,
+          "fusion": 1.351018180169154,
+          "gated_fusion": 1.355798531109036,
+          "sparse_gyro": 3.063488187385213
+        },
+        "stationary_magnet": {
+          "dense_acc": 42.64568673989824,
+          "dense_gyro": 3.1545410685030593,
+          "fusion": 8.451068649392305,
+          "gated_fusion": 7.603115643175658,
+          "sparse_gyro": 3.732684460788285
+        },
+        "tapping": {
+          "dense_acc": 8.412492204149022,
+          "dense_gyro": 7.172516282280821,
+          "fusion": 1.970536603490559,
+          "gated_fusion": 2.42200763930463,
+          "sparse_gyro": 7.295500455080175
+        },
+        "translation": {
+          "dense_acc": 45.271070200096744,
+          "dense_gyro": 5.013039668549876,
+          "fusion": 5.448704847786901,
+          "gated_fusion": 3.6913015626727166,
+          "sparse_gyro": 5.0111739793581105
+        },
+        "vibration": {
+          "dense_acc": 26.700995541697402,
+          "dense_gyro": 6.045996575398675,
+          "fusion": 2.3658855818198594,
+          "gated_fusion": 5.30717243855056,
+          "sparse_gyro": 6.139705000000226
+        }
+      },
+      "macro_mean_rmse_deg": {
+        "dense_acc": 24.00263273376356,
+        "dense_gyro": 3.512805384622082,
+        "fusion": 3.1657389289282216,
+        "gated_fusion": 2.810909117905888,
+        "sparse_gyro": 3.7338591117790645
+      },
+      "median_rmse_deg": {
+        "dense_acc": 15.137374138568479,
+        "dense_gyro": 3.343878418976921,
+        "fusion": 2.1102539195400976,
+        "gated_fusion": 1.8557456793850617,
+        "sparse_gyro": 3.7313603219443623
+      },
+      "qualified": 16,
+      "total": 19,
+      "windows": 109
+    }
+  }
+}

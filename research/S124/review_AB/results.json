@@ -1,0 +1,90 @@
+{
+  "B": {
+    "gates": {
+      "ALL29->ALL29_SIGNED": {
+        "ET": false,
+        "LR": false
+      },
+      "ALL_BASE->ALL29": {
+        "ET": false,
+        "LR": false
+      },
+      "RAW_BASE->ALL_BASE": {
+        "ET": true,
+        "LR": true
+      }
+    },
+    "primary_groups": 12,
+    "return_peak_vs_initial_mismatches": 1647,
+    "return_slots_compared": 3024,
+    "scope": "all probabilities/contexts/gates checked; independent 12 model fits, subset actual frozen core; simulation only",
+    "selected_CAL": {
+      "ET": "IND_FisherInfo",
+      "LR": "IND_FisherInfo"
+    }
+  },
+  "checks": {
+    "b_brier_alias_lower": 944,
+    "b_context": 64,
+    "b_context_acc": 424,
+    "b_context_brier": 424,
+    "b_core_battery_status": 306,
+    "b_dimensions": 1,
+    "b_factorial": 64,
+    "b_fixed_allocation": 192,
+    "b_gate_ci": 6,
+    "b_gate_gain": 6,
+    "b_gate_joint": 3,
+    "b_gate_pass": 6,
+    "b_group_disjoint": 1,
+    "b_group_partition": 1,
+    "b_held_accuracy": 106,
+    "b_held_brier": 106,
+    "b_measures_digest": 1,
+    "b_missing_field": 144,
+    "b_missing_marker": 24,
+    "b_mobile_allocation": 168,
+    "b_no_leak": 1,
+    "b_null_alias": 16,
+    "b_prediction_alias": 944,
+    "b_primary_mask": 1,
+    "b_probabilities": 106,
+    "b_protocol_digest": 1,
+    "b_raw_exact_alias": 64,
+    "b_raw_fields_alias": 64,
+    "b_rebuilt_columns": 3,
+    "b_recomputed_field": 8874,
+    "b_refit_probabilities": 6,
+    "b_refit_score": 12,
+    "b_replay_exact": 1,
+    "b_reported_return_initial": 3024,
+    "b_selected_cal": 2,
+    "b_source_hash": 1,
+    "root_centered": 45,
+    "root_counts": 1,
+    "root_cov_opt": 45,
+    "root_exact_replay": 1,
+    "root_minimax": 45,
+    "root_minimax_lower_bound": 1485,
+    "root_mismatch": 1,
+    "root_mse_identity": 7425,
+    "root_observation_alias": 7425,
+    "root_observed_var": 45,
+    "root_protocol_digest": 1,
+    "root_residual_risk_identity": 1485,
+    "root_risk_residual_opt": 45,
+    "root_wrong_cert": 45
+  },
+  "inputs": {
+    "PROTOCOL_S124_B_FR.md": "4f81fd1c767c0956c519aff2be968a4ab1889d658c5769a9156c34270cfc4e3f",
+    "reference_loss_results.json": "fab550c5d6f4b7f92b94bc1d81dff410a7ae75b71693f63f568d22e465e32299",
+    "results.json": "07107419f5fd277460e35189bc4bb2a47f1606df2d1bb2ba27d5334422e76736"
+  },
+  "root": {
+    "groups": 45,
+    "latent_worlds": 225,
+    "mismatch": 36,
+    "scope": "centered variables; squared error, external interval; not causal and not a proof of reference4"
+  },
+  "total": 34205
+}

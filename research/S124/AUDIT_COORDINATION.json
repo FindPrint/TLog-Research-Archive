@@ -1,0 +1,65 @@
+{
+  "candidate_integrated_all": 348,
+  "candidate_integrated_unified": 299,
+  "candidate_sha256": "c30565f7d5cb82f1a817515dc27622dd445f26491299b9ece0d95ccf084ac259",
+  "external_candidate": 139,
+  "module_archives": [
+    {
+      "bytes": 789580,
+      "name": "S124_A_Geometry_Metric_Private.zip",
+      "sha256": "00f8b52ad61fe180f5f41ccf9d36af6fa55a3e327bedc669d21012efa38c11fe"
+    },
+    {
+      "bytes": 334317,
+      "name": "S124_A_Geometry_Metric_Public.zip",
+      "sha256": "00daedf2a6aaee1b94b32d77a371d5617491c1f154ccd560de45fbef4e6ebb00"
+    },
+    {
+      "bytes": 7398464,
+      "name": "S124_B_Intervention_Orientation_Private.zip",
+      "sha256": "ed23a0c801279170e73e50d7a26ab233a631cb946709cb4dcd166a06758b3e33"
+    },
+    {
+      "bytes": 7398464,
+      "name": "S124_B_Intervention_Orientation_Public.zip",
+      "sha256": "ed23a0c801279170e73e50d7a26ab233a631cb946709cb4dcd166a06758b3e33"
+    },
+    {
+      "bytes": 1028351,
+      "name": "S124_C_Acquisition_Risk_Private.zip",
+      "sha256": "a8878711e80d99bf980c421e59ef61cc1c9f032b006b37768dbf1d6f66f45537"
+    },
+    {
+      "bytes": 40093,
+      "name": "S124_C_Acquisition_Risk_Public.zip",
+      "sha256": "a3697b62ba71b6dcad630dd3eabfbd3aed034f810425f698141c4b465093bc84"
+    },
+    {
+      "bytes": 1974324,
+      "name": "S124_D_BROAD_EqualBudget_Backup.zip",
+      "sha256": "cae8cf777994addfbe72003dd0f4a379651912798bb24d2ae3fee2ee8efcc419"
+    },
+    {
+      "bytes": 22945,
+      "name": "S124_D_BROAD_EqualBudget_Public.zip",
+      "sha256": "5e15787344fb31d970d07852483f5c8fcfc83cd08e6bc080659a6d95a71bb5b0"
+    },
+    {
+      "bytes": 745158,
+      "name": "S124_E_Reference_Frame_Candidate_Private.zip",
+      "sha256": "07d0067cd83bb6551ee2e45902be62c85fa607feaca9f3622911f569e9599e31"
+    },
+    {
+      "bytes": 349889,
+      "name": "S124_E_Reference_Frame_Candidate_Public.zip",
+      "sha256": "1ece7a9a7e8bd963f1910a36622a56bf1ef7d3a40705d6d8d30da1556130a1cc"
+    }
+  ],
+  "parent_sha256": "b965636e249a198dde78e9c6182f468d920836d666207fdd7279ecf3dda13732",
+  "review_AB": 34205,
+  "review_ACD": 53996,
+  "root_exact_checks": 11115,
+  "root_software_independent": 50,
+  "scope": "S124 targeted independent coordination; not new physical proof",
+  "scope_qc": "No raw third-party source in public or private archives; B raw is synthetic. Candidate no causal or physical certification."
+}
