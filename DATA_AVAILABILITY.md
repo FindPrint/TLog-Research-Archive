@@ -1,3 +1,7 @@
+# S122 — disponibilité
+
+Les volets A–C et les bancs exacts sont synthétiques et régénérables. D et DX utilisent un supplément scientifique public de Jahl & Parthasarathy (DOI 10.1016/j.bpj.2021.11.020). Seuls scripts, provenance, paramètres et résultats dérivés sont inclus; aucun fichier source tiers ni trajectoire brute redistribués. DX réutilise la réserve D déjà consultée et est exploratoire. Les 18 enregistrements refusés pour cadence restent refusés. Aucune donnée personnelle. [Rapport S122](research/S122/README_S122.md) · [Archives](research/S122/ASSETS.md).
+
 # S121 — disponibilité
 
 Données synthétiques rendues disponibles dans la release ; source réelle de gouttelettes et source granulaire qualifiée/refusée, sans redistribution des enregistrements source. Les rapports donnent liens directs, DOI, empreintes, protocoles, recettes et agrégats non individuels humains. La réserve 46 % des gouttelettes n'a pas été téléchargée. [Rapport S121](research/S121/README_S121.md) · [Archives](research/S121/ASSETS.md).

@@ -1,3 +1,7 @@
+# S122 — Calibration, direction et acquisition
+
+S122 sépare la rareté résolue de la sous-résolution, démontre des alias exacts d'orientation et de cadence, teste les politiques inverses à plafond égal et étudie une source membranaire indépendante avec un complément exploratoire sur la dérive. Les gains locaux des 29 champs ne se transfèrent pas à tous les mécanismes; le poids stationnaire w est conditionnel, le Monte-Carlo ne surpasse pas la politique simple, et la référence 4 reste non démontrée universellement. V3.6.1 inchangée. [Rapport](../research/S122/README_S122.md) · [Archives](../research/S122/ASSETS.md).
+
 # S121 — Spectral et spatio-temporel
 
 Diffusions sur graphes fractals : références spectrales 2/4 selon l'observable et échecs de mélange fini conservés ; atlas spatio-temporel des 29, gain conditionnel de l'arrêt par question V3.6.1, et qualification réelle de quatre gouttelettes réservées de la même étude. Identités de rencontre pondérée, renversement et courants signés. Aucune loi physique universelle ni transfert externe établi. V3.6.1 gelée. [Rapport](../research/S121/README_S121.md) · [Archives](../research/S121/ASSETS.md).

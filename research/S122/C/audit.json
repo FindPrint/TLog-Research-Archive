@@ -1,0 +1,202 @@
+{
+  "action_question_nominal": {
+    "fixed": {
+      "False": {
+        "correct": 20,
+        "false": 0,
+        "mean_cost": 920.6,
+        "n": 20,
+        "retained": 20
+      },
+      "True": {
+        "correct": 20,
+        "false": 0,
+        "mean_cost": 920.65,
+        "n": 20,
+        "retained": 20
+      }
+    },
+    "mc": {
+      "False": {
+        "correct": 20,
+        "false": 0,
+        "mean_cost": 1288.8,
+        "n": 20,
+        "retained": 20
+      },
+      "True": {
+        "correct": 20,
+        "false": 0,
+        "mean_cost": 1805.25,
+        "n": 20,
+        "retained": 20
+      }
+    },
+    "random": {
+      "False": {
+        "correct": 20,
+        "false": 0,
+        "mean_cost": 776.0,
+        "n": 20,
+        "retained": 20
+      },
+      "True": {
+        "correct": 20,
+        "false": 0,
+        "mean_cost": 875.9,
+        "n": 20,
+        "retained": 20
+      }
+    },
+    "simple": {
+      "False": {
+        "correct": 20,
+        "false": 0,
+        "mean_cost": 633.9,
+        "n": 20,
+        "retained": 20
+      },
+      "True": {
+        "correct": 20,
+        "false": 0,
+        "mean_cost": 920.7,
+        "n": 20,
+        "retained": 20
+      }
+    }
+  },
+  "assertions": 126147,
+  "checks": {
+    "budget": 6144,
+    "certificate": 6144,
+    "conditional_label": 4126,
+    "cost_conservation": 6144,
+    "decision_count": 2,
+    "exact_replay": 6,
+    "exact_upper": 16325,
+    "intervention_access": 16325,
+    "labels": 24576,
+    "observation_count": 16325,
+    "qualified_refusal": 768,
+    "ratio_equivalent": 7281,
+    "terminal_U": 6144,
+    "uncertainty_bounds": 15557,
+    "w_coverage_equivalence": 280
+  },
+  "gates": {
+    "G1": true,
+    "G2": false,
+    "G3": false,
+    "G4": true
+  },
+  "hidden_action_actual_intervention_effect": {
+    "fixed": {
+      "action_acquired": 0,
+      "actual_action_effect_correct": 0,
+      "actual_action_effect_false": 10,
+      "model_label_correct": 10,
+      "n": 10
+    },
+    "mc": {
+      "action_acquired": 6,
+      "actual_action_effect_correct": 0,
+      "actual_action_effect_false": 9,
+      "model_label_correct": 9,
+      "n": 10
+    },
+    "random": {
+      "action_acquired": 2,
+      "actual_action_effect_correct": 0,
+      "actual_action_effect_false": 10,
+      "model_label_correct": 10,
+      "n": 10
+    },
+    "simple": {
+      "action_acquired": 8,
+      "actual_action_effect_correct": 0,
+      "actual_action_effect_false": 9,
+      "model_label_correct": 9,
+      "n": 10
+    }
+  },
+  "nominal_high_budget": {
+    "fixed": {
+      "correct": 78,
+      "false": 0,
+      "mean_cost": 860.35,
+      "n": 80,
+      "retained": 80
+    },
+    "mc": {
+      "correct": 76,
+      "false": 0,
+      "mean_cost": 1908.6625,
+      "n": 80,
+      "retained": 80
+    },
+    "random": {
+      "correct": 78,
+      "false": 0,
+      "mean_cost": 879.975,
+      "n": 80,
+      "retained": 80
+    },
+    "simple": {
+      "correct": 78,
+      "false": 0,
+      "mean_cost": 773.675,
+      "n": 80,
+      "retained": 80
+    }
+  },
+  "scope": "finite synthetic probability model, no empirical causal law or universal w",
+  "stationary_calibration": {
+    "hidden_P": {
+      "n": 40,
+      "pi_true_covered": 40,
+      "w_finite_upper": 40,
+      "w_width_sum": 53.33662325067415
+    },
+    "hidden_action": {
+      "n": 40,
+      "pi_true_covered": 40,
+      "point_projection_excludes_true": 6,
+      "w_finite_upper": 40,
+      "w_width_sum": 54.155791280590485
+    },
+    "hidden_transfer": {
+      "n": 40,
+      "pi_true_covered": 16,
+      "point_projection_excludes_true": 27,
+      "w_finite_upper": 40,
+      "w_width_sum": 53.554611141137066
+    },
+    "nonstationary_declared": {
+      "n": 40,
+      "pi_true_covered": 31,
+      "point_projection_excludes_true": 26,
+      "w_finite_upper": 40,
+      "w_width_sum": 36.90111543891575
+    },
+    "nonuniform": {
+      "n": 40,
+      "pi_true_covered": 40,
+      "point_projection_excludes_true": 5,
+      "w_finite_upper": 40,
+      "w_width_sum": 55.744581757017066
+    },
+    "uniform": {
+      "n": 40,
+      "pi_true_covered": 40,
+      "point_projection_excludes_true": 8,
+      "w_finite_upper": 40,
+      "w_width_sum": 33.25337276944527
+    },
+    "unknown_declared": {
+      "n": 40,
+      "pi_true_covered": 40,
+      "w_finite_upper": 40,
+      "w_width_sum": 51.67144422629148
+    }
+  }
+}
