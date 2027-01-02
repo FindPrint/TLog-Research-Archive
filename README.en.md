@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — research laboratory
 
+**S129 — Physical scale and spectral dimension.** S129 separates physical scale, spectral return and instrumental dimension. Three Ising confirmation gates fail despite descriptive D4 log trends. Qualified synthetic graphs support the first-return-moment spectral boundary d_s=4, not universal geometric dimension. The 29 historical estimators and acquisition contrasts were studied with a disclosed numerical-period correction. Response/fluctuation identities are conditional; external Lee–Yang fits are retrospective. V3.6.4 unchanged. [Report (FR)](research/S129/README_S129.md) · [Evidence](research/S129/ASSETS.md).
+
 **S128 — Signed precursors and acquisition.** S128 separates signed precursors, slowing and complementary acquisition. Local gains over CSD fail joint gates; matched white-noise, surrogate and historical Ising controls show embedding can drive threshold crossings at 4. V3.6.4 and original theory remain verbatim. [Report (FR)](research/S128/README_S128.md) · [Evidence](research/S128/ASSETS.md).
 
 **S127 — Joint uncertainty and qualification.** S127 separates instrument uncertainty, group calibration and possible versus robust box compatibility. V3.6.4 adds an opt-in declared box contract to the existing inverse catalogue; 372 integrated tests pass. Local signature and acquisition gains do not establish universal superiority or reference 4. [Report (FR)](research/S127/README_S127.md) · [Evidence](research/S127/ASSETS.md).

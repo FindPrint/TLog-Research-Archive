@@ -1,3 +1,7 @@
+# S129 — disponibilité
+
+A–E : simulations et constructions synthétiques, pas d’enregistrements individuels. F : 28 valeurs et incertitudes publiées du tableau 2 de Ruiz-Lorenzo (2024), DOI 10.5488/cmp.27.33604, CC BY 4.0, CSV attribué ; aucune série de simulation tierce brute. Les résultats volumineux et les deux versions du test C sont archivés dans les ZIP. Sauvegarde privée distincte. [Rapport S129](research/S129/README_S129.md) · [Archives](research/S129/ASSETS.md).
+
 # S128 — disponibilité
 
 A/B/C/D/F/G/H/I synthétiques ou mathématiques (H-X archives Ising synthétiques historiques). E Buelo et al., DOI 10.1002/eap.2616, source tvsews déclarée MIT, agrégats et attribution uniquement. Aucune trace tierce brute ou ligne de visite redistribuée dans les deux archives. [Rapport S128](research/S128/README_S128.md) · [Archives](research/S128/ASSETS.md).

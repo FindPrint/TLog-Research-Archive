@@ -1,0 +1,63 @@
+{
+  "campaign": "S129",
+  "scope": "Four authorized campaigns plus conditional mathematical and published aggregate checks",
+  "frozen_monolith": {
+    "version": "3.6.4",
+    "sha256": "d78ab009da529acaa4314c6780284ee75a9424d6ebd9e9b67fb5fefc3f39a83d",
+    "edited": false
+  },
+  "A": {
+    "author_assertions": 109990,
+    "chains": 184,
+    "observations": 278528,
+    "primary_qualified": 20,
+    "primary_total": 22,
+    "confirmatory_gates_passed": 0,
+    "confirmatory_gates_total": 3
+  },
+  "B": {
+    "author_assertions": 1436,
+    "independent_author_audit": 562,
+    "qualified": 12,
+    "total": 33,
+    "scope": "conditional spectral return geometry, synthetic only"
+  },
+  "C": {
+    "R0_author_audit": 107693,
+    "R1_author_audit": 107727,
+    "cross_review": 80774,
+    "R0_period_failure": 31,
+    "R1_period_verified_gt": 256,
+    "R1_is_prospective_confirmation": false,
+    "DX2_exploratory": true
+  },
+  "D": {
+    "author_audit": 152349,
+    "groups": 68,
+    "semantic_batteries": 3552,
+    "unique_batteries": 1592,
+    "individual_gates_passed": 3,
+    "individual_gates_total": 12,
+    "joint_gates_passed": 1,
+    "joint_gates_total": 6,
+    "cross_review": 15533,
+    "archive_review": true,
+    "replays_byte_exact": 5
+  },
+  "E": {
+    "exact_assertions": 3150,
+    "independent_numerical_assertions": 1305,
+    "unique_graphs": 60
+  },
+  "F": {
+    "assertions": 176,
+    "published_aggregate_cells": 28,
+    "licensed_source": "10.5488/cmp.27.33604",
+    "prospective": false
+  },
+  "review_AB_F": {
+    "assertions": 4527
+  },
+  "qualification": "Checks overlap and do not represent independent scientific trials; no universal reference or new monolith adoption",
+  "total_assertions": 585222
+}

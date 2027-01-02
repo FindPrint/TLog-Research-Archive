@@ -1,0 +1,69 @@
+{
+  "R0": {
+    "geometry.json": {
+      "replay_exact": true,
+      "sha256": "7a32f6d6078fbfc53daac7dd71bfb11e07456496bc61804ef786776052409442"
+    },
+    "measurements.json": {
+      "replay_exact": true,
+      "sha256": "9cfca7381f2c373128d70e1bd91a082485e5bd450e503f3264382436dd72052b"
+    },
+    "pairs.json": {
+      "replay_exact": true,
+      "sha256": "5f99f83e3c3beead60eb57ebb79cdb9f5b5dae374d4912bb51c6a866e08adda3"
+    },
+    "predictions.json": {
+      "replay_exact": true,
+      "sha256": "c31b1ca21dac0d48bf562ac67c66ead8f195295ecf63d0d97584b2553c612fa9"
+    },
+    "registry.json": {
+      "replay_exact": true,
+      "sha256": "7b89132dac23b6fd8258b86549feb1e2eadc05ec29d78da94261ca96c22146d6"
+    },
+    "results.json": {
+      "replay_exact": true,
+      "sha256": "f95c5095709620e6df851a7b9d40869614d25f7364b1b98c0cf226a5b58d20de"
+    }
+  },
+  "R1": {
+    "geometry.json": {
+      "replay_exact": true,
+      "sha256": "febf83a7b52cfbcc0b1dbc7474b47639b99c1c2f6728b2effcb055bf71fd9a18"
+    },
+    "measurements.json": {
+      "replay_exact": true,
+      "sha256": "983ba17969a363b87dcd4d77f67a86d2bc3215e27246f21ee929ad9087826f33"
+    },
+    "pairs.json": {
+      "replay_exact": true,
+      "sha256": "34ffeb641016fb1806c0c0e7f7ae06bd96d27c0cb9992071f766c5d822ff7239"
+    },
+    "predictions.json": {
+      "replay_exact": true,
+      "sha256": "c209d0b5fa846cd32b686a7f438a11e9c4321d27abe273245819be99473e0f4a"
+    },
+    "registry.json": {
+      "replay_exact": true,
+      "sha256": "7b89132dac23b6fd8258b86549feb1e2eadc05ec29d78da94261ca96c22146d6"
+    },
+    "results.json": {
+      "replay_exact": true,
+      "sha256": "095cf6301ded4ab42056bbfaabc28ce9cbce1882ee9a7c14df876c19da23773a"
+    }
+  },
+  "audit_replays_exact": true,
+  "diagnostic_dx.json": {
+    "replay_exact": true,
+    "sha256": "7e1c84f41062e7a8475875b3d4b9cedd7d519353946d0673d4f59f0546e7934c"
+  },
+  "diagnostic_dx2.json": {
+    "replay_exact": true,
+    "sha256": "2884663770744f0d06c93752feb24831a62835e73d62ecfa39a06ea38b032f98"
+  },
+  "environment": {
+    "NumPy": "2.3.5",
+    "Python": "3.12.16",
+    "SciPy": "1.17.0",
+    "scikit-learn": "1.8.0"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "A": {
+    "gates": {
+      "G1": false,
+      "G2": false,
+      "G3": false
+    },
+    "primary_cells": 22,
+    "qualified_primary": 20,
+    "refused_primary": [
+      [
+        "PRIMARY:4:16:1.000000",
+        [
+          "ESS_LT40"
+        ]
+      ],
+      [
+        "PRIMARY:5:8:1.000000",
+        [
+          "ESS_LT40"
+        ]
+      ]
+    ],
+    "state_match": {
+      "2": "QUALIFIED_STATE_MATCH",
+      "3": "QUALIFIED_STATE_MATCH",
+      "4": "QUALIFIED_STATE_MATCH",
+      "5": "NO_GO_STATE_MATCH"
+    }
+  },
+  "B": {
+    "dimension_tol_qualified": 12,
+    "groups_qualified": 12,
+    "groups_total": 33,
+    "sign_correct_qualified": 12,
+    "slope_tol_qualified": 12,
+    "spectral_beats_mass_count": 8,
+    "spectral_mass_different_qualified": 8
+  },
+  "assertions": 3958,
+  "checks": {
+    "A_ESS": 552,
+    "A_cell_count": 1,
+    "A_cell_observable": 434,
+    "A_chain_count": 1,
+    "A_fit_dev": 24,
+    "A_gate": 24,
+    "A_held_gain": 24,
+    "A_match": 4,
+    "A_min_ESS": 62,
+    "A_model_mae": 96,
+    "A_moments": 1288,
+    "A_no_duplicate_trace": 184,
+    "A_pilot_selection": 8,
+    "A_prediction": 96,
+    "A_qualification": 62,
+    "A_replay": 3,
+    "A_rhat": 186,
+    "A_trace_sha": 184,
+    "A_trace_shape": 184,
+    "B_band_ratio": 99,
+    "B_ds": 33,
+    "B_error": 132,
+    "B_guard": 33,
+    "B_guard_terms": 33,
+    "B_independent_infinite": 12,
+    "B_mass_count": 49,
+    "B_prediction": 132,
+    "B_protocol": 1,
+    "B_summary": 7,
+    "B_summary_MAE": 4,
+    "sealed_files": 6
+  },
+  "scope": "independent data, finite guards, moments and scores; conditional synthetic models only"
+}
