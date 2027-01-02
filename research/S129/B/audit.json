@@ -1,0 +1,186 @@
+{
+  "all_passed": true,
+  "assertions": 562,
+  "checks": {
+    "F_independent_fourier": 12,
+    "F_infinite_asymptotic": 4,
+    "band_ratio": 99,
+    "direct_heat_probability": 8,
+    "errors": 132,
+    "guard_exact": 33,
+    "held_rows": 1,
+    "infinite_guard_independent": 12,
+    "mass_exact_independent": 49,
+    "predictions": 33,
+    "product_return_factorization": 133,
+    "sparse_direct_agreement": 8,
+    "spectral_slope": 33,
+    "summary_counts": 1,
+    "summary_errors": 4
+  },
+  "fractional_direct_returns": [
+    {
+      "N": 536870912,
+      "T": 128,
+      "alpha": 0.2,
+      "relative_finite_diff": 1.3585764246037968e-05,
+      "return_direct": 5.706992660239556e-06,
+      "return_infinite_independent": 5.706915127436063e-06
+    },
+    {
+      "N": 536870912,
+      "T": 256,
+      "alpha": 0.2,
+      "relative_finite_diff": 0.00015049983696613367,
+      "return_direct": 1.0090014232606888e-06,
+      "return_infinite_independent": 1.0088495915616353e-06
+    },
+    {
+      "N": 536870912,
+      "T": 512,
+      "alpha": 0.2,
+      "relative_finite_diff": 0.0016329433540474003,
+      "return_direct": 1.7863231772878497e-07,
+      "return_infinite_independent": 1.7834109681997927e-07
+    },
+    {
+      "N": 67108864,
+      "T": 128,
+      "alpha": 0.25,
+      "relative_finite_diff": 6.196074100017768e-06,
+      "return_direct": 3.885643020538698e-05,
+      "return_infinite_independent": 3.8856189449557904e-05
+    },
+    {
+      "N": 67108864,
+      "T": 256,
+      "alpha": 0.25,
+      "relative_finite_diff": 4.918110944962528e-05,
+      "return_direct": 9.714524601101116e-06,
+      "return_infinite_independent": 9.714046853499615e-06
+    },
+    {
+      "N": 67108864,
+      "T": 512,
+      "alpha": 0.25,
+      "relative_finite_diff": 0.0003873241967298213,
+      "return_direct": 2.4294523267690647e-06,
+      "return_infinite_independent": 2.4285117054235124e-06
+    },
+    {
+      "N": 1048576,
+      "T": 128,
+      "alpha": 0.5,
+      "relative_finite_diff": 4.902210593016321e-08,
+      "return_direct": 0.002486834058429102,
+      "return_infinite_independent": 0.0024868339365192653
+    },
+    {
+      "N": 1048576,
+      "T": 256,
+      "alpha": 0.5,
+      "relative_finite_diff": 1.9609066570502875e-07,
+      "return_direct": 0.0012434029800748865,
+      "return_infinite_independent": 0.0012434027362552163
+    },
+    {
+      "N": 1048576,
+      "T": 512,
+      "alpha": 0.5,
+      "relative_finite_diff": 7.843648146543813e-07,
+      "return_direct": 0.000621700076995454,
+      "return_infinite_independent": 0.0006216995893561708
+    },
+    {
+      "N": 1048576,
+      "T": 128,
+      "alpha": 1.0,
+      "relative_finite_diff": 1.1102230246251565e-16,
+      "return_direct": 0.024946094137970637,
+      "return_infinite_independent": 0.02494609413797064
+    },
+    {
+      "N": 1048576,
+      "T": 256,
+      "alpha": 1.0,
+      "relative_finite_diff": 2.220446049250313e-16,
+      "return_direct": 0.017635233649423182,
+      "return_infinite_independent": 0.01763523364942318
+    },
+    {
+      "N": 1048576,
+      "T": 512,
+      "alpha": 1.0,
+      "relative_finite_diff": 2.220446049250313e-16,
+      "return_direct": 0.012468468943396524,
+      "return_infinite_independent": 0.012468468943396522
+    }
+  ],
+  "scope": "independent sparse graph Laplacian, direct Fourier and different infinite quadrature, exact mass convolution and reserved guard arithmetic; synthetic only",
+  "sparse_direct_returns": [
+    {
+      "N": 65,
+      "T": 1,
+      "direct": 0.09517738508487994,
+      "graph": "GRID2",
+      "relative_error": 0.0,
+      "spectral": 0.09517738508487994
+    },
+    {
+      "N": 65,
+      "T": 1,
+      "direct": 0.11704247736273223,
+      "graph": "COMB",
+      "relative_error": 0.0,
+      "spectral": 0.11704247736273223
+    },
+    {
+      "N": 65,
+      "T": 16,
+      "direct": 0.005013233224022707,
+      "graph": "GRID2",
+      "relative_error": 2.220446049250313e-16,
+      "spectral": 0.005013233224022706
+    },
+    {
+      "N": 65,
+      "T": 16,
+      "direct": 0.012728589438511946,
+      "graph": "COMB",
+      "relative_error": 1.5543122344752192e-15,
+      "spectral": 0.012728589438511965
+    },
+    {
+      "N": 129,
+      "T": 32,
+      "direct": 0.0024966064906085774,
+      "graph": "GRID2",
+      "relative_error": 3.9968028886505635e-15,
+      "spectral": 0.0024966064906085873
+    },
+    {
+      "N": 129,
+      "T": 32,
+      "direct": 0.007477933710127093,
+      "graph": "COMB",
+      "relative_error": 5.773159728050814e-15,
+      "spectral": 0.007477933710127051
+    },
+    {
+      "N": 257,
+      "T": 128,
+      "direct": 0.0006223076127404828,
+      "graph": "GRID2",
+      "relative_error": 1.6431300764452317e-14,
+      "spectral": 0.000622307612740493
+    },
+    {
+      "N": 257,
+      "T": 128,
+      "direct": 0.002603849245617391,
+      "graph": "COMB",
+      "relative_error": 1.865174681370263e-14,
+      "spectral": 0.0026038492456173425
+    }
+  ]
+}

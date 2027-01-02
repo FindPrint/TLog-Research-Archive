@@ -1,3 +1,7 @@
+# S129 — Frontière physique et dimension spectrale
+
+S129 distingue l’échelle physique, le retour spectral et la dimension instrumentale. Ising D2–D5 : trois portes confirmatoires refusées malgré des tendances logarithmiques descriptives en D4. Les graphes et transports qualifiés démontrent une frontière conditionnelle du premier moment à d_s=4, pas une dimension géométrique universelle. Les 29 estimateurs, familles et acquisitions sont examinés avec correction conservée d’un artefact de périodicité. Les ponts réponse/fluctuation sont conditionnels et le test externe Lee–Yang est rétrospectif. V3.6.4 inchangée. [Rapport](../research/S129/README_S129.md) · [Archives](../research/S129/ASSETS.md).
+
 # S128 — Précurseurs signés et acquisition
 
 S128 distingue précurseurs signés, ralentissement et acquisition complémentaire. Les gains locaux face au CSD ne franchissent pas les portes conjointes ; la comparaison bruit blanc/substituts/Ising historique à m et τ appariés montre que le franchissement de 4 peut provenir du plongement. V3.6.4 et théorie restent intactes. [Rapport](../research/S128/README_S128.md) · [Archives](../research/S128/ASSETS.md).
