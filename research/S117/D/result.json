@@ -1,0 +1,2705 @@
+{
+  "CSD_validated": false,
+  "available_per_estimator": {
+    "BoxCounting": 132,
+    "CorrelationD2": 132,
+    "DFA_Dim": 123,
+    "FisherInfo": 132,
+    "GraphDimension": 78,
+    "Higuchi": 132,
+    "Hurst": 123,
+    "HurstRS_Raw": 132,
+    "InformationD1": 132,
+    "Katz": 132,
+    "LZ76_Witness": 132,
+    "LevinaBickel": 132,
+    "LocalPCA": 35,
+    "MFA_Dim": 0,
+    "MaxLyapunov": 0,
+    "MultifractalDeltaAlpha": 0,
+    "PCAIntrinsic95": 132,
+    "PermutationEntropy": 132,
+    "Petrosian": 132,
+    "SampleEn": 132,
+    "Sevcik": 132,
+    "SingularityFmax": 0,
+    "SpectralBeta": 132,
+    "SpectralDimension": 20,
+    "SpectralDimensionBruteInfo": 132,
+    "SpectralR2": 132,
+    "SpectralRegime": 132,
+    "TwoNN": 132,
+    "VisibilityGraph": 132
+  },
+  "batteries_by_status": {
+    "AVAILABLE_DESCRIPTIVE": 132
+  },
+  "comparisons": {
+    "BASE": {
+      "ExtraTrees": {
+        "MAE": 0.07251373048834575,
+        "delta_MAE": 0,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.056394698691434604,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09208684052745213,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10840949737867325,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05542050815961837,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.0706574832070158,
+        "delta_MAE": 0,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.059768193467620814,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08388019217628111,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10942550553997996,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.052196520191318554,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 10,
+        "unavailable": []
+      }
+    },
+    "C2": {
+      "ExtraTrees": {
+        "MAE": 0.07089920897270306,
+        "delta_MAE": 0.001614521515642689,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.055424021973986236,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08969050747114493,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10625953742072909,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05406095733078591,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07182767871556271,
+        "delta_MAE": -0.0011701955085469118,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06155127350347227,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08430617075881539,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11321973121795743,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05211717752394618,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 17,
+        "unavailable": []
+      }
+    },
+    "C2+C3": {
+      "ExtraTrees": {
+        "MAE": 0.07228863158461021,
+        "delta_MAE": 0.00022509890373553776,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.056809120299785514,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09108518100189733,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10631462455899088,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05608577778728607,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07319334072844702,
+        "delta_MAE": -0.00253585752143122,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06673991826889003,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08102963942933768,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11078713501756896,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05529153392410323,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 22,
+        "unavailable": []
+      }
+    },
+    "C2+C3+C5": {
+      "ExtraTrees": {
+        "MAE": 0.07056744412120713,
+        "delta_MAE": 0.0019462863671386166,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05339599910623088,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09141848449653552,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10508704358282553,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.0541295396156746,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07545757951331451,
+        "delta_MAE": -0.004800096306298712,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06913708565016798,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08313246491856385,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10979903839210951,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05910450385674546,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 27,
+        "unavailable": [
+          "MFA_Dim"
+        ]
+      }
+    },
+    "C2+C3+C5+C6": {
+      "ExtraTrees": {
+        "MAE": 0.07360406489847532,
+        "delta_MAE": -0.0010903344101295676,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05676723258107383,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09404878985531995,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11057181933590496,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05600037230922308,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.09513763365693237,
+        "delta_MAE": -0.02448015044991657,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.09634569030976343,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09367070772135179,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11699182861758181,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.0847308741518612,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 34,
+        "unavailable": [
+          "MFA_Dim",
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ]
+      }
+    },
+    "C2+C3+C6": {
+      "ExtraTrees": {
+        "MAE": 0.0711593936480679,
+        "delta_MAE": 0.001354336840277845,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05636039448989734,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.0891296069115607,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11094030857481112,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05221610082580919,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.09025516044268257,
+        "delta_MAE": -0.01959767723566677,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.09032842178431875,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09016620024212439,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11708498549518143,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.07747905327482602,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 29,
+        "unavailable": [
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ]
+      }
+    },
+    "C2+C5": {
+      "ExtraTrees": {
+        "MAE": 0.07216384846399318,
+        "delta_MAE": 0.0003498820243525713,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05366863983893617,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09462231608013387,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11046533314748035,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05392504623376121,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.0693221504487393,
+        "delta_MAE": 0.0013353327582765057,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.059704988134021565,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08100013325946799,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10592059223264719,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05189432102783077,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 22,
+        "unavailable": [
+          "MFA_Dim"
+        ]
+      }
+    },
+    "C2+C5+C6": {
+      "ExtraTrees": {
+        "MAE": 0.07107414444051584,
+        "delta_MAE": 0.0014395860478299133,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.0547137873058977,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09094029238969496,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10886683122364585,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05307762692473962,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.0932986165626956,
+        "delta_MAE": -0.0226411333556798,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.08862321837687519,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09897588578833467,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.12256217518334682,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.07936358864809978,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 29,
+        "unavailable": [
+          "MFA_Dim",
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ]
+      }
+    },
+    "C2+C6": {
+      "ExtraTrees": {
+        "MAE": 0.07143401606686618,
+        "delta_MAE": 0.001079714421479569,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05445597192681529,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09205021252264232,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11063519321722012,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05276678885241196,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.09427577941934435,
+        "delta_MAE": -0.023618296212328554,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.09052673256579029,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09882819345580283,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.1270841407792197,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.0786527502003561,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 24,
+        "unavailable": [
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ]
+      }
+    },
+    "C3": {
+      "ExtraTrees": {
+        "MAE": 0.07239285725383482,
+        "delta_MAE": 0.00012087323451093201,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05783126771879215,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09007478740352956,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10762082804202473,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.055617633068982514,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.0734220904095384,
+        "delta_MAE": -0.002764607202522598,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06922950984247453,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.07851308109811596,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10661252377314963,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.057617122141152076,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 15,
+        "unavailable": []
+      }
+    },
+    "C3+C5": {
+      "ExtraTrees": {
+        "MAE": 0.06978786030360587,
+        "delta_MAE": 0.0027258701847398814,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05332518890898054,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.0897782469970795,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10461996037113921,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05320114598573285,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07340940777413295,
+        "delta_MAE": -0.0027519245671171477,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.0696092722053434,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.07802385810766313,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10831432744647991,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05678801745396773,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 20,
+        "unavailable": [
+          "MFA_Dim"
+        ]
+      }
+    },
+    "C3+C5+C6": {
+      "ExtraTrees": {
+        "MAE": 0.07240290212163134,
+        "delta_MAE": 0.0001108283667144161,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05574305246404716,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09263271956298356,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10932886397253254,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05481911076405937,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.0931618386790166,
+        "delta_MAE": -0.022504355472000803,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.09494469872765586,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09099693719138317,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11497338273281577,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.0827753891295884,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 27,
+        "unavailable": [
+          "MFA_Dim",
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ]
+      }
+    },
+    "C3+C6": {
+      "ExtraTrees": {
+        "MAE": 0.06996353097090686,
+        "delta_MAE": 0.0025501995174388864,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05698500514435132,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08572316947458147,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10611822093863936,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05274701193865332,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.08929333741541866,
+        "delta_MAE": -0.018635854208402858,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.09150454487258697,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08660829978885713,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11254644751475296,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.07822042784430709,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 22,
+        "unavailable": [
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ]
+      }
+    },
+    "C5": {
+      "ExtraTrees": {
+        "MAE": 0.07201154507579266,
+        "delta_MAE": 0.0005021854125530911,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.0531604049639914,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09490221521155132,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10917313667138676,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.054315549077890705,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.06932307524895193,
+        "delta_MAE": 0.001334407958063874,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.059301680826646455,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08149191133318005,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.1039624938560959,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05282811400745483,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 15,
+        "unavailable": [
+          "MFA_Dim"
+        ]
+      }
+    },
+    "C5+C6": {
+      "ExtraTrees": {
+        "MAE": 0.07305936386952491,
+        "delta_MAE": -0.0005456333811791614,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.054548853799551926,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09553641181163501,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.1155838788616145,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05280959482567275,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.09065178221766415,
+        "delta_MAE": -0.01999429901064835,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.08578471448612696,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09656179303453075,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.12011329304608723,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.07662249134698651,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 22,
+        "unavailable": [
+          "MFA_Dim",
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ]
+      }
+    },
+    "C6": {
+      "ExtraTrees": {
+        "MAE": 0.07379325311466597,
+        "delta_MAE": -0.001279522626320223,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05693508830581346,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09426388181112975,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11330813948432952,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05497664055768334,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.09055275196087893,
+        "delta_MAE": -0.019895268753863132,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.08667100823691841,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.0952662979114024,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.12378700786251433,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.07472691581724301,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 17,
+        "unavailable": [
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ]
+      }
+    },
+    "IND_BoxCounting": {
+      "ExtraTrees": {
+        "MAE": 0.0704747598219944,
+        "delta_MAE": 0.00203897066635135,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05416724728008137,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09027673933717449,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.104733047075611,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05416128970122457,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.0714932992585281,
+        "delta_MAE": -0.0008358160515122975,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06030015126972239,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08508497895922075,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.1104050833671499,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05296387825442249,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_CorrelationD2": {
+      "ExtraTrees": {
+        "MAE": 0.07127129639086797,
+        "delta_MAE": 0.0012424340974777764,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.054582139899624106,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09153670070166413,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10412226787646861,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.055627976635820066,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07511441380217189,
+        "delta_MAE": -0.004456930595156089,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06805573308349172,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.0836856689605692,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10834484114945261,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05929040077965722,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_DFA_Dim": {
+      "ExtraTrees": {
+        "MAE": 0.07227861422412304,
+        "delta_MAE": 0.0002351162642227067,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05360590334870888,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09495262028712596,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.1030801641456938,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05761120949956552,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07107526871601576,
+        "delta_MAE": -0.00041778550899995714,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06122209893472075,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08303983202187394,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11195698534851783,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05160778460530045,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_FisherInfo": {
+      "ExtraTrees": {
+        "MAE": 0.07151715416351584,
+        "delta_MAE": 0.000996576324829912,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05766516138141139,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08833743111321413,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10618785051833997,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05500729875645677,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.0702446753609073,
+        "delta_MAE": 0.00041280784610850385,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06382150982462886,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.07804423351210253,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10903125913672884,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05177487356289702,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_GraphDimension": {
+      "ExtraTrees": {
+        "MAE": 0.07389404872906405,
+        "delta_MAE": -0.001380318240718298,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05838107668805638,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.0927312290645734,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11014301010705348,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.056632638549069095,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07140451985384541,
+        "delta_MAE": -0.0007470366468296102,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06234526954122024,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08240503809060454,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11069066686996303,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.0526968307985513,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_Higuchi": {
+      "ExtraTrees": {
+        "MAE": 0.07094288140247965,
+        "delta_MAE": 0.001570849085866105,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.054266352059544,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09119295274747295,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10537405134801807,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.054547086190318485,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07075054815715687,
+        "delta_MAE": -9.306495014106686e-05,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.059877187811609583,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08395391429103564,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10956417951512218,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05226786655812573,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_Hurst": {
+      "ExtraTrees": {
+        "MAE": 0.07210729355598658,
+        "delta_MAE": 0.0004064369323591721,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05391863478711977,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09419352206103918,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10222689609129469,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.057764625682030356,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07107526871601576,
+        "delta_MAE": -0.00041778550899995714,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06122209893472075,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08303983202187394,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11195698534851783,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05160778460530045,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_HurstRS_Raw": {
+      "ExtraTrees": {
+        "MAE": 0.07175873651799096,
+        "delta_MAE": 0.000754993970354792,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.055067366000733135,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09202682928894691,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10480639685501494,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.056021755405122414,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07174896776368707,
+        "delta_MAE": -0.0010914845566712683,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.0618593410972714,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08375780014433472,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11043602581576048,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05332655916746167,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_InformationD1": {
+      "ExtraTrees": {
+        "MAE": 0.07191663936913102,
+        "delta_MAE": 0.0005970911192147293,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05441685957802484,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09316637197261705,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.1063402398192281,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.055524448678608576,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07265743674063783,
+        "delta_MAE": -0.001999953533622034,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06391748131591686,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.0832702397563704,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10882974253056085,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05543252922162685,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_Katz": {
+      "ExtraTrees": {
+        "MAE": 0.07176383299001865,
+        "delta_MAE": 0.0007498974983271012,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05429652377243743,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09297413703993877,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10506194988415365,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.055907586849954394,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07088805033529105,
+        "delta_MAE": -0.0002305671282752525,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06022008272709041,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08384201100239179,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10913499662764334,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05267521876750424,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_LZ76_Witness": {
+      "ExtraTrees": {
+        "MAE": 0.07094467696475829,
+        "delta_MAE": 0.0015690535235874659,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.051130406962418405,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09500486196759958,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10417756528132287,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.0551194920521085,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.06935468681430983,
+        "delta_MAE": 0.0013027963927059738,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.056460467825530804,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08501195272925578,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10588740893298547,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05195815247208333,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_LevinaBickel": {
+      "ExtraTrees": {
+        "MAE": 0.06998238862415812,
+        "delta_MAE": 0.0025313418641876306,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.051249148487181574,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.0927298945047725,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10526620257746648,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05318057245591604,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07038373880989815,
+        "delta_MAE": 0.00027374439711765064,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06064466653108441,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.0822097551484577,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10483843290942023,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.053976741619649535,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_LocalPCA": {
+      "ExtraTrees": {
+        "MAE": 0.0719941316741213,
+        "delta_MAE": 0.0005195988142244479,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05433002826459874,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09344340009997011,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10708603267051524,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05528370262821942,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.06983413867351641,
+        "delta_MAE": 0.0008233445334993872,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05915640056172832,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08279996352354477,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.1083829717666025,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05147755148633252,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_MFA_Dim": {
+      "ExtraTrees": {
+        "MAE": 0.07251373048834575,
+        "delta_MAE": 0.0,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.056394698691434604,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09208684052745213,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10840949737867325,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05542050815961837,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.0706574832070158,
+        "delta_MAE": 0.0,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.059768193467620814,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08388019217628111,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10942550553997996,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.052196520191318554,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 10,
+        "unavailable": [
+          "MFA_Dim"
+        ]
+      }
+    },
+    "IND_MaxLyapunov": {
+      "ExtraTrees": {
+        "MAE": 0.07251373048834575,
+        "delta_MAE": 0.0,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.056394698691434604,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09208684052745213,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10840949737867325,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05542050815961837,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.0706574832070158,
+        "delta_MAE": 0.0,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.059768193467620814,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08388019217628111,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10942550553997996,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.052196520191318554,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 10,
+        "unavailable": [
+          "MaxLyapunov"
+        ]
+      }
+    },
+    "IND_MultifractalDeltaAlpha": {
+      "ExtraTrees": {
+        "MAE": 0.07251373048834575,
+        "delta_MAE": 0.0,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.056394698691434604,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09208684052745213,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10840949737867325,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05542050815961837,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.0706574832070158,
+        "delta_MAE": 0.0,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.059768193467620814,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08388019217628111,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10942550553997996,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.052196520191318554,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 10,
+        "unavailable": [
+          "MultifractalDeltaAlpha"
+        ]
+      }
+    },
+    "IND_PCAIntrinsic95": {
+      "ExtraTrees": {
+        "MAE": 0.07130054600444904,
+        "delta_MAE": 0.0012131844838967065,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.053864849965918844,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09247246262266429,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.1064385715315245,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.054568152896317876,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07090433640677489,
+        "delta_MAE": -0.0002468531997590895,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06068535014100168,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08331310544378523,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10818011141471531,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05315396735537471,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_PermutationEntropy": {
+      "ExtraTrees": {
+        "MAE": 0.07085253288075681,
+        "delta_MAE": 0.0016611976075889406,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05438748047577305,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09084581080109423,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10332241621126541,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.055390683675752714,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07060644794535004,
+        "delta_MAE": 5.103526166576333e-05,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05952045318603143,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08406801301023689,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10969233942184613,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.051994118670828086,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_Petrosian": {
+      "ExtraTrees": {
+        "MAE": 0.07139754435615228,
+        "delta_MAE": 0.0011161861321934696,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05452009069239387,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.0918915952335732,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10424811931258757,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05575441342451644,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07083766380572812,
+        "delta_MAE": -0.00018018059871231784,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06021060486047463,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08374194966782168,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10885202702259981,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05273558608340829,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_SampleEn": {
+      "ExtraTrees": {
+        "MAE": 0.07340961813829477,
+        "delta_MAE": -0.0008958876499490231,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05461117144906343,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09623630340379004,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11241615521716253,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05483507667216731,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07513296959275699,
+        "delta_MAE": -0.00447548638574119,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06524839231488154,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08713567057303433,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11873074319388015,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05437212502079358,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_Sevcik": {
+      "ExtraTrees": {
+        "MAE": 0.07136919173092214,
+        "delta_MAE": 0.0011445387574236104,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05438661405678561,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09199089319237362,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10680569876040469,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.054494664574025665,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07096431341355061,
+        "delta_MAE": -0.0003068302065348111,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.060159346369827504,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.0840846305380715,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10988045233413284,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05243281868946381,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_SingularityFmax": {
+      "ExtraTrees": {
+        "MAE": 0.07251373048834575,
+        "delta_MAE": 0.0,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.056394698691434604,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09208684052745213,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10840949737867325,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05542050815961837,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.0706574832070158,
+        "delta_MAE": 0.0,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.059768193467620814,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08388019217628111,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10942550553997996,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.052196520191318554,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 10,
+        "unavailable": [
+          "SingularityFmax"
+        ]
+      }
+    },
+    "IND_SpectralBeta": {
+      "ExtraTrees": {
+        "MAE": 0.07213859470218503,
+        "delta_MAE": 0.0003751357861607185,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05471176282383089,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09329974769732939,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.1077292776462444,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05519065044310917,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.0726883078212665,
+        "delta_MAE": -0.0020308246142507064,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06375956627556759,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08353035112675804,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11344089035419853,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05328231613891793,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_SpectralDimension": {
+      "ExtraTrees": {
+        "MAE": 0.06950550801035636,
+        "delta_MAE": 0.003008222477989389,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.054467711910744974,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.0877656889884559,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10077854221625519,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.054613586959928344,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07246247274993935,
+        "delta_MAE": -0.0018049895429235463,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05938382763341572,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08834368467714658,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10810349031899306,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.0554905596218185,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_SpectralDimensionBruteInfo": {
+      "ExtraTrees": {
+        "MAE": 0.07043526534911562,
+        "delta_MAE": 0.002078465139230129,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05311059942744274,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09147235968257557,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10397754158376796,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05446275285642404,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.0726883078212665,
+        "delta_MAE": -0.0020308246142507064,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06375956627556759,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08353035112675802,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11344089035419855,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05328231613891792,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_SpectralR2": {
+      "ExtraTrees": {
+        "MAE": 0.07181171924048312,
+        "delta_MAE": 0.0007020112478626356,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05470680688046438,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.092581969963363,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10668312859267019,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05520628621563212,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07317626890152448,
+        "delta_MAE": -0.0025187856945086823,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06285941207778892,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.0857038807589177,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10819535102419872,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05650051550977488,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_SpectralRegime": {
+      "ExtraTrees": {
+        "MAE": 0.07019589882894496,
+        "delta_MAE": 0.0023178316594007903,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05552053970106197,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08801597776994576,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10394374120210852,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05412549769886709,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07475139372934521,
+        "delta_MAE": -0.004093910522329408,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.06144704749686042,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09090667129736243,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10822776413084631,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05881026496672562,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 10,
+        "unavailable": []
+      }
+    },
+    "IND_TwoNN": {
+      "ExtraTrees": {
+        "MAE": 0.07014242974782424,
+        "delta_MAE": 0.002371300740521512,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05406937315021014,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08965971275921283,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10294226486390809,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05452346064492719,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.06973911748579263,
+        "delta_MAE": 0.0009183657212231688,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.05880796121144337,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.0830126643903596,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.11146237418616116,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.04987090000942668,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    },
+    "IND_VisibilityGraph": {
+      "ExtraTrees": {
+        "MAE": 0.07209637080750769,
+        "delta_MAE": 0.00041735968083805863,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.0548972573424244,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.09298100858653739,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10469457844341894,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.0565734147904071,
+            "n": 42
+          }
+        }
+      },
+      "Ridge": {
+        "MAE": 0.07039328642022208,
+        "delta_MAE": 0.0002641967867937217,
+        "stratified": {
+          "condition=SCR": {
+            "MAE": 0.058693221324941425,
+            "n": 34
+          },
+          "condition=SH": {
+            "MAE": 0.08460050832163434,
+            "n": 28
+          },
+          "culture=5": {
+            "MAE": 0.10711961929794848,
+            "n": 20
+          },
+          "culture=6": {
+            "MAE": 0.05290455647844763,
+            "n": 42
+          }
+        }
+      },
+      "design": {
+        "categorical_retained": 1,
+        "clipped_held_values": 0,
+        "constant": [
+          "dt",
+          "target_time"
+        ],
+        "numeric_retained": 11,
+        "unavailable": []
+      }
+    }
+  },
+  "core_sha256": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be",
+  "count_condition_culture": {
+    "(1, 'SCR')": 7,
+    "(1, 'SH')": 13,
+    "(2, 'SCR')": 5,
+    "(2, 'SH')": 12,
+    "(3, 'SCR')": 7,
+    "(3, 'SH')": 12,
+    "(4, 'SCR')": 8,
+    "(4, 'SH')": 6,
+    "(5, 'SCR')": 14,
+    "(5, 'SH')": 6,
+    "(6, 'SCR')": 20,
+    "(6, 'SH')": 22
+  },
+  "held_cultures": [
+    5,
+    6
+  ],
+  "held_spines": 62,
+  "independent_geometry_validated": false,
+  "inverse_sensitivity": {
+    "rational": {
+      "gain_within_2pct": 2,
+      "half_ratio_above_2_near": 0,
+      "maximum_half_ratio_near": 1.895177022663516,
+      "median_gain_difference": 0.2657668302771734,
+      "median_half_ratio_near": 1.6448092200882458,
+      "qualified_positive_pairs": 61
+    },
+    "stretch": {
+      "gain_within_2pct": 1,
+      "half_ratio_above_2_near": 0,
+      "maximum_half_ratio_near": 1.013982951677145,
+      "median_gain_difference": 0.25634087738585754,
+      "median_half_ratio_near": 1.013982951677145,
+      "qualified_positive_pairs": 61
+    }
+  },
+  "joint_apparent_family_subsets": [
+    "C5",
+    "C2+C5"
+  ],
+  "original_rows": 8840,
+  "physical_direct": {
+    "median5": {
+      "MAE": 0.06365809467741936,
+      "by_culture": {
+        "5": 0.0946138327,
+        "6": 0.04891726704761904
+      },
+      "n": 62
+    },
+    "mono": {
+      "MAE": 0.08114301833034408,
+      "by_culture": {
+        "5": 0.11149821316532024,
+        "6": 0.06668816364702211
+      },
+      "n": 62
+    },
+    "rational": {
+      "MAE": 0.08751946842719348,
+      "by_culture": {
+        "5": 0.11772470414051858,
+        "6": 0.07313602284941963
+      },
+      "n": 62
+    },
+    "stretch": {
+      "MAE": 0.09284451415956724,
+      "by_culture": {
+        "5": 0.13257636218544075,
+        "6": 0.0739245865281989
+      },
+      "n": 62
+    }
+  },
+  "protocol_sha256": "1fae01bdf6532fb74f21f621d2ce3a1eb7cbc2cf6456613cbbafe240a921fd85",
+  "qualified_spines": 132,
+  "reference4_tested": false,
+  "refusals": {
+    "published_initial_threshold": 4
+  },
+  "requested_fields": 3828,
+  "s116_code_sha256": "d7c448159aa7f82fc566333896c6ac003342fb8f71b7ea2e5d96be661ae0d7dd",
+  "source_sha256": "3bfa22dd23cad9f3d39c8eec7373dca8a86344881b70d1bf6cbf5667af5180ff",
+  "train_cultures": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "train_spines": 70
+}

@@ -1,0 +1,304 @@
+{
+  "candidate_sha256": "4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+  "checks": 28,
+  "coordinate_count": 91,
+  "cutoffs": {
+    "100": {
+      "independent_probes": {
+        "compatible": [
+          "FILTER",
+          "PHYS",
+          "SHAM",
+          "TRANSPORT"
+        ],
+        "questions": {
+          "instrument_filter": [
+            "no",
+            "yes"
+          ],
+          "mechanism": [
+            "FILTER",
+            "PHYS",
+            "SHAM",
+            "TRANSPORT"
+          ],
+          "physical_slowing": [
+            "no",
+            "yes"
+          ],
+          "transport_shift": [
+            "no",
+            "yes"
+          ]
+        },
+        "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+      },
+      "macro": {
+        "compatible": [
+          "FILTER",
+          "PHYS"
+        ],
+        "questions": {
+          "instrument_filter": [
+            "no",
+            "yes"
+          ],
+          "mechanism": [
+            "FILTER",
+            "PHYS"
+          ],
+          "physical_slowing": [
+            "no",
+            "yes"
+          ],
+          "transport_shift": [
+            "no"
+          ]
+        },
+        "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+      },
+      "meso": {
+        "compatible": [
+          "FILTER",
+          "PHYS"
+        ],
+        "questions": {
+          "instrument_filter": [
+            "no",
+            "yes"
+          ],
+          "mechanism": [
+            "FILTER",
+            "PHYS"
+          ],
+          "physical_slowing": [
+            "no",
+            "yes"
+          ],
+          "transport_shift": [
+            "no"
+          ]
+        },
+        "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+      },
+      "micro": {
+        "compatible": [
+          "FILTER",
+          "PHYS"
+        ],
+        "questions": {
+          "instrument_filter": [
+            "no",
+            "yes"
+          ],
+          "mechanism": [
+            "FILTER",
+            "PHYS"
+          ],
+          "physical_slowing": [
+            "no",
+            "yes"
+          ],
+          "transport_shift": [
+            "no"
+          ]
+        },
+        "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+      },
+      "roles_after": {
+        "compatible": [
+          "FILTER",
+          "PHYS"
+        ],
+        "questions": {
+          "instrument_filter": [
+            "no",
+            "yes"
+          ],
+          "mechanism": [
+            "FILTER",
+            "PHYS"
+          ],
+          "physical_slowing": [
+            "no",
+            "yes"
+          ],
+          "transport_shift": [
+            "no"
+          ]
+        },
+        "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+      },
+      "roles_before": {
+        "compatible": [
+          "FILTER",
+          "PHYS"
+        ],
+        "questions": {
+          "instrument_filter": [
+            "no",
+            "yes"
+          ],
+          "mechanism": [
+            "FILTER",
+            "PHYS"
+          ],
+          "physical_slowing": [
+            "no",
+            "yes"
+          ],
+          "transport_shift": [
+            "no"
+          ]
+        },
+        "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+      }
+    },
+    "200": {
+      "independent_probes": {
+        "compatible": [
+          "PHYS"
+        ],
+        "questions": {
+          "instrument_filter": [
+            "no"
+          ],
+          "mechanism": [
+            "PHYS"
+          ],
+          "physical_slowing": [
+            "yes"
+          ],
+          "transport_shift": [
+            "no"
+          ]
+        },
+        "status": "CONDITIONAL_SINGLETON_NOT_CERTIFIED"
+      },
+      "macro": {
+        "compatible": [
+          "FILTER",
+          "PHYS"
+        ],
+        "questions": {
+          "instrument_filter": [
+            "no",
+            "yes"
+          ],
+          "mechanism": [
+            "FILTER",
+            "PHYS"
+          ],
+          "physical_slowing": [
+            "no",
+            "yes"
+          ],
+          "transport_shift": [
+            "no"
+          ]
+        },
+        "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+      },
+      "meso": {
+        "compatible": [
+          "FILTER",
+          "PHYS"
+        ],
+        "questions": {
+          "instrument_filter": [
+            "no",
+            "yes"
+          ],
+          "mechanism": [
+            "FILTER",
+            "PHYS"
+          ],
+          "physical_slowing": [
+            "no",
+            "yes"
+          ],
+          "transport_shift": [
+            "no"
+          ]
+        },
+        "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+      },
+      "micro": {
+        "compatible": [
+          "FILTER",
+          "PHYS"
+        ],
+        "questions": {
+          "instrument_filter": [
+            "no",
+            "yes"
+          ],
+          "mechanism": [
+            "FILTER",
+            "PHYS"
+          ],
+          "physical_slowing": [
+            "no",
+            "yes"
+          ],
+          "transport_shift": [
+            "no"
+          ]
+        },
+        "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+      },
+      "roles_after": {
+        "compatible": [
+          "PHYS"
+        ],
+        "questions": {
+          "instrument_filter": [
+            "no"
+          ],
+          "mechanism": [
+            "PHYS"
+          ],
+          "physical_slowing": [
+            "yes"
+          ],
+          "transport_shift": [
+            "no"
+          ]
+        },
+        "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+      },
+      "roles_before": {
+        "compatible": [
+          "FILTER",
+          "PHYS"
+        ],
+        "questions": {
+          "instrument_filter": [
+            "no",
+            "yes"
+          ],
+          "mechanism": [
+            "FILTER",
+            "PHYS"
+          ],
+          "physical_slowing": [
+            "no",
+            "yes"
+          ],
+          "transport_shift": [
+            "no"
+          ]
+        },
+        "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+      }
+    }
+  },
+  "historical_fields_per_level": 29,
+  "questions": [
+    "mechanism",
+    "physical_slowing",
+    "instrument_filter",
+    "transport_shift"
+  ],
+  "scope": "SOFTWARE_FIXTURE_ONLY_SAME_SYNTHETIC_GROUP"
+}

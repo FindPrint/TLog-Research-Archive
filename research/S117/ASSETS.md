@@ -1,0 +1,3 @@
+# S117 — Archives
+
+[Rapport](README_S117.md) · [ZIP public](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s117-multilevel-inverse-evidence/S117_Multilevel_Inverse_Public.zip) — 3454839 octets, 103 entrées, SHA256 `75f64ecd5ccb33095571b574e7045e24983c67d17d38e5214bef86b0b9b4968b`. [Monolithe V3.6.0 .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s117-multilevel-inverse-evidence/TLog_V3_6_0_Universel_Candidate.py) — SHA256 `4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a`. Le ZIP inclut les mesures synthétiques B, le design synthétique C et les cellules détaillées F, gardés hors de l’arbre Git pour préserver la légèreté. Aucune donnée tierce brute redistribuée.

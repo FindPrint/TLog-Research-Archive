@@ -1,0 +1,5144 @@
+{
+  "acquisition_candidates": [
+    "control:C_independent",
+    "target:W_width"
+  ],
+  "catalog": {
+    "available_at_exclusive": 0,
+    "frozen_before_observation_declared": false,
+    "hypotheses": [
+      {
+        "id": "PHYS",
+        "labels": {
+          "instrument_filter": "no",
+          "mechanism": "PHYS",
+          "physical_slowing": "yes",
+          "transport_shift": "no"
+        },
+        "predictions": {
+          "axis:cadence": {
+            "bounds": [
+              0.125,
+              0.125
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "control:B_slope": {
+            "bounds": [
+              -0.011956634249876934,
+              -0.011956634249876934
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "control:C_independent": {
+            "bounds": [
+              -0.011757226191118967,
+              -0.011757226191118967
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:BoxCounting": {
+            "bounds": [
+              1.1250522397646483,
+              1.1250522397646483
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:CorrelationD2": {
+            "bounds": [
+              1.1420091206683372,
+              1.1420091206683372
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:DFA_Dim": {
+            "bounds": [
+              1.2293952902906573,
+              1.2293952902906573
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:FisherInfo": {
+            "bounds": [
+              0.03772450771066414,
+              0.03772450771066414
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:GraphDimension": {
+            "bounds": [
+              0.8731785145172729,
+              0.8731785145172729
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Higuchi": {
+            "bounds": [
+              1.3582165217058206,
+              1.3582165217058206
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Hurst": {
+            "bounds": [
+              0.7706047097093427,
+              0.7706047097093427
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:HurstRS_Raw": {
+            "bounds": [
+              1.0710466633806135,
+              1.0710466633806135
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:InformationD1": {
+            "bounds": [
+              1.034954471457311,
+              1.034954471457311
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Katz": {
+            "bounds": [
+              1.0001572055505223,
+              1.0001572055505223
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:LZ76_Witness": {
+            "bounds": [
+              0.087890625,
+              0.087890625
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:LevinaBickel": {
+            "bounds": [
+              2.5905839276186953,
+              2.5905839276186953
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:LocalPCA": {
+            "bounds": [
+              5.0,
+              5.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:MFA_Dim": {
+            "bounds": [
+              1.0,
+              1.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:MaxLyapunov": {
+            "bounds": [
+              -0.009427447614830768,
+              -0.009427447614830768
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:MultifractalDeltaAlpha": {
+            "bounds": [
+              0.2922644746148966,
+              0.2922644746148966
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:PCAIntrinsic95": {
+            "bounds": [
+              0.951488210968064,
+              0.951488210968064
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:PermutationEntropy": {
+            "bounds": [
+              0.9717665373548314,
+              0.9717665373548314
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Petrosian": {
+            "bounds": [
+              1.0366653372989403,
+              1.0366653372989403
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SampleEn": {
+            "bounds": [
+              0.0728920022680316,
+              0.0728920022680316
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Sevcik": {
+            "bounds": [
+              1.2068351835098718,
+              1.2068351835098718
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SingularityFmax": {
+            "bounds": [
+              1.001818281922235,
+              1.001818281922235
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SpectralBeta": {
+            "bounds": [
+              0.11733924779736819,
+              0.11733924779736819
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SpectralDimension": {
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "not_established"
+          },
+          "macro:flux_A:SpectralDimensionBruteInfo": {
+            "bounds": [
+              2.441330376101316,
+              2.441330376101316
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SpectralR2": {
+            "bounds": [
+              0.004237344859095993,
+              0.004237344859095993
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SpectralRegime": {
+            "categories": [
+              "nonqualified_spectrum"
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:TwoNN": {
+            "bounds": [
+              4.753329902044173,
+              4.753329902044173
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:VisibilityGraph": {
+            "bounds": [
+              1.0033904380996357,
+              1.0033904380996357
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:BoxCounting": {
+            "bounds": [
+              1.0957855091160424,
+              1.0957855091160424
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:CorrelationD2": {
+            "bounds": [
+              1.1976059063741844,
+              1.1976059063741844
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:DFA_Dim": {
+            "bounds": [
+              1.1462744712862694,
+              1.1462744712862694
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:FisherInfo": {
+            "bounds": [
+              0.04119607509961236,
+              0.04119607509961236
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:GraphDimension": {
+            "bounds": [
+              0.9246902671543739,
+              0.9246902671543739
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Higuchi": {
+            "bounds": [
+              1.2402291711565347,
+              1.2402291711565347
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Hurst": {
+            "bounds": [
+              0.8537255287137306,
+              0.8537255287137306
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:HurstRS_Raw": {
+            "bounds": [
+              1.0542836376213944,
+              1.0542836376213944
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:InformationD1": {
+            "bounds": [
+              1.1221483076847252,
+              1.1221483076847252
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Katz": {
+            "bounds": [
+              1.000233418513378,
+              1.000233418513378
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:LZ76_Witness": {
+            "bounds": [
+              0.15625,
+              0.15625
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:LevinaBickel": {
+            "bounds": [
+              3.124401598699546,
+              3.124401598699546
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:LocalPCA": {
+            "bounds": [
+              4.0,
+              4.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:MFA_Dim": {
+            "bounds": [
+              1.0,
+              1.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:MaxLyapunov": {
+            "bounds": [
+              -0.008266910752198545,
+              -0.008266910752198545
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:MultifractalDeltaAlpha": {
+            "bounds": [
+              0.4668323529119398,
+              0.4668323529119398
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:PCAIntrinsic95": {
+            "bounds": [
+              0.9521515685765379,
+              0.9521515685765379
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:PermutationEntropy": {
+            "bounds": [
+              0.9351654384335313,
+              0.9351654384335313
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Petrosian": {
+            "bounds": [
+              1.0387305932900703,
+              1.0387305932900703
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SampleEn": {
+            "bounds": [
+              0.07734857479521674,
+              0.07734857479521674
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Sevcik": {
+            "bounds": [
+              1.1657990204099347,
+              1.1657990204099347
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SingularityFmax": {
+            "bounds": [
+              0.9781699883154582,
+              0.9781699883154582
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SpectralBeta": {
+            "bounds": [
+              -0.0446268352286723,
+              -0.0446268352286723
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SpectralDimension": {
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "not_established"
+          },
+          "meso:flux_A:SpectralDimensionBruteInfo": {
+            "bounds": [
+              2.522313417614336,
+              2.522313417614336
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SpectralR2": {
+            "bounds": [
+              0.0005417770485017792,
+              0.0005417770485017792
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SpectralRegime": {
+            "categories": [
+              "nonqualified_spectrum"
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:TwoNN": {
+            "bounds": [
+              5.910159290327638,
+              5.910159290327638
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:VisibilityGraph": {
+            "bounds": [
+              0.9975127852268253,
+              0.9975127852268253
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:BoxCounting": {
+            "bounds": [
+              1.0613138172708576,
+              1.0613138172708576
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:CorrelationD2": {
+            "bounds": [
+              1.458341800361424,
+              1.458341800361424
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:DFA_Dim": {
+            "bounds": [
+              1.0860428053753615,
+              1.0860428053753615
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:FisherInfo": {
+            "bounds": [
+              0.042766903972445425,
+              0.042766903972445425
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:GraphDimension": {
+            "bounds": [
+              0.924659030554681,
+              0.924659030554681
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Higuchi": {
+            "bounds": [
+              1.2217837252935273,
+              1.2217837252935273
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Hurst": {
+            "bounds": [
+              0.9139571946246385,
+              0.9139571946246385
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:HurstRS_Raw": {
+            "bounds": [
+              1.0276538095197,
+              1.0276538095197
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:InformationD1": {
+            "bounds": [
+              1.2223380620152429,
+              1.2223380620152429
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Katz": {
+            "bounds": [
+              1.0004172606612183,
+              1.0004172606612183
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:LZ76_Witness": {
+            "bounds": [
+              0.21875,
+              0.21875
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:LevinaBickel": {
+            "bounds": [
+              2.8919935476066407,
+              2.8919935476066407
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:LocalPCA": {
+            "bounds": [
+              3.0,
+              3.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:MFA_Dim": {
+            "bounds": [
+              1.0,
+              1.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:MaxLyapunov": {
+            "bounds": [
+              -0.01691760275772842,
+              -0.01691760275772842
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:MultifractalDeltaAlpha": {
+            "bounds": [
+              0.6138384742514278,
+              0.6138384742514278
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:PCAIntrinsic95": {
+            "bounds": [
+              0.9534951592824342,
+              0.9534951592824342
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:PermutationEntropy": {
+            "bounds": [
+              0.866318800306739,
+              0.866318800306739
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Petrosian": {
+            "bounds": [
+              1.0390434539344486,
+              1.0390434539344486
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SampleEn": {
+            "bounds": [
+              0.11950866162385328,
+              0.11950866162385328
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Sevcik": {
+            "bounds": [
+              1.1376630516772055,
+              1.1376630516772055
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SingularityFmax": {
+            "bounds": [
+              0.9558994358994313,
+              0.9558994358994313
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SpectralBeta": {
+            "bounds": [
+              0.27364816519973073,
+              0.27364816519973073
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SpectralDimension": {
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "not_established"
+          },
+          "micro:flux_A:SpectralDimensionBruteInfo": {
+            "bounds": [
+              2.3631759174001346,
+              2.3631759174001346
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SpectralR2": {
+            "bounds": [
+              0.021608317252560627,
+              0.021608317252560627
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SpectralRegime": {
+            "categories": [
+              "nonqualified_spectrum"
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:TwoNN": {
+            "bounds": [
+              6.4279443686491575,
+              6.4279443686491575
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:VisibilityGraph": {
+            "bounds": [
+              0.8821985892959934,
+              0.8821985892959934
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "target:W_width": {
+            "bounds": [
+              0.29739617890246856,
+              0.29739617890246856
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "FILTER",
+        "labels": {
+          "instrument_filter": "yes",
+          "mechanism": "FILTER",
+          "physical_slowing": "no",
+          "transport_shift": "no"
+        },
+        "predictions": {
+          "axis:cadence": {
+            "bounds": [
+              0.125,
+              0.125
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "control:B_slope": {
+            "bounds": [
+              -0.011956634249876934,
+              -0.011956634249876934
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "control:C_independent": {
+            "bounds": [
+              -0.047186395767935936,
+              -0.047186395767935936
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:BoxCounting": {
+            "bounds": [
+              1.1250522397646483,
+              1.1250522397646483
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:CorrelationD2": {
+            "bounds": [
+              1.1420091206683372,
+              1.1420091206683372
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:DFA_Dim": {
+            "bounds": [
+              1.2293952902906573,
+              1.2293952902906573
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:FisherInfo": {
+            "bounds": [
+              0.03772450771066414,
+              0.03772450771066414
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:GraphDimension": {
+            "bounds": [
+              0.8731785145172729,
+              0.8731785145172729
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Higuchi": {
+            "bounds": [
+              1.3582165217058206,
+              1.3582165217058206
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Hurst": {
+            "bounds": [
+              0.7706047097093427,
+              0.7706047097093427
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:HurstRS_Raw": {
+            "bounds": [
+              1.0710466633806135,
+              1.0710466633806135
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:InformationD1": {
+            "bounds": [
+              1.034954471457311,
+              1.034954471457311
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Katz": {
+            "bounds": [
+              1.0001572055505223,
+              1.0001572055505223
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:LZ76_Witness": {
+            "bounds": [
+              0.087890625,
+              0.087890625
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:LevinaBickel": {
+            "bounds": [
+              2.5905839276186953,
+              2.5905839276186953
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:LocalPCA": {
+            "bounds": [
+              5.0,
+              5.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:MFA_Dim": {
+            "bounds": [
+              1.0,
+              1.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:MaxLyapunov": {
+            "bounds": [
+              -0.009427447614830768,
+              -0.009427447614830768
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:MultifractalDeltaAlpha": {
+            "bounds": [
+              0.2922644746148966,
+              0.2922644746148966
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:PCAIntrinsic95": {
+            "bounds": [
+              0.951488210968064,
+              0.951488210968064
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:PermutationEntropy": {
+            "bounds": [
+              0.9717665373548314,
+              0.9717665373548314
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Petrosian": {
+            "bounds": [
+              1.0366653372989403,
+              1.0366653372989403
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SampleEn": {
+            "bounds": [
+              0.0728920022680316,
+              0.0728920022680316
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Sevcik": {
+            "bounds": [
+              1.2068351835098718,
+              1.2068351835098718
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SingularityFmax": {
+            "bounds": [
+              1.001818281922235,
+              1.001818281922235
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SpectralBeta": {
+            "bounds": [
+              0.11733924779736819,
+              0.11733924779736819
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SpectralDimension": {
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "not_established"
+          },
+          "macro:flux_A:SpectralDimensionBruteInfo": {
+            "bounds": [
+              2.441330376101316,
+              2.441330376101316
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SpectralR2": {
+            "bounds": [
+              0.004237344859095993,
+              0.004237344859095993
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SpectralRegime": {
+            "categories": [
+              "nonqualified_spectrum"
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:TwoNN": {
+            "bounds": [
+              4.753329902044173,
+              4.753329902044173
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:VisibilityGraph": {
+            "bounds": [
+              1.0033904380996357,
+              1.0033904380996357
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:BoxCounting": {
+            "bounds": [
+              1.0957855091160424,
+              1.0957855091160424
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:CorrelationD2": {
+            "bounds": [
+              1.1976059063741844,
+              1.1976059063741844
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:DFA_Dim": {
+            "bounds": [
+              1.1462744712862694,
+              1.1462744712862694
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:FisherInfo": {
+            "bounds": [
+              0.04119607509961236,
+              0.04119607509961236
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:GraphDimension": {
+            "bounds": [
+              0.9246902671543739,
+              0.9246902671543739
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Higuchi": {
+            "bounds": [
+              1.2402291711565347,
+              1.2402291711565347
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Hurst": {
+            "bounds": [
+              0.8537255287137306,
+              0.8537255287137306
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:HurstRS_Raw": {
+            "bounds": [
+              1.0542836376213944,
+              1.0542836376213944
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:InformationD1": {
+            "bounds": [
+              1.1221483076847252,
+              1.1221483076847252
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Katz": {
+            "bounds": [
+              1.000233418513378,
+              1.000233418513378
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:LZ76_Witness": {
+            "bounds": [
+              0.15625,
+              0.15625
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:LevinaBickel": {
+            "bounds": [
+              3.124401598699546,
+              3.124401598699546
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:LocalPCA": {
+            "bounds": [
+              4.0,
+              4.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:MFA_Dim": {
+            "bounds": [
+              1.0,
+              1.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:MaxLyapunov": {
+            "bounds": [
+              -0.008266910752198545,
+              -0.008266910752198545
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:MultifractalDeltaAlpha": {
+            "bounds": [
+              0.4668323529119398,
+              0.4668323529119398
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:PCAIntrinsic95": {
+            "bounds": [
+              0.9521515685765379,
+              0.9521515685765379
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:PermutationEntropy": {
+            "bounds": [
+              0.9351654384335313,
+              0.9351654384335313
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Petrosian": {
+            "bounds": [
+              1.0387305932900703,
+              1.0387305932900703
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SampleEn": {
+            "bounds": [
+              0.07734857479521674,
+              0.07734857479521674
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Sevcik": {
+            "bounds": [
+              1.1657990204099347,
+              1.1657990204099347
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SingularityFmax": {
+            "bounds": [
+              0.9781699883154582,
+              0.9781699883154582
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SpectralBeta": {
+            "bounds": [
+              -0.0446268352286723,
+              -0.0446268352286723
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SpectralDimension": {
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "not_established"
+          },
+          "meso:flux_A:SpectralDimensionBruteInfo": {
+            "bounds": [
+              2.522313417614336,
+              2.522313417614336
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SpectralR2": {
+            "bounds": [
+              0.0005417770485017792,
+              0.0005417770485017792
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SpectralRegime": {
+            "categories": [
+              "nonqualified_spectrum"
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:TwoNN": {
+            "bounds": [
+              5.910159290327638,
+              5.910159290327638
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:VisibilityGraph": {
+            "bounds": [
+              0.9975127852268253,
+              0.9975127852268253
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:BoxCounting": {
+            "bounds": [
+              1.0613138172708576,
+              1.0613138172708576
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:CorrelationD2": {
+            "bounds": [
+              1.458341800361424,
+              1.458341800361424
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:DFA_Dim": {
+            "bounds": [
+              1.0860428053753615,
+              1.0860428053753615
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:FisherInfo": {
+            "bounds": [
+              0.042766903972445425,
+              0.042766903972445425
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:GraphDimension": {
+            "bounds": [
+              0.924659030554681,
+              0.924659030554681
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Higuchi": {
+            "bounds": [
+              1.2217837252935273,
+              1.2217837252935273
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Hurst": {
+            "bounds": [
+              0.9139571946246385,
+              0.9139571946246385
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:HurstRS_Raw": {
+            "bounds": [
+              1.0276538095197,
+              1.0276538095197
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:InformationD1": {
+            "bounds": [
+              1.2223380620152429,
+              1.2223380620152429
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Katz": {
+            "bounds": [
+              1.0004172606612183,
+              1.0004172606612183
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:LZ76_Witness": {
+            "bounds": [
+              0.21875,
+              0.21875
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:LevinaBickel": {
+            "bounds": [
+              2.8919935476066407,
+              2.8919935476066407
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:LocalPCA": {
+            "bounds": [
+              3.0,
+              3.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:MFA_Dim": {
+            "bounds": [
+              1.0,
+              1.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:MaxLyapunov": {
+            "bounds": [
+              -0.01691760275772842,
+              -0.01691760275772842
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:MultifractalDeltaAlpha": {
+            "bounds": [
+              0.6138384742514278,
+              0.6138384742514278
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:PCAIntrinsic95": {
+            "bounds": [
+              0.9534951592824342,
+              0.9534951592824342
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:PermutationEntropy": {
+            "bounds": [
+              0.866318800306739,
+              0.866318800306739
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Petrosian": {
+            "bounds": [
+              1.0390434539344486,
+              1.0390434539344486
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SampleEn": {
+            "bounds": [
+              0.11950866162385328,
+              0.11950866162385328
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Sevcik": {
+            "bounds": [
+              1.1376630516772055,
+              1.1376630516772055
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SingularityFmax": {
+            "bounds": [
+              0.9558994358994313,
+              0.9558994358994313
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SpectralBeta": {
+            "bounds": [
+              0.27364816519973073,
+              0.27364816519973073
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SpectralDimension": {
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "not_established"
+          },
+          "micro:flux_A:SpectralDimensionBruteInfo": {
+            "bounds": [
+              2.3631759174001346,
+              2.3631759174001346
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SpectralR2": {
+            "bounds": [
+              0.021608317252560627,
+              0.021608317252560627
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SpectralRegime": {
+            "categories": [
+              "nonqualified_spectrum"
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:TwoNN": {
+            "bounds": [
+              6.4279443686491575,
+              6.4279443686491575
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:VisibilityGraph": {
+            "bounds": [
+              0.8821985892959934,
+              0.8821985892959934
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "target:W_width": {
+            "bounds": [
+              0.29739617890246856,
+              0.29739617890246856
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "TRANSPORT",
+        "labels": {
+          "instrument_filter": "no",
+          "mechanism": "TRANSPORT",
+          "physical_slowing": "no",
+          "transport_shift": "yes"
+        },
+        "predictions": {
+          "axis:cadence": {
+            "bounds": [
+              0.125,
+              0.125
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "control:B_slope": {
+            "bounds": [
+              -0.04738580382669389,
+              -0.04738580382669389
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "control:C_independent": {
+            "bounds": [
+              -0.047186395767935936,
+              -0.047186395767935936
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:BoxCounting": {
+            "bounds": [
+              1.0865273393872865,
+              1.0865273393872865
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:CorrelationD2": {
+            "bounds": [
+              1.1260855918415886,
+              1.1260855918415886
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:DFA_Dim": {
+            "bounds": [
+              1.174238407683436,
+              1.174238407683436
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:FisherInfo": {
+            "bounds": [
+              0.02363035011678164,
+              0.02363035011678164
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:GraphDimension": {
+            "bounds": [
+              0.8735938968978526,
+              0.8735938968978526
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Higuchi": {
+            "bounds": [
+              1.248305506429914,
+              1.248305506429914
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Hurst": {
+            "bounds": [
+              0.825761592316564,
+              0.825761592316564
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:HurstRS_Raw": {
+            "bounds": [
+              1.044472613554833,
+              1.044472613554833
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:InformationD1": {
+            "bounds": [
+              1.0578794957322162,
+              1.0578794957322162
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Katz": {
+            "bounds": [
+              1.0000731852602422,
+              1.0000731852602422
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:LZ76_Witness": {
+            "bounds": [
+              0.087890625,
+              0.087890625
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:LevinaBickel": {
+            "bounds": [
+              2.1307581084348377,
+              2.1307581084348377
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:LocalPCA": {
+            "bounds": [
+              4.0,
+              4.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:MFA_Dim": {
+            "bounds": [
+              1.0,
+              1.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:MaxLyapunov": {
+            "bounds": [
+              -0.00819448633296768,
+              -0.00819448633296768
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:MultifractalDeltaAlpha": {
+            "bounds": [
+              0.40159327044604787,
+              0.40159327044604787
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:PCAIntrinsic95": {
+            "bounds": [
+              0.9507606162879924,
+              0.9507606162879924
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:PermutationEntropy": {
+            "bounds": [
+              0.9516061821351756,
+              0.9516061821351756
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Petrosian": {
+            "bounds": [
+              1.0368811240178892,
+              1.0368811240178892
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SampleEn": {
+            "bounds": [
+              0.04914283565959771,
+              0.04914283565959771
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Sevcik": {
+            "bounds": [
+              1.1696327881857627,
+              1.1696327881857627
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SingularityFmax": {
+            "bounds": [
+              0.9917777729234907,
+              0.9917777729234907
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SpectralBeta": {
+            "bounds": [
+              0.11961758358787673,
+              0.11961758358787673
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SpectralDimension": {
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "not_established"
+          },
+          "macro:flux_A:SpectralDimensionBruteInfo": {
+            "bounds": [
+              2.4401912082060617,
+              2.4401912082060617
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SpectralR2": {
+            "bounds": [
+              0.004404888966210163,
+              0.004404888966210163
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SpectralRegime": {
+            "categories": [
+              "nonqualified_spectrum"
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:TwoNN": {
+            "bounds": [
+              4.105736692839951,
+              4.105736692839951
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:VisibilityGraph": {
+            "bounds": [
+              1.0153662510009636,
+              1.0153662510009636
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:BoxCounting": {
+            "bounds": [
+              1.0373906679659006,
+              1.0373906679659006
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:CorrelationD2": {
+            "bounds": [
+              1.1897456391075576,
+              1.1897456391075576
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:DFA_Dim": {
+            "bounds": [
+              1.1105026460187841,
+              1.1105026460187841
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:FisherInfo": {
+            "bounds": [
+              0.06482129528292445,
+              0.06482129528292445
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:GraphDimension": {
+            "bounds": [
+              0.9176916843358138,
+              0.9176916843358138
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Higuchi": {
+            "bounds": [
+              1.1785299269344358,
+              1.1785299269344358
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Hurst": {
+            "bounds": [
+              0.8894973539812159,
+              0.8894973539812159
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:HurstRS_Raw": {
+            "bounds": [
+              1.0331114614937373,
+              1.0331114614937373
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:InformationD1": {
+            "bounds": [
+              1.1448064553216386,
+              1.1448064553216386
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Katz": {
+            "bounds": [
+              1.0001445757340197,
+              1.0001445757340197
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:LZ76_Witness": {
+            "bounds": [
+              0.125,
+              0.125
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:LevinaBickel": {
+            "bounds": [
+              2.8744982465763416,
+              2.8744982465763416
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:LocalPCA": {
+            "bounds": [
+              3.5,
+              3.5
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:MFA_Dim": {
+            "bounds": [
+              1.0,
+              1.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:MaxLyapunov": {
+            "bounds": [
+              -0.007301516760540984,
+              -0.007301516760540984
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:MultifractalDeltaAlpha": {
+            "bounds": [
+              0.6062100953318597,
+              0.6062100953318597
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:PCAIntrinsic95": {
+            "bounds": [
+              0.9514414897666218,
+              0.9514414897666218
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:PermutationEntropy": {
+            "bounds": [
+              0.9107327885420881,
+              0.9107327885420881
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Petrosian": {
+            "bounds": [
+              1.0387305932900703,
+              1.0387305932900703
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SampleEn": {
+            "bounds": [
+              0.06310703930969015,
+              0.06310703930969015
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Sevcik": {
+            "bounds": [
+              1.14289751095507,
+              1.14289751095507
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SingularityFmax": {
+            "bounds": [
+              0.9562797456580228,
+              0.9562797456580228
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SpectralBeta": {
+            "bounds": [
+              0.03451100461917507,
+              0.03451100461917507
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SpectralDimension": {
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "not_established"
+          },
+          "meso:flux_A:SpectralDimensionBruteInfo": {
+            "bounds": [
+              2.4827444976904123,
+              2.4827444976904123
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SpectralR2": {
+            "bounds": [
+              0.0003365161259640814,
+              0.0003365161259640814
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SpectralRegime": {
+            "categories": [
+              "nonqualified_spectrum"
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:TwoNN": {
+            "bounds": [
+              5.823715755310844,
+              5.823715755310844
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:VisibilityGraph": {
+            "bounds": [
+              0.9714309376654926,
+              0.9714309376654926
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:BoxCounting": {
+            "bounds": [
+              1.081540150274284,
+              1.081540150274284
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:CorrelationD2": {
+            "bounds": [
+              1.453785494686738,
+              1.453785494686738
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:DFA_Dim": {
+            "bounds": [
+              1.0603375208242267,
+              1.0603375208242267
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:FisherInfo": {
+            "bounds": [
+              0.06896996050121998,
+              0.06896996050121998
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:GraphDimension": {
+            "bounds": [
+              0.8951571693948681,
+              0.8951571693948681
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Higuchi": {
+            "bounds": [
+              1.1769035349026575,
+              1.1769035349026575
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Hurst": {
+            "bounds": [
+              0.9396624791757733,
+              0.9396624791757733
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:HurstRS_Raw": {
+            "bounds": [
+              1.0185166562111703,
+              1.0185166562111703
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:InformationD1": {
+            "bounds": [
+              1.2636997013327003,
+              1.2636997013327003
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Katz": {
+            "bounds": [
+              1.0003096861192764,
+              1.0003096861192764
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:LZ76_Witness": {
+            "bounds": [
+              0.21875,
+              0.21875
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:LevinaBickel": {
+            "bounds": [
+              2.751610621103373,
+              2.751610621103373
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:LocalPCA": {
+            "bounds": [
+              2.0,
+              2.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:MFA_Dim": {
+            "bounds": [
+              1.0,
+              1.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:MaxLyapunov": {
+            "bounds": [
+              -0.014189282970356962,
+              -0.014189282970356962
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:MultifractalDeltaAlpha": {
+            "bounds": [
+              0.6285148063843029,
+              0.6285148063843029
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:PCAIntrinsic95": {
+            "bounds": [
+              0.952685626522149,
+              0.952685626522149
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:PermutationEntropy": {
+            "bounds": [
+              0.8474717737285808,
+              0.8474717737285808
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Petrosian": {
+            "bounds": [
+              1.0390434539344486,
+              1.0390434539344486
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SampleEn": {
+            "bounds": [
+              0.10039383442464694,
+              0.10039383442464694
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Sevcik": {
+            "bounds": [
+              1.1245556446134888,
+              1.1245556446134888
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SingularityFmax": {
+            "bounds": [
+              0.9499712270384935,
+              0.9499712270384935
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SpectralBeta": {
+            "bounds": [
+              0.3042520171967385,
+              0.3042520171967385
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SpectralDimension": {
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "not_established"
+          },
+          "micro:flux_A:SpectralDimensionBruteInfo": {
+            "bounds": [
+              2.347873991401631,
+              2.347873991401631
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SpectralR2": {
+            "bounds": [
+              0.025402864766934985,
+              0.025402864766934985
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SpectralRegime": {
+            "categories": [
+              "nonqualified_spectrum"
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:TwoNN": {
+            "bounds": [
+              6.586219583547026,
+              6.586219583547026
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:VisibilityGraph": {
+            "bounds": [
+              0.8821985892959934,
+              0.8821985892959934
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "target:W_width": {
+            "bounds": [
+              2.145788660395653,
+              2.145788660395653
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "SHAM",
+        "labels": {
+          "instrument_filter": "no",
+          "mechanism": "SHAM",
+          "physical_slowing": "no",
+          "transport_shift": "no"
+        },
+        "predictions": {
+          "axis:cadence": {
+            "bounds": [
+              0.125,
+              0.125
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "control:B_slope": {
+            "bounds": [
+              -0.04738580382669389,
+              -0.04738580382669389
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "control:C_independent": {
+            "bounds": [
+              -0.047186395767935936,
+              -0.047186395767935936
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:BoxCounting": {
+            "bounds": [
+              1.0865273393872865,
+              1.0865273393872865
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:CorrelationD2": {
+            "bounds": [
+              1.1260855918415886,
+              1.1260855918415886
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:DFA_Dim": {
+            "bounds": [
+              1.174238407683436,
+              1.174238407683436
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:FisherInfo": {
+            "bounds": [
+              0.02363035011678164,
+              0.02363035011678164
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:GraphDimension": {
+            "bounds": [
+              0.8735938968978526,
+              0.8735938968978526
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Higuchi": {
+            "bounds": [
+              1.248305506429914,
+              1.248305506429914
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Hurst": {
+            "bounds": [
+              0.825761592316564,
+              0.825761592316564
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:HurstRS_Raw": {
+            "bounds": [
+              1.044472613554833,
+              1.044472613554833
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:InformationD1": {
+            "bounds": [
+              1.0578794957322162,
+              1.0578794957322162
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Katz": {
+            "bounds": [
+              1.0000731852602422,
+              1.0000731852602422
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:LZ76_Witness": {
+            "bounds": [
+              0.087890625,
+              0.087890625
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:LevinaBickel": {
+            "bounds": [
+              2.1307581084348377,
+              2.1307581084348377
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:LocalPCA": {
+            "bounds": [
+              4.0,
+              4.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:MFA_Dim": {
+            "bounds": [
+              1.0,
+              1.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:MaxLyapunov": {
+            "bounds": [
+              -0.00819448633296768,
+              -0.00819448633296768
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:MultifractalDeltaAlpha": {
+            "bounds": [
+              0.40159327044604787,
+              0.40159327044604787
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:PCAIntrinsic95": {
+            "bounds": [
+              0.9507606162879924,
+              0.9507606162879924
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:PermutationEntropy": {
+            "bounds": [
+              0.9516061821351756,
+              0.9516061821351756
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Petrosian": {
+            "bounds": [
+              1.0368811240178892,
+              1.0368811240178892
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SampleEn": {
+            "bounds": [
+              0.04914283565959771,
+              0.04914283565959771
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:Sevcik": {
+            "bounds": [
+              1.1696327881857627,
+              1.1696327881857627
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SingularityFmax": {
+            "bounds": [
+              0.9917777729234907,
+              0.9917777729234907
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SpectralBeta": {
+            "bounds": [
+              0.11961758358787673,
+              0.11961758358787673
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SpectralDimension": {
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "not_established"
+          },
+          "macro:flux_A:SpectralDimensionBruteInfo": {
+            "bounds": [
+              2.4401912082060617,
+              2.4401912082060617
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SpectralR2": {
+            "bounds": [
+              0.004404888966210163,
+              0.004404888966210163
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:SpectralRegime": {
+            "categories": [
+              "nonqualified_spectrum"
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:TwoNN": {
+            "bounds": [
+              4.105736692839951,
+              4.105736692839951
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "macro:flux_A:VisibilityGraph": {
+            "bounds": [
+              1.0153662510009636,
+              1.0153662510009636
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:BoxCounting": {
+            "bounds": [
+              1.0373906679659006,
+              1.0373906679659006
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:CorrelationD2": {
+            "bounds": [
+              1.1897456391075576,
+              1.1897456391075576
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:DFA_Dim": {
+            "bounds": [
+              1.1105026460187841,
+              1.1105026460187841
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:FisherInfo": {
+            "bounds": [
+              0.06482129528292445,
+              0.06482129528292445
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:GraphDimension": {
+            "bounds": [
+              0.9176916843358138,
+              0.9176916843358138
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Higuchi": {
+            "bounds": [
+              1.1785299269344358,
+              1.1785299269344358
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Hurst": {
+            "bounds": [
+              0.8894973539812159,
+              0.8894973539812159
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:HurstRS_Raw": {
+            "bounds": [
+              1.0331114614937373,
+              1.0331114614937373
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:InformationD1": {
+            "bounds": [
+              1.1448064553216386,
+              1.1448064553216386
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Katz": {
+            "bounds": [
+              1.0001445757340197,
+              1.0001445757340197
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:LZ76_Witness": {
+            "bounds": [
+              0.125,
+              0.125
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:LevinaBickel": {
+            "bounds": [
+              2.8744982465763416,
+              2.8744982465763416
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:LocalPCA": {
+            "bounds": [
+              3.5,
+              3.5
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:MFA_Dim": {
+            "bounds": [
+              1.0,
+              1.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:MaxLyapunov": {
+            "bounds": [
+              -0.007301516760540984,
+              -0.007301516760540984
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:MultifractalDeltaAlpha": {
+            "bounds": [
+              0.6062100953318597,
+              0.6062100953318597
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:PCAIntrinsic95": {
+            "bounds": [
+              0.9514414897666218,
+              0.9514414897666218
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:PermutationEntropy": {
+            "bounds": [
+              0.9107327885420881,
+              0.9107327885420881
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Petrosian": {
+            "bounds": [
+              1.0387305932900703,
+              1.0387305932900703
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SampleEn": {
+            "bounds": [
+              0.06310703930969015,
+              0.06310703930969015
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:Sevcik": {
+            "bounds": [
+              1.14289751095507,
+              1.14289751095507
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SingularityFmax": {
+            "bounds": [
+              0.9562797456580228,
+              0.9562797456580228
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SpectralBeta": {
+            "bounds": [
+              0.03451100461917507,
+              0.03451100461917507
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SpectralDimension": {
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "not_established"
+          },
+          "meso:flux_A:SpectralDimensionBruteInfo": {
+            "bounds": [
+              2.4827444976904123,
+              2.4827444976904123
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SpectralR2": {
+            "bounds": [
+              0.0003365161259640814,
+              0.0003365161259640814
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:SpectralRegime": {
+            "categories": [
+              "nonqualified_spectrum"
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:TwoNN": {
+            "bounds": [
+              5.823715755310844,
+              5.823715755310844
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "meso:flux_A:VisibilityGraph": {
+            "bounds": [
+              0.9714309376654926,
+              0.9714309376654926
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:BoxCounting": {
+            "bounds": [
+              1.081540150274284,
+              1.081540150274284
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:CorrelationD2": {
+            "bounds": [
+              1.453785494686738,
+              1.453785494686738
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:DFA_Dim": {
+            "bounds": [
+              1.0603375208242267,
+              1.0603375208242267
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:FisherInfo": {
+            "bounds": [
+              0.06896996050121998,
+              0.06896996050121998
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:GraphDimension": {
+            "bounds": [
+              0.8951571693948681,
+              0.8951571693948681
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Higuchi": {
+            "bounds": [
+              1.1769035349026575,
+              1.1769035349026575
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Hurst": {
+            "bounds": [
+              0.9396624791757733,
+              0.9396624791757733
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:HurstRS_Raw": {
+            "bounds": [
+              1.0185166562111703,
+              1.0185166562111703
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:InformationD1": {
+            "bounds": [
+              1.2636997013327003,
+              1.2636997013327003
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Katz": {
+            "bounds": [
+              1.0003096861192764,
+              1.0003096861192764
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:LZ76_Witness": {
+            "bounds": [
+              0.21875,
+              0.21875
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:LevinaBickel": {
+            "bounds": [
+              2.751610621103373,
+              2.751610621103373
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:LocalPCA": {
+            "bounds": [
+              2.0,
+              2.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:MFA_Dim": {
+            "bounds": [
+              1.0,
+              1.0
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:MaxLyapunov": {
+            "bounds": [
+              -0.014189282970356962,
+              -0.014189282970356962
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:MultifractalDeltaAlpha": {
+            "bounds": [
+              0.6285148063843029,
+              0.6285148063843029
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:PCAIntrinsic95": {
+            "bounds": [
+              0.952685626522149,
+              0.952685626522149
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:PermutationEntropy": {
+            "bounds": [
+              0.8474717737285808,
+              0.8474717737285808
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Petrosian": {
+            "bounds": [
+              1.0390434539344486,
+              1.0390434539344486
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SampleEn": {
+            "bounds": [
+              0.10039383442464694,
+              0.10039383442464694
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:Sevcik": {
+            "bounds": [
+              1.1245556446134888,
+              1.1245556446134888
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SingularityFmax": {
+            "bounds": [
+              0.9499712270384935,
+              0.9499712270384935
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SpectralBeta": {
+            "bounds": [
+              0.3042520171967385,
+              0.3042520171967385
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SpectralDimension": {
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "not_established"
+          },
+          "micro:flux_A:SpectralDimensionBruteInfo": {
+            "bounds": [
+              2.347873991401631,
+              2.347873991401631
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SpectralR2": {
+            "bounds": [
+              0.025402864766934985,
+              0.025402864766934985
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:SpectralRegime": {
+            "categories": [
+              "nonqualified_spectrum"
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:TwoNN": {
+            "bounds": [
+              6.586219583547026,
+              6.586219583547026
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "micro:flux_A:VisibilityGraph": {
+            "bounds": [
+              0.8821985892959934,
+              0.8821985892959934
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          },
+          "target:W_width": {
+            "bounds": [
+              0.29739617890246856,
+              0.29739617890246856
+            ],
+            "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+            "status": "declared_bound"
+          }
+        }
+      }
+    ],
+    "id": "S117_REPLAY_TOY",
+    "provenance": "same synthetic group predictions used solely to verify wiring"
+  },
+  "coordinates": [
+    {
+      "backend": "f3",
+      "field": "Higuchi",
+      "id": "micro:flux_A:Higuchi",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "curve_scaling_proxy",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "Katz",
+      "id": "micro:flux_A:Katz",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "curve_geometry_proxy",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "Petrosian",
+      "id": "micro:flux_A:Petrosian",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "sign_transition_proxy",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "Sevcik",
+      "id": "micro:flux_A:Sevcik",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "normalized_curve_geometry_proxy",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "BoxCounting",
+      "id": "micro:flux_A:BoxCounting",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "box_occupancy_slope_proxy",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "DFA_Dim",
+      "id": "micro:flux_A:DFA_Dim",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "conditional_fGn_fBm_dimension_proxy",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "PermutationEntropy",
+      "id": "micro:flux_A:PermutationEntropy",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "normalized_ordinal_entropy",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "CorrelationD2",
+      "id": "micro:flux_A:CorrelationD2",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "finite_scale_correlation_slope_proxy",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "InformationD1",
+      "id": "micro:flux_A:InformationD1",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "local_log_mass_scaling_proxy",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "TwoNN",
+      "id": "micro:flux_A:TwoNN",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "conditional_local_intrinsic_dimension",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "VisibilityGraph",
+      "id": "micro:flux_A:VisibilityGraph",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "clipped_degree_tail_slope_proxy",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "FisherInfo",
+      "id": "micro:flux_A:FisherInfo",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "histogram_fisher_proxy",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "LevinaBickel",
+      "id": "micro:flux_A:LevinaBickel",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "conditional_local_intrinsic_dimension",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "PCAIntrinsic95",
+      "id": "micro:flux_A:PCAIntrinsic95",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "fractional_component_count_proxy_at_95pct",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "components"
+    },
+    {
+      "backend": "f3",
+      "field": "LocalPCA",
+      "id": "micro:flux_A:LocalPCA",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "median_local_component_count",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "components"
+    },
+    {
+      "backend": "f3",
+      "field": "GraphDimension",
+      "id": "micro:flux_A:GraphDimension",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "graph_neighborhood_slope_proxy",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "MFA_Dim",
+      "id": "micro:flux_A:MFA_Dim",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "partitioned_component_count",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "components"
+    },
+    {
+      "backend": "f3",
+      "field": "LZ76_Witness",
+      "id": "micro:flux_A:LZ76_Witness",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "normalized_binary_dictionary_complexity",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SpectralBeta",
+      "id": "micro:flux_A:SpectralBeta",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "spectral_slope_exponent",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SpectralR2",
+      "id": "micro:flux_A:SpectralR2",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "spectral_fit_quality",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SpectralDimension",
+      "id": "micro:flux_A:SpectralDimension",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "conditional_fBm_spectral_dimension_proxy",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SpectralDimensionBruteInfo",
+      "id": "micro:flux_A:SpectralDimensionBruteInfo",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "algebraic_spectral_transform_not_physical",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SpectralRegime",
+      "id": "micro:flux_A:SpectralRegime",
+      "kind": "categorical",
+      "level": "micro",
+      "quantity_type": "spectral_fit_category",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "categorical"
+    },
+    {
+      "backend": "f3",
+      "field": "Hurst",
+      "id": "micro:flux_A:Hurst",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "conditional_memory_exponent",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "HurstRS_Raw",
+      "id": "micro:flux_A:HurstRS_Raw",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "rescaled_range_exponent",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SampleEn",
+      "id": "micro:flux_A:SampleEn",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "sample_entropy",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "nats"
+    },
+    {
+      "backend": "f3",
+      "field": "MaxLyapunov",
+      "id": "micro:flux_A:MaxLyapunov",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "local_log_separation_slope_proxy",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "per_sample_step"
+    },
+    {
+      "backend": "f3",
+      "field": "MultifractalDeltaAlpha",
+      "id": "micro:flux_A:MultifractalDeltaAlpha",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "mfdfa_width_proxy",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SingularityFmax",
+      "id": "micro:flux_A:SingularityFmax",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "mfdfa_peak_proxy",
+      "role": "flux",
+      "scale": "128",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "Higuchi",
+      "id": "meso:flux_A:Higuchi",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "curve_scaling_proxy",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "Katz",
+      "id": "meso:flux_A:Katz",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "curve_geometry_proxy",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "Petrosian",
+      "id": "meso:flux_A:Petrosian",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "sign_transition_proxy",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "Sevcik",
+      "id": "meso:flux_A:Sevcik",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "normalized_curve_geometry_proxy",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "BoxCounting",
+      "id": "meso:flux_A:BoxCounting",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "box_occupancy_slope_proxy",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "DFA_Dim",
+      "id": "meso:flux_A:DFA_Dim",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "conditional_fGn_fBm_dimension_proxy",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "PermutationEntropy",
+      "id": "meso:flux_A:PermutationEntropy",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "normalized_ordinal_entropy",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "CorrelationD2",
+      "id": "meso:flux_A:CorrelationD2",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "finite_scale_correlation_slope_proxy",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "InformationD1",
+      "id": "meso:flux_A:InformationD1",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "local_log_mass_scaling_proxy",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "TwoNN",
+      "id": "meso:flux_A:TwoNN",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "conditional_local_intrinsic_dimension",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "VisibilityGraph",
+      "id": "meso:flux_A:VisibilityGraph",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "clipped_degree_tail_slope_proxy",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "FisherInfo",
+      "id": "meso:flux_A:FisherInfo",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "histogram_fisher_proxy",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "LevinaBickel",
+      "id": "meso:flux_A:LevinaBickel",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "conditional_local_intrinsic_dimension",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "PCAIntrinsic95",
+      "id": "meso:flux_A:PCAIntrinsic95",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "fractional_component_count_proxy_at_95pct",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "components"
+    },
+    {
+      "backend": "f3",
+      "field": "LocalPCA",
+      "id": "meso:flux_A:LocalPCA",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "median_local_component_count",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "components"
+    },
+    {
+      "backend": "f3",
+      "field": "GraphDimension",
+      "id": "meso:flux_A:GraphDimension",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "graph_neighborhood_slope_proxy",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "MFA_Dim",
+      "id": "meso:flux_A:MFA_Dim",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "partitioned_component_count",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "components"
+    },
+    {
+      "backend": "f3",
+      "field": "LZ76_Witness",
+      "id": "meso:flux_A:LZ76_Witness",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "normalized_binary_dictionary_complexity",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SpectralBeta",
+      "id": "meso:flux_A:SpectralBeta",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "spectral_slope_exponent",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SpectralR2",
+      "id": "meso:flux_A:SpectralR2",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "spectral_fit_quality",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SpectralDimension",
+      "id": "meso:flux_A:SpectralDimension",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "conditional_fBm_spectral_dimension_proxy",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SpectralDimensionBruteInfo",
+      "id": "meso:flux_A:SpectralDimensionBruteInfo",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "algebraic_spectral_transform_not_physical",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SpectralRegime",
+      "id": "meso:flux_A:SpectralRegime",
+      "kind": "categorical",
+      "level": "meso",
+      "quantity_type": "spectral_fit_category",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "categorical"
+    },
+    {
+      "backend": "f3",
+      "field": "Hurst",
+      "id": "meso:flux_A:Hurst",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "conditional_memory_exponent",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "HurstRS_Raw",
+      "id": "meso:flux_A:HurstRS_Raw",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "rescaled_range_exponent",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SampleEn",
+      "id": "meso:flux_A:SampleEn",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "sample_entropy",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "nats"
+    },
+    {
+      "backend": "f3",
+      "field": "MaxLyapunov",
+      "id": "meso:flux_A:MaxLyapunov",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "local_log_separation_slope_proxy",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "per_sample_step"
+    },
+    {
+      "backend": "f3",
+      "field": "MultifractalDeltaAlpha",
+      "id": "meso:flux_A:MultifractalDeltaAlpha",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "mfdfa_width_proxy",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SingularityFmax",
+      "id": "meso:flux_A:SingularityFmax",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "mfdfa_peak_proxy",
+      "role": "flux",
+      "scale": "256",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "Higuchi",
+      "id": "macro:flux_A:Higuchi",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "curve_scaling_proxy",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "Katz",
+      "id": "macro:flux_A:Katz",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "curve_geometry_proxy",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "Petrosian",
+      "id": "macro:flux_A:Petrosian",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "sign_transition_proxy",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "Sevcik",
+      "id": "macro:flux_A:Sevcik",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "normalized_curve_geometry_proxy",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "BoxCounting",
+      "id": "macro:flux_A:BoxCounting",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "box_occupancy_slope_proxy",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "DFA_Dim",
+      "id": "macro:flux_A:DFA_Dim",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "conditional_fGn_fBm_dimension_proxy",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "PermutationEntropy",
+      "id": "macro:flux_A:PermutationEntropy",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "normalized_ordinal_entropy",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "CorrelationD2",
+      "id": "macro:flux_A:CorrelationD2",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "finite_scale_correlation_slope_proxy",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "InformationD1",
+      "id": "macro:flux_A:InformationD1",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "local_log_mass_scaling_proxy",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "TwoNN",
+      "id": "macro:flux_A:TwoNN",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "conditional_local_intrinsic_dimension",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "VisibilityGraph",
+      "id": "macro:flux_A:VisibilityGraph",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "clipped_degree_tail_slope_proxy",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "FisherInfo",
+      "id": "macro:flux_A:FisherInfo",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "histogram_fisher_proxy",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "LevinaBickel",
+      "id": "macro:flux_A:LevinaBickel",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "conditional_local_intrinsic_dimension",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "PCAIntrinsic95",
+      "id": "macro:flux_A:PCAIntrinsic95",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "fractional_component_count_proxy_at_95pct",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "components"
+    },
+    {
+      "backend": "f3",
+      "field": "LocalPCA",
+      "id": "macro:flux_A:LocalPCA",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "median_local_component_count",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "components"
+    },
+    {
+      "backend": "f3",
+      "field": "GraphDimension",
+      "id": "macro:flux_A:GraphDimension",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "graph_neighborhood_slope_proxy",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "MFA_Dim",
+      "id": "macro:flux_A:MFA_Dim",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "partitioned_component_count",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "components"
+    },
+    {
+      "backend": "f3",
+      "field": "LZ76_Witness",
+      "id": "macro:flux_A:LZ76_Witness",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "normalized_binary_dictionary_complexity",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SpectralBeta",
+      "id": "macro:flux_A:SpectralBeta",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "spectral_slope_exponent",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SpectralR2",
+      "id": "macro:flux_A:SpectralR2",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "spectral_fit_quality",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SpectralDimension",
+      "id": "macro:flux_A:SpectralDimension",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "conditional_fBm_spectral_dimension_proxy",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SpectralDimensionBruteInfo",
+      "id": "macro:flux_A:SpectralDimensionBruteInfo",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "algebraic_spectral_transform_not_physical",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SpectralRegime",
+      "id": "macro:flux_A:SpectralRegime",
+      "kind": "categorical",
+      "level": "macro",
+      "quantity_type": "spectral_fit_category",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "categorical"
+    },
+    {
+      "backend": "f3",
+      "field": "Hurst",
+      "id": "macro:flux_A:Hurst",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "conditional_memory_exponent",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "HurstRS_Raw",
+      "id": "macro:flux_A:HurstRS_Raw",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "rescaled_range_exponent",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SampleEn",
+      "id": "macro:flux_A:SampleEn",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "sample_entropy",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "nats"
+    },
+    {
+      "backend": "f3",
+      "field": "MaxLyapunov",
+      "id": "macro:flux_A:MaxLyapunov",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "local_log_separation_slope_proxy",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "per_sample_step"
+    },
+    {
+      "backend": "f3",
+      "field": "MultifractalDeltaAlpha",
+      "id": "macro:flux_A:MultifractalDeltaAlpha",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "mfdfa_width_proxy",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "f3",
+      "field": "SingularityFmax",
+      "id": "macro:flux_A:SingularityFmax",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "mfdfa_peak_proxy",
+      "role": "flux",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "axis:cadence",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "declared_sampling_interval",
+      "role": "axis",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "s"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "control:B_slope",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "log_homogeneous_return_slope",
+      "role": "control",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "per_s"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "control:C_independent",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "log_independent_probe_slope",
+      "role": "control",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "per_s"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "target:W_width",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "log_width_intercept",
+      "role": "target",
+      "scale": "512",
+      "support": "paired synthetic prototype fixture",
+      "unit": "log_declared_scale"
+    }
+  ],
+  "cutoff_exclusive": 200,
+  "mc": {
+    "draws": 1,
+    "seed": 117
+  },
+  "observations": {
+    "axis:cadence": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.125,
+        0.125
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "control:B_slope": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        -0.011956634249876934,
+        -0.011956634249876934
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "control:C_independent": {
+      "available_at_exclusive": 200,
+      "bounds": [
+        -0.011757226191118967,
+        -0.011757226191118967
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:BoxCounting": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.1250522397646483,
+        1.1250522397646483
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:CorrelationD2": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.1420091206683372,
+        1.1420091206683372
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:DFA_Dim": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.2293952902906573,
+        1.2293952902906573
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:FisherInfo": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.03772450771066414,
+        0.03772450771066414
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:GraphDimension": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.8731785145172729,
+        0.8731785145172729
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:Higuchi": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.3582165217058206,
+        1.3582165217058206
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:Hurst": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.7706047097093427,
+        0.7706047097093427
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:HurstRS_Raw": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.0710466633806135,
+        1.0710466633806135
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:InformationD1": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.034954471457311,
+        1.034954471457311
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:Katz": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.0001572055505223,
+        1.0001572055505223
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:LZ76_Witness": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.087890625,
+        0.087890625
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:LevinaBickel": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        2.5905839276186953,
+        2.5905839276186953
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:LocalPCA": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        5.0,
+        5.0
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:MFA_Dim": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.0,
+        1.0
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:MaxLyapunov": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        -0.009427447614830768,
+        -0.009427447614830768
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:MultifractalDeltaAlpha": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.2922644746148966,
+        0.2922644746148966
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:PCAIntrinsic95": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.951488210968064,
+        0.951488210968064
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:PermutationEntropy": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.9717665373548314,
+        0.9717665373548314
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:Petrosian": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.0366653372989403,
+        1.0366653372989403
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:SampleEn": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.0728920022680316,
+        0.0728920022680316
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:Sevcik": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.2068351835098718,
+        1.2068351835098718
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:SingularityFmax": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.001818281922235,
+        1.001818281922235
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:SpectralBeta": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.11733924779736819,
+        0.11733924779736819
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:SpectralDimension": {
+      "available_at_exclusive": 100,
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "not_established"
+    },
+    "macro:flux_A:SpectralDimensionBruteInfo": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        2.441330376101316,
+        2.441330376101316
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:SpectralR2": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.004237344859095993,
+        0.004237344859095993
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:SpectralRegime": {
+      "available_at_exclusive": 100,
+      "categories": [
+        "nonqualified_spectrum"
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:TwoNN": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        4.753329902044173,
+        4.753329902044173
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "macro:flux_A:VisibilityGraph": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.0033904380996357,
+        1.0033904380996357
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:BoxCounting": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.0957855091160424,
+        1.0957855091160424
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:CorrelationD2": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.1976059063741844,
+        1.1976059063741844
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:DFA_Dim": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.1462744712862694,
+        1.1462744712862694
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:FisherInfo": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.04119607509961236,
+        0.04119607509961236
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:GraphDimension": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.9246902671543739,
+        0.9246902671543739
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:Higuchi": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.2402291711565347,
+        1.2402291711565347
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:Hurst": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.8537255287137306,
+        0.8537255287137306
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:HurstRS_Raw": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.0542836376213944,
+        1.0542836376213944
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:InformationD1": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.1221483076847252,
+        1.1221483076847252
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:Katz": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.000233418513378,
+        1.000233418513378
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:LZ76_Witness": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.15625,
+        0.15625
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:LevinaBickel": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        3.124401598699546,
+        3.124401598699546
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:LocalPCA": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        4.0,
+        4.0
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:MFA_Dim": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.0,
+        1.0
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:MaxLyapunov": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        -0.008266910752198545,
+        -0.008266910752198545
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:MultifractalDeltaAlpha": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.4668323529119398,
+        0.4668323529119398
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:PCAIntrinsic95": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.9521515685765379,
+        0.9521515685765379
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:PermutationEntropy": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.9351654384335313,
+        0.9351654384335313
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:Petrosian": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.0387305932900703,
+        1.0387305932900703
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:SampleEn": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.07734857479521674,
+        0.07734857479521674
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:Sevcik": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.1657990204099347,
+        1.1657990204099347
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:SingularityFmax": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.9781699883154582,
+        0.9781699883154582
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:SpectralBeta": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        -0.0446268352286723,
+        -0.0446268352286723
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:SpectralDimension": {
+      "available_at_exclusive": 100,
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "not_established"
+    },
+    "meso:flux_A:SpectralDimensionBruteInfo": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        2.522313417614336,
+        2.522313417614336
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:SpectralR2": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.0005417770485017792,
+        0.0005417770485017792
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:SpectralRegime": {
+      "available_at_exclusive": 100,
+      "categories": [
+        "nonqualified_spectrum"
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:TwoNN": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        5.910159290327638,
+        5.910159290327638
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso:flux_A:VisibilityGraph": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.9975127852268253,
+        0.9975127852268253
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:BoxCounting": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.0613138172708576,
+        1.0613138172708576
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:CorrelationD2": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.458341800361424,
+        1.458341800361424
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:DFA_Dim": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.0860428053753615,
+        1.0860428053753615
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:FisherInfo": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.042766903972445425,
+        0.042766903972445425
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:GraphDimension": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.924659030554681,
+        0.924659030554681
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:Higuchi": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.2217837252935273,
+        1.2217837252935273
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:Hurst": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.9139571946246385,
+        0.9139571946246385
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:HurstRS_Raw": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.0276538095197,
+        1.0276538095197
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:InformationD1": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.2223380620152429,
+        1.2223380620152429
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:Katz": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.0004172606612183,
+        1.0004172606612183
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:LZ76_Witness": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.21875,
+        0.21875
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:LevinaBickel": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        2.8919935476066407,
+        2.8919935476066407
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:LocalPCA": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        3.0,
+        3.0
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:MFA_Dim": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.0,
+        1.0
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:MaxLyapunov": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        -0.01691760275772842,
+        -0.01691760275772842
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:MultifractalDeltaAlpha": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.6138384742514278,
+        0.6138384742514278
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:PCAIntrinsic95": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.9534951592824342,
+        0.9534951592824342
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:PermutationEntropy": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.866318800306739,
+        0.866318800306739
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:Petrosian": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.0390434539344486,
+        1.0390434539344486
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:SampleEn": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.11950866162385328,
+        0.11950866162385328
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:Sevcik": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        1.1376630516772055,
+        1.1376630516772055
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:SingularityFmax": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.9558994358994313,
+        0.9558994358994313
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:SpectralBeta": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.27364816519973073,
+        0.27364816519973073
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:SpectralDimension": {
+      "available_at_exclusive": 100,
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "not_established"
+    },
+    "micro:flux_A:SpectralDimensionBruteInfo": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        2.3631759174001346,
+        2.3631759174001346
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:SpectralR2": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.021608317252560627,
+        0.021608317252560627
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:SpectralRegime": {
+      "available_at_exclusive": 100,
+      "categories": [
+        "nonqualified_spectrum"
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:TwoNN": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        6.4279443686491575,
+        6.4279443686491575
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro:flux_A:VisibilityGraph": {
+      "available_at_exclusive": 100,
+      "bounds": [
+        0.8821985892959934,
+        0.8821985892959934
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "target:W_width": {
+      "available_at_exclusive": 200,
+      "bounds": [
+        0.29739617890246856,
+        0.29739617890246856
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic fixture S117-B known arm, not independent evidence",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    }
+  },
+  "questions": [
+    "mechanism",
+    "physical_slowing",
+    "instrument_filter",
+    "transport_shift"
+  ],
+  "schema": "tlog-finite-inverse-v1",
+  "views": [
+    {
+      "coordinates": [
+        "micro:flux_A:Higuchi",
+        "micro:flux_A:Katz",
+        "micro:flux_A:Petrosian",
+        "micro:flux_A:Sevcik",
+        "micro:flux_A:BoxCounting",
+        "micro:flux_A:DFA_Dim",
+        "micro:flux_A:PermutationEntropy",
+        "micro:flux_A:CorrelationD2",
+        "micro:flux_A:InformationD1",
+        "micro:flux_A:TwoNN",
+        "micro:flux_A:VisibilityGraph",
+        "micro:flux_A:FisherInfo",
+        "micro:flux_A:LevinaBickel",
+        "micro:flux_A:PCAIntrinsic95",
+        "micro:flux_A:LocalPCA",
+        "micro:flux_A:GraphDimension",
+        "micro:flux_A:MFA_Dim",
+        "micro:flux_A:LZ76_Witness",
+        "micro:flux_A:SpectralBeta",
+        "micro:flux_A:SpectralR2",
+        "micro:flux_A:SpectralDimension",
+        "micro:flux_A:SpectralDimensionBruteInfo",
+        "micro:flux_A:SpectralRegime",
+        "micro:flux_A:Hurst",
+        "micro:flux_A:HurstRS_Raw",
+        "micro:flux_A:SampleEn",
+        "micro:flux_A:MaxLyapunov",
+        "micro:flux_A:MultifractalDeltaAlpha",
+        "micro:flux_A:SingularityFmax"
+      ],
+      "extends": [],
+      "id": "micro"
+    },
+    {
+      "coordinates": [
+        "meso:flux_A:Higuchi",
+        "meso:flux_A:Katz",
+        "meso:flux_A:Petrosian",
+        "meso:flux_A:Sevcik",
+        "meso:flux_A:BoxCounting",
+        "meso:flux_A:DFA_Dim",
+        "meso:flux_A:PermutationEntropy",
+        "meso:flux_A:CorrelationD2",
+        "meso:flux_A:InformationD1",
+        "meso:flux_A:TwoNN",
+        "meso:flux_A:VisibilityGraph",
+        "meso:flux_A:FisherInfo",
+        "meso:flux_A:LevinaBickel",
+        "meso:flux_A:PCAIntrinsic95",
+        "meso:flux_A:LocalPCA",
+        "meso:flux_A:GraphDimension",
+        "meso:flux_A:MFA_Dim",
+        "meso:flux_A:LZ76_Witness",
+        "meso:flux_A:SpectralBeta",
+        "meso:flux_A:SpectralR2",
+        "meso:flux_A:SpectralDimension",
+        "meso:flux_A:SpectralDimensionBruteInfo",
+        "meso:flux_A:SpectralRegime",
+        "meso:flux_A:Hurst",
+        "meso:flux_A:HurstRS_Raw",
+        "meso:flux_A:SampleEn",
+        "meso:flux_A:MaxLyapunov",
+        "meso:flux_A:MultifractalDeltaAlpha",
+        "meso:flux_A:SingularityFmax"
+      ],
+      "extends": [
+        "micro"
+      ],
+      "id": "meso"
+    },
+    {
+      "coordinates": [
+        "macro:flux_A:Higuchi",
+        "macro:flux_A:Katz",
+        "macro:flux_A:Petrosian",
+        "macro:flux_A:Sevcik",
+        "macro:flux_A:BoxCounting",
+        "macro:flux_A:DFA_Dim",
+        "macro:flux_A:PermutationEntropy",
+        "macro:flux_A:CorrelationD2",
+        "macro:flux_A:InformationD1",
+        "macro:flux_A:TwoNN",
+        "macro:flux_A:VisibilityGraph",
+        "macro:flux_A:FisherInfo",
+        "macro:flux_A:LevinaBickel",
+        "macro:flux_A:PCAIntrinsic95",
+        "macro:flux_A:LocalPCA",
+        "macro:flux_A:GraphDimension",
+        "macro:flux_A:MFA_Dim",
+        "macro:flux_A:LZ76_Witness",
+        "macro:flux_A:SpectralBeta",
+        "macro:flux_A:SpectralR2",
+        "macro:flux_A:SpectralDimension",
+        "macro:flux_A:SpectralDimensionBruteInfo",
+        "macro:flux_A:SpectralRegime",
+        "macro:flux_A:Hurst",
+        "macro:flux_A:HurstRS_Raw",
+        "macro:flux_A:SampleEn",
+        "macro:flux_A:MaxLyapunov",
+        "macro:flux_A:MultifractalDeltaAlpha",
+        "macro:flux_A:SingularityFmax"
+      ],
+      "extends": [
+        "meso"
+      ],
+      "id": "macro"
+    },
+    {
+      "coordinates": [
+        "axis:cadence",
+        "control:B_slope"
+      ],
+      "extends": [
+        "macro"
+      ],
+      "id": "roles_before"
+    },
+    {
+      "coordinates": [
+        "control:C_independent",
+        "target:W_width"
+      ],
+      "extends": [
+        "roles_before"
+      ],
+      "id": "roles_after"
+    },
+    {
+      "coordinates": [
+        "axis:cadence",
+        "control:C_independent",
+        "target:W_width"
+      ],
+      "extends": [],
+      "id": "independent_probes"
+    }
+  ]
+}

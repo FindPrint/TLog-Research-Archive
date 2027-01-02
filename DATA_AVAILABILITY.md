@@ -1,3 +1,7 @@
+# S117 — disponibilité
+
+Source réelle FRAP référencée; données brutes tierces non redistribuées. Agrégats et scripts publics, mesures synthétiques détaillées dans le ZIP. [Rapport S117](research/S117/README_S117.md) · [Archives](research/S117/ASSETS.md).
+
 # S116 — disponibilité
 
 Sources FRAP référencées; données brutes tierces non redistribuées. Agrégats et scripts publics, mesures synthétiques complètes dans le ZIP de release. [Rapport S116](research/S116/README_S116.md) · [Archives](research/S116/ASSETS.md).

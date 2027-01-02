@@ -1,0 +1,265 @@
+{
+  "acquisition_candidates": [
+    "do_sensor_removed_slope"
+  ],
+  "catalog": {
+    "available_at_exclusive": 0,
+    "frozen_before_observation_declared": true,
+    "hypotheses": [
+      {
+        "id": "direct",
+        "labels": {
+          "latent_physical_effect": "nonzero",
+          "mechanism": "physical_direct",
+          "observed_do_X_effect": "nonzero",
+          "sensor_effect": "zero"
+        },
+        "predictions": {
+          "do_X_observed": {
+            "bounds": [
+              "0.5",
+              "0.5"
+            ],
+            "provenance": "synthetic structural identity, not empirical CI",
+            "status": "declared_bound"
+          },
+          "do_sensor_removed_slope": {
+            "bounds": [
+              "0",
+              "0"
+            ],
+            "provenance": "synthetic structural identity, not empirical CI",
+            "status": "declared_bound"
+          },
+          "obs_slope": {
+            "bounds": [
+              "0.5",
+              "0.5"
+            ],
+            "provenance": "synthetic structural identity, not empirical CI",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "instrument",
+        "labels": {
+          "latent_physical_effect": "zero",
+          "mechanism": "measurement_only",
+          "observed_do_X_effect": "nonzero",
+          "sensor_effect": "nonzero"
+        },
+        "predictions": {
+          "do_X_observed": {
+            "bounds": [
+              "0.5",
+              "0.5"
+            ],
+            "provenance": "synthetic structural identity, not empirical CI",
+            "status": "declared_bound"
+          },
+          "do_sensor_removed_slope": {
+            "bounds": [
+              "0.5",
+              "0.5"
+            ],
+            "provenance": "synthetic structural identity, not empirical CI",
+            "status": "declared_bound"
+          },
+          "obs_slope": {
+            "bounds": [
+              "0.5",
+              "0.5"
+            ],
+            "provenance": "synthetic structural identity, not empirical CI",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "hidden",
+        "labels": {
+          "latent_physical_effect": "zero",
+          "mechanism": "hidden_common_cause",
+          "observed_do_X_effect": "zero",
+          "sensor_effect": "zero"
+        },
+        "predictions": {
+          "do_X_observed": {
+            "bounds": [
+              "0",
+              "0"
+            ],
+            "provenance": "synthetic structural identity, not empirical CI",
+            "status": "declared_bound"
+          },
+          "do_sensor_removed_slope": {
+            "bounds": [
+              "0",
+              "0"
+            ],
+            "provenance": "synthetic structural identity, not empirical CI",
+            "status": "declared_bound"
+          },
+          "obs_slope": {
+            "bounds": [
+              "0.5",
+              "0.5"
+            ],
+            "provenance": "synthetic structural identity, not empirical CI",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "reverse",
+        "labels": {
+          "latent_physical_effect": "zero",
+          "mechanism": "reverse_direction",
+          "observed_do_X_effect": "zero",
+          "sensor_effect": "zero"
+        },
+        "predictions": {
+          "do_X_observed": {
+            "bounds": [
+              "0",
+              "0"
+            ],
+            "provenance": "synthetic structural identity, not empirical CI",
+            "status": "declared_bound"
+          },
+          "do_sensor_removed_slope": {
+            "bounds": [
+              "0",
+              "0"
+            ],
+            "provenance": "synthetic structural identity, not empirical CI",
+            "status": "declared_bound"
+          },
+          "obs_slope": {
+            "bounds": [
+              "0.5",
+              "0.5"
+            ],
+            "provenance": "synthetic structural identity, not empirical CI",
+            "status": "declared_bound"
+          }
+        }
+      }
+    ],
+    "id": "four_structural_aliases",
+    "provenance": "synthetic analytic SCM rho=.5; no causal certification"
+  },
+  "coordinates": [
+    {
+      "backend": "external",
+      "field": null,
+      "id": "obs_slope",
+      "kind": "numeric",
+      "level": "observation",
+      "quantity_type": "unit_response",
+      "role": "declared",
+      "scale": "observation",
+      "support": "synthetic exact SCM rho=0.5",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "do_X_observed",
+      "kind": "numeric",
+      "level": "intervention_system",
+      "quantity_type": "unit_response",
+      "role": "declared",
+      "scale": "intervention_system",
+      "support": "synthetic exact SCM rho=0.5",
+      "unit": "dimensionless"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "do_sensor_removed_slope",
+      "kind": "numeric",
+      "level": "intervention_measurement",
+      "quantity_type": "unit_response",
+      "role": "declared",
+      "scale": "intervention_measurement",
+      "support": "synthetic exact SCM rho=0.5",
+      "unit": "dimensionless"
+    }
+  ],
+  "cutoff_exclusive": 20,
+  "mc": {
+    "draws": 1,
+    "seed": 1170702
+  },
+  "observations": {
+    "do_X_observed": {
+      "available_at_exclusive": 20,
+      "bounds": [
+        "0.5",
+        "0.5"
+      ],
+      "independence_declared": true,
+      "provenance": "synthetic structural identity, not empirical CI",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "do_sensor_removed_slope": {
+      "available_at_exclusive": 30,
+      "bounds": [
+        "0",
+        "0"
+      ],
+      "independence_declared": true,
+      "provenance": "synthetic structural identity, not empirical CI",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "obs_slope": {
+      "available_at_exclusive": 10,
+      "bounds": [
+        "0.5",
+        "0.5"
+      ],
+      "independence_declared": true,
+      "provenance": "synthetic structural identity, not empirical CI",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    }
+  },
+  "questions": [
+    "mechanism",
+    "observed_do_X_effect",
+    "latent_physical_effect",
+    "sensor_effect"
+  ],
+  "schema": "tlog-finite-inverse-v1",
+  "views": [
+    {
+      "coordinates": [
+        "obs_slope"
+      ],
+      "extends": [],
+      "id": "observational"
+    },
+    {
+      "coordinates": [
+        "do_X_observed"
+      ],
+      "extends": [
+        "observational"
+      ],
+      "id": "system_intervention"
+    },
+    {
+      "coordinates": [
+        "do_sensor_removed_slope"
+      ],
+      "extends": [
+        "system_intervention"
+      ],
+      "id": "joint_with_sensor"
+    }
+  ]
+}

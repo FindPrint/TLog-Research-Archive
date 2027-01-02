@@ -1,0 +1,32 @@
+# S117-A — Du Monte-Carlo inverse aux ensembles compatibles par question
+
+Contrat gelé avant simulation. Tous les systèmes sont simulés, les équations et perturbations déclarées avant résultats. Aucune causalité certifiée ; aucune modification du monolithe.
+
+## Catalogue exact et observations
+L'état mathématique = (mécanisme M, support L, acquisition A, dimension D, transport alpha, retour lambda, transport kappa, dérives c et d). Catalogue complet cartésien :
+- M∈{SINGLE, DUAL}, facteur de réaction R(t)=exp(-lambda t) ou .7 exp(-lambda t)+.3 exp(-4lambda t), coefficients constants.
+- L∈{infini,16,64}; générateur séparable sur réseau périodique de pas 1 pour L fini; continuum pour L infini.
+- A∈{LOCAL, UNIFORM}. Pour LOCAL, facteur q_D(t)=(kappa t)^(-D/alpha) au continuum (constante éliminée), ou q_L(t)^D avec q_L(t)=L^-1∑ exp[-kappa t (4 sin²(pi j/L))^(alpha/2)]. Pour UNIFORM, facteur spatial=1.
+- D=1…10, alpha∈{.5,1,1.5,2}; lambda∈{.02,.08,.32}, kappa∈{.5,2}; dérive commune c∈{0,.06}, puis différentielle d∈{0,.03}. La dérive instrumentale primaire exp(c(t−1)), secondaire exp((c+d)(t−1)). Les deux capteurs lisent le même facteur dynamique, normalisé à t0=1 ; exposer log-ratio, pas densité absolue. 11520 candidats.
+
+Micro : log-ratios t=1.25,1.5,2 pour chaque capteur ; méso 4,8,16 ; macro 32,64. Les 3 niveaux sont disjoints et aussi cumulés : intersections exactes. Le flot alpha/D et la dérive ne sont pas supposés identifiés. Les questions sont projections séparées du même ensemble : mécanisme, D, alpha, lambda, kappa, support L, acquisition A, dérives commune/différentielle, signes D−R aux références 2,4,6 et signes D−alpha(p+1), p=0,1,2. Elles ne s'impliquent pas mutuellement.
+
+Acquisitions complémentaires d'un coût de mesure chacune (choix simulé, pas d'équivalence de coûts réels) : λ indépendant de canal du premier compartiment, log κ d'une sonde indépendante, D par géométrie (incertitude ±.35 unité), α d'une excitation transport, c/d mesures d'étalonnage, support (codage log L, infini=-1), test de protocole LOCAL/UNIFORM (codage 0/1), rapport de masses réactionnelles indépendant log R(8)/R(1), et deux mesures Fourier à |q|=.5,2 de la constante de décroissance du premier compartiment λ+κ|q|^α. Ce dernier modèle de sonde est déclaré même pour support fini : les fréquences doivent être réalisables dans une expérience réelle, non supposées observées ici. Instruments synthétiques indépendants.
+Bornes absolues log-ratio capteurs ±.03, classe support ±.05, géométrie ±.35, α ±.06, λ ±.004, log κ ±.03, c/d ±.005, protocole ±.1, réaction ±.03, Fourier ±.015. Ne pas déduire ces bornes du Held. Les mesures supplémentaires ne sont pas injectées d'office dans les observations de base.
+
+## Génération réservée
+Graines gelées : 11700017 (génération), 11700031 (inverse MC), 11700043 (audit rare). 144 états catalogue tirés uniformément sans remplacement. Pour chaque état, une seule perturbation bornée uniforme indépendante par observation, réutilisée pour tous les comparateurs. 32 états hors catalogue pour chaque type :
+- lambda hors grille .05 (mécanisme similaire),
+- alpha hors grille 1.25,
+- support local L=32 et acquisition LOCAL,
+- mécanisme TRIPLE (mélange .6/.3/.1, taux lambda,4lambda,9lambda).
+Et 48 états catalogue munis d'un biais instrumental caché additionnel +.10(t−1) primaire seulement (en-dehors du contrat). 320 mondes au total. Les mondes hors catalogue/biais sont **exploratoires et non couverts** par la preuve. Aucun rejeu ou choix de modèle après observation de la réserve.
+
+## Ensemble exact, Monte-Carlo, questions
+S(O)={theta du catalogue : pour chaque observation j, |f_j(theta)−O_j|≤epsilon_j}, tolérance numérique 1e−11. Candidat vrai présent si modèle exact et bornes correctes. Un singleton de projection d'une question est une décision conditionnelle au catalogue, non découverte physique.
+Niveaux : micro, méso, macro seuls, puis micro+méso et tous. Pour chaque monde / niveau : comptage S, cardinalité des projections, couverture des vraies réponses si catalogue, décisions singleton, exclusions, cas hors catalogue. Vérifier intersections commutatives. Comparer inverse MC taille B∈{64,256,1024} tirée uniformément sans remise sur catalogue, 12 répétitions, même sous-population pour tous les niveaux d'un monde/répétition pour conserver l'emboîtement. Comparer vide MC alors S non vide, singleton MC malgré ambiguïté exacte, et exclusion vérité; ni vote majoritaire ni probabilité de causalité. Pour sous-ensemble rare de K candidats sur N, la probabilité exacte d'absence est C(N−K,B)/C(N,B), évaluée par produit logarithmique stable. Vérifier une expérience indépendante 10000 tirages hypergéométriques pour K∈{1,2,4,16,64}, B∈{64,256,1024}, tolérance absolue 0.025. Quantifier cas d'alias exact analytique D/alpha, c/lambda, uniformité D et L.
+
+## Planification d'acquisition par question
+Après micro+méso exact, comparer une acquisition supplémentaire de coût unitaire, parmi les 11 sondes décrites. Pour chaque sonde, le critère de choix est la **cardinalité maximale de projection restante** de la question après une nouvelle mesure bornée, à partir de l'ensemble compatible : une prédiction est compatible si elle se trouve dans la fenêtre de longueur 2ε autour de la valeur annoncée ; le maximum est calculé par balayage trié, avec multiplicité par étiquette. Question principale D, mécanisme, acquisition; questions secondaires R4 et transport. En cas d'égalité, minimiser cardinalité maximale des candidats puis ordre des sondes préfixé (ordre : lambda, log kappa, D, alpha, c, d, support, protocole, réaction, Fourier .5, Fourier 2). Comparer une sonde fixe lambda et un choix fondé sur la sous-population MC B=256, première répétition. Comparer décisions, gains, vrais états retenus, coûts identiques. Sur ensemble vide, abstention (pas de choix). Mesures supplémentaires tirées une fois avant choix, ne les utiliser qu'après sélection. Sur chaque monde en catalogue, exiger conservation de vérité pour exact et toute extension bornée; pour les mondes hors catalogue / biais, pas de garantie. Comptes agrégés par type et question, pas de donnée personnelle.
+
+Falsification : chercher contre-exemples de confiance conditionnelle malgré hors catalogue ou biais caché. Les projections signées et l'acquisition déclarée restent séparées. Déterminisme bit à bit du JSON, script et manifeste SHA256; aucune conclusion générale sur coût instrumental réel ou physique. 
