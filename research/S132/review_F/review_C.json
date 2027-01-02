@@ -1,0 +1,97 @@
+{
+  "checks": {
+    "4_cross_mechanism_aliases": 1,
+    "H_separates": 4,
+    "O_alias": 8,
+    "O_no_answer": 104,
+    "budget": 1040,
+    "hidden_H_alias": 4,
+    "nested": 3692,
+    "set_trace": 3692,
+    "sha": 1,
+    "unknown": 130,
+    "worlds": 8
+  },
+  "cross_mechanism_exact_center_aliases": [
+    [
+      0,
+      18,
+      [
+        "1",
+        "0",
+        "3",
+        "7/2"
+      ],
+      "1/2"
+    ],
+    [
+      1,
+      19,
+      [
+        "1",
+        "0",
+        "3",
+        "4"
+      ],
+      "0"
+    ],
+    [
+      2,
+      20,
+      [
+        "1",
+        "0",
+        "3",
+        "9/2"
+      ],
+      "-1/2"
+    ],
+    [
+      4,
+      22,
+      [
+        "2",
+        "0",
+        "1",
+        "4"
+      ],
+      "0"
+    ]
+  ],
+  "scope": "center alias identity, hidden intervention shift and targeted stored rational U/L/K checks, not new physics or full policy replay",
+  "selected_groups": [
+    [
+      "nominal",
+      0
+    ],
+    [
+      "wide",
+      1
+    ],
+    [
+      "outer",
+      2
+    ],
+    [
+      "missing",
+      3
+    ],
+    [
+      "hidden_H",
+      0
+    ],
+    [
+      "hidden_B",
+      4
+    ],
+    [
+      "outside",
+      8
+    ],
+    [
+      "incomplete",
+      12
+    ]
+  ],
+  "total": 8684
+}

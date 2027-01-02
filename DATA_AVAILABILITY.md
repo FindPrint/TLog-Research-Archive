@@ -1,3 +1,7 @@
+# S132 — disponibilité
+
+A/B/C/E/F : simulations et constructions mathématiques originales. D/D2 : trajectoires colloïdales de Fares et al. PNAS 2024, DOI10.1073/pnas.2411956121, dépôt auteur MIT ; uniquement provenance, scripts et agrégats, aucune trajectoire brute ni sortie individuelle dans les deux archives. G : métadonnées de littérature primaire uniquement. [Rapport S132](research/S132/README_S132.md) · [Archives](research/S132/ASSETS.md).
+
 # S131 — disponibilité
 
 A/B/C/E/F : simulations et constructions mathématiques originales. D : DANDI 001790 v0.260921.2038 (CC BY 4.0), provenance et résultats agrégés seulement ; aucune trace ou prédiction individuelle redistribuée, y compris dans la sauvegarde privée. [Rapport S131](research/S131/README_S131.md) · [Archives](research/S131/ASSETS.md).

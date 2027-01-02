@@ -1,0 +1,1639 @@
+{
+  "assertions": 360,
+  "band_grid_seconds": [
+    0.16,
+    0.32,
+    0.64,
+    1.28
+  ],
+  "q_fixed": [
+    0,
+    0.5,
+    1,
+    2
+  ],
+  "ratio_definition": "M_q(2b,4b)/M_q(b,2b), trapezoidal approximation from only endpoints of each band using date-mean probability, not mean of ratios",
+  "status": "retrospective_descriptive_NO_GO_marginality",
+  "summary": {
+    "DEV|XYZ|0.01": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 0.7071067811865476,
+          "next_over_previous": [
+            0.677600956802523,
+            0.0
+          ],
+          "trapezoidal_band_mass": [
+            2.7950659970678806e-05,
+            1.893939393939394e-05,
+            0.0
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            0.8403423819594596,
+            0.0
+          ],
+          "trapezoidal_band_mass": [
+            1.2749254754836278e-05,
+            1.0713739108887085e-05,
+            0.0
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.0122508435486746,
+            0.0
+          ],
+          "trapezoidal_band_mass": [
+            5.987257110460125e-06,
+            6.060606060606061e-06,
+            0.0
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            1.3441786838126157,
+            0.0
+          ],
+          "trapezoidal_band_mass": [
+            1.4428096225221047e-06,
+            1.9393939393939395e-06,
+            0.0
+          ]
+        }
+      },
+      "total_tracks": 4
+    },
+    "DEV|XYZ|0.02": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 0.7071067811865476,
+          "next_over_previous": [
+            0.9967842040002363,
+            1.062075201336586
+          ],
+          "trapezoidal_band_mass": [
+            0.00021323786646405905,
+            0.00021255213698608577,
+            0.00022574635368401865
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            1.567942828799913,
+            1.2311858500104942
+          ],
+          "trapezoidal_band_mass": [
+            9.355282202060836e-05,
+            0.0001466854764012075,
+            0.0001805970829472149
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            2.473989631664792,
+            1.3873927078903792
+          ],
+          "trapezoidal_band_mass": [
+            4.2092375445775566e-05,
+            0.00010413610042499043,
+            0.00014447766635777195
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            6.07759707949676,
+            1.6383015818138524
+          ],
+          "trapezoidal_band_mass": [
+            9.286561451012447e-06,
+            5.643997875324045e-05,
+            9.246570646897405e-05
+          ]
+        }
+      },
+      "total_tracks": 4
+    },
+    "DEV|XYZ|0.04": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 0.7071067811865476,
+          "next_over_previous": [
+            0.8460055836001596,
+            1.0032845403593325
+          ],
+          "trapezoidal_band_mass": [
+            0.002047157091183751,
+            0.0017319063296481146,
+            0.0017375948458864272
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            1.2439646193200709,
+            1.360910282366092
+          ],
+          "trapezoidal_band_mass": [
+            0.000908954529544031,
+            0.0011307072753234946,
+            0.0015387911573338914
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.8343447238822954,
+            1.8401497784868703
+          ],
+          "trapezoidal_band_mass": [
+            0.00041454536949661185,
+            0.0007604191113459466,
+            0.0013992850593004264
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            3.9855426875024595,
+            3.3657418700264032
+          ],
+          "trapezoidal_band_mass": [
+            9.416733428976562e-05,
+            0.000375307930580175,
+            0.0012631896161066577
+          ]
+        }
+      },
+      "total_tracks": 4
+    },
+    "DEV|XYZ|0.08": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 0.7071067811865476,
+          "next_over_previous": [
+            0.8876596626065975,
+            0.9183410561020618
+          ],
+          "trapezoidal_band_mass": [
+            0.012771341637944857,
+            0.01133660480937172,
+            0.01041086963325014
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            1.2876436287499824,
+            1.2378694580178156
+          ],
+          "trapezoidal_band_mass": [
+            0.005713800587802436,
+            0.007357338922831711,
+            0.00910742514485907
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.8712399989086885,
+            1.660814816370607
+          ],
+          "trapezoidal_band_mass": [
+            0.002627909220054107,
+            0.00491744884606618,
+            0.008166971902291256
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            3.948970341965572,
+            2.9812251913973515
+          ],
+          "trapezoidal_band_mass": [
+            0.0006075037337631948,
+            0.002399014227264205,
+            0.007152001648840699
+          ]
+        }
+      },
+      "total_tracks": 4
+    },
+    "DEV|XYZ|0.16": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 0.7071067811865476,
+          "next_over_previous": [
+            1.011627147691058,
+            0.9150494191002307
+          ],
+          "trapezoidal_band_mass": [
+            0.05734636800389625,
+            0.05801314269422333,
+            0.05308489252252785
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            1.423216302312316,
+            1.2752921338153203
+          ],
+          "trapezoidal_band_mass": [
+            0.02617588355464083,
+            0.03725394420239369,
+            0.047509661994907526
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            2.001632491873113,
+            1.7752132427364318
+          ],
+          "trapezoidal_band_mass": [
+            0.012301667412453327,
+            0.024623417196983226,
+            0.04371181628950861
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            3.9604952639013797,
+            3.4395003615020054
+          ],
+          "trapezoidal_band_mass": [
+            0.0029686663161781093,
+            0.011757388885326958,
+            0.04043954332140173
+          ]
+        }
+      },
+      "total_tracks": 4
+    },
+    "DEV|XY|0.01": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            1.0149143885373721,
+            1.000210134453533
+          ],
+          "trapezoidal_band_mass": [
+            0.00030652115725073926,
+            0.0003110927328849017,
+            0.00031115810418632457
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.3813641178967404,
+            1.5192760938885481
+          ],
+          "trapezoidal_band_mass": [
+            0.0001414947331508519,
+            0.00019545574724596118,
+            0.00029695124420391127
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            1.8749048905303214,
+            2.3139338669397427
+          ],
+          "trapezoidal_band_mass": [
+            6.72815810727328e-05,
+            0.00012614656539587904,
+            0.0002918948098676535
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 4.0,
+          "next_over_previous": [
+            3.456897665448181,
+            5.323978277663598
+          ],
+          "trapezoidal_band_mass": [
+            1.6601275663673897e-05,
+            5.7388911085216e-05,
+            0.00030553731599645766
+          ]
+        }
+      },
+      "total_tracks": 4
+    },
+    "DEV|XY|0.02": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            1.1473747261293914,
+            1.103859948928808
+          ],
+          "trapezoidal_band_mass": [
+            0.0013662545723567188,
+            0.001567605965780819,
+            0.0017304174413273095
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.6739806686716585,
+            1.461735367602919
+          ],
+          "trapezoidal_band_mass": [
+            0.0006218506847430991,
+            0.0010409660250601817,
+            0.0015216168553034942
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            2.4444152110192023,
+            1.9272439236532437
+          ],
+          "trapezoidal_band_mass": [
+            0.00029136402341013425,
+            0.0007122146507674871,
+            0.0013726113580284564
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 4.0,
+          "next_over_previous": [
+            5.188374919696651,
+            3.3579315670432566
+          ],
+          "trapezoidal_band_mass": [
+            6.990249713220045e-05,
+            0.00036268036294487586,
+            0.001217855839479304
+          ]
+        }
+      },
+      "total_tracks": 4
+    },
+    "DEV|XY|0.04": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            1.14189470794303,
+            1.0107266657490015
+          ],
+          "trapezoidal_band_mass": [
+            0.005357220143319559,
+            0.006117381330942404,
+            0.006183000435738606
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.635367446783542,
+            1.3532616015638128
+          ],
+          "trapezoidal_band_mass": [
+            0.0024541693386307397,
+            0.0040134686452910065,
+            0.0054312730067526535
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            2.3430905682301826,
+            1.803938636691769
+          ],
+          "trapezoidal_band_mass": [
+            0.0011577550193448793,
+            0.0027127248661481394,
+            0.004893589196759136
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 4.0,
+          "next_over_previous": [
+            4.801773186660733,
+            3.2045683364664526
+          ],
+          "trapezoidal_band_mass": [
+            0.00028143273794758067,
+            0.0013513761749252094,
+            0.004330577300820476
+          ]
+        }
+      },
+      "total_tracks": 4
+    },
+    "DEV|XY|0.08": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            1.049075841414944,
+            0.9915088802031247
+          ],
+          "trapezoidal_band_mass": [
+            0.01980308940860269,
+            0.02077494268394523,
+            0.020598540156842635
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.492490626131825,
+            1.3664220675488667
+          ],
+          "trapezoidal_band_mass": [
+            0.009031551742463203,
+            0.01347950631505088,
+            0.01841869488854983
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            2.1239601213336297,
+            1.879590662992387
+          ],
+          "trapezoidal_band_mass": [
+            0.004240710263406342,
+            0.009007099485605302,
+            0.01692966009378726
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 4.0,
+          "next_over_previous": [
+            4.299147850843465,
+            3.5587981835204574
+          ],
+          "trapezoidal_band_mass": [
+            0.0010216227487145862,
+            0.004392107244509107,
+            0.01563062328358605
+          ]
+        }
+      },
+      "total_tracks": 4
+    },
+    "DEV|XY|0.16": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            1.1288718954055277,
+            1.0670030407764328
+          ],
+          "trapezoidal_band_mass": [
+            0.06428633998553165,
+            0.07257104246815128,
+            0.07743352298583306
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.594204962386361,
+            1.4927298053363725
+          ],
+          "trapezoidal_band_mass": [
+            0.029572553742676828,
+            0.04714471192701275,
+            0.0703743166574491
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            2.251226700969641,
+            2.087125576024848
+          ],
+          "trapezoidal_band_mass": [
+            0.014011445906572386,
+            0.031542941144067534,
+            0.06583407920482984
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 4.0,
+          "next_over_previous": [
+            4.489960370093559,
+            4.083871936062703
+          ],
+          "trapezoidal_band_mass": [
+            0.0034340334278955254,
+            0.015418674000827448,
+            0.06296789004327885
+          ]
+        }
+      },
+      "total_tracks": 4
+    },
+    "DEV|Z|0.01": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.5685118955883268,
+            1.6324691684247217
+          ],
+          "trapezoidal_band_mass": [
+            0.014614311164839187,
+            0.02292272090787956,
+            0.03742063513851813
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            2.228014182060916,
+            2.313711542628484
+          ],
+          "trapezoidal_band_mass": [
+            0.006896625562053392,
+            0.015365779560618794,
+            0.03555198153088854
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            3.16456056792259,
+            3.2790662252165723
+          ],
+          "trapezoidal_band_mass": [
+            0.0033531296579583283,
+            0.010611181894706688,
+            0.034794768160562296
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 5.656854249492381,
+          "next_over_previous": [
+            6.376968985558173,
+            6.582284838588119
+          ],
+          "trapezoidal_band_mass": [
+            0.000861249504180231,
+            0.005492161376984687,
+            0.03615097056280556
+          ]
+        }
+      },
+      "total_tracks": 4
+    },
+    "DEV|Z|0.02": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.5222974993892318,
+            1.6025127624930113
+          ],
+          "trapezoidal_band_mass": [
+            0.02889573657360809,
+            0.04398790752901356,
+            0.07049118321060666
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            2.1556910991948124,
+            2.285100547554956
+          ],
+          "trapezoidal_band_mass": [
+            0.013619684971128374,
+            0.02935983366609879,
+            0.06709017198652477
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            3.052574305180605,
+            3.257842082779876
+          ],
+          "trapezoidal_band_mass": [
+            0.006613972459873762,
+            0.02018964238618281,
+            0.06577466660198267
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 5.656854249492381,
+          "next_over_previous": [
+            6.119075892659763,
+            6.607421267392322
+          ],
+          "trapezoidal_band_mass": [
+            0.0016952450681706722,
+            0.010373333228793516,
+            0.06854098258967774
+          ]
+        }
+      },
+      "total_tracks": 4
+    },
+    "DEV|Z|0.04": {
+      "all_long_slope_support_tracks": 2,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.5487059573991402,
+            1.6063660302577305
+          ],
+          "trapezoidal_band_mass": [
+            0.05527310772172099,
+            0.08560179121259372,
+            0.13750780953312525
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            2.202458175118705,
+            2.2718190828082583
+          ],
+          "trapezoidal_band_mass": [
+            0.026042298327343484,
+            0.05735707284993783,
+            0.13030489263451223
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            3.131895534927714,
+            3.21294038506282
+          ],
+          "trapezoidal_band_mass": [
+            0.012641791354964824,
+            0.03959276989810211,
+            0.12720920936211183
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 5.656854249492381,
+          "next_over_previous": [
+            6.324066394196423,
+            6.426237467317308
+          ],
+          "trapezoidal_band_mass": [
+            0.003238076735031002,
+            0.020477812261838837,
+            0.13159528440571852
+          ]
+        }
+      },
+      "total_tracks": 4
+    },
+    "DEV|Z|0.08": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.6273959242152078,
+            1.5932477150259434
+          ],
+          "trapezoidal_band_mass": [
+            0.09627415205075604,
+            0.15667616265467557,
+            0.2496239381485949
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            2.3010296314798935,
+            2.2444456851739356
+          ],
+          "trapezoidal_band_mass": [
+            0.04567007979320884,
+            0.10508820687622468,
+            0.2358647724860084
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            3.253518203862049,
+            3.1620469883139015
+          ],
+          "trapezoidal_band_mass": [
+            0.022318576566786694,
+            0.07261389514432946,
+            0.22960854845086842
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 5.656854249492381,
+          "next_over_previous": [
+            6.5048654386451235,
+            6.282390575811294
+          ],
+          "trapezoidal_band_mass": [
+            0.005783680167058904,
+            0.03762206122687872,
+            0.2363564828943384
+          ]
+        }
+      },
+      "total_tracks": 4
+    },
+    "DEV|Z|0.16": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.7491979079713742,
+            1.6882859003186024
+          ],
+          "trapezoidal_band_mass": [
+            0.13764307428103345,
+            0.24076497757913218,
+            0.4064801169373733
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            2.4623245228301824,
+            2.3845049079711216
+          ],
+          "trapezoidal_band_mass": [
+            0.06583891424101272,
+            0.16211677309215897,
+            0.3865682411026937
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            3.4667514709538647,
+            3.3679620805827146
+          ],
+          "trapezoidal_band_mass": [
+            0.03243460749063445,
+            0.11244272322796821,
+            0.37870282806925415
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 5.656854249492381,
+          "next_over_previous": [
+            6.881161548537199,
+            6.721443933622046
+          ],
+          "trapezoidal_band_mass": [
+            0.008521286192315621,
+            0.05863634689064322,
+            0.3941209180978718
+          ]
+        }
+      },
+      "total_tracks": 4
+    },
+    "HELD|XYZ|0.01": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 0.7071067811865476,
+          "next_over_previous": [
+            0.5323329393020345,
+            0.7354958543979786
+          ],
+          "trapezoidal_band_mass": [
+            0.0002480960078179657,
+            0.0001320696770708382,
+            9.713669997728127e-05
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            0.7511929829346465,
+            1.1334292735558829
+          ],
+          "trapezoidal_band_mass": [
+            0.00010792886430856654,
+            8.107540552470081e-05,
+            9.189323798711024e-05
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.0596405894117555,
+            1.7576446981223877
+          ],
+          "trapezoidal_band_mass": [
+            4.808761294982056e-05,
+            5.095558652955223e-05,
+            8.956181650338403e-05
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            2.1069812459025745,
+            4.224345859423134
+          ],
+          "trapezoidal_band_mass": [
+            1.0379538615634029e-05,
+            2.186949320426247e-05,
+            9.238430306510853e-05
+          ]
+        }
+      },
+      "total_tracks": 3
+    },
+    "HELD|XYZ|0.02": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 0.7071067811865476,
+          "next_over_previous": [
+            0.7492926219295372,
+            0.7179373490291666
+          ],
+          "trapezoidal_band_mass": [
+            0.0017384892239044709,
+            0.0013026371487756272,
+            0.0009352118613388859
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            1.0446631516177876,
+            1.0433254627853696
+          ],
+          "trapezoidal_band_mass": [
+            0.0007768953303700047,
+            0.0008115939243014714,
+            0.0008467566066656269
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.4539983099891398,
+            1.5204871895957977
+          ],
+          "trapezoidal_band_mass": [
+            0.0003568612910918079,
+            0.0005188757141480312,
+            0.0007889438763544524
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            2.8115314227702695,
+            3.236123247888265
+          ],
+          "trapezoidal_band_mass": [
+            8.22827714601589e-05,
+            0.00023134059751286145,
+            0.0007486466857917331
+          ]
+        }
+      },
+      "total_tracks": 3
+    },
+    "HELD|XYZ|0.04": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 0.7071067811865476,
+          "next_over_previous": [
+            0.803759026767847,
+            0.7928306885783359
+          ],
+          "trapezoidal_band_mass": [
+            0.011412021301634719,
+            0.00917251513485586,
+            0.007272251490362979
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            1.1325095688900786,
+            1.127531571290329
+          ],
+          "trapezoidal_band_mass": [
+            0.005112235290078623,
+            0.005789655384431588,
+            0.006528019232837663
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.5951314750509844,
+            1.6044168562960321
+          ],
+          "trapezoidal_band_mass": [
+            0.002354565460722069,
+            0.0037558414764656944,
+            0.006025935374417337
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            3.163747192981549,
+            3.2496341593685654
+          ],
+          "trapezoidal_band_mass": [
+            0.0005458959305028956,
+            0.0017270767177885865,
+            0.005612367497975934
+          ]
+        }
+      },
+      "total_tracks": 3
+    },
+    "HELD|XYZ|0.08": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 0.7071067811865476,
+          "next_over_previous": [
+            1.0142861436643644,
+            0.8985657527911275
+          ],
+          "trapezoidal_band_mass": [
+            0.05190069885448208,
+            0.05264215969459812,
+            0.04730244185452731
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            1.4180239403688089,
+            1.2624288556683267
+          ],
+          "trapezoidal_band_mass": [
+            0.023745161308309597,
+            0.033671207203102155,
+            0.04250750357838337
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.9810502810502526,
+            1.772672514226568
+          ],
+          "trapezoidal_band_mass": [
+            0.011186568633839107,
+            0.022161154936054903,
+            0.03928447023866096
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            3.8689811410020374,
+            3.4950867145300233
+          ],
+          "trapezoidal_band_mass": [
+            0.0027122371628932897,
+            0.010493594433159009,
+            0.036676022491000264
+          ]
+        }
+      },
+      "total_tracks": 3
+    },
+    "HELD|XYZ|0.16": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 0.7071067811865476,
+          "next_over_previous": [
+            1.4138635527726209,
+            1.199083144141845
+          ],
+          "trapezoidal_band_mass": [
+            0.12365435386027336,
+            0.17483038406468895,
+            0.20963616661581355
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            1.9691340663245929,
+            1.6731553122374714
+          ],
+          "trapezoidal_band_mass": [
+            0.05831363635194288,
+            0.11482736787187488,
+            0.1921240205450738
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            2.7423603132393493,
+            2.333647216601453
+          ],
+          "trapezoidal_band_mass": [
+            0.02833284241675241,
+            0.07769886260496627,
+            0.18132173445117822
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            5.336009353537686,
+            4.548171892816199
+          ],
+          "trapezoidal_band_mass": [
+            0.0072686614423951605,
+            0.038785645444319304,
+            0.1764037824545877
+          ]
+        }
+      },
+      "total_tracks": 3
+    },
+    "HELD|XY|0.01": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            0.9480145854291993,
+            0.9459426128247167
+          ],
+          "trapezoidal_band_mass": [
+            0.0012194054697910132,
+            0.0011560141709140253,
+            0.0010935230652968117
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.312815729061263,
+            1.3970508926617318
+          ],
+          "trapezoidal_band_mass": [
+            0.0005564539972199063,
+            0.0007305215600493054,
+            0.001020575797575523
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            1.814990675613905,
+            2.0681661489824807
+          ],
+          "trapezoidal_band_mass": [
+            0.00026143955422434543,
+            0.00047451035315384285,
+            0.0009813662497345
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 4.0,
+          "next_over_previous": [
+            3.4695078881488906,
+            4.5178584430771815
+          ],
+          "trapezoidal_band_mass": [
+            6.305742597438594e-05,
+            0.00021877823682449674,
+            0.0009884091043990918
+          ]
+        }
+      },
+      "total_tracks": 3
+    },
+    "HELD|XY|0.02": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            0.9919294227830967,
+            0.8696911874202877
+          ],
+          "trapezoidal_band_mass": [
+            0.0048783716877187034,
+            0.004839000412320215,
+            0.0042084360145180294
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.3925627485057623,
+            1.2075794320844055
+          ],
+          "trapezoidal_band_mass": [
+            0.002224702767428465,
+            0.0030980382004185585,
+            0.0037411272106372363
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            1.9540809653300848,
+            1.6738635118365397
+          ],
+          "trapezoidal_band_mass": [
+            0.0010445135328589086,
+            0.0020410640125892734,
+            0.0034164625759958603
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 4.0,
+          "next_over_previous": [
+            3.849037281782358,
+            3.2136267098705638
+          ],
+          "trapezoidal_band_mass": [
+            0.0002515938653610785,
+            0.0009683941676425222,
+            0.003112057362818882
+          ]
+        }
+      },
+      "total_tracks": 3
+    },
+    "HELD|XY|0.04": {
+      "all_long_slope_support_tracks": 1,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            0.9820979150419104,
+            0.9701228905864463
+          ],
+          "trapezoidal_band_mass": [
+            0.018028697912145578,
+            0.017705946630438615,
+            0.017176944125690458
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.3918324471989012,
+            1.3618839461299337
+          ],
+          "trapezoidal_band_mass": [
+            0.008189520098131915,
+            0.011398439799567528,
+            0.015523352173959516
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            1.9727723201543925,
+            1.9108779402047855
+          ],
+          "trapezoidal_band_mass": [
+            0.003829071540209439,
+            0.0075538863464161285,
+            0.014434554782180704
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 4.0,
+          "next_over_previous": [
+            3.9628510666162646,
+            3.763010075650666
+          ],
+          "trapezoidal_band_mass": [
+            0.000914885006198677,
+            0.003625553022645655,
+            0.013642992554021327
+          ]
+        }
+      },
+      "total_tracks": 3
+    },
+    "HELD|XY|0.08": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            1.1167588207062549,
+            1.027728339869303
+          ],
+          "trapezoidal_band_mass": [
+            0.058415231207815596,
+            0.06523572471492337,
+            0.06704460306143904
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.5665969300439104,
+            1.4464761758195004
+          ],
+          "trapezoidal_band_mass": [
+            0.026911768417201477,
+            0.0421598937844405,
+            0.060983281934273825
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            2.1968564517545093,
+            2.035281562244394
+          ],
+          "trapezoidal_band_mass": [
+            0.01277044456438023,
+            0.028054833533032016,
+            0.05709948542161581
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 4.0,
+          "next_over_previous": [
+            4.323849824682267,
+            4.030843418897757
+          ],
+          "trapezoidal_band_mass": [
+            0.003138953553062352,
+            0.013572363770094431,
+            0.0547080731815715
+          ]
+        }
+      },
+      "total_tracks": 3
+    },
+    "HELD|XY|0.16": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.0,
+          "next_over_previous": [
+            1.4419102457477067,
+            1.2565275841508543
+          ],
+          "trapezoidal_band_mass": [
+            0.1247763135511033,
+            0.17991624493596425,
+            0.22606972459888056
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            2.0120930801190364,
+            1.758818164678026
+          ],
+          "trapezoidal_band_mass": [
+            0.058898892637970074,
+            0.11851005430353365,
+            0.20843763620603425
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            2.8077868903375984,
+            2.4613160304023487
+          ],
+          "trapezoidal_band_mass": [
+            0.028644145384235587,
+            0.08042665589478092,
+            0.19795541742547781
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 4.0,
+          "next_over_previous": [
+            5.483589581781123,
+            4.82816751410513
+          ],
+          "trapezoidal_band_mass": [
+            0.007360642530616593,
+            0.04036274269610419,
+            0.19487808306551435
+          ]
+        }
+      },
+      "total_tracks": 3
+    },
+    "HELD|Z|0.01": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.5104534393507345,
+            1.631322187069485
+          ],
+          "trapezoidal_band_mass": [
+            0.02742103946567444,
+            0.041418203371500185,
+            0.0675664341084844
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            2.1370883329903885,
+            2.339917702952733
+          ],
+          "trapezoidal_band_mass": [
+            0.01292069835823749,
+            0.027612673715477407,
+            0.06461138405270321
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            3.0236766389440324,
+            3.355096229704584
+          ],
+          "trapezoidal_band_mass": [
+            0.006272657139639544,
+            0.018966486857233584,
+            0.06363438854544594
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 5.656854249492381,
+          "next_over_previous": [
+            6.0521931320592905,
+            6.8714649476479694
+          ],
+          "trapezoidal_band_mass": [
+            0.00160691820638445,
+            0.009725379332461002,
+            0.06682760318558578
+          ]
+        }
+      },
+      "total_tracks": 3
+    },
+    "HELD|Z|0.02": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.550579387628841,
+            1.6050423977968034
+          ],
+          "trapezoidal_band_mass": [
+            0.053508097013124124,
+            0.08296855229979462,
+            0.13316804412499184
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            2.1937944071644084,
+            2.2838514141693707
+          ],
+          "trapezoidal_band_mass": [
+            0.02527016027222975,
+            0.05543753627336585,
+            0.12661109561599238
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            3.1038084166314293,
+            3.249303566900024
+          ],
+          "trapezoidal_band_mass": [
+            0.012295525222185869,
+            0.03816295467152452,
+            0.12400302473762857
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 5.656854249492381,
+          "next_over_previous": [
+            6.2122078837542825,
+            6.566453559541295
+          ],
+          "trapezoidal_band_mass": [
+            0.0031622375395772614,
+            0.019644476973665607,
+            0.12899454574905353
+          ]
+        }
+      },
+      "total_tracks": 3
+    },
+    "HELD|Z|0.04": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.6157216897884936,
+            1.6263302367110737
+          ],
+          "trapezoidal_band_mass": [
+            0.09546382675922148,
+            0.15424297548508534,
+            0.2508500148316792
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            2.2787901269620643,
+            2.310582983124329
+          ],
+          "trapezoidal_band_mass": [
+            0.04530830779243069,
+            0.10324812446674943,
+            0.23856335943237392
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            3.2141662302172858,
+            3.2823603003855917
+          ],
+          "trapezoidal_band_mass": [
+            0.022152574301236044,
+            0.07120205623141218,
+            0.23371080267980987
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 5.656854249492381,
+          "next_over_previous": [
+            6.398936748556869,
+            6.6157575307489935
+          ],
+          "trapezoidal_band_mass": [
+            0.005745487734521162,
+            0.03676501260281022,
+            0.24322840899512335
+          ]
+        }
+      },
+      "total_tracks": 3
+    },
+    "HELD|Z|0.08": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.7741583608139853,
+            1.717227527764732
+          ],
+          "trapezoidal_band_mass": [
+            0.13933511418505581,
+            0.24720255778638808,
+            0.4245030371646375
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            2.49849230456819,
+            2.4254602875645395
+          ],
+          "trapezoidal_band_mass": [
+            0.06671806050408041,
+            0.1666945607451598,
+            0.40431103724039985
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            3.5191090133816285,
+            3.4259290529814
+          ],
+          "trapezoidal_band_mass": [
+            0.03290072129842231,
+            0.11578122486803487,
+            0.39665826206517324
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 5.656854249492381,
+          "next_over_previous": [
+            6.9900874624263745,
+            6.837594192549686
+          ],
+          "trapezoidal_band_mass": [
+            0.008658388376967849,
+            0.06052289203866121,
+            0.4138309751198615
+          ]
+        }
+      },
+      "total_tracks": 3
+    },
+    "HELD|Z|0.16": {
+      "all_long_slope_support_tracks": 0,
+      "moments": {
+        "0": {
+          "ideal_qdim_brownian_ratio": 1.4142135623730951,
+          "next_over_previous": [
+            1.9528077849783838,
+            1.8907940374081569
+          ],
+          "trapezoidal_band_mass": [
+            0.15840250739376208,
+            0.30932964959863457,
+            0.5848786570546527
+          ]
+        },
+        "0.5": {
+          "ideal_qdim_brownian_ratio": 2.0,
+          "next_over_previous": [
+            2.755676842945312,
+            2.6647840781575174
+          ],
+          "trapezoidal_band_mass": [
+            0.07640898191790434,
+            0.21055846206419604,
+            0.5610928372300032
+          ]
+        },
+        "1": {
+          "ideal_qdim_brownian_ratio": 2.8284271247461903,
+          "next_over_previous": [
+            3.8890864857363754,
+            3.7562282767940722
+          ],
+          "trapezoidal_band_mass": [
+            0.03794464429010406,
+            0.14757000331471762,
+            0.5543066192573373
+          ]
+        },
+        "2": {
+          "ideal_qdim_brownian_ratio": 5.656854249492381,
+          "next_over_previous": [
+            7.75163602470751,
+            7.471429146779078
+          ],
+          "trapezoidal_band_mass": [
+            0.01010322088068933,
+            0.07831649094432855,
+            0.5851361131149161
+          ]
+        }
+      },
+      "total_tracks": 3
+    }
+  }
+}

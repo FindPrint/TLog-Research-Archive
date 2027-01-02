@@ -1,3 +1,7 @@
+# S132 — 2 janvier 2027
+
+S132 dérive les références critiques canoniques R=pa/(p−2) et leur coïncidence conditionnelle avec les moments de retour. Les bancs 29 estimateurs et MC mettent en évidence les alias, la criticité rare et la dépendance à la qualification de l’acquisition. Les mesures colloïdales réelles ne satisfont pas la garde asymptotique requise ; D2 rétrospectif mesure l'influence de la taille de boîte sans confirmer la marginalité ; cinq sources primaires de tricriticité documentées, pas de validation universelle. V3.6.6 candidate logicielle clarifie les portées C9–MC–C10, 393/393 tests complets, sans nouvelle loi ni changement des décisions historiques. [Rapport S132](research/S132/README_S132.md) · [Archives](research/S132/ASSETS.md).
+
 # S131 — 2 janvier 2027
 
 S131 teste l’identifiabilité des mécanismes : référence conditionnelle de transport/excitation, alias du retour même exact, réponses des 29 estimateurs et acquisition complémentaire sous coût. Le MC n’a pas d’avantage général face aux comparateurs simples/greedy ; les données vasculaires murines ne confirment pas un gain conjoint des 29. L’audit C8–C10 révèle des différences de portée à expliciter. V3.6.5 et la théorie historique restent intactes. [Rapport S131](research/S131/README_S131.md) · [Archives](research/S131/ASSETS.md).
