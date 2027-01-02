@@ -1,3 +1,7 @@
+# S125 — disponibilité
+
+A/B/C/root/E : données synthétiques ; D : source Causal Chambers CC BY 4.0, provenance et code de récupération, agrégats et diagnostics, pas de données source tierces brutes. Aucun jeu de données inclus dans le monolithe. [Rapport S125](research/S125/README_S125.md) · [Archives](research/S125/ASSETS.md).
+
 # S124 — disponibilité
 
 A, B et C sont des expériences synthétiques ; D traite une source tierce BROAD publiquement documentée, dont le code source de récupération et les agrégats sont inclus, mais pas les signaux bruts. Le moteur et les tests E n'incorporent aucune donnée empirique. [Rapport S124](research/S124/README_S124.md) · [Archives](research/S124/ASSETS.md).

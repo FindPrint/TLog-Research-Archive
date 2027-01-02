@@ -1,0 +1,314 @@
+{
+  "A": {
+    "C5_generator_control_delta": [
+      0.3659313752802946,
+      0.5749227871384586,
+      0.30351778279997343,
+      0.3350969039774804,
+      0.5343939292759988,
+      0.6140968825906601,
+      0.5585841555723252,
+      0.5842105763504593
+    ],
+    "CAL_selection": {
+      "ET": "FAM_C5",
+      "LR": "FAM_C3+C5"
+    },
+    "DEV": 56,
+    "catalogue_qualified": 75,
+    "catalogue_scope": "one shared joint profile index; exact ties kept; exploratory, same held bank; no causal identification",
+    "gates": {
+      "BASE->BASE29": {
+        "ET": {
+          "ci_simultaneous_per_contrast": [
+            -0.01167618887765067,
+            0.020527866908482198
+          ],
+          "gain": 0.005436488560267857,
+          "groups": 28,
+          "passes": false
+        },
+        "LR": {
+          "ci_simultaneous_per_contrast": [
+            0.019532941548519655,
+            0.12309207404980646
+          ],
+          "gain": 0.06395448093953872,
+          "groups": 28,
+          "passes": true
+        },
+        "joint": false
+      },
+      "BASE29->BASE29_SIGNED": {
+        "ET": {
+          "ci_simultaneous_per_contrast": [
+            -0.021266092572893414,
+            0.008943857465471541
+          ],
+          "gain": -0.005166190011160714,
+          "groups": 28,
+          "passes": false
+        },
+        "LR": {
+          "ci_simultaneous_per_contrast": [
+            -0.062054766395626786,
+            0.018545063336298913
+          ],
+          "gain": -0.01571177630696179,
+          "groups": 28,
+          "passes": false
+        },
+        "joint": false
+      }
+    },
+    "held": 56
+  },
+  "B": {
+    "cost_scope": "equal two target acquisitions; prewindow 36 external standards separate assumed support; not end-to-end equal cost. With 5 simultaneous scalar observations (X,T,A,B,L) and 2 distinct target standards P,S per prewindow, illustrative bookkeeping 252 scalars/scale if separate. Fixed can reuse its DEV calibration; no hardware cost inferred.",
+    "fixed": {
+      "16P": 1,
+      "16S": 2,
+      "1P": 0,
+      "1S": 0,
+      "4P": 1,
+      "4S": 2
+    },
+    "gates": {
+      "G1": false,
+      "G2": false,
+      "G3": true
+    },
+    "n_held_rows": 32400,
+    "n_selection_inputs": 3600
+  },
+  "C": {
+    "CAL_selection": {
+      "ET": "FAM_C3+C5",
+      "LR": "FAM_C3+C5"
+    },
+    "gates": {
+      "29->SIGN": {
+        "HELD": {
+          "ET": {
+            "bounds": [
+              -0.011497186289893265,
+              -0.00018976860576206447
+            ],
+            "gain": -0.005071216159396707,
+            "n_groups": 24,
+            "passes": false
+          },
+          "LR": {
+            "bounds": [
+              -0.010864030011752544,
+              0.006491424272431458
+            ],
+            "gain": -0.0017638366128815551,
+            "n_groups": 24,
+            "passes": false
+          },
+          "joint": false
+        },
+        "TRANSFER": {
+          "ET": {
+            "bounds": [
+              -0.023114878601498086,
+              0.006735690434773733
+            ],
+            "gain": -0.00839816199408638,
+            "n_groups": 16,
+            "passes": false
+          },
+          "LR": {
+            "bounds": [
+              -0.038817195178098236,
+              0.005108776898750695
+            ],
+            "gain": -0.015947534110472478,
+            "n_groups": 16,
+            "passes": false
+          },
+          "joint": false
+        }
+      },
+      "BASE->29": {
+        "HELD": {
+          "ET": {
+            "bounds": [
+              -0.011945074134402803,
+              0.00458369829036571
+            ],
+            "gain": -0.002896626790364581,
+            "n_groups": 24,
+            "passes": false
+          },
+          "LR": {
+            "bounds": [
+              -0.0055325060848754465,
+              0.03715827230378345
+            ],
+            "gain": 0.01133368643994614,
+            "n_groups": 24,
+            "passes": false
+          },
+          "joint": false
+        },
+        "TRANSFER": {
+          "ET": {
+            "bounds": [
+              -0.05528195235464307,
+              -0.0018494963645935276
+            ],
+            "gain": -0.028562545776367188,
+            "n_groups": 16,
+            "passes": false
+          },
+          "LR": {
+            "bounds": [
+              -0.09758759912041642,
+              0.018767607211813198
+            ],
+            "gain": -0.03264001273377935,
+            "n_groups": 16,
+            "passes": false
+          },
+          "joint": false
+        }
+      }
+    },
+    "groups": 72,
+    "scope": "norm response analytic for OU/OSC and two-rate mixture; strict sustained return convention, independent response diagnostic not feature, MIX held-family transfer synthetic not physical cohort"
+  },
+  "archives": [
+    {
+      "manifest_entries": 46,
+      "members": 29,
+      "path": "A/S125_A_Individual_Families_Catalogue_Private.zip",
+      "sha256": "39cd6699d9e5aeaab50b794fe8f16901acc429b23ffc62de17de1134f30346d1"
+    },
+    {
+      "manifest_entries": 46,
+      "members": 29,
+      "path": "A/S125_A_Individual_Families_Catalogue_Public.zip",
+      "sha256": "39cd6699d9e5aeaab50b794fe8f16901acc429b23ffc62de17de1134f30346d1"
+    },
+    {
+      "manifest_entries": 23,
+      "members": 16,
+      "path": "B/S125_B_Reference_Utility_Private.zip",
+      "sha256": "38294be73ba14fc92752802add4f087e2d9e27610e40c6e055e83c27e2a2557c"
+    },
+    {
+      "manifest_entries": 8,
+      "members": 9,
+      "path": "B/S125_B_Reference_Utility_Public.zip",
+      "sha256": "070534c8655e00270143fbff12483cb62b270b62c552a27532cc676b38e230d4"
+    },
+    {
+      "manifest_entries": 45,
+      "members": 30,
+      "path": "C/S125_C_CSD_Return_Private.zip",
+      "sha256": "f9b7a396c07a0d1a8648511cccc1918085786475a9d4a44eba9b5a9bd42c64c2"
+    },
+    {
+      "manifest_entries": 16,
+      "members": 17,
+      "path": "C/S125_C_CSD_Return_Public.zip",
+      "sha256": "cf69cb6b2582608dba6c9c627e62c00683011d8a1a3d6b2e60dfc4f1e5f3d66a"
+    },
+    {
+      "manifest_entries": 27,
+      "members": 17,
+      "path": "D/S125_D_WindTunnel_Response_Backup.zip",
+      "sha256": "780cf14d91eaa394437e742f21d9f925434540589f380d5d689a7e08528df66a"
+    },
+    {
+      "manifest_entries": 11,
+      "members": 12,
+      "path": "D/S125_D_WindTunnel_Response_Public.zip",
+      "sha256": "99fad5c1e59f4125b581d3293694e3a3b25c1ee7e4959b07b9ccb41b181af047"
+    },
+    {
+      "manifest_entries": 47,
+      "members": 35,
+      "path": "E/S125_E_Class_MC_Candidate_Private.zip",
+      "sha256": "4e63c555ce46f9c0f85a7adbcadecae4e5d1edf0e4c70e93617db7dee134adbd"
+    },
+    {
+      "manifest_entries": 13,
+      "members": 14,
+      "path": "E/S125_E_Class_MC_Candidate_Public.zip",
+      "sha256": "1f73d122ad61f7e8bec794cbeb48c4cfcd313c439b6288eded6d386de80a3bd4"
+    }
+  ],
+  "assertions": {
+    "A.C5_external_control_positive": 1,
+    "A.accuracy": 94,
+    "A.alias_model": 94,
+    "A.brier": 94,
+    "A.catalogue_contains": 67,
+    "A.catalogue_coordinates": 1,
+    "A.coordinate_DEV": 68,
+    "A.disjoint": 1,
+    "A.exact_catalogue": 75,
+    "A.gate_bootstrap": 4,
+    "A.gate_joint": 2,
+    "A.gate_pass": 4,
+    "A.gate_support": 1,
+    "A.input_sha": 1,
+    "A.orientation_restored": 14,
+    "A.proba_mass": 94,
+    "A.refused_profile": 5,
+    "A.sample_catalogue": 225,
+    "A.sample_truth": 201,
+    "A.seed_keys": 1,
+    "A.seed_record": 136,
+    "A.seed_regeneration": 13,
+    "A.selection_CAL": 1,
+    "A.split": 1,
+    "A.train_CAL": 1,
+    "A.zip_synth_arrays": 26,
+    "A.zip_synth_keys": 2,
+    "B.CAL_n": 48,
+    "B.CAL_rank77": 48,
+    "B.bootstrap_contrast": 40,
+    "B.count": 1,
+    "B.coverage": 360,
+    "B.fallback": 28800,
+    "B.fixed_DEV": 1,
+    "B.gates": 1,
+    "B.no_raw_binary": 2,
+    "B.operation_choice": 28800,
+    "B.oracle_conditional": 3600,
+    "B.paired_bootstrap": 28800,
+    "B.seed_disjoint": 1,
+    "B.seed_replay_input": 3600,
+    "B.summary": 360,
+    "B.zip_synth_calibration": 2,
+    "B.zip_synth_ledger": 2,
+    "C.CAL_selection": 1,
+    "C.brier": 188,
+    "C.cadence": 288,
+    "C.complete_worlds": 72,
+    "C.dimension": 864,
+    "C.external_family": 72,
+    "C.future_free": 1440,
+    "C.gate_bootstrap": 8,
+    "C.gate_pass": 8,
+    "C.group_split": 1,
+    "C.independent_return": 864,
+    "C.joint": 4,
+    "C.label": 288,
+    "C.prefix_cadence": 1440,
+    "C.return_rate": 864,
+    "C.seed": 864,
+    "C.worlds": 1,
+    "D.raw_excluded": 2,
+    "E.zip_candidate": 2,
+    "zip.CRC": 10,
+    "zip.manifest_entry": 282,
+    "zip.manifest_path": 282,
+    "zip.paths": 10
+  },
+  "total_assertions": 103548
+}

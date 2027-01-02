@@ -1,0 +1,25 @@
+{
+  "core_sha256": "c30565f7d5cb82f1a817515dc27622dd445f26491299b9ece0d95ccf084ac259",
+  "numpy": "2.3.5",
+  "protocol_sha256": "baf0ab85e796d5079d92243ce1c44e4c016e067b9feb7bf317bb90ad0889f97a",
+  "python": "3.12.16",
+  "replay": {
+    "audit": {
+      "byte_exact": true,
+      "sha256": "5285df864c2468a0108d1f7dd6523ed625b6486ba2ed1c9a30f6746aed7c152b"
+    },
+    "measures": {
+      "byte_exact": true,
+      "sha256": "d4057080ec5c0ede6805f2636c7ed6ba23e7e0595aee6a0d20bf8edda338073a"
+    },
+    "results": {
+      "byte_exact": true,
+      "sha256": "e6d954d8b4d6e5145694a823ddf0c68e9dcd6a4efae93c90b175f7d858f32ea4"
+    }
+  },
+  "run_sha256": "ee738a260b107d34018e48f349764f0481550b1031dc5e3f756339cb7209d848",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "workers_primary": 4,
+  "workers_replay": 2
+}

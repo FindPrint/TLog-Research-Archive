@@ -1,3 +1,7 @@
+# S125 — 2 janvier 2027
+
+S125 introduit V3.6.3 candidate, Monte-Carlo conjoint de classes C1–C6 sur catalogue fini déclaré, par niveau/échelle/rôle/question. Les dénombrements exacts sont conservés et l'intervention reste conditionnelle à un modèle externe, sans posterior ni diagnostic causal. Les campagnes sur les 29, le CSD, le repère et une soufflerie réelle donnent des gains locaux mais aucune supériorité universelle confirmée. [Rapport S125](research/S125/README_S125.md) · [Archives](research/S125/ASSETS.md).
+
 # S124 — 2 janvier 2027
 
 S124 départage métriques déclarées, perturbation intrinsèque et acquisition de repères à coût égal. La rotation et le bruit peuvent modifier artificiellement les estimateurs F3 ; l'acquisition complémentaire aide conditionnellement, pas les 29 systématiquement. La nouvelle candidate logicielle V3.6.2 ajoute un contrat C8 déclaratif, sans changer la théorie ni les valeurs antérieures. [Rapport S124](research/S124/README_S124.md) · [Archives](research/S124/ASSETS.md).

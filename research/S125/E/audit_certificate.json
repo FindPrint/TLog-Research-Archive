@@ -1,0 +1,21 @@
+{
+  "candidate_sha256": "cdad29e3536431c08cfa080cf4b96793baf575ba41c575f4fe096720e7acc5d4",
+  "checks": {
+    "blocked_exact_rectangular_predictions_declared": true,
+    "blocked_finite_catalog_scope_complete_declared": true,
+    "blocked_joint_cartesian_feasibility_declared": true,
+    "blocked_observation_bounds_valid_declared": true,
+    "blocked_outer_envelopes_valid_declared": true,
+    "certificate_projection_unchanged": true,
+    "class_mc_unresolved": true,
+    "duplicate_row_changes_measure": true,
+    "exact_U_and_L": true,
+    "nonpower_of_two_draws": true,
+    "rational_denominator_three": true,
+    "representation_dependence_explicit": true,
+    "singleton_not_certified": true,
+    "upper_and_lower_masks_distinct": true
+  },
+  "scope": "SOFTWARE_ONLY",
+  "total": 14
+}

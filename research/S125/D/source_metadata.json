@@ -1,0 +1,15 @@
+{
+  "article_doi": "10.1038/s42256-024-00964-x",
+  "authors": "Juan L. Gamella; Jonas Peters; Peter B\u00fchlmann",
+  "license": "CC BY 4.0",
+  "md5": "7e9f26d192674f2aaa6481f4415007eb",
+  "metadata_hashes": {
+    "generator_source.py": "5c4764187be87d0d1e0a8e24e0f4638265da19a12451830c13377610f2d973fb",
+    "variables.csv": "c390a658ec50f4cd66062d7e0d4990b74b22faca197a8cd80c95cb17dde5904e",
+    "wt_changepoints_v1.md": "9788c203a8f78dbdcf5dd1f05edbe2de42aee64f4fa38e76c8a8c98c0198f6f9"
+  },
+  "qualification": "10 seeded step runs; distinct physically measured upwind/downwind pressure and rpm_in; explicit timestamp, intervention, load_in; other actuators intended constant; source apparatus shared, no independent cohort.",
+  "source_repo": "https://github.com/juangamella/causal-chamber/tree/main/datasets/wt_changepoints_v1",
+  "title": "wt_changepoints_v1",
+  "url": "https://causalchamber.s3.eu-central-1.amazonaws.com/downloadables/wt_changepoints_v1.zip"
+}

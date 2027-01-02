@@ -1,0 +1,56 @@
+{
+  "candidate_sha256": "cdad29e3536431c08cfa080cf4b96793baf575ba41c575f4fe096720e7acc5d4",
+  "cases": [
+    {
+      "outcomes": [
+        {
+          "all6_exact": 1,
+          "all6_sample": 58,
+          "denominator": 64,
+          "query": "micro"
+        },
+        {
+          "all6_exact": 1,
+          "all6_sample": 58,
+          "denominator": 64,
+          "query": "meso"
+        },
+        {
+          "all6_exact": 1,
+          "all6_sample": 58,
+          "denominator": 64,
+          "query": "macro"
+        }
+      ],
+      "rows": 64,
+      "synchronized": false
+    },
+    {
+      "outcomes": [
+        {
+          "all6_exact": 1,
+          "all6_sample": 2065,
+          "denominator": 2,
+          "query": "micro"
+        },
+        {
+          "all6_exact": 1,
+          "all6_sample": 2065,
+          "denominator": 2,
+          "query": "meso"
+        },
+        {
+          "all6_exact": 1,
+          "all6_sample": 2065,
+          "denominator": 2,
+          "query": "macro"
+        }
+      ],
+      "rows": 2,
+      "synchronized": true
+    }
+  ],
+  "checks": 11020,
+  "parent_sha256": "c30565f7d5cb82f1a817515dc27622dd445f26491299b9ece0d95ccf084ac259",
+  "scope": "conditional class catalogue synthetic software audit"
+}

@@ -1,0 +1,246 @@
+{
+  "catalog": {
+    "available_at_exclusive": 0,
+    "frozen_before_observation_declared": true,
+    "hypotheses": [
+      {
+        "id": "H00",
+        "labels": {
+          "mechanism": "OFF"
+        },
+        "predictions": {
+          "macro": {
+            "bounds": [
+              0,
+              0
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          },
+          "meso": {
+            "bounds": [
+              0,
+              0
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          },
+          "micro": {
+            "bounds": [
+              0,
+              0
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "H01",
+        "labels": {
+          "mechanism": "ON"
+        },
+        "predictions": {
+          "macro": {
+            "bounds": [
+              0,
+              0
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          },
+          "meso": {
+            "bounds": [
+              0,
+              0
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          },
+          "micro": {
+            "bounds": [
+              0,
+              0
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          }
+        }
+      }
+    ],
+    "id": "fixture",
+    "provenance": "synthetic Boolean catalogue"
+  },
+  "class_mc": {
+    "available_at_exclusive": 128,
+    "catalog_scope_complete_declared": true,
+    "draws": 4096,
+    "provenance": "synthetic Boolean fixture",
+    "queries": [
+      {
+        "classes_by_hypothesis": {
+          "H00": [],
+          "H01": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ]
+        },
+        "id": "micro",
+        "level": "micro",
+        "mode": "noncausal_resampling",
+        "question": "mechanism",
+        "role": "target",
+        "scale": "micro",
+        "view": "micro"
+      },
+      {
+        "classes_by_hypothesis": {
+          "H00": [],
+          "H01": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ]
+        },
+        "id": "meso",
+        "level": "meso",
+        "mode": "noncausal_resampling",
+        "question": "mechanism",
+        "role": "target",
+        "scale": "meso",
+        "view": "meso"
+      },
+      {
+        "classes_by_hypothesis": {
+          "H00": [],
+          "H01": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6"
+          ]
+        },
+        "id": "macro",
+        "level": "macro",
+        "mode": "noncausal_resampling",
+        "question": "mechanism",
+        "role": "target",
+        "scale": "macro",
+        "view": "macro"
+      }
+    ],
+    "sampling": "uniform_catalog_rows_with_replacement",
+    "schema": "tlog-class-mc-v1",
+    "seed": 125999
+  },
+  "coordinates": [
+    {
+      "backend": "external",
+      "field": null,
+      "id": "micro",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "fixture",
+      "role": "target",
+      "scale": "micro",
+      "support": "fixture",
+      "unit": "declared"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "meso",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "fixture",
+      "role": "target",
+      "scale": "meso",
+      "support": "fixture",
+      "unit": "declared"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "macro",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "fixture",
+      "role": "target",
+      "scale": "macro",
+      "support": "fixture",
+      "unit": "declared"
+    }
+  ],
+  "cutoff_exclusive": 128,
+  "observations": {
+    "macro": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0,
+        0
+      ],
+      "independence_declared": false,
+      "provenance": "fixture",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "meso": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0,
+        0
+      ],
+      "independence_declared": false,
+      "provenance": "fixture",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "micro": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0,
+        0
+      ],
+      "independence_declared": false,
+      "provenance": "fixture",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    }
+  },
+  "questions": [
+    "mechanism"
+  ],
+  "schema": "tlog-finite-inverse-v1",
+  "views": [
+    {
+      "coordinates": [
+        "micro"
+      ],
+      "extends": [],
+      "id": "micro"
+    },
+    {
+      "coordinates": [
+        "meso"
+      ],
+      "extends": [],
+      "id": "meso"
+    },
+    {
+      "coordinates": [
+        "macro"
+      ],
+      "extends": [],
+      "id": "macro"
+    }
+  ]
+}
