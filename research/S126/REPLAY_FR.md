@@ -1,0 +1,4 @@
+# Reproduction S126
+Extraire les sous-archives A/B/C/D/E et suivre leurs README. Les expériences utilisent le monolithe gelé V3.6.3 de la release S125, SHA cdad29e3536431c08cfa080cf4b96793baf575ba41c575f4fe096720e7acc5d4. Le pont E est un script externe, pas une modification du moteur.
+D : récupération de la source via les fichiers/provenances documentés, source sous licence CC BY 4.0 ; aucun signal source ni ligne individuelle dans les ZIP.
+Racine : python group_rank.py et python uncertainty_margin_exact.py ; comparer les JSON. Les expériences secondaires group_catalogue.py et margin_catalogue.py utilisent A/private/measurements.json du ZIP A synthétique, avec A/public/catalogue.py et dépendances à leur chemin relatif. Comparer les sorties exactes JSON. Les marges hypothétiques ne sont pas des intervalles métrologiques estimés. Pour la figure, python visualize.py.

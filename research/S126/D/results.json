@@ -1,0 +1,341 @@
+{
+  "catalogue_output_only_aggregate": true,
+  "durations_aggregate": {
+    "CAL/128": {
+      "mean_post_seconds": 95.99609375,
+      "mean_pre_seconds": 102.14388020833333
+    },
+    "CAL/48": {
+      "mean_post_seconds": 35.869791666666664,
+      "mean_pre_seconds": 38.517578125
+    },
+    "CAL/80": {
+      "mean_post_seconds": 59.544270833333336,
+      "mean_pre_seconds": 63.634765625
+    },
+    "HELD/128": {
+      "mean_post_seconds": 76.15673828125,
+      "mean_pre_seconds": 83.4443359375
+    },
+    "HELD/48": {
+      "mean_post_seconds": 29.70751953125,
+      "mean_pre_seconds": 31.0458984375
+    },
+    "HELD/80": {
+      "mean_post_seconds": 48.18115234375,
+      "mean_pre_seconds": 51.76708984375
+    },
+    "TRAIN/128": {
+      "mean_post_seconds": 78.47688802083333,
+      "mean_pre_seconds": 85.26236979166667
+    },
+    "TRAIN/48": {
+      "mean_post_seconds": 29.973307291666668,
+      "mean_pre_seconds": 32.1650390625
+    },
+    "TRAIN/80": {
+      "mean_post_seconds": 49.372395833333336,
+      "mean_pre_seconds": 53.577473958333336
+    }
+  },
+  "event_support_gate": true,
+  "field_status_counts": {
+    "CAL/128/POST": {
+      "AVAILABLE_CATEGORY": 6,
+      "AVAILABLE_POINT": 164,
+      "NON_ESTIMABLE": 4
+    },
+    "CAL/128/PRE": {
+      "AVAILABLE_CATEGORY": 6,
+      "AVAILABLE_POINT": 167,
+      "NON_ESTIMABLE": 1
+    },
+    "CAL/48/POST": {
+      "AVAILABLE_CATEGORY": 6,
+      "AVAILABLE_POINT": 133,
+      "NON_ESTIMABLE": 35
+    },
+    "CAL/48/PRE": {
+      "AVAILABLE_CATEGORY": 6,
+      "AVAILABLE_POINT": 134,
+      "NON_ESTIMABLE": 34
+    },
+    "CAL/80/POST": {
+      "AVAILABLE_CATEGORY": 6,
+      "AVAILABLE_POINT": 159,
+      "NON_ESTIMABLE": 9
+    },
+    "CAL/80/PRE": {
+      "AVAILABLE_CATEGORY": 6,
+      "AVAILABLE_POINT": 163,
+      "NON_ESTIMABLE": 5
+    },
+    "HELD/128/POST": {
+      "AVAILABLE_CATEGORY": 8,
+      "AVAILABLE_POINT": 220,
+      "NON_ESTIMABLE": 4
+    },
+    "HELD/128/PRE": {
+      "AVAILABLE_CATEGORY": 8,
+      "AVAILABLE_POINT": 224
+    },
+    "HELD/48/POST": {
+      "AVAILABLE_CATEGORY": 8,
+      "AVAILABLE_POINT": 180,
+      "NON_ESTIMABLE": 44
+    },
+    "HELD/48/PRE": {
+      "AVAILABLE_CATEGORY": 8,
+      "AVAILABLE_POINT": 176,
+      "NON_ESTIMABLE": 48
+    },
+    "HELD/80/POST": {
+      "AVAILABLE_CATEGORY": 8,
+      "AVAILABLE_POINT": 218,
+      "NON_ESTIMABLE": 6
+    },
+    "HELD/80/PRE": {
+      "AVAILABLE_CATEGORY": 8,
+      "AVAILABLE_POINT": 223,
+      "NON_ESTIMABLE": 1
+    },
+    "TRAIN/128/POST": {
+      "AVAILABLE_CATEGORY": 12,
+      "AVAILABLE_POINT": 326,
+      "NON_ESTIMABLE": 10
+    },
+    "TRAIN/128/PRE": {
+      "AVAILABLE_CATEGORY": 12,
+      "AVAILABLE_POINT": 331,
+      "NON_ESTIMABLE": 5
+    },
+    "TRAIN/48/POST": {
+      "AVAILABLE_CATEGORY": 12,
+      "AVAILABLE_POINT": 262,
+      "NON_ESTIMABLE": 74
+    },
+    "TRAIN/48/PRE": {
+      "AVAILABLE_CATEGORY": 12,
+      "AVAILABLE_POINT": 269,
+      "NON_ESTIMABLE": 67
+    },
+    "TRAIN/80/POST": {
+      "AVAILABLE_CATEGORY": 12,
+      "AVAILABLE_POINT": 328,
+      "NON_ESTIMABLE": 8
+    },
+    "TRAIN/80/PRE": {
+      "AVAILABLE_CATEGORY": 12,
+      "AVAILABLE_POINT": 328,
+      "NON_ESTIMABLE": 8
+    }
+  },
+  "joint_gate": false,
+  "outputs": {
+    "DIRECT": {
+      "catalogue": {
+        "cal_profiles": 6,
+        "fields": [
+          "128/lag1",
+          "128/maximum",
+          "128/mean",
+          "128/median",
+          "128/minimum",
+          "128/rmssd",
+          "128/sd",
+          "48/lag1",
+          "48/maximum",
+          "48/mean",
+          "48/median",
+          "48/minimum",
+          "48/rmssd",
+          "48/sd",
+          "80/lag1",
+          "80/maximum",
+          "80/mean",
+          "80/median",
+          "80/minimum",
+          "80/rmssd",
+          "80/sd"
+        ],
+        "n_coordinates": 21,
+        "radii": {
+          "2-Back": 0.6035492743089119,
+          "Walking": 0.5454545454545454
+        },
+        "ready": true,
+        "train_profiles": 12
+      },
+      "metrics": {
+        "ambiguity": 2,
+        "correct_singleton_rate": 0.25,
+        "coverage": 0.5,
+        "covered_true": 4,
+        "empty": 4,
+        "n_qualified_HELD": 8,
+        "reasons": {
+          "AVAILABLE": 4,
+          "OUTSIDE_CALIBRATED_CATALOGUE": 4
+        },
+        "singleton": 2,
+        "singleton_conditional_error": 0.0,
+        "singleton_correct": 2,
+        "singleton_coverage": 0.25,
+        "singleton_errors": 0
+      }
+    },
+    "DIRECT_SIGN": {
+      "metrics": {
+        "ambiguity": 0,
+        "correct_singleton_rate": 0.5,
+        "coverage": 0.5,
+        "covered_true": 4,
+        "empty": 0,
+        "n_qualified_HELD": 8,
+        "reasons": {
+          "AVAILABLE": 8
+        },
+        "singleton": 8,
+        "singleton_conditional_error": 0.5,
+        "singleton_correct": 4,
+        "singleton_coverage": 1.0,
+        "singleton_errors": 4
+      }
+    },
+    "F3": {
+      "catalogue": {
+        "cal_profiles": 6,
+        "fields": [
+          "128/BoxCounting",
+          "128/CorrelationD2",
+          "128/DFA_Dim",
+          "128/FisherInfo",
+          "128/GraphDimension",
+          "128/Higuchi",
+          "128/Hurst",
+          "128/HurstRS_Raw",
+          "128/InformationD1",
+          "128/Katz",
+          "128/LZ76_Witness",
+          "128/LevinaBickel",
+          "128/LocalPCA",
+          "128/MFA_Dim",
+          "128/MaxLyapunov",
+          "128/MultifractalDeltaAlpha",
+          "128/PCAIntrinsic95",
+          "128/PermutationEntropy",
+          "128/Petrosian",
+          "128/SampleEn",
+          "128/Sevcik",
+          "128/SingularityFmax",
+          "128/SpectralBeta",
+          "128/SpectralDimensionBruteInfo",
+          "128/SpectralR2",
+          "128/TwoNN",
+          "128/VisibilityGraph",
+          "48/BoxCounting",
+          "48/CorrelationD2",
+          "48/FisherInfo",
+          "48/Higuchi",
+          "48/HurstRS_Raw",
+          "48/InformationD1",
+          "48/Katz",
+          "48/LZ76_Witness",
+          "48/LevinaBickel",
+          "48/PCAIntrinsic95",
+          "48/PermutationEntropy",
+          "48/Petrosian",
+          "48/SampleEn",
+          "48/Sevcik",
+          "48/SpectralBeta",
+          "48/SpectralDimensionBruteInfo",
+          "48/SpectralR2",
+          "48/TwoNN",
+          "48/VisibilityGraph",
+          "80/BoxCounting",
+          "80/CorrelationD2",
+          "80/DFA_Dim",
+          "80/FisherInfo",
+          "80/GraphDimension",
+          "80/Higuchi",
+          "80/Hurst",
+          "80/HurstRS_Raw",
+          "80/InformationD1",
+          "80/Katz",
+          "80/LZ76_Witness",
+          "80/LevinaBickel",
+          "80/LocalPCA",
+          "80/MultifractalDeltaAlpha",
+          "80/PCAIntrinsic95",
+          "80/PermutationEntropy",
+          "80/Petrosian",
+          "80/SampleEn",
+          "80/Sevcik",
+          "80/SingularityFmax",
+          "80/SpectralBeta",
+          "80/SpectralDimensionBruteInfo",
+          "80/SpectralR2",
+          "80/TwoNN",
+          "80/VisibilityGraph"
+        ],
+        "n_coordinates": 71,
+        "radii": {
+          "2-Back": 1.0,
+          "Walking": 0.8437744536650614
+        },
+        "ready": true,
+        "train_profiles": 12
+      },
+      "metrics": {
+        "ambiguity": 2,
+        "correct_singleton_rate": 0.0,
+        "coverage": 0.25,
+        "covered_true": 2,
+        "empty": 5,
+        "n_qualified_HELD": 8,
+        "reasons": {
+          "AVAILABLE": 3,
+          "OUTSIDE_CALIBRATED_CATALOGUE": 5
+        },
+        "singleton": 1,
+        "singleton_conditional_error": 1.0,
+        "singleton_correct": 0,
+        "singleton_coverage": 0.125,
+        "singleton_errors": 1
+      }
+    }
+  },
+  "qualified_events": 26,
+  "refusal_reasons": {},
+  "refused_events": 0,
+  "source_beat_count": 42413,
+  "support": {
+    "CAL": {
+      "by_label": {
+        "2-Back": 3,
+        "Walking": 3
+      },
+      "complete_subjects": 3,
+      "qualified_events": 6,
+      "refused_events": 0
+    },
+    "HELD": {
+      "by_label": {
+        "2-Back": 4,
+        "Walking": 4
+      },
+      "complete_subjects": 4,
+      "qualified_events": 8,
+      "refused_events": 0
+    },
+    "TRAIN": {
+      "by_label": {
+        "2-Back": 6,
+        "Walking": 6
+      },
+      "complete_subjects": 6,
+      "qualified_events": 12,
+      "refused_events": 0
+    }
+  }
+}

@@ -1,0 +1,754 @@
+{
+  "aggregate": {
+    "DIRECT": {
+      "control_macro": {
+        "ambiguous": 5,
+        "empty": 0,
+        "n": 24,
+        "singleton_correct": 18,
+        "singleton_wrong": 1,
+        "true_not_excluded": 23,
+        "unresolved": 0
+      },
+      "control_micro": {
+        "ambiguous": 6,
+        "empty": 0,
+        "n": 24,
+        "singleton_correct": 17,
+        "singleton_wrong": 1,
+        "true_not_excluded": 23,
+        "unresolved": 0
+      },
+      "flux_macro": {
+        "ambiguous": 6,
+        "empty": 0,
+        "n": 24,
+        "singleton_correct": 18,
+        "singleton_wrong": 0,
+        "true_not_excluded": 24,
+        "unresolved": 0
+      },
+      "flux_micro": {
+        "ambiguous": 6,
+        "empty": 0,
+        "n": 24,
+        "singleton_correct": 18,
+        "singleton_wrong": 0,
+        "true_not_excluded": 24,
+        "unresolved": 0
+      },
+      "joint": {
+        "ambiguous": 5,
+        "empty": 1,
+        "n": 24,
+        "rank_covered": 22,
+        "singleton_correct": 17,
+        "singleton_wrong": 1,
+        "true_not_excluded": 22,
+        "unresolved": 0
+      }
+    },
+    "FIELDS29": {
+      "control_macro": {
+        "ambiguous": 24,
+        "empty": 0,
+        "n": 24,
+        "singleton_correct": 0,
+        "singleton_wrong": 0,
+        "true_not_excluded": 24,
+        "unresolved": 24
+      },
+      "control_micro": {
+        "ambiguous": 24,
+        "empty": 0,
+        "n": 24,
+        "singleton_correct": 0,
+        "singleton_wrong": 0,
+        "true_not_excluded": 23,
+        "unresolved": 24
+      },
+      "flux_macro": {
+        "ambiguous": 24,
+        "empty": 0,
+        "n": 24,
+        "singleton_correct": 0,
+        "singleton_wrong": 0,
+        "true_not_excluded": 24,
+        "unresolved": 24
+      },
+      "flux_micro": {
+        "ambiguous": 24,
+        "empty": 0,
+        "n": 24,
+        "singleton_correct": 0,
+        "singleton_wrong": 0,
+        "true_not_excluded": 23,
+        "unresolved": 24
+      },
+      "joint": {
+        "ambiguous": 24,
+        "empty": 0,
+        "n": 24,
+        "rank_covered": 22,
+        "singleton_correct": 0,
+        "singleton_wrong": 0,
+        "true_not_excluded": 22,
+        "unresolved": 24
+      }
+    },
+    "UNION": {
+      "control_macro": {
+        "ambiguous": 24,
+        "empty": 0,
+        "n": 24,
+        "singleton_correct": 0,
+        "singleton_wrong": 0,
+        "true_not_excluded": 24,
+        "unresolved": 24
+      },
+      "control_micro": {
+        "ambiguous": 24,
+        "empty": 0,
+        "n": 24,
+        "singleton_correct": 0,
+        "singleton_wrong": 0,
+        "true_not_excluded": 23,
+        "unresolved": 24
+      },
+      "flux_macro": {
+        "ambiguous": 24,
+        "empty": 0,
+        "n": 24,
+        "singleton_correct": 0,
+        "singleton_wrong": 0,
+        "true_not_excluded": 24,
+        "unresolved": 24
+      },
+      "flux_micro": {
+        "ambiguous": 24,
+        "empty": 0,
+        "n": 24,
+        "singleton_correct": 0,
+        "singleton_wrong": 0,
+        "true_not_excluded": 23,
+        "unresolved": 24
+      },
+      "joint": {
+        "ambiguous": 24,
+        "empty": 0,
+        "n": 24,
+        "rank_covered": 22,
+        "singleton_correct": 0,
+        "singleton_wrong": 0,
+        "true_not_excluded": 22,
+        "unresolved": 24
+      }
+    }
+  },
+  "batteries": 340,
+  "historical_fields_slots": 9860,
+  "margin_aggregate": {
+    "DIRECT": [
+      {
+        "ambiguous_possible": 5,
+        "no_possible": 1,
+        "radius": "0",
+        "singleton_possible": 18,
+        "true_contained": 22,
+        "true_possible": 22,
+        "unknown_support": 0
+      },
+      {
+        "ambiguous_possible": 5,
+        "no_possible": 1,
+        "radius": "1/100",
+        "singleton_possible": 18,
+        "true_contained": 11,
+        "true_possible": 22,
+        "unknown_support": 0
+      },
+      {
+        "ambiguous_possible": 6,
+        "no_possible": 0,
+        "radius": "1/10",
+        "singleton_possible": 18,
+        "true_contained": 6,
+        "true_possible": 24,
+        "unknown_support": 0
+      }
+    ],
+    "FIELDS29": [
+      {
+        "ambiguous_possible": 24,
+        "no_possible": 0,
+        "radius": "0",
+        "singleton_possible": 0,
+        "true_contained": 0,
+        "true_possible": 22,
+        "unknown_support": 24
+      },
+      {
+        "ambiguous_possible": 24,
+        "no_possible": 0,
+        "radius": "1/100",
+        "singleton_possible": 0,
+        "true_contained": 0,
+        "true_possible": 22,
+        "unknown_support": 24
+      },
+      {
+        "ambiguous_possible": 24,
+        "no_possible": 0,
+        "radius": "1/10",
+        "singleton_possible": 0,
+        "true_contained": 0,
+        "true_possible": 24,
+        "unknown_support": 24
+      }
+    ],
+    "UNION": [
+      {
+        "ambiguous_possible": 24,
+        "no_possible": 0,
+        "radius": "0",
+        "singleton_possible": 0,
+        "true_contained": 0,
+        "true_possible": 22,
+        "unknown_support": 24
+      },
+      {
+        "ambiguous_possible": 24,
+        "no_possible": 0,
+        "radius": "1/100",
+        "singleton_possible": 0,
+        "true_contained": 0,
+        "true_possible": 22,
+        "unknown_support": 24
+      },
+      {
+        "ambiguous_possible": 24,
+        "no_possible": 0,
+        "radius": "1/10",
+        "singleton_possible": 0,
+        "true_contained": 0,
+        "true_possible": 24,
+        "unknown_support": 24
+      }
+    ]
+  },
+  "margin_checks": 35736,
+  "qualification": {
+    "DIRECT": {
+      "logistic": {
+        "CAL_groups": 9,
+        "CAL_scores": [
+          "28491023833429/202290298890586",
+          "10982534126153/21676623559540",
+          "186436934308531/653546343871481",
+          "697241099652217/1011451494452930",
+          "621411240899809/1011451494452930",
+          "95429709573415/653546343871481",
+          "39011574976334/63428017800877",
+          "244572964651119/505725747226465",
+          "252912066976106/578258250552737"
+        ],
+        "envelope_finite": true,
+        "omitted_DEV": [],
+        "prediction_count": 12,
+        "q": "39011574976334/63428017800877",
+        "rank": 8,
+        "support_count": 12
+      },
+      "periodic": {
+        "CAL_groups": 9,
+        "CAL_scores": [
+          "775204669089/8677238391241",
+          "73605082396005/169538893932017",
+          "104838902425150/212793825996963",
+          "0",
+          "79983287559707/320135966606731",
+          "19545353389323/57276844805908",
+          "1362029540153/26821200550200",
+          "12346109664423/29103269691521",
+          "277130321960/946753282443"
+        ],
+        "envelope_finite": true,
+        "omitted_DEV": [],
+        "prediction_count": 12,
+        "q": "73605082396005/169538893932017",
+        "rank": 8,
+        "support_count": 12
+      },
+      "rapid_ar": {
+        "CAL_groups": 9,
+        "CAL_scores": [
+          "8152851942840576/11492952295717069",
+          "14392332513231944/11492952295717069",
+          "8563042391504524/11492952295717069",
+          "8862390503147148/7233323369676077",
+          "953325823603545/815733039464759",
+          "6656375851054707/22985904591434138",
+          "69881952899743/815733039464759",
+          "193599549770535/815733039464759",
+          "20019797512600875/45971809182868276"
+        ],
+        "envelope_finite": true,
+        "omitted_DEV": [],
+        "prediction_count": 12,
+        "q": "8862390503147148/7233323369676077",
+        "rank": 8,
+        "support_count": 12
+      },
+      "slow_ar": {
+        "CAL_groups": 9,
+        "CAL_scores": [
+          "502026336308999/1131747790760215",
+          "755645473344273/1131747790760215",
+          "339872874681037/140750018280771",
+          "939972047270453/281500036561542",
+          "1745235956575081/563000073123084",
+          "23916513303725/52151876955819",
+          "31874295405369/46916672760257",
+          "58318660963846/250736638192103",
+          "215935893389511/187666691041028"
+        ],
+        "envelope_finite": true,
+        "omitted_DEV": [],
+        "prediction_count": 12,
+        "q": "1745235956575081/563000073123084",
+        "rank": 8,
+        "support_count": 12
+      }
+    },
+    "FIELDS29": {
+      "logistic": {
+        "CAL_groups": 9,
+        "CAL_scores": [
+          "753804883193919/753170180201084",
+          "768689645735247/856121408096290",
+          "2156986146002323/2184930842211414",
+          "44034772852298/16810832446855",
+          "12159037730699036/1529480437287331",
+          "325765808259714/84054162234275",
+          "140610908318602/84054162234275",
+          "231482162545571/125402574127623",
+          "6926899684185088/3937065425797601"
+        ],
+        "envelope_finite": true,
+        "omitted_DEV": [
+          "flux:micro:SpectralDimension",
+          "flux:micro:MaxLyapunov",
+          "flux:macro:SpectralDimension",
+          "control:micro:SpectralDimension",
+          "control:micro:MaxLyapunov",
+          "control:macro:SpectralDimension"
+        ],
+        "prediction_count": 110,
+        "q": "325765808259714/84054162234275",
+        "rank": 8,
+        "support_count": 110
+      },
+      "periodic": {
+        "CAL_groups": 9,
+        "CAL_scores": [
+          "57841599636852/27908862710357",
+          null,
+          "1",
+          "451559543933307/1038061348969145",
+          "35825302605912/27908862710357",
+          "42539490396885/24008009257567",
+          "524850503202628/465277756111785",
+          "8371136116630489/8757717671023065",
+          "633235651183004/465277756111785"
+        ],
+        "envelope_finite": true,
+        "omitted_DEV": [
+          "flux:micro:MFA_Dim",
+          "flux:micro:SpectralDimension",
+          "flux:micro:MaxLyapunov",
+          "flux:macro:GraphDimension",
+          "flux:macro:SpectralDimension",
+          "control:micro:MFA_Dim",
+          "control:micro:SpectralDimension",
+          "control:micro:MaxLyapunov",
+          "control:macro:GraphDimension",
+          "control:macro:SpectralDimension"
+        ],
+        "prediction_count": 106,
+        "q": "57841599636852/27908862710357",
+        "rank": 8,
+        "support_count": 106
+      },
+      "rapid_ar": {
+        "CAL_groups": 9,
+        "CAL_scores": [
+          "237548571204104/112893449955091",
+          null,
+          null,
+          null,
+          null,
+          null,
+          "366878699462078/503189257976807",
+          null,
+          null
+        ],
+        "envelope_finite": false,
+        "omitted_DEV": [
+          "flux:micro:SpectralDimension",
+          "flux:micro:MaxLyapunov",
+          "flux:macro:SpectralDimension",
+          "control:micro:SpectralDimension",
+          "control:micro:MaxLyapunov",
+          "control:macro:SpectralDimension"
+        ],
+        "prediction_count": 0,
+        "q": null,
+        "rank": 8,
+        "support_count": 110
+      },
+      "slow_ar": {
+        "CAL_groups": 9,
+        "CAL_scores": [
+          null,
+          "615834760685240/214959283425619",
+          null,
+          "149427981876201/51250539686635",
+          "1618983849503881/586762756073128",
+          "718159923043226/87587144493567",
+          "2839978115952557/880144134109692",
+          "1542017573337565/1408459670821872",
+          "840949451061121/198258595534272"
+        ],
+        "envelope_finite": false,
+        "omitted_DEV": [
+          "flux:micro:LocalPCA",
+          "flux:micro:MFA_Dim",
+          "flux:micro:SpectralDimension",
+          "flux:micro:MaxLyapunov",
+          "flux:macro:SpectralDimension",
+          "control:micro:LocalPCA",
+          "control:micro:GraphDimension",
+          "control:micro:MFA_Dim",
+          "control:micro:SpectralDimension",
+          "control:micro:MaxLyapunov",
+          "control:macro:SpectralDimension"
+        ],
+        "prediction_count": 0,
+        "q": null,
+        "rank": 8,
+        "support_count": 105
+      }
+    },
+    "UNION": {
+      "logistic": {
+        "CAL_groups": 9,
+        "CAL_scores": [
+          "753804883193919/753170180201084",
+          "768689645735247/856121408096290",
+          "2156986146002323/2184930842211414",
+          "44034772852298/16810832446855",
+          "12159037730699036/1529480437287331",
+          "325765808259714/84054162234275",
+          "140610908318602/84054162234275",
+          "231482162545571/125402574127623",
+          "6926899684185088/3937065425797601"
+        ],
+        "envelope_finite": true,
+        "omitted_DEV": [
+          "flux:micro:SpectralDimension",
+          "flux:micro:MaxLyapunov",
+          "flux:macro:SpectralDimension",
+          "control:micro:SpectralDimension",
+          "control:micro:MaxLyapunov",
+          "control:macro:SpectralDimension"
+        ],
+        "prediction_count": 122,
+        "q": "325765808259714/84054162234275",
+        "rank": 8,
+        "support_count": 122
+      },
+      "periodic": {
+        "CAL_groups": 9,
+        "CAL_scores": [
+          "57841599636852/27908862710357",
+          null,
+          "1",
+          "451559543933307/1038061348969145",
+          "35825302605912/27908862710357",
+          "42539490396885/24008009257567",
+          "524850503202628/465277756111785",
+          "8371136116630489/8757717671023065",
+          "633235651183004/465277756111785"
+        ],
+        "envelope_finite": true,
+        "omitted_DEV": [
+          "flux:micro:MFA_Dim",
+          "flux:micro:SpectralDimension",
+          "flux:micro:MaxLyapunov",
+          "flux:macro:GraphDimension",
+          "flux:macro:SpectralDimension",
+          "control:micro:MFA_Dim",
+          "control:micro:SpectralDimension",
+          "control:micro:MaxLyapunov",
+          "control:macro:GraphDimension",
+          "control:macro:SpectralDimension"
+        ],
+        "prediction_count": 118,
+        "q": "57841599636852/27908862710357",
+        "rank": 8,
+        "support_count": 118
+      },
+      "rapid_ar": {
+        "CAL_groups": 9,
+        "CAL_scores": [
+          "237548571204104/112893449955091",
+          null,
+          null,
+          null,
+          null,
+          null,
+          "366878699462078/503189257976807",
+          null,
+          null
+        ],
+        "envelope_finite": false,
+        "omitted_DEV": [
+          "flux:micro:SpectralDimension",
+          "flux:micro:MaxLyapunov",
+          "flux:macro:SpectralDimension",
+          "control:micro:SpectralDimension",
+          "control:micro:MaxLyapunov",
+          "control:macro:SpectralDimension"
+        ],
+        "prediction_count": 0,
+        "q": null,
+        "rank": 8,
+        "support_count": 122
+      },
+      "slow_ar": {
+        "CAL_groups": 9,
+        "CAL_scores": [
+          null,
+          "615834760685240/214959283425619",
+          null,
+          "939972047270453/281500036561542",
+          "1745235956575081/563000073123084",
+          "718159923043226/87587144493567",
+          "2839978115952557/880144134109692",
+          "1542017573337565/1408459670821872",
+          "840949451061121/198258595534272"
+        ],
+        "envelope_finite": false,
+        "omitted_DEV": [
+          "flux:micro:LocalPCA",
+          "flux:micro:MFA_Dim",
+          "flux:micro:SpectralDimension",
+          "flux:micro:MaxLyapunov",
+          "flux:macro:SpectralDimension",
+          "control:micro:LocalPCA",
+          "control:micro:GraphDimension",
+          "control:micro:MFA_Dim",
+          "control:micro:SpectralDimension",
+          "control:micro:MaxLyapunov",
+          "control:macro:SpectralDimension"
+        ],
+        "prediction_count": 0,
+        "q": null,
+        "rank": 8,
+        "support_count": 117
+      }
+    }
+  },
+  "scope": "synthetic compiler, no validation of universal physical law",
+  "stress_summary": {
+    "amputated": {
+      "MC_status": "ABSTAIN_UNVALIDATED_OR_INCOMPLETE_DECLARATIONS",
+      "views": {
+        "control_macro": {
+          "fully_tested": [
+            "slow_ar"
+          ],
+          "not_excluded": [
+            "slow_ar"
+          ],
+          "status": "CONDITIONAL_SINGLETON_NOT_CERTIFIED"
+        },
+        "control_micro": {
+          "fully_tested": [
+            "slow_ar"
+          ],
+          "not_excluded": [
+            "slow_ar"
+          ],
+          "status": "CONDITIONAL_SINGLETON_NOT_CERTIFIED"
+        },
+        "flux_macro": {
+          "fully_tested": [
+            "slow_ar"
+          ],
+          "not_excluded": [
+            "slow_ar"
+          ],
+          "status": "CONDITIONAL_SINGLETON_NOT_CERTIFIED"
+        },
+        "flux_micro": {
+          "fully_tested": [
+            "slow_ar"
+          ],
+          "not_excluded": [
+            "slow_ar"
+          ],
+          "status": "CONDITIONAL_SINGLETON_NOT_CERTIFIED"
+        },
+        "joint": {
+          "fully_tested": [
+            "slow_ar"
+          ],
+          "not_excluded": [
+            "slow_ar"
+          ],
+          "status": "CONDITIONAL_SINGLETON_NOT_CERTIFIED"
+        }
+      }
+    },
+    "duplicate": {
+      "MC_scope": "see complete record in evidence/results.json"
+    },
+    "future": {
+      "future_hidden": true,
+      "views": {
+        "control_macro": {
+          "fully_tested": [],
+          "not_excluded": [
+            "periodic",
+            "rapid_ar",
+            "slow_ar"
+          ],
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        },
+        "control_micro": {
+          "fully_tested": [],
+          "not_excluded": [
+            "periodic",
+            "rapid_ar",
+            "slow_ar"
+          ],
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        },
+        "flux_macro": {
+          "fully_tested": [],
+          "not_excluded": [
+            "periodic",
+            "rapid_ar",
+            "slow_ar"
+          ],
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        },
+        "flux_micro": {
+          "fully_tested": [],
+          "not_excluded": [
+            "periodic",
+            "rapid_ar",
+            "slow_ar"
+          ],
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        },
+        "joint": {
+          "fully_tested": [],
+          "not_excluded": [
+            "periodic",
+            "rapid_ar",
+            "slow_ar"
+          ],
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        }
+      }
+    },
+    "gap": {
+      "refused_flux_fields": 64,
+      "views": {
+        "control_macro": {
+          "fully_tested": [],
+          "not_excluded": [
+            "periodic",
+            "rapid_ar",
+            "slow_ar"
+          ],
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        },
+        "control_micro": {
+          "fully_tested": [],
+          "not_excluded": [
+            "periodic",
+            "rapid_ar",
+            "slow_ar"
+          ],
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        },
+        "flux_macro": {
+          "fully_tested": [],
+          "not_excluded": [
+            "logistic",
+            "periodic",
+            "rapid_ar",
+            "slow_ar"
+          ],
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        },
+        "flux_micro": {
+          "fully_tested": [],
+          "not_excluded": [
+            "logistic",
+            "periodic",
+            "rapid_ar",
+            "slow_ar"
+          ],
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        },
+        "joint": {
+          "fully_tested": [],
+          "not_excluded": [
+            "periodic",
+            "rapid_ar",
+            "slow_ar"
+          ],
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        }
+      }
+    },
+    "outside": {
+      "not_all_envelopes_finite": false,
+      "views": {
+        "control_macro": {
+          "fully_tested": [],
+          "not_excluded": [],
+          "status": "OUT_OF_CATALOG_GIVEN_QUALIFIED_CONSTRAINTS"
+        },
+        "control_micro": {
+          "fully_tested": [],
+          "not_excluded": [],
+          "status": "OUT_OF_CATALOG_GIVEN_QUALIFIED_CONSTRAINTS"
+        },
+        "flux_macro": {
+          "fully_tested": [],
+          "not_excluded": [],
+          "status": "OUT_OF_CATALOG_GIVEN_QUALIFIED_CONSTRAINTS"
+        },
+        "flux_micro": {
+          "fully_tested": [],
+          "not_excluded": [],
+          "status": "OUT_OF_CATALOG_GIVEN_QUALIFIED_CONSTRAINTS"
+        },
+        "joint": {
+          "fully_tested": [],
+          "not_excluded": [],
+          "status": "OUT_OF_CATALOG_GIVEN_QUALIFIED_CONSTRAINTS"
+        }
+      }
+    },
+    "unknown": {
+      "MC_scope": "see complete record in evidence/results.json"
+    },
+    "wrong_unit_refused": true
+  }
+}

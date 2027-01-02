@@ -1,0 +1,131 @@
+{
+  "assertions": 744471,
+  "cost_diagnostic": {
+    "bias:fixed": {
+      "additional_sampled_id_checks": 0.0,
+      "exact_duplicate_comparisons": 88.80625,
+      "exact_group_comparisons": 12.80625
+    },
+    "bias:mc16": {
+      "additional_sampled_id_checks": 16.0,
+      "exact_duplicate_comparisons": 88.3625,
+      "exact_group_comparisons": 12.3625
+    },
+    "bias:none": {
+      "additional_sampled_id_checks": 0.0,
+      "exact_duplicate_comparisons": 88.0,
+      "exact_group_comparisons": 12.0
+    },
+    "bias:simple": {
+      "additional_sampled_id_checks": 0.0,
+      "exact_duplicate_comparisons": 88.8,
+      "exact_group_comparisons": 12.8
+    },
+    "missing:fixed": {
+      "additional_sampled_id_checks": 0.0,
+      "exact_duplicate_comparisons": 88.0,
+      "exact_group_comparisons": 12.0
+    },
+    "missing:mc16": {
+      "additional_sampled_id_checks": 16.0,
+      "exact_duplicate_comparisons": 88.0,
+      "exact_group_comparisons": 12.0
+    },
+    "missing:none": {
+      "additional_sampled_id_checks": 0.0,
+      "exact_duplicate_comparisons": 88.0,
+      "exact_group_comparisons": 12.0
+    },
+    "missing:simple": {
+      "additional_sampled_id_checks": 0.0,
+      "exact_duplicate_comparisons": 88.0,
+      "exact_group_comparisons": 12.0
+    },
+    "nominal:fixed": {
+      "additional_sampled_id_checks": 0.0,
+      "exact_duplicate_comparisons": 89.675,
+      "exact_group_comparisons": 13.675
+    },
+    "nominal:mc16": {
+      "additional_sampled_id_checks": 16.0,
+      "exact_duplicate_comparisons": 88.4125,
+      "exact_group_comparisons": 12.4125
+    },
+    "nominal:none": {
+      "additional_sampled_id_checks": 0.0,
+      "exact_duplicate_comparisons": 88.0,
+      "exact_group_comparisons": 12.0
+    },
+    "nominal:simple": {
+      "additional_sampled_id_checks": 0.0,
+      "exact_duplicate_comparisons": 89.35,
+      "exact_group_comparisons": 13.35
+    },
+    "ood:fixed": {
+      "additional_sampled_id_checks": 0.0,
+      "exact_duplicate_comparisons": 88.0,
+      "exact_group_comparisons": 12.0
+    },
+    "ood:mc16": {
+      "additional_sampled_id_checks": 16.0,
+      "exact_duplicate_comparisons": 88.0,
+      "exact_group_comparisons": 12.0
+    },
+    "ood:none": {
+      "additional_sampled_id_checks": 0.0,
+      "exact_duplicate_comparisons": 88.0,
+      "exact_group_comparisons": 12.0
+    },
+    "ood:simple": {
+      "additional_sampled_id_checks": 0.0,
+      "exact_duplicate_comparisons": 88.0,
+      "exact_group_comparisons": 12.0
+    },
+    "prevalence:fixed": {
+      "additional_sampled_id_checks": 0.0,
+      "exact_duplicate_comparisons": 89.80625,
+      "exact_group_comparisons": 13.80625
+    },
+    "prevalence:mc16": {
+      "additional_sampled_id_checks": 16.0,
+      "exact_duplicate_comparisons": 88.525,
+      "exact_group_comparisons": 12.525
+    },
+    "prevalence:none": {
+      "additional_sampled_id_checks": 0.0,
+      "exact_duplicate_comparisons": 88.0,
+      "exact_group_comparisons": 12.0
+    },
+    "prevalence:simple": {
+      "additional_sampled_id_checks": 0.0,
+      "exact_duplicate_comparisons": 89.6375,
+      "exact_group_comparisons": 13.6375
+    }
+  },
+  "held_groups": 800,
+  "mc_records": 25600,
+  "null_diagnostic": {
+    "bias": {
+      "all_compatible": 157,
+      "brier_null_only": 0.8331250000000001
+    },
+    "missing": {
+      "all_compatible": 159,
+      "brier_null_only": 0.8333333333333334
+    },
+    "nominal": {
+      "all_compatible": 160,
+      "brier_null_only": 0.8333333333333334
+    },
+    "ood": {
+      "all_compatible": 159,
+      "brier_null_only": null
+    },
+    "prevalence": {
+      "all_compatible": 157,
+      "brier_null_only": 0.8323958333333333
+    }
+  },
+  "scope": "independent exact arithmetic and synthetic ledger; post-run diagnostic, no tuning",
+  "scores": 16000
+}

@@ -1,0 +1,42 @@
+{
+  "checks": 30,
+  "core_sha256": "cdad29e3536431c08cfa080cf4b96793baf575ba41c575f4fe096720e7acc5d4",
+  "reports": [
+    {
+      "case": "partial",
+      "exact_combination_count": 2,
+      "exact_count": 33,
+      "full_denominators": [
+        44,
+        64
+      ],
+      "missed": 0,
+      "sample_count": 48,
+      "status": "ABSTAIN_UNRESOLVED_SUPPORT_OR_MEMBERSHIP"
+    },
+    {
+      "case": "complete",
+      "exact_combination_count": 1,
+      "exact_count": 1,
+      "full_denominators": [
+        44,
+        64
+      ],
+      "missed": 0,
+      "sample_count": 3,
+      "status": "CONDITIONAL_SINGLE_COMBINATION_NOT_CERTIFIED"
+    },
+    {
+      "case": "out_of_catalog",
+      "exact_combination_count": 0,
+      "exact_count": 0,
+      "full_denominators": [
+        44,
+        64
+      ],
+      "missed": 0,
+      "sample_count": 0,
+      "status": "NO_NOT_EXCLUDED_DECLARED_ROW"
+    }
+  ]
+}

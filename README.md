@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.3 (S125, Monte-Carlo conjoint de classes déclaré, non promue physiquement). Dernière campagne calculée : S125 (Monte-Carlo de classes et réponse aux perturbations). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.3 (S125, Monte-Carlo conjoint de classes déclaré, non promue physiquement). Dernière campagne calculée : S126 (catalogue de signatures mesurées). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **V3.4.2 candidate technique (S95, non promue) :** [Fichier .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py) · [Guide](research/S95/D/GUIDE_V342_FR.md) · [Rapport S95](research/S95/README_S95.md).
 
@@ -14,6 +14,10 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S126 — Catalogue de signatures mesurées
+
+S126 relie les signatures réellement mesurées des 29 au catalogue inverse/MC C1–C6, avec qualification par groupes, marges déclarées et distinction possible/robuste. Le transfert et les biais instrumentaux limitent l'identification ; une acquisition complémentaire peut aider sans garantir la causalité. V3.6.3 est gelée, aucune modification de la théorie. [Rapport S126](research/S126/README_S126.md) · [Archives](research/S126/ASSETS.md).
 
 ## S125 — Monte-Carlo de classes et réponse aux perturbations
 

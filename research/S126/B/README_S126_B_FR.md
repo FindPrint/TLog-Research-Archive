@@ -1,0 +1,47 @@
+# S126-B — Monte Carlo non causal et recherche exacte conditionnelle aux signatures
+## Verdict
+Une acquisition complémentaire mesurée lève ici les alias que le rééchantillonnage seul ne peut résoudre. Les duplications administratives des lignes peuvent changer les fréquences MC sans changer la géométrie de compatibilité. L'équilibrage des mécanismes déclarés élimine cette dépendance particulière mais ne devient pas une loi de probabilité physique. À petit catalogue, le dénombrement exact groupé est meilleur et moins cher en comparaisons que le tirage MC-64. Aucune modification du moteur ni validation universelle de la référence 4.
+
+## Montage et qualification
+Protocole figé avant résultats : PROTOCOL_S126_B_FR.md et PROTOCOL.sha256. Six mécanismes M0–M5 avec combinaisons C1–C6 déclarées, quatre signatures signées synthétiques : micro, méso, macro complémentaire et nuisance N identiquement distribuée selon le mécanisme. Ce ne sont pas les 29 estimateurs, ni des régimes physiques inférés. Les réponses M0/M1 et M2/M3 sont volontairement aliasées aux deux premières coordonnées mais séparables avec la troisième. Les signatures ont une dispersion instrumentale et une lecture moyenne de trois acquisitions indépendantes du bruit conditionnel du générateur, plus une erreur de groupe. 240 groupes DEV (40 par mécanisme) pour les centres et 3 répétitions par groupe ; 60 CAL indépendants pour la largeur simultanée via rang 58/60 de résidus maximaux (0,4219586); ±0,05 de résolution déclarée ajoute une tolérance de mesure. 240 labels DEV supplémentaires calibrent un poids de fréquence empirique (lissé +1) ; ce n'est pas une estimation d'un univers réel. 800 HELD (160 par stress), groupes indépendants.
+Les risques calculés utilisent les mesures synthétiques, pas le mécanisme latent HELD. Les centres et rayons sont déterminés avant HELD. L'intersection rectangulaire n'est valide que dans ce catalogue. Le niveau de couverture conformal sous nominal repose sur l'échangeabilité de la loi de génération et les centres DEV gelés; une déclaration de ±0,05 ne constitue pas une vérification instrumentale. Couverture transférée mesurée, jamais garantie. Les limites de la forme rectangulaire et la non-identifiabilité d'un biais caché restent explicites.
+
+Les trois signatures sont traitées séparément, une coordonnée manquante n'exclut rien. L'étiquetage M/C vient du catalogue, pas de la mesure seule. Le catalogue représenté en lignes multiples comporte 44 lignes : M0×32, M2×8, autres×1, ou version inverse M1×32, M3×8. Les poids groupe_équilibrés sont 1 par mécanisme déclaré; les poids alias sont 1 par groupe d'alias en micro/méso (puis également répartis entre mécanismes). L'équilibrage alterne des conventions, sans preuve de vraies probabilités d'hypothèses. L'estimation empirique DEV est également dépendante du recrutement.
+
+## 1. Exact, fréquences et acquisition
+Brier multiclasses = somme des six erreurs quadratiques, pas divisé par 6. On utilise comme score exploratoire la fraction des poids des survivants, ou uniforme si aucun survivant; cette normalisation est **hors moteur**, un comparateur d'erreur numérique, non une probabilité postérieure. Les vrais comptages MC/exacts du moteur gardent le dénominateur total (44 lignes ou nombre de tirages). C7 reste distinct, N est un contrôle négatif apparié utilisé pour le diagnostic, pas pour classer.
+ 
+| Nominal (160 groupes) | Brier groupe | Couverture vrai mécanisme | Coût moyen coordonnées |
+|---|---:|---:|---:|
+| Sans macro |0,3375|100%|2,000|
+| Macro fixe |0,0000|100%|3,000|
+| Macro si ambiguïté exacte |0,0000|100%|2,675|
+| Macro si ambiguïté observée par MC16 dupliqué |0,2344|100%|2,206|
+
+G1 et G2 passent pour les mesures nominales (IC Wilson 95% pour 160/160: environ [97,7%;100%]; non certificat physique). G3 échoue: MC16 semble économiser des acquisitions mais laisse des alias non explorés, dégrade fortement le score. Les 108 acquisitions exactes simples sont déclenchées par l'ambiguïté elle-même; MC16 n'en déclenche que 33. À coût maximum 3, l'acquisition directe demeure une comparaison forte. Les vrais candidats restent calculés exactement dans toutes les variantes, même si un tirage les manque. Aucun élagage MC ni adoption de singleton naïf.
+
+Sans macro nominale, changer seulement la multiplicité des lignes porte Brier 0,3375→0,591/0,577; le poids fréquence DEV donne 0,341, alias équilibré 0,3375 dans ce montage où chaque ambiguïté est interne au même groupe d'alias. Sous prévalence réelle synthétique déplacée vers M0, les poids de duplication favorables donnent 0,387, défavorables 1,160, universels groupe 0,432. Un classement local meilleur par chance n'autorise pas de supposer une prévalence universelle. Les 240 labels de fréquence DEV ne voient pas ce transfert.
+
+## 2. Efficacité MC
+Sur les candidats survivants des 160 groupes nominaux sans macro :
+
+| draws | Lignes dupliquées : groupes avec miss | Groupe équilibré : groupes avec miss |
+|---:|---:|---:|
+|4|149|113|
+|16|116|16|
+|64|33|0|
+|256|0|0|
+
+G4 passe pour groupe équilibré à 64 tirages (0/160 manque), mais exact = 6 comparaisons groupées par signature. MC64 dupliqué manque encore au moins un mécanisme retenu dans 33/160 cas, malgré 64>44. La probabilité de manquer un groupe de masse p en d tirages indépendants avec remise est (1−p)^d; à p=1/44 et d=64, elle est ≈0,23. Les erreurs maximales de fréquence (dénominateur total) diminuent avec le nombre de tirages mais ne corrigent jamais les poids artificiels. Un singleton de tirage naïf est faux dans 35/160 cas pour MC16 dupliqué, 9/160 pour MC16 équilibré; ces résultats ne constituent pas des diagnostics. Les 42/160 zéros hits MC16 dupliqué sont distingués de l'absence exacte de candidat. À 256 tirages, Brier dupliqué≈0,587 et équilibré≈0,346 au lieu de 0,338 exact groupe ; un tirage convergeant ne corrige pas une distribution mal spécifiée.
+
+## 3. Stress : pourquoi C8–C10 importent
+Biais caché de deux coordonnées, transposant les signatures à une autre famille : couverture vrai mécanisme 0/160 pour toutes les stratégies; fixe macro laisse 64 singletons conditionnels tous faux, et 96 hors catalogue. Une mesure supplémentaire ne peut réparer des contraintes amont invalides. Distinguer C8 observabilité, C9 exactitude/calibration de la chaîne et C10 acquisition. OOD volontaire très éloigné : 160/160 refus (ce n'est pas un détecteur OOD universel). Macro manquante : tentative comptée, aucune exclusion ou réduction de score, et un candidat unique partiel ne constitue pas un régime certifié. Prévalence déplacée : couverture 157/160, sans recalibration HELD. Cette moindre couverture ne prouve pas que les poids empiriques sont corrects.
+
+Le nul N est réellement identique en loi par mécanisme; en post-analyse indépendante, le score N seul ne laisse apparaître aucune forte discrimination et sa couverture des six candidats est élevée. Ce témoin n'est pas un test général contre tous les nuls C7. Il ne participe pas aux décisions. Les valeurs N sont mesurées dans le générateur à titre de contrôle séparé, exclues du budget des signatures utiles.
+
+## 4. Coût du calcul
+Comptes abstraits, pas temps CPU ni coût énergétique. Le modèle conserve l'exact et ajoute les 16 vérifications d'identités de tirage pour MC16. Le calcul initial sur 44 lignes nécessite 88 tests élémentaires pour deux signatures, puis un test macro par groupe retenu après réutilisation des comparaisons des doublons exacts. Une version dédupliquée exploitant les six identités de mécanismes déclarées nécessite 12 tests initiaux. Le coût théorique de préparation des correspondances et des centres n'est pas gratuit : 720 paquets instrumentaux DEV +180 CAL à quatre signatures (3 600 lectures scalaires au total), et 240 labels DEV de fréquence supplémentaires; toutes stratégies partagent ce budget hors HELD, pas de prétention à gratuité dans un domaine réel. La décision simple examine les groupes exacts déjà calculés; la MC ajoute 16 tests d'identités, sans gain de score. Le nombre de signatures acquises est la métrique de coût cible, chaque signature instrumentale étant calculée avec trois répétitions; la nuisance est à part.
+
+## 5. Moteur V3.6.3 et reproduction
+V3.6.3 gelée SHA-256 cdad29e3536431c08cfa080cf4b96793baf575ba41c575f4fe096720e7acc5d4. Trois vraies exécutions CLI --inverse-catalog avec class_mc, et trois sans, parité de la sortie inverse exacte. La vue partielle conserve 33/44 lignes, 48/64 tirages, 2 combinaisons et abstention explicite. La complète conserve 1/44 ligne (3/64 tirages) et une combinaison unique conditionnelle non certifiée. La vue OOD conserve 0/44 et 0/64, aucun posterior fabriqué. 30 assertions CLI. Le regroupement de mécanismes et les probabilités heuristiques sont des diagnostics du banc externe, pas une nouvelle fonctionnalité cachée du moteur.
+Banc principal 16 000 scores, 25 600 lignes de diagnostic MC ; 744 471 assertions indépendantes. Trois sorties ont été reproduites à l'octet près. Aucun brut réel, aucune donnée individuelle. Les ledger synthétiques sont archivés en privé. Pour reproduire : `python run.py --out replay`, `python audit.py replay audit_replay.json`, puis `python cli_check.py --core /chemin/TLog_V3_6_3_Universel_Candidate.py --results replay/results.json --out replay`. Aucune causalité estimée : les signatures, interventions et étiquettes ne sont que des déclarations simulées. Aucune théorie universelle démontrée.

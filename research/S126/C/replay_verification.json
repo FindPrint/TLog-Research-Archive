@@ -1,0 +1,31 @@
+{
+  "core_sha256": "cdad29e3536431c08cfa080cf4b96793baf575ba41c575f4fe096720e7acc5d4",
+  "numpy": "2.3.5",
+  "protocol_sha256": "5228c53a36adf8a42430b2c203b202eda042df01c4dacaadf35a995f00611f9b",
+  "python": "3.12.16",
+  "replay": {
+    "audit": {
+      "byte_exact": true,
+      "sha256": "c04426c28a9686bebc405175a6e38772eff3f5f5b8feab5346e831b088c17c7e"
+    },
+    "evidence": {
+      "byte_exact": true,
+      "sha256": "6455c557394716192fa8c0ba74227aee1f08b60d0ef089ac77fb3936088e27d7"
+    },
+    "results": {
+      "byte_exact": true,
+      "sha256": "3e8d246717f4ce8d8f13e1874359015d2e83724251223c4fe262e0b13b54dc0d"
+    },
+    "stress_policy": {
+      "byte_exact": true,
+      "sha256": "c7f847803c50f8d24950bb43b9c0a18b2946a815a4f8ec6bb9a31619726b3d48"
+    },
+    "summary": {
+      "byte_exact": true,
+      "sha256": "8a67e122265cb17a8c851612b4f14ff256502213007a8c0feaa99599f3df7ccf"
+    }
+  },
+  "run_sha256": "9f5be25a9ff8caafb6bcc2d0d48369a07cc8547700d85f2cedf4a5894719d027",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0"
+}

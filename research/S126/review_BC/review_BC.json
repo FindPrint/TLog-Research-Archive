@@ -1,0 +1,1021 @@
+{
+  "B": {
+    "bias_fixed": {
+      "brier": 1.3000000000000003,
+      "coverage": 0.0,
+      "coverage_wilson95": [
+        0.0,
+        0.02344619517150519
+      ],
+      "mean_comparisons": 88.80625,
+      "mean_cost": 3.0,
+      "mean_planning": 0.0,
+      "missing": 0,
+      "n": 160,
+      "naive_wrong": 64,
+      "null_all_compatible": 157,
+      "ood": 96,
+      "singleton": 64
+    },
+    "gates": {
+      "G1": true,
+      "G2": true,
+      "G3": false,
+      "G4": true
+    },
+    "nominal_MC64": {
+      "group": {
+        "any_miss": 0,
+        "brier": 0.357806604180763,
+        "maxerr": 0.14583333333333334,
+        "mean_maxerr": 0.0462890625,
+        "n": 160,
+        "naive_false_single": 0,
+        "total_missed": 0,
+        "zero_hit": 0
+      },
+      "row": {
+        "any_miss": 33,
+        "brier": 0.6326868573976028,
+        "maxerr": 0.1335227272727273,
+        "mean_maxerr": 0.03274147727272727,
+        "n": 160,
+        "naive_false_single": 10,
+        "total_missed": 33,
+        "zero_hit": 8
+      }
+    },
+    "nominal_actions": {
+      "fixed": {
+        "brier": 0.0,
+        "coverage": 1.0,
+        "coverage_wilson95": [
+          0.9765538048284949,
+          1.0
+        ],
+        "mean_comparisons": 89.675,
+        "mean_cost": 3.0,
+        "mean_planning": 0.0,
+        "missing": 0,
+        "n": 160,
+        "naive_wrong": 0,
+        "null_all_compatible": 160,
+        "ood": 0,
+        "singleton": 160
+      },
+      "mc16": {
+        "brier": 0.234375,
+        "coverage": 1.0,
+        "coverage_wilson95": [
+          0.9765538048284949,
+          1.0
+        ],
+        "mean_comparisons": 88.4125,
+        "mean_cost": 2.20625,
+        "mean_planning": 16.0,
+        "missing": 0,
+        "n": 160,
+        "naive_wrong": 0,
+        "null_all_compatible": 160,
+        "ood": 0,
+        "singleton": 33
+      },
+      "none": {
+        "brier": 0.3375,
+        "coverage": 1.0,
+        "coverage_wilson95": [
+          0.9765538048284949,
+          1.0
+        ],
+        "mean_comparisons": 88.0,
+        "mean_cost": 2.0,
+        "mean_planning": 0.0,
+        "missing": 0,
+        "n": 160,
+        "naive_wrong": 0,
+        "null_all_compatible": 160,
+        "ood": 0,
+        "singleton": 0
+      },
+      "simple": {
+        "brier": 0.0,
+        "coverage": 1.0,
+        "coverage_wilson95": [
+          0.9765538048284949,
+          1.0
+        ],
+        "mean_comparisons": 89.35,
+        "mean_cost": 2.675,
+        "mean_planning": 0.0,
+        "missing": 0,
+        "n": 160,
+        "naive_wrong": 0,
+        "null_all_compatible": 160,
+        "ood": 0,
+        "singleton": 108
+      }
+    }
+  },
+  "C": {
+    "comparator": {
+      "DIRECT": {
+        "ET": {
+          "accuracy": 1.0,
+          "brier": 0.0002644856770833333,
+          "n": 432
+        },
+        "LR": {
+          "accuracy": 0.6597222222222222,
+          "brier": 0.3942830093392277,
+          "n": 432
+        }
+      },
+      "DIRECT+29": {
+        "ET": {
+          "accuracy": 1.0,
+          "brier": 0.00029839409722222225,
+          "n": 432
+        },
+        "LR": {
+          "accuracy": 0.6527777777777778,
+          "brier": 0.5805533788508068,
+          "n": 432
+        }
+      },
+      "DIRECT+SIGN": {
+        "ET": {
+          "accuracy": 1.0,
+          "brier": 0.00025770399305555556,
+          "n": 432
+        },
+        "LR": {
+          "accuracy": 0.625,
+          "brier": 0.6378417604499022,
+          "n": 432
+        }
+      },
+      "OBS29": {
+        "ET": {
+          "accuracy": 0.3333333333333333,
+          "brier": 0.6666666666666666,
+          "n": 432
+        },
+        "LR": {
+          "accuracy": 0.3333333333333333,
+          "brier": 0.6666666666666666,
+          "n": 432
+        }
+      },
+      "RESP29": {
+        "ET": {
+          "accuracy": 0.6180555555555556,
+          "brier": 0.4271511501736111,
+          "n": 432
+        },
+        "LR": {
+          "accuracy": 0.5347222222222222,
+          "brier": 0.6820783096384953,
+          "n": 432
+        }
+      }
+    },
+    "gates": {
+      "DIRECT+29->DIRECT+SIGN": {
+        "ET": {
+          "bounds": [
+            -0.00022040473090277778,
+            0.000405269198947484
+          ],
+          "gain": 4.069010416666668e-05,
+          "groups": 24,
+          "passes": false
+        },
+        "LR": {
+          "bounds": [
+            -0.11114979758840893,
+            -0.011960988939208916
+          ],
+          "gain": -0.057288381599095384,
+          "groups": 24,
+          "passes": false
+        },
+        "joint": false
+      },
+      "DIRECT->DIRECT+29": {
+        "ET": {
+          "bounds": [
+            -0.00039681328667534724,
+            0.00021533966064453172
+          ],
+          "gain": -3.3908420138888884e-05,
+          "groups": 24,
+          "passes": false
+        },
+        "LR": {
+          "bounds": [
+            -0.31794855908601866,
+            -0.0701520451209562
+          ],
+          "gain": -0.18627036951157913,
+          "groups": 24,
+          "passes": false
+        },
+        "joint": false
+      }
+    },
+    "held_policies": {
+      "HELD|nominal|EXACT": {
+        "actions": {
+          "X_VAR": 108,
+          "Y_VAR": 108
+        },
+        "correct_unique": 108,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": 1.0,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 12,
+        "qualified": 108,
+        "retained": 108,
+        "worlds": 108
+      },
+      "HELD|nominal|FIX_PAIR": {
+        "actions": {
+          "X_PAIR": 108,
+          "Y_PAIR": 108
+        },
+        "correct_unique": 12,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": 2.7777777777777777,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 12,
+        "qualified": 108,
+        "retained": 108,
+        "worlds": 108
+      },
+      "HELD|nominal|FIX_VAR": {
+        "actions": {
+          "X_VAR": 108,
+          "Y_VAR": 108
+        },
+        "correct_unique": 108,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": 1.0,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 12,
+        "qualified": 108,
+        "retained": 108,
+        "worlds": 108
+      },
+      "HELD|nominal|INCOMPLETE": {
+        "actions": {
+          "X_VAR": 108,
+          "Y_VAR": 108
+        },
+        "correct_unique": 48,
+        "empty": 60,
+        "false_unique": 0,
+        "mean_residual_cardinality": 0.4444444444444444,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 12,
+        "qualified": 108,
+        "retained": 48,
+        "worlds": 108
+      },
+      "HELD|nominal|MC16": {
+        "actions": {
+          "X_PAIR": 13,
+          "X_VAR": 96,
+          "Y_PAIR": 10,
+          "Y_VAR": 97
+        },
+        "correct_unique": 95,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": 1.1296296296296295,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 12,
+        "qualified": 108,
+        "retained": 108,
+        "worlds": 108
+      },
+      "HELD|nominal|MC4": {
+        "actions": {
+          "X_PAIR": 54,
+          "X_VAR": 69,
+          "Y_PAIR": 38,
+          "Y_VAR": 55
+        },
+        "correct_unique": 53,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": 1.7777777777777777,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 12,
+        "qualified": 108,
+        "retained": 108,
+        "worlds": 108
+      },
+      "HELD|nominal|RANDOM": {
+        "actions": {
+          "X_PAIR": 56,
+          "X_VAR": 53,
+          "Y_PAIR": 57,
+          "Y_VAR": 50
+        },
+        "correct_unique": 25,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": 2.2962962962962963,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 12,
+        "qualified": 108,
+        "retained": 108,
+        "worlds": 108
+      },
+      "HELD|nominal|UNSAFE_MC_VERIFY": {
+        "actions": {
+          "X_VAR": 108,
+          "Y_VAR": 108
+        },
+        "correct_unique": 43,
+        "empty": 65,
+        "false_unique": 0,
+        "mean_residual_cardinality": 0.39814814814814814,
+        "measure_pairs": 128,
+        "null_false_exclusion": 6,
+        "null_worlds": 12,
+        "qualified": 108,
+        "retained": 43,
+        "worlds": 108
+      },
+      "HELD|wide_variable|EXACT": {
+        "actions": {
+          "X_PAIR": 108,
+          "X_VAR": 54,
+          "Y_PAIR": 54
+        },
+        "correct_unique": 12,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": 2.611111111111111,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 12,
+        "qualified": 108,
+        "retained": 108,
+        "worlds": 108
+      },
+      "HELD|wide_variable|FIX_PAIR": {
+        "actions": {
+          "X_PAIR": 108,
+          "Y_PAIR": 108
+        },
+        "correct_unique": 12,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": 2.7777777777777777,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 12,
+        "qualified": 108,
+        "retained": 108,
+        "worlds": 108
+      },
+      "HELD|wide_variable|FIX_VAR": {
+        "actions": {
+          "X_VAR": 108,
+          "Y_VAR": 108
+        },
+        "correct_unique": 108,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": 1.0,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 12,
+        "qualified": 108,
+        "retained": 108,
+        "worlds": 108
+      },
+      "HELD|wide_variable|INCOMPLETE": {
+        "actions": {
+          "X_VAR": 108,
+          "Y_VAR": 108
+        },
+        "correct_unique": 48,
+        "empty": 60,
+        "false_unique": 0,
+        "mean_residual_cardinality": 0.4444444444444444,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 12,
+        "qualified": 108,
+        "retained": 48,
+        "worlds": 108
+      },
+      "HELD|wide_variable|MC16": {
+        "actions": {
+          "X_PAIR": 81,
+          "X_VAR": 39,
+          "Y_PAIR": 77,
+          "Y_VAR": 19
+        },
+        "correct_unique": 20,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": 2.4444444444444446,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 12,
+        "qualified": 108,
+        "retained": 108,
+        "worlds": 108
+      },
+      "HELD|wide_variable|MC4": {
+        "actions": {
+          "X_PAIR": 90,
+          "X_VAR": 46,
+          "Y_PAIR": 66,
+          "Y_VAR": 14
+        },
+        "correct_unique": 22,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": 2.537037037037037,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 12,
+        "qualified": 108,
+        "retained": 108,
+        "worlds": 108
+      },
+      "HELD|wide_variable|RANDOM": {
+        "actions": {
+          "X_PAIR": 51,
+          "X_VAR": 51,
+          "Y_PAIR": 58,
+          "Y_VAR": 56
+        },
+        "correct_unique": 27,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": 2.287037037037037,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 12,
+        "qualified": 108,
+        "retained": 108,
+        "worlds": 108
+      },
+      "HELD|wide_variable|UNSAFE_MC_VERIFY": {
+        "actions": {
+          "X_VAR": 108,
+          "Y_VAR": 108
+        },
+        "correct_unique": 42,
+        "empty": 66,
+        "false_unique": 0,
+        "mean_residual_cardinality": 0.3888888888888889,
+        "measure_pairs": 128,
+        "null_false_exclusion": 8,
+        "null_worlds": 12,
+        "qualified": 108,
+        "retained": 42,
+        "worlds": 108
+      }
+    },
+    "posthoc_common_seed": {
+      "hidden_swap|MC16": {
+        "correct_unique": 10,
+        "false_unique": 20,
+        "mean_cardinality": 1.1666666666666667,
+        "n": 36,
+        "retained": 12
+      },
+      "hidden_swap|MC4": {
+        "correct_unique": 6,
+        "false_unique": 10,
+        "mean_cardinality": 1.7222222222222223,
+        "n": 36,
+        "retained": 12
+      },
+      "hidden_swap|RANDOM": {
+        "correct_unique": 2,
+        "false_unique": 4,
+        "mean_cardinality": 2.3333333333333335,
+        "n": 36,
+        "retained": 12
+      },
+      "nominal|MC16": {
+        "correct_unique": 90,
+        "false_unique": 0,
+        "mean_cardinality": 1.1666666666666667,
+        "n": 108,
+        "retained": 108
+      },
+      "nominal|MC4": {
+        "correct_unique": 34,
+        "false_unique": 0,
+        "mean_cardinality": 2.111111111111111,
+        "n": 108,
+        "retained": 108
+      },
+      "nominal|RANDOM": {
+        "correct_unique": 16,
+        "false_unique": 0,
+        "mean_cardinality": 2.6481481481481484,
+        "n": 108,
+        "retained": 108
+      },
+      "outside_delay2|MC16": {
+        "correct_unique": 16,
+        "false_unique": 0,
+        "mean_cardinality": 0.4444444444444444,
+        "n": 36,
+        "retained": 16
+      },
+      "outside_delay2|MC4": {
+        "correct_unique": 10,
+        "false_unique": 0,
+        "mean_cardinality": 0.8888888888888888,
+        "n": 36,
+        "retained": 18
+      },
+      "outside_delay2|RANDOM": {
+        "correct_unique": 4,
+        "false_unique": 0,
+        "mean_cardinality": 1.1666666666666667,
+        "n": 36,
+        "retained": 18
+      },
+      "wide_variable|MC16": {
+        "correct_unique": 26,
+        "false_unique": 0,
+        "mean_cardinality": 2.314814814814815,
+        "n": 108,
+        "retained": 108
+      },
+      "wide_variable|MC4": {
+        "correct_unique": 14,
+        "false_unique": 0,
+        "mean_cardinality": 2.537037037037037,
+        "n": 108,
+        "retained": 108
+      },
+      "wide_variable|RANDOM": {
+        "correct_unique": 31,
+        "false_unique": 0,
+        "mean_cardinality": 2.2037037037037037,
+        "n": 108,
+        "retained": 108
+      }
+    },
+    "stress_policies": {
+      "STRESS|hidden_swap|EXACT": {
+        "actions": {
+          "X_VAR": 36,
+          "Y_VAR": 36
+        },
+        "correct_unique": 12,
+        "empty": 0,
+        "false_unique": 24,
+        "mean_residual_cardinality": 1.0,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 4,
+        "qualified": 36,
+        "retained": 12,
+        "worlds": 36
+      },
+      "STRESS|hidden_swap|FIX_PAIR": {
+        "actions": {
+          "X_PAIR": 36,
+          "Y_PAIR": 36
+        },
+        "correct_unique": 4,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": 2.7777777777777777,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 4,
+        "qualified": 36,
+        "retained": 20,
+        "worlds": 36
+      },
+      "STRESS|hidden_swap|FIX_VAR": {
+        "actions": {
+          "X_VAR": 36,
+          "Y_VAR": 36
+        },
+        "correct_unique": 12,
+        "empty": 0,
+        "false_unique": 24,
+        "mean_residual_cardinality": 1.0,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 4,
+        "qualified": 36,
+        "retained": 12,
+        "worlds": 36
+      },
+      "STRESS|hidden_swap|INCOMPLETE": {
+        "actions": {
+          "X_VAR": 36,
+          "Y_VAR": 36
+        },
+        "correct_unique": 8,
+        "empty": 20,
+        "false_unique": 8,
+        "mean_residual_cardinality": 0.4444444444444444,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 4,
+        "qualified": 36,
+        "retained": 8,
+        "worlds": 36
+      },
+      "STRESS|hidden_swap|MC16": {
+        "actions": {
+          "X_VAR": 36,
+          "Y_PAIR": 3,
+          "Y_VAR": 33
+        },
+        "correct_unique": 11,
+        "empty": 0,
+        "false_unique": 22,
+        "mean_residual_cardinality": 1.0833333333333333,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 4,
+        "qualified": 36,
+        "retained": 12,
+        "worlds": 36
+      },
+      "STRESS|hidden_swap|MC4": {
+        "actions": {
+          "X_PAIR": 14,
+          "X_VAR": 24,
+          "Y_PAIR": 19,
+          "Y_VAR": 15
+        },
+        "correct_unique": 6,
+        "empty": 0,
+        "false_unique": 8,
+        "mean_residual_cardinality": 1.6666666666666667,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 4,
+        "qualified": 36,
+        "retained": 12,
+        "worlds": 36
+      },
+      "STRESS|hidden_swap|RANDOM": {
+        "actions": {
+          "X_PAIR": 17,
+          "X_VAR": 17,
+          "Y_PAIR": 13,
+          "Y_VAR": 25
+        },
+        "correct_unique": 5,
+        "empty": 0,
+        "false_unique": 8,
+        "mean_residual_cardinality": 1.9722222222222223,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 4,
+        "qualified": 36,
+        "retained": 12,
+        "worlds": 36
+      },
+      "STRESS|hidden_swap|UNSAFE_MC_VERIFY": {
+        "actions": {
+          "X_VAR": 36,
+          "Y_VAR": 36
+        },
+        "correct_unique": 4,
+        "empty": 28,
+        "false_unique": 4,
+        "mean_residual_cardinality": 0.2222222222222222,
+        "measure_pairs": 128,
+        "null_false_exclusion": 4,
+        "null_worlds": 4,
+        "qualified": 36,
+        "retained": 4,
+        "worlds": 36
+      },
+      "STRESS|invalid_declared|EXACT": {
+        "actions": {},
+        "correct_unique": 0,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": null,
+        "measure_pairs": 0,
+        "null_false_exclusion": 0,
+        "null_worlds": 0,
+        "qualified": 0,
+        "retained": 0,
+        "worlds": 36
+      },
+      "STRESS|invalid_declared|FIX_PAIR": {
+        "actions": {},
+        "correct_unique": 0,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": null,
+        "measure_pairs": 0,
+        "null_false_exclusion": 0,
+        "null_worlds": 0,
+        "qualified": 0,
+        "retained": 0,
+        "worlds": 36
+      },
+      "STRESS|invalid_declared|FIX_VAR": {
+        "actions": {},
+        "correct_unique": 0,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": null,
+        "measure_pairs": 0,
+        "null_false_exclusion": 0,
+        "null_worlds": 0,
+        "qualified": 0,
+        "retained": 0,
+        "worlds": 36
+      },
+      "STRESS|invalid_declared|INCOMPLETE": {
+        "actions": {},
+        "correct_unique": 0,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": null,
+        "measure_pairs": 0,
+        "null_false_exclusion": 0,
+        "null_worlds": 0,
+        "qualified": 0,
+        "retained": 0,
+        "worlds": 36
+      },
+      "STRESS|invalid_declared|MC16": {
+        "actions": {},
+        "correct_unique": 0,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": null,
+        "measure_pairs": 0,
+        "null_false_exclusion": 0,
+        "null_worlds": 0,
+        "qualified": 0,
+        "retained": 0,
+        "worlds": 36
+      },
+      "STRESS|invalid_declared|MC4": {
+        "actions": {},
+        "correct_unique": 0,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": null,
+        "measure_pairs": 0,
+        "null_false_exclusion": 0,
+        "null_worlds": 0,
+        "qualified": 0,
+        "retained": 0,
+        "worlds": 36
+      },
+      "STRESS|invalid_declared|RANDOM": {
+        "actions": {},
+        "correct_unique": 0,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": null,
+        "measure_pairs": 0,
+        "null_false_exclusion": 0,
+        "null_worlds": 0,
+        "qualified": 0,
+        "retained": 0,
+        "worlds": 36
+      },
+      "STRESS|invalid_declared|UNSAFE_MC_VERIFY": {
+        "actions": {},
+        "correct_unique": 0,
+        "empty": 0,
+        "false_unique": 0,
+        "mean_residual_cardinality": null,
+        "measure_pairs": 0,
+        "null_false_exclusion": 0,
+        "null_worlds": 0,
+        "qualified": 0,
+        "retained": 0,
+        "worlds": 36
+      },
+      "STRESS|outside_delay2|EXACT": {
+        "actions": {
+          "X_PAIR": 12,
+          "X_VAR": 36,
+          "Y_VAR": 24
+        },
+        "correct_unique": 16,
+        "empty": 20,
+        "false_unique": 0,
+        "mean_residual_cardinality": 0.4444444444444444,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 4,
+        "qualified": 36,
+        "retained": 16,
+        "worlds": 36
+      },
+      "STRESS|outside_delay2|FIX_PAIR": {
+        "actions": {
+          "X_PAIR": 36,
+          "Y_PAIR": 36
+        },
+        "correct_unique": 4,
+        "empty": 20,
+        "false_unique": 0,
+        "mean_residual_cardinality": 1.0,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 4,
+        "qualified": 36,
+        "retained": 16,
+        "worlds": 36
+      },
+      "STRESS|outside_delay2|FIX_VAR": {
+        "actions": {
+          "X_VAR": 36,
+          "Y_VAR": 36
+        },
+        "correct_unique": 16,
+        "empty": 20,
+        "false_unique": 0,
+        "mean_residual_cardinality": 0.4444444444444444,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 4,
+        "qualified": 36,
+        "retained": 16,
+        "worlds": 36
+      },
+      "STRESS|outside_delay2|INCOMPLETE": {
+        "actions": {
+          "X_VAR": 36,
+          "Y_VAR": 36
+        },
+        "correct_unique": 16,
+        "empty": 20,
+        "false_unique": 0,
+        "mean_residual_cardinality": 0.4444444444444444,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 4,
+        "qualified": 36,
+        "retained": 16,
+        "worlds": 36
+      },
+      "STRESS|outside_delay2|MC16": {
+        "actions": {
+          "X_PAIR": 14,
+          "X_VAR": 28,
+          "Y_PAIR": 4,
+          "Y_VAR": 26
+        },
+        "correct_unique": 14,
+        "empty": 20,
+        "false_unique": 0,
+        "mean_residual_cardinality": 0.5,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 4,
+        "qualified": 36,
+        "retained": 16,
+        "worlds": 36
+      },
+      "STRESS|outside_delay2|MC4": {
+        "actions": {
+          "X_PAIR": 25,
+          "X_VAR": 21,
+          "Y_PAIR": 7,
+          "Y_VAR": 19
+        },
+        "correct_unique": 8,
+        "empty": 20,
+        "false_unique": 0,
+        "mean_residual_cardinality": 0.6944444444444444,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 4,
+        "qualified": 36,
+        "retained": 16,
+        "worlds": 36
+      },
+      "STRESS|outside_delay2|RANDOM": {
+        "actions": {
+          "X_PAIR": 15,
+          "X_VAR": 18,
+          "Y_PAIR": 19,
+          "Y_VAR": 20
+        },
+        "correct_unique": 7,
+        "empty": 15,
+        "false_unique": 0,
+        "mean_residual_cardinality": 1.2777777777777777,
+        "measure_pairs": 128,
+        "null_false_exclusion": 0,
+        "null_worlds": 4,
+        "qualified": 36,
+        "retained": 21,
+        "worlds": 36
+      },
+      "STRESS|outside_delay2|UNSAFE_MC_VERIFY": {
+        "actions": {
+          "X_VAR": 36,
+          "Y_VAR": 36
+        },
+        "correct_unique": 6,
+        "empty": 30,
+        "false_unique": 0,
+        "mean_residual_cardinality": 0.16666666666666666,
+        "measure_pairs": 128,
+        "null_false_exclusion": 3,
+        "null_worlds": 4,
+        "qualified": 36,
+        "retained": 6,
+        "worlds": 36
+      }
+    }
+  },
+  "assertions": {
+    "B_CAL_radius": 1,
+    "B_DEV_center": 1,
+    "B_DEV_prior": 1,
+    "B_MC_aggregate": 160,
+    "B_MC_flags": 25600,
+    "B_MC_full_denominator": 25600,
+    "B_MC_weighted_loss": 25600,
+    "B_aggregate": 100,
+    "B_exact_decision_no_y": 16000,
+    "B_exact_weighted": 16000,
+    "B_observed_reconstruction": 16000,
+    "B_public_subset_private": 12,
+    "B_qualification_cost": 16000,
+    "B_records_unique": 1,
+    "B_replay": 3,
+    "B_replayed_MC_counts": 25600,
+    "B_weights": 5,
+    "C_29_fields": 12960,
+    "C_all_groups": 1,
+    "C_baseline_hash": 60,
+    "C_context_sign": 60,
+    "C_count_dedup": 60,
+    "C_evidence_replay": 1,
+    "C_final_exact": 4032,
+    "C_frozen_core": 1,
+    "C_gate_unchanged": 4,
+    "C_ideal_reconstruction": 240,
+    "C_identical_F3": 10416,
+    "C_independent_group": 60,
+    "C_joint_gate": 2,
+    "C_label_declared": 2160,
+    "C_measured_error": 240,
+    "C_nominal_retention": 2592,
+    "C_observation_bound": 2,
+    "C_pair_exact_alias": 120,
+    "C_plan_choice": 8064,
+    "C_plan_scores": 2989,
+    "C_policy_aggregate": 48,
+    "C_posthoc_all_rows": 1,
+    "C_posthoc_common_seed": 864,
+    "C_posthoc_same_first_action": 96,
+    "C_private_replay_audit": 1,
+    "C_private_replay_evidence": 1,
+    "C_private_replay_results": 1,
+    "C_private_replay_stress_policy": 1,
+    "C_private_replay_summary": 1,
+    "C_public_subset_private": 19,
+    "C_random_control": 240,
+    "C_random_perturbation": 240,
+    "C_random_rho": 60,
+    "C_random_treatment": 240,
+    "C_refusal": 288,
+    "C_results_replay": 1,
+    "C_scores": 98,
+    "C_simplex": 98,
+    "C_typed": 375840,
+    "archive_hash": 79,
+    "manifest": 29,
+    "zip_crc": 4
+  },
+  "passed": true,
+  "total": 588998
+}

@@ -1,0 +1,63 @@
+{
+  "assertions": 696,
+  "checks": {
+    "29_fields": 156,
+    "CAL_only_radii": 2,
+    "DIRECT_SIGN": 8,
+    "beat_index_not_uniform_clock": 156,
+    "catalogue_set": 16,
+    "catalogue_summary": 2,
+    "continuity": 26,
+    "declared_interval_range": 26,
+    "direct_RR_delta": 78,
+    "duration_not_count": 78,
+    "event_ledger": 26,
+    "joint_failed": 1,
+    "master_support": 26,
+    "raw_only_label": 26,
+    "source_MATLAB_example": 1,
+    "source_beat_count": 1,
+    "source_hash": 39,
+    "subject_split": 26,
+    "train_only_coordinates": 2
+  },
+  "direct_sign_error_by_activity": {
+    "2-Back/correct": 1,
+    "2-Back/wrong": 3,
+    "Walking/correct": 3,
+    "Walking/wrong": 1
+  },
+  "exploratory_dominant_rejection_coordinate": {
+    "DIRECT": {
+      "forced_nearest_descriptive": {
+        "available": 8,
+        "contains_true": 7,
+        "unique_correct": 7
+      },
+      "max_coordinate_on_failed_true_label": {
+        "128/sd": 1,
+        "48/lag1": 1,
+        "48/sd": 1,
+        "80/rmssd": 1
+      },
+      "nonconformity_scope": "exploratory: argmax coordinate of closest true-label prototype; no feature selection or recalibration",
+      "outside_both": 4
+    },
+    "F3": {
+      "forced_nearest_descriptive": {
+        "available": 8,
+        "contains_true": 5,
+        "unique_correct": 3
+      },
+      "max_coordinate_on_failed_true_label": {
+        "128/LevinaBickel": 1,
+        "128/MFA_Dim": 2,
+        "80/GraphDimension": 1,
+        "80/MultifractalDeltaAlpha": 2
+      },
+      "nonconformity_scope": "exploratory: argmax coordinate of closest true-label prototype; no feature selection or recalibration",
+      "outside_both": 5
+    }
+  },
+  "scope": "independent MIT decoding, source/support, RR time, signed catalogue distances, thresholds and set outcomes; no per-subject evidence included"
+}
