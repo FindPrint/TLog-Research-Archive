@@ -1,0 +1,35 @@
+{
+  "campaign": "S121-A-EXT",
+  "conditions": {
+    "main": "gasket m7 and m8, k1..4, common corner starts; independent walk pairs per condition"
+  },
+  "core_sha256": "b965636e249a198dde78e9c6182f468d920836d666207fdd7279ecf3dda13732",
+  "exploratory_29": "4 paths per new main condition, X coordinate and product graph distance at256/512, all typed values separate, same support. No extra projection required.",
+  "extension_reason": "Initial m4/m6 family failed predeclared finite plateau gate on all 8 main conditions, determined from independent return kernel. Increase gasket level to m7 and m8 while preserving scales, all four products, all references, all tolerances, same number of independent pairs/blocks. New seeds and independent trajectories. Do not replace or select original conditions. Sparse row propagation of symmetric corner return instead of dense eigendecomposition; compare with original eigen kernel on smaller graph.",
+  "finite_qualification": "For symmetric shared-start factor, require factor return at 2*4096 at least 5 times uniform plateau 1/V and local spectral slopes from 16\u219264 and64\u2192256 differ by at most0.35 per factor. This is an operational qualification, not theorem; report all conditions regardless. For normalized control and independent stationary start no inference of infinite fractal reference; torus comparator finite same gate. Separate finite vs infinite-scaling analysis; do not drop results to force4.",
+  "independent_geometry_transport": "Exact BFS volume counts at radii2,4,8,16,32 from corner (product L1 graph distance via convolutions), theoretical fractal d_f, ambient embedding 2k separate. Independent 2048 endpoint walkers per corner-start condition on same graph, median graph-distance at each scale and z=1/slope on DEV after positive support; empirical d_s return at first/third endpoints only if\u226520 each. Nonstationary common uniform control may use independent return counts but no corner transport. No target-derived R.",
+  "limits": "New mathematical and numerical fractal graph model, not real-world validation. D_f/ambient/transport/spectral/embedding distinct. Finite plateau and graph boundary affect returned law. No universal4, no physical regime or causality claim.",
+  "model": "Finite Sierpinski gasket graphs built by three copies of a triangle graph recursively glued at corners; level m vertex count (3^(m+1)+3)/2, graph distances unit edges in triangular coordinate embedding. For symmetric lazy walk P=I-L/8 with unnormalized combinatorial Laplacian and max degree4, uniform stationary. Cartesian product k independent factors at common discrete ticks, product P tensor k; physical simulation time index not external clock. Asymptotic infinite gasket dimension d_f=ln3/ln2, walk exponent d_w=ln5/ln2, spectral d_s=2 ln3/ln5 per factor; finite family must qualify before inferring asymptotic. Products k=1,2,3,4 cross spectral4 at k3. No monolith change.",
+  "observables": {
+    "O": "asynchronous occupation overlap sum_j,k 1(X_j=Y_k), include tick0. For symmetric shared starts analytic E S=sum p_(2j)(x,x), O=sum p_(j+k)(x,x), product and averaging over start law as appropriate. For independent stationary ordinary E S=(N+1)/V^k, O=(N+1)^2/V^k. Exact diagonal P^n computed via symmetric eigendecomposition; normalized row-history raw/weighted separate. Return slope DEV 16\u2192256 independent of collision draws; also empirical independent endpoint return counts, at least20 returns at both endpoints to estimate d_s. Not experimental physical data.",
+    "S": "synchronous count sum_j 1(X_j=Y_j), include tick0 when same start"
+  },
+  "reference_duel": "For positive DEV/HELD means, fit a+b*g(log(N/16); exponent=(r-d)/2), g(u)=expm1(exponent*u)/exponent or u at zero, a,b NNLS on DEV16,64,256, held log-MAE1024/4096. Compare r fixed[2,3,4,5,6] under finite spectral d_s slope DEV, theoretical asymptotic d_s, geometric fractal d_f and ambient 2k as naive alternatives. Conditional refs2(S),4(O) declared; optional transport conversion exponent=(r_spatial-d_f)/d_w with r_spatial=d_w or2d_w equivalently spectral theory. Free exponent grid -2:0.1:3 and constant comparators, exact kernel strongest baseline. No fit selection from HELD. Qualification strata reported separately and avoid averaging physically different refs.",
+  "sampling": {
+    "DEV_pairs": 128,
+    "HELD_pairs": 256,
+    "blocks": 16,
+    "grouping": "Independent pairs in blocks, common start where declared; prefixes embo\u00eeted. Collision count exact tuple/positional encoding validated. No replacing or tuning. All results including zero means retained; log duel refused when positive support absent, notably stationary starts.",
+    "independent_29_seed": 1214609,
+    "independent_endpoints_seed": 1214509,
+    "n_endpoint_walkers": 2048,
+    "seed": 1214407
+  },
+  "scales": [
+    16,
+    64,
+    256,
+    1024,
+    4096
+  ]
+}

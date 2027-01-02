@@ -1,3 +1,7 @@
+# S121 — disponibilité
+
+Données synthétiques rendues disponibles dans la release ; source réelle de gouttelettes et source granulaire qualifiée/refusée, sans redistribution des enregistrements source. Les rapports donnent liens directs, DOI, empreintes, protocoles, recettes et agrégats non individuels humains. La réserve 46 % des gouttelettes n'a pas été téléchargée. [Rapport S121](research/S121/README_S121.md) · [Archives](research/S121/ASSETS.md).
+
 # S120 — disponibilité
 
 S120 utilise exclusivement des simulations et des cas mathématiques. Les données synthétiques individuelles des modèles et les registres de décisions générés sont distribués dans la release ; aucun enregistrement humain ou tiers non redistribuable. [Rapport S120](research/S120/README_S120.md) · [Archives](research/S120/ASSETS.md).

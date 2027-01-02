@@ -1,3 +1,7 @@
+# S121 — 1er janvier 2027
+
+Diffusions sur graphes fractals : références spectrales 2/4 selon l'observable et échecs de mélange fini conservés ; atlas spatio-temporel des 29, gain conditionnel de l'arrêt par question V3.6.1, et qualification réelle de quatre gouttelettes réservées de la même étude. Identités de rencontre pondérée, renversement et courants signés. Aucune loi physique universelle ni transfert externe établi. V3.6.1 gelée. [Rapport S121](research/S121/README_S121.md) · [Archives](research/S121/ASSETS.md).
+
 # S120 — 1er janvier 2027
 
 Certificats inverses partiels et joints, réseaux signés des 29, acquisition à coûts complets et références spectrales 2/4 sous hypothèses de transport. Aucun transfert physique universel démontré. V3.6.1 candidate logicielle optionnelle (certificats conditionnels), V3.6.0 préservée. [Rapport S120](research/S120/README_S120.md) · [Archives](research/S120/ASSETS.md).

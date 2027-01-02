@@ -1,0 +1,34 @@
+{
+  "archive_checks": {
+    "S121_A_Fractal_Heat_Public.zip": {
+      "members": 33,
+      "sha256": "1b3b3910b5d14fc25c357fe959bb248a08bc67987a25f97f576695e2cc54fa7a"
+    },
+    "S121_B_Multiaxis_Atlas_Public.zip": {
+      "members": 9,
+      "sha256": "e6dc992b51cd3cd1110ad4a82eb83620ffd97a1d84e7bacd73ed69f07697d2d1"
+    },
+    "S121_C_Adaptive_Inverse_Public.zip": {
+      "members": 17,
+      "sha256": "38b84a9282011379f17283f4542c89a4716ac3e358dc312df15a416c5220ae9d"
+    },
+    "S121_D_Real_Trajectories_Public.zip": {
+      "members": 21,
+      "sha256": "537aacadebac63ca3469f275d618cb355906db23eb4c43536d5561e2a0cd155d"
+    }
+  },
+  "checks": {
+    "D_aggregate_msd_checks": 48,
+    "D_aggregate_prediction_checks": 144,
+    "D_macro_checks": 10
+  },
+  "claim_universal_ref4": false,
+  "cross_review_assertions": 109033,
+  "frozen_core_sha256": "b965636e249a198dde78e9c6182f468d920836d666207fdd7279ecf3dda13732",
+  "observed_real_macro_MAE": {
+    "Gaussian": 0.02506931675319855,
+    "empirical_prefix": 0.003687690047952022
+  },
+  "real_external_independent_laboratory": false,
+  "scope": "public aggregate arithmetic and archive integrity, no re-reading real trajectory or new independent data"
+}

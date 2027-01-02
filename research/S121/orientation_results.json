@@ -1,0 +1,280 @@
+{
+  "configs": [
+    {
+      "kind": "cycle",
+      "n": 4,
+      "nonzero_currents": []
+    },
+    {
+      "kind": "path",
+      "n": 4,
+      "nonzero_currents": []
+    },
+    {
+      "kind": "star",
+      "n": 4,
+      "nonzero_currents": []
+    },
+    {
+      "kind": "weighted",
+      "n": 4,
+      "nonzero_currents": []
+    },
+    {
+      "kind": "directed",
+      "n": 4,
+      "nonzero_currents": [
+        {
+          "forward": "3/20",
+          "i": 0,
+          "j": 1,
+          "reverse": "-3/20"
+        },
+        {
+          "forward": "-3/20",
+          "i": 0,
+          "j": 3,
+          "reverse": "3/20"
+        },
+        {
+          "forward": "-3/20",
+          "i": 1,
+          "j": 0,
+          "reverse": "3/20"
+        },
+        {
+          "forward": "3/20",
+          "i": 1,
+          "j": 2,
+          "reverse": "-3/20"
+        },
+        {
+          "forward": "-3/20",
+          "i": 2,
+          "j": 1,
+          "reverse": "3/20"
+        },
+        {
+          "forward": "3/20",
+          "i": 2,
+          "j": 3,
+          "reverse": "-3/20"
+        },
+        {
+          "forward": "3/20",
+          "i": 3,
+          "j": 0,
+          "reverse": "-3/20"
+        },
+        {
+          "forward": "-3/20",
+          "i": 3,
+          "j": 2,
+          "reverse": "3/20"
+        }
+      ]
+    },
+    {
+      "kind": "cycle",
+      "n": 5,
+      "nonzero_currents": []
+    },
+    {
+      "kind": "path",
+      "n": 5,
+      "nonzero_currents": []
+    },
+    {
+      "kind": "star",
+      "n": 5,
+      "nonzero_currents": []
+    },
+    {
+      "kind": "weighted",
+      "n": 5,
+      "nonzero_currents": []
+    },
+    {
+      "kind": "directed",
+      "n": 5,
+      "nonzero_currents": [
+        {
+          "forward": "3/25",
+          "i": 0,
+          "j": 1,
+          "reverse": "-3/25"
+        },
+        {
+          "forward": "-3/25",
+          "i": 0,
+          "j": 4,
+          "reverse": "3/25"
+        },
+        {
+          "forward": "-3/25",
+          "i": 1,
+          "j": 0,
+          "reverse": "3/25"
+        },
+        {
+          "forward": "3/25",
+          "i": 1,
+          "j": 2,
+          "reverse": "-3/25"
+        },
+        {
+          "forward": "-3/25",
+          "i": 2,
+          "j": 1,
+          "reverse": "3/25"
+        },
+        {
+          "forward": "3/25",
+          "i": 2,
+          "j": 3,
+          "reverse": "-3/25"
+        },
+        {
+          "forward": "-3/25",
+          "i": 3,
+          "j": 2,
+          "reverse": "3/25"
+        },
+        {
+          "forward": "3/25",
+          "i": 3,
+          "j": 4,
+          "reverse": "-3/25"
+        },
+        {
+          "forward": "3/25",
+          "i": 4,
+          "j": 0,
+          "reverse": "-3/25"
+        },
+        {
+          "forward": "-3/25",
+          "i": 4,
+          "j": 3,
+          "reverse": "3/25"
+        }
+      ]
+    },
+    {
+      "kind": "cycle",
+      "n": 7,
+      "nonzero_currents": []
+    },
+    {
+      "kind": "path",
+      "n": 7,
+      "nonzero_currents": []
+    },
+    {
+      "kind": "star",
+      "n": 7,
+      "nonzero_currents": []
+    },
+    {
+      "kind": "weighted",
+      "n": 7,
+      "nonzero_currents": []
+    },
+    {
+      "kind": "directed",
+      "n": 7,
+      "nonzero_currents": [
+        {
+          "forward": "3/35",
+          "i": 0,
+          "j": 1,
+          "reverse": "-3/35"
+        },
+        {
+          "forward": "-3/35",
+          "i": 0,
+          "j": 6,
+          "reverse": "3/35"
+        },
+        {
+          "forward": "-3/35",
+          "i": 1,
+          "j": 0,
+          "reverse": "3/35"
+        },
+        {
+          "forward": "3/35",
+          "i": 1,
+          "j": 2,
+          "reverse": "-3/35"
+        },
+        {
+          "forward": "-3/35",
+          "i": 2,
+          "j": 1,
+          "reverse": "3/35"
+        },
+        {
+          "forward": "3/35",
+          "i": 2,
+          "j": 3,
+          "reverse": "-3/35"
+        },
+        {
+          "forward": "-3/35",
+          "i": 3,
+          "j": 2,
+          "reverse": "3/35"
+        },
+        {
+          "forward": "3/35",
+          "i": 3,
+          "j": 4,
+          "reverse": "-3/35"
+        },
+        {
+          "forward": "-3/35",
+          "i": 4,
+          "j": 3,
+          "reverse": "3/35"
+        },
+        {
+          "forward": "3/35",
+          "i": 4,
+          "j": 5,
+          "reverse": "-3/35"
+        },
+        {
+          "forward": "-3/35",
+          "i": 5,
+          "j": 4,
+          "reverse": "3/35"
+        },
+        {
+          "forward": "3/35",
+          "i": 5,
+          "j": 6,
+          "reverse": "-3/35"
+        },
+        {
+          "forward": "3/35",
+          "i": 6,
+          "j": 0,
+          "reverse": "-3/35"
+        },
+        {
+          "forward": "-3/35",
+          "i": 6,
+          "j": 5,
+          "reverse": "3/35"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "current_sign_reversal": 450,
+    "nonzero_signed_current": 32,
+    "return_diagonal_equal": 1360
+  },
+  "scope": "same returns under time reversal; cannot identify stationary current sign from scalar return; no causal claim"
+}

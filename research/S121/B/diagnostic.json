@@ -1,0 +1,72 @@
+{
+  "DEV_rows": 110,
+  "HELD_rows": 110,
+  "degree_rule_declared_graph_truth": {
+    "Brier": 0.0,
+    "correct": 110,
+    "n": 110
+  },
+  "features": {
+    "GRAPH_degree_max": {
+      "IQR": 0.0,
+      "counts": [
+        100,
+        10
+      ],
+      "values": [
+        2,
+        4
+      ],
+      "would_be_removed_by_frozen_IQR_guard": true
+    },
+    "GRAPH_degree_min": {
+      "IQR": 0.0,
+      "counts": [
+        100,
+        10
+      ],
+      "values": [
+        2,
+        4
+      ],
+      "would_be_removed_by_frozen_IQR_guard": true
+    },
+    "GRAPH_edges": {
+      "IQR": 0.0,
+      "counts": [
+        100,
+        10
+      ],
+      "values": [
+        192,
+        384
+      ],
+      "would_be_removed_by_frozen_IQR_guard": true
+    },
+    "GRAPH_line_metric_edge_total": {
+      "IQR": 0.0,
+      "counts": [
+        100,
+        10
+      ],
+      "values": [
+        382,
+        2972
+      ],
+      "would_be_removed_by_frozen_IQR_guard": true
+    },
+    "GRAPH_spectral_gap": {
+      "IQR": 0.0,
+      "counts": [
+        100,
+        10
+      ],
+      "values": [
+        0.001070825047268631,
+        0.05331686649260137
+      ],
+      "would_be_removed_by_frozen_IQR_guard": true
+    }
+  },
+  "scope": "post-result diagnostic, not new validation or model selection"
+}
