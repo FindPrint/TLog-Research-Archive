@@ -1,0 +1,841 @@
+{
+  "acquisition_diagnostic": null,
+  "automatic_regime": null,
+  "candidate_meta_roles": {
+    "C10_candidate": "DECLARED_ACQUISITION_DISCRIMINATION_NOT_HISTORICAL_CLASS",
+    "C8_candidate": "CONDITIONAL_FINITE_REFERENCE_OBSERVABILITY_AND_SEPARABILITY",
+    "C9_candidate": "DECLARED_MEASUREMENT_METROLOGY_RESOLUTION_QUALIFICATION_NOT_HISTORICAL_CLASS",
+    "historical_C8_scope": "OBSERVABILITY_AND_METROLOGICAL_QUALIFICATION_RETAINED"
+  },
+  "catalog": {
+    "available_at_exclusive": 0,
+    "complete_physical_catalog_verified": false,
+    "freeze_independently_verified": false,
+    "frozen_before_observation_declared": true,
+    "hypotheses": [
+      {
+        "id": "A",
+        "labels": {
+          "q": "same"
+        },
+        "qualified_prediction_count": 1
+      },
+      {
+        "id": "B",
+        "labels": {
+          "q": "same"
+        },
+        "qualified_prediction_count": 1
+      },
+      {
+        "id": "C",
+        "labels": {
+          "q": "C"
+        },
+        "qualified_prediction_count": 1
+      },
+      {
+        "id": "D",
+        "labels": {
+          "q": "D"
+        },
+        "qualified_prediction_count": 0
+      },
+      {
+        "id": "E",
+        "labels": {
+          "q": "E"
+        },
+        "qualified_prediction_count": 1
+      }
+    ],
+    "id": "c",
+    "prediction_packets": "DECLARED_INPUT_AUTHORITATIVE_NOT_DUPLICATED",
+    "provenance": "fixture"
+  },
+  "causal_inference": "NOT_ESTABLISHED",
+  "class_mc": {
+    "C10_candidate": "ACQUISITION_NOT_OPTIMIZED_OR_EXECUTED",
+    "C7_nulls": "NOT_COMPUTED_OR_REPLACED_BY_CLASS_MC",
+    "C8": "EXACT_VIEW_SUPPORT_AND_DECLARED_MEMBERSHIP_ONLY",
+    "C9_candidate": "METROLOGY_AND_UNCERTAINTY_NOT_VERIFIED",
+    "automatic_regime": null,
+    "available_at_exclusive": 0,
+    "catalog_completeness_verified": false,
+    "catalog_frozen_declared": true,
+    "catalog_rows": 5,
+    "catalog_scope_complete_declared": false,
+    "causal_inference": "NOT_ESTABLISHED",
+    "class_membership_inferred": false,
+    "class_membership_provenance": "fixture declarations",
+    "class_order": "NON_EXCLUSIVE_NO_IMPOSED_CHAIN",
+    "classes": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "denominator_policy": "FULL_DECLARED_CATALOG_ROWS_AND_FULL_DRAW_COUNT_NEVER_NORMALIZED_AMONG_SURVIVORS",
+    "draws": 4,
+    "exact_inverse_unchanged": true,
+    "frequency_representation_dependence": "DUPLICATED_OR_ALIASED_HYPOTHESES_CAN_CHANGE_UNIFORM_ROW_FREQUENCIES",
+    "physical_qualification": "NOT_ESTABLISHED",
+    "physical_uncertainty_calibrated": false,
+    "posterior_probability": null,
+    "queries": {
+      "q": {
+        "by_class": {
+          "C1": {
+            "known_member_fully_tested": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 20,
+                "numerator": 3
+              },
+              "exact_count": 2,
+              "exact_denominator": 5,
+              "sample_count": 1,
+              "sample_denominator": 4
+            },
+            "known_member_not_excluded": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 20,
+                "numerator": 3
+              },
+              "exact_count": 2,
+              "exact_denominator": 5,
+              "sample_count": 1,
+              "sample_denominator": 4
+            },
+            "possible_member_with_unknown": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 20,
+                "numerator": 7
+              },
+              "exact_count": 3,
+              "exact_denominator": 5,
+              "sample_count": 1,
+              "sample_denominator": 4
+            }
+          },
+          "C2": {
+            "known_member_fully_tested": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "exact_count": 0,
+              "exact_denominator": 5,
+              "sample_count": 0,
+              "sample_denominator": 4
+            },
+            "known_member_not_excluded": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "exact_count": 0,
+              "exact_denominator": 5,
+              "sample_count": 0,
+              "sample_denominator": 4
+            },
+            "possible_member_with_unknown": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 5,
+                "numerator": 1
+              },
+              "exact_count": 1,
+              "exact_denominator": 5,
+              "sample_count": 0,
+              "sample_denominator": 4
+            }
+          },
+          "C3": {
+            "known_member_fully_tested": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "exact_count": 0,
+              "exact_denominator": 5,
+              "sample_count": 0,
+              "sample_denominator": 4
+            },
+            "known_member_not_excluded": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "exact_count": 0,
+              "exact_denominator": 5,
+              "sample_count": 0,
+              "sample_denominator": 4
+            },
+            "possible_member_with_unknown": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 5,
+                "numerator": 1
+              },
+              "exact_count": 1,
+              "exact_denominator": 5,
+              "sample_count": 0,
+              "sample_denominator": 4
+            }
+          },
+          "C4": {
+            "known_member_fully_tested": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 20,
+                "numerator": 1
+              },
+              "exact_count": 1,
+              "exact_denominator": 5,
+              "sample_count": 1,
+              "sample_denominator": 4
+            },
+            "known_member_not_excluded": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 20,
+                "numerator": 1
+              },
+              "exact_count": 1,
+              "exact_denominator": 5,
+              "sample_count": 1,
+              "sample_denominator": 4
+            },
+            "possible_member_with_unknown": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 20,
+                "numerator": 3
+              },
+              "exact_count": 2,
+              "exact_denominator": 5,
+              "sample_count": 1,
+              "sample_denominator": 4
+            }
+          },
+          "C5": {
+            "known_member_fully_tested": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "exact_count": 0,
+              "exact_denominator": 5,
+              "sample_count": 0,
+              "sample_denominator": 4
+            },
+            "known_member_not_excluded": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "exact_count": 0,
+              "exact_denominator": 5,
+              "sample_count": 0,
+              "sample_denominator": 4
+            },
+            "possible_member_with_unknown": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 5,
+                "numerator": 1
+              },
+              "exact_count": 1,
+              "exact_denominator": 5,
+              "sample_count": 0,
+              "sample_denominator": 4
+            }
+          },
+          "C6": {
+            "known_member_fully_tested": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "exact_count": 0,
+              "exact_denominator": 5,
+              "sample_count": 0,
+              "sample_denominator": 4
+            },
+            "known_member_not_excluded": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "exact_count": 0,
+              "exact_denominator": 5,
+              "sample_count": 0,
+              "sample_denominator": 4
+            },
+            "possible_member_with_unknown": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 5,
+                "numerator": 1
+              },
+              "exact_count": 1,
+              "exact_denominator": 5,
+              "sample_count": 0,
+              "sample_denominator": 4
+            }
+          }
+        },
+        "causal_effect_estimated": false,
+        "combinations": [
+          {
+            "classes": [
+              "C1"
+            ],
+            "fully_tested_compatible": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 20,
+                "numerator": 3
+              },
+              "exact_count": 2,
+              "exact_denominator": 5,
+              "sample_count": 1,
+              "sample_denominator": 4
+            },
+            "not_excluded": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 20,
+                "numerator": 3
+              },
+              "exact_count": 2,
+              "exact_denominator": 5,
+              "sample_count": 1,
+              "sample_denominator": 4
+            },
+            "question_label": "same",
+            "sample_missed_entire_combination": false
+          },
+          {
+            "classes": [
+              "C4"
+            ],
+            "fully_tested_compatible": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 20,
+                "numerator": 1
+              },
+              "exact_count": 1,
+              "exact_denominator": 5,
+              "sample_count": 1,
+              "sample_denominator": 4
+            },
+            "not_excluded": {
+              "absolute_sampling_discrepancy": {
+                "denominator": 20,
+                "numerator": 1
+              },
+              "exact_count": 1,
+              "exact_denominator": 5,
+              "sample_count": 1,
+              "sample_denominator": 4
+            },
+            "question_label": "E",
+            "sample_missed_entire_combination": false
+          }
+        ],
+        "conditioning_scope": "ALL_DECLARED_VIEW_COORDINATES",
+        "exact_combination_count": 2,
+        "fully_tested_compatible": {
+          "absolute_sampling_discrepancy": {
+            "denominator": 10,
+            "numerator": 1
+          },
+          "exact_count": 3,
+          "exact_denominator": 5,
+          "sample_count": 2,
+          "sample_denominator": 4
+        },
+        "intervention": null,
+        "intervention_scope": "NONCAUSAL_FINITE_RESAMPLING",
+        "level": "micro",
+        "matching_declared_coordinates": [
+          "x"
+        ],
+        "missed_combinations": 0,
+        "mode": "noncausal_resampling",
+        "not_excluded": {
+          "absolute_sampling_discrepancy": {
+            "denominator": 10,
+            "numerator": 3
+          },
+          "exact_count": 4,
+          "exact_denominator": 5,
+          "sample_count": 2,
+          "sample_denominator": 4
+        },
+        "question": "q",
+        "role": "flux",
+        "scale": "micro",
+        "status": "ABSTAIN_UNVALIDATED_OR_INCOMPLETE_DECLARATIONS",
+        "unique_class_certified": false,
+        "unknown_class_membership": {
+          "absolute_sampling_discrepancy": {
+            "denominator": 5,
+            "numerator": 1
+          },
+          "exact_count": 1,
+          "exact_denominator": 5,
+          "sample_count": 0,
+          "sample_denominator": 4
+        },
+        "unresolved_support": {
+          "absolute_sampling_discrepancy": {
+            "denominator": 5,
+            "numerator": 1
+          },
+          "exact_count": 1,
+          "exact_denominator": 5,
+          "sample_count": 0,
+          "sample_denominator": 4
+        },
+        "view": "v"
+      }
+    },
+    "reference_4_unchanged": true,
+    "sampled_catalog_ids": [
+      "C",
+      "E",
+      "B",
+      "C"
+    ],
+    "sampling": "UNIFORM_DECLARED_ROW_PROPOSAL_WITH_REPLACEMENT_SHA256_COUNTER_REJECTION",
+    "sampling_error_scope": "EXACT_DISCREPANCY_TO_FINITE_CATALOG_ROW_FRACTION_NOT_PHYSICAL_UNCERTAINTY",
+    "schema": "tlog-class-mc-result-v1",
+    "seed": 127,
+    "status": "FINITE_CATALOG_COUNTS_ONLY",
+    "used_to_prune": false
+  },
+  "coordinates": [
+    {
+      "definition": {
+        "backend": "external",
+        "field": null,
+        "id": "x",
+        "kind": "numeric",
+        "level": "micro",
+        "quantity_type": "fixture",
+        "role": "flux",
+        "scale": "micro",
+        "support": "s",
+        "unit": "u"
+      },
+      "id": "x",
+      "observation": {
+        "available_at_exclusive": 64,
+        "bound": [
+          {
+            "denominator": "1",
+            "numerator": "1"
+          },
+          {
+            "denominator": "1",
+            "numerator": "2"
+          }
+        ],
+        "declared_status": "declared_bound",
+        "independence_declared": false,
+        "provenance": "fixture",
+        "resolution_declared": true,
+        "status": "DECLARED_BOUND_CONDITIONAL"
+      }
+    }
+  ],
+  "cutoff_exclusive": 64,
+  "historical_29_fields_unchanged": true,
+  "historical_classes_unchanged": true,
+  "historical_reference4_unchanged": true,
+  "independence_verified": false,
+  "joint_prediction_dependencies_verified": false,
+  "mc_diagnostic": null,
+  "physical_qualification": "NOT_ESTABLISHED",
+  "posterior_probability": null,
+  "prediction_validated": false,
+  "questions": [
+    "q"
+  ],
+  "schema": "tlog-finite-inverse-result-v1",
+  "scope": "EXACT_CONDITIONAL_COMPATIBILITY_IN_DECLARED_RECTANGULAR_CATALOG",
+  "uncertainty": {
+    "MC_certifies_uncertainty": false,
+    "automatic_interval_widening": false,
+    "available_at_exclusive": 0,
+    "catalog_completeness_verified": false,
+    "catalog_frozen_declared": true,
+    "catalog_scope_complete_declared": false,
+    "causal_inference": "NOT_ESTABLISHED",
+    "class_union_coverage_inferred": false,
+    "coordinate_checks": 5,
+    "group_exchangeability_verified": false,
+    "joint_physical_feasibility_verified": false,
+    "legacy_class_mc_unchanged": true,
+    "legacy_inverse_unchanged": true,
+    "observation_metadata": {
+      "x": {
+        "basis": "instrument_interval",
+        "provenance": "synthetic fixture",
+        "support": "s",
+        "unit": "u"
+      }
+    },
+    "physical_qualification": "NOT_ESTABLISHED",
+    "posterior_probability": null,
+    "prediction_metadata": {
+      "A": {
+        "x": {
+          "basis": "declared_model_box",
+          "provenance": "synthetic fixture",
+          "support": "s",
+          "unit": "u"
+        }
+      },
+      "B": {
+        "x": {
+          "basis": "declared_model_box",
+          "provenance": "synthetic fixture",
+          "support": "s",
+          "unit": "u"
+        }
+      },
+      "C": {
+        "x": {
+          "basis": "declared_model_box",
+          "provenance": "synthetic fixture",
+          "support": "s",
+          "unit": "u"
+        }
+      },
+      "D": {
+        "x": {
+          "basis": "declared_model_box",
+          "provenance": "synthetic fixture",
+          "support": "s",
+          "unit": "u"
+        }
+      },
+      "E": {
+        "x": {
+          "basis": "group_calibrated_envelope",
+          "calibration": {
+            "alpha": "0.2",
+            "exchangeability_declared": true,
+            "frozen_before_observation_declared": true,
+            "group_unit": "independent fixture group",
+            "n_calibration_groups": 9,
+            "rank": 8,
+            "simultaneous_coordinates": [
+              "x"
+            ],
+            "split_provenance": "synthetic DEV/CAL"
+          },
+          "provenance": "synthetic fixture",
+          "support": "s",
+          "unit": "u"
+        }
+      }
+    },
+    "provenance": "synthetic measured interval declarations not real measurements",
+    "reference_4_unchanged": true,
+    "robust_containment_meaning": "EACH_DECLARED_INSTRUMENT_OBSERVATION_SET_CONTAINED_IN_ONE_DECLARED_MODEL_BOX_ACROSS_ALL_VIEW_COORDINATES",
+    "schema": "tlog-finite-inverse-uncertainty-result-v1",
+    "scope": "HYPOTHESIS_LEVEL_FINITE_RECTANGULAR_GEOMETRY_UNDER_DECLARED_BOUNDS",
+    "statistical_group_coverage_verified": false,
+    "status": "CONDITIONAL_BOX_GEOMETRY_ONLY",
+    "uncertainty_instrument_calibrated": false,
+    "views": {
+      "v": {
+        "catalog_scope_qualified_declared_only": false,
+        "class_union_coverage_inferred": false,
+        "contained_declared_box_ids": [
+          "A",
+          "E"
+        ],
+        "hypotheses": [
+          {
+            "coordinates": [
+              {
+                "coordinate": "x",
+                "geometric_observation_vs_prediction": {
+                  "closed_intersection": true,
+                  "disjoint_gap": {
+                    "denominator": "1",
+                    "numerator": "0"
+                  },
+                  "observation_contained": true,
+                  "relation": "OBSERVATION_CONTAINED",
+                  "signed_minimum_containment_margin": {
+                    "denominator": "1",
+                    "numerator": "0"
+                  }
+                },
+                "group_statistical_envelope": false,
+                "kind": "numeric",
+                "legacy_coordinate_status": "OVERLAP",
+                "observation_basis": "instrument_interval",
+                "outer_envelope_only": false,
+                "prediction_basis": "declared_model_box",
+                "reasons": [],
+                "relation": "OBSERVATION_CONTAINED",
+                "robust_containment_under_declared_instrument_and_model_bounds": true,
+                "unit": "u"
+              }
+            ],
+            "id": "A",
+            "status": "CONTAINED_IN_DECLARED_HYPOTHESIS_BOX"
+          },
+          {
+            "coordinates": [
+              {
+                "coordinate": "x",
+                "geometric_observation_vs_prediction": {
+                  "closed_intersection": true,
+                  "disjoint_gap": {
+                    "denominator": "1",
+                    "numerator": "0"
+                  },
+                  "observation_contained": false,
+                  "relation": "PARTIAL_INTERSECTION",
+                  "signed_minimum_containment_margin": {
+                    "denominator": "1",
+                    "numerator": "-1"
+                  }
+                },
+                "group_statistical_envelope": false,
+                "kind": "numeric",
+                "legacy_coordinate_status": "OVERLAP",
+                "observation_basis": "instrument_interval",
+                "outer_envelope_only": false,
+                "prediction_basis": "declared_model_box",
+                "reasons": [],
+                "relation": "PARTIAL_INTERSECTION",
+                "robust_containment_under_declared_instrument_and_model_bounds": false,
+                "unit": "u"
+              }
+            ],
+            "id": "B",
+            "status": "POSSIBLE_PARTIAL_INTERSECTION"
+          },
+          {
+            "coordinates": [
+              {
+                "coordinate": "x",
+                "geometric_observation_vs_prediction": {
+                  "closed_intersection": false,
+                  "disjoint_gap": {
+                    "denominator": "1",
+                    "numerator": "1"
+                  },
+                  "observation_contained": false,
+                  "relation": "DISJOINT",
+                  "signed_minimum_containment_margin": {
+                    "denominator": "1",
+                    "numerator": "-2"
+                  }
+                },
+                "group_statistical_envelope": false,
+                "kind": "numeric",
+                "legacy_coordinate_status": "DISJOINT",
+                "observation_basis": "instrument_interval",
+                "outer_envelope_only": false,
+                "prediction_basis": "declared_model_box",
+                "reasons": [],
+                "relation": "DISJOINT",
+                "robust_containment_under_declared_instrument_and_model_bounds": false,
+                "unit": "u"
+              }
+            ],
+            "id": "C",
+            "status": "EXCLUDED_BY_QUALIFIED_DISJOINT_BOX"
+          },
+          {
+            "coordinates": [
+              {
+                "coordinate": "x",
+                "geometric_observation_vs_prediction": null,
+                "group_statistical_envelope": false,
+                "kind": "numeric",
+                "legacy_coordinate_status": "PREDICTION_UNRESOLVED",
+                "observation_basis": "instrument_interval",
+                "outer_envelope_only": false,
+                "prediction_basis": "declared_model_box",
+                "reasons": [
+                  "PREDICTION_BOUND_UNAVAILABLE",
+                  "LEGACY_PREDICTION_UNRESOLVED"
+                ],
+                "relation": "UNRESOLVED_DECLARED_QUALIFICATION",
+                "robust_containment_under_declared_instrument_and_model_bounds": false,
+                "unit": "u"
+              }
+            ],
+            "id": "D",
+            "status": "NOT_EXCLUDED_UNRESOLVED_QUALIFICATION"
+          },
+          {
+            "coordinates": [
+              {
+                "coordinate": "x",
+                "geometric_observation_vs_prediction": {
+                  "closed_intersection": true,
+                  "disjoint_gap": {
+                    "denominator": "1",
+                    "numerator": "0"
+                  },
+                  "observation_contained": true,
+                  "relation": "OBSERVATION_CONTAINED",
+                  "signed_minimum_containment_margin": {
+                    "denominator": "1",
+                    "numerator": "1"
+                  }
+                },
+                "group_statistical_envelope": true,
+                "kind": "numeric",
+                "legacy_coordinate_status": "OVERLAP",
+                "observation_basis": "instrument_interval",
+                "outer_envelope_only": false,
+                "prediction_basis": "group_calibrated_envelope",
+                "reasons": [],
+                "relation": "OBSERVATION_CONTAINED",
+                "robust_containment_under_declared_instrument_and_model_bounds": false,
+                "unit": "u"
+              }
+            ],
+            "id": "E",
+            "status": "CONTAINED_IN_DECLARED_HYPOTHESIS_BOX"
+          }
+        ],
+        "legacy_not_excluded_ids": [
+          "A",
+          "B",
+          "D",
+          "E"
+        ],
+        "outside_ids": [
+          "C"
+        ],
+        "partial_intersection_ids": [
+          "B"
+        ],
+        "physical_unique_mechanism_certified": false,
+        "point_or_mixed_contained_ids": [],
+        "possible_ids": [
+          "A",
+          "B",
+          "D",
+          "E"
+        ],
+        "robust_contained_ids": [
+          "A"
+        ],
+        "statistical_envelope_contained_ids": [
+          "E"
+        ],
+        "status": "ABSTAIN_UNRESOLVED_BOUNDS_OR_PROVENANCE",
+        "unresolved_possible_ids": [
+          "D"
+        ]
+      }
+    }
+  },
+  "uncertainty_calibrated": false,
+  "views": {
+    "v": {
+      "all_hypotheses": [
+        {
+          "disjoint_coordinates": [],
+          "id": "A",
+          "overlap_count": 1,
+          "status": "COMPATIBLE_ALL_DECLARED_COORDINATES_TESTED",
+          "unresolved_coordinates": []
+        },
+        {
+          "disjoint_coordinates": [],
+          "id": "B",
+          "overlap_count": 1,
+          "status": "COMPATIBLE_ALL_DECLARED_COORDINATES_TESTED",
+          "unresolved_coordinates": []
+        },
+        {
+          "disjoint_coordinates": [
+            "x"
+          ],
+          "id": "C",
+          "overlap_count": 0,
+          "status": "EXCLUDED_BY_QUALIFIED_DISJOINT_BOUND",
+          "unresolved_coordinates": []
+        },
+        {
+          "disjoint_coordinates": [],
+          "id": "D",
+          "overlap_count": 0,
+          "status": "NOT_EXCLUDED_UNRESOLVED_SUPPORT",
+          "unresolved_coordinates": [
+            {
+              "id": "x",
+              "reason": "PREDICTION_UNRESOLVED"
+            }
+          ]
+        },
+        {
+          "disjoint_coordinates": [],
+          "id": "E",
+          "overlap_count": 1,
+          "status": "COMPATIBLE_ALL_DECLARED_COORDINATES_TESTED",
+          "unresolved_coordinates": []
+        }
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "excluded_ids": [
+        "C"
+      ],
+      "extends": [],
+      "fully_tested_compatible_ids": [
+        "A",
+        "B",
+        "E"
+      ],
+      "id": "v",
+      "included_coordinates": [
+        "x"
+      ],
+      "not_excluded_ids": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "physical_qualification": "NOT_ESTABLISHED",
+      "questions": {
+        "q": {
+          "label_members": {
+            "D": [
+              "D"
+            ],
+            "E": [
+              "E"
+            ],
+            "same": [
+              "A",
+              "B"
+            ]
+          },
+          "labels": [
+            "D",
+            "E",
+            "same"
+          ],
+          "physical_certification": false,
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        }
+      },
+      "status": "ABSTAIN_INCOMPLETE_SUPPORT",
+      "unresolved_not_excluded_ids": [
+        "D"
+      ]
+    }
+  }
+}

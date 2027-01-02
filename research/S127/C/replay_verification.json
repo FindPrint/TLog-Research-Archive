@@ -1,0 +1,30 @@
+{
+  "core_sha256": "cdad29e3536431c08cfa080cf4b96793baf575ba41c575f4fe096720e7acc5d4",
+  "numpy": "2.3.5",
+  "protocol_sha256": "1ae9f40cfdc4fcd34d06de60a26b21389c9d71078305be85a11f4e5e0c0f34c0",
+  "python": "3.12.16",
+  "replay": {
+    "audit": {
+      "byte_exact": true,
+      "sha256": "4eb5a318f7a9a03ff61287652407ba0db6dbd4921dc373f88aa1717996f18809"
+    },
+    "results": {
+      "byte_exact": true,
+      "sha256": "bbe82d690992ceba7e5627801d08c9dfee8262c9edb0c6a08de1ed1946c76207"
+    },
+    "stress_weight": {
+      "byte_exact": true,
+      "sha256": "d844003eb48953d9efe9fab5fb77daaaed26362dbc138363e1156814c29e6ec1"
+    },
+    "stress_witness": {
+      "byte_exact": true,
+      "sha256": "5f52ea4618ce0329ea3ec965208c4a9b918d1605e3110a93df85a96605937678"
+    },
+    "summary": {
+      "byte_exact": true,
+      "sha256": "b6c79373d69543b2afa33fcbf9fa99ae935b4cf95728c320e8aff87c496a6383"
+    }
+  },
+  "run_sha256": "3a26e5012df802f8c9b1444653ba9fd60e8b9e1ae8fdb21641ba69b9fdcda976",
+  "timing_scope": "actual perf_counter_ns values non-deterministic and intentionally excluded from scientific result replay"
+}

@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.3 (S125, Monte-Carlo conjoint de classes déclaré, non promue physiquement). Dernière campagne calculée : S126 (catalogue de signatures mesurées). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.4 (S127, contrat d’incertitude déclaratif, non promue physiquement). Dernière campagne calculée : S127 (incertitude conjointe et qualification). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **V3.4.2 candidate technique (S95, non promue) :** [Fichier .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py) · [Guide](research/S95/D/GUIDE_V342_FR.md) · [Rapport S95](research/S95/README_S95.md).
 
@@ -14,6 +14,10 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S127 — Incertitude conjointe et qualification
+
+S127 distingue l’incertitude instrumentale, la calibration groupée et les ensembles possibles/robustes. V3.6.4 candidate ajoute un contrat optionnel de boîtes déclarées au catalogue inverse existant; 372 tests intégrés réussis. Les gains locaux de signatures et d’acquisition ne démontrent aucune supériorité universelle; les biais cachés et la référence 4 restent à qualifier. [Rapport S127](research/S127/README_S127.md) · [Archives](research/S127/ASSETS.md).
 
 ## S126 — Catalogue de signatures mesurées
 

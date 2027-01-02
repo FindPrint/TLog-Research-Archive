@@ -1,3 +1,7 @@
+# S127 — 2 janvier 2027
+
+S127 distingue l’incertitude instrumentale, la calibration groupée et les ensembles possibles/robustes. V3.6.4 candidate ajoute un contrat optionnel de boîtes déclarées au catalogue inverse existant; 372 tests intégrés réussis. Les gains locaux de signatures et d’acquisition ne démontrent aucune supériorité universelle; les biais cachés et la référence 4 restent à qualifier. [Rapport S127](research/S127/README_S127.md) · [Archives](research/S127/ASSETS.md).
+
 # S126 — 2 janvier 2027
 
 S126 relie les signatures réellement mesurées des 29 au catalogue inverse/MC C1–C6, avec qualification par groupes, marges déclarées et distinction possible/robuste. Le transfert et les biais instrumentaux limitent l'identification ; une acquisition complémentaire peut aider sans garantir la causalité. V3.6.3 est gelée, aucune modification de la théorie. [Rapport S126](research/S126/README_S126.md) · [Archives](research/S126/ASSETS.md).

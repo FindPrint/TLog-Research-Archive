@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "class_status": "CONDITIONAL_MULTIPLE_COMBINATIONS",
+      "condition": "nominal",
+      "core_status": "AMBIGUOUS_FINITE_COMPATIBILITY_SET",
+      "possible": [
+        0,
+        1
+      ],
+      "robust_external": [
+        1
+      ]
+    },
+    {
+      "class_status": "ABSTAIN_UNRESOLVED_SUPPORT_OR_MEMBERSHIP",
+      "condition": "missing",
+      "core_status": "ABSTAIN_INCOMPLETE_SUPPORT",
+      "possible": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "robust_external": []
+    },
+    {
+      "class_status": "NO_NOT_EXCLUDED_DECLARED_ROW",
+      "condition": "ood",
+      "core_status": "OUT_OF_CATALOG_GIVEN_QUALIFIED_CONSTRAINTS",
+      "possible": [],
+      "robust_external": []
+    }
+  ],
+  "checks": 15,
+  "core_sha256": "cdad29e3536431c08cfa080cf4b96793baf575ba41c575f4fe096720e7acc5d4",
+  "scope": "actual engine overlap only, robust containment external"
+}

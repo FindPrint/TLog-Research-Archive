@@ -1,0 +1,30 @@
+{
+  "candidate_sha256": "d78ab009da529acaa4314c6780284ee75a9424d6ebd9e9b67fb5fefc3f39a83d",
+  "cases": [
+    {
+      "coordinate_checks": 5,
+      "coordinates": 1,
+      "hypotheses": 5,
+      "legacy_parity": true,
+      "median_legacy_ms": 0.09533299999020528,
+      "median_optin_ms": 0.17269799991481705
+    },
+    {
+      "coordinate_checks": 1024,
+      "coordinates": 16,
+      "hypotheses": 64,
+      "legacy_parity": true,
+      "median_legacy_ms": 16.58994200079178,
+      "median_optin_ms": 33.134555999822624
+    },
+    {
+      "coordinate_checks": 8192,
+      "coordinates": 64,
+      "hypotheses": 128,
+      "legacy_parity": true,
+      "median_legacy_ms": 182.20885299979273,
+      "median_optin_ms": 440.19689000015205
+    }
+  ],
+  "scope": "local wall-clock illustration, not deterministic or promised speed"
+}

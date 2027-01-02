@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — research laboratory
 
+**S127 — Joint uncertainty and qualification.** S127 separates instrument uncertainty, group calibration and possible versus robust box compatibility. V3.6.4 adds an opt-in declared box contract to the existing inverse catalogue; 372 integrated tests pass. Local signature and acquisition gains do not establish universal superiority or reference 4. [Report (FR)](research/S127/README_S127.md) · [Evidence](research/S127/ASSETS.md).
+
 **S126 — Measured signature catalogue.** S126 bridges measured 29-field signatures and the declared C1–C6 inverse/MC catalogue, with group-level qualification and possible versus robust compatibility under declared margins. Transfer and hidden sensor bias limit identifiability; complementary acquisition may help conditionally. V3.6.3 remains unchanged. [Report (FR)](research/S126/README_S126.md) · [Evidence](research/S126/ASSETS.md).
 
 **S125 — Class Monte Carlo and perturbation response.** S125 introduces V3.6.3, an optional joint C1–C6 Monte Carlo component for declared finite catalogs, by level/scale/role/question. Exact compatibility counts are retained; declared intervention models remain conditional, with no physical posterior or causal diagnosis. Perturbation, CSD, reference acquisition and real wind-tunnel tests find local but not universally confirmed gains. [Report (FR)](research/S125/README_S125.md) · [Evidence](research/S125/ASSETS.md).

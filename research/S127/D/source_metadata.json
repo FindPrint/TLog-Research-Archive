@@ -1,0 +1,34 @@
+{
+  "article": "10.1073/pnas.2106140118",
+  "commit": "d56b5df879efbd557dad38aca1281cd00dc404c9",
+  "files": [
+    {
+      "mode": "100644",
+      "path": "test_empirical/thermoacoustic/data/processed_data/df_nulls.csv",
+      "sha": "50a15909fd6ca20396961ce40bef1c0869a535a5",
+      "size": 4341609,
+      "type": "blob",
+      "url": "https://api.github.com/repos/ThomasMBury/deep-early-warnings-pnas/git/blobs/50a15909fd6ca20396961ce40bef1c0869a535a5"
+    },
+    {
+      "mode": "100644",
+      "path": "test_empirical/thermoacoustic/data/processed_data/df_properties.csv",
+      "sha": "b2441d57fb061f3f1c8d38d9305ecc65d3cb3913",
+      "size": 293,
+      "type": "blob",
+      "url": "https://api.github.com/repos/ThomasMBury/deep-early-warnings-pnas/git/blobs/b2441d57fb061f3f1c8d38d9305ecc65d3cb3913"
+    },
+    {
+      "mode": "100644",
+      "path": "test_empirical/thermoacoustic/data/processed_data/df_transitions.csv",
+      "sha": "1c51b164bea50be5f9373143ea7d8814e501a8aa",
+      "size": 3354801,
+      "type": "blob",
+      "url": "https://api.github.com/repos/ThomasMBury/deep-early-warnings-pnas/git/blobs/1c51b164bea50be5f9373143ea7d8814e501a8aa"
+    }
+  ],
+  "license": "CC BY-NC-SA 4.0 noncommercial research only, no source rows redistributed",
+  "qualification": "Benign electrically heated laboratory Rijke tube; 19 forced and first 10 low fixed controls as described by 2021 PNAS study; pressure kPa, pre-processed 2kHz; onset picked visually by source, known protocol target distinct, retrospective prealignment not a prospective onset prediction. No independent apparatus/cross-site cohort. No engineering device or propulsion application.",
+  "repo": "https://github.com/ThomasMBury/deep-early-warnings-pnas",
+  "source_article": "Pavithran & Sujith, Effect of rate of change of parameter on early warning signals for critical transitions, Chaos 31 013116 (2021)"
+}

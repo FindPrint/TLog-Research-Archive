@@ -1,0 +1,870 @@
+{
+  "catalog": {
+    "available_at_exclusive": 0,
+    "frozen_before_observation_declared": true,
+    "hypotheses": [
+      {
+        "id": "M0",
+        "labels": {
+          "mechanism": "M0"
+        },
+        "predictions": {
+          "h1-c1": {
+            "bounds": [
+              -0.749576192133455,
+              0.796661734786933
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h1-c2": {
+            "bounds": [
+              -0.8917224419685272,
+              0.8872490219199132
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h1-c3": {
+            "bounds": [
+              -0.7522066135027142,
+              0.8132456806324241
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h1-c4": {
+            "bounds": [
+              -0.45373758431487526,
+              0.5012877471092072
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c1": {
+            "bounds": [
+              -1.0177894974136659,
+              0.9718435342079168
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c2": {
+            "bounds": [
+              -0.921275658995476,
+              0.9001199437962324
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c3": {
+            "bounds": [
+              -0.9345450310640793,
+              0.9959836661144441
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c4": {
+            "bounds": [
+              -0.4432937105221502,
+              0.45761671380276986
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c1": {
+            "bounds": [
+              -1.2455742492623514,
+              1.2209321376272098
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c2": {
+            "bounds": [
+              -1.2026931176401303,
+              1.1541409687354605
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c3": {
+            "bounds": [
+              -1.0807138061274164,
+              1.1128341688986352
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c4": {
+            "bounds": [
+              -0.7447868005557304,
+              0.7111975709832751
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "M1",
+        "labels": {
+          "mechanism": "M1"
+        },
+        "predictions": {
+          "h1-c1": {
+            "bounds": [
+              -0.08583940706502025,
+              1.4603985198553677
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h1-c2": {
+            "bounds": [
+              -1.409101989607205,
+              0.3698694742812354
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h1-c3": {
+            "bounds": [
+              -0.5916099327392914,
+              0.9738423613958469
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h1-c4": {
+            "bounds": [
+              -0.3146115336194125,
+              0.6404137978046699
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c1": {
+            "bounds": [
+              -0.17273822986803467,
+              1.816894801753548
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c2": {
+            "bounds": [
+              -1.518268604039057,
+              0.30312699875265137
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c3": {
+            "bounds": [
+              -0.6684408421103295,
+              1.2620878550681938
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c4": {
+            "bounds": [
+              -0.19926567995481564,
+              0.7016447443701044
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c1": {
+            "bounds": [
+              0.0560660305168863,
+              2.5225724174064474
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c2": {
+            "bounds": [
+              -2.0167363723284377,
+              0.34009771404715305
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c3": {
+            "bounds": [
+              -0.7249646667151828,
+              1.4685833083108688
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c4": {
+            "bounds": [
+              -0.497335062779912,
+              0.9586493087590935
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "M2",
+        "labels": {
+          "mechanism": "M2"
+        },
+        "predictions": {
+          "h1-c1": {
+            "bounds": [
+              -0.16906385130982104,
+              1.377174075610567
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h1-c2": {
+            "bounds": [
+              -1.419348289354931,
+              0.35962317453350945
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h1-c3": {
+            "bounds": [
+              -0.5731464151164363,
+              0.992305879018702
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h1-c4": {
+            "bounds": [
+              -0.3510658204795054,
+              0.603959510944577
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c1": {
+            "bounds": [
+              -0.2025721476075677,
+              1.787060884014015
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c2": {
+            "bounds": [
+              -1.4992442125277408,
+              0.32215139026396766
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c3": {
+            "bounds": [
+              -0.6356511483478002,
+              1.2948775488307231
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c4": {
+            "bounds": [
+              -0.31560091135594487,
+              0.5853095129689752
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c1": {
+            "bounds": [
+              -2.161820530713435,
+              0.3046858561761261
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c2": {
+            "bounds": [
+              -0.4053619613097563,
+              1.9514721250658345
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c3": {
+            "bounds": [
+              -1.5125559926001304,
+              0.6809919824259211
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c4": {
+            "bounds": [
+              -1.214243985795393,
+              0.24174038574361256
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "M3",
+        "labels": {
+          "mechanism": "M3"
+        },
+        "predictions": {
+          "h1-c1": {
+            "bounds": [
+              -1.5201581133504756,
+              0.026079813569912402
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h1-c2": {
+            "bounds": [
+              -0.7515278496639889,
+              1.0274436142244514
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h1-c3": {
+            "bounds": [
+              0.104971528189018,
+              1.6704238223241563
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h1-c4": {
+            "bounds": [
+              -0.6488646514444731,
+              0.30616067997960933
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c1": {
+            "bounds": [
+              -1.8879656305180303,
+              0.10166740110355232
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c2": {
+            "bounds": [
+              -0.5341337100985675,
+              1.287261892693141
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c3": {
+            "bounds": [
+              0.03889270025900171,
+              1.9694213974375252
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c4": {
+            "bounds": [
+              -0.6825978196821373,
+              0.21831260464278276
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c1": {
+            "bounds": [
+              -2.475511823078664,
+              -0.009005436189102545
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c2": {
+            "bounds": [
+              -0.5281862126144655,
+              1.8286478737611254
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c3": {
+            "bounds": [
+              0.012410476072790555,
+              2.205958451098842
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c4": {
+            "bounds": [
+              -1.121694665325716,
+              0.3342897062132896
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "M4",
+        "labels": {
+          "mechanism": "M4"
+        },
+        "predictions": {
+          "h1-c1": {
+            "bounds": [
+              -0.6491928373567066,
+              0.8970450895636815
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h1-c2": {
+            "bounds": [
+              0.04912650702288868,
+              1.8280979709113292
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h1-c3": {
+            "bounds": [
+              -1.3063646848908532,
+              0.2590876092442852
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h1-c4": {
+            "bounds": [
+              -0.10547468811532557,
+              0.8495506433087568
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c1": {
+            "bounds": [
+              -0.6783117159046328,
+              1.3113213157169499
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c2": {
+            "bounds": [
+              0.20049035758136502,
+              2.0218859603730737
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c3": {
+            "bounds": [
+              -1.6113526404532927,
+              0.31917605672523075
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h2-c4": {
+            "bounds": [
+              0.022908246302574098,
+              0.9238186706274942
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c1": {
+            "bounds": [
+              -0.6193247094895206,
+              1.8471816774000405
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c2": {
+            "bounds": [
+              0.30396646943083105,
+              2.660800555806422
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c3": {
+            "bounds": [
+              -2.045711608669802,
+              0.14783636635624964
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          },
+          "h3-c4": {
+            "bounds": [
+              -0.0780701144875765,
+              1.3779142570514291
+            ],
+            "provenance": "synthetic S127 measurements",
+            "status": "declared_bound"
+          }
+        }
+      }
+    ],
+    "id": "S127",
+    "provenance": "DEV centers and CAL bound"
+  },
+  "class_mc": {
+    "available_at_exclusive": 128,
+    "catalog_scope_complete_declared": true,
+    "draws": 16,
+    "provenance": "synthetic generator labels",
+    "queries": [
+      {
+        "classes_by_hypothesis": {
+          "M0": [],
+          "M1": [
+            "C1"
+          ],
+          "M2": [
+            "C2"
+          ],
+          "M3": [
+            "C3"
+          ],
+          "M4": [
+            "C4"
+          ]
+        },
+        "id": "joint",
+        "level": "micro",
+        "mode": "noncausal_resampling",
+        "question": "mechanism",
+        "role": "target",
+        "scale": "micro",
+        "view": "joint"
+      }
+    ],
+    "sampling": "uniform_catalog_rows_with_replacement",
+    "schema": "tlog-class-mc-v1",
+    "seed": 127
+  },
+  "coordinates": [
+    {
+      "backend": "external",
+      "field": null,
+      "id": "h1-c1",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "signed",
+      "role": "target",
+      "scale": "micro",
+      "support": "declared",
+      "unit": "synthetic"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "h1-c2",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "signed",
+      "role": "target",
+      "scale": "micro",
+      "support": "declared",
+      "unit": "synthetic"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "h1-c3",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "signed",
+      "role": "target",
+      "scale": "micro",
+      "support": "declared",
+      "unit": "synthetic"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "h1-c4",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "signed",
+      "role": "target",
+      "scale": "micro",
+      "support": "declared",
+      "unit": "synthetic"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "h2-c1",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "signed",
+      "role": "target",
+      "scale": "meso",
+      "support": "declared",
+      "unit": "synthetic"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "h2-c2",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "signed",
+      "role": "target",
+      "scale": "meso",
+      "support": "declared",
+      "unit": "synthetic"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "h2-c3",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "signed",
+      "role": "target",
+      "scale": "meso",
+      "support": "declared",
+      "unit": "synthetic"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "h2-c4",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "signed",
+      "role": "target",
+      "scale": "meso",
+      "support": "declared",
+      "unit": "synthetic"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "h3-c1",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "signed",
+      "role": "target",
+      "scale": "macro",
+      "support": "declared",
+      "unit": "synthetic"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "h3-c2",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "signed",
+      "role": "target",
+      "scale": "macro",
+      "support": "declared",
+      "unit": "synthetic"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "h3-c3",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "signed",
+      "role": "target",
+      "scale": "macro",
+      "support": "declared",
+      "unit": "synthetic"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "h3-c4",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "signed",
+      "role": "target",
+      "scale": "macro",
+      "support": "declared",
+      "unit": "synthetic"
+    }
+  ],
+  "cutoff_exclusive": 128,
+  "observations": {
+    "h1-c1": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0.2778618970876944,
+        0.5178618970876944
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic S127 measurements",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "h1-c2": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        -0.6979618359500059,
+        -0.537961835950006
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic S127 measurements",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "h1-c3": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0.2546200953572404,
+        0.45462009535724035
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic S127 measurements",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "h1-c4": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0.20012246506983525,
+        0.38012246506983527
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic S127 measurements",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "h2-c1": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0.441709764460966,
+        0.721709764460966
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic S127 measurements",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "h2-c2": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        -0.855245850815978,
+        -0.6552458508159781
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic S127 measurements",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "h2-c3": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0.33409084593255906,
+        0.5740908459325591
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic S127 measurements",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "h2-c4": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0.1797644553119607,
+        0.3797644553119607
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic S127 measurements",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "h3-c1": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        1.0729537663514535,
+        1.4329537663514533
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic S127 measurements",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "h3-c2": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        -1.17472639968932,
+        -0.9347263996893201
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic S127 measurements",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "h3-c3": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0.10187536600760783,
+        0.38187536600760785
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic S127 measurements",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "h3-c4": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0.3617836299340845,
+        0.6017836299340845
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic S127 measurements",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    }
+  },
+  "questions": [
+    "mechanism"
+  ],
+  "schema": "tlog-finite-inverse-v1",
+  "views": [
+    {
+      "coordinates": [
+        "h1-c1",
+        "h1-c2",
+        "h1-c3",
+        "h1-c4",
+        "h2-c1",
+        "h2-c2",
+        "h2-c3",
+        "h2-c4",
+        "h3-c1",
+        "h3-c2",
+        "h3-c3",
+        "h3-c4"
+      ],
+      "extends": [],
+      "id": "joint"
+    }
+  ]
+}

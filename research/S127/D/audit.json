@@ -1,0 +1,27 @@
+{
+  "assertions": 822,
+  "checks": {
+    "29_fields": 174,
+    "Brier": 4,
+    "CAL_group_rank": 4,
+    "accuracy": 4,
+    "axis": 29,
+    "direct_AC": 174,
+    "direct_SD": 174,
+    "disjoint_split": 29,
+    "exact_interval_sets": 54,
+    "group_ledger": 29,
+    "groups": 1,
+    "guard": 19,
+    "interval_summary": 6,
+    "joint_gate_failed": 1,
+    "monotonicity": 36,
+    "single_control": 29,
+    "source_SHA256": 3,
+    "source_git_blob": 3,
+    "train_coordinates": 2,
+    "window_support": 29,
+    "zero_radius": 18
+  },
+  "scope": "independent source and scoring arithmetic, nonconformity rank, possible/robust sets, not independent model fitting; same-group small calibration no physical guarantee"
+}
