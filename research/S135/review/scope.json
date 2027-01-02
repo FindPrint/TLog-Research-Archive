@@ -1,0 +1,141 @@
+{
+  "archives": [
+    {
+      "archive": "S135_A_Metric_Equivariance_Private.zip",
+      "bytes": 4338984,
+      "letter": "A",
+      "manifests": [
+        {
+          "covered": 16,
+          "member": "ARCHIVE_SHA256SUMS.txt"
+        },
+        {
+          "covered": 10,
+          "member": "public/SHA256SUMS.txt"
+        }
+      ],
+      "members": 17,
+      "private": true,
+      "scope": "synthetic experiment and source lineage",
+      "sha256": "1dd6c98793cf43871a4f9fd2cfb82387887764e98080c84e0f7844d4e384a5f0"
+    },
+    {
+      "archive": "S135_A_Metric_Equivariance_Public.zip",
+      "bytes": 2013601,
+      "letter": "A",
+      "manifests": [
+        {
+          "covered": 11,
+          "member": "ARCHIVE_SHA256SUMS.txt"
+        },
+        {
+          "covered": 10,
+          "member": "public/SHA256SUMS.txt"
+        }
+      ],
+      "members": 12,
+      "private": false,
+      "scope": "synthetic experiment and source lineage",
+      "sha256": "06a4fb1cd724278524ae430da79a590e06fb0c9606bc0cab50e4a77d64dae402"
+    },
+    {
+      "archive": "S135_B_Metric_Aligned_Native_F3_Private.zip",
+      "bytes": 2987667,
+      "letter": "B",
+      "manifests": [
+        {
+          "covered": 24,
+          "member": "SHA256SUMS_PRIVATE"
+        },
+        {
+          "covered": 18,
+          "member": "public/SHA256SUMS"
+        }
+      ],
+      "members": 25,
+      "private": true,
+      "scope": "synthetic experiment and source lineage",
+      "sha256": "1d35e504002b509bfef8db169a6917bc13642a221c1a096caaf285ce4cb374a9"
+    },
+    {
+      "archive": "S135_B_Metric_Aligned_Native_F3_Public.zip",
+      "bytes": 52636,
+      "letter": "B",
+      "manifests": [
+        {
+          "covered": 18,
+          "member": "SHA256SUMS"
+        }
+      ],
+      "members": 19,
+      "private": false,
+      "scope": "synthetic experiment and source lineage",
+      "sha256": "49623801b0bd848669e7391bdb767db4da18db67594eef3bd848ccdda7fef3a4"
+    },
+    {
+      "archive": "S135_C_Mechanism_Observation_Frame_Private.zip",
+      "bytes": 14934663,
+      "letter": "C",
+      "manifests": [
+        {
+          "covered": 15,
+          "member": "public/SHA256SUMS.txt"
+        },
+        {
+          "covered": 5,
+          "member": "private/SHA256SUMS.txt"
+        }
+      ],
+      "members": 22,
+      "private": true,
+      "scope": "synthetic experiment and source lineage",
+      "sha256": "6be610ed151b57f25cdcc964976ff038c67cd37e2b99a6804f5a4217399b9aa3"
+    },
+    {
+      "archive": "S135_C_Mechanism_Observation_Frame_Public.zip",
+      "bytes": 7453201,
+      "letter": "C",
+      "manifests": [
+        {
+          "covered": 15,
+          "member": "public/SHA256SUMS.txt"
+        }
+      ],
+      "members": 16,
+      "private": false,
+      "scope": "synthetic experiment and source lineage",
+      "sha256": "1ed5c9b2ef21369879447a368ec48933bc70c81f46836ec03aa49972769bc8b3"
+    },
+    {
+      "archive": "S135_D_private.zip",
+      "bytes": 27164,
+      "letter": "D",
+      "manifests": [
+        {
+          "covered": 12,
+          "member": "SHA256SUMS"
+        }
+      ],
+      "members": 13,
+      "private": true,
+      "scope": "only whitelist aggregate/no source raw or individual outputs",
+      "sha256": "eaa3e48049c90a0a8960333f76f06d97bcdcd13f827f916f6df3fd609ade6074"
+    },
+    {
+      "archive": "S135_D_public.zip",
+      "bytes": 27164,
+      "letter": "D",
+      "manifests": [
+        {
+          "covered": 12,
+          "member": "SHA256SUMS"
+        }
+      ],
+      "members": 13,
+      "private": false,
+      "scope": "only whitelist aggregate/no source raw or individual outputs",
+      "sha256": "eaa3e48049c90a0a8960333f76f06d97bcdcd13f827f916f6df3fd609ade6074"
+    }
+  ],
+  "assertions": 660
+}

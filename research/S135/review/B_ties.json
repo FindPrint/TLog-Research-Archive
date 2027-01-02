@@ -1,0 +1,172 @@
+{
+  "assertions": 33,
+  "cases": 11,
+  "rows": [
+    {
+      "context": [
+        5,
+        192,
+        "quant",
+        "native_inverse"
+      ],
+      "eligibility_disagreement": 1,
+      "max_radius_absolute_difference": 1.1102230246251565e-16,
+      "max_relative_gap_on_disagreement": 1.7768999368529655e-16,
+      "score_cdist": 2.3593857846063435,
+      "score_tree": 2.3694255617457927,
+      "valid_cdist": 189,
+      "valid_tree": 190
+    },
+    {
+      "context": [
+        7,
+        192,
+        "quant",
+        "native_raw"
+      ],
+      "eligibility_disagreement": 1,
+      "max_radius_absolute_difference": 5.551115123125783e-17,
+      "max_relative_gap_on_disagreement": 1.236331601504531e-16,
+      "score_cdist": 2.904251597347425,
+      "score_tree": 2.9168667587948947,
+      "valid_cdist": 190,
+      "valid_tree": 191
+    },
+    {
+      "context": [
+        12,
+        192,
+        "quant",
+        "native_raw"
+      ],
+      "eligibility_disagreement": 2,
+      "max_radius_absolute_difference": 1.3877787807814457e-17,
+      "max_relative_gap_on_disagreement": 2.1942709178604378e-16,
+      "score_cdist": 2.6192863033558664,
+      "score_tree": 2.6433377211664366,
+      "valid_cdist": 186,
+      "valid_tree": 188
+    },
+    {
+      "context": [
+        14,
+        192,
+        "quant",
+        "native_raw"
+      ],
+      "eligibility_disagreement": 1,
+      "max_radius_absolute_difference": 2.7755575615628914e-17,
+      "max_relative_gap_on_disagreement": 1.4964803452454987e-16,
+      "score_cdist": 3.9007763753788325,
+      "score_tree": 3.88359008380293,
+      "valid_cdist": 190,
+      "valid_tree": 189
+    },
+    {
+      "context": [
+        17,
+        96,
+        "quant",
+        "native_raw"
+      ],
+      "eligibility_disagreement": 1,
+      "max_radius_absolute_difference": 2.7755575615628914e-17,
+      "max_relative_gap_on_disagreement": 2.1477909243731633e-16,
+      "score_cdist": 3.6167329016108694,
+      "score_tree": 3.6346684764820694,
+      "valid_cdist": 95,
+      "valid_tree": 96
+    },
+    {
+      "context": [
+        19,
+        192,
+        "quant",
+        "native_raw"
+      ],
+      "eligibility_disagreement": 1,
+      "max_radius_absolute_difference": 2.7755575615628914e-17,
+      "max_relative_gap_on_disagreement": 2.0981243021257877e-16,
+      "score_cdist": 4.278603877274636,
+      "score_tree": 4.259963067008961,
+      "valid_cdist": 191,
+      "valid_tree": 190
+    },
+    {
+      "context": [
+        27,
+        192,
+        "quant",
+        "native_raw"
+      ],
+      "eligibility_disagreement": 1,
+      "max_radius_absolute_difference": 1.3877787807814457e-17,
+      "max_relative_gap_on_disagreement": 1.2668629051016911e-16,
+      "score_cdist": 3.587943353931648,
+      "score_tree": 3.572462470683436,
+      "valid_cdist": 191,
+      "valid_tree": 190
+    },
+    {
+      "context": [
+        28,
+        192,
+        "quant",
+        "native_raw"
+      ],
+      "eligibility_disagreement": 1,
+      "max_radius_absolute_difference": 5.551115123125783e-17,
+      "max_relative_gap_on_disagreement": 1.8798447839435301e-16,
+      "score_cdist": 4.127629577992489,
+      "score_tree": 4.145414253637352,
+      "valid_cdist": 190,
+      "valid_tree": 191
+    },
+    {
+      "context": [
+        33,
+        192,
+        "quant",
+        "native_raw"
+      ],
+      "eligibility_disagreement": 1,
+      "max_radius_absolute_difference": 1.3877787807814457e-17,
+      "max_relative_gap_on_disagreement": 1.9626155733547184e-16,
+      "score_cdist": 2.688416913920577,
+      "score_tree": 2.7003496200382866,
+      "valid_cdist": 189,
+      "valid_tree": 190
+    },
+    {
+      "context": [
+        36,
+        96,
+        "quant",
+        "native_raw"
+      ],
+      "eligibility_disagreement": 1,
+      "max_radius_absolute_difference": 2.7755575615628914e-17,
+      "max_relative_gap_on_disagreement": 1.8841712448650917e-16,
+      "score_cdist": 4.129122082842801,
+      "score_tree": 4.2297605216748115,
+      "valid_cdist": 95,
+      "valid_tree": 96
+    },
+    {
+      "context": [
+        39,
+        192,
+        "quant",
+        "native_raw"
+      ],
+      "eligibility_disagreement": 1,
+      "max_radius_absolute_difference": 2.7755575615628914e-17,
+      "max_relative_gap_on_disagreement": 1.9626155733547184e-16,
+      "score_cdist": 3.5963869328784783,
+      "score_tree": 3.6122629688006236,
+      "valid_cdist": 191,
+      "valid_tree": 192
+    }
+  ],
+  "scope": "post-hoc, exact cKDTree path reproduces implementation but is not independent algorithmic validation; rounded near-equal distance eligibility differs, no suggested automatic tolerance"
+}

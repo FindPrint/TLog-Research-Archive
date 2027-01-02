@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.7 (S134, alignement métrologique optionnel, non promue physiquement). Dernière campagne calculée : S134 (vecteur multiréférence et alignement métrologique). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.7 (S134, alignement métrologique optionnel, non promue physiquement). Dernière campagne calculée : S135 (géométrie intrinsèque et cadre d’observation). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **V3.6.7 candidate logicielle actuelle (S134) :** [Télécharger le .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s134-metrology-alignment-evidence/TLog_V3_6_7_Universel_Candidate.py) · [Rapport S134](research/S134/README_S134.md).
 
@@ -20,6 +20,10 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S135 — Géométrie intrinsèque et cadre d’observation
+
+S135 montre que la métrique transportée et un plan de sélection des points commun sont nécessaires pour distinguer variation physique et observation. Quatre portes métrologiques conditionnelles B passent avec corrections externes connues ; les acquisitions complémentaires discriminent les alias synthétiques mais les 29 et les cascades signées ne sont pas confirmés. Sur un banc thermique réel, C2 et C6 apportent des gains locaux, avec couverture fragile et sans validation externe de dimension critique. Les références conjointes restent conditionnelles. V3.6.7 inchangée. [Rapport S135](research/S135/README_S135.md) · [Archives](research/S135/ASSETS.md).
 
 ## S134 — Vecteur multiréférence et alignement métrologique
 

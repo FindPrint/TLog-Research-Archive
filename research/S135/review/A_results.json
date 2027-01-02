@@ -1,0 +1,52 @@
+{
+  "assertions": 4051,
+  "counts": {
+    "box_exact": 120,
+    "counts": 1,
+    "covariance_spectrum": 243,
+    "distance_recomputation": 1701,
+    "estimator_summary": 48,
+    "fractional_reference_vertices": 120,
+    "joint_subset": 120,
+    "joint_summary": 1,
+    "nominal_bound": 90,
+    "pairs_exact": 120,
+    "polygon_exact": 120,
+    "projection_exact": 120,
+    "rank_actual_op": 180,
+    "rank_base": 81,
+    "rank_cap": 180,
+    "rank_lower": 180,
+    "rank_singular_value": 180,
+    "rank_summary": 2,
+    "rank_transported": 243,
+    "shape": 81,
+    "sign_exact": 120
+  },
+  "joint": {
+    "fractional_reference_vertices": 594,
+    "mixed_incompatible": 84,
+    "narrowed_projections": 636
+  },
+  "metrics_max_independent": {
+    "dist_calwhite": 2.351142508879243e-13,
+    "dist_corrected": 2.557834664902604e-13,
+    "dist_raw_change": 8.983515488295604,
+    "dist_white": 1.0754006004226935e-13,
+    "physical_calwhite_change": 10.374008422437637,
+    "physical_raw_change": 8.983515488295604,
+    "physical_whitening_alias": 1.0517585215359458e-13
+  },
+  "rank_hidden": {
+    "false_lower": 71,
+    "n": 90,
+    "underresolved": 0
+  },
+  "rank_nominal": {
+    "false_lower": 0,
+    "n": 90,
+    "underresolved": 67
+  },
+  "scope": "independent quadratic distances, covariance spectrum, SVD and exact rational polygon clip; estimator scores reaggregated, not independently rerun",
+  "source_results_sha256": "a131708b88c99bdb76ad0ae0c7e83cbd9e84ef422ecd8dd5efc4a5cfabe967ff"
+}

@@ -1,0 +1,38 @@
+{
+  "frozen_monolith_sha256": "37e1e3f994c8669755e35a45e5e4403d613b62eff2f39d0cc3f791f1be388e75",
+  "immutable": true,
+  "source_verified": true,
+  "campaigns": {
+    "A": {
+      "author_checks": 11304,
+      "review_checks": 4051
+    },
+    "B": {
+      "author_oracle_checks": 48384,
+      "aligned_active_checks": 800,
+      "cli_checks": 12,
+      "review_checks": 1584,
+      "tie_review_checks": 33
+    },
+    "C": {
+      "author_checks": 74304,
+      "review_checks": 6601
+    },
+    "D": {
+      "author_checks": [
+        626,
+        613,
+        45
+      ],
+      "review_checks": 792
+    },
+    "F": {
+      "author_checks": 315,
+      "review_checks": 1125
+    }
+  },
+  "scope": "Separate check categories; counts are software/math checks not independent physical experiments. Review independently reconstructed output metrics and selected oracles; not all models refit. No raw third-party data; public and private D aggregate only. No physical universal reference. Replays checked branch-specific.",
+  "review_scope_checks": 660,
+  "independent_review_total": 14846,
+  "review_manifest_sha256": "1b856e3add8aabd0a0674ac0aff02a8ee2c4b2087bc9f45b09d85e61e026f34c"
+}

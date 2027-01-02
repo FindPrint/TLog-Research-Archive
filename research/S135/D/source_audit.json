@@ -1,0 +1,16 @@
+{
+  "assertions": 613,
+  "counts": {
+    "identical_feature_prefix_pairs": 0,
+    "identical_file_pairs": 0,
+    "inlet_equals_reference_rows": 33,
+    "nonpositive_time_intervals": 499,
+    "records": 120,
+    "rows": 144000,
+    "same_condition_identical_full_sensor_arrays": 0,
+    "same_condition_pairs": 540,
+    "surface_equals_reference_rows": 4
+  },
+  "limitations": "Distinct file IDs/arrays do not verify independent physical run execution, timestamps across runs or separate specimen. Source declares NTC, Hall and thermocouple separate instruments; no independent calibration certificate.",
+  "max_dt_abs_error": 2.969999999999996
+}

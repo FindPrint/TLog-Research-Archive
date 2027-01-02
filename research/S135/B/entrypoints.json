@@ -1,0 +1,437 @@
+{
+  "all_passed": true,
+  "assertions": 12,
+  "cases": [
+    {
+      "backend": "native",
+      "group": 0,
+      "params": [],
+      "projection": {
+        "CorrelationD2": {
+          "algorithmic_identity": "EUCLIDEAN_GLOBAL_SERIES_ZSCORE",
+          "constructed_m": null,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": null,
+          "theiler_effective_original_slots": null
+        },
+        "GraphDimension": {
+          "algorithmic_identity": "EUCLIDEAN_GRAPH_BALLS",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": null
+        },
+        "InformationD1": {
+          "algorithmic_identity": "FIXED_GRID_GLOBAL_SERIES_ZSCORE",
+          "constructed_m": 4,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": null
+        },
+        "LevinaBickel": {
+          "algorithmic_identity": "EUCLIDEAN_GLOBAL_SERIES_ZSCORE",
+          "constructed_m": 8,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": null
+        },
+        "LocalPCA": {
+          "algorithmic_identity": "EUCLIDEAN_NEIGHBOR_CENTERED_COVARIANCE",
+          "constructed_m": 8,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": null
+        },
+        "MFA_Dim": {
+          "algorithmic_identity": "PARTITIONED_CENTERED_COVARIANCE",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": null
+        },
+        "PCAIntrinsic95": {
+          "algorithmic_identity": "CENTERED_COVARIANCE_INTEGER_95PCT",
+          "constructed_m": 8,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": null
+        },
+        "SpectralBeta": {
+          "algorithmic_identity": "LINEAR_DETREND_HANN_PERIODOGRAM_LOW_BAND_ADAPTIVE",
+          "constructed_m": null,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": null,
+          "theiler_effective_original_slots": null
+        },
+        "TwoNN": {
+          "algorithmic_identity": "EUCLIDEAN_GLOBAL_SERIES_ZSCORE",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": null
+        }
+      }
+    },
+    {
+      "backend": "f3",
+      "group": 0,
+      "params": [],
+      "projection": {
+        "CorrelationD2": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_CAPPED_EUCLIDEAN_SINGLE_SLOPE",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 3,
+          "theiler_effective_original_slots": 3
+        },
+        "GraphDimension": {
+          "algorithmic_identity": "EUCLIDEAN_GRAPH_BALLS",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 3,
+          "theiler_effective_original_slots": null
+        },
+        "InformationD1": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_CAPPED_EUCLIDEAN_LOCAL_LOG_MASS",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 3,
+          "theiler_effective_original_slots": 3
+        },
+        "LevinaBickel": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_CAPPED_EUCLIDEAN",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 3,
+          "theiler_effective_original_slots": 3
+        },
+        "LocalPCA": {
+          "algorithmic_identity": "EUCLIDEAN_NEIGHBOR_CENTERED_COVARIANCE",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 3,
+          "theiler_effective_original_slots": null
+        },
+        "MFA_Dim": {
+          "algorithmic_identity": "PARTITIONED_CENTERED_COVARIANCE",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 3,
+          "theiler_effective_original_slots": null
+        },
+        "PCAIntrinsic95": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_FRACTIONAL_95PCT",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 3,
+          "theiler_effective_original_slots": null
+        },
+        "SpectralBeta": {
+          "algorithmic_identity": "MEAN_REMOVED_HANN_RFFT_MIDDLE_RETAINED_BINS",
+          "constructed_m": null,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": null,
+          "theiler_effective_original_slots": null
+        },
+        "TwoNN": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_CAPPED_EUCLIDEAN",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 3,
+          "theiler_effective_original_slots": 3
+        }
+      }
+    },
+    {
+      "backend": "f3",
+      "group": 0,
+      "params": [
+        "--m-embed",
+        "8",
+        "--tau-override",
+        "2"
+      ],
+      "projection": {
+        "CorrelationD2": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_CAPPED_EUCLIDEAN_SINGLE_SLOPE",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": 2
+        },
+        "GraphDimension": {
+          "algorithmic_identity": "EUCLIDEAN_GRAPH_BALLS",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": null
+        },
+        "InformationD1": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_CAPPED_EUCLIDEAN_LOCAL_LOG_MASS",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": 2
+        },
+        "LevinaBickel": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_CAPPED_EUCLIDEAN",
+          "constructed_m": 8,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": 2
+        },
+        "LocalPCA": {
+          "algorithmic_identity": "EUCLIDEAN_NEIGHBOR_CENTERED_COVARIANCE",
+          "constructed_m": 8,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": null
+        },
+        "MFA_Dim": {
+          "algorithmic_identity": "PARTITIONED_CENTERED_COVARIANCE",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": null
+        },
+        "PCAIntrinsic95": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_FRACTIONAL_95PCT",
+          "constructed_m": 8,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": null
+        },
+        "SpectralBeta": {
+          "algorithmic_identity": "MEAN_REMOVED_HANN_RFFT_MIDDLE_RETAINED_BINS",
+          "constructed_m": null,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": null,
+          "theiler_effective_original_slots": null
+        },
+        "TwoNN": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_CAPPED_EUCLIDEAN",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": 2
+        }
+      }
+    },
+    {
+      "backend": "native",
+      "group": 25,
+      "params": [],
+      "projection": {
+        "CorrelationD2": {
+          "algorithmic_identity": "EUCLIDEAN_GLOBAL_SERIES_ZSCORE",
+          "constructed_m": null,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": null,
+          "theiler_effective_original_slots": null
+        },
+        "GraphDimension": {
+          "algorithmic_identity": "EUCLIDEAN_GRAPH_BALLS",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 6,
+          "theiler_effective_original_slots": null
+        },
+        "InformationD1": {
+          "algorithmic_identity": "FIXED_GRID_GLOBAL_SERIES_ZSCORE",
+          "constructed_m": 4,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 6,
+          "theiler_effective_original_slots": null
+        },
+        "LevinaBickel": {
+          "algorithmic_identity": "EUCLIDEAN_GLOBAL_SERIES_ZSCORE",
+          "constructed_m": 8,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 6,
+          "theiler_effective_original_slots": null
+        },
+        "LocalPCA": {
+          "algorithmic_identity": "EUCLIDEAN_NEIGHBOR_CENTERED_COVARIANCE",
+          "constructed_m": 8,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 6,
+          "theiler_effective_original_slots": null
+        },
+        "MFA_Dim": {
+          "algorithmic_identity": "PARTITIONED_CENTERED_COVARIANCE",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 6,
+          "theiler_effective_original_slots": null
+        },
+        "PCAIntrinsic95": {
+          "algorithmic_identity": "CENTERED_COVARIANCE_INTEGER_95PCT",
+          "constructed_m": 8,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 6,
+          "theiler_effective_original_slots": null
+        },
+        "SpectralBeta": {
+          "algorithmic_identity": "LINEAR_DETREND_HANN_PERIODOGRAM_LOW_BAND_ADAPTIVE",
+          "constructed_m": null,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": null,
+          "theiler_effective_original_slots": null
+        },
+        "TwoNN": {
+          "algorithmic_identity": "EUCLIDEAN_GLOBAL_SERIES_ZSCORE",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 6,
+          "theiler_effective_original_slots": null
+        }
+      }
+    },
+    {
+      "backend": "f3",
+      "group": 25,
+      "params": [],
+      "projection": {
+        "CorrelationD2": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_CAPPED_EUCLIDEAN_SINGLE_SLOPE",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 3,
+          "theiler_effective_original_slots": 3
+        },
+        "GraphDimension": {
+          "algorithmic_identity": "EUCLIDEAN_GRAPH_BALLS",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 3,
+          "theiler_effective_original_slots": null
+        },
+        "InformationD1": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_CAPPED_EUCLIDEAN_LOCAL_LOG_MASS",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 3,
+          "theiler_effective_original_slots": 3
+        },
+        "LevinaBickel": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_CAPPED_EUCLIDEAN",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 3,
+          "theiler_effective_original_slots": 3
+        },
+        "LocalPCA": {
+          "algorithmic_identity": "EUCLIDEAN_NEIGHBOR_CENTERED_COVARIANCE",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 3,
+          "theiler_effective_original_slots": null
+        },
+        "MFA_Dim": {
+          "algorithmic_identity": "PARTITIONED_CENTERED_COVARIANCE",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 3,
+          "theiler_effective_original_slots": null
+        },
+        "PCAIntrinsic95": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_FRACTIONAL_95PCT",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 3,
+          "theiler_effective_original_slots": null
+        },
+        "SpectralBeta": {
+          "algorithmic_identity": "MEAN_REMOVED_HANN_RFFT_MIDDLE_RETAINED_BINS",
+          "constructed_m": null,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": null,
+          "theiler_effective_original_slots": null
+        },
+        "TwoNN": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_CAPPED_EUCLIDEAN",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 3,
+          "theiler_effective_original_slots": 3
+        }
+      }
+    },
+    {
+      "backend": "f3",
+      "group": 25,
+      "params": [
+        "--m-embed",
+        "8",
+        "--tau-override",
+        "2"
+      ],
+      "projection": {
+        "CorrelationD2": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_CAPPED_EUCLIDEAN_SINGLE_SLOPE",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": 2
+        },
+        "GraphDimension": {
+          "algorithmic_identity": "EUCLIDEAN_GRAPH_BALLS",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": null
+        },
+        "InformationD1": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_CAPPED_EUCLIDEAN_LOCAL_LOG_MASS",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": 2
+        },
+        "LevinaBickel": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_CAPPED_EUCLIDEAN",
+          "constructed_m": 8,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": 2
+        },
+        "LocalPCA": {
+          "algorithmic_identity": "EUCLIDEAN_NEIGHBOR_CENTERED_COVARIANCE",
+          "constructed_m": 8,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": null
+        },
+        "MFA_Dim": {
+          "algorithmic_identity": "PARTITIONED_CENTERED_COVARIANCE",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": null
+        },
+        "PCAIntrinsic95": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_FRACTIONAL_95PCT",
+          "constructed_m": 8,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": null
+        },
+        "SpectralBeta": {
+          "algorithmic_identity": "MEAN_REMOVED_HANN_RFFT_MIDDLE_RETAINED_BINS",
+          "constructed_m": null,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": null,
+          "theiler_effective_original_slots": null
+        },
+        "TwoNN": {
+          "algorithmic_identity": "COLUMN_STANDARDIZED_CAPPED_EUCLIDEAN",
+          "constructed_m": 6,
+          "cross_backend_estimand_equivalence": "NOT_ESTABLISHED",
+          "tau_effective": 2,
+          "theiler_effective_original_slots": 2
+        }
+      }
+    }
+  ],
+  "scope": "strict JSON CLI parity optional qualification, no scientific claim"
+}
