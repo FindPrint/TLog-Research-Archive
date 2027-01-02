@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — research laboratory
 
+**S128 — Signed precursors and acquisition.** S128 separates signed precursors, slowing and complementary acquisition. Local gains over CSD fail joint gates; matched white-noise, surrogate and historical Ising controls show embedding can drive threshold crossings at 4. V3.6.4 and original theory remain verbatim. [Report (FR)](research/S128/README_S128.md) · [Evidence](research/S128/ASSETS.md).
+
 **S127 — Joint uncertainty and qualification.** S127 separates instrument uncertainty, group calibration and possible versus robust box compatibility. V3.6.4 adds an opt-in declared box contract to the existing inverse catalogue; 372 integrated tests pass. Local signature and acquisition gains do not establish universal superiority or reference 4. [Report (FR)](research/S127/README_S127.md) · [Evidence](research/S127/ASSETS.md).
 
 **S126 — Measured signature catalogue.** S126 bridges measured 29-field signatures and the declared C1–C6 inverse/MC catalogue, with group-level qualification and possible versus robust compatibility under declared margins. Transfer and hidden sensor bias limit identifiability; complementary acquisition may help conditionally. V3.6.3 remains unchanged. [Report (FR)](research/S126/README_S126.md) · [Evidence](research/S126/ASSETS.md).

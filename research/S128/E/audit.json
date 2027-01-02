@@ -1,0 +1,44 @@
+{
+  "assertions": 176852,
+  "checks": {
+    "S_stats": 154,
+    "T_stats": 154,
+    "UTC_DOY": 176291,
+    "battery_counts": 1,
+    "battery_fields": 30,
+    "battery_no_post_bloom": 30,
+    "budget_and_causality": 77,
+    "cal_4": 1,
+    "case_counts": 16,
+    "event_metadata": 2,
+    "independent_chl_check": 2,
+    "no_false_external": 1,
+    "rank": 77,
+    "source_rows": 1,
+    "source_sha": 6,
+    "support_common": 1,
+    "threshold": 8
+  },
+  "scope": "source/date consistency, support and score reconstruction, no independent causal evidence",
+  "spatial_qualification": {
+    "L|2018": {
+      "duplicate_positions": 1,
+      "insufficient_finite": 7,
+      "spatial_ok": 4
+    },
+    "L|2019": {
+      "insufficient_finite": 1,
+      "spatial_ok": 42
+    },
+    "R|2018": {
+      "duplicate_positions": 1,
+      "insufficient_finite": 7,
+      "spatial_ok": 4
+    },
+    "R|2019": {
+      "duplicate_positions": 1,
+      "insufficient_finite": 1,
+      "spatial_ok": 40
+    }
+  }
+}

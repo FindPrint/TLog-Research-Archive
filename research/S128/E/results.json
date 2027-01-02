@@ -1,0 +1,597 @@
+{
+  "case_study": {
+    "external_false_alert_rate": null,
+    "external_negative_held_groups": 0,
+    "methods": {
+      "MIX_SD_MAX_RANK": {
+        "cal_alerts": 0,
+        "cal_n": 4,
+        "cases": {
+          "L": {
+            "alerts": 2,
+            "first_alert_day": 163,
+            "lead_days": 17,
+            "n": 8,
+            "scope": "secondary_nonfertilized_bloom_declared_not_negative"
+          },
+          "R": {
+            "alerts": 13,
+            "first_alert_day": 163,
+            "lead_days": 38,
+            "n": 16,
+            "scope": "fertilized_case"
+          }
+        },
+        "threshold": 0.875
+      },
+      "S_MEAN": {
+        "cal_alerts": 0,
+        "cal_n": 4,
+        "cases": {
+          "L": {
+            "alerts": 8,
+            "first_alert_day": 163,
+            "lead_days": 17,
+            "n": 8,
+            "scope": "secondary_nonfertilized_bloom_declared_not_negative"
+          },
+          "R": {
+            "alerts": 16,
+            "first_alert_day": 163,
+            "lead_days": 38,
+            "n": 16,
+            "scope": "fertilized_case"
+          }
+        },
+        "threshold": -0.47484375
+      },
+      "S_MORAN4": {
+        "cal_alerts": 0,
+        "cal_n": 4,
+        "cases": {
+          "L": {
+            "alerts": 3,
+            "first_alert_day": 168,
+            "lead_days": 12,
+            "n": 8,
+            "scope": "secondary_nonfertilized_bloom_declared_not_negative"
+          },
+          "R": {
+            "alerts": 4,
+            "first_alert_day": 168,
+            "lead_days": 33,
+            "n": 16,
+            "scope": "fertilized_case"
+          }
+        },
+        "threshold": 0.15366317792578557
+      },
+      "S_SD": {
+        "cal_alerts": 0,
+        "cal_n": 4,
+        "cases": {
+          "L": {
+            "alerts": 1,
+            "first_alert_day": 168,
+            "lead_days": 12,
+            "n": 8,
+            "scope": "secondary_nonfertilized_bloom_declared_not_negative"
+          },
+          "R": {
+            "alerts": 14,
+            "first_alert_day": 163,
+            "lead_days": 38,
+            "n": 16,
+            "scope": "fertilized_case"
+          }
+        },
+        "threshold": 0.02091107805647216
+      },
+      "T_ABS_SLOPE": {
+        "cal_alerts": 0,
+        "cal_n": 4,
+        "cases": {
+          "L": {
+            "alerts": 6,
+            "first_alert_day": 163,
+            "lead_days": 17,
+            "n": 8,
+            "scope": "secondary_nonfertilized_bloom_declared_not_negative"
+          },
+          "R": {
+            "alerts": 14,
+            "first_alert_day": 163,
+            "lead_days": 38,
+            "n": 16,
+            "scope": "fertilized_case"
+          }
+        },
+        "threshold": 3.801852583437793
+      },
+      "T_LAG1": {
+        "cal_alerts": 0,
+        "cal_n": 4,
+        "cases": {
+          "L": {
+            "alerts": 7,
+            "first_alert_day": 163,
+            "lead_days": 17,
+            "n": 8,
+            "scope": "secondary_nonfertilized_bloom_declared_not_negative"
+          },
+          "R": {
+            "alerts": 8,
+            "first_alert_day": 163,
+            "lead_days": 38,
+            "n": 16,
+            "scope": "fertilized_case"
+          }
+        },
+        "threshold": 0.9692720046652832
+      },
+      "T_MEAN": {
+        "cal_alerts": 0,
+        "cal_n": 4,
+        "cases": {
+          "L": {
+            "alerts": 1,
+            "first_alert_day": 163,
+            "lead_days": 17,
+            "n": 8,
+            "scope": "secondary_nonfertilized_bloom_declared_not_negative"
+          },
+          "R": {
+            "alerts": 16,
+            "first_alert_day": 163,
+            "lead_days": 38,
+            "n": 16,
+            "scope": "fertilized_case"
+          }
+        },
+        "threshold": 279.21022355841194
+      },
+      "T_SD": {
+        "cal_alerts": 0,
+        "cal_n": 4,
+        "cases": {
+          "L": {
+            "alerts": 6,
+            "first_alert_day": 163,
+            "lead_days": 17,
+            "n": 8,
+            "scope": "secondary_nonfertilized_bloom_declared_not_negative"
+          },
+          "R": {
+            "alerts": 13,
+            "first_alert_day": 163,
+            "lead_days": 38,
+            "n": 16,
+            "scope": "fertilized_case"
+          }
+        },
+        "threshold": 63.12692871963218
+      }
+    },
+    "status": "DESCRIPTIVE_CASE_ONLY"
+  },
+  "core_sha256": "d78ab009da529acaa4314c6780284ee75a9424d6ebd9e9b67fb5fefc3f39a83d",
+  "events_author_metadata": {
+    "L|2013": {
+      "bloomStartDOY": 149,
+      "fertEndDOY": null,
+      "fertStartDOY": null
+    },
+    "L|2019": {
+      "bloomStartDOY": 180,
+      "fertEndDOY": null,
+      "fertStartDOY": null
+    },
+    "R|2013": {
+      "bloomStartDOY": null,
+      "fertEndDOY": 238,
+      "fertStartDOY": 154
+    },
+    "R|2014": {
+      "bloomStartDOY": 210,
+      "fertEndDOY": 241,
+      "fertStartDOY": 153
+    },
+    "R|2015": {
+      "bloomStartDOY": 173,
+      "fertEndDOY": 180,
+      "fertStartDOY": 152
+    },
+    "R|2019": {
+      "bloomStartDOY": 201,
+      "fertEndDOY": 237,
+      "fertStartDOY": 161
+    },
+    "T|2013": {
+      "bloomStartDOY": 208,
+      "fertEndDOY": 238,
+      "fertStartDOY": 154
+    },
+    "T|2014": {
+      "bloomStartDOY": 231,
+      "fertEndDOY": 241,
+      "fertStartDOY": 153
+    },
+    "T|2015": {
+      "bloomStartDOY": 221,
+      "fertEndDOY": 240,
+      "fertStartDOY": 152
+    }
+  },
+  "f3_calls": 30,
+  "f3_slots": 870,
+  "f3_status_counts": {
+    "L|2018|32|BoxCounting|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|CorrelationD2|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|DFA_Dim|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|FisherInfo|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|GraphDimension|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|Higuchi|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|HurstRS_Raw|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|Hurst|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|InformationD1|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|Katz|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|LZ76_Witness|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|LevinaBickel|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|LocalPCA|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|MFA_Dim|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|MaxLyapunov|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|MultifractalDeltaAlpha|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|PCAIntrinsic95|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|PermutationEntropy|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|Petrosian|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|SampleEn|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|Sevcik|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|SingularityFmax|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|SpectralBeta|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|SpectralDimensionBruteInfo|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|SpectralDimension|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|SpectralR2|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|SpectralRegime|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|TwoNN|REFUSED_PREFLIGHT": 2,
+    "L|2018|32|VisibilityGraph|REFUSED_PREFLIGHT": 2,
+    "L|2019|32|BoxCounting|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|CorrelationD2|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|DFA_Dim|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|FisherInfo|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|GraphDimension|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|Higuchi|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|HurstRS_Raw|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|Hurst|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|InformationD1|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|Katz|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|LZ76_Witness|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|LevinaBickel|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|LocalPCA|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|MFA_Dim|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|MaxLyapunov|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|MultifractalDeltaAlpha|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|PCAIntrinsic95|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|PermutationEntropy|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|Petrosian|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|SampleEn|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|Sevcik|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|SingularityFmax|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|SpectralBeta|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|SpectralDimensionBruteInfo|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|SpectralDimension|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|SpectralR2|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|SpectralRegime|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|TwoNN|REFUSED_PREFLIGHT": 8,
+    "L|2019|32|VisibilityGraph|REFUSED_PREFLIGHT": 8,
+    "R|2018|32|BoxCounting|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|CorrelationD2|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|DFA_Dim|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|FisherInfo|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|GraphDimension|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|Higuchi|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|HurstRS_Raw|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|Hurst|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|InformationD1|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|Katz|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|LZ76_Witness|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|LevinaBickel|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|LocalPCA|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|MFA_Dim|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|MaxLyapunov|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|MultifractalDeltaAlpha|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|PCAIntrinsic95|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|PermutationEntropy|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|Petrosian|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|SampleEn|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|Sevcik|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|SingularityFmax|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|SpectralBeta|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|SpectralDimensionBruteInfo|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|SpectralDimension|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|SpectralR2|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|SpectralRegime|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|TwoNN|REFUSED_PREFLIGHT": 2,
+    "R|2018|32|VisibilityGraph|REFUSED_PREFLIGHT": 2,
+    "R|2019|32|BoxCounting|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|CorrelationD2|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|DFA_Dim|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|FisherInfo|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|GraphDimension|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|Higuchi|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|HurstRS_Raw|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|Hurst|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|InformationD1|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|Katz|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|LZ76_Witness|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|LevinaBickel|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|LocalPCA|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|MFA_Dim|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|MaxLyapunov|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|MultifractalDeltaAlpha|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|PCAIntrinsic95|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|PermutationEntropy|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|Petrosian|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|SampleEn|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|Sevcik|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|SingularityFmax|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|SpectralBeta|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|SpectralDimensionBruteInfo|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|SpectralDimension|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|SpectralR2|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|SpectralRegime|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|TwoNN|REFUSED_PREFLIGHT": 16,
+    "R|2019|32|VisibilityGraph|REFUSED_PREFLIGHT": 16,
+    "R|2019|64|BoxCounting|AVAILABLE_POINT": 2,
+    "R|2019|64|CorrelationD2|AVAILABLE_POINT": 2,
+    "R|2019|64|DFA_Dim|AVAILABLE_POINT": 2,
+    "R|2019|64|FisherInfo|AVAILABLE_POINT": 2,
+    "R|2019|64|GraphDimension|AVAILABLE_POINT": 1,
+    "R|2019|64|GraphDimension|NON_ESTIMABLE": 1,
+    "R|2019|64|Higuchi|AVAILABLE_POINT": 2,
+    "R|2019|64|HurstRS_Raw|AVAILABLE_POINT": 2,
+    "R|2019|64|Hurst|AVAILABLE_POINT": 2,
+    "R|2019|64|InformationD1|AVAILABLE_POINT": 2,
+    "R|2019|64|Katz|AVAILABLE_POINT": 2,
+    "R|2019|64|LZ76_Witness|AVAILABLE_POINT": 2,
+    "R|2019|64|LevinaBickel|AVAILABLE_POINT": 2,
+    "R|2019|64|LocalPCA|AVAILABLE_POINT": 1,
+    "R|2019|64|LocalPCA|NON_ESTIMABLE": 1,
+    "R|2019|64|MFA_Dim|NON_ESTIMABLE": 2,
+    "R|2019|64|MaxLyapunov|NON_ESTIMABLE": 2,
+    "R|2019|64|MultifractalDeltaAlpha|AVAILABLE_POINT": 2,
+    "R|2019|64|PCAIntrinsic95|AVAILABLE_POINT": 2,
+    "R|2019|64|PermutationEntropy|AVAILABLE_POINT": 2,
+    "R|2019|64|Petrosian|AVAILABLE_POINT": 2,
+    "R|2019|64|SampleEn|AVAILABLE_POINT": 2,
+    "R|2019|64|Sevcik|AVAILABLE_POINT": 2,
+    "R|2019|64|SingularityFmax|AVAILABLE_POINT": 2,
+    "R|2019|64|SpectralBeta|AVAILABLE_POINT": 2,
+    "R|2019|64|SpectralDimensionBruteInfo|AVAILABLE_POINT": 2,
+    "R|2019|64|SpectralDimension|AVAILABLE_POINT": 2,
+    "R|2019|64|SpectralR2|AVAILABLE_POINT": 2,
+    "R|2019|64|SpectralRegime|AVAILABLE_CATEGORY": 2,
+    "R|2019|64|TwoNN|AVAILABLE_POINT": 2,
+    "R|2019|64|VisibilityGraph|AVAILABLE_POINT": 2
+  },
+  "inventory_spatial": {
+    "L|2018": {
+      "common": 2,
+      "source_points": 11829,
+      "spatial32": 4,
+      "temporal32": 9,
+      "temporal64": 5,
+      "visits": 12
+    },
+    "L|2019": {
+      "common": 37,
+      "source_points": 49948,
+      "spatial32": 42,
+      "temporal32": 37,
+      "temporal64": 23,
+      "visits": 43
+    },
+    "R|2018": {
+      "common": 2,
+      "source_points": 16230,
+      "spatial32": 4,
+      "temporal32": 9,
+      "temporal64": 5,
+      "visits": 12
+    },
+    "R|2019": {
+      "common": 36,
+      "source_points": 98284,
+      "spatial32": 40,
+      "temporal32": 37,
+      "temporal64": 23,
+      "visits": 42
+    }
+  },
+  "inventory_time": {
+    "L|2011": {
+      "BGA_finite": 0,
+      "Manual_Chl_finite": 111,
+      "daily_clock": true,
+      "longest_finite_BGA_run_days": 0,
+      "n": 113,
+      "unique_days": 113
+    },
+    "L|2013": {
+      "BGA_finite": 105,
+      "Manual_Chl_finite": 99,
+      "daily_clock": true,
+      "longest_finite_BGA_run_days": 105,
+      "n": 113,
+      "unique_days": 113
+    },
+    "L|2014": {
+      "BGA_finite": 115,
+      "Manual_Chl_finite": 96,
+      "daily_clock": true,
+      "longest_finite_BGA_run_days": 115,
+      "n": 115,
+      "unique_days": 115
+    },
+    "L|2015": {
+      "BGA_finite": 119,
+      "Manual_Chl_finite": 102,
+      "daily_clock": true,
+      "longest_finite_BGA_run_days": 119,
+      "n": 119,
+      "unique_days": 119
+    },
+    "L|2016": {
+      "BGA_finite": 85,
+      "Manual_Chl_finite": 0,
+      "daily_clock": true,
+      "longest_finite_BGA_run_days": 85,
+      "n": 85,
+      "unique_days": 85
+    },
+    "L|2018": {
+      "BGA_finite": 97,
+      "Manual_Chl_finite": 84,
+      "author_event_matches_chl_threshold": false,
+      "daily_clock": true,
+      "first_manual_chl_above_threshold_DOY": null,
+      "independent_chl_threshold_context_Wilkinson2018": 11.2,
+      "longest_finite_BGA_run_days": 97,
+      "n": 97,
+      "unique_days": 97
+    },
+    "L|2019": {
+      "BGA_finite": 118,
+      "Manual_Chl_finite": 116,
+      "author_event_matches_chl_threshold": false,
+      "daily_clock": true,
+      "first_manual_chl_above_threshold_DOY": null,
+      "independent_chl_threshold_context_Wilkinson2018": 11.2,
+      "longest_finite_BGA_run_days": 118,
+      "n": 118,
+      "unique_days": 118
+    },
+    "R|2011": {
+      "BGA_finite": 0,
+      "Manual_Chl_finite": 111,
+      "daily_clock": true,
+      "longest_finite_BGA_run_days": 0,
+      "n": 113,
+      "unique_days": 113
+    },
+    "R|2013": {
+      "BGA_finite": 113,
+      "Manual_Chl_finite": 99,
+      "daily_clock": true,
+      "longest_finite_BGA_run_days": 113,
+      "n": 113,
+      "unique_days": 113
+    },
+    "R|2014": {
+      "BGA_finite": 115,
+      "Manual_Chl_finite": 96,
+      "daily_clock": true,
+      "longest_finite_BGA_run_days": 115,
+      "n": 115,
+      "unique_days": 115
+    },
+    "R|2015": {
+      "BGA_finite": 119,
+      "Manual_Chl_finite": 102,
+      "daily_clock": true,
+      "longest_finite_BGA_run_days": 119,
+      "n": 119,
+      "unique_days": 119
+    },
+    "R|2016": {
+      "BGA_finite": 89,
+      "Manual_Chl_finite": 0,
+      "daily_clock": true,
+      "longest_finite_BGA_run_days": 89,
+      "n": 90,
+      "unique_days": 90
+    },
+    "R|2018": {
+      "BGA_finite": 97,
+      "Manual_Chl_finite": 84,
+      "author_event_matches_chl_threshold": false,
+      "daily_clock": true,
+      "first_manual_chl_above_threshold_DOY": null,
+      "independent_chl_threshold_context_Wilkinson2018": 14.0,
+      "longest_finite_BGA_run_days": 97,
+      "n": 97,
+      "unique_days": 97
+    },
+    "R|2019": {
+      "BGA_finite": 118,
+      "Manual_Chl_finite": 116,
+      "author_event_matches_chl_threshold": true,
+      "daily_clock": true,
+      "first_manual_chl_above_threshold_DOY": 201,
+      "independent_chl_threshold_context_Wilkinson2018": 14.0,
+      "longest_finite_BGA_run_days": 118,
+      "n": 118,
+      "unique_days": 118
+    },
+    "T|2013": {
+      "BGA_finite": 113,
+      "Manual_Chl_finite": 99,
+      "daily_clock": true,
+      "longest_finite_BGA_run_days": 113,
+      "n": 113,
+      "unique_days": 113
+    },
+    "T|2014": {
+      "BGA_finite": 115,
+      "Manual_Chl_finite": 96,
+      "daily_clock": true,
+      "longest_finite_BGA_run_days": 115,
+      "n": 115,
+      "unique_days": 115
+    },
+    "T|2015": {
+      "BGA_finite": 119,
+      "Manual_Chl_finite": 102,
+      "daily_clock": true,
+      "longest_finite_BGA_run_days": 119,
+      "n": 119,
+      "unique_days": 119
+    },
+    "T|2016": {
+      "BGA_finite": 73,
+      "Manual_Chl_finite": 0,
+      "daily_clock": true,
+      "longest_finite_BGA_run_days": 73,
+      "n": 85,
+      "unique_days": 85
+    }
+  },
+  "n_spatial_rows": 176291,
+  "n_time_rows": 1957,
+  "scope": "NO_GO independent external cohort; one fertilizer event plus nonfertilized declared bloom not valid negative; no raw data or per-visit profiles archived; case-level aggregations only",
+  "source_files": {
+    "DESCRIPTION": {
+      "bytes": 819,
+      "sha256": "83f1a64db271b409e04c7baca07272c80c042fa143a69774ec7633c62366fafa"
+    },
+    "LICENSE.md": {
+      "bytes": 1073,
+      "sha256": "2c873fc1f1292d0a5e8037d6024ad25629cf7775f334fb64325d8886d4fd58be"
+    },
+    "TvS-AlgalBloom-EWS.Rmd": {
+      "bytes": 18608,
+      "sha256": "fc9930f422ecfda815c3ed1c5375fa5c76aea48e73e9aee766e168d093bb3b67"
+    },
+    "bloom_fert_dates.RData": {
+      "bytes": 264,
+      "sha256": "c80b6972edce078e9dc29054d0f9cf6eb7a88808a1ac19d0bf88725ac119ea7b"
+    },
+    "flame_data.RData": {
+      "bytes": 404320,
+      "sha256": "72da016828cbdce7b22635c6f136fd94185953b0e4d3c977f3053a0ab4f3f447"
+    },
+    "ts_data.RData": {
+      "bytes": 51480,
+      "sha256": "789d6c2d6e14531d03d92bdebb689a8eab1e74178646ac1a2a18509f2f605dd5"
+    }
+  }
+}

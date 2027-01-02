@@ -1,0 +1,60 @@
+{
+  "all_passed": true,
+  "archives": {
+    "S128_E_Real_Lake_Bloom_Backup.zip": {
+      "members": 15,
+      "sha256": "7b261bb4a0e38c867d98f89959d6f11ab4fb140238c8d15758e641c4f0157964"
+    },
+    "S128_E_Real_Lake_Bloom_Public.zip": {
+      "members": 12,
+      "sha256": "ee72045135c59a87bfea189aacb2472f2f29b5a6dac23d88af6f7ef453abf2bc"
+    }
+  },
+  "assertions": 325,
+  "checks": {
+    "after_fertilization": 8,
+    "aggregate_audit_archive": 3,
+    "aggregate_replay_audit": 1,
+    "aggregate_replay_result": 1,
+    "aggregate_results_archive": 3,
+    "alert_time": 16,
+    "archive_crc": 2,
+    "archive_manifest_hash": 25,
+    "archive_scope_before_read": 2,
+    "cal_no_declared_events": 1,
+    "cal_threshold_metadata": 8,
+    "cal_visits": 1,
+    "case_support": 16,
+    "core_reference": 1,
+    "exact_backup_whitelist": 1,
+    "exact_public_whitelist": 1,
+    "f3_64_support": 1,
+    "f3_battery_integer": 5,
+    "f3_remaining": 1,
+    "f3_short_refusals": 1,
+    "f3_slots_total": 1,
+    "fertilized_event": 1,
+    "gel_hash": 2,
+    "held_common_visits": 1,
+    "lag1_threshold_bounds": 1,
+    "manual_threshold_context": 1,
+    "no_external_FPR": 1,
+    "nonnegative_threshold": 3,
+    "not_negative_2019": 1,
+    "public_subset_backup": 12,
+    "rank_threshold_grid": 1,
+    "recorded_source_hash": 6,
+    "recorded_source_size": 6,
+    "reported_audit_total": 1,
+    "scope_label": 16,
+    "slot_positive": 147,
+    "source_spatial_inventory_sum": 1,
+    "source_time_inventory_sum": 1,
+    "spatial_support": 4,
+    "time_support": 18,
+    "unique_archive_members": 2
+  },
+  "external_false_alert_rate": null,
+  "external_negative_held_groups": 0,
+  "scope": "aggregate/provenance/scripts only; no raw points or visit-level details accessed; thresholds not independently recalculated from source; recorded audit and aggregate invariants"
+}

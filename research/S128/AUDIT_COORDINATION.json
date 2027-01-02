@@ -1,0 +1,76 @@
+{
+  "archives": {
+    "S128_A_Signed_Timing_Private.zip": {
+      "bytes": 3799224,
+      "sha256": "306ca81cede1846dfea5d3f683a8e8341e482191e4ecf0d769e54ac03dfd41c6"
+    },
+    "S128_A_Signed_Timing_Public.zip": {
+      "bytes": 198342,
+      "sha256": "966391d34442ae63ed5e2472ee57de573b35464cbfe22c3d1ab6ce169b753635"
+    },
+    "S128_B_Signed_Monitoring_CSD_Private.zip": {
+      "bytes": 8919894,
+      "sha256": "c18d2e463fd52049d52c5b1507e5ea6c55ff57477f59e128ae83e0a6802f3b12"
+    },
+    "S128_B_Signed_Monitoring_CSD_Public.zip": {
+      "bytes": 8919894,
+      "sha256": "c18d2e463fd52049d52c5b1507e5ea6c55ff57477f59e128ae83e0a6802f3b12"
+    },
+    "S128_C_Joint_Containment_Private.zip": {
+      "bytes": 6174158,
+      "sha256": "9e0537c965f15ed93f17f55ba4886bc871ef3b007ad796ffd5116530f7ac8e3d"
+    },
+    "S128_C_Joint_Containment_Public.zip": {
+      "bytes": 2827326,
+      "sha256": "e48d03fa2f7f4e37fdecc9ecd086d1f994728261893896b982a1bdd51c652409"
+    },
+    "S128_D_Instrument_Reference_Transfer_Private.zip": {
+      "bytes": 1078324,
+      "sha256": "758e2eddf7737f31cc82a8140e82b07729a6bb25e44489304dd9e2a93a17ca1b"
+    },
+    "S128_D_Instrument_Reference_Transfer_Public.zip": {
+      "bytes": 530377,
+      "sha256": "38b980ad8de449771a57c8992fac00e4898ffcd4517cd93cc9cb3f5e9342f95c"
+    },
+    "S128_E_Real_Lake_Bloom_Backup.zip": {
+      "bytes": 22107,
+      "sha256": "7b261bb4a0e38c867d98f89959d6f11ab4fb140238c8d15758e641c4f0157964"
+    },
+    "S128_E_Real_Lake_Bloom_Public.zip": {
+      "bytes": 17840,
+      "sha256": "ee72045135c59a87bfea189aacb2472f2f29b5a6dac23d88af6f7ef453abf2bc"
+    },
+    "S128_H_Embedding_Dimension_Private.zip": {
+      "bytes": 3812092,
+      "sha256": "2b9c00d5bff422d02d6374943ead5f190627ff0f4fab1c15e62d26129b2d2f3e"
+    },
+    "S128_H_Embedding_Dimension_Public.zip": {
+      "bytes": 42731,
+      "sha256": "34194f3b588672c312d99e1e4166840babd5a7b5c41d03bbac287e5b206fa1c1"
+    }
+  },
+  "counts": {
+    "A": 23240,
+    "B": 86368,
+    "C": 503965,
+    "D": 140336,
+    "E": 176852,
+    "F": 9219,
+    "G": 11424,
+    "H": 35405,
+    "I": 9444,
+    "review_AB": 141570,
+    "review_C": 309117,
+    "review_D": 59658,
+    "review_E": 325,
+    "review_FG": 27035,
+    "review_H": 23801,
+    "review_I": 43548
+  },
+  "engine_changed": false,
+  "frozen_core_sha256": "d78ab009da529acaa4314c6780284ee75a9424d6ebd9e9b67fb5fefc3f39a83d",
+  "physical_validation": false,
+  "real_individual_rows_public_or_backup": false,
+  "scope": "software and conditional numerical checks, including overlapping assertions; not independent empirical experiments",
+  "total_assertions": 1601307
+}

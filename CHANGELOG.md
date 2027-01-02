@@ -1,3 +1,7 @@
+# S128 — 2 janvier 2027
+
+S128 distingue précurseurs signés, ralentissement et acquisition complémentaire. Les gains locaux face au CSD ne franchissent pas les portes conjointes ; la comparaison bruit blanc/substituts/Ising historique à m et τ appariés montre que le franchissement de 4 peut provenir du plongement. V3.6.4 et théorie restent intactes. [Rapport S128](research/S128/README_S128.md) · [Archives](research/S128/ASSETS.md).
+
 # S127 — 2 janvier 2027
 
 S127 distingue l’incertitude instrumentale, la calibration groupée et les ensembles possibles/robustes. V3.6.4 candidate ajoute un contrat optionnel de boîtes déclarées au catalogue inverse existant; 372 tests intégrés réussis. Les gains locaux de signatures et d’acquisition ne démontrent aucune supériorité universelle; les biais cachés et la référence 4 restent à qualifier. [Rapport S127](research/S127/README_S127.md) · [Archives](research/S127/ASSETS.md).

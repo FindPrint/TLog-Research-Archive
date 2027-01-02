@@ -1,3 +1,7 @@
+# S128 — disponibilité
+
+A/B/C/D/F/G/H/I synthétiques ou mathématiques (H-X archives Ising synthétiques historiques). E Buelo et al., DOI 10.1002/eap.2616, source tvsews déclarée MIT, agrégats et attribution uniquement. Aucune trace tierce brute ou ligne de visite redistribuée dans les deux archives. [Rapport S128](research/S128/README_S128.md) · [Archives](research/S128/ASSETS.md).
+
 # S127 — disponibilité
 
 A/B/C/F sont synthétiques; D réutilise la source pression Bury et al., PNAS 2021, CC BY-NC-SA 4.0, agrégats dérivés sous même licence avec attribution. Données brutes tierces et lignes individuelles exclues du public et de la sauvegarde. [Rapport S127](research/S127/README_S127.md) · [Archives](research/S127/ASSETS.md).
