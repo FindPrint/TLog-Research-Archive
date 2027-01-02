@@ -1,0 +1,3 @@
+# S134 — archives publiques
+
+[ZIP scientifique](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s134-metrology-alignment-evidence/S134_Multireference_Metrology_Public.zip) — 9,737,917 octets, 114 entrées, SHA-256 `8d1c4afc93cbcf0d8426a1fb00b14eaca90713428ce238e9a7e1313b09334bfe`. V3.6.7 candidate autonome opt-in, V3.6.6 intégralement préservée. Les preuves lourdes sont dans le ZIP ; les manifestes des volets se vérifient dans l'archive décompressée. A/B/C/E/F : constructions, simulations et code de recherche. D : données de pendules du dépôt auteur MIT Kaheman et al., DOI 10.1016/j.ohx.2023.e00465, uniquement provenance, scripts et agrégats. Aucune donnée brute tierce ou donnée individuelle dans publication publique ou sauvegarde privée.

@@ -1,0 +1,20 @@
+{
+  "assertions": 28,
+  "checks": {
+    "direct_PR_independent": 1,
+    "git_and_bytes": 20,
+    "refusal_totals": 5,
+    "results_totals": 2
+  },
+  "counts": {
+    "missing_cart_qualified": 1,
+    "nonpositive_delta_runs": 2,
+    "nonpositive_intervals": 2,
+    "off_nominal_intervals": 2,
+    "off_nominal_runs": 2,
+    "qualified_runs": 8,
+    "raw_samples": 3214064,
+    "time_refused_runs": 2
+  },
+  "scope": "raw local access only; no trajectory or metadata identifying human subjects redistributed"
+}
