@@ -1,0 +1,70 @@
+{
+  "passed": 16,
+  "scope": "secondary guard, after primary freeze; no primary decisions changed",
+  "tests": [
+    {
+      "name": "nominal",
+      "status": "PASS_DECLARED_SUPPORT"
+    },
+    {
+      "name": "unknown_support",
+      "status": "UNKNOWN_SUPPORT"
+    },
+    {
+      "name": "invalid_support",
+      "status": "INVALID_SUPPORT"
+    },
+    {
+      "name": "known_finite_cutoff",
+      "status": "FINITE_CUTOFF_REFUSE"
+    },
+    {
+      "name": "unknown_dispersion_bound",
+      "status": "UNKNOWN_TRANSPORT_BOUND"
+    },
+    {
+      "name": "unknown_excitation",
+      "status": "UNKNOWN_FORCING"
+    },
+    {
+      "name": "missing_W",
+      "status": "FORCING_MEASUREMENT_REQUIRED"
+    },
+    {
+      "name": "conflict_W",
+      "status": "CONFLICT_FORCING_DECLARATION"
+    },
+    {
+      "name": "missing_geometry",
+      "status": "MISSING_GEOMETRY_OR_DISPERSION"
+    },
+    {
+      "name": "missing_dispersion",
+      "status": "MISSING_GEOMETRY_OR_DISPERSION"
+    },
+    {
+      "name": "missing_Q",
+      "status": "MISSING_INDEPENDENT_RESPONSE"
+    },
+    {
+      "name": "unknown_noise",
+      "status": "MISSING_GEOMETRY_OR_DISPERSION"
+    },
+    {
+      "name": "infinite_noise",
+      "status": "MISSING_GEOMETRY_OR_DISPERSION"
+    },
+    {
+      "name": "constant_geometry_scale",
+      "status": "MISSING_GEOMETRY_OR_DISPERSION"
+    },
+    {
+      "name": "impossible_Q_repetitions",
+      "status": "RESPONSE_INCOHERENT"
+    },
+    {
+      "name": "response_gain_conflict",
+      "status": "INDEPENDENT_RESPONSE_CONFLICT"
+    }
+  ]
+}

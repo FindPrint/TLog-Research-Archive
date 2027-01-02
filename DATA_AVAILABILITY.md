@@ -1,3 +1,7 @@
+# S130 — disponibilité
+
+A/B/C/E/F : données synthétiques, identités et tests logiciels. D : données électrophysiologiques murines, DANDI 001455 version 0.250625.2239 (CC BY 4.0). Sources, sélection et empreintes documentées, résultats de groupe agrégés ; pas d'enregistrements sources individuels ni de lignes individuelles redistribués dans les dépôts. ZIP volumineux et rejeux archivés ; sauvegarde privée distincte. [Rapport S130](research/S130/README_S130.md) · [Archives](research/S130/ASSETS.md).
+
 # S129 — disponibilité
 
 A–E : simulations et constructions synthétiques, pas d’enregistrements individuels. F : 28 valeurs et incertitudes publiées du tableau 2 de Ruiz-Lorenzo (2024), DOI 10.5488/cmp.27.33604, CC BY 4.0, CSV attribué ; aucune série de simulation tierce brute. Les résultats volumineux et les deux versions du test C sont archivés dans les ZIP. Sauvegarde privée distincte. [Rapport S129](research/S129/README_S129.md) · [Archives](research/S129/ASSETS.md).

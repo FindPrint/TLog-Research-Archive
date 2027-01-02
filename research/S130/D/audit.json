@@ -1,0 +1,20 @@
+{
+  "assertions": 132,
+  "checks": {
+    "baseline_end": 10,
+    "battery": 30,
+    "battery_count": 1,
+    "gate": 1,
+    "group_counts": 1,
+    "mae": 6,
+    "official_sha256": 13,
+    "persistence": 10,
+    "pulse": 10,
+    "split": 10,
+    "subject": 10,
+    "target_no_overlap": 10,
+    "unique_sweep": 10,
+    "unit_clock": 10
+  },
+  "scope": "official SHA, donor IDs, pulse/time/target and MAE; no causal or external validation"
+}

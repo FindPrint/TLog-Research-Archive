@@ -1,0 +1,2208 @@
+{
+  "backend": "f3",
+  "candidate": "3.6.5-candidate-s130-response-fluctuation",
+  "causal_inference": "NOT_ESTABLISHED",
+  "class_aggregation": "NONE",
+  "cutoff_exclusive": 64,
+  "multiplicity": {
+    "available": 0,
+    "dependence_and_exchangeability_not_verified": true,
+    "family_size": 0,
+    "method": "HOLM_ALL_DECLARED_NUMERIC_FIELD_WINDOW_REP_NULL_TESTS",
+    "refused_in_family": 0
+  },
+  "observability": {
+    "automatic_dimension_construction": false,
+    "causal_inference": "NOT_ESTABLISHED",
+    "class_aggregation": "NONE",
+    "cutoff_exclusive": 64,
+    "external_support_link_to_h8_verified": false,
+    "independence_verified": false,
+    "physical_qualification": "NOT_ESTABLISHED",
+    "prediction_validated": false,
+    "reference_4_unchanged": true,
+    "response_fluctuation": {
+      "C10_candidate": {
+        "qualification": "INDEPENDENT_RESPONSE_ACQUISITION_DECLARED_ONLY"
+      },
+      "C7": {
+        "status": "NO_STATISTICAL_NULL_TEST"
+      },
+      "C8": {
+        "qualification": "EXTERNAL_DECLARATIONS_ONLY"
+      },
+      "C9_candidate": {
+        "qualification": "NO_AUTOMATIC_CALIBRATION"
+      },
+      "automatic_dimension_or_reference": false,
+      "bounds_verified": false,
+      "causal_inference": "NOT_ESTABLISHED",
+      "comparisons": {
+        "R0": {
+          "difference_outer_bounds": [
+            "0",
+            "0"
+          ],
+          "relation": "NOT_EXCLUDED_BY_OUTER_BOUNDS",
+          "sign": "EXACT_ZERO"
+        },
+        "R1": {
+          "difference_outer_bounds": [
+            "0",
+            "1/12"
+          ],
+          "relation": "NOT_EXCLUDED_BY_OUTER_BOUNDS",
+          "sign": "AMBIGUOUS"
+        }
+      },
+      "cutoff_exclusive": 64,
+      "declarations": {
+        "clock": "fixture-slot",
+        "control_unit": "1/(s)",
+        "provenance": [
+          "synthetic declaration",
+          "synthetic declaration",
+          "synthetic declaration",
+          "synthetic declaration"
+        ],
+        "state_dimension_declared": 1,
+        "state_unit": "V",
+        "support": "state-trace-normalized",
+        "time_unit": "s"
+      },
+      "direct_response": {
+        "R0": [
+          "1/2",
+          "1/2"
+        ],
+        "R1": [
+          "1/4",
+          "1/4"
+        ],
+        "acquisition_id": "pulse",
+        "basis": "independent_external_response_bounds",
+        "units": [
+          "s",
+          "(s)^2"
+        ]
+      },
+      "external_support_link_to_h8_verified": false,
+      "fluctuation_outer_bounds": {
+        "R0": [
+          "1/2",
+          "1/2"
+        ],
+        "R1_raw_secant_bracket": [
+          "1/6",
+          "1/2"
+        ],
+        "R1_with_model_nonnegative_upper": [
+          "1/6",
+          "1/4"
+        ],
+        "acquisition_id": "stationary",
+        "backward_secant": [
+          "1/2",
+          "1/2"
+        ],
+        "basis": "CONDITIONAL_OUTER_BOUNDS_NOT_POINT_ESTIMATES",
+        "control_grid": [
+          "1",
+          "2",
+          "3"
+        ],
+        "forward_secant": [
+          "1/6",
+          "1/6"
+        ],
+        "noise_acquisition_id": "noise-cal",
+        "q": [
+          "3",
+          "3"
+        ]
+      },
+      "independence_verified": false,
+      "physical_qualification": "NOT_ESTABLISHED",
+      "prediction_validated": false,
+      "reasons": [],
+      "reference_4_unchanged": true,
+      "schema": "tlog-h8-response-fluctuation-result-v1",
+      "status": "NOT_EXCLUDED_BY_OUTER_BOUNDS"
+    },
+    "schema": "tlog-h8-observability-result-v1",
+    "scope": "CONDITIONAL_EXTERNAL_DECLARATIONS_AND_DESCRIPTIVE_ATLAS_ONLY",
+    "uncertainty_calibrated": false
+  },
+  "observation_contract": {
+    "axis_kind": "time",
+    "axis_tolerance": 1e-06,
+    "axis_unit": "s",
+    "clock_provenance": "synthetic fixture",
+    "expected_step": 1.0,
+    "order": "ordered",
+    "resolution": null,
+    "value_unit": "V"
+  },
+  "physical_qualification": "NOT_ESTABLISHED",
+  "prediction_validated": false,
+  "references": {
+    "calibrated_dc": {
+      "status": "NOT_REQUESTED"
+    },
+    "declared_dimension": {
+      "status": "NOT_REQUESTED"
+    },
+    "historical_reference": {
+      "status": "HYPOTHESIS_NOT_UNIVERSAL",
+      "value": 4
+    },
+    "reference_model": {
+      "status": "NOT_REQUESTED"
+    },
+    "statistical_reference": {
+      "status": "SEE_C7_PER_FIELD_PER_NULL_NO_COMMON_DIMENSION"
+    }
+  },
+  "registry": {
+    "C7_C8": "TRANSVERSE_TO_ALL_29_FIELDS",
+    "fields": {
+      "BoxCounting": {
+        "algebraic_dependence": [],
+        "h8_class": "C2",
+        "historical_class": "C1",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "box_occupancy_slope_proxy",
+        "shared_source": "BOX_COUNTING",
+        "unit": "dimensionless"
+      },
+      "CorrelationD2": {
+        "algebraic_dependence": [],
+        "h8_class": "C3",
+        "historical_class": "C2",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "conditional_correlation_dimension",
+        "shared_source": "D2_PLATEAU",
+        "unit": "dimensionless"
+      },
+      "DFA_Dim": {
+        "algebraic_dependence": [
+          "Hurst = 2 − DFA_Dim si DFA disponible"
+        ],
+        "h8_class": "C2",
+        "historical_class": "C1",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "conditional_fGn_fBm_dimension_proxy",
+        "shared_source": "DFA",
+        "unit": "dimensionless"
+      },
+      "FisherInfo": {
+        "algebraic_dependence": [],
+        "h8_class": "C3",
+        "historical_class": "C2",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "histogram_fisher_proxy",
+        "shared_source": "HISTOGRAM_FISHER",
+        "unit": "dimensionless"
+      },
+      "GraphDimension": {
+        "algebraic_dependence": [],
+        "h8_class": "C5",
+        "historical_class": "C3",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "graph_neighborhood_slope_proxy",
+        "shared_source": "GRAPH",
+        "unit": "dimensionless"
+      },
+      "Higuchi": {
+        "algebraic_dependence": [],
+        "h8_class": "C2",
+        "historical_class": "C1",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "curve_scaling_proxy",
+        "shared_source": "HIGUCHI",
+        "unit": "dimensionless"
+      },
+      "Hurst": {
+        "algebraic_dependence": [
+          "2 − DFA_Dim si DFA disponible; sinon repli HurstRS_Raw"
+        ],
+        "h8_class": "C6",
+        "historical_class": "C4",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "conditional_memory_exponent",
+        "shared_source": "DFA_OR_RS",
+        "unit": "dimensionless"
+      },
+      "HurstRS_Raw": {
+        "algebraic_dependence": [
+          "repli de Hurst seulement si DFA indisponible"
+        ],
+        "h8_class": "C6",
+        "historical_class": "C4",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "rescaled_range_exponent",
+        "shared_source": "RS",
+        "unit": "dimensionless"
+      },
+      "InformationD1": {
+        "algebraic_dependence": [],
+        "h8_class": "C3",
+        "historical_class": "C2",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "embedding_entropy_box_slope_proxy",
+        "shared_source": "INFO_D1",
+        "unit": "dimensionless"
+      },
+      "Katz": {
+        "algebraic_dependence": [],
+        "h8_class": "C2",
+        "historical_class": "C1",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "curve_geometry_proxy",
+        "shared_source": "KATZ",
+        "unit": "dimensionless"
+      },
+      "LZ76_Witness": {
+        "algebraic_dependence": [],
+        "h8_class": "C5",
+        "historical_class": "C3",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "normalized_binary_dictionary_complexity",
+        "shared_source": "LZ76",
+        "unit": "dimensionless"
+      },
+      "LevinaBickel": {
+        "algebraic_dependence": [],
+        "h8_class": "C5",
+        "historical_class": "C3",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "conditional_local_intrinsic_dimension",
+        "shared_source": "LOCAL_RADIUS",
+        "unit": "dimensionless"
+      },
+      "LocalPCA": {
+        "algebraic_dependence": [],
+        "h8_class": "C5",
+        "historical_class": "C3",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "median_local_component_count",
+        "shared_source": "PCA",
+        "unit": "components"
+      },
+      "MFA_Dim": {
+        "algebraic_dependence": [],
+        "h8_class": "C5",
+        "historical_class": "C3",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "partitioned_component_count",
+        "shared_source": "PCA",
+        "unit": "components"
+      },
+      "MaxLyapunov": {
+        "algebraic_dependence": [],
+        "h8_class": "C6",
+        "historical_class": "C4",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "local_log_separation_slope_proxy",
+        "shared_source": "LYAPUNOV",
+        "unit": "per_sample_step"
+      },
+      "MultifractalDeltaAlpha": {
+        "algebraic_dependence": [],
+        "h8_class": "C6",
+        "historical_class": "C4",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "mfdfa_width_proxy",
+        "shared_source": "MFDFA_FIT",
+        "unit": "dimensionless"
+      },
+      "PCAIntrinsic95": {
+        "algebraic_dependence": [],
+        "h8_class": "C5",
+        "historical_class": "C3",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "component_count_at_95pct",
+        "shared_source": "PCA",
+        "unit": "components"
+      },
+      "PermutationEntropy": {
+        "algebraic_dependence": [],
+        "h8_class": "C2",
+        "historical_class": "C1",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "normalized_ordinal_entropy",
+        "shared_source": "ORDINAL_ENTROPY",
+        "unit": "dimensionless"
+      },
+      "Petrosian": {
+        "algebraic_dependence": [],
+        "h8_class": "C2",
+        "historical_class": "C1",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "sign_transition_proxy",
+        "shared_source": "PETROSIAN",
+        "unit": "dimensionless"
+      },
+      "SampleEn": {
+        "algebraic_dependence": [],
+        "h8_class": "C6",
+        "historical_class": "C4",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "sample_entropy",
+        "shared_source": "SAMPLE_ENTROPY",
+        "unit": "nats"
+      },
+      "Sevcik": {
+        "algebraic_dependence": [],
+        "h8_class": "C2",
+        "historical_class": "C1",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "normalized_curve_geometry_proxy",
+        "shared_source": "SEVCIK",
+        "unit": "dimensionless"
+      },
+      "SingularityFmax": {
+        "algebraic_dependence": [],
+        "h8_class": "C6",
+        "historical_class": "C4",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "mfdfa_peak_proxy",
+        "shared_source": "MFDFA_FIT",
+        "unit": "dimensionless"
+      },
+      "SpectralBeta": {
+        "algebraic_dependence": [
+          "SpectralDimensionBruteInfo = (5 − SpectralBeta)/2"
+        ],
+        "h8_class": "C6",
+        "historical_class": "C4",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "spectral_slope_exponent",
+        "shared_source": "SPECTRAL_FIT",
+        "unit": "dimensionless"
+      },
+      "SpectralDimension": {
+        "algebraic_dependence": [
+          "SpectralDimensionBruteInfo identique si porte powerlaw applicable"
+        ],
+        "h8_class": "C6",
+        "historical_class": "C4",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "conditional_fBm_spectral_dimension_proxy",
+        "shared_source": "SPECTRAL_FIT",
+        "unit": "dimensionless"
+      },
+      "SpectralDimensionBruteInfo": {
+        "algebraic_dependence": [
+          "(5 − SpectralBeta)/2 exactement"
+        ],
+        "h8_class": "C6",
+        "historical_class": "C4",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "algebraic_spectral_transform_not_physical",
+        "shared_source": "SPECTRAL_FIT",
+        "unit": "dimensionless"
+      },
+      "SpectralR2": {
+        "algebraic_dependence": [],
+        "h8_class": "C6",
+        "historical_class": "C4",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "spectral_fit_quality",
+        "shared_source": "SPECTRAL_FIT",
+        "unit": "dimensionless"
+      },
+      "SpectralRegime": {
+        "algebraic_dependence": [],
+        "h8_class": "C6",
+        "historical_class": "C4",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "spectral_fit_category",
+        "shared_source": "SPECTRAL_FIT",
+        "unit": "categorical"
+      },
+      "TwoNN": {
+        "algebraic_dependence": [],
+        "h8_class": "C3",
+        "historical_class": "C2",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "conditional_local_intrinsic_dimension",
+        "shared_source": "LOCAL_RADIUS",
+        "unit": "dimensionless"
+      },
+      "VisibilityGraph": {
+        "algebraic_dependence": [],
+        "h8_class": "C3",
+        "historical_class": "C2",
+        "independent_evidence_established": false,
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "quantity_type": "degree_tail_exponent_proxy",
+        "shared_source": "VISIBILITY",
+        "unit": "dimensionless"
+      }
+    },
+    "h8_theory_reference_sha256": "fa9cbe7335756a5254224856b635ed9669d920434337c69d8fd8b3c3b0e01e5f",
+    "historical_class_fields": {
+      "C1": [
+        "Higuchi",
+        "Katz",
+        "Petrosian",
+        "Sevcik",
+        "BoxCounting",
+        "DFA_Dim",
+        "PermutationEntropy"
+      ],
+      "C2": [
+        "CorrelationD2",
+        "InformationD1",
+        "TwoNN",
+        "VisibilityGraph",
+        "FisherInfo"
+      ],
+      "C3": [
+        "LevinaBickel",
+        "PCAIntrinsic95",
+        "LocalPCA",
+        "GraphDimension",
+        "MFA_Dim",
+        "LZ76_Witness"
+      ],
+      "C4": [
+        "SpectralBeta",
+        "SpectralR2",
+        "SpectralDimension",
+        "SpectralDimensionBruteInfo",
+        "SpectralRegime",
+        "Hurst",
+        "HurstRS_Raw",
+        "SampleEn",
+        "MaxLyapunov",
+        "MultifractalDeltaAlpha",
+        "SingularityFmax"
+      ]
+    },
+    "ordering": "NON_EXCLUSIVE_NON_LINEAR_NO_IMPOSED_SEQUENCE",
+    "rubrics": {
+      "C1": {
+        "field_names": [],
+        "name": "confinement_retention_fuite_retour"
+      },
+      "C2": {
+        "field_names": [
+          "Higuchi",
+          "Katz",
+          "Petrosian",
+          "Sevcik",
+          "BoxCounting",
+          "DFA_Dim",
+          "PermutationEntropy"
+        ],
+        "name": "saturation_rugosite"
+      },
+      "C3": {
+        "field_names": [
+          "CorrelationD2",
+          "InformationD1",
+          "TwoNN",
+          "VisibilityGraph",
+          "FisherInfo"
+        ],
+        "name": "criticite_geometrie_transition"
+      },
+      "C4": {
+        "field_names": [],
+        "name": "criticite_ralentissement_reponse"
+      },
+      "C5": {
+        "field_names": [
+          "LevinaBickel",
+          "PCAIntrinsic95",
+          "LocalPCA",
+          "GraphDimension",
+          "MFA_Dim",
+          "LZ76_Witness"
+        ],
+        "name": "dynamique_complexite"
+      },
+      "C6": {
+        "field_names": [
+          "SpectralBeta",
+          "SpectralR2",
+          "SpectralDimension",
+          "SpectralDimensionBruteInfo",
+          "SpectralRegime",
+          "Hurst",
+          "HurstRS_Raw",
+          "SampleEn",
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ],
+        "name": "chaos_divergence_dynamique"
+      },
+      "C7": {
+        "field_names": [],
+        "name": "hypotheses_nulles_reference_statistique"
+      },
+      "C8": {
+        "field_names": [],
+        "name": "metrologie_observabilite_identifiabilite"
+      }
+    },
+    "status": "CANDIDATE_MAP_NOT_VALIDATED_PHYSICAL_TAXONOMY"
+  },
+  "schema": "tlog-h8-result-v1",
+  "scope": "DESCRIPTIVE_WINDOWS_NO_INDEPENDENCE_OR_PHYSICAL_CHRONOLOGY_PROOF",
+  "source": "synthetic fixture",
+  "windows": [
+    {
+      "name": "macro",
+      "representations": {
+        "raw": {
+          "classes": {
+            "C1": {
+              "declared_measurements": [],
+              "field_names": [],
+              "name": "confinement_retention_fuite_retour",
+              "physical_qualification": "NOT_ESTABLISHED",
+              "proxies": [],
+              "status": "NON_ESTIMABLE_NO_DECLARED_MEASURE"
+            },
+            "C2": {
+              "field_names": [
+                "Higuchi",
+                "Katz",
+                "Petrosian",
+                "Sevcik",
+                "BoxCounting",
+                "DFA_Dim",
+                "PermutationEntropy"
+              ],
+              "name": "saturation_rugosite",
+              "physical_qualification": "NOT_ESTABLISHED",
+              "status": "PILOT_FIELDS_DESCRIPTIVE"
+            },
+            "C3": {
+              "field_names": [
+                "CorrelationD2",
+                "InformationD1",
+                "TwoNN",
+                "VisibilityGraph",
+                "FisherInfo"
+              ],
+              "name": "criticite_geometrie_transition",
+              "physical_qualification": "NOT_ESTABLISHED",
+              "status": "PILOT_FIELDS_DESCRIPTIVE"
+            },
+            "C4": {
+              "declared_measurements": [],
+              "field_names": [],
+              "name": "criticite_ralentissement_reponse",
+              "physical_qualification": "NOT_ESTABLISHED",
+              "proxies": [],
+              "status": "NON_ESTIMABLE_NO_DECLARED_MEASURE"
+            },
+            "C5": {
+              "field_names": [
+                "LevinaBickel",
+                "PCAIntrinsic95",
+                "LocalPCA",
+                "GraphDimension",
+                "MFA_Dim",
+                "LZ76_Witness"
+              ],
+              "name": "dynamique_complexite",
+              "physical_qualification": "NOT_ESTABLISHED",
+              "status": "PILOT_FIELDS_DESCRIPTIVE"
+            },
+            "C6": {
+              "field_names": [
+                "SpectralBeta",
+                "SpectralR2",
+                "SpectralDimension",
+                "SpectralDimensionBruteInfo",
+                "SpectralRegime",
+                "Hurst",
+                "HurstRS_Raw",
+                "SampleEn",
+                "MaxLyapunov",
+                "MultifractalDeltaAlpha",
+                "SingularityFmax"
+              ],
+              "name": "chaos_divergence_dynamique",
+              "physical_qualification": "NOT_ESTABLISHED",
+              "status": "PILOT_FIELDS_DESCRIPTIVE"
+            },
+            "C7": {
+              "families": [],
+              "field_names": [
+                "Higuchi",
+                "Katz",
+                "Petrosian",
+                "Sevcik",
+                "BoxCounting",
+                "DFA_Dim",
+                "PermutationEntropy",
+                "CorrelationD2",
+                "InformationD1",
+                "TwoNN",
+                "VisibilityGraph",
+                "FisherInfo",
+                "LevinaBickel",
+                "PCAIntrinsic95",
+                "LocalPCA",
+                "GraphDimension",
+                "MFA_Dim",
+                "LZ76_Witness",
+                "SpectralBeta",
+                "SpectralR2",
+                "SpectralDimension",
+                "SpectralDimensionBruteInfo",
+                "SpectralRegime",
+                "Hurst",
+                "HurstRS_Raw",
+                "SampleEn",
+                "MaxLyapunov",
+                "MultifractalDeltaAlpha",
+                "SingularityFmax"
+              ],
+              "name": "hypotheses_nulles_reference_statistique",
+              "status": "NOT_REQUESTED"
+            },
+            "C8": {
+              "axis_status": "DECLARED_NUMERICAL_SUPPORT",
+              "effective_independent_sample_count": null,
+              "embedding_dimension_diagnostics": {
+                "LevinaBickel": {
+                  "ambient_dimension": 6,
+                  "basis": "CONSTRUCTED_EMBEDDING_COORDINATE_COUNT_NOT_EFFECTIVE_RANK",
+                  "comparison_tolerance": "NONE_STRICT_REPRESENTED_VALUES",
+                  "excess": 0.0,
+                  "historical_status_changed": false,
+                  "numerical_bound_conflict": false,
+                  "physical_qualification": "NOT_ESTABLISHED",
+                  "status": "BELOW_EMBEDDING_AMBIENT_BOUND",
+                  "uncertainty_calibrated": false,
+                  "value_clipped": false
+                },
+                "TwoNN": {
+                  "ambient_dimension": 6,
+                  "basis": "CONSTRUCTED_EMBEDDING_COORDINATE_COUNT_NOT_EFFECTIVE_RANK",
+                  "comparison_tolerance": "NONE_STRICT_REPRESENTED_VALUES",
+                  "excess": 0.0,
+                  "historical_status_changed": false,
+                  "numerical_bound_conflict": false,
+                  "physical_qualification": "NOT_ESTABLISHED",
+                  "status": "BELOW_EMBEDDING_AMBIENT_BOUND",
+                  "uncertainty_calibrated": false,
+                  "value_clipped": false
+                }
+              },
+              "field_names": [
+                "Higuchi",
+                "Katz",
+                "Petrosian",
+                "Sevcik",
+                "BoxCounting",
+                "DFA_Dim",
+                "PermutationEntropy",
+                "CorrelationD2",
+                "InformationD1",
+                "TwoNN",
+                "VisibilityGraph",
+                "FisherInfo",
+                "LevinaBickel",
+                "PCAIntrinsic95",
+                "LocalPCA",
+                "GraphDimension",
+                "MFA_Dim",
+                "LZ76_Witness",
+                "SpectralBeta",
+                "SpectralR2",
+                "SpectralDimension",
+                "SpectralDimensionBruteInfo",
+                "SpectralRegime",
+                "Hurst",
+                "HurstRS_Raw",
+                "SampleEn",
+                "MaxLyapunov",
+                "MultifractalDeltaAlpha",
+                "SingularityFmax"
+              ],
+              "name": "metrologie_observabilite_identifiabilite",
+              "per_field_qualification": "SEE_FIELDS_TYPED_CONTRACT_AND_SUPPORT",
+              "physical_qualification": "NOT_ESTABLISHED",
+              "status": "AVAILABLE_DESCRIPTIVE"
+            }
+          },
+          "fields": {
+            "BoxCounting": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C2",
+              "historical_class": "C1",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "box_occupancy_slope_proxy",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "box_occupancy_slope_proxy",
+                "shared_source": "BOX_COUNTING",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 0.797535006801134
+            },
+            "CorrelationD2": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C3",
+              "historical_class": "C2",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "actual_value_match": true,
+                "distance_floor_strict": 1e-10,
+                "distance_metric": "F3_COLUMN_STANDARDIZED_CAPPED_CLOUD",
+                "fit_radius_count": 12,
+                "interpretation": "FINITE_SCALE_CORRELATION_SLOPE_NOT_PLATEAU",
+                "metric_evaluated": true,
+                "n_eff_independent": null,
+                "original_slot_basis": "CONTIGUOUS_ORIGINAL_ROW_SLOTS_DECLARED_BY_ARRAY",
+                "pairs_eligible_directed": 1560,
+                "pairs_eligible_undirected": 780,
+                "pairs_excluded_directed": 332,
+                "pairs_excluded_undirected": 166,
+                "pairs_nonfinite_directed": 0,
+                "pairs_nonfinite_undirected": 0,
+                "pairs_positive_directed": 1560,
+                "pairs_positive_undirected": 780,
+                "pairs_small_positive_directed": 0,
+                "pairs_small_positive_undirected": 0,
+                "pairs_zero_directed": 0,
+                "pairs_zero_undirected": 0,
+                "physical_qualification": "NOT_ESTABLISHED",
+                "plateau": null,
+                "plateau_status": "NOT_APPLICABLE_SINGLE_SCALE_SLOPE",
+                "radii_quantiles": [
+                  0.5249225097805139,
+                  3.2881413185974346
+                ],
+                "radii_retained": [
+                  0.5249225097805139,
+                  0.620206888477122,
+                  0.7327873683209164,
+                  0.8658035522456186,
+                  1.0229649465693917,
+                  1.2086544103400152,
+                  1.4280503828928361,
+                  1.6872712982585967,
+                  1.9935462137969167,
+                  2.3554164114838865,
+                  2.782973594036182,
+                  3.2881413185974346
+                ],
+                "selected_original_slots": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  25,
+                  26,
+                  27,
+                  28,
+                  29,
+                  30,
+                  31,
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  42,
+                  43
+                ],
+                "status": "AVAILABLE_DESCRIPTIVE",
+                "subsample_phase": 0,
+                "subsample_stride": 1,
+                "subsample_vectors": 44,
+                "support_basis": "Original slot distance mask on capped F3 cloud; pairs directed, no independent n_eff",
+                "theiler_argument": 4,
+                "theiler_sampled_index_exclusion": 4,
+                "theiler_unit": "ORIGINAL_SAMPLE_SLOTS",
+                "theiler_window": {
+                  "clock_verified": false,
+                  "mode": "ORIGINAL_SAMPLE_SLOTS",
+                  "samples": 4
+                },
+                "value": 1.0822218141194824,
+                "vectors_before_cap": 44,
+                "warning_count": 0,
+                "warning_observed": false,
+                "warnings": []
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "finite_scale_correlation_slope_proxy",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "finite_scale_correlation_slope_proxy",
+                "shared_source": "D2_SINGLE_SCALE_SLOPE",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 1.0822218141194824
+            },
+            "DFA_Dim": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C2",
+              "historical_class": "C1",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "conditional_fGn_fBm_dimension_proxy",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [
+                  "Hurst = 2 − DFA_Dim; no RS fallback in F3"
+                ],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "conditional_fGn_fBm_dimension_proxy",
+                "shared_source": "DFA",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 1.1871074655456244
+            },
+            "FisherInfo": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C3",
+              "historical_class": "C2",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "histogram_fisher_proxy",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "histogram_fisher_proxy",
+                "shared_source": "HISTOGRAM_FISHER",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 0.2908236453413039
+            },
+            "GraphDimension": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C5",
+              "historical_class": "C3",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "m": 6,
+                "n_raw": 64,
+                "tau": 4,
+                "theiler_argument": 4,
+                "vectors": 44
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "graph_neighborhood_slope_proxy",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "graph_neighborhood_slope_proxy",
+                "shared_source": "GRAPH",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 0.9192309260833906
+            },
+            "Higuchi": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C2",
+              "historical_class": "C1",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "curve_scaling_proxy",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "curve_scaling_proxy",
+                "shared_source": "HIGUCHI",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 1.1495084436774556
+            },
+            "Hurst": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C6",
+              "historical_class": "C4",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "conditional_memory_exponent",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [
+                  "Hurst = 2 − DFA_Dim; no RS fallback in F3"
+                ],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "conditional_memory_exponent",
+                "shared_source": "DFA",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 0.8128925344543756
+            },
+            "HurstRS_Raw": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C6",
+              "historical_class": "C4",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "rescaled_range_exponent",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [
+                  "separate RS witness, not fallback for F3 Hurst"
+                ],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "rescaled_range_exponent",
+                "shared_source": "RS",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 0.9818184243395327
+            },
+            "InformationD1": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C3",
+              "historical_class": "C2",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "m": 6,
+                "n_raw": 64,
+                "tau": 4,
+                "theiler_argument": 4,
+                "vectors": 44
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "local_log_mass_scaling_proxy",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "local_log_mass_scaling_proxy",
+                "shared_source": "D1_NEIGHBORHOOD_MASS",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 1.1115919190692483
+            },
+            "Katz": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C2",
+              "historical_class": "C1",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "curve_geometry_proxy",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "curve_geometry_proxy",
+                "shared_source": "KATZ",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 1.0139327535158058
+            },
+            "LZ76_Witness": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C5",
+              "historical_class": "C3",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "normalized_binary_dictionary_complexity",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "normalized_binary_dictionary_complexity",
+                "shared_source": "LZ76",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 0.46875
+            },
+            "LevinaBickel": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "embedding_dimension_check": {
+                "ambient_dimension": 6,
+                "basis": "CONSTRUCTED_EMBEDDING_COORDINATE_COUNT_NOT_EFFECTIVE_RANK",
+                "comparison_tolerance": "NONE_STRICT_REPRESENTED_VALUES",
+                "excess": 0.0,
+                "historical_status_changed": false,
+                "numerical_bound_conflict": false,
+                "physical_qualification": "NOT_ESTABLISHED",
+                "status": "BELOW_EMBEDDING_AMBIENT_BOUND",
+                "uncertainty_calibrated": false,
+                "value_clipped": false
+              },
+              "h8_class": "C5",
+              "historical_class": "C3",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "m": 6,
+                "n_raw": 64,
+                "qualification": {
+                  "ambient_dimension": 6,
+                  "eligible_neighborhoods": 44,
+                  "k": 4,
+                  "median_sum_log_ratios": 2.2791113854503307,
+                  "metric": "COLUMN_STANDARDIZED",
+                  "model_conflict_reference": 0.125,
+                  "model_validation": "NOT_ESTABLISHED",
+                  "points_after_subsampling": 44,
+                  "positive_neighborhoods": 44,
+                  "raw_dimension_before_model_guard": 1.3609221452356473,
+                  "status": "AVAILABLE_DESCRIPTIVE",
+                  "theiler": 4,
+                  "value": 1.3609221452356473
+                },
+                "tau": 4,
+                "vectors": 44
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "conditional_local_intrinsic_dimension",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "conditional_local_intrinsic_dimension",
+                "shared_source": "LOCAL_RADIUS_C3_CLOUD_F3",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 1.3609221452356473
+            },
+            "LocalPCA": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C5",
+              "historical_class": "C3",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "m": 6,
+                "n_raw": 64,
+                "tau": 4,
+                "vectors": 44
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "median_local_component_count",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "median_local_component_count",
+                "shared_source": "PCA_LOCAL_CENTERED_SUBSETS_F3",
+                "unit": "components"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "components",
+              "value": 2.0
+            },
+            "MFA_Dim": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C5",
+              "historical_class": "C3",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "m": 6,
+                "n_raw": 64,
+                "tau": 4,
+                "theiler_argument": 4,
+                "vectors": 44
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "partitioned_component_count",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "NON_ESTIMABLE",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "partitioned_component_count",
+                "shared_source": "PCA_PARTITIONED_CENTERED_SUBSETS_F3",
+                "unit": "components"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "components",
+              "value": null
+            },
+            "MaxLyapunov": {
+              "actual_value_match": true,
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C6",
+              "historical_class": "C4",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "backend": "f3",
+                "backend_preflight": "OK",
+                "geometry": null,
+                "interpretation": "LOCAL_LOG_SEPARATION_SLOPE_PROXY",
+                "n_raw": 64,
+                "normalization_input": "historical F3 battery z",
+                "physical_qualification": "NOT_ESTABLISHED",
+                "preflight": {
+                  "gap_segments": [],
+                  "is_constant": false,
+                  "missing_indices": [],
+                  "n_finite": 64,
+                  "n_obs": 64,
+                  "resolution_contract": {
+                    "effective_floor": 7.105427357601002e-15,
+                    "numerical_ulps": 32.0,
+                    "representation_floor": 7.105427357601002e-15,
+                    "resolution_declared": null,
+                    "resolution_source": "representation_only",
+                    "span": 3.0152296161769776,
+                    "unresolved": false
+                  },
+                  "status": "ok",
+                  "zero_count": 0
+                },
+                "schema": "tlog-s57-growth-v1",
+                "status": "INSUFFICIENT_SUPPORT",
+                "time_contract": {
+                  "clock_provenance": "synthetic fixture",
+                  "clock_verified": false,
+                  "dt": 1.0,
+                  "order": "ordered_time",
+                  "physical_qualification": "NOT_ESTABLISHED"
+                },
+                "value_per_step": null,
+                "value_per_time": null,
+                "warnings": [
+                  "LOCAL_FINITE_HORIZON_NOT_ASYMPTOTIC_LYAPUNOV"
+                ]
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "local_log_separation_slope_proxy",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "NON_ESTIMABLE",
+              "support_qualification": "INSUFFICIENT_SUPPORT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "local_log_separation_slope_proxy",
+                "shared_source": "LYAPUNOV",
+                "unit": "per_sample_step"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "per_sample_step",
+              "value": null
+            },
+            "MultifractalDeltaAlpha": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C6",
+              "historical_class": "C4",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "mfdfa_width_proxy",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "mfdfa_width_proxy",
+                "shared_source": "MFDFA_FIT",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 0.788861009956443
+            },
+            "PCAIntrinsic95": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C5",
+              "historical_class": "C3",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "m": 6,
+                "n_raw": 64,
+                "tau": 4,
+                "vectors": 44
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "fractional_component_count_proxy_at_95pct",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "fractional_component_count_proxy_at_95pct",
+                "shared_source": "PCA_COLUMN_STANDARDIZED_F3",
+                "unit": "components"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "components",
+              "value": 1.9657959572632469
+            },
+            "PermutationEntropy": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C2",
+              "historical_class": "C1",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "normalized_ordinal_entropy",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "normalized_ordinal_entropy",
+                "shared_source": "ORDINAL_ENTROPY",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 0.5983537216729392
+            },
+            "Petrosian": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C2",
+              "historical_class": "C1",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "sign_transition_proxy",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "sign_transition_proxy",
+                "shared_source": "PETROSIAN",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 1.0089309451487096
+            },
+            "SampleEn": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C6",
+              "historical_class": "C4",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "sample_entropy",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "sample_entropy",
+                "shared_source": "SAMPLE_ENTROPY",
+                "unit": "nats"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "nats",
+              "value": 0.3964152725882465
+            },
+            "Sevcik": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C2",
+              "historical_class": "C1",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "normalized_curve_geometry_proxy",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "normalized_curve_geometry_proxy",
+                "shared_source": "SEVCIK",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 1.3749959879674223
+            },
+            "SingularityFmax": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C6",
+              "historical_class": "C4",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "mfdfa_peak_proxy",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "mfdfa_peak_proxy",
+                "shared_source": "MFDFA_FIT",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 0.9568058384510414
+            },
+            "SpectralBeta": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C6",
+              "historical_class": "C4",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "spectral_slope_exponent",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [
+                  "SpectralDimensionBruteInfo = (5 − SpectralBeta)/2"
+                ],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "spectral_slope_exponent",
+                "shared_source": "SPECTRAL_FIT",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 9.366650073384749
+            },
+            "SpectralDimension": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C6",
+              "historical_class": "C4",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "conditional_fBm_spectral_dimension_proxy",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "NON_ESTIMABLE",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [
+                  "SpectralDimensionBruteInfo identique si porte powerlaw applicable"
+                ],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "conditional_fBm_spectral_dimension_proxy",
+                "shared_source": "SPECTRAL_FIT",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": null
+            },
+            "SpectralDimensionBruteInfo": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C6",
+              "historical_class": "C4",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "algebraic_spectral_transform_not_physical",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [
+                  "(5 − SpectralBeta)/2 exactement"
+                ],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "algebraic_spectral_transform_not_physical",
+                "shared_source": "SPECTRAL_FIT",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": -2.1833250366923744
+            },
+            "SpectralR2": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C6",
+              "historical_class": "C4",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "spectral_fit_quality",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "spectral_fit_quality",
+                "shared_source": "SPECTRAL_FIT",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 0.8471351344743581
+            },
+            "SpectralRegime": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C6",
+              "historical_class": "C4",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "categorical",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "spectral_fit_category",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_CATEGORY",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "spectral_fit_category",
+                "shared_source": "SPECTRAL_FIT",
+                "unit": "categorical"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "categorical",
+              "value": "nonqualified_spectrum"
+            },
+            "TwoNN": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "embedding_dimension_check": {
+                "ambient_dimension": 6,
+                "basis": "CONSTRUCTED_EMBEDDING_COORDINATE_COUNT_NOT_EFFECTIVE_RANK",
+                "comparison_tolerance": "NONE_STRICT_REPRESENTED_VALUES",
+                "excess": 0.0,
+                "historical_status_changed": false,
+                "numerical_bound_conflict": false,
+                "physical_qualification": "NOT_ESTABLISHED",
+                "status": "BELOW_EMBEDDING_AMBIENT_BOUND",
+                "uncertainty_calibrated": false,
+                "value_clipped": false
+              },
+              "h8_class": "C3",
+              "historical_class": "C2",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "m": 6,
+                "n_raw": 64,
+                "tau": 4,
+                "theiler_argument": 4,
+                "vectors": 44
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "conditional_local_intrinsic_dimension",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "conditional_local_intrinsic_dimension",
+                "shared_source": "LOCAL_RADIUS_C2_CLOUD_F3",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 2.4447877417331525
+            },
+            "VisibilityGraph": {
+              "axis_support_qualified": true,
+              "dispersion_status": "NOT_ASSESSED_ACROSS_REPLICATES",
+              "h8_class": "C3",
+              "historical_class": "C2",
+              "interpretation": "DESCRIPTIVE_H8_PILOT_NOT_PHYSICAL",
+              "kind": "numeric",
+              "known_support": {
+                "internal_support": "NOT_EXPORTED",
+                "n_raw": 64
+              },
+              "n_eff_independent": null,
+              "physical_qualification": "NOT_ESTABLISHED",
+              "quantity_type": "clipped_degree_tail_slope_proxy",
+              "resolution": {
+                "effective_floor": 7.105427357601002e-15,
+                "numerical_ulps": 32.0,
+                "representation_floor": 7.105427357601002e-15,
+                "resolution_declared": null,
+                "resolution_source": "representation_only",
+                "span": 2.1460188773546296,
+                "unresolved": false
+              },
+              "status": "AVAILABLE_POINT",
+              "temporal_qualification": "DECLARED_ORDER_NOT_VALIDATED_CLOCK",
+              "tlog_automatic": false,
+              "typed_contract": {
+                "algebraic_dependence": [],
+                "independent_evidence_established": false,
+                "output_clip_bounds": [
+                  0.5,
+                  10.0
+                ],
+                "physical_dimension_certified": false,
+                "physical_regime_certified": false,
+                "quantity_type": "clipped_degree_tail_slope_proxy",
+                "shared_source": "VISIBILITY",
+                "unit": "dimensionless"
+              },
+              "uncertainty_status": "NOT_CALIBRATED_PER_FIELD",
+              "unit": "dimensionless",
+              "value": 1.2253749956431639
+            }
+          },
+          "n_used_external": 64,
+          "preflight": {
+            "gap_segments": [],
+            "is_constant": false,
+            "missing_indices": [],
+            "n_finite": 64,
+            "n_obs": 64,
+            "resolution_contract": {
+              "effective_floor": 7.105427357601002e-15,
+              "numerical_ulps": 32.0,
+              "representation_floor": 7.105427357601002e-15,
+              "resolution_declared": null,
+              "resolution_source": "representation_only",
+              "span": 2.1460188773546296,
+              "unresolved": false
+            },
+            "status": "ok",
+            "zero_count": 0
+          },
+          "source_slice": [
+            0,
+            64
+          ],
+          "status": "AVAILABLE_DESCRIPTIVE",
+          "time_contract": {
+            "clock_provenance": "synthetic fixture",
+            "clock_verified": false,
+            "dt": 1.0,
+            "order": "ordered_time",
+            "physical_qualification": "NOT_ESTABLISHED"
+          }
+        }
+      },
+      "source_window": [
+        0,
+        64
+      ],
+      "support": {
+        "axis_kind": "time",
+        "axis_unit": "s",
+        "clock_verified": false,
+        "duration": 63.0,
+        "increasing": true,
+        "independence_verified": false,
+        "max_gap": 1.0,
+        "n_finite": 64,
+        "n_requested": 64,
+        "order": "ordered",
+        "reasons": [],
+        "regular": true,
+        "status": "DECLARED_NUMERICAL_SUPPORT",
+        "value_unit": "V"
+      },
+      "transform": {
+        "status": "RAW_ONLY"
+      }
+    }
+  ]
+}

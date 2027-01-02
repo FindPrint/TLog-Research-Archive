@@ -1,0 +1,68 @@
+{
+  "changed_old_results": 0,
+  "passed": 15,
+  "primary_evidence_decisions_compared": 1098,
+  "scope": "SECONDARY_PROTOCOL_SPECIFIC_WRAPPER_NOT_MONOLITH_NOT_PHYSICAL",
+  "tests": [
+    {
+      "name": "nominal",
+      "status": "PASS_DECLARED_SUPPORT"
+    },
+    {
+      "name": "Q_list",
+      "status": "INVALID_RESPONSE_CONTAINER"
+    },
+    {
+      "name": "Q_grid_below_T128",
+      "status": "Q_UNSUPPORTED_DECLARED_SCALE_GRID"
+    },
+    {
+      "name": "G_delta_mismatch",
+      "status": "G_METROLOGY_BOUND_MISMATCH"
+    },
+    {
+      "name": "K_grid_wrong",
+      "status": "K_UNSUPPORTED_DECLARED_SCALE_GRID"
+    },
+    {
+      "name": "declared_delta_wrong",
+      "status": "METROLOGY_DECLARATION_MISMATCH"
+    },
+    {
+      "name": "nonfinite_packet",
+      "status": "G_INVALID_PACKET"
+    },
+    {
+      "name": "c_outside_protocol",
+      "status": "TRANSPORT_BOUND_OUTSIDE_PROTOCOL"
+    },
+    {
+      "name": "cannot_measure_forcing",
+      "status": "W_MISSING_PACKET"
+    },
+    {
+      "name": "known_cutoff",
+      "status": "FINITE_CUTOFF_REFUSE"
+    },
+    {
+      "name": "missing_response",
+      "status": "Q_MISSING_PACKET"
+    },
+    {
+      "name": "bad_sample_count",
+      "status": "G_INVALID_PACKET"
+    },
+    {
+      "name": "bool_operand",
+      "status": "G_INVALID_PACKET"
+    },
+    {
+      "name": "missing_declared_bounds",
+      "status": "METROLOGY_DECLARATION_MISMATCH"
+    },
+    {
+      "name": "response_two_points_only",
+      "status": "Q_INVALID_PACKET"
+    }
+  ]
+}

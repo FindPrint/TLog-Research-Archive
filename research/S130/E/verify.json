@@ -1,0 +1,1468 @@
+{
+  "version": "3.6.5-candidate-s130-response-fluctuation",
+  "distribution": "universal_h8_S130_response_fluctuation_candidate",
+  "experimental": true,
+  "monolith_sha256": "a5dcc2ec8caac7b99e383d6e70b168e8bbde14208114178bf6bfe500ca612ce4",
+  "full_source_seal": {
+    "verified": true,
+    "expected": "d23fb077837edddfacbe47ee36165708c32541fe960017635ca0516016b85f71",
+    "canonical_sha256": "d23fb077837edddfacbe47ee36165708c32541fe960017635ca0516016b85f71",
+    "canonicalization": "only _TLOG_SOURCE_SEAL_SHA256's 64 ASCII hex digits zeroed",
+    "authenticity": "EXTERNAL_RAW_SHA256_REQUIRED"
+  },
+  "theory_verified": true,
+  "theory_texts": {
+    "theorie.txt": {
+      "bytes": 18050,
+      "sha256": "a9cf6880aa0a51697b21fdc49af921af845c13ba4728e68028251e4b82657df5",
+      "verified": true
+    },
+    "theorie24.txt": {
+      "bytes": 19862,
+      "sha256": "faab22711c3cca45ac2f630422955b57f10b3d4522b8638a599e174a68afc146",
+      "verified": true
+    }
+  },
+  "sections": {
+    "01 THEORIE_ET_CONTRATS": {
+      "bytes": 42846,
+      "sha256": "630b7491209ba56aa7836e10cae0f880d169518c73d7074eb4a661dd97c4c860",
+      "verified": true
+    },
+    "02 NUMERIQUE_ET_PRETRAITEMENT": {
+      "bytes": 14059,
+      "sha256": "ad72777730386c785e20d1a4ad5a2ce5898ee4a648aad92fdd698456eaf306a3",
+      "verified": true
+    },
+    "02A QUALIFICATION_OBSERVATION_SUPPORT": {
+      "bytes": 71298,
+      "sha256": "9ee0ed728bc60f4fe01c15dd4ee2ae95c8fd5cd8754905988a286513119e0bda",
+      "verified": true
+    },
+    "03 REGISTRE_ESTIMATEURS": {
+      "bytes": 51304,
+      "sha256": "085e3d90aa703809eb45434cc9c4fe65c155f939756edb6e33ddb9d9051f99e0",
+      "verified": true
+    },
+    "03A H8_ANALYSE_PRINCIPALE": {
+      "bytes": 278097,
+      "sha256": "5a056f54481beecb8afd90e200036399c83b72c9fae8009c0ba483537013e55b",
+      "verified": true
+    },
+    "04 NULS_INCERTITUDE_C4": {
+      "bytes": 14619,
+      "sha256": "1812a3fa34c56fd804217554c4a6bdaaba090328f0cdabd37ac91921b53e195c",
+      "verified": true
+    },
+    "05 TRIANGULATION_VOIES": {
+      "bytes": 24195,
+      "sha256": "8c7d2cd087799adb62a2c521d65f7c584997b5a18ebc338f0b87d0dfb309113a",
+      "verified": true
+    },
+    "06 AXES_MULTI_FLUX": {
+      "bytes": 76715,
+      "sha256": "2b6bebfe4b09c57e557533f2f40b58cfb09b432b6f4571b42de55ca3bc92d83f",
+      "verified": true
+    },
+    "07A EXTENSIONS_EXPERIMENTALES": {
+      "bytes": 62323,
+      "sha256": "4162ba719a784c93fdf7e15b4a34bdb45f9b9b71748a7c2d905f635ee007682d",
+      "verified": true
+    },
+    "08 TESTS_LOGICIELS_ET_INTERFACE": {
+      "bytes": 58677,
+      "sha256": "9878895aea2b4716badebe5dc0341bffef5ca83ae99af357ce819fe90fdc8281",
+      "verified": true
+    },
+    "09 VOIE_3_BLACKBOX_QUALIFIEE": {
+      "bytes": 72416,
+      "sha256": "08f0381a72f14dbc7aa57a339dd9a727e0a117301e21edb7b8a9b75ffb963de4",
+      "verified": true
+    },
+    "10 INTERFACE_UNIFIEE": {
+      "bytes": 21244,
+      "sha256": "508b41896c4e6ff380fc5507ac2b6ab0f2a0f2a1ce4b2fed1aa00c1951dad728",
+      "verified": true
+    },
+    "11 MULTI_AXES_CONTROLES": {
+      "bytes": 52110,
+      "sha256": "eb14246328eb59aef670661d5310b61757bd4156f31c767048c615b98ad8c124",
+      "verified": true
+    },
+    "12 LOUPE_MULTISCALAIRE": {
+      "bytes": 75987,
+      "sha256": "29bf9e84d9b094c67fe2f8c2cf6e1fcb8446c36bc609b7f701ccaffedbee5601",
+      "verified": true
+    },
+    "13 NUL_PERIODIQUE_EXPLORATOIRE": {
+      "bytes": 12715,
+      "sha256": "d200116bfd9dc4c4fed73de240e3f4b8209c0aa3c96e16eddd94b30b92273359",
+      "verified": true
+    },
+    "14 INTERFACE_EXTENSIONS_V30": {
+      "bytes": 24454,
+      "sha256": "dfe1a4115014ea83028dea50146899e77754678e86e8adfeb7540d2412ec7c9b",
+      "verified": true
+    },
+    "15 S55_QUALIFICATION_EXPLORATOIRE": {
+      "bytes": 23697,
+      "sha256": "df2dbef62a58d7cc0a3eb59e19ed21827269f29fceafb4bd09a69b6afa8794d6",
+      "verified": true
+    },
+    "16 S57_QUALIFICATION_METROLOGIQUE": {
+      "bytes": 30395,
+      "sha256": "6b8f8d298ea2db618f0fbe656b5530020c330911a3b8601674611f126e9b1b6d",
+      "verified": true
+    },
+    "17 S57_SUPPORT_MULTI_FLUX": {
+      "bytes": 55343,
+      "sha256": "213a4b7cd0318963630fa0d7c9d8b588b747509cb336f8a6f71fce5f65e9e30f",
+      "verified": true
+    },
+    "18 S61_CONTRATS_PROSPECTIFS": {
+      "bytes": 26676,
+      "sha256": "3364d9394343708a9351fef1e9a021a6850e12a8ed4813a76e1705603dd8ecd0",
+      "verified": true
+    },
+    "19 S62_CONTRATS_METROLOGIQUES": {
+      "bytes": 15656,
+      "sha256": "d51ed768ae99343a639e4a493943306b1ff667e368391e9494ba63efc775ddea",
+      "verified": true
+    },
+    "20 S80_NUAGE_NON_ORDONNE": {
+      "bytes": 11785,
+      "sha256": "aa0451f5a8e368e6ee74a88e2f12d4d3cd8cf7fad7c36386550b2e799ddfff49",
+      "verified": true
+    },
+    "21 PRETRAITEMENT_QUALIFIE": {
+      "bytes": 34329,
+      "sha256": "b69a26f29588b5b86a38a5201b35519d90117f9723247dd713975e7de777657a",
+      "verified": true
+    },
+    "22 CALIBRATION_CONDITIONNELLE_DU_FLOT": {
+      "bytes": 24132,
+      "sha256": "672f30dbf505a2055818e4325f29aa3ec11712ae2c0d9d67ca6ef1822c47ff45",
+      "verified": true
+    },
+    "23 TABLE_UNIQUE_DES_INTERFACES": {
+      "bytes": 2574,
+      "sha256": "468e1d61c3e6605783cbd1cef606de78052486c8065adc19304cdfc641cc82dd",
+      "verified": true
+    }
+  },
+  "sections_verified": true,
+  "extensions_static_sha256": "4162ba719a784c93fdf7e15b4a34bdb45f9b9b71748a7c2d905f635ee007682d",
+  "extensions_static_verified": true,
+  "archived_legacy": {
+    "status": "NOT_EMBEDDED_NOT_EXECUTED",
+    "absent_verified": true,
+    "parent_full_source_sha256": "db90cdfc0da8e4d132cb40b00271ddf22e85cd9f530232c7c840bae57f7355f3",
+    "parent_section_sha256": "9ebde60aecd44472eea59863052e5b3495519516d7e859d53ca6dbe7e121d5f3",
+    "archive_verification": "EXTERNAL_HASH_REQUIRED",
+    "migration": "Use exact archived V3.2.1 for historical --pipeline"
+  },
+  "registry": {
+    "class_fields": {
+      "C1": [
+        "Higuchi",
+        "Katz",
+        "Petrosian",
+        "Sevcik",
+        "BoxCounting",
+        "DFA_Dim",
+        "PermutationEntropy"
+      ],
+      "C2": [
+        "CorrelationD2",
+        "InformationD1",
+        "TwoNN",
+        "VisibilityGraph",
+        "FisherInfo"
+      ],
+      "C3": [
+        "LevinaBickel",
+        "PCAIntrinsic95",
+        "LocalPCA",
+        "GraphDimension",
+        "MFA_Dim",
+        "LZ76_Witness"
+      ],
+      "C4": [
+        "SpectralBeta",
+        "SpectralR2",
+        "SpectralDimension",
+        "SpectralDimensionBruteInfo",
+        "SpectralRegime",
+        "Hurst",
+        "HurstRS_Raw",
+        "SampleEn",
+        "MaxLyapunov",
+        "MultifractalDeltaAlpha",
+        "SingularityFmax"
+      ]
+    },
+    "field_count": 29,
+    "categorical_fields": [
+      "SpectralRegime"
+    ],
+    "sha256": "a7883ac114aa59b8f3256b2f4598ab0e1abae945109bb774a9b911a64e64fcd2",
+    "verified": true
+  },
+  "registry_verified": true,
+  "parent_sha256": "d78ab009da529acaa4314c6780284ee75a9424d6ebd9e9b67fb5fefc3f39a83d",
+  "s127_previous_parent_sha256": "cdad29e3536431c08cfa080cf4b96793baf575ba41c575f4fe096720e7acc5d4",
+  "s125_previous_parent_sha256": "c30565f7d5cb82f1a817515dc27622dd445f26491299b9ece0d95ccf084ac259",
+  "s124_previous_parent_sha256": "b965636e249a198dde78e9c6182f468d920836d666207fdd7279ecf3dda13732",
+  "s120_previous_parent_sha256": "4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+  "s117_previous_parent_sha256": "d221539f811ad866bb6b75ebd41e17f7b725100894f22bf4ce515369561723f5",
+  "s116_previous_parent_sha256": "8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be",
+  "s110_previous_parent_sha256": "1d2e15c6c97559083a6dd50e5cf5cfb5cedd947bbaafd8905038df4a4f4f9cbb",
+  "s104_previous_parent_sha256": "45a3bcef40910374855a9bab8c056e0fe4353e393354a05bf5f39878288d8880",
+  "s103_previous_parent_sha256": "332ae48463ea33b8f9a7f036d41de658d777b610e2205741fb7743209c29568c",
+  "s102_previous_parent_sha256": "569e51d33e28fc16a5fd1c01fe1a895af774a276dd42ec894aa7952ddb3e9e1b",
+  "s101_previous_parent_sha256": "950df6e54188440b213aac04422df65b5bbff35cf59f1bbec550a01aa42e0b06",
+  "s95_previous_parent_sha256": "38fe9c94a17772270d29a05120bf5115a256ea5e98e2983203de7940bb443ba2",
+  "s94_previous_parent_sha256": "e2c0f1ebe919289b0b6181ff8053d2b48c5aff1886beab94c251ea8d2e64666e",
+  "s91_previous_parent_sha256": "ccda07cbc78637621b950ec934563ef2325b8850c7bf436bfdd15c3888ace225",
+  "s90_previous_parent_sha256": "d95968f81a00e131637c7fe67a3114dbab33e7675578b62410f9eb4218ccb95c",
+  "h8_registry": {
+    "rubrics": {
+      "C1": {
+        "name": "confinement_retention_fuite_retour",
+        "field_names": []
+      },
+      "C2": {
+        "name": "saturation_rugosite",
+        "field_names": [
+          "Higuchi",
+          "Katz",
+          "Petrosian",
+          "Sevcik",
+          "BoxCounting",
+          "DFA_Dim",
+          "PermutationEntropy"
+        ]
+      },
+      "C3": {
+        "name": "criticite_geometrie_transition",
+        "field_names": [
+          "CorrelationD2",
+          "InformationD1",
+          "TwoNN",
+          "VisibilityGraph",
+          "FisherInfo"
+        ]
+      },
+      "C4": {
+        "name": "criticite_ralentissement_reponse",
+        "field_names": []
+      },
+      "C5": {
+        "name": "dynamique_complexite",
+        "field_names": [
+          "LevinaBickel",
+          "PCAIntrinsic95",
+          "LocalPCA",
+          "GraphDimension",
+          "MFA_Dim",
+          "LZ76_Witness"
+        ]
+      },
+      "C6": {
+        "name": "chaos_divergence_dynamique",
+        "field_names": [
+          "SpectralBeta",
+          "SpectralR2",
+          "SpectralDimension",
+          "SpectralDimensionBruteInfo",
+          "SpectralRegime",
+          "Hurst",
+          "HurstRS_Raw",
+          "SampleEn",
+          "MaxLyapunov",
+          "MultifractalDeltaAlpha",
+          "SingularityFmax"
+        ]
+      },
+      "C7": {
+        "name": "hypotheses_nulles_reference_statistique",
+        "field_names": []
+      },
+      "C8": {
+        "name": "metrologie_observabilite_identifiabilite",
+        "field_names": []
+      }
+    },
+    "fields": {
+      "Higuchi": {
+        "historical_class": "C1",
+        "h8_class": "C2",
+        "quantity_type": "curve_scaling_proxy",
+        "unit": "dimensionless",
+        "shared_source": "HIGUCHI",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "Katz": {
+        "historical_class": "C1",
+        "h8_class": "C2",
+        "quantity_type": "curve_geometry_proxy",
+        "unit": "dimensionless",
+        "shared_source": "KATZ",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "Petrosian": {
+        "historical_class": "C1",
+        "h8_class": "C2",
+        "quantity_type": "sign_transition_proxy",
+        "unit": "dimensionless",
+        "shared_source": "PETROSIAN",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "Sevcik": {
+        "historical_class": "C1",
+        "h8_class": "C2",
+        "quantity_type": "normalized_curve_geometry_proxy",
+        "unit": "dimensionless",
+        "shared_source": "SEVCIK",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "BoxCounting": {
+        "historical_class": "C1",
+        "h8_class": "C2",
+        "quantity_type": "box_occupancy_slope_proxy",
+        "unit": "dimensionless",
+        "shared_source": "BOX_COUNTING",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "DFA_Dim": {
+        "historical_class": "C1",
+        "h8_class": "C2",
+        "quantity_type": "conditional_fGn_fBm_dimension_proxy",
+        "unit": "dimensionless",
+        "shared_source": "DFA",
+        "algebraic_dependence": [
+          "Hurst = 2 − DFA_Dim si DFA disponible"
+        ],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "PermutationEntropy": {
+        "historical_class": "C1",
+        "h8_class": "C2",
+        "quantity_type": "normalized_ordinal_entropy",
+        "unit": "dimensionless",
+        "shared_source": "ORDINAL_ENTROPY",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "CorrelationD2": {
+        "historical_class": "C2",
+        "h8_class": "C3",
+        "quantity_type": "conditional_correlation_dimension",
+        "unit": "dimensionless",
+        "shared_source": "D2_PLATEAU",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "InformationD1": {
+        "historical_class": "C2",
+        "h8_class": "C3",
+        "quantity_type": "embedding_entropy_box_slope_proxy",
+        "unit": "dimensionless",
+        "shared_source": "INFO_D1",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "TwoNN": {
+        "historical_class": "C2",
+        "h8_class": "C3",
+        "quantity_type": "conditional_local_intrinsic_dimension",
+        "unit": "dimensionless",
+        "shared_source": "LOCAL_RADIUS",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "VisibilityGraph": {
+        "historical_class": "C2",
+        "h8_class": "C3",
+        "quantity_type": "degree_tail_exponent_proxy",
+        "unit": "dimensionless",
+        "shared_source": "VISIBILITY",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "FisherInfo": {
+        "historical_class": "C2",
+        "h8_class": "C3",
+        "quantity_type": "histogram_fisher_proxy",
+        "unit": "dimensionless",
+        "shared_source": "HISTOGRAM_FISHER",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "LevinaBickel": {
+        "historical_class": "C3",
+        "h8_class": "C5",
+        "quantity_type": "conditional_local_intrinsic_dimension",
+        "unit": "dimensionless",
+        "shared_source": "LOCAL_RADIUS",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "PCAIntrinsic95": {
+        "historical_class": "C3",
+        "h8_class": "C5",
+        "quantity_type": "component_count_at_95pct",
+        "unit": "components",
+        "shared_source": "PCA",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "LocalPCA": {
+        "historical_class": "C3",
+        "h8_class": "C5",
+        "quantity_type": "median_local_component_count",
+        "unit": "components",
+        "shared_source": "PCA",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "GraphDimension": {
+        "historical_class": "C3",
+        "h8_class": "C5",
+        "quantity_type": "graph_neighborhood_slope_proxy",
+        "unit": "dimensionless",
+        "shared_source": "GRAPH",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "MFA_Dim": {
+        "historical_class": "C3",
+        "h8_class": "C5",
+        "quantity_type": "partitioned_component_count",
+        "unit": "components",
+        "shared_source": "PCA",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "LZ76_Witness": {
+        "historical_class": "C3",
+        "h8_class": "C5",
+        "quantity_type": "normalized_binary_dictionary_complexity",
+        "unit": "dimensionless",
+        "shared_source": "LZ76",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "SpectralBeta": {
+        "historical_class": "C4",
+        "h8_class": "C6",
+        "quantity_type": "spectral_slope_exponent",
+        "unit": "dimensionless",
+        "shared_source": "SPECTRAL_FIT",
+        "algebraic_dependence": [
+          "SpectralDimensionBruteInfo = (5 − SpectralBeta)/2"
+        ],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "SpectralR2": {
+        "historical_class": "C4",
+        "h8_class": "C6",
+        "quantity_type": "spectral_fit_quality",
+        "unit": "dimensionless",
+        "shared_source": "SPECTRAL_FIT",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "SpectralDimension": {
+        "historical_class": "C4",
+        "h8_class": "C6",
+        "quantity_type": "conditional_fBm_spectral_dimension_proxy",
+        "unit": "dimensionless",
+        "shared_source": "SPECTRAL_FIT",
+        "algebraic_dependence": [
+          "SpectralDimensionBruteInfo identique si porte powerlaw applicable"
+        ],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "SpectralDimensionBruteInfo": {
+        "historical_class": "C4",
+        "h8_class": "C6",
+        "quantity_type": "algebraic_spectral_transform_not_physical",
+        "unit": "dimensionless",
+        "shared_source": "SPECTRAL_FIT",
+        "algebraic_dependence": [
+          "(5 − SpectralBeta)/2 exactement"
+        ],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "SpectralRegime": {
+        "historical_class": "C4",
+        "h8_class": "C6",
+        "quantity_type": "spectral_fit_category",
+        "unit": "categorical",
+        "shared_source": "SPECTRAL_FIT",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "Hurst": {
+        "historical_class": "C4",
+        "h8_class": "C6",
+        "quantity_type": "conditional_memory_exponent",
+        "unit": "dimensionless",
+        "shared_source": "DFA_OR_RS",
+        "algebraic_dependence": [
+          "2 − DFA_Dim si DFA disponible; sinon repli HurstRS_Raw"
+        ],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "HurstRS_Raw": {
+        "historical_class": "C4",
+        "h8_class": "C6",
+        "quantity_type": "rescaled_range_exponent",
+        "unit": "dimensionless",
+        "shared_source": "RS",
+        "algebraic_dependence": [
+          "repli de Hurst seulement si DFA indisponible"
+        ],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "SampleEn": {
+        "historical_class": "C4",
+        "h8_class": "C6",
+        "quantity_type": "sample_entropy",
+        "unit": "nats",
+        "shared_source": "SAMPLE_ENTROPY",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "MaxLyapunov": {
+        "historical_class": "C4",
+        "h8_class": "C6",
+        "quantity_type": "local_log_separation_slope_proxy",
+        "unit": "per_sample_step",
+        "shared_source": "LYAPUNOV",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "MultifractalDeltaAlpha": {
+        "historical_class": "C4",
+        "h8_class": "C6",
+        "quantity_type": "mfdfa_width_proxy",
+        "unit": "dimensionless",
+        "shared_source": "MFDFA_FIT",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      },
+      "SingularityFmax": {
+        "historical_class": "C4",
+        "h8_class": "C6",
+        "quantity_type": "mfdfa_peak_proxy",
+        "unit": "dimensionless",
+        "shared_source": "MFDFA_FIT",
+        "algebraic_dependence": [],
+        "physical_dimension_certified": false,
+        "physical_regime_certified": false,
+        "independent_evidence_established": false
+      }
+    },
+    "historical_class_fields": {
+      "C1": [
+        "Higuchi",
+        "Katz",
+        "Petrosian",
+        "Sevcik",
+        "BoxCounting",
+        "DFA_Dim",
+        "PermutationEntropy"
+      ],
+      "C2": [
+        "CorrelationD2",
+        "InformationD1",
+        "TwoNN",
+        "VisibilityGraph",
+        "FisherInfo"
+      ],
+      "C3": [
+        "LevinaBickel",
+        "PCAIntrinsic95",
+        "LocalPCA",
+        "GraphDimension",
+        "MFA_Dim",
+        "LZ76_Witness"
+      ],
+      "C4": [
+        "SpectralBeta",
+        "SpectralR2",
+        "SpectralDimension",
+        "SpectralDimensionBruteInfo",
+        "SpectralRegime",
+        "Hurst",
+        "HurstRS_Raw",
+        "SampleEn",
+        "MaxLyapunov",
+        "MultifractalDeltaAlpha",
+        "SingularityFmax"
+      ]
+    },
+    "h8_theory_reference_sha256": "fa9cbe7335756a5254224856b635ed9669d920434337c69d8fd8b3c3b0e01e5f",
+    "status": "CANDIDATE_MAP_NOT_VALIDATED_PHYSICAL_TAXONOMY",
+    "C7_C8": "TRANSVERSE_TO_ALL_29_FIELDS",
+    "ordering": "NON_EXCLUSIVE_NON_LINEAR_NO_IMPOSED_SEQUENCE"
+  },
+  "s89_previous_parent_sha256": "84c16c692388d04fad579948d0175fc4196bce2de90a50ff9f64230eda9bfbb3",
+  "s83_previous_parent_sha256": "c4e57f77765be01bc916511a8594363372b2fee77524cb815d8f1f5c23a5bdd7",
+  "s81_previous_parent_sha256": "0165f55e785885c918767c5fb1de9d397d46f2832e40a0f13d13eb947437b636",
+  "s80_previous_parent_sha256": "e7d5fd136e5535653d7e6acfa0aad9ca0cc4fdc6bb5b8ce5fde5d7c5fd2894fc",
+  "s68_previous_parent_sha256": "f89401dc3e894aa3c42a909b67e0fb75baa36d65d9d2024ffe09a8ec3fa70464",
+  "s62_previous_parent_sha256": "9ec18a92d349564de3065a18d0adb519c89044d1452d3119454abc12249e35f3",
+  "s61_previous_parent_sha256": "0f1f7248aca79b75fc073f31088e861f8ae20a8568a38c63a0ac3a16d40abb50",
+  "s60_previous_parent_sha256": "db90cdfc0da8e4d132cb40b00271ddf22e85cd9f530232c7c840bae57f7355f3",
+  "s57_previous_parent_sha256": "eb8ed3c75e3b2fece07d8496664777f43e527691641a96f63d765aed28b97bbf",
+  "s55_previous_parent_sha256": "d147db35c3ae44609d1c4682f2b4e6dade9c9ac4eb30ce4386dd6f1b9473369f",
+  "s51_previous_parent_sha256": "b7b772cbad8f68dec6f6cea23a675117759b92fedacded211bfd1636ae209e2c",
+  "s55_audited_incoming_sha256": "357faf54220aa23e2df7cd39c7d0b8450417b5480a92149329f1bc4ac7e8b98e",
+  "s47_parent_sha256": "c8f2169e5b5c3f1e3625e4b251e9def2dc8ec82387f9ee764641f2fc4716b9df",
+  "s51_metadata_only": "native InformationD1 support; numeric values, classes and anchors unchanged; no physical qualification",
+  "earlier_native_parent_sha256": "7357aebb361c8d5f1c2c0c31ac6ee44e0fdfb3b137f1cdb3dac2be8680b29e92",
+  "native_lb_model_conflict_patch_sha256": "450b9bd2fef48590253be0b404f8a55a3de0cfb03773429384a835dd706bfced",
+  "f3_lb_model_conflict_patch_sha256": "2375752c888ff331d00e61a988b1e17082d5b6b325dc1439de620e078ad10cfe",
+  "pca95_technical_patch_sha256": "c9e1cf74a86451a9253e9cf0e06a01d4afa41a003bcd437ce03683638fd568b2",
+  "f3_pca_technical_patch_sha256": "ab424e4a32e32a2f8af2dd935c90bb40df10eb64a436f9becc5efa5ad8a39ec2",
+  "source_engines": {
+    "native_v2_6_1": "7357aebb361c8d5f1c2c0c31ac6ee44e0fdfb3b137f1cdb3dac2be8680b29e92",
+    "blackbox_v7_1": "942aa3a1cd36bc2860f5a9dcb48c8a1cbc8e457fd184acd50555f734cfac03f4"
+  },
+  "f3_registry_shared": true,
+  "capabilities": {
+    "distribution": "3.6.5-candidate-s130-response-fluctuation",
+    "engines": {
+      "native": {
+        "origin": "S45 native V2.6.1 + correction PCA95 S46 + garde de qualification LB S47",
+        "entrypoints": [
+          "--mode voie1",
+          "--mode voie2",
+          "--mode nuage",
+          "--mode axe"
+        ],
+        "functions": [
+          "voie1",
+          "voie2_series",
+          "voie2_cloud",
+          "axe_externe",
+          "estimator_battery"
+        ],
+        "meaning": "historical theory/qualification and native measurement engine; physical regime not established"
+      },
+      "f3": {
+        "origin": "7.1.0-candidate-s45",
+        "technical_patch": "S46 PCA95 fractionnaire/PR + garde de qualification LB S47, colonnes standardisées",
+        "entrypoints": [
+          "--f3",
+          "--blackbox"
+        ],
+        "functions": [
+          "f3_compute_29_estimators",
+          "f3_compute_29_typed",
+          "f3_calibrated_29_matrix",
+          "f3_map_tdcnw_card",
+          "f3_diagnose_mtw_sensitivity",
+          "f3_compute_holographic_state",
+          "f3_causal_early_warning",
+          "f3_analyze"
+        ],
+        "meaning": "exploratory descriptive scores, marginal model-null rejection and prefix warning; no causal or physical verdict",
+        "preserved_contracts": [
+          "gap/constant/nonrepresentable input refusals",
+          "finite Monte Carlo p-resolution",
+          "near-tie conservative ranks",
+          "prefix invariance",
+          "within-panel maxT and cross-channel Bonferroni"
+        ]
+      }
+    },
+    "archived_engine": {
+      "status": "NOT_EMBEDDED",
+      "retired_cli": [
+        "--pipeline",
+        "--input-policy legacy"
+      ],
+      "migration": "Exact archived V3.2.1, not loaded by this file"
+    },
+    "shared": {
+      "registry": "V25_BATTERY_CLASSES / V25_BATTERY_NAMES",
+      "formula": "tension_formula(d, n, ref=4.0)",
+      "theory": "THEORY_ORIGINAL and THEORY_V24, exact source bytes",
+      "measurement_semantics": "Native and F3 fields use the same inventory but not identical implementation, support, or qualifications. Cross-engine numeric agreement is not assumed."
+    },
+    "optional_native_tools": [
+      "--joint4",
+      "--exact4",
+      "--observation-contract",
+      "--axis-contract",
+      "--s17-joint",
+      "--s18-exact4",
+      "--s19-contract",
+      "--s19-axis",
+      "--s8-discrete",
+      "--s10-ablation",
+      "--s11-guard"
+    ],
+    "historical_blackbox_engines_not_ported": {
+      "openworld_novelty": "outlier novelty is not evidence of new physics",
+      "cross_system_contagion": "cross-channel lag does not identify causation",
+      "ghost_predictability": "incremental predictive features require independent held-out tests",
+      "variable_attribution": "historical module not in qualified V7.1",
+      "multiscale_pyramid": "historical module not in qualified V7.1; new loupe is separate if available",
+      "map_universality": "historical compare/clustering did not establish universality; --compare refused",
+      "information_chaos_decomposition": "historical assignment not a validated chaos measure"
+    },
+    "s55_exploratory": {
+      "entrypoints": [
+        "--s55-spectrum",
+        "--s55-axis"
+      ],
+      "meaning": "descriptive native cloud lenses, tie-safe split association with explicit IID only; no regime/causal adoption"
+    },
+    "s57_qualification": {
+      "entrypoints": [
+        "--qualified-battery",
+        "--qualified-growth",
+        "--s57-multiflux"
+      ],
+      "meaning": "Opt-in measurement and support qualification; no new physical detector",
+      "joint_support": "Declared roles, exact all-role complete-case support only; no automatic context search or predictive fitting",
+      "counts_only": "Opt-in aggregate report with pseudonyms, no raw keys or values; not anonymous by guarantee"
+    },
+    "primary_h8": {
+      "entrypoints": [
+        "--h8",
+        "--analyze"
+      ],
+      "schema": "tlog-h8-v1",
+      "registry": {
+        "rubrics": {
+          "C1": {
+            "name": "confinement_retention_fuite_retour",
+            "field_names": []
+          },
+          "C2": {
+            "name": "saturation_rugosite",
+            "field_names": [
+              "Higuchi",
+              "Katz",
+              "Petrosian",
+              "Sevcik",
+              "BoxCounting",
+              "DFA_Dim",
+              "PermutationEntropy"
+            ]
+          },
+          "C3": {
+            "name": "criticite_geometrie_transition",
+            "field_names": [
+              "CorrelationD2",
+              "InformationD1",
+              "TwoNN",
+              "VisibilityGraph",
+              "FisherInfo"
+            ]
+          },
+          "C4": {
+            "name": "criticite_ralentissement_reponse",
+            "field_names": []
+          },
+          "C5": {
+            "name": "dynamique_complexite",
+            "field_names": [
+              "LevinaBickel",
+              "PCAIntrinsic95",
+              "LocalPCA",
+              "GraphDimension",
+              "MFA_Dim",
+              "LZ76_Witness"
+            ]
+          },
+          "C6": {
+            "name": "chaos_divergence_dynamique",
+            "field_names": [
+              "SpectralBeta",
+              "SpectralR2",
+              "SpectralDimension",
+              "SpectralDimensionBruteInfo",
+              "SpectralRegime",
+              "Hurst",
+              "HurstRS_Raw",
+              "SampleEn",
+              "MaxLyapunov",
+              "MultifractalDeltaAlpha",
+              "SingularityFmax"
+            ]
+          },
+          "C7": {
+            "name": "hypotheses_nulles_reference_statistique",
+            "field_names": []
+          },
+          "C8": {
+            "name": "metrologie_observabilite_identifiabilite",
+            "field_names": []
+          }
+        },
+        "fields": {
+          "Higuchi": {
+            "historical_class": "C1",
+            "h8_class": "C2",
+            "quantity_type": "curve_scaling_proxy",
+            "unit": "dimensionless",
+            "shared_source": "HIGUCHI",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "Katz": {
+            "historical_class": "C1",
+            "h8_class": "C2",
+            "quantity_type": "curve_geometry_proxy",
+            "unit": "dimensionless",
+            "shared_source": "KATZ",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "Petrosian": {
+            "historical_class": "C1",
+            "h8_class": "C2",
+            "quantity_type": "sign_transition_proxy",
+            "unit": "dimensionless",
+            "shared_source": "PETROSIAN",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "Sevcik": {
+            "historical_class": "C1",
+            "h8_class": "C2",
+            "quantity_type": "normalized_curve_geometry_proxy",
+            "unit": "dimensionless",
+            "shared_source": "SEVCIK",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "BoxCounting": {
+            "historical_class": "C1",
+            "h8_class": "C2",
+            "quantity_type": "box_occupancy_slope_proxy",
+            "unit": "dimensionless",
+            "shared_source": "BOX_COUNTING",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "DFA_Dim": {
+            "historical_class": "C1",
+            "h8_class": "C2",
+            "quantity_type": "conditional_fGn_fBm_dimension_proxy",
+            "unit": "dimensionless",
+            "shared_source": "DFA",
+            "algebraic_dependence": [
+              "Hurst = 2 − DFA_Dim si DFA disponible"
+            ],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "PermutationEntropy": {
+            "historical_class": "C1",
+            "h8_class": "C2",
+            "quantity_type": "normalized_ordinal_entropy",
+            "unit": "dimensionless",
+            "shared_source": "ORDINAL_ENTROPY",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "CorrelationD2": {
+            "historical_class": "C2",
+            "h8_class": "C3",
+            "quantity_type": "conditional_correlation_dimension",
+            "unit": "dimensionless",
+            "shared_source": "D2_PLATEAU",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "InformationD1": {
+            "historical_class": "C2",
+            "h8_class": "C3",
+            "quantity_type": "embedding_entropy_box_slope_proxy",
+            "unit": "dimensionless",
+            "shared_source": "INFO_D1",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "TwoNN": {
+            "historical_class": "C2",
+            "h8_class": "C3",
+            "quantity_type": "conditional_local_intrinsic_dimension",
+            "unit": "dimensionless",
+            "shared_source": "LOCAL_RADIUS",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "VisibilityGraph": {
+            "historical_class": "C2",
+            "h8_class": "C3",
+            "quantity_type": "degree_tail_exponent_proxy",
+            "unit": "dimensionless",
+            "shared_source": "VISIBILITY",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "FisherInfo": {
+            "historical_class": "C2",
+            "h8_class": "C3",
+            "quantity_type": "histogram_fisher_proxy",
+            "unit": "dimensionless",
+            "shared_source": "HISTOGRAM_FISHER",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "LevinaBickel": {
+            "historical_class": "C3",
+            "h8_class": "C5",
+            "quantity_type": "conditional_local_intrinsic_dimension",
+            "unit": "dimensionless",
+            "shared_source": "LOCAL_RADIUS",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "PCAIntrinsic95": {
+            "historical_class": "C3",
+            "h8_class": "C5",
+            "quantity_type": "component_count_at_95pct",
+            "unit": "components",
+            "shared_source": "PCA",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "LocalPCA": {
+            "historical_class": "C3",
+            "h8_class": "C5",
+            "quantity_type": "median_local_component_count",
+            "unit": "components",
+            "shared_source": "PCA",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "GraphDimension": {
+            "historical_class": "C3",
+            "h8_class": "C5",
+            "quantity_type": "graph_neighborhood_slope_proxy",
+            "unit": "dimensionless",
+            "shared_source": "GRAPH",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "MFA_Dim": {
+            "historical_class": "C3",
+            "h8_class": "C5",
+            "quantity_type": "partitioned_component_count",
+            "unit": "components",
+            "shared_source": "PCA",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "LZ76_Witness": {
+            "historical_class": "C3",
+            "h8_class": "C5",
+            "quantity_type": "normalized_binary_dictionary_complexity",
+            "unit": "dimensionless",
+            "shared_source": "LZ76",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "SpectralBeta": {
+            "historical_class": "C4",
+            "h8_class": "C6",
+            "quantity_type": "spectral_slope_exponent",
+            "unit": "dimensionless",
+            "shared_source": "SPECTRAL_FIT",
+            "algebraic_dependence": [
+              "SpectralDimensionBruteInfo = (5 − SpectralBeta)/2"
+            ],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "SpectralR2": {
+            "historical_class": "C4",
+            "h8_class": "C6",
+            "quantity_type": "spectral_fit_quality",
+            "unit": "dimensionless",
+            "shared_source": "SPECTRAL_FIT",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "SpectralDimension": {
+            "historical_class": "C4",
+            "h8_class": "C6",
+            "quantity_type": "conditional_fBm_spectral_dimension_proxy",
+            "unit": "dimensionless",
+            "shared_source": "SPECTRAL_FIT",
+            "algebraic_dependence": [
+              "SpectralDimensionBruteInfo identique si porte powerlaw applicable"
+            ],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "SpectralDimensionBruteInfo": {
+            "historical_class": "C4",
+            "h8_class": "C6",
+            "quantity_type": "algebraic_spectral_transform_not_physical",
+            "unit": "dimensionless",
+            "shared_source": "SPECTRAL_FIT",
+            "algebraic_dependence": [
+              "(5 − SpectralBeta)/2 exactement"
+            ],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "SpectralRegime": {
+            "historical_class": "C4",
+            "h8_class": "C6",
+            "quantity_type": "spectral_fit_category",
+            "unit": "categorical",
+            "shared_source": "SPECTRAL_FIT",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "Hurst": {
+            "historical_class": "C4",
+            "h8_class": "C6",
+            "quantity_type": "conditional_memory_exponent",
+            "unit": "dimensionless",
+            "shared_source": "DFA_OR_RS",
+            "algebraic_dependence": [
+              "2 − DFA_Dim si DFA disponible; sinon repli HurstRS_Raw"
+            ],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "HurstRS_Raw": {
+            "historical_class": "C4",
+            "h8_class": "C6",
+            "quantity_type": "rescaled_range_exponent",
+            "unit": "dimensionless",
+            "shared_source": "RS",
+            "algebraic_dependence": [
+              "repli de Hurst seulement si DFA indisponible"
+            ],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "SampleEn": {
+            "historical_class": "C4",
+            "h8_class": "C6",
+            "quantity_type": "sample_entropy",
+            "unit": "nats",
+            "shared_source": "SAMPLE_ENTROPY",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "MaxLyapunov": {
+            "historical_class": "C4",
+            "h8_class": "C6",
+            "quantity_type": "local_log_separation_slope_proxy",
+            "unit": "per_sample_step",
+            "shared_source": "LYAPUNOV",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "MultifractalDeltaAlpha": {
+            "historical_class": "C4",
+            "h8_class": "C6",
+            "quantity_type": "mfdfa_width_proxy",
+            "unit": "dimensionless",
+            "shared_source": "MFDFA_FIT",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          },
+          "SingularityFmax": {
+            "historical_class": "C4",
+            "h8_class": "C6",
+            "quantity_type": "mfdfa_peak_proxy",
+            "unit": "dimensionless",
+            "shared_source": "MFDFA_FIT",
+            "algebraic_dependence": [],
+            "physical_dimension_certified": false,
+            "physical_regime_certified": false,
+            "independent_evidence_established": false
+          }
+        },
+        "historical_class_fields": {
+          "C1": [
+            "Higuchi",
+            "Katz",
+            "Petrosian",
+            "Sevcik",
+            "BoxCounting",
+            "DFA_Dim",
+            "PermutationEntropy"
+          ],
+          "C2": [
+            "CorrelationD2",
+            "InformationD1",
+            "TwoNN",
+            "VisibilityGraph",
+            "FisherInfo"
+          ],
+          "C3": [
+            "LevinaBickel",
+            "PCAIntrinsic95",
+            "LocalPCA",
+            "GraphDimension",
+            "MFA_Dim",
+            "LZ76_Witness"
+          ],
+          "C4": [
+            "SpectralBeta",
+            "SpectralR2",
+            "SpectralDimension",
+            "SpectralDimensionBruteInfo",
+            "SpectralRegime",
+            "Hurst",
+            "HurstRS_Raw",
+            "SampleEn",
+            "MaxLyapunov",
+            "MultifractalDeltaAlpha",
+            "SingularityFmax"
+          ]
+        },
+        "h8_theory_reference_sha256": "fa9cbe7335756a5254224856b635ed9669d920434337c69d8fd8b3c3b0e01e5f",
+        "status": "CANDIDATE_MAP_NOT_VALIDATED_PHYSICAL_TAXONOMY",
+        "C7_C8": "TRANSVERSE_TO_ALL_29_FIELDS",
+        "ordering": "NON_EXCLUSIVE_NON_LINEAR_NO_IMPOSED_SEQUENCE"
+      },
+      "scope": "descriptive six axes plus two qualifications; no universal null or physical law",
+      "old_routes_preserved": true,
+      "embedding_dimension_check": {
+        "fields": [
+          "TwoNN",
+          "LevinaBickel"
+        ],
+        "scope": "Numeric comparison to actual constructed embedding coordinate count; not inferred physical dimension or effective rank",
+        "excess": "Diagnostic only: raw values, original statuses, profiles, null computations and registry preserved",
+        "automatic_reference_or_clipping": false,
+        "uncertainty_calibrated": false
+      },
+      "optional_svg_export": {
+        "flag": "--figures-dir",
+        "schema": "tlog-h8-svg-v1",
+        "scope": "read-only SVG pages and manifest, no additional numerical computation or physical claim",
+        "directory": "explicit new directory; individual files exclusive; manifest last",
+        "dependency": "stdlib only",
+        "limits": "150 pages, 32 MiB total SVG"
+      },
+      "optional_multiflux_contract": {
+        "schema": "tlog-h8-multiflux-v1",
+        "scope": "exact declared common prefix, explicit axis/target/control/flux roles, H8 role reports and signed scale profiles",
+        "no_automatic_dimension_or_reference": true,
+        "C7": "role nulls, joint multiplicity, no calibrated pair-profile test",
+        "C8": "declared numerical support only"
+      },
+      "optional_observability": {
+        "schema": "tlog-h8-observability-v1",
+        "scope": "optional conditional metrology; external declarations and report-only response atlas; no physical or causal certification",
+        "requires_explicit_cutoff": true,
+        "components": [
+          "envelope",
+          "reference",
+          "atlas",
+          "inverse_catalog",
+          "reference_frame",
+          "response_fluctuation"
+        ],
+        "response_fluctuation": {
+          "schema": "tlog-h8-response-fluctuation-v1",
+          "scope": "declared finite symmetric OU, independent response and fluctuation outer bounds",
+          "no_physical_certification": true
+        },
+        "reference_frame": {
+          "schema": "tlog-h8-reference-frame-v1",
+          "scope": "Declared C8 frame and metric lineage only, C9/C10 candidate roles",
+          "no_transform": true,
+          "no_rank_inference": true,
+          "neighbor_fields": [
+            "TwoNN",
+            "LevinaBickel"
+          ]
+        },
+        "C8": "external bound provenance and availability declared, not independently verified",
+        "C7": "no new null or calibrated uncertainty",
+        "no_automatic_dimension_or_reference": true
+      },
+      "optional_scale_contract": {
+        "schema": "tlog-h8-scale-v1",
+        "scope": "declared external Q/reference, nested common-end past windows, signed logarithmic segments",
+        "numerics": "stable logs of exact decoded ratios; rounded axis spans cannot witness exact equality",
+        "no_automatic_dimension_or_reference": true,
+        "C7": "external scale path not calibrated",
+        "C8": "declared numerical support only"
+      }
+    },
+    "finite_inverse_catalog": {
+      "entrypoints": [
+        "--inverse-catalog",
+        "--h8 observability.inverse_catalog"
+      ],
+      "schema": "tlog-finite-inverse-v1",
+      "scope": "Finite rectangular declared reference catalog; exact simultaneous coordinate intersection; unknown retains unresolved candidates",
+      "questions": "Explicit projections of the same complete not-excluded set",
+      "mc_diagnostic": "Seeded finite pseudo-random subset; exact enumeration never pruned",
+      "uncertainty_contract": {
+        "schema": "tlog-finite-inverse-uncertainty-v1",
+        "scope": "exact finite hypothesis box intersection/containment under declared metadata",
+        "instrument_and_statistical_bounds_distinct": true,
+        "class_union_coverage_inferred": false,
+        "automatic_widening": false,
+        "coordinate_check_limit": 16384
+      },
+      "class_mc": {
+        "schema": "tlog-class-mc-v1",
+        "scope": "Declared C1-C6 class combinations across views, roles, scales and questions",
+        "sampling": "uniform finite catalog rows with replacement; exact comparator",
+        "no_physical_probability": true,
+        "no_causal_effect_estimated": true,
+        "nulls_separate": true,
+        "max_queries": 16,
+        "max_draws": 16384
+      },
+      "optional_certificate_contract": {
+        "schema": "tlog-finite-inverse-certificate-v1",
+        "scope": "DECLARED_FINITE_RECTANGULAR_CATALOG_ONLY",
+        "fidelity": [
+          "robust_exact",
+          "fast_outer_envelope",
+          "unexamined"
+        ],
+        "joint_cartesian_feasibility_declaration_required": true,
+        "logical_certificates_only": true,
+        "physical_or_causal_certification": false,
+        "question_projection_slots": 131072,
+        "monte_carlo_excludes_nothing": true
+      },
+      "limits": {
+        "hypotheses": 16384,
+        "coordinates": 128,
+        "views": 16,
+        "questions": 16,
+        "prediction_cells": 262144,
+        "view_coordinate_checks": 1000000,
+        "candidate_view_rows": 131072,
+        "question_projection_slots": 262144,
+        "acquisition_pair_checks": 1000000
+      },
+      "posterior_probability": "NOT_ESTIMATED",
+      "physical_qualification": "NOT_ESTABLISHED"
+    },
+    "s90_relative_axis_support": {
+      "entrypoints": [
+        "--s19-axis"
+      ],
+      "meaning": "Exact integer/decimal relative coordinate differences; decoded float precision only; reject nonrepresentable metadata",
+      "qualification": "NUMERICAL_ONLY_CALLER_COMMON_COORDINATE_SYSTEM_REQUIRED",
+      "unit_conversion": "NOT_PERFORMED",
+      "physical_and_causal_qualification": "NOT_ESTABLISHED"
+    },
+    "s61_contract": {
+      "prospective": "Explicit exclusive source-slot cutoff before any numeric conversion or preprocessing; retrospective mode remains separate.",
+      "theiler": "Optional explicit sample or declared-time exclusion; isolated exploratory field variants, never injected into historical aggregate verdicts.",
+      "separation": "Mergeable central moments; unchanged historical floor and zero-sentinel aggregation policy, explicit numerical status and observed/null provenance.",
+      "physical_qualification": "NOT_ESTABLISHED",
+      "causal_qualification": "NOT_ESTABLISHED"
+    },
+    "s80_unordered_geometry": {
+      "entrypoints": [
+        "--s80-f3-cloud"
+      ],
+      "functions": [
+        "s80_f3_cloud_detail"
+      ],
+      "meaning": "Explicit unordered, canonical multiset, no temporal exclusion; descriptive only; S68 chronological F3 preserved"
+    },
+    "controlled_preprocessing": {
+      "entrypoints": [
+        "--detrend"
+      ],
+      "functions": [
+        "detrend_series",
+        "detrend_request"
+      ],
+      "meaning": "explicit optional affine trend/residual with original slots, past-only or retrospective; no physical diagnosis",
+      "nulls": "user-supplied transforms only; no calibrated p-value"
+    },
+    "conditional_flow_calibration": {
+      "entrypoints": [
+        "--calibrate-flow"
+      ],
+      "functions": [
+        "calibrate_scalar_flow"
+      ],
+      "meaning": "positive measured coupling and independently declared D anchors; train-only fit plus held-out declared criteria; not a universal law",
+      "physical_qualification": "NOT_ESTABLISHED",
+      "automatic_chaining": false
+    },
+    "registered_routes": [
+      "--analyze",
+      "--blackbox",
+      "--calibrate-flow",
+      "--detrend",
+      "--f3",
+      "--h8",
+      "--inverse-catalog",
+      "--loupe",
+      "--multiaxis",
+      "--periodic-exploratory",
+      "--prospective",
+      "--qualified-battery",
+      "--qualified-growth",
+      "--s55-axis",
+      "--s55-spectrum",
+      "--s57-multiflux",
+      "--s80-f3-cloud"
+    ],
+    "registered_extension_tests": [
+      "S110_conditional_observability",
+      "S116_embedding_dimension_check",
+      "S117_finite_inverse_catalog",
+      "S120_conditional_inverse_certificates",
+      "S124_reference_frame_contract",
+      "S125_class_multi_question_mc",
+      "S127_declared_uncertainty_boxes",
+      "S130_response_fluctuation",
+      "S46_integration",
+      "S47_LB_model_guard",
+      "S51_D1_grid_metadata",
+      "S55_additive_contract",
+      "S57_multiflux",
+      "S57_qualification",
+      "S61_prospective",
+      "S61_stable_separation",
+      "S62_D2_original_slots",
+      "S62_qualified_separation",
+      "S80_unordered_geometry",
+      "S89_declared_joint_support",
+      "S90_relative_axis_support",
+      "S91_h8_primary_analysis",
+      "S94_declared_scale_contract",
+      "S95_joint_h8_contract",
+      "V33_conditional_flow_calibration",
+      "V33_controlled_preprocessing"
+    ],
+    "scientific_campaigns": "separate archives only; no campaign payload or results integrated"
+  },
+  "observation_qualification": "Strict native CLI only; programmatic native loaders unchanged; metadata and support separate",
+  "boundary": "One formatted modern source; 07B archived, not loaded. S61 separation/prospectivity and S62 corrected F3 D2 support; opt-in qualified separation; native/F3 remain distinct; S80 unordered cloud opt-in; scientific campaigns separate."
+}

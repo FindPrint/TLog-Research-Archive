@@ -1,0 +1,29 @@
+{
+  "scope": "Software and arithmetic assertions overlap; not independent scientific trials",
+  "candidate": "V3.6.5 only software qualification",
+  "candidate_sha256": "a5dcc2ec8caac7b99e383d6e70b168e8bbde14208114178bf6bfe500ca612ce4",
+  "parent_sha256": "d78ab009da529acaa4314c6780284ee75a9424d6ebd9e9b67fb5fefc3f39a83d",
+  "checks": {
+    "A": 18203,
+    "B": 129192,
+    "C": 551084,
+    "D": 132,
+    "E_external": 3679,
+    "E_regression_S127": 1910,
+    "E_integrated_all": 382,
+    "F_generation": 17672,
+    "F_independent": 41444,
+    "review_AF": 50657,
+    "review_AF_guard_R1": 15,
+    "review_B": 170,
+    "review_C": 132534,
+    "review_D": 1332,
+    "review_E": 2023
+  },
+  "total": 950429,
+  "unified_tests": 333,
+  "full_tests": 382,
+  "published_29_count": 29,
+  "original_theory_unchanged": true,
+  "physical_qualification": "NOT_ESTABLISHED"
+}

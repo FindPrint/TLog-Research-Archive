@@ -1,0 +1,50 @@
+{
+  "S130_A_Conditional_Reference_Private.zip": {
+    "CRC_OK": true,
+    "bytes": 797277,
+    "manifest_payloads": 24,
+    "members": 25,
+    "sha256": "65fb511582a146cfa7b4edc459accaca44b33ca3fc08d819021b05e9adac5714"
+  },
+  "S130_A_Conditional_Reference_Public.zip": {
+    "CRC_OK": true,
+    "bytes": 406229,
+    "manifest_payloads": 15,
+    "members": 16,
+    "sha256": "d394bf9c6ad1bfc3bb6472eb9e3326a7dcb7fded8a8b4af40077e6143783351d"
+  },
+  "guard_cases": {
+    "G_delta_mismatch": {
+      "prediction": [
+        0.61468856039266,
+        1.381244500636237
+      ],
+      "status": "PASS_DECLARED_SUPPORT"
+    },
+    "Q_scales_below_tail_support": {
+      "prediction": [
+        0.9778688133830502,
+        1.0233367500565222
+      ],
+      "status": "PASS_DECLARED_SUPPORT"
+    },
+    "axis_changed_K": {
+      "prediction": [
+        0.9778688133830473,
+        1.0233367500565196
+      ],
+      "status": "PASS_DECLARED_SUPPORT"
+    },
+    "malformed_Q_list": {
+      "exception": "AttributeError",
+      "message": "'list' object has no attribute 'get'"
+    },
+    "nominal": {
+      "prediction": [
+        0.9778688133830502,
+        1.0233367500565222
+      ],
+      "status": "PASS_DECLARED_SUPPORT"
+    }
+  }
+}

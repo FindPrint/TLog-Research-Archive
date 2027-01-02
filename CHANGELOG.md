@@ -1,3 +1,7 @@
+# S130 — 2 janvier 2027
+
+S130 introduit un instrument conditionnel de comparaison réponse–fluctuations : la référence d'un moment spectral dépend du transport et de l'excitation (R_q=(q+1)a−β). Les oppositions de signes dépendent du retard et de l'oscillation ; acquisition complémentaire prometteuse, pas d'avantage universel des 29 ni du MC. Validation murine locale sans gain conjoint. V3.6.5 candidate logicielle optionnelle, 382/382 tests intégrés et 333/333 unifiés, théorie/registre historiques conservés. [Rapport S130](research/S130/README_S130.md) · [Archives](research/S130/ASSETS.md).
+
 # S129 — 2 janvier 2027
 
 S129 distingue l’échelle physique, le retour spectral et la dimension instrumentale. Ising D2–D5 : trois portes confirmatoires refusées malgré des tendances logarithmiques descriptives en D4. Les graphes et transports qualifiés démontrent une frontière conditionnelle du premier moment à d_s=4, pas une dimension géométrique universelle. Les 29 estimateurs, familles et acquisitions sont examinés avec correction conservée d’un artefact de périodicité. Les ponts réponse/fluctuation sont conditionnels et le test externe Lee–Yang est rétrospectif. V3.6.4 inchangée. [Rapport S129](research/S129/README_S129.md) · [Archives](research/S129/ASSETS.md).
