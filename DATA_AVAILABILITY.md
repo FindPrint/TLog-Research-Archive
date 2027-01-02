@@ -1,3 +1,7 @@
+# S133 — disponibilité
+
+A/C/D/E : constructions mathématiques et simulations originales. B : cinq acquisitions réelles de Weeks et al., Science 2000, DOI 10.1126/science.287.5453.627 ; exclusivement provenance, scripts et agrégats. Aucun brut ou résultat individuel tiers dans les deux archives. Les données de source se récupèrent directement auprès des auteurs; les calculs synthétiques détaillés sont conservés; NIST E : qualification documentaire seulement, ZIP indisponible HTTP503. [Rapport S133](research/S133/README_S133.md) · [Archives](research/S133/ASSETS.md).
+
 # S132 — disponibilité
 
 A/B/C/E/F : simulations et constructions mathématiques originales. D/D2 : trajectoires colloïdales de Fares et al. PNAS 2024, DOI10.1073/pnas.2411956121, dépôt auteur MIT ; uniquement provenance, scripts et agrégats, aucune trajectoire brute ni sortie individuelle dans les deux archives. G : métadonnées de littérature primaire uniquement. [Rapport S132](research/S132/README_S132.md) · [Archives](research/S132/ASSETS.md).

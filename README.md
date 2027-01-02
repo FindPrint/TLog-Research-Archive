@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.6 (S132, portée métrologique déclarative, non promue physiquement). Dernière campagne calculée : S132 (atlas des références conditionnelles). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.6 (S132, portée métrologique déclarative, non promue physiquement). Dernière campagne calculée : S133 (marginalité conditionnelle et mesure physique). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **V3.6.6 candidate logicielle actuelle (S132) :** [Télécharger le .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s132-conditional-reference-atlas-evidence/TLog_V3_6_6_Universel_Candidate.py) · [Rapport S132](research/S132/README_S132.md).
 
@@ -18,6 +18,10 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S133 — Marginalité conditionnelle et mesure physique
+
+S133 établit des bornes de localisation du retour et du rapport de moments, ainsi que les inversions dues aux fenêtres spectrales. Sur de nouvelles acquisitions colloïdales réelles 3D, aucun profil réservé ne satisfait la qualification de marginalité. Les bancs des 29 estimateurs et 63 combinaisons distinguent acquisition complémentaire et redondance, et explicitent les limites des MC. Le monolithe V3.6.6 demeure inchangé. [Rapport S133](research/S133/README_S133.md) · [Archives](research/S133/ASSETS.md).
 
 ## S132 — Atlas des références conditionnelles
 

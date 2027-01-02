@@ -1,0 +1,60 @@
+{
+  "assertions": 49666,
+  "checks": {
+    "aggregate_counts": 1,
+    "complete_cartesian_grid": 1,
+    "examples": 8,
+    "full_scale": 252,
+    "independent_band": 10080,
+    "independent_log_ratio": 5040,
+    "lower_bound": 4032,
+    "lower_monotonic": 3780,
+    "manifest": 8,
+    "manifest_scope": 1,
+    "only_high_cut": 1260,
+    "only_low_cut": 1008,
+    "protocol_hash": 1,
+    "replay_exact": 1,
+    "row_count": 1,
+    "sign_threshold": 5040,
+    "theoretical_exponent": 5040,
+    "unique_grid": 5040,
+    "upper_bound": 5040,
+    "upper_monotonic": 4032
+  },
+  "counts": {
+    "both": {
+      "concordant": 2106,
+      "false_marginal": 21,
+      "masked_marginal": 358,
+      "n": 3024,
+      "opposite": 539
+    },
+    "full": {
+      "concordant": 252,
+      "false_marginal": 0,
+      "masked_marginal": 0,
+      "n": 252,
+      "opposite": 0
+    },
+    "high_only": {
+      "concordant": 837,
+      "false_marginal": 3,
+      "masked_marginal": 60,
+      "n": 1008,
+      "opposite": 108
+    },
+    "low_only": {
+      "concordant": 641,
+      "false_marginal": 3,
+      "masked_marginal": 57,
+      "n": 756,
+      "opposite": 55
+    }
+  },
+  "distinct_independent_integrals": 5600,
+  "max_full_band_exponent_error": 2.220446049250313e-16,
+  "max_log2_slope_error": 2.5943647230519673e-10,
+  "max_relative_band_error": 1.798447384996004e-10,
+  "scope": "Full synthetic grid with quadrature in transformed rate and dimensionless time; mathematical conditional result; source physical data not retrieved or reanalysed."
+}
