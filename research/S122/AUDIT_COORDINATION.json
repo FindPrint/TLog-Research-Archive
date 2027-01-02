@@ -1,0 +1,104 @@
+{
+  "cross_audit": {
+    "B_schema_and_representative": 266784,
+    "general": 154265,
+    "scope": "independent readings and spot replays; no full independent model refit"
+  },
+  "frozen_core": {
+    "sha256": "b965636e249a198dde78e9c6182f468d920836d666207fdd7279ecf3dda13732",
+    "version": "V3.6.1"
+  },
+  "parent": "ea5aff7098dfc55becb13383ec27eee69d73bbb1",
+  "root": {
+    "cadence": {
+      "assertions": 34932,
+      "exact_replay": true
+    },
+    "figure_replay": true,
+    "joint": {
+      "assertions": 38062,
+      "exact_replay": true
+    }
+  },
+  "scope": "S122 experimental and exact checks; no universal 4, physical causal certification, or new monolith",
+  "volets": {
+    "A": {
+      "archives": [
+        {
+          "members": 10,
+          "name": "S122_A_Rare_Resolved_Metrology_Public.zip",
+          "sha256": "be1b49712053ada7d839b20a8cdcab045777c5627f5258098ae4d23d2907ae3d",
+          "size": 24643
+        }
+      ],
+      "audit": "A/public/audit.json",
+      "audit_sha256": "31ec93cb7bd26c257d13b00ae106f687840be6a1f8e0fa42ee8703b817061946"
+    },
+    "B": {
+      "archives": [
+        {
+          "members": 20,
+          "name": "S122_B_Oriented_Markov_Private.zip",
+          "sha256": "01db2264e2600fce6102244cc1269dc17d15b072bc385785a732ffcbf6ddca75",
+          "size": 3743983
+        },
+        {
+          "members": 20,
+          "name": "S122_B_Oriented_Markov_Public.zip",
+          "sha256": "01db2264e2600fce6102244cc1269dc17d15b072bc385785a732ffcbf6ddca75",
+          "size": 3743983
+        }
+      ],
+      "audit": "B/public/audit.json",
+      "audit_sha256": "6d3fe822e7686b055c4e937ea1bf160909d114f00ccaeebd4e14a277d7753d21"
+    },
+    "C": {
+      "archives": [
+        {
+          "members": 32,
+          "name": "S122_C_Markov_Inverse_Private.zip",
+          "sha256": "ab8f477c80dd6d02d843715514999094173659a089dde2a1dae704f00f307f3e",
+          "size": 400105
+        },
+        {
+          "members": 19,
+          "name": "S122_C_Markov_Inverse_Public.zip",
+          "sha256": "0a9bd6864fcabb88d51d405bed7c969c2cf79c87c6443777021c3419ef97578c",
+          "size": 35773
+        }
+      ],
+      "audit": "C/public/audit.json",
+      "audit_sha256": "f32ea10b2d4a0d6b2191f6b99ce66ca3d25be98fd1f46366eb2c3fc8b52b4580"
+    },
+    "D": {
+      "archives": [
+        {
+          "members": 5,
+          "name": "S122_D_Independent_Membrane_Trajectories_Backup.zip",
+          "sha256": "d007426d96dcdcec8cf35638f83972b94fb56fa42f9548639c21d0afe71cca9f",
+          "size": 172848
+        },
+        {
+          "members": 9,
+          "name": "S122_D_Independent_Membrane_Trajectories_Public.zip",
+          "sha256": "d2c04724982f3b28896ca4a01496157908960e93d44634cfc347b9ea18fc0af6",
+          "size": 93955
+        }
+      ],
+      "audit": "D/public/replay_verification.json",
+      "audit_sha256": "69fd2a25fbc449def975d1074e43491045ae1d28f66eca244024dea5cb77123a"
+    },
+    "DX": {
+      "archives": [
+        {
+          "members": 7,
+          "name": "S122_DX_Signed_Drift_Exploratory_Public.zip",
+          "sha256": "ef4fc7d1adb296a2720dbc4fb78bbcaa7da6eeb3ba0252b58984bef28b3412a2",
+          "size": 13476
+        }
+      ],
+      "audit": "DX/public/replay_verification.json",
+      "audit_sha256": "cdc094429d97c09d65f9a9ebf27829263abc3b1e21ae6a39960df784079fcbf4"
+    }
+  }
+}

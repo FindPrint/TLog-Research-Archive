@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "IQR_independent": 3,
+    "actual_F3_field_recomputed": 290,
+    "context_metric": 424,
+    "distinct_constant_below_resolution": 384,
+    "group_bootstrap_recomputed": 6,
+    "group_split_prevalence": 48,
+    "measurement_status_recomputed": 384,
+    "model_metrics": 106,
+    "raw_SD_recomputed": 768,
+    "rule_abstention_recomputed": 4
+  },
+  "raw_sha256": "013bb4fe951a2430e3bb6c96a50d34efc82ff20d183190fb605cb1b3ef1fd0cc",
+  "scope": "independent measurement, group scores, bootstrap and representative F3 checks, no refitting"
+}

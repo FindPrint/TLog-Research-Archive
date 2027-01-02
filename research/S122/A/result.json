@@ -1,0 +1,3898 @@
+{
+  "DEV_iqr": {
+    "constant": 0.0,
+    "q_old": 0.0,
+    "tiny": 0.0
+  },
+  "DEV_qualified_rare_support_groups": {
+    "0.0": 24,
+    "1.0": 24
+  },
+  "batteries": 768,
+  "choices_CAL_only": {
+    "ET": {
+      "all_CAL": {
+        "BASE": 0.02769432662619358,
+        "BASE29": 0.03725503642302552,
+        "C9_CATEGORY": 0.0,
+        "C9_Q": 0.0,
+        "C9_Q29": 0.0,
+        "FAM_C2": 0.0,
+        "FAM_C2+C3": 0.0,
+        "FAM_C2+C3+C5": 0.0,
+        "FAM_C2+C3+C5+C6": 0.0,
+        "FAM_C2+C3+C6": 0.0,
+        "FAM_C2+C5": 0.0,
+        "FAM_C2+C5+C6": 0.0,
+        "FAM_C2+C6": 0.0,
+        "FAM_C3": 0.0,
+        "FAM_C3+C5": 0.0,
+        "FAM_C3+C5+C6": 0.0,
+        "FAM_C3+C6": 0.0,
+        "FAM_C5": 0.0,
+        "FAM_C5+C6": 0.0,
+        "FAM_C6": 0.0,
+        "IND_BoxCounting": 0.0,
+        "IND_CorrelationD2": 0.0,
+        "IND_DFA_Dim": 0.0,
+        "IND_FisherInfo": 0.0,
+        "IND_GraphDimension": 0.0,
+        "IND_Higuchi": 0.0,
+        "IND_Hurst": 0.0,
+        "IND_HurstRS_Raw": 0.0,
+        "IND_InformationD1": 0.0,
+        "IND_Katz": 0.0,
+        "IND_LZ76_Witness": 0.0,
+        "IND_LevinaBickel": 0.0,
+        "IND_LocalPCA": 0.0,
+        "IND_MFA_Dim": 0.0,
+        "IND_MaxLyapunov": 0.0,
+        "IND_MultifractalDeltaAlpha": 0.0,
+        "IND_PCAIntrinsic95": 0.0,
+        "IND_PermutationEntropy": 0.0,
+        "IND_Petrosian": 0.0,
+        "IND_SampleEn": 0.0,
+        "IND_Sevcik": 0.0,
+        "IND_SingularityFmax": 0.0,
+        "IND_SpectralBeta": 0.0,
+        "IND_SpectralDimension": 0.0,
+        "IND_SpectralDimensionBruteInfo": 0.0,
+        "IND_SpectralR2": 0.0,
+        "IND_SpectralRegime": 0.0,
+        "IND_TwoNN": 0.0,
+        "IND_VisibilityGraph": 0.0,
+        "OLD_Q": 0.02769432662619358,
+        "OLD_Q29": 0.03725503642302552,
+        "RAW_UNCALIBRATED": 0.026590799689104407,
+        "SIGNED": 0.0,
+        "TREE_RAW": 0.0
+      },
+      "selected": "FAM_C2"
+    },
+    "LR": {
+      "all_CAL": {
+        "BASE": 0.04246813076494193,
+        "BASE29": 0.04634714345847348,
+        "C9_CATEGORY": 0.02394183708244027,
+        "C9_Q": 0.03131442873503639,
+        "C9_Q29": 0.0380191639940906,
+        "FAM_C2": 0.032315303769958795,
+        "FAM_C2+C3": 0.03487610306458984,
+        "FAM_C2+C3+C5": 0.03794813234710511,
+        "FAM_C2+C3+C5+C6": 0.0380191639940906,
+        "FAM_C2+C3+C6": 0.035779190213840704,
+        "FAM_C2+C5": 0.03678782185701211,
+        "FAM_C2+C5+C6": 0.036215862403787845,
+        "FAM_C2+C6": 0.03302473992307966,
+        "FAM_C3": 0.03463614483165684,
+        "FAM_C3+C5": 0.03812737277612958,
+        "FAM_C3+C5+C6": 0.03779909502000049,
+        "FAM_C3+C6": 0.03522934124073227,
+        "FAM_C5": 0.036419737606359685,
+        "FAM_C5+C6": 0.03554654474224658,
+        "FAM_C6": 0.0317910212871057,
+        "IND_BoxCounting": 0.03187583015407388,
+        "IND_CorrelationD2": 0.03330904082024194,
+        "IND_DFA_Dim": 0.030488290467332146,
+        "IND_FisherInfo": 0.0323076025998103,
+        "IND_GraphDimension": 0.03236407716179165,
+        "IND_Higuchi": 0.03268992640121296,
+        "IND_Hurst": 0.03048829046733215,
+        "IND_HurstRS_Raw": 0.03258040928242135,
+        "IND_InformationD1": 0.03243172604704203,
+        "IND_Katz": 0.03070280328014116,
+        "IND_LZ76_Witness": 0.03182149585073033,
+        "IND_LevinaBickel": 0.032416443197694725,
+        "IND_LocalPCA": 0.032072532567536144,
+        "IND_MFA_Dim": 0.03177492431869848,
+        "IND_MaxLyapunov": 0.032514849368817364,
+        "IND_MultifractalDeltaAlpha": 0.02946704363538065,
+        "IND_PCAIntrinsic95": 0.032059951588685506,
+        "IND_PermutationEntropy": 0.03032182785998895,
+        "IND_Petrosian": 0.03172884603620196,
+        "IND_SampleEn": 0.033078138235630744,
+        "IND_Sevcik": 0.031762159266509916,
+        "IND_SingularityFmax": 0.0314655631517871,
+        "IND_SpectralBeta": 0.030170558910775594,
+        "IND_SpectralDimension": 0.03151192370434699,
+        "IND_SpectralDimensionBruteInfo": 0.030170558910775587,
+        "IND_SpectralR2": 0.03081162584905242,
+        "IND_SpectralRegime": 0.0315714126467445,
+        "IND_TwoNN": 0.03204949856081728,
+        "IND_VisibilityGraph": 0.030477210763807567,
+        "OLD_Q": 0.04246813076494193,
+        "OLD_Q29": 0.04634714345847348,
+        "SIGNED": 0.04004099906634641
+      },
+      "selected": "IND_MultifractalDeltaAlpha"
+    }
+  },
+  "core_sha256": "b965636e249a198dde78e9c6182f468d920836d666207fdd7279ecf3dda13732",
+  "counts": {
+    "affine_unit_intervention": 288,
+    "declared_calibration_exact": 288,
+    "large_offset_refusal": 384,
+    "missing_refusal": 48,
+    "quantization_refusal": 48
+  },
+  "dev_groups": 24,
+  "held_groups": 24,
+  "held_status_counts": {
+    "bias": {
+      "resolved_rare_level": 48
+    },
+    "missing": {
+      "support_missing": 48
+    },
+    "nominal": {
+      "resolved_rare_level": 48
+    },
+    "quantized": {
+      "resolution_inadequate": 48
+    }
+  },
+  "identity_checks": {
+    "Hurst__DFA_Dim": {
+      "pass": 768
+    },
+    "SpectralDimensionBruteInfo__SpectralBeta": {
+      "pass": 768
+    },
+    "SpectralDimension__SpectralDimensionBruteInfo": {
+      "not_jointly_available": 760,
+      "pass": 8
+    }
+  },
+  "identity_max_error": {
+    "Hurst__DFA_Dim": 0.0,
+    "SpectralDimensionBruteInfo__SpectralBeta": 0.0,
+    "SpectralDimension__SpectralDimensionBruteInfo": 0.0
+  },
+  "model_results": {
+    "BASE29|ET": {
+      "accuracy": 0.7708333333333334,
+      "brier": 0.17102254505690895,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3541666666666667,
+          "brier": 0.4549819024508012
+        },
+        "missing": {
+          "accuracy": 0.9375,
+          "brier": 0.051880104165538954
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.08837033339148255
+        },
+        "quantized": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.08885784021981309
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 67,
+        "unavailable": []
+      }
+    },
+    "BASE29|LR": {
+      "accuracy": 0.734375,
+      "brier": 0.18018583037277594,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.4166666666666667,
+          "brier": 0.387603549916193
+        },
+        "missing": {
+          "accuracy": 0.875,
+          "brier": 0.08000070939559502
+        },
+        "nominal": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.11897101960585477
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.13416804257346113
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 67,
+        "unavailable": []
+      }
+    },
+    "BASE|ET": {
+      "accuracy": 0.7708333333333334,
+      "brier": 0.17910788304305067,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3333333333333333,
+          "brier": 0.5059665139623583
+        },
+        "missing": {
+          "accuracy": 0.9375,
+          "brier": 0.04562094211378063
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.08217772488274667
+        },
+        "quantized": {
+          "accuracy": 0.9166666666666666,
+          "brier": 0.08266635121331718
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 12,
+        "unavailable": []
+      }
+    },
+    "BASE|LR": {
+      "accuracy": 0.75,
+      "brier": 0.1653198185611137,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.4791666666666667,
+          "brier": 0.3858323502529482
+        },
+        "missing": {
+          "accuracy": 0.875,
+          "brier": 0.06742356232772269
+        },
+        "nominal": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.1001960438463939
+        },
+        "quantized": {
+          "accuracy": 0.8125,
+          "brier": 0.10782731781738981
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 12,
+        "unavailable": []
+      }
+    },
+    "C9_CATEGORY|ET": {
+      "accuracy": 0.625,
+      "brier": 0.3594292534722223,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.2188585069444445
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.2188585069444445
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 12,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "C9_CATEGORY|LR": {
+      "accuracy": 0.7083333333333334,
+      "brier": 0.18662823763560246,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.25,
+          "brier": 0.5062774908892957
+        },
+        "missing": {
+          "accuracy": 0.875,
+          "brier": 0.07447660195576723
+        },
+        "nominal": {
+          "accuracy": 0.9166666666666666,
+          "brier": 0.055901595349448996
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.10985726234789785
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 12,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "C9_Q29|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 67,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "C9_Q29|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.1972206772220834,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3958333333333333,
+          "brier": 0.43553851238584107
+        },
+        "missing": {
+          "accuracy": 0.8125,
+          "brier": 0.10227463176484063
+        },
+        "nominal": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09853846293818218
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.15253110179946963
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 67,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "C9_Q|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 12,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "C9_Q|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.18765313735809863,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2708333333333333,
+          "brier": 0.4516089824775767
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09232899149906361
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07360526406245989
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.13306931139329436
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 12,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C2+C3+C5+C6|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 67,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C2+C3+C5+C6|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.1972206772220834,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3958333333333333,
+          "brier": 0.43553851238584107
+        },
+        "missing": {
+          "accuracy": 0.8125,
+          "brier": 0.10227463176484063
+        },
+        "nominal": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09853846293818218
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.15253110179946963
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 67,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C2+C3+C5|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 48,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C2+C3+C5|LR": {
+      "accuracy": 0.7135416666666666,
+      "brier": 0.19263668715110774,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3541666666666667,
+          "brier": 0.4430676917650751
+        },
+        "missing": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.10332679365836635
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.08399620154155156
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.14015606163943795
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 48,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C2+C3+C6|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 55,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C2+C3+C6|LR": {
+      "accuracy": 0.7083333333333334,
+      "brier": 0.19343770747699254,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3541666666666667,
+          "brier": 0.4348447082981652
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09394773604568758
+        },
+        "nominal": {
+          "accuracy": 0.875,
+          "brier": 0.09626815891018643
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.14869022665393103
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 55,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C2+C3|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 36,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C2+C3|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.18838833878485783,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3333333333333333,
+          "brier": 0.44328298245500974
+        },
+        "missing": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.09395390602136927
+        },
+        "nominal": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.07964167369014179
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.13667479297291052
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 36,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C2+C5+C6|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 57,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C2+C5+C6|LR": {
+      "accuracy": 0.7135416666666666,
+      "brier": 0.1954554729453082,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.375,
+          "brier": 0.4378879579604464
+        },
+        "missing": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.09448021089002019
+        },
+        "nominal": {
+          "accuracy": 0.875,
+          "brier": 0.09702604116631619
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.15242768176445012
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 57,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C2+C5|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 38,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C2+C5|LR": {
+      "accuracy": 0.7291666666666666,
+      "brier": 0.19093007262246506,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3958333333333333,
+          "brier": 0.44692378613992395
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.0954873227692866
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.08149700087827344
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.1398121807023763
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 38,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C2+C6|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 45,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C2+C6|LR": {
+      "accuracy": 0.7083333333333334,
+      "brier": 0.19167516254630237,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3541666666666667,
+          "brier": 0.435680338305233
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.08678547585225747
+        },
+        "nominal": {
+          "accuracy": 0.875,
+          "brier": 0.09612635597537211
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.148108480052347
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 45,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C2|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 26,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C2|LR": {
+      "accuracy": 0.7083333333333334,
+      "brier": 0.18699230979000425,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3125,
+          "brier": 0.44578594983147973
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.08748507413586111
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07846451398774389
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.1362337012049322
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 26,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C3+C5+C6|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 53,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C3+C5+C6|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.19689947215066517,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.375,
+          "brier": 0.4378822271021197
+        },
+        "missing": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.10502182113832059
+        },
+        "nominal": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09493708748588577
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.1497567528763346
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 53,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C3+C5|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 34,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C3+C5|LR": {
+      "accuracy": 0.7135416666666666,
+      "brier": 0.19246260479419744,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3541666666666667,
+          "brier": 0.44482557814626933
+        },
+        "missing": {
+          "accuracy": 0.8125,
+          "brier": 0.10778366643854849
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.0799546451033482
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.13728652948862366
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 34,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C3+C6|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 41,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C3+C6|LR": {
+      "accuracy": 0.7083333333333334,
+      "brier": 0.19371173223748336,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3541666666666667,
+          "brier": 0.44049038398252666
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09668626206889287
+        },
+        "nominal": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09196826028717246
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.14570202261134135
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 41,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C3|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 22,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C3|LR": {
+      "accuracy": 0.6979166666666666,
+      "brier": 0.18916591801068475,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3125,
+          "brier": 0.44865624727074205
+        },
+        "missing": {
+          "accuracy": 0.8125,
+          "brier": 0.09914461754450793
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07522268449167717
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.13364012273581183
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 22,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C5+C6|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 43,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C5+C6|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.19472358190339648,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3541666666666667,
+          "brier": 0.44081932795584217
+        },
+        "missing": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.09631422149197288
+        },
+        "nominal": {
+          "accuracy": 0.875,
+          "brier": 0.09276997850658401
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.1489907996591868
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 43,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C5|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 24,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C5|LR": {
+      "accuracy": 0.71875,
+      "brier": 0.19050888492335435,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3541666666666667,
+          "brier": 0.4488610270969133
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09938229740558141
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07718340942688096
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.13660880576404183
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 24,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C6|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 31,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "FAM_C6|LR": {
+      "accuracy": 0.6927083333333334,
+      "brier": 0.19146727119710194,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3333333333333333,
+          "brier": 0.44195027390930886
+        },
+        "missing": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.08840155269685779
+        },
+        "nominal": {
+          "accuracy": 0.875,
+          "brier": 0.09108990176831337
+        },
+        "quantized": {
+          "accuracy": 0.7291666666666666,
+          "brier": 0.14442735641392773
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 31,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_BoxCounting|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_BoxCounting|LR": {
+      "accuracy": 0.7135416666666666,
+      "brier": 0.18793010260339268,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3125,
+          "brier": 0.44992457913588985
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09415159262401296
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07407746202718002
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.13356677662648786
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_CorrelationD2|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_CorrelationD2|LR": {
+      "accuracy": 0.6979166666666666,
+      "brier": 0.1886674992727886,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3125,
+          "brier": 0.450057713931654
+        },
+        "missing": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.09513856417711679
+        },
+        "nominal": {
+          "accuracy": 0.875,
+          "brier": 0.07521190546523338
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.1342618135171503
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_DFA_Dim|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_DFA_Dim|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.18510070410498358,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2708333333333333,
+          "brier": 0.4467088729029247
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09033100483195518
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.0726674400642723
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.1306954986207821
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_FisherInfo|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_FisherInfo|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.18830600628413888,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2916666666666667,
+          "brier": 0.4507560221979035
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09239066522119942
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.0744585963631434
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.13561874135430932
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_GraphDimension|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_GraphDimension|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.1893421508621013,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2916666666666667,
+          "brier": 0.4499215363341606
+        },
+        "missing": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.09873087901552868
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07362002530836233
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.13509616279035366
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_Higuchi|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_Higuchi|LR": {
+      "accuracy": 0.6979166666666666,
+      "brier": 0.1893882056199919,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2916666666666667,
+          "brier": 0.46131610719904353
+        },
+        "missing": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.09084782043376961
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.0719138875807591
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.1334750072663954
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_HurstRS_Raw|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_HurstRS_Raw|LR": {
+      "accuracy": 0.6979166666666666,
+      "brier": 0.1875249573949178,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2708333333333333,
+          "brier": 0.4552271857158862
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09149996065864206
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07400781146106787
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.1293648717440752
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_Hurst|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_Hurst|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.18510070410498358,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2708333333333333,
+          "brier": 0.4467088729029247
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09033100483195522
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07266744006427231
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.1306954986207821
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_InformationD1|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_InformationD1|LR": {
+      "accuracy": 0.6979166666666666,
+      "brier": 0.18715057971018859,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2708333333333333,
+          "brier": 0.44941367029984886
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09278822488973153
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07383938486645072
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.13256103878472322
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_Katz|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_Katz|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.18902933617018625,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2708333333333333,
+          "brier": 0.4554803620615148
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.0892977767664652
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07652902972735448
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.13481017612541055
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_LZ76_Witness|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_LZ76_Witness|LR": {
+      "accuracy": 0.6979166666666666,
+      "brier": 0.1878144881373328,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2916666666666667,
+          "brier": 0.4506118509054431
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.091564307619546
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07481746723873552
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.13426432678560665
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_LevinaBickel|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_LevinaBickel|LR": {
+      "accuracy": 0.71875,
+      "brier": 0.18962242891738815,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3125,
+          "brier": 0.45586481840528686
+        },
+        "missing": {
+          "accuracy": 0.875,
+          "brier": 0.09392900940097297
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07506829736723947
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.13362759049605324
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_LocalPCA|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_LocalPCA|LR": {
+      "accuracy": 0.6927083333333334,
+      "brier": 0.187732330691598,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2708333333333333,
+          "brier": 0.4495980187123048
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09326839513280911
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07394594003161924
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.1341169688896588
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_MFA_Dim|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_MFA_Dim|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.1876104337791427,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2708333333333333,
+          "brier": 0.4510743099531893
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09262492078843153
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.0739239736489803
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.13281853072596964
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_MaxLyapunov|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_MaxLyapunov|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.1879895875486691,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2916666666666667,
+          "brier": 0.45532137445374216
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.08867588088340515
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07662881821671674
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.13133227664081223
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_MultifractalDeltaAlpha|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_MultifractalDeltaAlpha|LR": {
+      "accuracy": 0.6979166666666666,
+      "brier": 0.18810644321973805,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3125,
+          "brier": 0.44015695911913405
+        },
+        "missing": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.09102157797306178
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.0776284700821709
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.14361876570458562
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_PCAIntrinsic95|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_PCAIntrinsic95|LR": {
+      "accuracy": 0.7083333333333334,
+      "brier": 0.18678771085014353,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2916666666666667,
+          "brier": 0.44884250445010637
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09232147186360995
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07382177381764149
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.13216509326921622
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_PermutationEntropy|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_PermutationEntropy|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.18528682483733527,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2916666666666667,
+          "brier": 0.4441588009937402
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09058763838185785
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07357703668138643
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.1328238232923567
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_Petrosian|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_Petrosian|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.18832440853467816,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2708333333333333,
+          "brier": 0.4499843682877552
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09223723257115361
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.0762122219939623
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.1348638112858415
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_SampleEn|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_SampleEn|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.18845489995917744,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2916666666666667,
+          "brier": 0.4511040879560924
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09404719582758492
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07380107346925602
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.1348672425837763
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_Sevcik|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_Sevcik|LR": {
+      "accuracy": 0.6979166666666666,
+      "brier": 0.18857681982011806,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2708333333333333,
+          "brier": 0.4499248811918048
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09249781203753678
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07597586301289311
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.13590872303823742
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_SingularityFmax|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 4,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_SingularityFmax|LR": {
+      "accuracy": 0.6875,
+      "brier": 0.18900105321690888,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2916666666666667,
+          "brier": 0.4394504560236139
+        },
+        "missing": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.09376941709005299
+        },
+        "nominal": {
+          "accuracy": 0.875,
+          "brier": 0.08225763157067054
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.14052670818329815
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 4,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_SpectralBeta|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_SpectralBeta|LR": {
+      "accuracy": 0.6979166666666666,
+      "brier": 0.18900917372854278,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2916666666666667,
+          "brier": 0.45732383073575206
+        },
+        "missing": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.09199938375792309
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07400306192757665
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.13271041849291945
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_SpectralDimensionBruteInfo|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_SpectralDimensionBruteInfo|LR": {
+      "accuracy": 0.6979166666666666,
+      "brier": 0.18900917372854278,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2916666666666667,
+          "brier": 0.45732383073575195
+        },
+        "missing": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.09199938375792309
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07400306192757668
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.13271041849291945
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_SpectralDimension|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 13,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_SpectralDimension|LR": {
+      "accuracy": 0.6979166666666666,
+      "brier": 0.18771007502894058,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2708333333333333,
+          "brier": 0.45081730777407486
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09264499922346103
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.0740489346622047
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.1333290584560218
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [
+          "Y_SpectralDimension"
+        ],
+        "numeric_retained": 13,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_SpectralR2|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_SpectralR2|LR": {
+      "accuracy": 0.7083333333333334,
+      "brier": 0.18940448853606076,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3125,
+          "brier": 0.45506480615313283
+        },
+        "missing": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.09246197289148335
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07521454833476114
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.13487662676486575
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_SpectralRegime|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 12,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_SpectralRegime|LR": {
+      "accuracy": 0.6979166666666666,
+      "brier": 0.18804634045700583,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2708333333333333,
+          "brier": 0.45208715208031597
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09272038746350986
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07405610945448254
+        },
+        "quantized": {
+          "accuracy": 0.7708333333333334,
+          "brier": 0.133321712829715
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 12,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_TwoNN|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_TwoNN|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.18767453290679156,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.2708333333333333,
+          "brier": 0.4518128610159578
+        },
+        "missing": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.09226380192445925
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07359453333503103
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.1330269353517182
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_VisibilityGraph|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "IND_VisibilityGraph|LR": {
+      "accuracy": 0.7083333333333334,
+      "brier": 0.18717537284327146,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3125,
+          "brier": 0.45092361850085627
+        },
+        "missing": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.09554126989757493
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.07229994380290176
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.1299366591717528
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [],
+        "numeric_retained": 14,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": []
+      }
+    },
+    "OLD_Q29|ET": {
+      "accuracy": 0.7708333333333334,
+      "brier": 0.17102254505690895,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3541666666666667,
+          "brier": 0.4549819024508012
+        },
+        "missing": {
+          "accuracy": 0.9375,
+          "brier": 0.051880104165538954
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.08837033339148255
+        },
+        "quantized": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.08885784021981309
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension",
+          "q_old",
+          "tiny",
+          "constant"
+        ],
+        "numeric_retained": 67,
+        "unavailable": []
+      }
+    },
+    "OLD_Q29|LR": {
+      "accuracy": 0.734375,
+      "brier": 0.18018583037277594,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.4166666666666667,
+          "brier": 0.387603549916193
+        },
+        "missing": {
+          "accuracy": 0.875,
+          "brier": 0.08000070939559502
+        },
+        "nominal": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.11897101960585477
+        },
+        "quantized": {
+          "accuracy": 0.7916666666666666,
+          "brier": 0.13416804257346113
+        }
+      },
+      "design": {
+        "categorical_retained": 2,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension",
+          "q_old",
+          "tiny",
+          "constant"
+        ],
+        "numeric_retained": 67,
+        "unavailable": []
+      }
+    },
+    "OLD_Q|ET": {
+      "accuracy": 0.7708333333333334,
+      "brier": 0.17910788304305067,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3333333333333333,
+          "brier": 0.5059665139623583
+        },
+        "missing": {
+          "accuracy": 0.9375,
+          "brier": 0.04562094211378063
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.08217772488274667
+        },
+        "quantized": {
+          "accuracy": 0.9166666666666666,
+          "brier": 0.08266635121331718
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [
+          "q_old",
+          "tiny",
+          "constant"
+        ],
+        "numeric_retained": 12,
+        "unavailable": []
+      }
+    },
+    "OLD_Q|LR": {
+      "accuracy": 0.75,
+      "brier": 0.1653198185611137,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.4791666666666667,
+          "brier": 0.3858323502529482
+        },
+        "missing": {
+          "accuracy": 0.875,
+          "brier": 0.06742356232772269
+        },
+        "nominal": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.1001960438463939
+        },
+        "quantized": {
+          "accuracy": 0.8125,
+          "brier": 0.10782731781738981
+        }
+      },
+      "design": {
+        "categorical_retained": 0,
+        "clipped_held_values": 0,
+        "constant": [
+          "q_old",
+          "tiny",
+          "constant"
+        ],
+        "numeric_retained": 12,
+        "unavailable": []
+      }
+    },
+    "RAW_UNCALIBRATED|ET": {
+      "accuracy": 0.765625,
+      "brier": 0.18010318152082194,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.3541666666666667,
+          "brier": 0.5060920716307392
+        },
+        "missing": {
+          "accuracy": 0.9375,
+          "brier": 0.05094352706006864
+        },
+        "nominal": {
+          "accuracy": 0.8958333333333334,
+          "brier": 0.08062898877017144
+        },
+        "quantized": {
+          "accuracy": 0.875,
+          "brier": 0.0827481386223084
+        }
+      },
+      "design": {
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unscaled_tree": true
+      }
+    },
+    "SIGNED|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "categorical_retained": 3,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension",
+          "signed_MFA_Dim"
+        ],
+        "numeric_retained": 93,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": [
+          "signed_SpectralDimension"
+        ]
+      }
+    },
+    "SIGNED|LR": {
+      "accuracy": 0.703125,
+      "brier": 0.19988208678785135,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.375,
+          "brier": 0.43472988962031206
+        },
+        "missing": {
+          "accuracy": 0.8333333333333334,
+          "brier": 0.10118235769601198
+        },
+        "nominal": {
+          "accuracy": 0.8541666666666666,
+          "brier": 0.10408724997249309
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.15952884986258833
+        }
+      },
+      "design": {
+        "categorical_retained": 3,
+        "clipped_held_values": 4,
+        "constant": [
+          "Y_SpectralDimension",
+          "signed_MFA_Dim"
+        ],
+        "numeric_retained": 93,
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unavailable": [
+          "signed_SpectralDimension"
+        ]
+      }
+    },
+    "TREE_RAW|ET": {
+      "accuracy": 0.625,
+      "brier": 0.375,
+      "by_context": {
+        "bias": {
+          "accuracy": 0.0,
+          "brier": 1.0
+        },
+        "missing": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        },
+        "nominal": {
+          "accuracy": 1.0,
+          "brier": 0.0
+        },
+        "quantized": {
+          "accuracy": 0.75,
+          "brier": 0.25
+        }
+      },
+      "design": {
+        "q_admitted": true,
+        "support_groups": {
+          "0.0": 24,
+          "1.0": 24
+        },
+        "unscaled_tree": true
+      }
+    }
+  },
+  "primary_gates": {
+    "C9_Q->C9_Q29|all": {
+      "ET": {
+        "ci_simultaneous": [
+          0.0,
+          0.0
+        ],
+        "gain": 0.0,
+        "groups": 24,
+        "pass": false
+      },
+      "LR": {
+        "ci_simultaneous": [
+          -0.022821861462781274,
+          0.00798252289327618
+        ],
+        "gain": -0.009567539863984755,
+        "groups": 24,
+        "pass": false
+      },
+      "joint": false
+    },
+    "OLD_Q->C9_CATEGORY|nominal": {
+      "ET": {
+        "ci_simultaneous": [
+          0.031026435685240782,
+          0.13741056755379072
+        ],
+        "gain": 0.08217772488274667,
+        "groups": 6,
+        "pass": true
+      },
+      "LR": {
+        "ci_simultaneous": [
+          0.029508536203239445,
+          0.06114489116770137
+        ],
+        "gain": 0.044294448496944895,
+        "groups": 6,
+        "pass": true
+      },
+      "joint": true
+    },
+    "OLD_Q->C9_Q|nominal": {
+      "ET": {
+        "ci_simultaneous": [
+          0.031026435685240782,
+          0.13741056755379072
+        ],
+        "gain": 0.08217772488274667,
+        "groups": 6,
+        "pass": true
+      },
+      "LR": {
+        "ci_simultaneous": [
+          0.018434142203279994,
+          0.03695561868680828
+        ],
+        "gain": 0.026590779783934013,
+        "groups": 6,
+        "pass": true
+      },
+      "joint": true
+    }
+  },
+  "protocol_sha256": "17fdfbcd060cd17180bfaeec79753b3f7aeabd14b2fa433f8aba4cd88f2fd140",
+  "requested_fields": 22272,
+  "rule": {
+    "bias": {
+      "correct": 0,
+      "covered": 48,
+      "false_positive": 36,
+      "n": 48
+    },
+    "missing": {
+      "correct": 0,
+      "covered": 0,
+      "false_positive": 0,
+      "n": 48
+    },
+    "nominal": {
+      "correct": 48,
+      "covered": 48,
+      "false_positive": 0,
+      "n": 48
+    },
+    "quantized": {
+      "correct": 0,
+      "covered": 0,
+      "false_positive": 0,
+      "n": 48
+    }
+  },
+  "s116_code_sha256": "d7c448159aa7f82fc566333896c6ac003342fb8f71b7ea2e5d96be661ae0d7dd",
+  "scope": "synthetic, known declared instrument levels, no general physical validation",
+  "seed": 1220107,
+  "worlds": 384
+}

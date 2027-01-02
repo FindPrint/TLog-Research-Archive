@@ -1,0 +1,1097 @@
+{
+  "assertions": 38062,
+  "cases": 120,
+  "checks": {
+    "bayes": 160,
+    "covariance": 174,
+    "joint_pairs": 6840,
+    "marginal_words": 23520,
+    "returns": 1740,
+    "reverse": 4236,
+    "stationarity": 696,
+    "stochastic": 696
+  },
+  "records": [
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "identity",
+      "k": 2,
+      "p": "uniform",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "same_binary",
+      "k": 2,
+      "p": "uniform",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "inverse_binary",
+      "k": 2,
+      "p": "uniform",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "7/16",
+      "covariance_delta": "1/16",
+      "encoding": "identity",
+      "k": 2,
+      "p": "uniform",
+      "rho": "1/4",
+      "total_variation": "1/8"
+    },
+    {
+      "bayes_error": "7/16",
+      "covariance_delta": "1/16",
+      "encoding": "same_binary",
+      "k": 2,
+      "p": "uniform",
+      "rho": "1/4",
+      "total_variation": "1/8"
+    },
+    {
+      "bayes_error": "7/16",
+      "covariance_delta": "-1/16",
+      "encoding": "inverse_binary",
+      "k": 2,
+      "p": "uniform",
+      "rho": "1/4",
+      "total_variation": "1/8"
+    },
+    {
+      "bayes_error": "3/8",
+      "covariance_delta": "1/8",
+      "encoding": "identity",
+      "k": 2,
+      "p": "uniform",
+      "rho": "1/2",
+      "total_variation": "1/4"
+    },
+    {
+      "bayes_error": "3/8",
+      "covariance_delta": "1/8",
+      "encoding": "same_binary",
+      "k": 2,
+      "p": "uniform",
+      "rho": "1/2",
+      "total_variation": "1/4"
+    },
+    {
+      "bayes_error": "3/8",
+      "covariance_delta": "-1/8",
+      "encoding": "inverse_binary",
+      "k": 2,
+      "p": "uniform",
+      "rho": "1/2",
+      "total_variation": "1/4"
+    },
+    {
+      "bayes_error": "1/4",
+      "covariance_delta": "1/4",
+      "encoding": "identity",
+      "k": 2,
+      "p": "uniform",
+      "rho": "1",
+      "total_variation": "1/2"
+    },
+    {
+      "bayes_error": "1/4",
+      "covariance_delta": "1/4",
+      "encoding": "same_binary",
+      "k": 2,
+      "p": "uniform",
+      "rho": "1",
+      "total_variation": "1/2"
+    },
+    {
+      "bayes_error": "1/4",
+      "covariance_delta": "-1/4",
+      "encoding": "inverse_binary",
+      "k": 2,
+      "p": "uniform",
+      "rho": "1",
+      "total_variation": "1/2"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "identity",
+      "k": 2,
+      "p": "triangular",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "same_binary",
+      "k": 2,
+      "p": "triangular",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "inverse_binary",
+      "k": 2,
+      "p": "triangular",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "4/9",
+      "covariance_delta": "1/18",
+      "encoding": "identity",
+      "k": 2,
+      "p": "triangular",
+      "rho": "1/4",
+      "total_variation": "1/9"
+    },
+    {
+      "bayes_error": "4/9",
+      "covariance_delta": "1/18",
+      "encoding": "same_binary",
+      "k": 2,
+      "p": "triangular",
+      "rho": "1/4",
+      "total_variation": "1/9"
+    },
+    {
+      "bayes_error": "4/9",
+      "covariance_delta": "-1/18",
+      "encoding": "inverse_binary",
+      "k": 2,
+      "p": "triangular",
+      "rho": "1/4",
+      "total_variation": "1/9"
+    },
+    {
+      "bayes_error": "7/18",
+      "covariance_delta": "1/9",
+      "encoding": "identity",
+      "k": 2,
+      "p": "triangular",
+      "rho": "1/2",
+      "total_variation": "2/9"
+    },
+    {
+      "bayes_error": "7/18",
+      "covariance_delta": "1/9",
+      "encoding": "same_binary",
+      "k": 2,
+      "p": "triangular",
+      "rho": "1/2",
+      "total_variation": "2/9"
+    },
+    {
+      "bayes_error": "7/18",
+      "covariance_delta": "-1/9",
+      "encoding": "inverse_binary",
+      "k": 2,
+      "p": "triangular",
+      "rho": "1/2",
+      "total_variation": "2/9"
+    },
+    {
+      "bayes_error": "5/18",
+      "covariance_delta": "2/9",
+      "encoding": "identity",
+      "k": 2,
+      "p": "triangular",
+      "rho": "1",
+      "total_variation": "4/9"
+    },
+    {
+      "bayes_error": "5/18",
+      "covariance_delta": "2/9",
+      "encoding": "same_binary",
+      "k": 2,
+      "p": "triangular",
+      "rho": "1",
+      "total_variation": "4/9"
+    },
+    {
+      "bayes_error": "5/18",
+      "covariance_delta": "-2/9",
+      "encoding": "inverse_binary",
+      "k": 2,
+      "p": "triangular",
+      "rho": "1",
+      "total_variation": "4/9"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "identity",
+      "k": 2,
+      "p": "geometric",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "same_binary",
+      "k": 2,
+      "p": "geometric",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "inverse_binary",
+      "k": 2,
+      "p": "geometric",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "4/9",
+      "covariance_delta": "1/18",
+      "encoding": "identity",
+      "k": 2,
+      "p": "geometric",
+      "rho": "1/4",
+      "total_variation": "1/9"
+    },
+    {
+      "bayes_error": "4/9",
+      "covariance_delta": "1/18",
+      "encoding": "same_binary",
+      "k": 2,
+      "p": "geometric",
+      "rho": "1/4",
+      "total_variation": "1/9"
+    },
+    {
+      "bayes_error": "4/9",
+      "covariance_delta": "-1/18",
+      "encoding": "inverse_binary",
+      "k": 2,
+      "p": "geometric",
+      "rho": "1/4",
+      "total_variation": "1/9"
+    },
+    {
+      "bayes_error": "7/18",
+      "covariance_delta": "1/9",
+      "encoding": "identity",
+      "k": 2,
+      "p": "geometric",
+      "rho": "1/2",
+      "total_variation": "2/9"
+    },
+    {
+      "bayes_error": "7/18",
+      "covariance_delta": "1/9",
+      "encoding": "same_binary",
+      "k": 2,
+      "p": "geometric",
+      "rho": "1/2",
+      "total_variation": "2/9"
+    },
+    {
+      "bayes_error": "7/18",
+      "covariance_delta": "-1/9",
+      "encoding": "inverse_binary",
+      "k": 2,
+      "p": "geometric",
+      "rho": "1/2",
+      "total_variation": "2/9"
+    },
+    {
+      "bayes_error": "5/18",
+      "covariance_delta": "2/9",
+      "encoding": "identity",
+      "k": 2,
+      "p": "geometric",
+      "rho": "1",
+      "total_variation": "4/9"
+    },
+    {
+      "bayes_error": "5/18",
+      "covariance_delta": "2/9",
+      "encoding": "same_binary",
+      "k": 2,
+      "p": "geometric",
+      "rho": "1",
+      "total_variation": "4/9"
+    },
+    {
+      "bayes_error": "5/18",
+      "covariance_delta": "-2/9",
+      "encoding": "inverse_binary",
+      "k": 2,
+      "p": "geometric",
+      "rho": "1",
+      "total_variation": "4/9"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "identity",
+      "k": 3,
+      "p": "uniform",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "same_binary",
+      "k": 3,
+      "p": "uniform",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "inverse_binary",
+      "k": 3,
+      "p": "uniform",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "5/12",
+      "covariance_delta": "1/6",
+      "encoding": "identity",
+      "k": 3,
+      "p": "uniform",
+      "rho": "1/4",
+      "total_variation": "1/6"
+    },
+    {
+      "bayes_error": "4/9",
+      "covariance_delta": "1/18",
+      "encoding": "same_binary",
+      "k": 3,
+      "p": "uniform",
+      "rho": "1/4",
+      "total_variation": "1/9"
+    },
+    {
+      "bayes_error": "4/9",
+      "covariance_delta": "-1/18",
+      "encoding": "inverse_binary",
+      "k": 3,
+      "p": "uniform",
+      "rho": "1/4",
+      "total_variation": "1/9"
+    },
+    {
+      "bayes_error": "1/3",
+      "covariance_delta": "1/3",
+      "encoding": "identity",
+      "k": 3,
+      "p": "uniform",
+      "rho": "1/2",
+      "total_variation": "1/3"
+    },
+    {
+      "bayes_error": "7/18",
+      "covariance_delta": "1/9",
+      "encoding": "same_binary",
+      "k": 3,
+      "p": "uniform",
+      "rho": "1/2",
+      "total_variation": "2/9"
+    },
+    {
+      "bayes_error": "7/18",
+      "covariance_delta": "-1/9",
+      "encoding": "inverse_binary",
+      "k": 3,
+      "p": "uniform",
+      "rho": "1/2",
+      "total_variation": "2/9"
+    },
+    {
+      "bayes_error": "1/6",
+      "covariance_delta": "2/3",
+      "encoding": "identity",
+      "k": 3,
+      "p": "uniform",
+      "rho": "1",
+      "total_variation": "2/3"
+    },
+    {
+      "bayes_error": "5/18",
+      "covariance_delta": "2/9",
+      "encoding": "same_binary",
+      "k": 3,
+      "p": "uniform",
+      "rho": "1",
+      "total_variation": "4/9"
+    },
+    {
+      "bayes_error": "5/18",
+      "covariance_delta": "-2/9",
+      "encoding": "inverse_binary",
+      "k": 3,
+      "p": "uniform",
+      "rho": "1",
+      "total_variation": "4/9"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "identity",
+      "k": 3,
+      "p": "triangular",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "same_binary",
+      "k": 3,
+      "p": "triangular",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "inverse_binary",
+      "k": 3,
+      "p": "triangular",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "61/144",
+      "covariance_delta": "5/36",
+      "encoding": "identity",
+      "k": 3,
+      "p": "triangular",
+      "rho": "1/4",
+      "total_variation": "11/72"
+    },
+    {
+      "bayes_error": "67/144",
+      "covariance_delta": "5/144",
+      "encoding": "same_binary",
+      "k": 3,
+      "p": "triangular",
+      "rho": "1/4",
+      "total_variation": "5/72"
+    },
+    {
+      "bayes_error": "67/144",
+      "covariance_delta": "-5/144",
+      "encoding": "inverse_binary",
+      "k": 3,
+      "p": "triangular",
+      "rho": "1/4",
+      "total_variation": "5/72"
+    },
+    {
+      "bayes_error": "25/72",
+      "covariance_delta": "5/18",
+      "encoding": "identity",
+      "k": 3,
+      "p": "triangular",
+      "rho": "1/2",
+      "total_variation": "11/36"
+    },
+    {
+      "bayes_error": "31/72",
+      "covariance_delta": "5/72",
+      "encoding": "same_binary",
+      "k": 3,
+      "p": "triangular",
+      "rho": "1/2",
+      "total_variation": "5/36"
+    },
+    {
+      "bayes_error": "31/72",
+      "covariance_delta": "-5/72",
+      "encoding": "inverse_binary",
+      "k": 3,
+      "p": "triangular",
+      "rho": "1/2",
+      "total_variation": "5/36"
+    },
+    {
+      "bayes_error": "7/36",
+      "covariance_delta": "5/9",
+      "encoding": "identity",
+      "k": 3,
+      "p": "triangular",
+      "rho": "1",
+      "total_variation": "11/18"
+    },
+    {
+      "bayes_error": "13/36",
+      "covariance_delta": "5/36",
+      "encoding": "same_binary",
+      "k": 3,
+      "p": "triangular",
+      "rho": "1",
+      "total_variation": "5/18"
+    },
+    {
+      "bayes_error": "13/36",
+      "covariance_delta": "-5/36",
+      "encoding": "inverse_binary",
+      "k": 3,
+      "p": "triangular",
+      "rho": "1",
+      "total_variation": "5/18"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "identity",
+      "k": 3,
+      "p": "geometric",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "same_binary",
+      "k": 3,
+      "p": "geometric",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "inverse_binary",
+      "k": 3,
+      "p": "geometric",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "3/7",
+      "covariance_delta": "13/98",
+      "encoding": "identity",
+      "k": 3,
+      "p": "geometric",
+      "rho": "1/4",
+      "total_variation": "1/7"
+    },
+    {
+      "bayes_error": "23/49",
+      "covariance_delta": "3/98",
+      "encoding": "same_binary",
+      "k": 3,
+      "p": "geometric",
+      "rho": "1/4",
+      "total_variation": "3/49"
+    },
+    {
+      "bayes_error": "23/49",
+      "covariance_delta": "-3/98",
+      "encoding": "inverse_binary",
+      "k": 3,
+      "p": "geometric",
+      "rho": "1/4",
+      "total_variation": "3/49"
+    },
+    {
+      "bayes_error": "5/14",
+      "covariance_delta": "13/49",
+      "encoding": "identity",
+      "k": 3,
+      "p": "geometric",
+      "rho": "1/2",
+      "total_variation": "2/7"
+    },
+    {
+      "bayes_error": "43/98",
+      "covariance_delta": "3/49",
+      "encoding": "same_binary",
+      "k": 3,
+      "p": "geometric",
+      "rho": "1/2",
+      "total_variation": "6/49"
+    },
+    {
+      "bayes_error": "43/98",
+      "covariance_delta": "-3/49",
+      "encoding": "inverse_binary",
+      "k": 3,
+      "p": "geometric",
+      "rho": "1/2",
+      "total_variation": "6/49"
+    },
+    {
+      "bayes_error": "3/14",
+      "covariance_delta": "26/49",
+      "encoding": "identity",
+      "k": 3,
+      "p": "geometric",
+      "rho": "1",
+      "total_variation": "4/7"
+    },
+    {
+      "bayes_error": "37/98",
+      "covariance_delta": "6/49",
+      "encoding": "same_binary",
+      "k": 3,
+      "p": "geometric",
+      "rho": "1",
+      "total_variation": "12/49"
+    },
+    {
+      "bayes_error": "37/98",
+      "covariance_delta": "-6/49",
+      "encoding": "inverse_binary",
+      "k": 3,
+      "p": "geometric",
+      "rho": "1",
+      "total_variation": "12/49"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "identity",
+      "k": 4,
+      "p": "uniform",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "same_binary",
+      "k": 4,
+      "p": "uniform",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "inverse_binary",
+      "k": 4,
+      "p": "uniform",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "different_bits",
+      "k": 4,
+      "p": "uniform",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "13/32",
+      "covariance_delta": "5/16",
+      "encoding": "identity",
+      "k": 4,
+      "p": "uniform",
+      "rho": "1/4",
+      "total_variation": "3/16"
+    },
+    {
+      "bayes_error": "7/16",
+      "covariance_delta": "1/16",
+      "encoding": "same_binary",
+      "k": 4,
+      "p": "uniform",
+      "rho": "1/4",
+      "total_variation": "1/8"
+    },
+    {
+      "bayes_error": "7/16",
+      "covariance_delta": "-1/16",
+      "encoding": "inverse_binary",
+      "k": 4,
+      "p": "uniform",
+      "rho": "1/4",
+      "total_variation": "1/8"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "different_bits",
+      "k": 4,
+      "p": "uniform",
+      "rho": "1/4",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "5/16",
+      "covariance_delta": "5/8",
+      "encoding": "identity",
+      "k": 4,
+      "p": "uniform",
+      "rho": "1/2",
+      "total_variation": "3/8"
+    },
+    {
+      "bayes_error": "3/8",
+      "covariance_delta": "1/8",
+      "encoding": "same_binary",
+      "k": 4,
+      "p": "uniform",
+      "rho": "1/2",
+      "total_variation": "1/4"
+    },
+    {
+      "bayes_error": "3/8",
+      "covariance_delta": "-1/8",
+      "encoding": "inverse_binary",
+      "k": 4,
+      "p": "uniform",
+      "rho": "1/2",
+      "total_variation": "1/4"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "different_bits",
+      "k": 4,
+      "p": "uniform",
+      "rho": "1/2",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/8",
+      "covariance_delta": "5/4",
+      "encoding": "identity",
+      "k": 4,
+      "p": "uniform",
+      "rho": "1",
+      "total_variation": "3/4"
+    },
+    {
+      "bayes_error": "1/4",
+      "covariance_delta": "1/4",
+      "encoding": "same_binary",
+      "k": 4,
+      "p": "uniform",
+      "rho": "1",
+      "total_variation": "1/2"
+    },
+    {
+      "bayes_error": "1/4",
+      "covariance_delta": "-1/4",
+      "encoding": "inverse_binary",
+      "k": 4,
+      "p": "uniform",
+      "rho": "1",
+      "total_variation": "1/2"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "different_bits",
+      "k": 4,
+      "p": "uniform",
+      "rho": "1",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "identity",
+      "k": 4,
+      "p": "triangular",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "same_binary",
+      "k": 4,
+      "p": "triangular",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "inverse_binary",
+      "k": 4,
+      "p": "triangular",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "different_bits",
+      "k": 4,
+      "p": "triangular",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "33/80",
+      "covariance_delta": "1/4",
+      "encoding": "identity",
+      "k": 4,
+      "p": "triangular",
+      "rho": "1/4",
+      "total_variation": "7/40"
+    },
+    {
+      "bayes_error": "179/400",
+      "covariance_delta": "21/400",
+      "encoding": "same_binary",
+      "k": 4,
+      "p": "triangular",
+      "rho": "1/4",
+      "total_variation": "21/200"
+    },
+    {
+      "bayes_error": "179/400",
+      "covariance_delta": "-21/400",
+      "encoding": "inverse_binary",
+      "k": 4,
+      "p": "triangular",
+      "rho": "1/4",
+      "total_variation": "21/200"
+    },
+    {
+      "bayes_error": "99/200",
+      "covariance_delta": "-1/200",
+      "encoding": "different_bits",
+      "k": 4,
+      "p": "triangular",
+      "rho": "1/4",
+      "total_variation": "1/100"
+    },
+    {
+      "bayes_error": "13/40",
+      "covariance_delta": "1/2",
+      "encoding": "identity",
+      "k": 4,
+      "p": "triangular",
+      "rho": "1/2",
+      "total_variation": "7/20"
+    },
+    {
+      "bayes_error": "79/200",
+      "covariance_delta": "21/200",
+      "encoding": "same_binary",
+      "k": 4,
+      "p": "triangular",
+      "rho": "1/2",
+      "total_variation": "21/100"
+    },
+    {
+      "bayes_error": "79/200",
+      "covariance_delta": "-21/200",
+      "encoding": "inverse_binary",
+      "k": 4,
+      "p": "triangular",
+      "rho": "1/2",
+      "total_variation": "21/100"
+    },
+    {
+      "bayes_error": "49/100",
+      "covariance_delta": "-1/100",
+      "encoding": "different_bits",
+      "k": 4,
+      "p": "triangular",
+      "rho": "1/2",
+      "total_variation": "1/50"
+    },
+    {
+      "bayes_error": "3/20",
+      "covariance_delta": "1",
+      "encoding": "identity",
+      "k": 4,
+      "p": "triangular",
+      "rho": "1",
+      "total_variation": "7/10"
+    },
+    {
+      "bayes_error": "29/100",
+      "covariance_delta": "21/100",
+      "encoding": "same_binary",
+      "k": 4,
+      "p": "triangular",
+      "rho": "1",
+      "total_variation": "21/50"
+    },
+    {
+      "bayes_error": "29/100",
+      "covariance_delta": "-21/100",
+      "encoding": "inverse_binary",
+      "k": 4,
+      "p": "triangular",
+      "rho": "1",
+      "total_variation": "21/50"
+    },
+    {
+      "bayes_error": "12/25",
+      "covariance_delta": "-1/50",
+      "encoding": "different_bits",
+      "k": 4,
+      "p": "triangular",
+      "rho": "1",
+      "total_variation": "1/25"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "identity",
+      "k": 4,
+      "p": "geometric",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "same_binary",
+      "k": 4,
+      "p": "geometric",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "inverse_binary",
+      "k": 4,
+      "p": "geometric",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "different_bits",
+      "k": 4,
+      "p": "geometric",
+      "rho": "0",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "19/45",
+      "covariance_delta": "97/450",
+      "encoding": "identity",
+      "k": 4,
+      "p": "geometric",
+      "rho": "1/4",
+      "total_variation": "7/45"
+    },
+    {
+      "bayes_error": "23/50",
+      "covariance_delta": "1/25",
+      "encoding": "same_binary",
+      "k": 4,
+      "p": "geometric",
+      "rho": "1/4",
+      "total_variation": "2/25"
+    },
+    {
+      "bayes_error": "23/50",
+      "covariance_delta": "-1/25",
+      "encoding": "inverse_binary",
+      "k": 4,
+      "p": "geometric",
+      "rho": "1/4",
+      "total_variation": "2/25"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "different_bits",
+      "k": 4,
+      "p": "geometric",
+      "rho": "1/4",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "31/90",
+      "covariance_delta": "97/225",
+      "encoding": "identity",
+      "k": 4,
+      "p": "geometric",
+      "rho": "1/2",
+      "total_variation": "14/45"
+    },
+    {
+      "bayes_error": "21/50",
+      "covariance_delta": "2/25",
+      "encoding": "same_binary",
+      "k": 4,
+      "p": "geometric",
+      "rho": "1/2",
+      "total_variation": "4/25"
+    },
+    {
+      "bayes_error": "21/50",
+      "covariance_delta": "-2/25",
+      "encoding": "inverse_binary",
+      "k": 4,
+      "p": "geometric",
+      "rho": "1/2",
+      "total_variation": "4/25"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "different_bits",
+      "k": 4,
+      "p": "geometric",
+      "rho": "1/2",
+      "total_variation": "0"
+    },
+    {
+      "bayes_error": "17/90",
+      "covariance_delta": "194/225",
+      "encoding": "identity",
+      "k": 4,
+      "p": "geometric",
+      "rho": "1",
+      "total_variation": "28/45"
+    },
+    {
+      "bayes_error": "17/50",
+      "covariance_delta": "4/25",
+      "encoding": "same_binary",
+      "k": 4,
+      "p": "geometric",
+      "rho": "1",
+      "total_variation": "8/25"
+    },
+    {
+      "bayes_error": "17/50",
+      "covariance_delta": "-4/25",
+      "encoding": "inverse_binary",
+      "k": 4,
+      "p": "geometric",
+      "rho": "1",
+      "total_variation": "8/25"
+    },
+    {
+      "bayes_error": "1/2",
+      "covariance_delta": "0",
+      "encoding": "different_bits",
+      "k": 4,
+      "p": "geometric",
+      "rho": "1",
+      "total_variation": "0"
+    }
+  ],
+  "scope": "finite exact declared model; no physical dimension or causal certification"
+}

@@ -1,0 +1,28 @@
+{
+  "all_exact": true,
+  "assertions": 2581,
+  "checks": {
+    "50_blocks": 1,
+    "Gaussian_disk_independent_y_theta": 288,
+    "Gaussian_iso_radial": 288,
+    "Gaussian_signed": 576,
+    "MSD": 192,
+    "counts": 192,
+    "dev_qualified_count": 1,
+    "exact_replay": 1,
+    "held_qualified_count": 1,
+    "id_and_fps": 50,
+    "integer_lag": 96,
+    "macro_equal_GUV_weight": 8,
+    "mean_cov": 192,
+    "observed_events": 576,
+    "raw_xy_hash": 50,
+    "refusal_has_no_metrics": 18,
+    "source_sha": 1,
+    "split_and_n": 50
+  },
+  "results_bytes": 519892,
+  "results_sha256": "abe22e579818a7c7ccee373473b5c97266e257f9023f7c29b1ac43dd5dc61fbb",
+  "scope": "independent source parser, frame endpoints, alternate Gaussian integral and equal-GUV aggregation; no physical characterization or uncertainty bound",
+  "source_sha256": "35a336202c918c298bd0c849e88ebea28da24e30fa3dea7a26061a3ae95e2ded"
+}

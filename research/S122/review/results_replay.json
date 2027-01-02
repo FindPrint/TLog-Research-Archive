@@ -1,0 +1,223 @@
+{
+  "A": {
+    "groups": 48,
+    "held_status_counts": {
+      "bias": {
+        "resolved_rare_level": 48
+      },
+      "missing": {
+        "support_missing": 48
+      },
+      "nominal": {
+        "resolved_rare_level": 48
+      },
+      "quantized": {
+        "resolution_inadequate": 48
+      }
+    },
+    "rule": {
+      "bias": {
+        "correct": 0,
+        "covered": 48,
+        "false_positive": 36,
+        "n": 48
+      },
+      "missing": {
+        "n": 48
+      },
+      "nominal": {
+        "correct": 48,
+        "covered": 48,
+        "false_positive": 0,
+        "n": 48
+      },
+      "quantized": {
+        "n": 48
+      }
+    },
+    "scope": "sensor target constructed nominally, not independent physical detection"
+  },
+  "B": {
+    "held_paths": 96,
+    "paths": 192,
+    "reflection_aliases": 96,
+    "scope": "raw generated paths and structural oracle, not model refit"
+  },
+  "C": {
+    "DEV": {
+      "hidden_P": {
+        "correct": 29,
+        "false": 74,
+        "n": 128,
+        "retained": 0
+      },
+      "hidden_action": {
+        "correct": 118,
+        "false": 0,
+        "n": 128,
+        "retained": 124
+      },
+      "hidden_transfer": {
+        "correct": 68,
+        "false": 35,
+        "n": 128,
+        "retained": 64
+      },
+      "missing_calibration": {
+        "correct": 121,
+        "false": 0,
+        "n": 128,
+        "retained": 128
+      },
+      "nonstationary_declared": {
+        "correct": 105,
+        "false": 0,
+        "n": 128,
+        "retained": 128
+      },
+      "nonuniform": {
+        "correct": 123,
+        "false": 0,
+        "n": 128,
+        "retained": 128
+      },
+      "uniform": {
+        "correct": 117,
+        "false": 0,
+        "n": 128,
+        "retained": 128
+      },
+      "unknown_declared": {
+        "correct": 0,
+        "false": 0,
+        "n": 128,
+        "retained": 0
+      }
+    },
+    "HELD": {
+      "hidden_P": {
+        "correct": 156,
+        "false": 365,
+        "n": 640,
+        "retained": 0
+      },
+      "hidden_action": {
+        "correct": 585,
+        "false": 0,
+        "n": 640,
+        "retained": 618
+      },
+      "hidden_transfer": {
+        "correct": 289,
+        "false": 188,
+        "n": 640,
+        "retained": 248
+      },
+      "missing_calibration": {
+        "correct": 553,
+        "false": 0,
+        "n": 640,
+        "retained": 640
+      },
+      "nonstationary_declared": {
+        "correct": 564,
+        "false": 0,
+        "n": 640,
+        "retained": 640
+      },
+      "nonuniform": {
+        "correct": 606,
+        "false": 0,
+        "n": 640,
+        "retained": 640
+      },
+      "uniform": {
+        "correct": 590,
+        "false": 0,
+        "n": 640,
+        "retained": 640
+      },
+      "unknown_declared": {
+        "correct": 0,
+        "false": 0,
+        "n": 640,
+        "retained": 0
+      }
+    }
+  },
+  "D": {
+    "n_GUV": 50,
+    "qualified": {
+      "DEV": 17,
+      "HELD": 15
+    },
+    "scope": "metadata and derived-only aggregation, no HELD raw coordinates loaded"
+  },
+  "assertions": 154265,
+  "counts": {
+    "A_count": 1,
+    "A_direct_reconciled": 4,
+    "A_distinct_constant_tiny": 384,
+    "A_independent_group": 48,
+    "A_resolved": 96,
+    "A_split": 384,
+    "A_status": 192,
+    "A_status_reconciled": 1,
+    "B_count": 1,
+    "B_current": 4,
+    "B_entropy": 4,
+    "B_nearest_step": 192,
+    "B_projected_equal": 96,
+    "B_reflect": 96,
+    "B_sha": 1,
+    "B_support": 192,
+    "C_L_nominal_noncategorical": 6144,
+    "C_U": 6144,
+    "C_action_access": 14789,
+    "C_all_labels": 6144,
+    "C_answer": 6144,
+    "C_cost": 6144,
+    "C_count": 2,
+    "C_count_packet": 16325,
+    "C_declared_nonstationary": 768,
+    "C_filter": 14789,
+    "C_hoeffding": 15557,
+    "C_incomplete_scope_abstention": 2,
+    "C_missing_unchanged": 768,
+    "C_odds": 8049,
+    "C_replay": 6,
+    "C_truth": 6144,
+    "C_unique_config": 6144,
+    "C_world": 6144,
+    "D_aggregate": 8,
+    "D_calibration": 50,
+    "D_derived_scope": 50,
+    "D_groupcount": 1,
+    "D_id_unique": 50,
+    "D_source_attested": 1,
+    "D_split": 50,
+    "cadence_pattern": 972,
+    "cadence_reconciled": 1,
+    "cadence_reset": 2784,
+    "cadence_risk": 36,
+    "covariance": 120,
+    "identity_formula": 36,
+    "iid_word": 16944,
+    "lag_law": 1200,
+    "paired_iid_bits": 2048,
+    "return": 2088,
+    "reverse": 4236,
+    "risk": 120,
+    "root_record_count": 1,
+    "sign": 54,
+    "stationary": 696,
+    "stochastic": 696,
+    "tv": 120
+  },
+  "root": {
+    "cadence_patterns": 972,
+    "cases": 120,
+    "max_single_pair_bayes_risk": 0.5,
+    "min_single_pair_bayes_risk": 0.125
+  }
+}

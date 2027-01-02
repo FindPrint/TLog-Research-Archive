@@ -1,5 +1,5 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.1 (S120, certificat inverse conditionnel, non promue physiquement). Dernière campagne calculée : S121 (validation spectrale et atlas spatio-temporel). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.1 (S120, certificat inverse conditionnel, non promue physiquement). Dernière campagne calculée : S122 (calibration, direction et acquisition). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
 **V3.4.2 candidate technique (S95, non promue) :** [Fichier .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py) · [Guide](research/S95/D/GUIDE_V342_FR.md) · [Rapport S95](research/S95/README_S95.md).
 
@@ -14,6 +14,10 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S122 — Calibration, direction et acquisition
+
+S122 sépare la rareté résolue de la sous-résolution, démontre des alias exacts d'orientation et de cadence, teste les politiques inverses à plafond égal et étudie une source membranaire indépendante avec un complément exploratoire sur la dérive. Les gains locaux des 29 champs ne se transfèrent pas à tous les mécanismes; le poids stationnaire w est conditionnel, le Monte-Carlo ne surpasse pas la politique simple, et la référence 4 reste non démontrée universellement. V3.6.1 inchangée. [Rapport S122](research/S122/README_S122.md) · [Archives](research/S122/ASSETS.md).
 
 ## S121 — Validation spectrale et atlas spatio-temporel
 

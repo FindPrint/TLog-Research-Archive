@@ -1,0 +1,195 @@
+{
+  "assertions": 40,
+  "axes": [
+    "mechanism",
+    "geometry",
+    "partition",
+    "independent_block",
+    "orientation",
+    "tick",
+    "xy"
+  ],
+  "data_sha256": "8c192d4434b99004a1cae796c04e3c44fa3ad4718377c1dd0733c9b08c92f60e",
+  "n_independent_held_paths": 96,
+  "n_paths": 192,
+  "oracle": {
+    "drift:L12": {
+      "entropy_production_nats_per_tick": [
+        0.13732653608351342,
+        0.0,
+        0.1373265360835134
+      ],
+      "integer_reflection_conjugacy": true,
+      "integer_transpose": true,
+      "mean_return_plus_minus": [
+        0.5,
+        0.3046875,
+        0.06430781772360206,
+        0.007375454066248908,
+        0.006944083032488922
+      ],
+      "mean_return_reversible": [
+        0.5,
+        0.3125,
+        0.08067536354064941,
+        0.010418260926605688,
+        0.006948975046043762
+      ],
+      "projection_axis_preserved": 1,
+      "return_diag_max_abs_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "return_times": [
+        1,
+        2,
+        8,
+        64,
+        256
+      ],
+      "stationary_uniform": 0.006944444444444444,
+      "true_oriented_current": [
+        -0.125,
+        0.0,
+        0.125
+      ]
+    },
+    "drift:L8": {
+      "entropy_production_nats_per_tick": [
+        0.13732653608351358,
+        0.0,
+        0.13732653608351358
+      ],
+      "integer_reflection_conjugacy": true,
+      "integer_transpose": true,
+      "mean_return_plus_minus": [
+        0.5,
+        0.3046875,
+        0.06430946476757526,
+        0.016184058521213393,
+        0.015625000355679555
+      ],
+      "mean_return_reversible": [
+        0.5,
+        0.3125,
+        0.08067560195922852,
+        0.016108638618193956,
+        0.0156250002195365
+      ],
+      "projection_axis_preserved": 1,
+      "return_diag_max_abs_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "return_times": [
+        1,
+        2,
+        8,
+        64,
+        256
+      ],
+      "stationary_uniform": 0.015625,
+      "true_oriented_current": [
+        -0.125,
+        0.0,
+        0.125
+      ]
+    },
+    "vortex:L12": {
+      "entropy_production_nats_per_tick": [
+        0.1373265360835134,
+        0.0,
+        0.1373265360835134
+      ],
+      "integer_reflection_conjugacy": true,
+      "integer_transpose": true,
+      "mean_return_plus_minus": [
+        0.5,
+        0.3046875,
+        0.07387487590312958,
+        0.009958927500998568,
+        0.006947174496722128
+      ],
+      "mean_return_reversible": [
+        0.5,
+        0.3125,
+        0.08067536354064941,
+        0.010418260926605688,
+        0.006948975046043762
+      ],
+      "projection_axis_preserved": 0,
+      "return_diag_max_abs_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "return_times": [
+        1,
+        2,
+        8,
+        64,
+        256
+      ],
+      "stationary_uniform": 0.006944444444444444,
+      "true_oriented_current": [
+        -0.125,
+        0.0,
+        0.125
+      ]
+    },
+    "vortex:L8": {
+      "entropy_production_nats_per_tick": [
+        0.13732653608351358,
+        0.0,
+        0.13732653608351358
+      ],
+      "integer_reflection_conjugacy": true,
+      "integer_transpose": true,
+      "mean_return_plus_minus": [
+        0.5,
+        0.3046875,
+        0.07387548685073853,
+        0.015989903711648136,
+        0.015625000071733362
+      ],
+      "mean_return_reversible": [
+        0.5,
+        0.3125,
+        0.08067560195922852,
+        0.016108638618193956,
+        0.0156250002195365
+      ],
+      "projection_axis_preserved": 0,
+      "return_diag_max_abs_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "return_times": [
+        1,
+        2,
+        8,
+        64,
+        256
+      ],
+      "stationary_uniform": 0.015625,
+      "true_oriented_current": [
+        -0.125,
+        0.0,
+        0.125
+      ]
+    }
+  },
+  "paired_interventions_not_independent": true,
+  "protocol_sha256": "e3474f5f1f7ad1e66696fa79f37a4db1a83f2d6a4cc81fbae7839b45d4076a58"
+}
