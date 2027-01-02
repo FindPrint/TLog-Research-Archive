@@ -1,0 +1,108 @@
+{
+  "checks": 9231,
+  "coords": 69,
+  "dev_rows": 72,
+  "labels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "levels": {
+    "1/10": {
+      "alpha": "1/10",
+      "calibration_groups": 12,
+      "rank": 12,
+      "stats": {
+        "CAL": {
+          "covered": 24,
+          "group_covered": 12,
+          "group_qualified": 12,
+          "groups": 12,
+          "mean_set_size": 5.291666666666667,
+          "qualified": 24,
+          "refused": 0,
+          "rows": 24,
+          "singleton_errors": 0,
+          "singletons": 1
+        },
+        "HELD": {
+          "covered": 44,
+          "group_covered": 21,
+          "group_qualified": 22,
+          "groups": 24,
+          "mean_set_size": 5.444444444444445,
+          "qualified": 45,
+          "refused": 3,
+          "rows": 48,
+          "singleton_errors": 0,
+          "singletons": 2
+        },
+        "TRANSFER": {
+          "covered": 28,
+          "group_covered": 13,
+          "group_qualified": 16,
+          "groups": 24,
+          "mean_set_size": 4.46875,
+          "qualified": 32,
+          "refused": 16,
+          "rows": 48,
+          "singleton_errors": 1,
+          "singletons": 3
+        }
+      },
+      "threshold": 0.6934996790062535,
+      "threshold_infinite": false
+    },
+    "1/5": {
+      "alpha": "1/5",
+      "calibration_groups": 12,
+      "rank": 11,
+      "stats": {
+        "CAL": {
+          "covered": 23,
+          "group_covered": 11,
+          "group_qualified": 12,
+          "groups": 12,
+          "mean_set_size": 4.375,
+          "qualified": 24,
+          "refused": 0,
+          "rows": 24,
+          "singleton_errors": 1,
+          "singletons": 3
+        },
+        "HELD": {
+          "covered": 41,
+          "group_covered": 18,
+          "group_qualified": 22,
+          "groups": 24,
+          "mean_set_size": 4.466666666666667,
+          "qualified": 45,
+          "refused": 3,
+          "rows": 48,
+          "singleton_errors": 0,
+          "singletons": 3
+        },
+        "TRANSFER": {
+          "covered": 24,
+          "group_covered": 11,
+          "group_qualified": 16,
+          "groups": 24,
+          "mean_set_size": 3.75,
+          "qualified": 32,
+          "refused": 16,
+          "rows": 48,
+          "singleton_errors": 1,
+          "singletons": 2
+        }
+      },
+      "threshold": 0.592560710675153,
+      "threshold_infinite": false
+    }
+  },
+  "measurements_sha256": "9832754798630393c972d6f73015fdf2650475b8ff4c5c347ab7e441545531da",
+  "scope": "posthoc group score qualification on S126-A already used synthetic bank; no independent confirmation"
+}

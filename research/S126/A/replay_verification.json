@@ -1,0 +1,50 @@
+{
+  "private/catalogue_prototype.json": {
+    "bytes": 1343861,
+    "exact": true,
+    "replay": "private/catalogue_prototype_replay.json",
+    "sha256": "e5f5b2d25c806954a507340dcca67265bf28770ef68b35068f88be32ef02d759"
+  },
+  "private/measurements.json": {
+    "bytes": 5045906,
+    "exact": true,
+    "replay": "private/meas_replay.json",
+    "sha256": "9832754798630393c972d6f73015fdf2650475b8ff4c5c347ab7e441545531da"
+  },
+  "private/raw.npz": {
+    "bytes": 966901,
+    "exact": true,
+    "replay": "private/raw_replay.npz",
+    "sha256": "3777355ade3077ada5bf640fbcd22d97ea5f7dfaa42cb14bb9d24e9d4cfad8c8"
+  },
+  "public/audit.json": {
+    "bytes": 719,
+    "exact": true,
+    "replay": "private/audit_replay.json",
+    "sha256": "af981233d851e8d811fd53f01dd6c4504f85170f89481f5ecda64f5af80ea440"
+  },
+  "public/catalogue.json": {
+    "bytes": 83442,
+    "exact": true,
+    "replay": "private/catalogue_replay.json",
+    "sha256": "bd6d0b84579e357a1c5543bcf1914d9a3c0443282ae20392657318acf801c1b6"
+  },
+  "public/diagnostic.json": {
+    "bytes": 800751,
+    "exact": true,
+    "replay": "private/diagnostic_replay.json",
+    "sha256": "461ea3e06db070ea087f075ba3c9cdd157bed78098bcd8fca18751d038ec807d"
+  },
+  "public/measurement_summary.json": {
+    "bytes": 54877,
+    "exact": true,
+    "replay": "private/summary_replay.json",
+    "sha256": "9c683a6dc3fc3b03abd2448a2b75ada40b2a6496323124d778816ae315b0fc5c"
+  },
+  "public/results.json": {
+    "bytes": 1891651,
+    "exact": true,
+    "replay": "private/results_replay.json",
+    "sha256": "b32f98013806b16102949aa69ad4e85cac6af3dcb0cdb45c73af065b099eadea"
+  }
+}

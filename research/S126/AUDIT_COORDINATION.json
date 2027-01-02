@@ -1,0 +1,70 @@
+{
+  "A_cross": 3976,
+  "B_C_cross": 588998,
+  "D_cross": 133,
+  "E_cross": 77967,
+  "E_margin": 35736,
+  "E_own_B": 382660,
+  "E_own_bridge": 24851,
+  "E_root_rank": 69,
+  "cross_review_total": 671074,
+  "frozen_V363_sha256": "cdad29e3536431c08cfa080cf4b96793baf575ba41c575f4fe096720e7acc5d4",
+  "module_archives": [
+    {
+      "bytes": 4989661,
+      "name": "S126_A_Measured_Catalogue_Transfer_Private.zip",
+      "sha256": "095a8cfb8ca3a97c4d15b198eca3af3291eb38748c1787d4160f394339e26d01"
+    },
+    {
+      "bytes": 4989661,
+      "name": "S126_A_Measured_Catalogue_Transfer_Public.zip",
+      "sha256": "095a8cfb8ca3a97c4d15b198eca3af3291eb38748c1787d4160f394339e26d01"
+    },
+    {
+      "bytes": 975558,
+      "name": "S126_B_Qualified_Class_MC_Private.zip",
+      "sha256": "80cedb3bacb1a79d0fc2a94215b3e8f0322c5fac5d098adde186074221429741"
+    },
+    {
+      "bytes": 23067,
+      "name": "S126_B_Qualified_Class_MC_Public.zip",
+      "sha256": "5a0168b44c1a4da96b1066250575295c406264a0a53a93597278897ba6578d64"
+    },
+    {
+      "bytes": 5239907,
+      "name": "S126_C_Conditional_MC_Private.zip",
+      "sha256": "2c0af6cd329b8ea89a2239e1fe7ed25767991868162406725077eaed6180fa81"
+    },
+    {
+      "bytes": 2529416,
+      "name": "S126_C_Conditional_MC_Public.zip",
+      "sha256": "ac8b3718801b7408cdb9ebf6dcb74bf17f254e828e83bc815f39717977904cd8"
+    },
+    {
+      "bytes": 24727,
+      "name": "S126_D_Activity_RR_Catalogue_Backup.zip",
+      "sha256": "0a890db3b3b277ba7277885271fefc987aa299fac7c247d30dfa811b7bb84f42"
+    },
+    {
+      "bytes": 21203,
+      "name": "S126_D_Activity_RR_Catalogue_Public.zip",
+      "sha256": "2599fa189df814772ec87e975da810fad996943639ea42aa919efc9b02eae023"
+    },
+    {
+      "bytes": 2091181,
+      "name": "S126_E_Qualified_Signature_Bridge_Private.zip",
+      "sha256": "6ea5302ea73cc3eb6d3c0b6085d76a028754ed88738570042e3a678f83656d56"
+    },
+    {
+      "bytes": 1049026,
+      "name": "S126_E_Qualified_Signature_Bridge_Public.zip",
+      "sha256": "a2e6baae1b725f3a6cc62524966bbea47fde05a039b40e4a0011c9ede2d0dab3"
+    }
+  ],
+  "root_group_catalogue": 9231,
+  "root_margin_catalogue": 478,
+  "root_margin_exact": 13572,
+  "root_rank": 1745,
+  "scope": "S126 independent targeted audits and exact sensitivity; not independent physical trials",
+  "scope_qc": "All ten archives verified; no raw or row-level individual D data in either archive; only synthetic A/B/C/E. V3.6.3 frozen."
+}

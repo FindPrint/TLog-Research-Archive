@@ -1,0 +1,283 @@
+{
+  "alias": {
+    "A": {
+      "exact_set": [
+        "A",
+        "B"
+      ],
+      "singleton_A_correct": true
+    },
+    "B": {
+      "exact_set": [
+        "A",
+        "B"
+      ],
+      "singleton_A_correct": false
+    }
+  },
+  "catalogue_incomplete_can_exclude_truth": true,
+  "checks": 1745,
+  "group_rows": [
+    {
+      "alpha": "1/10",
+      "group_covered": 9,
+      "groups": 10,
+      "low_group_multiplicity": 1,
+      "nominal_minimum": "9/10",
+      "row_covered": 9
+    },
+    {
+      "alpha": "1/10",
+      "group_covered": 9,
+      "groups": 10,
+      "low_group_multiplicity": 5,
+      "nominal_minimum": "9/10",
+      "row_covered": 7
+    },
+    {
+      "alpha": "1/10",
+      "group_covered": 9,
+      "groups": 10,
+      "low_group_multiplicity": 20,
+      "nominal_minimum": "9/10",
+      "row_covered": 6
+    },
+    {
+      "alpha": "1/10",
+      "group_covered": 9,
+      "groups": 10,
+      "low_group_multiplicity": 100,
+      "nominal_minimum": "9/10",
+      "row_covered": 6
+    },
+    {
+      "alpha": "1/20",
+      "group_covered": 10,
+      "groups": 10,
+      "low_group_multiplicity": 1,
+      "nominal_minimum": "19/20",
+      "row_covered": 10
+    },
+    {
+      "alpha": "1/20",
+      "group_covered": 10,
+      "groups": 10,
+      "low_group_multiplicity": 5,
+      "nominal_minimum": "19/20",
+      "row_covered": 9
+    },
+    {
+      "alpha": "1/20",
+      "group_covered": 10,
+      "groups": 10,
+      "low_group_multiplicity": 20,
+      "nominal_minimum": "19/20",
+      "row_covered": 6
+    },
+    {
+      "alpha": "1/20",
+      "group_covered": 10,
+      "groups": 10,
+      "low_group_multiplicity": 100,
+      "nominal_minimum": "19/20",
+      "row_covered": 6
+    },
+    {
+      "alpha": "1/10",
+      "group_covered": 18,
+      "groups": 20,
+      "low_group_multiplicity": 1,
+      "nominal_minimum": "9/10",
+      "row_covered": 18
+    },
+    {
+      "alpha": "1/10",
+      "group_covered": 18,
+      "groups": 20,
+      "low_group_multiplicity": 5,
+      "nominal_minimum": "9/10",
+      "row_covered": 14
+    },
+    {
+      "alpha": "1/10",
+      "group_covered": 18,
+      "groups": 20,
+      "low_group_multiplicity": 20,
+      "nominal_minimum": "9/10",
+      "row_covered": 13
+    },
+    {
+      "alpha": "1/10",
+      "group_covered": 18,
+      "groups": 20,
+      "low_group_multiplicity": 100,
+      "nominal_minimum": "9/10",
+      "row_covered": 13
+    },
+    {
+      "alpha": "1/20",
+      "group_covered": 19,
+      "groups": 20,
+      "low_group_multiplicity": 1,
+      "nominal_minimum": "19/20",
+      "row_covered": 19
+    },
+    {
+      "alpha": "1/20",
+      "group_covered": 19,
+      "groups": 20,
+      "low_group_multiplicity": 5,
+      "nominal_minimum": "19/20",
+      "row_covered": 16
+    },
+    {
+      "alpha": "1/20",
+      "group_covered": 19,
+      "groups": 20,
+      "low_group_multiplicity": 20,
+      "nominal_minimum": "19/20",
+      "row_covered": 14
+    },
+    {
+      "alpha": "1/20",
+      "group_covered": 19,
+      "groups": 20,
+      "low_group_multiplicity": 100,
+      "nominal_minimum": "19/20",
+      "row_covered": 14
+    },
+    {
+      "alpha": "1/10",
+      "group_covered": 36,
+      "groups": 40,
+      "low_group_multiplicity": 1,
+      "nominal_minimum": "9/10",
+      "row_covered": 36
+    },
+    {
+      "alpha": "1/10",
+      "group_covered": 36,
+      "groups": 40,
+      "low_group_multiplicity": 5,
+      "nominal_minimum": "9/10",
+      "row_covered": 29
+    },
+    {
+      "alpha": "1/10",
+      "group_covered": 36,
+      "groups": 40,
+      "low_group_multiplicity": 20,
+      "nominal_minimum": "9/10",
+      "row_covered": 27
+    },
+    {
+      "alpha": "1/10",
+      "group_covered": 36,
+      "groups": 40,
+      "low_group_multiplicity": 100,
+      "nominal_minimum": "9/10",
+      "row_covered": 27
+    },
+    {
+      "alpha": "1/20",
+      "group_covered": 38,
+      "groups": 40,
+      "low_group_multiplicity": 1,
+      "nominal_minimum": "19/20",
+      "row_covered": 38
+    },
+    {
+      "alpha": "1/20",
+      "group_covered": 38,
+      "groups": 40,
+      "low_group_multiplicity": 5,
+      "nominal_minimum": "19/20",
+      "row_covered": 32
+    },
+    {
+      "alpha": "1/20",
+      "group_covered": 38,
+      "groups": 40,
+      "low_group_multiplicity": 20,
+      "nominal_minimum": "19/20",
+      "row_covered": 29
+    },
+    {
+      "alpha": "1/20",
+      "group_covered": 38,
+      "groups": 40,
+      "low_group_multiplicity": 100,
+      "nominal_minimum": "19/20",
+      "row_covered": 28
+    }
+  ],
+  "multiscale": [
+    {
+      "alpha": "1/10",
+      "groups": 10,
+      "intersection_pointwise": 7,
+      "marginal_covered": [
+        9,
+        9,
+        9
+      ],
+      "simultaneous_group_max": 10
+    },
+    {
+      "alpha": "1/20",
+      "groups": 10,
+      "intersection_pointwise": 10,
+      "marginal_covered": [
+        10,
+        10,
+        10
+      ],
+      "simultaneous_group_max": 10
+    },
+    {
+      "alpha": "1/10",
+      "groups": 20,
+      "intersection_pointwise": 14,
+      "marginal_covered": [
+        18,
+        18,
+        18
+      ],
+      "simultaneous_group_max": 20
+    },
+    {
+      "alpha": "1/20",
+      "groups": 20,
+      "intersection_pointwise": 17,
+      "marginal_covered": [
+        19,
+        19,
+        19
+      ],
+      "simultaneous_group_max": 20
+    },
+    {
+      "alpha": "1/10",
+      "groups": 40,
+      "intersection_pointwise": 28,
+      "marginal_covered": [
+        36,
+        36,
+        36
+      ],
+      "simultaneous_group_max": 37
+    },
+    {
+      "alpha": "1/20",
+      "groups": 40,
+      "intersection_pointwise": 34,
+      "marginal_covered": [
+        38,
+        38,
+        38
+      ],
+      "simultaneous_group_max": 40
+    }
+  ],
+  "scope": "exact synthetic rank per exchangeable group; not physical guarantee"
+}

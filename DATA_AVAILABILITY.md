@@ -1,3 +1,7 @@
+# S126 — disponibilité
+
+A/B/C/E et bancs racine synthétiques ; D PhysioNet Simultaneous measurements, provenance et résultats agrégés, aucune donnée brute ou ligne individuelle redistribuée. Le monolithe V3.6.3 reste inchangé. [Rapport S126](research/S126/README_S126.md) · [Archives](research/S126/ASSETS.md).
+
 # S125 — disponibilité
 
 A/B/C/root/E : données synthétiques ; D : source Causal Chambers CC BY 4.0, provenance et code de récupération, agrégats et diagnostics, pas de données source tierces brutes. Aucun jeu de données inclus dans le monolithe. [Rapport S125](research/S125/README_S125.md) · [Archives](research/S125/ASSETS.md).

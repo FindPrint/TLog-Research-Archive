@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — research laboratory
 
+**S126 — Measured signature catalogue.** S126 bridges measured 29-field signatures and the declared C1–C6 inverse/MC catalogue, with group-level qualification and possible versus robust compatibility under declared margins. Transfer and hidden sensor bias limit identifiability; complementary acquisition may help conditionally. V3.6.3 remains unchanged. [Report (FR)](research/S126/README_S126.md) · [Evidence](research/S126/ASSETS.md).
+
 **S125 — Class Monte Carlo and perturbation response.** S125 introduces V3.6.3, an optional joint C1–C6 Monte Carlo component for declared finite catalogs, by level/scale/role/question. Exact compatibility counts are retained; declared intervention models remain conditional, with no physical posterior or causal diagnosis. Perturbation, CSD, reference acquisition and real wind-tunnel tests find local but not universally confirmed gains. [Report (FR)](research/S125/README_S125.md) · [Evidence](research/S125/ASSETS.md).
 
 **S124 — Reference frames, cascades and acquisition.** S124 separates declared metrics, intrinsic perturbation and reference acquisition at equal cost. Rotation and noise can affect standardized F3 distances; complementary acquisition helps conditionally, not the historical 29 systematically. V3.6.2 is a software-only candidate with an optional C8 frame contract; no theory change or automatic physical qualification. [Report (FR)](research/S124/README_S124.md) · [Evidence](research/S124/ASSETS.md).

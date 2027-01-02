@@ -1,3 +1,7 @@
+# S126 — Catalogue de signatures mesurées
+
+S126 relie les signatures réellement mesurées des 29 au catalogue inverse/MC C1–C6, avec qualification par groupes, marges déclarées et distinction possible/robuste. Le transfert et les biais instrumentaux limitent l'identification ; une acquisition complémentaire peut aider sans garantir la causalité. V3.6.3 est gelée, aucune modification de la théorie. [Rapport](../research/S126/README_S126.md) · [Archives](../research/S126/ASSETS.md).
+
 # S125 — Monte-Carlo de classes et réponse aux perturbations
 
 S125 introduit V3.6.3 candidate, Monte-Carlo conjoint de classes C1–C6 sur catalogue fini déclaré, par niveau/échelle/rôle/question. Les dénombrements exacts sont conservés et l'intervention reste conditionnelle à un modèle externe, sans posterior ni diagnostic causal. Les campagnes sur les 29, le CSD, le repère et une soufflerie réelle donnent des gains locaux mais aucune supériorité universelle confirmée. [Rapport](../research/S125/README_S125.md) · [Archives](../research/S125/ASSETS.md).

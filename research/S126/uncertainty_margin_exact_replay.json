@@ -1,0 +1,58 @@
+{
+  "checks": 13572,
+  "hidden_bias_example": {
+    "broader": [
+      "A",
+      "B",
+      "C"
+    ],
+    "declared": [
+      "B"
+    ],
+    "truth": "A, hidden outside initially declared measurement bound"
+  },
+  "scope": "exact rational model, conditional on declared error and catalogue boxes",
+  "singleton_intersects_not_contains": {
+    "possible": [
+      "D"
+    ],
+    "robust": []
+  },
+  "summaries": {
+    "0": {
+      "groups": 256,
+      "missing": 31,
+      "out_of_catalog": 162,
+      "possible_single": 54,
+      "robust_single": 45
+    },
+    "1": {
+      "groups": 256,
+      "missing": 31,
+      "out_of_catalog": 66,
+      "possible_single": 80,
+      "robust_single": 3
+    },
+    "1/2": {
+      "groups": 256,
+      "missing": 31,
+      "out_of_catalog": 118,
+      "possible_single": 66,
+      "robust_single": 24
+    },
+    "1/4": {
+      "groups": 256,
+      "missing": 31,
+      "out_of_catalog": 162,
+      "possible_single": 54,
+      "robust_single": 24
+    },
+    "2": {
+      "groups": 256,
+      "missing": 31,
+      "out_of_catalog": 4,
+      "possible_single": 40,
+      "robust_single": 0
+    }
+  }
+}

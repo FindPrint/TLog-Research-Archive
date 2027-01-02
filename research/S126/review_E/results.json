@@ -1,0 +1,444 @@
+{
+  "E": {
+    "batteries": 340,
+    "calibration": {
+      "DIRECT": {
+        "logistic": {
+          "finite": true,
+          "support": 12
+        },
+        "periodic": {
+          "finite": true,
+          "support": 12
+        },
+        "rapid_ar": {
+          "finite": true,
+          "support": 12
+        },
+        "slow_ar": {
+          "finite": true,
+          "support": 12
+        }
+      },
+      "FIELDS29": {
+        "logistic": {
+          "finite": true,
+          "support": 110
+        },
+        "periodic": {
+          "finite": true,
+          "support": 106
+        },
+        "rapid_ar": {
+          "finite": false,
+          "support": 110
+        },
+        "slow_ar": {
+          "finite": false,
+          "support": 105
+        }
+      },
+      "UNION": {
+        "logistic": {
+          "finite": true,
+          "support": 122
+        },
+        "periodic": {
+          "finite": true,
+          "support": 118
+        },
+        "rapid_ar": {
+          "finite": false,
+          "support": 122
+        },
+        "slow_ar": {
+          "finite": false,
+          "support": 117
+        }
+      }
+    },
+    "comparison_root": "Same rectangular overlap/inclusion identity center_margin >= -radius vs >= radius; root A union of prototypes containment sufficient per prototype only; E one rectangular envelope per declared family. Neither physical coverage guarantee.",
+    "historical_fields_slots": 9860,
+    "margin_aggregate": {
+      "DIRECT": [
+        {
+          "ambiguous_possible": 5,
+          "no_possible": 1,
+          "singleton_possible": 18,
+          "true_contained": 22,
+          "true_possible": 22,
+          "unknown_support": 0
+        },
+        {
+          "ambiguous_possible": 5,
+          "no_possible": 1,
+          "singleton_possible": 18,
+          "true_contained": 11,
+          "true_possible": 22,
+          "unknown_support": 0
+        },
+        {
+          "ambiguous_possible": 6,
+          "no_possible": 0,
+          "singleton_possible": 18,
+          "true_contained": 6,
+          "true_possible": 24,
+          "unknown_support": 0
+        }
+      ],
+      "FIELDS29": [
+        {
+          "ambiguous_possible": 24,
+          "no_possible": 0,
+          "singleton_possible": 0,
+          "true_contained": 0,
+          "true_possible": 22,
+          "unknown_support": 24
+        },
+        {
+          "ambiguous_possible": 24,
+          "no_possible": 0,
+          "singleton_possible": 0,
+          "true_contained": 0,
+          "true_possible": 22,
+          "unknown_support": 24
+        },
+        {
+          "ambiguous_possible": 24,
+          "no_possible": 0,
+          "singleton_possible": 0,
+          "true_contained": 0,
+          "true_possible": 24,
+          "unknown_support": 24
+        }
+      ],
+      "UNION": [
+        {
+          "ambiguous_possible": 24,
+          "no_possible": 0,
+          "singleton_possible": 0,
+          "true_contained": 0,
+          "true_possible": 22,
+          "unknown_support": 24
+        },
+        {
+          "ambiguous_possible": 24,
+          "no_possible": 0,
+          "singleton_possible": 0,
+          "true_contained": 0,
+          "true_possible": 22,
+          "unknown_support": 24
+        },
+        {
+          "ambiguous_possible": 24,
+          "no_possible": 0,
+          "singleton_possible": 0,
+          "true_contained": 0,
+          "true_possible": 24,
+          "unknown_support": 24
+        }
+      ]
+    },
+    "matrix": {
+      "DIRECT": {
+        "control_macro": {
+          "ambiguous": 5,
+          "empty": 0,
+          "n": 24,
+          "singleton_correct": 18,
+          "singleton_wrong": 1,
+          "true_not_excluded": 23,
+          "unresolved": 0
+        },
+        "control_micro": {
+          "ambiguous": 6,
+          "empty": 0,
+          "n": 24,
+          "singleton_correct": 17,
+          "singleton_wrong": 1,
+          "true_not_excluded": 23,
+          "unresolved": 0
+        },
+        "flux_macro": {
+          "ambiguous": 6,
+          "empty": 0,
+          "n": 24,
+          "singleton_correct": 18,
+          "singleton_wrong": 0,
+          "true_not_excluded": 24,
+          "unresolved": 0
+        },
+        "flux_micro": {
+          "ambiguous": 6,
+          "empty": 0,
+          "n": 24,
+          "singleton_correct": 18,
+          "singleton_wrong": 0,
+          "true_not_excluded": 24,
+          "unresolved": 0
+        },
+        "joint": {
+          "ambiguous": 5,
+          "empty": 1,
+          "n": 24,
+          "rank_covered": 22,
+          "singleton_correct": 17,
+          "singleton_wrong": 1,
+          "true_not_excluded": 22,
+          "unresolved": 0
+        }
+      },
+      "FIELDS29": {
+        "control_macro": {
+          "ambiguous": 24,
+          "empty": 0,
+          "n": 24,
+          "singleton_correct": 0,
+          "singleton_wrong": 0,
+          "true_not_excluded": 24,
+          "unresolved": 24
+        },
+        "control_micro": {
+          "ambiguous": 24,
+          "empty": 0,
+          "n": 24,
+          "singleton_correct": 0,
+          "singleton_wrong": 0,
+          "true_not_excluded": 23,
+          "unresolved": 24
+        },
+        "flux_macro": {
+          "ambiguous": 24,
+          "empty": 0,
+          "n": 24,
+          "singleton_correct": 0,
+          "singleton_wrong": 0,
+          "true_not_excluded": 24,
+          "unresolved": 24
+        },
+        "flux_micro": {
+          "ambiguous": 24,
+          "empty": 0,
+          "n": 24,
+          "singleton_correct": 0,
+          "singleton_wrong": 0,
+          "true_not_excluded": 23,
+          "unresolved": 24
+        },
+        "joint": {
+          "ambiguous": 24,
+          "empty": 0,
+          "n": 24,
+          "rank_covered": 22,
+          "singleton_correct": 0,
+          "singleton_wrong": 0,
+          "true_not_excluded": 22,
+          "unresolved": 24
+        }
+      },
+      "UNION": {
+        "control_macro": {
+          "ambiguous": 24,
+          "empty": 0,
+          "n": 24,
+          "singleton_correct": 0,
+          "singleton_wrong": 0,
+          "true_not_excluded": 24,
+          "unresolved": 24
+        },
+        "control_micro": {
+          "ambiguous": 24,
+          "empty": 0,
+          "n": 24,
+          "singleton_correct": 0,
+          "singleton_wrong": 0,
+          "true_not_excluded": 23,
+          "unresolved": 24
+        },
+        "flux_macro": {
+          "ambiguous": 24,
+          "empty": 0,
+          "n": 24,
+          "singleton_correct": 0,
+          "singleton_wrong": 0,
+          "true_not_excluded": 24,
+          "unresolved": 24
+        },
+        "flux_micro": {
+          "ambiguous": 24,
+          "empty": 0,
+          "n": 24,
+          "singleton_correct": 0,
+          "singleton_wrong": 0,
+          "true_not_excluded": 23,
+          "unresolved": 24
+        },
+        "joint": {
+          "ambiguous": 24,
+          "empty": 0,
+          "n": 24,
+          "rank_covered": 22,
+          "singleton_correct": 0,
+          "singleton_wrong": 0,
+          "true_not_excluded": 22,
+          "unresolved": 24
+        }
+      }
+    },
+    "singleton_gap": {
+      "DIRECT": [
+        {
+          "singleton_possible_no_containment": 0,
+          "singleton_possible_wrong": 1
+        },
+        {
+          "singleton_possible_no_containment": 6,
+          "singleton_possible_wrong": 1
+        },
+        {
+          "singleton_possible_no_containment": 12,
+          "singleton_possible_wrong": 0
+        }
+      ],
+      "FIELDS29": [
+        {
+          "singleton_possible_no_containment": 0,
+          "singleton_possible_wrong": 0
+        },
+        {
+          "singleton_possible_no_containment": 0,
+          "singleton_possible_wrong": 0
+        },
+        {
+          "singleton_possible_no_containment": 0,
+          "singleton_possible_wrong": 0
+        }
+      ],
+      "UNION": [
+        {
+          "singleton_possible_no_containment": 0,
+          "singleton_possible_wrong": 0
+        },
+        {
+          "singleton_possible_no_containment": 0,
+          "singleton_possible_wrong": 0
+        },
+        {
+          "singleton_possible_no_containment": 0,
+          "singleton_possible_wrong": 0
+        }
+      ]
+    }
+  },
+  "archives": [
+    {
+      "manifest_entries": 44,
+      "members": 29,
+      "name": "A/S126_A_Measured_Catalogue_Transfer_Private.zip",
+      "sha256": "095a8cfb8ca3a97c4d15b198eca3af3291eb38748c1787d4160f394339e26d01"
+    },
+    {
+      "manifest_entries": 44,
+      "members": 29,
+      "name": "A/S126_A_Measured_Catalogue_Transfer_Public.zip",
+      "sha256": "095a8cfb8ca3a97c4d15b198eca3af3291eb38748c1787d4160f394339e26d01"
+    },
+    {
+      "manifest_entries": 29,
+      "members": 19,
+      "name": "B/S126_B_Qualified_Class_MC_Private.zip",
+      "sha256": "80cedb3bacb1a79d0fc2a94215b3e8f0322c5fac5d098adde186074221429741"
+    },
+    {
+      "manifest_entries": 11,
+      "members": 12,
+      "name": "B/S126_B_Qualified_Class_MC_Public.zip",
+      "sha256": "5a0168b44c1a4da96b1066250575295c406264a0a53a93597278897ba6578d64"
+    },
+    {
+      "manifest_entries": 50,
+      "members": 33,
+      "name": "C/S126_C_Conditional_MC_Private.zip",
+      "sha256": "2c0af6cd329b8ea89a2239e1fe7ed25767991868162406725077eaed6180fa81"
+    },
+    {
+      "manifest_entries": 18,
+      "members": 19,
+      "name": "C/S126_C_Conditional_MC_Public.zip",
+      "sha256": "ac8b3718801b7408cdb9ebf6dcb74bf17f254e828e83bc815f39717977904cd8"
+    },
+    {
+      "manifest_entries": 25,
+      "members": 15,
+      "name": "D/S126_D_Activity_RR_Catalogue_Backup.zip",
+      "sha256": "0a890db3b3b277ba7277885271fefc987aa299fac7c247d30dfa811b7bb84f42"
+    },
+    {
+      "manifest_entries": 11,
+      "members": 12,
+      "name": "D/S126_D_Activity_RR_Catalogue_Public.zip",
+      "sha256": "2599fa189df814772ec87e975da810fad996943639ea42aa919efc9b02eae023"
+    },
+    {
+      "manifest_entries": 49,
+      "members": 36,
+      "name": "E/S126_E_Qualified_Signature_Bridge_Private.zip",
+      "sha256": "6ea5302ea73cc3eb6d3c0b6085d76a028754ed88738570042e3a678f83656d56"
+    },
+    {
+      "manifest_entries": 35,
+      "members": 22,
+      "name": "E/S126_E_Qualified_Signature_Bridge_Public.zip",
+      "sha256": "a2e6baae1b725f3a6cc62524966bbea47fde05a039b40e4a0011c9ede2d0dab3"
+    }
+  ],
+  "assertions": {
+    "A_synthetic_arrays": 56,
+    "A_synthetic_keys": 4,
+    "CAL_radius": 12,
+    "CAL_scores": 12,
+    "C_synthetic_arrays": 960,
+    "C_synthetic_baseline": 60,
+    "C_synthetic_context": 60,
+    "C_zip_evidence": 2,
+    "DEV_masks": 12,
+    "D_aggregate_only": 6,
+    "D_no_raw_individual": 2,
+    "E_direct_synthetic_replay": 1008,
+    "E_zip_margin": 2,
+    "E_zip_synthetic_signatures": 3,
+    "MC_discrepancy": 864,
+    "MC_exact_vs_sample": 864,
+    "MC_not_causal_or_physical": 72,
+    "MC_seed_not_prune_exact": 1,
+    "actual_core_example": 1,
+    "calibration_frozen": 1,
+    "category_envelope": 16,
+    "compiler_no_truth_argument": 1,
+    "core_frozen": 1,
+    "disjoint_groups": 1,
+    "exact_view_sets": 360,
+    "future_not_decoded": 1,
+    "group_rank": 12,
+    "interval_sets": 216,
+    "margin_aggregate": 9,
+    "margin_classification": 34944,
+    "margin_counts": 864,
+    "monotonicity": 144,
+    "outward_envelope": 488,
+    "outward_tightness": 488,
+    "rank_coverage": 72,
+    "rational_margin": 34944,
+    "signature_support": 1,
+    "true_label_reattach": 72,
+    "true_score": 72,
+    "unqualified_not_numeric": 520,
+    "view_aggregate": 15,
+    "zero_radius_exact": 72,
+    "zip_crc": 10,
+    "zip_manifest_entry": 316,
+    "zip_manifest_path": 316,
+    "zip_paths": 10
+  },
+  "total_assertions": 77967
+}

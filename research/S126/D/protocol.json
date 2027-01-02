@@ -1,0 +1,14 @@
+{
+  "core_sha256": "cdad29e3536431c08cfa080cf4b96793baf575ba41c575f4fe096720e7acc5d4",
+  "core_version": "V3.6.3",
+  "cost": "same RR inputs across catalogues; F3 compute higher; expert annotations and raw markers externally provided; no sensor cost inference or online availability claim. No waveform or individual derived record redistribution even private; aggregate only.",
+  "event": "exactly one raw FAROS_Marker per requested label; manual same-label >15 s difference or multiple manual same-label refuse; no manual-only target; use preceding documented phase marker Rest/Walking and following raw 2-Back or manual Running only as guard (not target)",
+  "labels": [
+    "Walking",
+    "2-Back"
+  ],
+  "signatures": "actual F3 s57 qualified 29 fields at each pre/post window on RR sequence, order undeclared; signed POST\u2212PRE only same field numeric available both, preserve per-field masks/counts; no latent dimension averaging, categorical not dimension. Catalog coordinates complete in TRAIN, DEV range >32ulp; distance max normalized absolute signed differences over fixed joint coords; retain all labels whose closest TRAIN profile distance \u2264 maximum same-label distance observed in CAL, no probabilistic guarantee. Require both classes in TRAIN and CAL or abstain; no imputation. Catalog DIRECT same rule with RR mean, SD, RMSSD, lag1, median, min/max per window and POST\u2212PRE; DIRECT_SIGN predicts walking if macro mean RR falls, 2-back if rises, abstain zero. Strong direct comparator, no claim fixed sign universal. Primary gate: at least 5 TRAIN subjects, 2 CAL and 3 HELD each with both labels qualified; catalog 29 true label coverage \u226590%, singleton coverage \u226550%, conditional singleton errors \u226410%, and correct singleton rate \u2265 DIRECT_SIGN correct singleton rate. Report support and ambiguity separately; no p-values.",
+  "source_metadata_sha256": "bb46bebcab8c3cf62cff009d7bf5ff94dcd6f049b58e399fc66d8640d30fabe6",
+  "split": "TRAIN subjects x001..x006; CAL x007..x009; HELD x010..x013, all observations by subject disjoint; no use of identity/sequence order as predictive feature",
+  "windows": "RR in seconds from expert type1 beat timestamps at 256Hz. Each RR consists of adjacent beats, no compaction. Pre candidate last 128 intervals with both endpoints within [max(event\u2212240s,previous marker+20s), event\u221220s]; post first128 within [event+20s,min(event+240s,next phase guard\u221220s)]. If any interval outside [.25,2] seconds, non-type1 or non-increasing refuse entire event; no replacement. Windows n=48,80,128 use suffix pre and prefix post, no interpolation; event labels independently given but fixed protocol order confound. Beats indices not physical uniform time. No subject identifiers or per-event outputs public/private."
+}
