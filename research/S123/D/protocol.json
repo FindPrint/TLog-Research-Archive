@@ -1,0 +1,55 @@
+{
+  "campaign":"S123-D",
+  "source":{
+    "paper":"https://doi.org/10.3389/fbinf.2021.817254",
+    "source_repo":"https://github.com/Endesfelder-Lab/SMLMComputational",
+    "commit":"4aed21a08e9b43a5d049d5524b7692f7ad7bc96d",
+    "file":"https://raw.githubusercontent.com/Endesfelder-Lab/SMLMComputational/4aed21a08e9b43a5d049d5524b7692f7ad7bc96d/Data/Ecoli_RNAP_fiducials_RAPIDSTORM.txt",
+    "sha256":"875b1f6c5a87750998b1b2f766ba43fcb222c8ed6d1771b7a2519280927559b3",
+    "bytes":7937558,
+    "n_rows":280885,
+    "frames":[0,12995],
+    "units":["nm","nm","frame","A/D count"],
+    "nominal_fps":16.67,
+    "license":"Author-linked public GPL-3.0 repository; article open. Original table retained locally, not redistributed. No independent camera or external physical position sensor.",
+    "scope":"Real fluorescence localization, E. coli RNAP experiment. Introduced fluorescent fiducials are described by authors; marker identities derived by DEV time continuity/brightness (not manual truth IDs)."
+  },
+  "dev":[0,2499],
+  "held_blocks":[[2500,3499],[3500,4499],[4500,5499],[5500,6499],[6500,7499],[7500,8499],[8500,9499],[9500,10499],[10500,11499],[11500,12499]],
+  "unused":[12500,12995],
+  "tracking":{
+    "seed_frame":0,
+    "seed_intensity_strict_gt":100000,
+    "candidate_intensity_strict_gt":50000,
+    "gating_distance_strict_lt_nm":300,
+    "assignment":"mutual nearest previous valid position per marker; no imputation; preserve NaN and update only valid unique matches; sort seeds by x",
+    "dev_min_coverage":0.99,
+    "dev_max_median_adjacent_jump_nm":30,
+    "dev_min_initial_separation_nm":1000,
+    "expected_qualified_markers":12,
+    "held_min_coverage_all_markers_per_block":0.95,
+    "roles":[[0,1,2],[3,4,5],[6,7,8],[9,10,11]],
+    "roles_description":"indices of qualified x-sorted seeds [target, simultaneous reference, third independent-object validation]; fixed on DEV, no held reselection.",
+    "held_start_tracking":"continue last valid marker positions from DEV causally, no future trajectory selection"
+  },
+  "choices":{
+    "lags_frames":[2,10,60,240],
+    "shift_frames":120,
+    "displacement":"D(t,h)=position[t+h]-position[t]",
+    "support":"per block, t from start+120 to end-h inclusive. For all compared arms and validation require finite target at t-1,t,t+h-1,t+h, reference t,t+h,t-120,t+h-120, validator t,t+h. Require at least 80% possible common pairs for each triple×lag. Refuse all comparative scores for unqualified cell, no imputation or gap compaction.",
+    "arms":{
+      "raw":"D_target(t,h), 2 observations",
+      "dev_linear":"D_target(t,h)-h*OLS_velocity_DEV, 2 contemporaneous observations; diagnostic, not equal cost",
+      "redundant":"[D_target(t,h)+D_target(t-1,h)]/2, 4 distinct endpoint observations",
+      "relative":"D_target(t,h)-D_reference(t,h), 4 endpoint observations, distinct physical marker, same camera",
+      "wrongshift":"D_target(t,h)-D_reference(t-120,h), 4 endpoints past reference, negative control",
+      "validator":"D_target(t,h)-D_third(t,h), 4 endpoints but separately named validation diagnostic, no optimization"
+    },
+    "target":"zero vector for anchored markers (physical negative control assumption, not independent exact position truth). No biological target dynamics or full three-way attribution claimed.",
+    "metrics":"RMSE vector norm, mean norm, median norm, signed mean x/y, bias square and centered MSD, raw target/reference displacement correlation; paired differences relative versus redundant, wrongshift, raw, per cell and per block unweighted triples. Across blocks report arithmetic macro of block RMSE, not pooling dependent pairs; no inferential p-values (single movie).",
+    "descriptive_gate":"For each of h=60 and 240, all 10 blocks must qualify four triples; relative macro RMSE <0.70 × redundant and relative lower in >=7/10 blocks. Additional h=2,10 and wrong-shift controls are explanatory; no adoption from one movie.",
+    "cost_scope":"equal count of four localized 2D endpoints in redundant and reference-relative arms; shared camera and acquisition time; count is a proxy not hardware cost or independence.",
+    "no_f3_confirmatory":"Direct vector-displacement calibration only; no claim on estimated dimension or references from static markers. No V3.6.1 change."
+  },
+  "freeze_note":"Source metadata (including frame column 0..12995) and first 2500 frame DEV only examined for numerical tracking parameters. Held target values not evaluated before this protocol. Every held block retained including any missing-data qualification failure; no criteria change."
+}

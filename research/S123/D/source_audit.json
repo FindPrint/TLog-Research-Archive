@@ -1,0 +1,25 @@
+{
+  "selected_source": {
+    "article": "https://doi.org/10.3389/fbinf.2021.817254",
+    "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9580916/",
+    "repo": "https://github.com/Endesfelder-Lab/SMLMComputational",
+    "commit": "4aed21a08e9b43a5d049d5524b7692f7ad7bc96d",
+    "tree": "0a88a0baf90a89df04db99da3526c71c94f1eb65",
+    "source_git_blob": "fcaa14501c3966a3a34e1a000dbee359df27aa32",
+    "source_sha256": "875b1f6c5a87750998b1b2f766ba43fcb222c8ed6d1771b7a2519280927559b3",
+    "source_bytes": 7937558,
+    "source_file": "Data/Ecoli_RNAP_fiducials_RAPIDSTORM.txt",
+    "localization_count": 280885,
+    "frame_bounds": [0, 12995],
+    "calibration": "Source header specifies nm positions and amplitude A/D count; 16.67 Hz nominal camera cadence in methods; no external metrology of frame positions or clock.",
+    "reference_provenance": "Authors' module 4a explicitly concerns stable fluorescent fiducial markers introduced for drift correction. The candidate tracks are identified from DEV brightness and continuity, not independently labelled. Separate objects, same acquisition, no independent camera.",
+    "rights": "Open linked teaching repository identifies GPL-3.0; original data never included in any S123-D archive. Derived aggregate diagnostics, own code and provenance only."
+  },
+  "other_prospect_not_used": {
+    "campaign": "EUREC4A Meteor, LIMRAD94",
+    "doi": "https://doi.org/10.25326/164",
+    "schema": "https://howto.eurec4a.eu/meteor_cloudradar.html",
+    "policy": "https://eurec4a.eu/data-simulations/data",
+    "reason": "Source policy requests coordination with instrument PI and no redistribution. Derived radar fields are not independent truth; separately accessible Seapath match and timing not established. No contact, numerical measurements, or scores used."
+  }
+}
