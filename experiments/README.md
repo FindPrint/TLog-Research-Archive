@@ -1,3 +1,7 @@
+# S136 — Métrologie orientée par la question et acquisition
+
+S136 démontre conditionnellement que plusieurs profils D peuvent partager une même tension intégrée et qu'une courte courbe n'identifie pas toutes les questions. Les acquisitions complémentaires et le retrait des flux redondants dépendent de l'objectif et du contrat ; le MC ne gagne pas globalement. Les gains des familles ne se confirment pas sur un nouveau banc thermique. V3.6.8 candidate ajoute appariement stable des points, métriques déclarées, diagnostics de résolution et références conditionnelles par question ; 408/408 complets, 359/359 unifiés. Théorie et 29 champs intacts. [Rapport](../research/S136/README_S136.md) · [Archives](../research/S136/ASSETS.md).
+
 # S135 — Géométrie intrinsèque et cadre d’observation
 
 S135 montre que la métrique transportée et un plan de sélection des points commun sont nécessaires pour distinguer variation physique et observation. Quatre portes métrologiques conditionnelles B passent avec corrections externes connues ; les acquisitions complémentaires discriminent les alias synthétiques mais les 29 et les cascades signées ne sont pas confirmés. Sur un banc thermique réel, C2 et C6 apportent des gains locaux, avec couverture fragile et sans validation externe de dimension critique. Les références conjointes restent conditionnelles. V3.6.7 inchangée. [Rapport](../research/S135/README_S135.md) · [Archives](../research/S135/ASSETS.md).

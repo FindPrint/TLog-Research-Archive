@@ -1,0 +1,40 @@
+{
+  "frozen_parent": "37e1e3f994c8669755e35a45e5e4403d613b62eff2f39d0cc3f791f1be388e75",
+  "candidate_sha256": "0189a2c4f93efe2ed1ce68ec3e2c4509587d29de407d9815fea5dcf1e51c3001",
+  "candidate": {
+    "all": 408,
+    "unified": 359,
+    "external": 209,
+    "historical_regression": 10000,
+    "unchanged_sections": 20,
+    "theory_registry_exact": true
+  },
+  "checks": {
+    "A_author": 99016,
+    "A_independent": 89586,
+    "B_author": 96841,
+    "B_independent": 59063,
+    "C_author_primary": 1193347,
+    "C_author_short_r1": 365425,
+    "C_independent": 813193,
+    "D_author": [
+      585,
+      420,
+      54,
+      88
+    ],
+    "D_independent": 798,
+    "E_independent": 80,
+    "F_author": [
+      1664,
+      3840
+    ],
+    "F_independent": 7576,
+    "scope_independent": 1226
+  },
+  "independent_total": 971522,
+  "scope": "All ten author ZIPs scope-verified; no third-party raw or individual data; checks not independent physical trials. Review independently reconstructs selected numeric contracts/metrics and checks software outputs, not all model refits. Original V367 frozen; candidate opt-in; no universal physical or medical claim.",
+  "review_manifest_sha256": "c0641a0659658b25ea8c3740046159fc6097b569bfeaa6e86178a715535f3d44",
+  "review_replays_exact": 7,
+  "review_zip_scope": 10
+}

@@ -1,3 +1,7 @@
+# S136 — disponibilité
+
+A/B/C/F : constructions et résultats synthétiques ; E : source et exemples synthétiques ; D : source de LED thermique auteur avec licence de données CC BY 4.0 déclarée, scripts et agrégats seulement. Aucune donnée tierce brute ni donnée individuelle dans publication publique ou sauvegarde privée. Aucun transfert strict du modèle chauffe-eau TFP certifié. [Rapport S136](research/S136/README_S136.md) · [Archives](research/S136/ASSETS.md).
+
 # S135 — disponibilité
 
 A/B/C/F : constructions, données et résultats synthétiques ; D : provenance de la source Thermal Fluid Predictor (licence CC BY 4.0 déclarée par les auteurs), scripts et seuls agrégats. Aucune donnée tierce brute ni donnée individuelle dans les archives publiques et privées. Le banc thermique unique ne constitue pas une validation externe intersites. [Rapport S135](research/S135/README_S135.md) · [Archives](research/S135/ASSETS.md).

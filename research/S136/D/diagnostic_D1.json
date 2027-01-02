@@ -1,0 +1,42 @@
+{
+  "aggregates": {
+    "850nm_10mm": {
+      "ambient_std_C_median": 0.04552884994774227,
+      "current_std_mA_median": 0.049095127289521416,
+      "electrical_power_relative_std_median": 0.006460284227956085,
+      "pearson_power_density_target_rise_t128": 0.995899771767276,
+      "pearson_power_density_target_rise_t158": 0.9957655904780826,
+      "runs": 20,
+      "voltage_std_V_median": 0.011976493237439649
+    },
+    "850nm_15mm": {
+      "ambient_std_C_median": 0.033027199373206015,
+      "current_std_mA_median": 0.04301779871006171,
+      "electrical_power_relative_std_median": 0.006368764044310304,
+      "pearson_power_density_target_rise_t128": 0.9924315992550032,
+      "pearson_power_density_target_rise_t158": 0.9930969424814264,
+      "runs": 21,
+      "voltage_std_V_median": 0.011274279356127315
+    },
+    "940nm_10mm": {
+      "ambient_std_C_median": 0.047419493865259836,
+      "current_std_mA_median": 0.04648562235721358,
+      "electrical_power_relative_std_median": 0.004418140434281798,
+      "pearson_power_density_target_rise_t128": 0.9926387609174656,
+      "pearson_power_density_target_rise_t158": 0.9934966742446162,
+      "runs": 21,
+      "voltage_std_V_median": 0.007622950544244669
+    },
+    "940nm_15mm": {
+      "ambient_std_C_median": 0.03505819659419846,
+      "current_std_mA_median": 0.028658886703943114,
+      "electrical_power_relative_std_median": 0.005332976587747098,
+      "pearson_power_density_target_rise_t128": 0.9950653507858669,
+      "pearson_power_density_target_rise_t158": 0.9941688407716143,
+      "runs": 21,
+      "voltage_std_V_median": 0.007762087348130019
+    }
+  },
+  "assertions": 88,
+  "status": "post-score DEV-only descriptive diagnostic; no causal or thermal absorbed power attribution"
+}

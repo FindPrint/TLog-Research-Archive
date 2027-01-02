@@ -1,0 +1,121 @@
+{
+  "checks": 813193,
+  "primary": {
+    "calibration": {
+      "0": {
+        "covered": 8,
+        "n": 8
+      },
+      "1": {
+        "covered": 24,
+        "n": 24
+      },
+      "2": {
+        "covered": 32,
+        "n": 32
+      },
+      "3": {
+        "covered": 4,
+        "n": 16
+      }
+    },
+    "contrasts": [
+      {
+        "CI": [
+          -0.09791666666666667,
+          -0.0625
+        ],
+        "P": "MC8",
+        "Q": "FIX_IND",
+        "difference": -0.08020833333333333,
+        "gate": false,
+        "question": 5
+      },
+      {
+        "CI": [
+          0.5927083333333334,
+          0.6104166666666667
+        ],
+        "P": "GREEDY",
+        "Q": "FIX_RED",
+        "difference": 0.6020833333333333,
+        "gate": true,
+        "question": 5
+      },
+      {
+        "CI": [
+          0.259375,
+          0.31979166666666664
+        ],
+        "P": "MC8_D",
+        "Q": "MC8",
+        "difference": 0.2885416666666667,
+        "gate": true,
+        "question": 0
+      },
+      {
+        "CI": [
+          0.7312500000000001,
+          0.75
+        ],
+        "P": "MC8_M",
+        "Q": "MC8_OBS",
+        "difference": 0.74375,
+        "gate": true,
+        "question": 1
+      }
+    ],
+    "decisions": 18720,
+    "groups": 80
+  },
+  "scope": "Independent integer interval sets, paths, selection among recorded scores (not re-computed counterfactual planner), aliases, bootstrap and pruning. Source actual V367 spot checks supplied by author, not independently repeated.",
+  "short_R1": {
+    "calibration": {
+      "1": {
+        "covered": 8,
+        "n": 8
+      },
+      "2": {
+        "covered": 15,
+        "n": 16
+      }
+    },
+    "contrasts": [
+      {
+        "CI": [
+          -0.06666666666666667,
+          -0.05
+        ],
+        "P": "MC8",
+        "Q": "FIX_IND",
+        "difference": -0.06041666666666667,
+        "gate": false,
+        "question": 5
+      },
+      {
+        "CI": [
+          0.20833333333333331,
+          0.31666666666666665
+        ],
+        "P": "MC8_D",
+        "Q": "MC8",
+        "difference": 0.275,
+        "gate": true,
+        "question": 0
+      },
+      {
+        "CI": [
+          0.0,
+          0.0
+        ],
+        "P": "MC8_PRUNED",
+        "Q": "MC8",
+        "difference": 0.0,
+        "gate": false,
+        "question": 5
+      }
+    ],
+    "decisions": 7200,
+    "groups": 24
+  }
+}

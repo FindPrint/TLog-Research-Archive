@@ -1,0 +1,21 @@
+{
+  "checks": 798,
+  "contrasts_all_fail": true,
+  "counts": {
+    "CAL_qualified": 28,
+    "CAL_requested": 28,
+    "DEV_qualified": 83,
+    "DEV_requested": 83,
+    "HELD_qualified": 28,
+    "HELD_requested": 28,
+    "ambient_equal_target_rows": 2,
+    "identical_predictor_prefix_pairs": 0,
+    "identical_raw_file_pairs": 0,
+    "pilot": 1,
+    "qualified_rows": 34901,
+    "records": 140,
+    "rows": 35149
+  },
+  "scope": "Independent CSV parser/qualification, direct raw ambient comparator, DEV diagnostics and all contrasts from aggregate model metrics. No independent estimator fitting; no exported source or individual data.",
+  "source_sha256": "896639d5495d18e64b16944097ff9ec46cfdbfe2ce2994695925020b63a317c7"
+}

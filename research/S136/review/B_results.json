@@ -1,0 +1,41 @@
+{
+  "actual_f3_calls_recount": 1128,
+  "alias_groups": 8,
+  "checks": 59063,
+  "groups": 128,
+  "primary_gates": {
+    "ET:BASE": {
+      "ci98.75": [
+        -0.0048336659435902814,
+        0.006143476691646097
+      ],
+      "gain": 0.0022270003107579786,
+      "passes": false
+    },
+    "ET:GLOBAL": {
+      "ci98.75": [
+        -0.0025632759435677264,
+        3.32311965801063e-05
+      ],
+      "gain": -0.0013195395764009476,
+      "passes": false
+    },
+    "LR:BASE": {
+      "ci98.75": [
+        -0.01771162763799193,
+        0.013999250645291058
+      ],
+      "gain": -0.001964387923841397,
+      "passes": false
+    },
+    "LR:GLOBAL": {
+      "ci98.75": [
+        -4.118989176006156e-07,
+        5.5053072127356066e-06
+      ],
+      "gain": 1.3429326241458602e-06,
+      "passes": false
+    }
+  },
+  "scope": "Exported predictions, metadata, geometry support and aggregation; not independent model refitting."
+}
