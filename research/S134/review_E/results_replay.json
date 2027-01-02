@@ -1,0 +1,30 @@
+{
+  "assertions": 478,
+  "candidate_sha": "37e1e3f994c8669755e35a45e5e4403d613b62eff2f39d0cc3f791f1be388e75",
+  "checks": {
+    "below_resolution_joint_refused": 1,
+    "cli_alignment_available": 1,
+    "cli_legacy_fields_same": 1,
+    "declared_m_cap_6": 45,
+    "declared_m_cap_8": 27,
+    "future_metadata_not_decoded": 1,
+    "future_role_refused": 1,
+    "grid_above_support": 54,
+    "grid_offset": 102,
+    "grid_ten": 18,
+    "joint_equals_declared_cloud": 2,
+    "joint_unit_refused": 1,
+    "legacy_multiflux_exact": 1,
+    "missing_role_refused": 1,
+    "no_legacy_mutation": 1,
+    "non_equivalence": 81,
+    "not_theiler_path": 45,
+    "parent_hash": 1,
+    "prefix_declared_not_phys": 1,
+    "probe_all29_same": 2,
+    "qualified_battery_exact": 9,
+    "registry_parity": 1,
+    "value_retained": 81
+  },
+  "scope": "software only; synthetic; no physical or causal proof"
+}

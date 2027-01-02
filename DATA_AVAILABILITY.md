@@ -1,3 +1,7 @@
+# S134 — disponibilité
+
+A/B/C/E/F : constructions, simulations et code de recherche. D : données de pendules du dépôt auteur MIT Kaheman et al., DOI 10.1016/j.ohx.2023.e00465, uniquement provenance, scripts et agrégats. Aucune donnée brute tierce ou donnée individuelle dans publication publique ou sauvegarde privée. [Rapport S134](research/S134/README_S134.md) · [Archives](research/S134/ASSETS.md).
+
 # S133 — disponibilité
 
 A/C/D/E : constructions mathématiques et simulations originales. B : cinq acquisitions réelles de Weeks et al., Science 2000, DOI 10.1126/science.287.5453.627 ; exclusivement provenance, scripts et agrégats. Aucun brut ou résultat individuel tiers dans les deux archives. Les données de source se récupèrent directement auprès des auteurs; les calculs synthétiques détaillés sont conservés; NIST E : qualification documentaire seulement, ZIP indisponible HTTP503. [Rapport S133](research/S133/README_S133.md) · [Archives](research/S133/ASSETS.md).

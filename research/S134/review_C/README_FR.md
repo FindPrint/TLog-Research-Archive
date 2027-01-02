@@ -1,0 +1,3 @@
+# Contre-audit C — registre de décisions et contrôle de sélection
+472 516 assertions sans importer le code auteur. Débits exacts acquisition+planification, budget, inclusion K⊆L⊆U, distinction réponses correctes et fausses, conservation des vrais états HELD, 99 tables politique/contexte, valeurs moyennes, arrêts et interventions H, maximum nul des groupes et 4 contrastes groupés reproduits. Les marges/familles de référence, la condition d'intervention et la déclaration des erreurs sont des hypothèses du banc synthétique, pas des mesures d'un système réel. La sélection multiple d'un signal nul n'est pas corrigée par un profil de références seul.
+Reproduction : `python audit_summary.py C/evidence.json C/summary.json resultats.json`.

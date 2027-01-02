@@ -1,7 +1,9 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.6 (S132, portée métrologique déclarative, non promue physiquement). Dernière campagne calculée : S133 (marginalité conditionnelle et mesure physique). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.7 (S134, alignement métrologique optionnel, non promue physiquement). Dernière campagne calculée : S134 (vecteur multiréférence et alignement métrologique). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
-**V3.6.6 candidate logicielle actuelle (S132) :** [Télécharger le .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s132-conditional-reference-atlas-evidence/TLog_V3_6_6_Universel_Candidate.py) · [Rapport S132](research/S132/README_S132.md).
+**V3.6.7 candidate logicielle actuelle (S134) :** [Télécharger le .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s134-metrology-alignment-evidence/TLog_V3_6_7_Universel_Candidate.py) · [Rapport S134](research/S134/README_S134.md).
+
+**V3.6.6 candidate historique (S132) :** [Télécharger le .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s132-conditional-reference-atlas-evidence/TLog_V3_6_6_Universel_Candidate.py) · [Rapport S132](research/S132/README_S132.md).
 
 **V3.6.5 candidate historique (S130) :** [Téléchargement .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s130-conditional-response-instrument-evidence/TLog_V3_6_5_Universel_Candidate.py) · [Guide](research/S130/E/README_S130_E_FR.md) · [Rapport S130](research/S130/README_S130.md).
 
@@ -18,6 +20,10 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S134 — Vecteur multiréférence et alignement métrologique
+
+S134 établit la dépendance structurelle des profils R1–10, teste les références conditionnelles conjointes, l'information de géométrie multivariée et les MC sous coût déclaré. Les pendules réels illustrent le dépassement de support et la distinction entre géométrie et plongement. V3.6.7 candidate : alignement métrologique explicite natif/F3, sonde F3 opt-in, références numériques conditionnelles, vraies lignes conjointes avec gardes ; 401/401 tests complets, 352/352 unifiés, 29 et théorie préservés. Aucun régime physique certifié. [Rapport S134](research/S134/README_S134.md) · [Archives](research/S134/ASSETS.md).
 
 ## S133 — Marginalité conditionnelle et mesure physique
 

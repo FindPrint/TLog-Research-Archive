@@ -1,0 +1,359 @@
+{
+  "calibration_critical": {
+    "Bonferroni": 2.8652602385321346,
+    "ellipsoid": 2.7954834829151074,
+    "maxT": 2.307365741607271,
+    "pointwise": 1.959963984540054
+  },
+  "contexts": {
+    "broad": {
+      "Bonferroni": {
+        "correct_signs": 5759,
+        "declared_signs": 5759,
+        "families_wrong": 0,
+        "n": 512,
+        "simultaneous_covered": 505
+      },
+      "Holm_directional": {
+        "correct_signs": 5787,
+        "declared_signs": 5787,
+        "families_wrong": 0,
+        "n": 512,
+        "simultaneous_covered": null
+      },
+      "ellipsoid": {
+        "correct_signs": 5767,
+        "declared_signs": 5767,
+        "families_wrong": 0,
+        "n": 512,
+        "simultaneous_covered": 502
+      },
+      "maxT": {
+        "correct_signs": 5835,
+        "declared_signs": 5835,
+        "families_wrong": 0,
+        "n": 512,
+        "simultaneous_covered": 483
+      },
+      "pointwise": {
+        "correct_signs": 5880,
+        "declared_signs": 5881,
+        "families_wrong": 1,
+        "n": 512,
+        "simultaneous_covered": 449
+      }
+    },
+    "correlated_gain": {
+      "Bonferroni": {
+        "correct_signs": 5576,
+        "declared_signs": 5618,
+        "families_wrong": 42,
+        "n": 512,
+        "simultaneous_covered": 440
+      },
+      "Holm_directional": {
+        "correct_signs": 5580,
+        "declared_signs": 5631,
+        "families_wrong": 51,
+        "n": 512,
+        "simultaneous_covered": null
+      },
+      "ellipsoid": {
+        "correct_signs": 5579,
+        "declared_signs": 5621,
+        "families_wrong": 42,
+        "n": 512,
+        "simultaneous_covered": 434
+      },
+      "maxT": {
+        "correct_signs": 5585,
+        "declared_signs": 5655,
+        "families_wrong": 70,
+        "n": 512,
+        "simultaneous_covered": 380
+      },
+      "pointwise": {
+        "correct_signs": 5590,
+        "declared_signs": 5717,
+        "families_wrong": 127,
+        "n": 512,
+        "simultaneous_covered": 290
+      }
+    },
+    "heavy_tail": {
+      "Bonferroni": {
+        "correct_signs": 5537,
+        "declared_signs": 5545,
+        "families_wrong": 8,
+        "n": 512,
+        "simultaneous_covered": 493
+      },
+      "Holm_directional": {
+        "correct_signs": 5541,
+        "declared_signs": 5550,
+        "families_wrong": 9,
+        "n": 512,
+        "simultaneous_covered": null
+      },
+      "ellipsoid": {
+        "correct_signs": 5539,
+        "declared_signs": 5547,
+        "families_wrong": 8,
+        "n": 512,
+        "simultaneous_covered": 492
+      },
+      "maxT": {
+        "correct_signs": 5556,
+        "declared_signs": 5568,
+        "families_wrong": 12,
+        "n": 512,
+        "simultaneous_covered": 485
+      },
+      "pointwise": {
+        "correct_signs": 5562,
+        "declared_signs": 5585,
+        "families_wrong": 23,
+        "n": 512,
+        "simultaneous_covered": 465
+      }
+    },
+    "hidden_D": {
+      "Bonferroni": {
+        "correct_signs": 5553,
+        "declared_signs": 5731,
+        "families_wrong": 177,
+        "n": 512,
+        "simultaneous_covered": 228
+      },
+      "Holm_directional": {
+        "correct_signs": 5557,
+        "declared_signs": 5774,
+        "families_wrong": 216,
+        "n": 512,
+        "simultaneous_covered": null
+      },
+      "ellipsoid": {
+        "correct_signs": 5554,
+        "declared_signs": 5741,
+        "families_wrong": 186,
+        "n": 512,
+        "simultaneous_covered": 212
+      },
+      "maxT": {
+        "correct_signs": 5566,
+        "declared_signs": 5873,
+        "families_wrong": 304,
+        "n": 512,
+        "simultaneous_covered": 100
+      },
+      "pointwise": {
+        "correct_signs": 5576,
+        "declared_signs": 5962,
+        "families_wrong": 379,
+        "n": 512,
+        "simultaneous_covered": 43
+      }
+    },
+    "hidden_beta": {
+      "Bonferroni": {
+        "correct_signs": 5558,
+        "declared_signs": 5561,
+        "families_wrong": 3,
+        "n": 512,
+        "simultaneous_covered": 418
+      },
+      "Holm_directional": {
+        "correct_signs": 5560,
+        "declared_signs": 5565,
+        "families_wrong": 5,
+        "n": 512,
+        "simultaneous_covered": null
+      },
+      "ellipsoid": {
+        "correct_signs": 5560,
+        "declared_signs": 5564,
+        "families_wrong": 4,
+        "n": 512,
+        "simultaneous_covered": 415
+      },
+      "maxT": {
+        "correct_signs": 5573,
+        "declared_signs": 5585,
+        "families_wrong": 12,
+        "n": 512,
+        "simultaneous_covered": 321
+      },
+      "pointwise": {
+        "correct_signs": 5580,
+        "declared_signs": 5603,
+        "families_wrong": 23,
+        "n": 512,
+        "simultaneous_covered": 217
+      }
+    },
+    "near": {
+      "Bonferroni": {
+        "correct_signs": 5560,
+        "declared_signs": 5560,
+        "families_wrong": 0,
+        "n": 512,
+        "simultaneous_covered": 505
+      },
+      "Holm_directional": {
+        "correct_signs": 5563,
+        "declared_signs": 5565,
+        "families_wrong": 2,
+        "n": 512,
+        "simultaneous_covered": null
+      },
+      "ellipsoid": {
+        "correct_signs": 5561,
+        "declared_signs": 5562,
+        "families_wrong": 1,
+        "n": 512,
+        "simultaneous_covered": 502
+      },
+      "maxT": {
+        "correct_signs": 5590,
+        "declared_signs": 5593,
+        "families_wrong": 3,
+        "n": 512,
+        "simultaneous_covered": 483
+      },
+      "pointwise": {
+        "correct_signs": 5615,
+        "declared_signs": 5622,
+        "families_wrong": 7,
+        "n": 512,
+        "simultaneous_covered": 443
+      }
+    },
+    "nominal": {
+      "Bonferroni": {
+        "correct_signs": 5568,
+        "declared_signs": 5569,
+        "families_wrong": 1,
+        "n": 512,
+        "simultaneous_covered": 510
+      },
+      "Holm_directional": {
+        "correct_signs": 5574,
+        "declared_signs": 5576,
+        "families_wrong": 2,
+        "n": 512,
+        "simultaneous_covered": null
+      },
+      "ellipsoid": {
+        "correct_signs": 5569,
+        "declared_signs": 5570,
+        "families_wrong": 1,
+        "n": 512,
+        "simultaneous_covered": 509
+      },
+      "maxT": {
+        "correct_signs": 5586,
+        "declared_signs": 5593,
+        "families_wrong": 7,
+        "n": 512,
+        "simultaneous_covered": 489
+      },
+      "pointwise": {
+        "correct_signs": 5589,
+        "declared_signs": 5613,
+        "families_wrong": 24,
+        "n": 512,
+        "simultaneous_covered": 444
+      }
+    },
+    "physical_marginal": {
+      "Bonferroni": {
+        "correct_signs": 5061,
+        "declared_signs": 5065,
+        "families_wrong": 3,
+        "n": 512,
+        "simultaneous_covered": 504
+      },
+      "Holm_directional": {
+        "correct_signs": 5095,
+        "declared_signs": 5102,
+        "families_wrong": 6,
+        "n": 512,
+        "simultaneous_covered": null
+      },
+      "ellipsoid": {
+        "correct_signs": 5079,
+        "declared_signs": 5084,
+        "families_wrong": 4,
+        "n": 512,
+        "simultaneous_covered": 501
+      },
+      "maxT": {
+        "correct_signs": 5177,
+        "declared_signs": 5192,
+        "families_wrong": 14,
+        "n": 512,
+        "simultaneous_covered": 480
+      },
+      "pointwise": {
+        "correct_signs": 5242,
+        "declared_signs": 5273,
+        "families_wrong": 30,
+        "n": 512,
+        "simultaneous_covered": 438
+      }
+    }
+  },
+  "mixed_incompatible": 400,
+  "ranks": [
+    1,
+    3
+  ],
+  "selection": {
+    "Bonferroni_positive": 36,
+    "iid_probability_exact": 0.18334819633773813,
+    "lowest_ref_positive": 492,
+    "n_grid": 512,
+    "n_sensors_groups": 2000,
+    "nearest_ref_apparent_close": 512,
+    "perfect_dependence_positive": 44,
+    "selection_sensors_iid_any_positive": 383,
+    "single_probability": 0.025
+  },
+  "valid_nominal_aggregate": {
+    "Bonferroni": {
+      "correct_signs": 21948,
+      "declared_signs": 21953,
+      "families_wrong": 4,
+      "n": 2048,
+      "simultaneous_covered": 2024
+    },
+    "Holm_directional": {
+      "correct_signs": 22019,
+      "declared_signs": 22030,
+      "families_wrong": 10,
+      "n": 2048,
+      "simultaneous_covered": null
+    },
+    "ellipsoid": {
+      "correct_signs": 21976,
+      "declared_signs": 21983,
+      "families_wrong": 6,
+      "n": 2048,
+      "simultaneous_covered": 2014
+    },
+    "maxT": {
+      "correct_signs": 22188,
+      "declared_signs": 22213,
+      "families_wrong": 24,
+      "n": 2048,
+      "simultaneous_covered": 1935
+    },
+    "pointwise": {
+      "correct_signs": 22326,
+      "declared_signs": 22389,
+      "families_wrong": 62,
+      "n": 2048,
+      "simultaneous_covered": 1774
+    }
+  }
+}

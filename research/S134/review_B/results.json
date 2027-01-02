@@ -1,0 +1,145 @@
+{
+  "assertions": 12902,
+  "checks": {
+    "bound": 480,
+    "bounded_noise": 300,
+    "common_order_alias": 240,
+    "grid": 4800,
+    "groups": 40,
+    "marginal_alias": 480,
+    "ranks": 960,
+    "record": 320,
+    "roles": 480,
+    "sha": 2,
+    "sv": 4800
+  },
+  "scope": "synthetic lower rank constraints, not certified equality nor physical dimension",
+  "stats": {
+    "CAL|nominal|128": {
+      "lower_matches_D": 40,
+      "n": 40,
+      "rank_matches_D": 40,
+      "true_below_lower": 0
+    },
+    "CAL|nominal|48": {
+      "lower_matches_D": 40,
+      "n": 40,
+      "rank_matches_D": 40,
+      "true_below_lower": 0
+    },
+    "CAL|nominal|80": {
+      "lower_matches_D": 40,
+      "n": 40,
+      "rank_matches_D": 40,
+      "true_below_lower": 0
+    },
+    "DEV|nominal|128": {
+      "lower_matches_D": 40,
+      "n": 40,
+      "rank_matches_D": 40,
+      "true_below_lower": 0
+    },
+    "DEV|nominal|48": {
+      "lower_matches_D": 40,
+      "n": 40,
+      "rank_matches_D": 40,
+      "true_below_lower": 0
+    },
+    "DEV|nominal|80": {
+      "lower_matches_D": 40,
+      "n": 40,
+      "rank_matches_D": 40,
+      "true_below_lower": 0
+    },
+    "HELD|nominal|128": {
+      "lower_matches_D": 20,
+      "n": 20,
+      "rank_matches_D": 20,
+      "true_below_lower": 0
+    },
+    "HELD|nominal|48": {
+      "lower_matches_D": 20,
+      "n": 20,
+      "rank_matches_D": 20,
+      "true_below_lower": 0
+    },
+    "HELD|nominal|80": {
+      "lower_matches_D": 20,
+      "n": 20,
+      "rank_matches_D": 20,
+      "true_below_lower": 0
+    },
+    "HELD|quantized|128": {
+      "lower_matches_D": 20,
+      "n": 20,
+      "rank_matches_D": 20,
+      "true_below_lower": 0
+    },
+    "HELD|quantized|48": {
+      "lower_matches_D": 20,
+      "n": 20,
+      "rank_matches_D": 20,
+      "true_below_lower": 0
+    },
+    "HELD|quantized|80": {
+      "lower_matches_D": 20,
+      "n": 20,
+      "rank_matches_D": 20,
+      "true_below_lower": 0
+    },
+    "TRANSFER|hidden_alignment|128": {
+      "lower_matches_D": 0,
+      "n": 8,
+      "rank_matches_D": 0,
+      "true_below_lower": 8
+    },
+    "TRANSFER|hidden_alignment|48": {
+      "lower_matches_D": 0,
+      "n": 8,
+      "rank_matches_D": 0,
+      "true_below_lower": 8
+    },
+    "TRANSFER|hidden_alignment|80": {
+      "lower_matches_D": 0,
+      "n": 8,
+      "rank_matches_D": 0,
+      "true_below_lower": 8
+    },
+    "TRANSFER|hidden_noise|128": {
+      "lower_matches_D": 2,
+      "n": 12,
+      "rank_matches_D": 2,
+      "true_below_lower": 10
+    },
+    "TRANSFER|hidden_noise|48": {
+      "lower_matches_D": 2,
+      "n": 12,
+      "rank_matches_D": 2,
+      "true_below_lower": 10
+    },
+    "TRANSFER|hidden_noise|80": {
+      "lower_matches_D": 2,
+      "n": 12,
+      "rank_matches_D": 2,
+      "true_below_lower": 10
+    },
+    "TRANSFER|noise_declared|128": {
+      "lower_matches_D": 20,
+      "n": 20,
+      "rank_matches_D": 2,
+      "true_below_lower": 0
+    },
+    "TRANSFER|noise_declared|48": {
+      "lower_matches_D": 20,
+      "n": 20,
+      "rank_matches_D": 2,
+      "true_below_lower": 0
+    },
+    "TRANSFER|noise_declared|80": {
+      "lower_matches_D": 20,
+      "n": 20,
+      "rank_matches_D": 2,
+      "true_below_lower": 0
+    }
+  }
+}

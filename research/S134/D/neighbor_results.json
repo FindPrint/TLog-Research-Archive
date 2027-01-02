@@ -1,0 +1,4970 @@
+{
+  "assertions": 239,
+  "counts": {
+    "diagnostic_views": 192,
+    "native_w0_both_unavailable": 12
+  },
+  "status": "exploratory after reserve",
+  "summary": {
+    "1arm_FreeSwing|REF_ONLY|128|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 1.1843914953678307,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.6931471528007423,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 46.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.04065040650406504,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.13008130081300814,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.8048780487804879,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|128|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 1.1485758157834074,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.6931471312115726,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 46.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.12195121951219512,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.8373983739837398,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|128|EARLY|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 1.3973650667610538,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.4519850497208402,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 74.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.9186991869918699,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|128|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 1.318190420015232,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.5596157540091584,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 48.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.8780487804878049,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|128|LATE|w0": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 61.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.016260162601626018,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.056910569105691054,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|128|LATE|w2": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 61.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.056910569105691054,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|128|LATE|w24": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 61.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|128|LATE|w6": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 61.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|256|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 1.2670681376985133,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.6931471682236569,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 77.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0199203187250996,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.09561752988047809,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.6454183266932271,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|256|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 1.2404031395664374,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.693147168223648,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 77.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.08366533864541832,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.6812749003984063,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|256|EARLY|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 1.4020041552388347,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.5596157540084489,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 80.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.7370517928286853,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|256|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 1.2606390269994237,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.6931471682222385,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 78.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.701195219123506,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|256|LATE|w0": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 125.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.00796812749003984,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.027888446215139442,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|256|LATE|w2": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 125.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.027888446215139442,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|256|LATE|w24": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 125.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|256|LATE|w6": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 125.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|512|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 1.4609679143584904,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.693147177474246,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 90.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.027613412228796843,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.10059171597633136,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.3254437869822485,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|512|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 1.4456572896556268,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.693147177472916,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 92.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.07495069033530571,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.3530571992110454,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|512|EARLY|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 1.6776889559595534,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.5596157540091593,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 110.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.4516765285996055,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|512|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 1.5112657946223131,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.6931471774728356,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 98.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.39644970414201186,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|512|LATE|w0": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 253.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0039447731755424065,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.013806706114398421,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|512|LATE|w2": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 253.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.013806706114398421,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|512|LATE|w24": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 253.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "1arm_FreeSwing|REF_ONLY|512|LATE|w6": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 253.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_FreeSwing|DEV|128|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 13.338992876833125,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.05975519780386865,
+          "n": 2
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.9227642276422764,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.9227642276422764,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|128|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 5.270321045881464,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.16784081406339624,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 3.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.7682926829268293,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|128|EARLY|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 13.06018355265363,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.06123058994459729,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 46.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|128|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 10.303734793750095,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.0802752527453524,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 21.5,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|128|LATE|w0": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 61.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.016260162601626018,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.056910569105691054,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|128|LATE|w2": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 61.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.056910569105691054,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|128|LATE|w24": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 61.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|128|LATE|w6": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 61.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|256|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.6457838876495057,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.13873788179515317,
+          "n": 2
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 113.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.448207171314741,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.448207171314741,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|256|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.19008864915867,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.2164055262865948,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 120.5,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.17928286852589642,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|256|EARLY|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.2860136071692727,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.1679296180226416,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 121.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|256|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.2850334485668164,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.1679296180226416,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 121.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|256|LATE|w0": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 125.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.00796812749003984,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.027888446215139442,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|256|LATE|w2": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 125.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.027888446215139442,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|256|LATE|w24": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 125.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|256|LATE|w6": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 125.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|512|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.6962204289237803,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.20759881612096387,
+          "n": 2
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 120.5,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.31459566074950696,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.31459566074950696,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|512|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.553030024826339,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.23269540073462996,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 121.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.11045364891518739,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|512|EARLY|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.5941876285830565,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.21660061498056604,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 121.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|512|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.595293942533095,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.21631347958001063,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 121.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|512|LATE|w0": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 253.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0039447731755424065,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.013806706114398421,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|512|LATE|w2": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 253.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.013806706114398421,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|512|LATE|w24": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 253.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|DEV|512|LATE|w6": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 253.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|128|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 7.9211152019125315,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.12426343830109988,
+          "n": 2
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.7276422764227642,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.7276422764227642,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|128|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 5.003099938306256,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.17438916247663366,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 17.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.3130081300813008,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.5,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|128|EARLY|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 7.442475279196723,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.11996328979649884,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 46.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|128|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 6.897166935010562,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.1432450754048236,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 40.5,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.5,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|128|LATE|w0": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 61.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.016260162601626018,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.056910569105691054,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|128|LATE|w2": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 61.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.056910569105691054,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|128|LATE|w24": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 61.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|128|LATE|w6": {
+      "metrics": {
+        "neighbor_gap_median": {
+          "mean": 61.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|256|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 5.991213093051476,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.1933620062508724,
+          "n": 2
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 60.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.5358565737051793,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.5358565737051793,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.5,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|256|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.7784135624248774,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.24189503267377332,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 61.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.3187250996015936,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.5,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|256|EARLY|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 5.555983441187941,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.17617973637909334,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 113.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.5,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|256|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 4.838291582772346,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.1979174681692283,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 93.5,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.5,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|256|LATE|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 0.6222983913966471,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.025375137342019086,
+          "n": 2
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 88.5,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.06772908366533864,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.09760956175298804,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.1155378486055777,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|256|LATE|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 0.6336898457493115,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.02860757260098957,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 88.5,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.08964143426294821,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.10756972111553785,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|256|LATE|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 15.209447328845275,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.03299640158600797,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 88.5,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.049800796812749,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|256|LATE|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 0.5999486083121573,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.16691209437378907,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 88.5,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.09163346613545817,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|512|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.13899551205163,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.258836896538602,
+          "n": 2
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 106.5,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.26627218934911245,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.2702169625246548,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|512|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.081597997582657,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.28206564270216555,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 139.5,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.11439842209072978,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|512|EARLY|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.1296245425258533,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.257637190545743,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 170.5,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|512|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.091627128474788,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.26745916229845823,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 149.5,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|512|LATE|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 1.0583872152919367,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.6533279778161545,
+          "n": 2
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 65.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.04142011834319527,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.08678500986193294,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.34615384615384615,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|512|LATE|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 1.0320844270626215,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.6783114274321882,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 65.5,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.07692307692307693,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.3402366863905325,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|512|LATE|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 1.0503678509688126,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.7685342685233587,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 72.5,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.33629191321499013,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_FreeSwing|HELD|512|LATE|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 1.0263943667152367,
+          "n": 2
+        },
+        "median_log_ratio": {
+          "mean": 0.7059327232737822,
+          "n": 2
+        },
+        "neighbor_gap_median": {
+          "mean": 67.0,
+          "n": 2
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_K_angles": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "valid_ratio_fraction": {
+          "mean": 0.3412228796844181,
+          "n": 2
+        }
+      },
+      "runs": 2
+    },
+    "2arm_WithControl|HELD|128|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 10.152410324759934,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.07176265250500392,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.9186991869918699,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.9186991869918699,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|128|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 5.72325762239436,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.1627285655485442,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 3.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.7723577235772358,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|128|EARLY|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 15.930821876362497,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.03241613867547643,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 30.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|128|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 8.690365172773998,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.08406319324288423,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 7.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|128|LATE|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 8.660796835737235,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.07139493743806834,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.959349593495935,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|128|LATE|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 5.303538581589845,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.1914015946627364,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 3.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.9512195121951219,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|128|LATE|w24": {
+      "metrics": {
+        "median_log_ratio": {
+          "mean": 0.00318353624522375,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 41.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|128|LATE|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 8.487473706962021,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.09108981407121754,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 7.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|256|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 4.006302872182409,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.07990837633383123,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.7330677290836654,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.7609561752988048,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|256|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.3532460084319715,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.1498521031360888,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 15.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.3944223107569721,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|256|EARLY|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 6.6280700385564835,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.04926645122110987,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 85.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|256|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.053759558765502,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.09586127493721709,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 25.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|256|LATE|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 6.1334576854660625,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.1109633474050473,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.8007968127490039,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.8207171314741036,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|256|LATE|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 4.557762781652029,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.15879583946596668,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 15.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.4302788844621514,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|256|LATE|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 6.309296558334711,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.08272046841919502,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 91.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|256|LATE|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 5.4377369209331405,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.08845497677689358,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 42.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|512|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.107451341460202,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.14056441523291965,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.5187376725838264,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.5384615384615384,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|512|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.480552460494712,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.2063248496559479,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 131.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.21696252465483234,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|512|EARLY|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.5559818580581943,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.10622411854280443,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 214.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|512|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.282653471193355,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.18149489858978807,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 153.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|512|LATE|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.4537219870768276,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.2696850736063143,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 60.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.3806706114398422,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.398422090729783,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|512|LATE|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.1845923636150073,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.31457442573030825,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 148.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.17357001972386588,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|512|LATE|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.4919990629024067,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.25675500038285676,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 214.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "2arm_WithControl|HELD|512|LATE|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.2219673940897855,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.3082265340656341,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 197.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|128|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 16.788707858585774,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.05542338018443857,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.967479674796748,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.967479674796748,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|128|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 5.764311561028187,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.1680246142609298,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 3.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.9024390243902439,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|128|EARLY|w24": {
+      "metrics": {
+        "median_log_ratio": {
+          "mean": 0.014385209450767513,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 50.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|128|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 9.661325289196784,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.09493760483213042,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 7.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|128|LATE|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 11.844741352091672,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.04898240281906864,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.9349593495934959,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.9349593495934959,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|128|LATE|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 7.146536043822681,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.12231488436776163,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 3.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.5528455284552846,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|128|LATE|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 10.539892629340333,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.05956709899504796,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 30.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|128|LATE|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 7.860759472538068,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.10651818414849157,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 12.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|256|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 18.461415902878873,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.049597845907297475,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.9402390438247012,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.9402390438247012,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|256|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 6.465153160871082,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.13497476737624498,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 3.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.7211155378486056,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|256|EARLY|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 21.40910561429119,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.01887172100572117,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 137.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|256|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 11.794566554352675,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.08024869951013357,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 74.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|256|LATE|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.7177949815247486,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.08100805515316262,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 58.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.46215139442231074,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.4820717131474104,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|256|LATE|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.0669468507529674,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.13646288164543624,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 93.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.18326693227091634,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|256|LATE|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.9829180508597775,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.1291978945690115,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 131.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|256|LATE|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.187063200528016,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.11135111793063253,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 131.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|512|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 16.97731035921631,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.048848785654068014,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.8757396449704142,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.8757396449704142,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|512|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 7.660624233315768,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.0942433550415617,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 53.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.4635108481262327,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|512|EARLY|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 14.15581382840028,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.03417137715660748,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 204.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|512|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 11.995878677414858,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.04762295109641147,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 170.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|512|LATE|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.692969299059122,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.11669619812580839,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 110.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.378698224852071,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.388560157790927,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|512|LATE|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.279375273358701,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.15778694776896812,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 169.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.04339250493096647,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|512|LATE|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.172989535772996,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.16816768887538147,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 177.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|DEV|512|LATE|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.2537629873447806,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.16116199769003325,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 177.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|128|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 15.032438802110091,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.05943476930129634,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.991869918699187,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.991869918699187,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|128|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 5.2719778704096925,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.1824602966938993,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 3.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.9024390243902439,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|128|EARLY|w24": {
+      "metrics": {
+        "median_log_ratio": {
+          "mean": 0.00906229188336446,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 70.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|128|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 9.43332964389345,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.09367135470165953,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 7.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|128|LATE|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 12.38363587348086,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.04405116932688919,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.9186991869918699,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.9186991869918699,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|128|LATE|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 6.098131039948168,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.14287795979304543,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 3.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.6991869918699187,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|128|LATE|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 11.117073868550035,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.07008549431723217,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 53.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|128|LATE|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 8.708457939914691,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.09363008493017945,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 16.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|256|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 16.35757377224006,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.05342109860493255,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.9721115537848606,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.9721115537848606,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|256|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 6.612956551644024,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.11014102183467334,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 3.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.5856573705179283,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|256|EARLY|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 20.034418379720723,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.025922344353176613,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 131.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|256|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 11.885262613137842,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.06599209501350417,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 76.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|256|LATE|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 4.293606011208468,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.09505112147595712,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.5059760956175299,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.5059760956175299,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|256|LATE|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.553658064720897,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.1641075645607729,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 131.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.1553784860557769,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|256|LATE|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.7229607129655506,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.12448812173608442,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 131.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|256|LATE|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 3.7428782127941775,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.12448812173608442,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 131.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|512|EARLY|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 14.273805989733216,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.057206306449297924,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.8461538461538461,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.8461538461538461,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|512|EARLY|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 6.621273659656836,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.11480113285363928,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 115.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.3510848126232742,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|512|EARLY|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 9.27422307233947,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.050404197420687316,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 203.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|512|EARLY|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 8.625045049183868,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.06865835163490663,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 153.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|512|LATE|w0": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.5960796333838716,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.2057615019058917,
+          "n": 1
+        },
+        "native_w0_abs_error": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 131.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.30177514792899407,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.3136094674556213,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|512|LATE|w2": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.438638350097418,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.22852602050082366,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 185.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.055226824457593686,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|512|LATE|w24": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.423378489351744,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.22349951024608672,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 200.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    },
+    "3arm_FreeSwing|HELD|512|LATE|w6": {
+      "metrics": {
+        "TwoNN": {
+          "mean": 2.4700300256669947,
+          "n": 1
+        },
+        "median_log_ratio": {
+          "mean": 0.218553148455329,
+          "n": 1
+        },
+        "neighbor_gap_median": {
+          "mean": 200.0,
+          "n": 1
+        },
+        "neighbor_within_1": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "neighbor_within_6": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_K_angles": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "overshoot_ambient": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "valid_ratio_fraction": {
+          "mean": 1.0,
+          "n": 1
+        }
+      },
+      "runs": 1
+    }
+  }
+}

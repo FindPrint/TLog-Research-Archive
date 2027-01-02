@@ -1,3 +1,7 @@
+# S134 — Vecteur multiréférence et alignement métrologique
+
+S134 établit la dépendance structurelle des profils R1–10, teste les références conditionnelles conjointes, l'information de géométrie multivariée et les MC sous coût déclaré. Les pendules réels illustrent le dépassement de support et la distinction entre géométrie et plongement. V3.6.7 candidate : alignement métrologique explicite natif/F3, sonde F3 opt-in, références numériques conditionnelles, vraies lignes conjointes avec gardes ; 401/401 tests complets, 352/352 unifiés, 29 et théorie préservés. Aucun régime physique certifié. [Rapport](../research/S134/README_S134.md) · [Archives](../research/S134/ASSETS.md).
+
 # S133 — Marginalité conditionnelle et mesure physique
 
 S133 établit des bornes de localisation du retour et du rapport de moments, ainsi que les inversions dues aux fenêtres spectrales. Sur de nouvelles acquisitions colloïdales réelles 3D, aucun profil réservé ne satisfait la qualification de marginalité. Les bancs des 29 estimateurs et 63 combinaisons distinguent acquisition complémentaire et redondance, et explicitent les limites des MC. Le monolithe V3.6.6 demeure inchangé. [Rapport](../research/S133/README_S133.md) · [Archives](../research/S133/ASSETS.md).

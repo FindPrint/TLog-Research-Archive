@@ -1,0 +1,2 @@
+R0 a terminé les calculs et assertions mais la sérialisation finale du compteur de comparaisons NumPy (int64) a levé TypeError. R1 convertit uniquement les scalaires NumPy en scalaires Python lors de json.dumps; aucun paramètre, calcul, sélection ou garde n'est changé. Rejeu complet.
+R2 remplace seulement print final par lecture du JSON déjà écrit; le rejet R1 ne concernait plus que print. R0 et note conservés.

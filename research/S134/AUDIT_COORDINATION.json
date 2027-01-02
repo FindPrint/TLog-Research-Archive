@@ -1,0 +1,16 @@
+{
+  "campaign": "S134",
+  "parent_commit": "6214f25d09e4a2427fa23fcdd0b8abda70a1fab3",
+  "parent_monolith_sha256": "6f022d1f9b4152a7476b99f6595702e4814e49656b646dfe536c37bd0e2827ca",
+  "candidate_monolith_sha256": "37e1e3f994c8669755e35a45e5e4403d613b62eff2f39d0cc3f791f1be388e75",
+  "A": {"author_assertions":145454,"root_cross_audit":385726,"exact_replays":3},
+  "B": {"author_assertions":329319,"H8_assertions":6291,"root_cross_audit":12902,"exact_replays":7,"gates":"3/6"},
+  "C": {"author_assertions":1307271,"root_cross_audit":472516,"exact_replays":4,"gates":"3/4"},
+  "D": {"primary_assertions":169,"diagnostic_assertions":239,"root_cross_audit":28,"exact_replays":3,"scope":"physical observational descriptive, no raw data redistributed"},
+  "E": {"full":401,"unified":352,"author_targeted_assertions":264,"regression_S130":3678,"regression_S132":6057,"root_cross_audit":478,"local_CI_unified":352,"exact_replays":5,"scope":"software-only opt-in"},
+  "F": {"assertions":978,"exact_replays":4,"scope":"synthetic metrology of distinct estimands"},
+  "theory_unchanged":true,
+  "historical_registry_unchanged":true,
+  "physical_validation":false,
+  "scope":"Public math/synthetic aggregate/code and scientific evidence; D third-party aggregate/provenance only. Private full synthetic evidence and historical software revisions; no third-party raw or individual data."
+}
