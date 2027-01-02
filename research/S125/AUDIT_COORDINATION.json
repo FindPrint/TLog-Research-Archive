@@ -1,0 +1,67 @@
+{
+  "E_external": 22034,
+  "E_integrated_all": 359,
+  "E_integrated_unified": 310,
+  "candidate_sha256": "cdad29e3536431c08cfa080cf4b96793baf575ba41c575f4fe096720e7acc5d4",
+  "module_archives": [
+    {
+      "bytes": 3283806,
+      "name": "S125_A_Individual_Families_Catalogue_Private.zip",
+      "sha256": "39cd6699d9e5aeaab50b794fe8f16901acc429b23ffc62de17de1134f30346d1"
+    },
+    {
+      "bytes": 3283806,
+      "name": "S125_A_Individual_Families_Catalogue_Public.zip",
+      "sha256": "39cd6699d9e5aeaab50b794fe8f16901acc429b23ffc62de17de1134f30346d1"
+    },
+    {
+      "bytes": 12055555,
+      "name": "S125_B_Reference_Utility_Private.zip",
+      "sha256": "38294be73ba14fc92752802add4f087e2d9e27610e40c6e055e83c27e2a2557c"
+    },
+    {
+      "bytes": 22815,
+      "name": "S125_B_Reference_Utility_Public.zip",
+      "sha256": "070534c8655e00270143fbff12483cb62b270b62c552a27532cc676b38e230d4"
+    },
+    {
+      "bytes": 1717638,
+      "name": "S125_C_CSD_Return_Private.zip",
+      "sha256": "f9b7a396c07a0d1a8648511cccc1918085786475a9d4a44eba9b5a9bd42c64c2"
+    },
+    {
+      "bytes": 762891,
+      "name": "S125_C_CSD_Return_Public.zip",
+      "sha256": "cf69cb6b2582608dba6c9c627e62c00683011d8a1a3d6b2e60dfc4f1e5f3d66a"
+    },
+    {
+      "bytes": 516981,
+      "name": "S125_D_WindTunnel_Response_Backup.zip",
+      "sha256": "780cf14d91eaa394437e742f21d9f925434540589f380d5d689a7e08528df66a"
+    },
+    {
+      "bytes": 22245,
+      "name": "S125_D_WindTunnel_Response_Public.zip",
+      "sha256": "99fad5c1e59f4125b581d3293694e3a3b25c1ee7e4959b07b9ccb41b181af047"
+    },
+    {
+      "bytes": 419577,
+      "name": "S125_E_Class_MC_Candidate_Private.zip",
+      "sha256": "4e63c555ce46f9c0f85a7adbcadecae4e5d1edf0e4c70e93617db7dee134adbd"
+    },
+    {
+      "bytes": 355966,
+      "name": "S125_E_Class_MC_Candidate_Public.zip",
+      "sha256": "1f73d122ad61f7e8bec794cbeb48c4cfcd313c439b6288eded6d386de80a3bd4"
+    }
+  ],
+  "parent_sha256": "c30565f7d5cb82f1a817515dc27622dd445f26491299b9ece0d95ccf084ac259",
+  "review_ABC": 103548,
+  "review_D": 36149,
+  "review_E": 593,
+  "review_campaigns_total": 140290,
+  "root_class_mc_software": 11020,
+  "root_mc_assertions": 1179550,
+  "scope": "S125 targeted coordination; all class MC claims conditional, not physical proof",
+  "scope_qc": "No raw third-party source in both archives; A/C raw synthetic only. B detailed synthetic retained privately. Candidate no causal or physical certification."
+}

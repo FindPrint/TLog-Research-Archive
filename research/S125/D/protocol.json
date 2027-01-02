@@ -1,0 +1,34 @@
+{
+  "channels": [
+    "pressure_downwind",
+    "pressure_upwind",
+    "rpm_in"
+  ],
+  "classical": "load old,new,delta; each selected channel absolute pre mean, pre SD, prefix mean minus pre mean, prefix SD, lag1 (centered), sample slope/length, last8 relative pre, first4 relative pre, early-late difference, EMA8 relative pre; relaxation fit discrete exp to prefix with asymptote mean(last8), sign-compatible decay log slope only if at least 4 resolvable points; also raw early-target last8 delta direct persistence. Same timestamps/support for all.",
+  "comparisons": [
+    "BASE_EXTERNAL (upwind,rpm) ridge+ET",
+    "BASE_ALL (downwind,upwind,rpm) ridge+ET",
+    "+F3_EXTERNAL",
+    "+F3_ALL",
+    "PERSIST target last8 direct",
+    "DEV load means no model as null if possible"
+  ],
+  "descriptive_prefixes": [
+    4,
+    16,
+    48,
+    80
+  ],
+  "direct_limit": "instrument outcomes only, not mechanism certification or critical point, no independent cohort. No raw redistribution. If datasets not accessible no scores.",
+  "event": "first row after actual load_in change, intervention==1, prior 16 rows same load, post 100 rows same load, no intervening change or gap; require finite and strictly increasing timestamp, consecutive counters, no interval >3x within-window median dt; no imputation",
+  "features": "F3 qualified battery all 29 typed fields each channel per prefix on observed sample index (order=undeclared because real axis jitter not regular); preserve status, categorical as onehot with training categories only, numeric standardized train-only with scale nonzero, median train impute only for predictive feature matrix with explicit availability masks; no imputation of waveform; no averaged estimator dimensions. F3 has min40.",
+  "models": "fixed Ridge alpha=10; ExtraTrees n_estimators=160,min_samples_leaf=4,random_state=1250421,n_jobs=1; use all DEV only. Gate on all >=4 HELD recordings and >=3 events each, and +F3_ALL improves BASE_ALL by >=10% on macro per-recording MAE with both models at both horizons, >=3/4 recordings improved each; no significance test due small groups; external contrast secondary.",
+  "parent_sha256": "c30565f7d5cb82f1a817515dc27622dd445f26491299b9ece0d95ccf084ac259",
+  "prefixes": [
+    48,
+    80
+  ],
+  "source_metadata_sha256": "72abea35c692d25079cb414aaff8902bbf8a9b2e97e2ba6b85602a1f7e00d934",
+  "split": "DEV=seeds 0..5; HELD=seeds 6..9; event group=recording; no held tuning",
+  "target": "mean pressure_downwind rows [92,100) minus mean its 16 pre-event samples; units source pressure numerical unit; no physical time inferred from index, timestamps elapsed recorded"
+}

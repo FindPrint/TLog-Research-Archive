@@ -1,0 +1,51 @@
+{
+  "checks": {
+    "AUC": 188,
+    "Accuracy": 188,
+    "Brier": 188,
+    "CAL_only": 2,
+    "Context_Brier": 1410,
+    "actual_29_fields": 2900,
+    "all_29_fields": 1440,
+    "allocation_balance": 72,
+    "declared_d4_not_regime": 288,
+    "digest": 1,
+    "direct_lag1": 100,
+    "direct_variance": 100,
+    "entrypoint_no_available": 3,
+    "gate_bounds": 8,
+    "gate_gain": 8,
+    "gate_pass": 8,
+    "group_counts": 1,
+    "group_label": 72,
+    "groups_disjoint": 1,
+    "lambda_response_read": 864,
+    "prob_shape_range": 188,
+    "response_precision": 864,
+    "return_dated_definition": 864,
+    "slow_vs_fixed": 864,
+    "temporal_causality": 1440,
+    "train_CAL_counts": 1,
+    "transfer_model": 1,
+    "true_state_dim": 864,
+    "typed_slots": 41760,
+    "world_count": 1
+  },
+  "entrypoint_tests": {
+    "constant": {
+      "available": 0,
+      "status": "REFUSED_PREFLIGHT"
+    },
+    "gap": {
+      "available": 0,
+      "status": "REFUSED_PREFLIGHT"
+    },
+    "short": {
+      "available": 0,
+      "status": "REFUSED_PREFLIGHT"
+    }
+  },
+  "source_measures_sha256": "d4057080ec5c0ede6805f2636c7ed6ba23e7e0595aee6a0d20bf8edda338073a",
+  "source_results_sha256": "e6d954d8b4d6e5145694a823ddf0c68e9dcd6a4efae93c90b175f7d858f32ea4",
+  "total": 54689
+}

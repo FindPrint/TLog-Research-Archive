@@ -1,0 +1,90 @@
+{
+  "all6_joint": [
+    0.015625,
+    0.5,
+    0.2578125
+  ],
+  "causal_alias": {
+    "do_confound": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "do_direct": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "mean_effect": [
+      "1/2",
+      "0"
+    ],
+    "observational": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "checks": 1179550,
+  "marginal": 0.5,
+  "questions": 189,
+  "schema": "s125-root-class-joint-v1",
+  "scope": "conditional finite catalogue, not physical class diagnosis",
+  "statistics": [
+    {
+      "all_non_single_joint_distinctions": 0,
+      "draws_per_scale": 64,
+      "max_error": 0.265625,
+      "mean_abs_error": 0.042242786871693125,
+      "mean_max_error": 0.133056640625,
+      "radius": 0.26414109731433044,
+      "reps": 64,
+      "simultaneous_covered": 63
+    },
+    {
+      "all_non_single_joint_distinctions": 6,
+      "draws_per_scale": 256,
+      "max_error": 0.109375,
+      "mean_abs_error": 0.020843344390707674,
+      "mean_max_error": 0.0633544921875,
+      "radius": 0.13207054865716522,
+      "reps": 64,
+      "simultaneous_covered": 64
+    },
+    {
+      "all_non_single_joint_distinctions": 64,
+      "draws_per_scale": 1024,
+      "max_error": 0.056640625,
+      "mean_abs_error": 0.010389862867890213,
+      "mean_max_error": 0.0340118408203125,
+      "radius": 0.06603527432858261,
+      "reps": 64,
+      "simultaneous_covered": 64
+    },
+    {
+      "all_non_single_joint_distinctions": 64,
+      "draws_per_scale": 4096,
+      "max_error": 0.032470703125,
+      "mean_abs_error": 0.005648113432384673,
+      "mean_max_error": 0.0168914794921875,
+      "radius": 0.033017637164291305,
+      "reps": 64,
+      "simultaneous_covered": 64
+    }
+  ]
+}

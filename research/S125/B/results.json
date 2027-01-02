@@ -1,0 +1,5437 @@
+{
+  "contrasts": {
+    "attrition:P:T->gate": {
+      "ci95": [
+        0.6886886900082781,
+        1.5320962581642728
+      ],
+      "gain": 1.0781026511894531,
+      "relative_gain": 0.3503985849971291
+    },
+    "attrition:P:fixed->gate": {
+      "ci95": [
+        -0.29359066292050096,
+        0.06909353533767736
+      ],
+      "gain": -0.11111525461505851,
+      "relative_gain": -0.05886677940874966
+    },
+    "attrition:P:fixed->local": {
+      "ci95": [
+        -0.0641338672033322,
+        0.1204257980090187
+      ],
+      "gain": 0.02758483631230506,
+      "relative_gain": 0.014613929292142981
+    },
+    "attrition:P:gate->mc": {
+      "ci95": [
+        -0.04010432109264552,
+        0.1572195106748635
+      ],
+      "gain": 0.050394390553810973,
+      "relative_gain": 0.025213751303901067
+    },
+    "attrition:S:T->gate": {
+      "ci95": [
+        1.000445056996155,
+        2.345104392288291
+      ],
+      "gain": 1.6359788694973645,
+      "relative_gain": 0.3778622776078395
+    },
+    "attrition:S:fixed->gate": {
+      "ci95": [
+        -0.11820940451354509,
+        0.20641095952508345
+      ],
+      "gain": 0.0374417605367623,
+      "relative_gain": 0.013709774252864805
+    },
+    "attrition:S:fixed->local": {
+      "ci95": [
+        -0.1361728209343674,
+        0.14436006477069227
+      ],
+      "gain": -0.0043520836324304,
+      "relative_gain": -0.0015935704751817244
+    },
+    "attrition:S:gate->mc": {
+      "ci95": [
+        -0.2972819308652752,
+        0.10634843242046972
+      ],
+      "gain": -0.0766256073845295,
+      "relative_gain": -0.028447443473715212
+    },
+    "common:P:T->gate": {
+      "ci95": [
+        1.3620252110644928,
+        3.341012401364451
+      ],
+      "gain": 2.2695083571051358,
+      "relative_gain": 0.6418254914350856
+    },
+    "common:P:fixed->gate": {
+      "ci95": [
+        -0.3211690468585976,
+        0.031424681004001954
+      ],
+      "gain": -0.1422560380146806,
+      "relative_gain": -0.12653343464284333
+    },
+    "common:P:fixed->local": {
+      "ci95": [
+        -0.20047031044557528,
+        -0.0041955987309015225
+      ],
+      "gain": -0.10177398103931129,
+      "relative_gain": -0.09052558722920923
+    },
+    "common:P:gate->mc": {
+      "ci95": [
+        -0.2686893491519147,
+        0.035411552271851235
+      ],
+      "gain": -0.09822800414118854,
+      "relative_gain": -0.07755786080390774
+    },
+    "common:S:T->gate": {
+      "ci95": [
+        8.615436406609637,
+        14.481080874841298
+      ],
+      "gain": 11.389024946896113,
+      "relative_gain": 0.8032675889555029
+    },
+    "common:S:fixed->gate": {
+      "ci95": [
+        -1.8382249480399673,
+        -0.8040396967264125
+      ],
+      "gain": -1.2944003475066514,
+      "relative_gain": -0.8658517547573549
+    },
+    "common:S:fixed->local": {
+      "ci95": [
+        -0.45758051096619723,
+        -0.0411848774910294
+      ],
+      "gain": -0.25291840410147653,
+      "relative_gain": -0.16918246694195047
+    },
+    "common:S:gate->mc": {
+      "ci95": [
+        -0.9218667945735304,
+        -0.08004219811798816
+      ],
+      "gain": -0.43755110235202527,
+      "relative_gain": -0.15686518556654208
+    },
+    "hidden:P:T->gate": {
+      "ci95": [
+        -8.052419382762213,
+        -3.6926355688543357
+      ],
+      "gain": -5.61374369637157,
+      "relative_gain": -2.1860109735448003
+    },
+    "hidden:P:fixed->gate": {
+      "ci95": [
+        2.8367940067767123,
+        4.561354305369235
+      ],
+      "gain": 3.727978490940915,
+      "relative_gain": 0.31301895749735975
+    },
+    "hidden:P:fixed->local": {
+      "ci95": [
+        0.2804489068229419,
+        1.3386016943317045
+      ],
+      "gain": 0.7724829196825723,
+      "relative_gain": 0.0648613715961989
+    },
+    "hidden:P:gate->mc": {
+      "ci95": [
+        0.14563503222201815,
+        2.1049298764436672
+      ],
+      "gain": 0.9650615125170685,
+      "relative_gain": 0.11795259119469986
+    },
+    "hidden:S:T->gate": {
+      "ci95": [
+        -6.863206454139236,
+        -3.313476902046188
+      ],
+      "gain": -5.038246603301064,
+      "relative_gain": -1.1426033154767872
+    },
+    "hidden:S:fixed->gate": {
+      "ci95": [
+        1.5501929450831449,
+        3.5787412063872215
+      ],
+      "gain": 2.470865645736836,
+      "relative_gain": 0.20731247676087647
+    },
+    "hidden:S:fixed->local": {
+      "ci95": [
+        -0.6841618471512202,
+        0.30141398121053026
+      ],
+      "gain": -0.16555651741535501,
+      "relative_gain": -0.013890650723361082
+    },
+    "hidden:S:gate->mc": {
+      "ci95": [
+        -1.5616818837535453,
+        0.06724612911100868
+      ],
+      "gain": -0.63218789652487,
+      "relative_gain": -0.06691453485558098
+    },
+    "nominal:P:T->gate": {
+      "ci95": [
+        1.1214332211947202,
+        2.6259750556981216
+      ],
+      "gain": 1.8455787492190647,
+      "relative_gain": 0.5976363134979935
+    },
+    "nominal:P:fixed->gate": {
+      "ci95": [
+        -0.3518011616727313,
+        -0.012057591981857107
+      ],
+      "gain": -0.1852849334171612,
+      "relative_gain": -0.17524903145367574
+    },
+    "nominal:P:fixed->local": {
+      "ci95": [
+        -0.09207052587829105,
+        0.10335757774164218
+      ],
+      "gain": 0.006781010022879023,
+      "relative_gain": 0.00641371868111727
+    },
+    "nominal:P:gate->mc": {
+      "ci95": [
+        -0.12819878353938136,
+        0.06259375338285239
+      ],
+      "gain": -0.03376254288339194,
+      "relative_gain": -0.02717194754530474
+    },
+    "nominal:S:T->gate": {
+      "ci95": [
+        2.427713862961478,
+        4.636022909672529
+      ],
+      "gain": 3.4904618074826925,
+      "relative_gain": 0.7246312905479496
+    },
+    "nominal:S:fixed->gate": {
+      "ci95": [
+        -0.3693726407814545,
+        0.019343880494909878
+      ],
+      "gain": -0.16522681510777187,
+      "relative_gain": -0.14229079753306578
+    },
+    "nominal:S:fixed->local": {
+      "ci95": [
+        -0.012718819623663311,
+        0.15761533085765855
+      ],
+      "gain": 0.07341451629220203,
+      "relative_gain": 0.06322345478188857
+    },
+    "nominal:S:gate->mc": {
+      "ci95": [
+        -0.388635755224643,
+        -0.019092946824157367
+      ],
+      "gain": -0.18561792197499466,
+      "relative_gain": -0.1399392397996544
+    },
+    "transfer:P:T->gate": {
+      "ci95": [
+        0.5486545843182423,
+        2.0036788859268277
+      ],
+      "gain": 1.2452695080193927,
+      "relative_gain": 0.35613488457760356
+    },
+    "transfer:P:fixed->gate": {
+      "ci95": [
+        -0.03491644350989448,
+        0.48399458799578643
+      ],
+      "gain": 0.24057844117147303,
+      "relative_gain": 0.09654293378514045
+    },
+    "transfer:P:fixed->local": {
+      "ci95": [
+        -0.23405442730383796,
+        0.18548666265711608
+      ],
+      "gain": -0.01808364383218234,
+      "relative_gain": -0.00725687647065634
+    },
+    "transfer:P:gate->mc": {
+      "ci95": [
+        -0.0277419741263144,
+        0.21318109243943337
+      ],
+      "gain": 0.0745073441395783,
+      "relative_gain": 0.03309446384897754
+    },
+    "transfer:S:T->gate": {
+      "ci95": [
+        2.008921355864031,
+        4.001688782363697
+      ],
+      "gain": 2.906926667654983,
+      "relative_gain": 0.6061664036552579
+    },
+    "transfer:S:fixed->gate": {
+      "ci95": [
+        -0.25619257744542673,
+        0.24452688802103792
+      ],
+      "gain": -0.013190548086852412,
+      "relative_gain": -0.007033178597254421
+    },
+    "transfer:S:fixed->local": {
+      "ci95": [
+        -0.22093907300141252,
+        0.13303558863850076
+      ],
+      "gain": -0.046136559557440976,
+      "relative_gain": -0.024599937856545746
+    },
+    "transfer:S:gate->mc": {
+      "ci95": [
+        -0.5278310847216896,
+        0.0874227119212513
+      ],
+      "gain": -0.17322074134055138,
+      "relative_gain": -0.0917159603381135
+    }
+  },
+  "fixed": {
+    "16P": 1,
+    "16S": 2,
+    "1P": 0,
+    "1S": 0,
+    "4P": 1,
+    "4S": 2
+  },
+  "gates": {
+    "G1": false,
+    "G2": false,
+    "G3": true
+  },
+  "held_decisions": 32400,
+  "held_groups": 600,
+  "quantiles": {
+    "16P:A": 2.3019607231927712,
+    "16P:B": 4.431110859940551,
+    "16P:L": 5.385541859453639,
+    "16P:T": 6.373388279899126,
+    "16P:fixed": 2.3019607231927712,
+    "16P:gate": 2.6127315572186296,
+    "16P:local": 2.3058810488856034,
+    "16P:mc": 2.6127315572186296,
+    "16P:oracle": 2.3019607231927712,
+    "16S:A": 4.831812904849916,
+    "16S:B": 2.5159866537708595,
+    "16S:L": 6.333135228912716,
+    "16S:T": 7.437996284019832,
+    "16S:fixed": 2.5159866537708595,
+    "16S:gate": 2.928562473898766,
+    "16S:local": 2.5159866537708595,
+    "16S:mc": 2.7914896511358114,
+    "16S:oracle": 2.5159866537708595,
+    "1P:A": 2.0867628640107987,
+    "1P:B": 2.0552705188387312,
+    "1P:L": 2.133469623824648,
+    "1P:T": 2.0328991223379433,
+    "1P:fixed": 2.0328991223379433,
+    "1P:gate": 2.0328991223379433,
+    "1P:local": 1.9658308191208609,
+    "1P:mc": 2.0328991223379433,
+    "1P:oracle": 2.0328991223379433,
+    "1S:A": 2.5073747389953573,
+    "1S:B": 1.77827121314057,
+    "1S:L": 2.206980441098717,
+    "1S:T": 2.120236465158176,
+    "1S:fixed": 2.120236465158176,
+    "1S:gate": 2.120236465158176,
+    "1S:local": 1.9981576480624241,
+    "1S:mc": 2.120236465158176,
+    "1S:oracle": 1.8912935772265695,
+    "4P:A": 2.3644447891189047,
+    "4P:B": 2.8897094125026106,
+    "4P:L": 2.7758670928181033,
+    "4P:T": 2.886364187704953,
+    "4P:fixed": 2.3644447891189047,
+    "4P:gate": 2.81810851794444,
+    "4P:local": 1.8388889093876226,
+    "4P:mc": 2.81810851794444,
+    "4P:oracle": 1.8388889093876226,
+    "4S:A": 2.8882926752761797,
+    "4S:B": 2.3032576883347065,
+    "4S:L": 3.3195102372051046,
+    "4S:T": 3.4427232066200437,
+    "4S:fixed": 2.3032576883347065,
+    "4S:gate": 2.8509617970269314,
+    "4S:local": 2.4413093034790903,
+    "4S:mc": 3.1798090815801445,
+    "4S:oracle": 1.9640873571260724
+  },
+  "results": {
+    "attrition:P:0:A": {
+      "abstention": 237,
+      "actions": {
+        "A": 360,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.8916666666666667,
+      "false_sign": 5,
+      "lost": 120,
+      "mse": 2.0605921349439527,
+      "n": 360
+    },
+    "attrition:P:0:B": {
+      "abstention": 298,
+      "actions": {
+        "A": 0,
+        "B": 360,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9388888888888889,
+      "false_sign": 0,
+      "lost": 128,
+      "mse": 3.4812532075043383,
+      "n": 360
+    },
+    "attrition:P:0:L": {
+      "abstention": 282,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 360,
+        "T": 0
+      },
+      "coverage": 0.9555555555555556,
+      "false_sign": 0,
+      "lost": 116,
+      "mse": 3.527709806358607,
+      "n": 360
+    },
+    "attrition:P:0:T": {
+      "abstention": 291,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 360
+      },
+      "coverage": 0.9638888888888889,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 3.0767893974180467,
+      "n": 360
+    },
+    "attrition:P:0:fixed": {
+      "abstention": 236,
+      "actions": {
+        "A": 240,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9027777777777778,
+      "false_sign": 4,
+      "lost": 76,
+      "mse": 1.8875714916135349,
+      "n": 360
+    },
+    "attrition:P:0:gate": {
+      "abstention": 249,
+      "actions": {
+        "A": 109,
+        "B": 1,
+        "L": 1,
+        "T": 249
+      },
+      "coverage": 0.9277777777777778,
+      "false_sign": 5,
+      "lost": 37,
+      "mse": 1.9986867462285933,
+      "n": 360
+    },
+    "attrition:P:0:local": {
+      "abstention": 228,
+      "actions": {
+        "A": 185,
+        "B": 7,
+        "L": 23,
+        "T": 145
+      },
+      "coverage": 0.8972222222222223,
+      "false_sign": 5,
+      "lost": 73,
+      "mse": 1.8599866553012299,
+      "n": 360
+    },
+    "attrition:P:0:mc": {
+      "abstention": 248,
+      "actions": {
+        "A": 99,
+        "B": 0,
+        "L": 1,
+        "T": 260
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 5,
+      "lost": 31,
+      "mse": 1.9482923556747822,
+      "n": 360
+    },
+    "attrition:P:0:oracle": {
+      "abstention": 224,
+      "actions": {
+        "A": 204,
+        "B": 0,
+        "L": 0,
+        "T": 156
+      },
+      "coverage": 0.8861111111111111,
+      "false_sign": 4,
+      "lost": 62,
+      "mse": 1.8528489864232838,
+      "n": 360
+    },
+    "attrition:P:16:A": {
+      "abstention": 64,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.8416666666666667,
+      "false_sign": 4,
+      "lost": 32,
+      "mse": 3.26386586999877,
+      "n": 120
+    },
+    "attrition:P:16:B": {
+      "abstention": 112,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.925,
+      "false_sign": 0,
+      "lost": 48,
+      "mse": 6.7445702302352455,
+      "n": 120
+    },
+    "attrition:P:16:L": {
+      "abstention": 104,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 39,
+      "mse": 6.7511998562251945,
+      "n": 120
+    },
+    "attrition:P:16:T": {
+      "abstention": 111,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9916666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 6.485688671774069,
+      "n": 120
+    },
+    "attrition:P:16:fixed": {
+      "abstention": 64,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.8416666666666667,
+      "false_sign": 4,
+      "lost": 32,
+      "mse": 3.26386586999877,
+      "n": 120
+    },
+    "attrition:P:16:gate": {
+      "abstention": 69,
+      "actions": {
+        "A": 85,
+        "B": 0,
+        "L": 1,
+        "T": 34
+      },
+      "coverage": 0.875,
+      "false_sign": 4,
+      "lost": 26,
+      "mse": 3.378081305070505,
+      "n": 120
+    },
+    "attrition:P:16:local": {
+      "abstention": 66,
+      "actions": {
+        "A": 96,
+        "B": 0,
+        "L": 18,
+        "T": 6
+      },
+      "coverage": 0.8666666666666667,
+      "false_sign": 4,
+      "lost": 34,
+      "mse": 3.2704579824234097,
+      "n": 120
+    },
+    "attrition:P:16:mc": {
+      "abstention": 70,
+      "actions": {
+        "A": 84,
+        "B": 0,
+        "L": 1,
+        "T": 35
+      },
+      "coverage": 0.8833333333333333,
+      "false_sign": 4,
+      "lost": 24,
+      "mse": 3.2627667515119922,
+      "n": 120
+    },
+    "attrition:P:16:oracle": {
+      "abstention": 64,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.8416666666666667,
+      "false_sign": 4,
+      "lost": 32,
+      "mse": 3.26386586999877,
+      "n": 120
+    },
+    "attrition:P:1:A": {
+      "abstention": 82,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9166666666666666,
+      "false_sign": 1,
+      "lost": 44,
+      "mse": 1.3968004728650967,
+      "n": 120
+    },
+    "attrition:P:1:B": {
+      "abstention": 85,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 0,
+      "lost": 38,
+      "mse": 1.3468419747186313,
+      "n": 120
+    },
+    "attrition:P:1:L": {
+      "abstention": 83,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 40,
+      "mse": 1.2450140347820293,
+      "n": 120
+    },
+    "attrition:P:1:T": {
+      "abstention": 81,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.95,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.8777385428738427,
+      "n": 120
+    },
+    "attrition:P:1:fixed": {
+      "abstention": 81,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.95,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.8777385428738427,
+      "n": 120
+    },
+    "attrition:P:1:gate": {
+      "abstention": 81,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.95,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.8777385428738427,
+      "n": 120
+    },
+    "attrition:P:1:local": {
+      "abstention": 81,
+      "actions": {
+        "A": 12,
+        "B": 5,
+        "L": 3,
+        "T": 100
+      },
+      "coverage": 0.95,
+      "false_sign": 1,
+      "lost": 8,
+      "mse": 0.9007347343857538,
+      "n": 120
+    },
+    "attrition:P:1:mc": {
+      "abstention": 81,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.95,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.8777385428738427,
+      "n": 120
+    },
+    "attrition:P:1:oracle": {
+      "abstention": 81,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.95,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.8777385428738427,
+      "n": 120
+    },
+    "attrition:P:4:A": {
+      "abstention": 91,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9166666666666666,
+      "false_sign": 0,
+      "lost": 44,
+      "mse": 1.5211100619679916,
+      "n": 120
+    },
+    "attrition:P:4:B": {
+      "abstention": 101,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9583333333333334,
+      "false_sign": 0,
+      "lost": 42,
+      "mse": 2.352347417559138,
+      "n": 120
+    },
+    "attrition:P:4:L": {
+      "abstention": 95,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 0,
+      "lost": 37,
+      "mse": 2.5869155280685976,
+      "n": 120
+    },
+    "attrition:P:4:T": {
+      "abstention": 99,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.95,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.866940977606228,
+      "n": 120
+    },
+    "attrition:P:4:fixed": {
+      "abstention": 91,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9166666666666666,
+      "false_sign": 0,
+      "lost": 44,
+      "mse": 1.5211100619679916,
+      "n": 120
+    },
+    "attrition:P:4:gate": {
+      "abstention": 99,
+      "actions": {
+        "A": 24,
+        "B": 1,
+        "L": 0,
+        "T": 95
+      },
+      "coverage": 0.9583333333333334,
+      "false_sign": 1,
+      "lost": 11,
+      "mse": 1.7402403907414328,
+      "n": 120
+    },
+    "attrition:P:4:local": {
+      "abstention": 81,
+      "actions": {
+        "A": 77,
+        "B": 2,
+        "L": 2,
+        "T": 39
+      },
+      "coverage": 0.875,
+      "false_sign": 0,
+      "lost": 31,
+      "mse": 1.408767249094526,
+      "n": 120
+    },
+    "attrition:P:4:mc": {
+      "abstention": 97,
+      "actions": {
+        "A": 15,
+        "B": 0,
+        "L": 0,
+        "T": 105
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 1,
+      "lost": 7,
+      "mse": 1.7043717726385121,
+      "n": 120
+    },
+    "attrition:P:4:oracle": {
+      "abstention": 79,
+      "actions": {
+        "A": 84,
+        "B": 0,
+        "L": 0,
+        "T": 36
+      },
+      "coverage": 0.8666666666666667,
+      "false_sign": 0,
+      "lost": 30,
+      "mse": 1.4169425463972383,
+      "n": 120
+    },
+    "attrition:S:0:A": {
+      "abstention": 298,
+      "actions": {
+        "A": 360,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9361111111111111,
+      "false_sign": 4,
+      "lost": 120,
+      "mse": 3.6476890588171917,
+      "n": 360
+    },
+    "attrition:S:0:B": {
+      "abstention": 253,
+      "actions": {
+        "A": 0,
+        "B": 360,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.8555555555555555,
+      "false_sign": 8,
+      "lost": 128,
+      "mse": 2.813497081314076,
+      "n": 360
+    },
+    "attrition:S:0:L": {
+      "abstention": 298,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 360,
+        "T": 0
+      },
+      "coverage": 0.925,
+      "false_sign": 3,
+      "lost": 116,
+      "mse": 4.975595067655137,
+      "n": 360
+    },
+    "attrition:S:0:T": {
+      "abstention": 303,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 360
+      },
+      "coverage": 0.9611111111111111,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 4.329563881989957,
+      "n": 360
+    },
+    "attrition:S:0:fixed": {
+      "abstention": 261,
+      "actions": {
+        "A": 0,
+        "B": 240,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.8805555555555555,
+      "false_sign": 7,
+      "lost": 90,
+      "mse": 2.7310267730293547,
+      "n": 360
+    },
+    "attrition:S:0:gate": {
+      "abstention": 284,
+      "actions": {
+        "A": 1,
+        "B": 156,
+        "L": 0,
+        "T": 203
+      },
+      "coverage": 0.925,
+      "false_sign": 5,
+      "lost": 58,
+      "mse": 2.6935850124925924,
+      "n": 360
+    },
+    "attrition:S:0:local": {
+      "abstention": 259,
+      "actions": {
+        "A": 9,
+        "B": 249,
+        "L": 5,
+        "T": 97
+      },
+      "coverage": 0.8805555555555555,
+      "false_sign": 8,
+      "lost": 97,
+      "mse": 2.735378856661785,
+      "n": 360
+    },
+    "attrition:S:0:mc": {
+      "abstention": 281,
+      "actions": {
+        "A": 0,
+        "B": 147,
+        "L": 0,
+        "T": 213
+      },
+      "coverage": 0.9166666666666666,
+      "false_sign": 6,
+      "lost": 51,
+      "mse": 2.7702106198771217,
+      "n": 360
+    },
+    "attrition:S:0:oracle": {
+      "abstention": 252,
+      "actions": {
+        "A": 0,
+        "B": 204,
+        "L": 0,
+        "T": 156
+      },
+      "coverage": 0.8722222222222222,
+      "false_sign": 7,
+      "lost": 77,
+      "mse": 2.729376880361359,
+      "n": 360
+    },
+    "attrition:S:16:A": {
+      "abstention": 108,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 1,
+      "lost": 32,
+      "mse": 6.7636281266202705,
+      "n": 120
+    },
+    "attrition:S:16:B": {
+      "abstention": 87,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.7916666666666666,
+      "false_sign": 6,
+      "lost": 48,
+      "mse": 5.049750518907691,
+      "n": 120
+    },
+    "attrition:S:16:L": {
+      "abstention": 113,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.95,
+      "false_sign": 1,
+      "lost": 39,
+      "mse": 9.852935383122743,
+      "n": 120
+    },
+    "attrition:S:16:T": {
+      "abstention": 115,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9916666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 9.146074519410456,
+      "n": 120
+    },
+    "attrition:S:16:fixed": {
+      "abstention": 87,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.7916666666666666,
+      "false_sign": 6,
+      "lost": 48,
+      "mse": 5.049750518907691,
+      "n": 120
+    },
+    "attrition:S:16:gate": {
+      "abstention": 100,
+      "actions": {
+        "A": 0,
+        "B": 100,
+        "L": 0,
+        "T": 20
+      },
+      "coverage": 0.8583333333333333,
+      "false_sign": 4,
+      "lost": 41,
+      "mse": 5.1177866530728995,
+      "n": 120
+    },
+    "attrition:S:16:local": {
+      "abstention": 87,
+      "actions": {
+        "A": 0,
+        "B": 119,
+        "L": 1,
+        "T": 0
+      },
+      "coverage": 0.7916666666666666,
+      "false_sign": 6,
+      "lost": 47,
+      "mse": 5.091405711576757,
+      "n": 120
+    },
+    "attrition:S:16:mc": {
+      "abstention": 96,
+      "actions": {
+        "A": 0,
+        "B": 98,
+        "L": 0,
+        "T": 22
+      },
+      "coverage": 0.85,
+      "false_sign": 5,
+      "lost": 39,
+      "mse": 4.980114885523733,
+      "n": 120
+    },
+    "attrition:S:16:oracle": {
+      "abstention": 87,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.7916666666666666,
+      "false_sign": 6,
+      "lost": 48,
+      "mse": 5.049750518907691,
+      "n": 120
+    },
+    "attrition:S:1:A": {
+      "abstention": 90,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.95,
+      "false_sign": 1,
+      "lost": 44,
+      "mse": 1.738885164216947,
+      "n": 120
+    },
+    "attrition:S:1:B": {
+      "abstention": 74,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.875,
+      "false_sign": 1,
+      "lost": 38,
+      "mse": 1.3338579161685942,
+      "n": 120
+    },
+    "attrition:S:1:L": {
+      "abstention": 84,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.925,
+      "false_sign": 1,
+      "lost": 40,
+      "mse": 1.5313435983460446,
+      "n": 120
+    },
+    "attrition:S:1:T": {
+      "abstention": 82,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.95,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.0864469913144315,
+      "n": 120
+    },
+    "attrition:S:1:fixed": {
+      "abstention": 82,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.95,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.0864469913144315,
+      "n": 120
+    },
+    "attrition:S:1:gate": {
+      "abstention": 82,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.95,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.0864469913144315,
+      "n": 120
+    },
+    "attrition:S:1:local": {
+      "abstention": 79,
+      "actions": {
+        "A": 6,
+        "B": 39,
+        "L": 3,
+        "T": 72
+      },
+      "coverage": 0.925,
+      "false_sign": 1,
+      "lost": 19,
+      "mse": 1.2576924086728727,
+      "n": 120
+    },
+    "attrition:S:1:mc": {
+      "abstention": 82,
+      "actions": {
+        "A": 0,
+        "B": 2,
+        "L": 0,
+        "T": 118
+      },
+      "coverage": 0.95,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.098145356994625,
+      "n": 120
+    },
+    "attrition:S:1:oracle": {
+      "abstention": 80,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9416666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.0864469913144315,
+      "n": 120
+    },
+    "attrition:S:4:A": {
+      "abstention": 100,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.925,
+      "false_sign": 2,
+      "lost": 44,
+      "mse": 2.4405538856143596,
+      "n": 120
+    },
+    "attrition:S:4:B": {
+      "abstention": 92,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9,
+      "false_sign": 1,
+      "lost": 42,
+      "mse": 2.0568828088659408,
+      "n": 120
+    },
+    "attrition:S:4:L": {
+      "abstention": 101,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.9,
+      "false_sign": 1,
+      "lost": 37,
+      "mse": 3.54250622149662,
+      "n": 120
+    },
+    "attrition:S:4:T": {
+      "abstention": 106,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9416666666666667,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 2.756170135244982,
+      "n": 120
+    },
+    "attrition:S:4:fixed": {
+      "abstention": 92,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9,
+      "false_sign": 1,
+      "lost": 42,
+      "mse": 2.0568828088659408,
+      "n": 120
+    },
+    "attrition:S:4:gate": {
+      "abstention": 102,
+      "actions": {
+        "A": 1,
+        "B": 56,
+        "L": 0,
+        "T": 63
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 1,
+      "lost": 17,
+      "mse": 1.8765213930904456,
+      "n": 120
+    },
+    "attrition:S:4:local": {
+      "abstention": 93,
+      "actions": {
+        "A": 3,
+        "B": 91,
+        "L": 1,
+        "T": 25
+      },
+      "coverage": 0.925,
+      "false_sign": 1,
+      "lost": 31,
+      "mse": 1.8570384497357253,
+      "n": 120
+    },
+    "attrition:S:4:mc": {
+      "abstention": 103,
+      "actions": {
+        "A": 0,
+        "B": 47,
+        "L": 0,
+        "T": 73
+      },
+      "coverage": 0.95,
+      "false_sign": 1,
+      "lost": 12,
+      "mse": 2.232371617113008,
+      "n": 120
+    },
+    "attrition:S:4:oracle": {
+      "abstention": 85,
+      "actions": {
+        "A": 0,
+        "B": 84,
+        "L": 0,
+        "T": 36
+      },
+      "coverage": 0.8833333333333333,
+      "false_sign": 1,
+      "lost": 29,
+      "mse": 2.0519331308619537,
+      "n": 120
+    },
+    "common:P:0:A": {
+      "abstention": 197,
+      "actions": {
+        "A": 360,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9444444444444444,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.3252930015145246,
+      "n": 360
+    },
+    "common:P:0:B": {
+      "abstention": 315,
+      "actions": {
+        "A": 0,
+        "B": 360,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.7222222222222222,
+      "false_sign": 9,
+      "lost": 0,
+      "mse": 12.877854046300406,
+      "n": 360
+    },
+    "common:P:0:L": {
+      "abstention": 246,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 360,
+        "T": 0
+      },
+      "coverage": 0.9083333333333333,
+      "false_sign": 5,
+      "lost": 0,
+      "mse": 4.678632175669342,
+      "n": 360
+    },
+    "common:P:0:T": {
+      "abstention": 251,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 360
+      },
+      "coverage": 0.9527777777777777,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 3.5360209081609444,
+      "n": 360
+    },
+    "common:P:0:fixed": {
+      "abstention": 195,
+      "actions": {
+        "A": 240,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9583333333333334,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.1242565130411286,
+      "n": 360
+    },
+    "common:P:0:gate": {
+      "abstention": 209,
+      "actions": {
+        "A": 96,
+        "B": 0,
+        "L": 4,
+        "T": 260
+      },
+      "coverage": 0.9722222222222222,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.2665125510558093,
+      "n": 360
+    },
+    "common:P:0:local": {
+      "abstention": 187,
+      "actions": {
+        "A": 178,
+        "B": 8,
+        "L": 27,
+        "T": 147
+      },
+      "coverage": 0.9166666666666666,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.2260304940804398,
+      "n": 360
+    },
+    "common:P:0:mc": {
+      "abstention": 208,
+      "actions": {
+        "A": 89,
+        "B": 0,
+        "L": 1,
+        "T": 270
+      },
+      "coverage": 0.9694444444444444,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.3647405551969978,
+      "n": 360
+    },
+    "common:P:0:oracle": {
+      "abstention": 185,
+      "actions": {
+        "A": 197,
+        "B": 0,
+        "L": 0,
+        "T": 163
+      },
+      "coverage": 0.9305555555555556,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.138935381164943,
+      "n": 360
+    },
+    "common:P:16:A": {
+      "abstention": 45,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.140225530607869,
+      "n": 120
+    },
+    "common:P:16:B": {
+      "abstention": 116,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.625,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 28.745231525192608,
+      "n": 120
+    },
+    "common:P:16:L": {
+      "abstention": 79,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.9083333333333333,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 10.198771698373667,
+      "n": 120
+    },
+    "common:P:16:T": {
+      "abstention": 91,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 7.696767817379654,
+      "n": 120
+    },
+    "common:P:16:fixed": {
+      "abstention": 45,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.140225530607869,
+      "n": 120
+    },
+    "common:P:16:gate": {
+      "abstention": 47,
+      "actions": {
+        "A": 76,
+        "B": 0,
+        "L": 4,
+        "T": 40
+      },
+      "coverage": 0.9916666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.1847909275338242,
+      "n": 120
+    },
+    "common:P:16:local": {
+      "abstention": 44,
+      "actions": {
+        "A": 92,
+        "B": 0,
+        "L": 20,
+        "T": 8
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.1783639957838241,
+      "n": 120
+    },
+    "common:P:16:mc": {
+      "abstention": 47,
+      "actions": {
+        "A": 73,
+        "B": 0,
+        "L": 1,
+        "T": 46
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.4184300237856655,
+      "n": 120
+    },
+    "common:P:16:oracle": {
+      "abstention": 45,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.140225530607869,
+      "n": 120
+    },
+    "common:P:1:A": {
+      "abstention": 83,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.3530023592438298,
+      "n": 120
+    },
+    "common:P:1:B": {
+      "abstention": 88,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.7916666666666666,
+      "false_sign": 4,
+      "lost": 0,
+      "mse": 2.7968698700020114,
+      "n": 120
+    },
+    "common:P:1:L": {
+      "abstention": 85,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.8916666666666667,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 1.681876414779781,
+      "n": 120
+    },
+    "common:P:1:T": {
+      "abstention": 81,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.7498928938236418,
+      "n": 120
+    },
+    "common:P:1:fixed": {
+      "abstention": 81,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.7498928938236418,
+      "n": 120
+    },
+    "common:P:1:gate": {
+      "abstention": 81,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.7498928938236418,
+      "n": 120
+    },
+    "common:P:1:local": {
+      "abstention": 83,
+      "actions": {
+        "A": 13,
+        "B": 4,
+        "L": 1,
+        "T": 102
+      },
+      "coverage": 0.9583333333333334,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.8758867668031076,
+      "n": 120
+    },
+    "common:P:1:mc": {
+      "abstention": 81,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.7498928938236418,
+      "n": 120
+    },
+    "common:P:1:oracle": {
+      "abstention": 81,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.7498928938236418,
+      "n": 120
+    },
+    "common:P:4:A": {
+      "abstention": 69,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.4826511146918753,
+      "n": 120
+    },
+    "common:P:4:B": {
+      "abstention": 111,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.75,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 7.091460743706601,
+      "n": 120
+    },
+    "common:P:4:L": {
+      "abstention": 82,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.925,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 2.1552484138545784,
+      "n": 120
+    },
+    "common:P:4:T": {
+      "abstention": 79,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.95,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 2.161402013279539,
+      "n": 120
+    },
+    "common:P:4:fixed": {
+      "abstention": 69,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.4826511146918753,
+      "n": 120
+    },
+    "common:P:4:gate": {
+      "abstention": 81,
+      "actions": {
+        "A": 20,
+        "B": 0,
+        "L": 0,
+        "T": 100
+      },
+      "coverage": 0.95,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.8648538318099621,
+      "n": 120
+    },
+    "common:P:4:local": {
+      "abstention": 60,
+      "actions": {
+        "A": 73,
+        "B": 4,
+        "L": 6,
+        "T": 37
+      },
+      "coverage": 0.825,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.623840719654388,
+      "n": 120
+    },
+    "common:P:4:mc": {
+      "abstention": 80,
+      "actions": {
+        "A": 16,
+        "B": 0,
+        "L": 0,
+        "T": 104
+      },
+      "coverage": 0.9583333333333334,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.9258987479816858,
+      "n": 120
+    },
+    "common:P:4:oracle": {
+      "abstention": 59,
+      "actions": {
+        "A": 77,
+        "B": 0,
+        "L": 0,
+        "T": 43
+      },
+      "coverage": 0.85,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.5266877190633181,
+      "n": 120
+    },
+    "common:S:0:A": {
+      "abstention": 251,
+      "actions": {
+        "A": 360,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.7277777777777777,
+      "false_sign": 26,
+      "lost": 0,
+      "mse": 13.382730173472218,
+      "n": 360
+    },
+    "common:S:0:B": {
+      "abstention": 276,
+      "actions": {
+        "A": 0,
+        "B": 360,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9194444444444444,
+      "false_sign": 6,
+      "lost": 0,
+      "mse": 1.2777219570602312,
+      "n": 360
+    },
+    "common:S:0:L": {
+      "abstention": 269,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 360,
+        "T": 0
+      },
+      "coverage": 0.775,
+      "false_sign": 23,
+      "lost": 0,
+      "mse": 15.21666060331809,
+      "n": 360
+    },
+    "common:S:0:T": {
+      "abstention": 273,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 360
+      },
+      "coverage": 0.8194444444444444,
+      "false_sign": 18,
+      "lost": 0,
+      "mse": 14.178369827799699,
+      "n": 360
+    },
+    "common:S:0:fixed": {
+      "abstention": 280,
+      "actions": {
+        "A": 0,
+        "B": 240,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 6,
+      "lost": 0,
+      "mse": 1.4949445333969351,
+      "n": 360
+    },
+    "common:S:0:gate": {
+      "abstention": 282,
+      "actions": {
+        "A": 1,
+        "B": 150,
+        "L": 0,
+        "T": 209
+      },
+      "coverage": 0.8861111111111111,
+      "false_sign": 10,
+      "lost": 0,
+      "mse": 2.7893448809035863,
+      "n": 360
+    },
+    "common:S:0:local": {
+      "abstention": 280,
+      "actions": {
+        "A": 6,
+        "B": 240,
+        "L": 8,
+        "T": 106
+      },
+      "coverage": 0.9027777777777778,
+      "false_sign": 7,
+      "lost": 0,
+      "mse": 1.7478629374984116,
+      "n": 360
+    },
+    "common:S:0:mc": {
+      "abstention": 277,
+      "actions": {
+        "A": 0,
+        "B": 141,
+        "L": 0,
+        "T": 219
+      },
+      "coverage": 0.8722222222222222,
+      "false_sign": 13,
+      "lost": 0,
+      "mse": 3.226895983255612,
+      "n": 360
+    },
+    "common:S:0:oracle": {
+      "abstention": 268,
+      "actions": {
+        "A": 0,
+        "B": 317,
+        "L": 0,
+        "T": 43
+      },
+      "coverage": 0.9055555555555556,
+      "false_sign": 6,
+      "lost": 0,
+      "mse": 1.2660649368880414,
+      "n": 360
+    },
+    "common:S:16:A": {
+      "abstention": 79,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.6166666666666667,
+      "false_sign": 14,
+      "lost": 0,
+      "mse": 30.347021811412844,
+      "n": 120
+    },
+    "common:S:16:B": {
+      "abstention": 95,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.975,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.0941983215250297,
+      "n": 120
+    },
+    "common:S:16:L": {
+      "abstention": 89,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.7166666666666667,
+      "false_sign": 13,
+      "lost": 0,
+      "mse": 35.6924819255108,
+      "n": 120
+    },
+    "common:S:16:T": {
+      "abstention": 101,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.8333333333333334,
+      "false_sign": 7,
+      "lost": 0,
+      "mse": 31.891220360887754,
+      "n": 120
+    },
+    "common:S:16:fixed": {
+      "abstention": 95,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.975,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.0941983215250297,
+      "n": 120
+    },
+    "common:S:16:gate": {
+      "abstention": 97,
+      "actions": {
+        "A": 0,
+        "B": 96,
+        "L": 0,
+        "T": 24
+      },
+      "coverage": 0.925,
+      "false_sign": 4,
+      "lost": 0,
+      "mse": 2.573469012768435,
+      "n": 120
+    },
+    "common:S:16:local": {
+      "abstention": 94,
+      "actions": {
+        "A": 1,
+        "B": 118,
+        "L": 1,
+        "T": 0
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 1.230525135203195,
+      "n": 120
+    },
+    "common:S:16:mc": {
+      "abstention": 96,
+      "actions": {
+        "A": 0,
+        "B": 92,
+        "L": 0,
+        "T": 28
+      },
+      "coverage": 0.8916666666666667,
+      "false_sign": 5,
+      "lost": 0,
+      "mse": 3.0204203900259587,
+      "n": 120
+    },
+    "common:S:16:oracle": {
+      "abstention": 95,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.975,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.0941983215250297,
+      "n": 120
+    },
+    "common:S:1:A": {
+      "abstention": 89,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.8833333333333333,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 2.7505303975346718,
+      "n": 120
+    },
+    "common:S:1:B": {
+      "abstention": 80,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.8333333333333334,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 1.3473554611610108,
+      "n": 120
+    },
+    "common:S:1:L": {
+      "abstention": 88,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.8,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 2.735094797978211,
+      "n": 120
+    },
+    "common:S:1:T": {
+      "abstention": 84,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.875,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 1.9990231901711224,
+      "n": 120
+    },
+    "common:S:1:fixed": {
+      "abstention": 84,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.875,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 1.9990231901711224,
+      "n": 120
+    },
+    "common:S:1:gate": {
+      "abstention": 84,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.875,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 1.9990231901711224,
+      "n": 120
+    },
+    "common:S:1:local": {
+      "abstention": 89,
+      "actions": {
+        "A": 4,
+        "B": 30,
+        "L": 4,
+        "T": 82
+      },
+      "coverage": 0.8416666666666667,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 1.801485738448691,
+      "n": 120
+    },
+    "common:S:1:mc": {
+      "abstention": 84,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.875,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 1.9990231901711224,
+      "n": 120
+    },
+    "common:S:1:oracle": {
+      "abstention": 81,
+      "actions": {
+        "A": 0,
+        "B": 77,
+        "L": 0,
+        "T": 43
+      },
+      "coverage": 0.8583333333333333,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 1.3123844006444412,
+      "n": 120
+    },
+    "common:S:4:A": {
+      "abstention": 83,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.6833333333333333,
+      "false_sign": 10,
+      "lost": 0,
+      "mse": 7.050638311469147,
+      "n": 120
+    },
+    "common:S:4:B": {
+      "abstention": 101,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.95,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 1.3916120884946535,
+      "n": 120
+    },
+    "common:S:4:L": {
+      "abstention": 92,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.8083333333333333,
+      "false_sign": 7,
+      "lost": 0,
+      "mse": 7.222405086465258,
+      "n": 120
+    },
+    "common:S:4:T": {
+      "abstention": 88,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.75,
+      "false_sign": 8,
+      "lost": 0,
+      "mse": 8.644865932340217,
+      "n": 120
+    },
+    "common:S:4:fixed": {
+      "abstention": 101,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.95,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 1.3916120884946535,
+      "n": 120
+    },
+    "common:S:4:gate": {
+      "abstention": 101,
+      "actions": {
+        "A": 1,
+        "B": 54,
+        "L": 0,
+        "T": 65
+      },
+      "coverage": 0.8583333333333333,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 3.7955424397712023,
+      "n": 120
+    },
+    "common:S:4:local": {
+      "abstention": 97,
+      "actions": {
+        "A": 1,
+        "B": 92,
+        "L": 3,
+        "T": 24
+      },
+      "coverage": 0.9,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 2.2115779388433485,
+      "n": 120
+    },
+    "common:S:4:mc": {
+      "abstention": 97,
+      "actions": {
+        "A": 0,
+        "B": 49,
+        "L": 0,
+        "T": 71
+      },
+      "coverage": 0.85,
+      "false_sign": 5,
+      "lost": 0,
+      "mse": 4.661244369569755,
+      "n": 120
+    },
+    "common:S:4:oracle": {
+      "abstention": 92,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.8833333333333333,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 1.3916120884946535,
+      "n": 120
+    },
+    "hidden:P:0:A": {
+      "abstention": 155,
+      "actions": {
+        "A": 360,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.45555555555555555,
+      "false_sign": 48,
+      "lost": 0,
+      "mse": 13.823581405865589,
+      "n": 360
+    },
+    "hidden:P:0:B": {
+      "abstention": 202,
+      "actions": {
+        "A": 0,
+        "B": 360,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.5777777777777777,
+      "false_sign": 40,
+      "lost": 0,
+      "mse": 13.662192576972704,
+      "n": 360
+    },
+    "hidden:P:0:L": {
+      "abstention": 205,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 360,
+        "T": 0
+      },
+      "coverage": 0.6472222222222223,
+      "false_sign": 28,
+      "lost": 0,
+      "mse": 12.71585430654911,
+      "n": 360
+    },
+    "hidden:P:0:T": {
+      "abstention": 291,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 360
+      },
+      "coverage": 0.9638888888888889,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 2.568030885621957,
+      "n": 360
+    },
+    "hidden:P:0:fixed": {
+      "abstention": 182,
+      "actions": {
+        "A": 240,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.5888888888888889,
+      "false_sign": 37,
+      "lost": 0,
+      "mse": 11.90975307293444,
+      "n": 360
+    },
+    "hidden:P:0:gate": {
+      "abstention": 231,
+      "actions": {
+        "A": 101,
+        "B": 1,
+        "L": 1,
+        "T": 257
+      },
+      "coverage": 0.7944444444444444,
+      "false_sign": 22,
+      "lost": 0,
+      "mse": 8.181774581993524,
+      "n": 360
+    },
+    "hidden:P:0:local": {
+      "abstention": 181,
+      "actions": {
+        "A": 181,
+        "B": 7,
+        "L": 24,
+        "T": 148
+      },
+      "coverage": 0.6111111111111112,
+      "false_sign": 39,
+      "lost": 0,
+      "mse": 11.137270153251869,
+      "n": 360
+    },
+    "hidden:P:0:mc": {
+      "abstention": 236,
+      "actions": {
+        "A": 87,
+        "B": 0,
+        "L": 0,
+        "T": 273
+      },
+      "coverage": 0.8027777777777778,
+      "false_sign": 21,
+      "lost": 0,
+      "mse": 7.216713069476457,
+      "n": 360
+    },
+    "hidden:P:0:oracle": {
+      "abstention": 225,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 360
+      },
+      "coverage": 0.8611111111111112,
+      "false_sign": 9,
+      "lost": 0,
+      "mse": 2.568030885621957,
+      "n": 360
+    },
+    "hidden:P:16:A": {
+      "abstention": 48,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.375,
+      "false_sign": 23,
+      "lost": 0,
+      "mse": 23.079169483478076,
+      "n": 120
+    },
+    "hidden:P:16:B": {
+      "abstention": 83,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.675,
+      "false_sign": 13,
+      "lost": 0,
+      "mse": 22.60146360107882,
+      "n": 120
+    },
+    "hidden:P:16:L": {
+      "abstention": 88,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.8,
+      "false_sign": 7,
+      "lost": 0,
+      "mse": 22.257273032031826,
+      "n": 120
+    },
+    "hidden:P:16:T": {
+      "abstention": 110,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9833333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 5.144563168998085,
+      "n": 120
+    },
+    "hidden:P:16:fixed": {
+      "abstention": 48,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.375,
+      "false_sign": 23,
+      "lost": 0,
+      "mse": 23.079169483478076,
+      "n": 120
+    },
+    "hidden:P:16:gate": {
+      "abstention": 58,
+      "actions": {
+        "A": 78,
+        "B": 0,
+        "L": 1,
+        "T": 41
+      },
+      "coverage": 0.5333333333333333,
+      "false_sign": 18,
+      "lost": 0,
+      "mse": 20.364040684194475,
+      "n": 120
+    },
+    "hidden:P:16:local": {
+      "abstention": 48,
+      "actions": {
+        "A": 99,
+        "B": 0,
+        "L": 12,
+        "T": 9
+      },
+      "coverage": 0.38333333333333336,
+      "false_sign": 24,
+      "lost": 0,
+      "mse": 22.446776329151437,
+      "n": 120
+    },
+    "hidden:P:16:mc": {
+      "abstention": 59,
+      "actions": {
+        "A": 71,
+        "B": 0,
+        "L": 0,
+        "T": 49
+      },
+      "coverage": 0.55,
+      "false_sign": 18,
+      "lost": 0,
+      "mse": 18.125787044443786,
+      "n": 120
+    },
+    "hidden:P:16:oracle": {
+      "abstention": 70,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.725,
+      "false_sign": 5,
+      "lost": 0,
+      "mse": 5.144563168998085,
+      "n": 120
+    },
+    "hidden:P:1:A": {
+      "abstention": 61,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.575,
+      "false_sign": 11,
+      "lost": 0,
+      "mse": 6.4202215527570825,
+      "n": 120
+    },
+    "hidden:P:1:B": {
+      "abstention": 60,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.5083333333333333,
+      "false_sign": 11,
+      "lost": 0,
+      "mse": 6.1673560711040185,
+      "n": 120
+    },
+    "hidden:P:1:L": {
+      "abstention": 59,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.575,
+      "false_sign": 12,
+      "lost": 0,
+      "mse": 5.886464142509774,
+      "n": 120
+    },
+    "hidden:P:1:T": {
+      "abstention": 88,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.6787365539636419,
+      "n": 120
+    },
+    "hidden:P:1:fixed": {
+      "abstention": 88,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.6787365539636419,
+      "n": 120
+    },
+    "hidden:P:1:gate": {
+      "abstention": 88,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.6787365539636419,
+      "n": 120
+    },
+    "hidden:P:1:local": {
+      "abstention": 81,
+      "actions": {
+        "A": 13,
+        "B": 6,
+        "L": 5,
+        "T": 96
+      },
+      "coverage": 0.875,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 1.7789904574596842,
+      "n": 120
+    },
+    "hidden:P:1:mc": {
+      "abstention": 88,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.6787365539636419,
+      "n": 120
+    },
+    "hidden:P:1:oracle": {
+      "abstention": 88,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.6787365539636419,
+      "n": 120
+    },
+    "hidden:P:4:A": {
+      "abstention": 46,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.4166666666666667,
+      "false_sign": 14,
+      "lost": 0,
+      "mse": 11.971353181361605,
+      "n": 120
+    },
+    "hidden:P:4:B": {
+      "abstention": 59,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.55,
+      "false_sign": 16,
+      "lost": 0,
+      "mse": 12.217758058735274,
+      "n": 120
+    },
+    "hidden:P:4:L": {
+      "abstention": 58,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.5666666666666667,
+      "false_sign": 9,
+      "lost": 0,
+      "mse": 10.00382574510573,
+      "n": 120
+    },
+    "hidden:P:4:T": {
+      "abstention": 93,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 1.880792933904144,
+      "n": 120
+    },
+    "hidden:P:4:fixed": {
+      "abstention": 46,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.4166666666666667,
+      "false_sign": 14,
+      "lost": 0,
+      "mse": 11.971353181361605,
+      "n": 120
+    },
+    "hidden:P:4:gate": {
+      "abstention": 85,
+      "actions": {
+        "A": 23,
+        "B": 1,
+        "L": 0,
+        "T": 96
+      },
+      "coverage": 0.875,
+      "false_sign": 4,
+      "lost": 0,
+      "mse": 3.5025465078224616,
+      "n": 120
+    },
+    "hidden:P:4:local": {
+      "abstention": 52,
+      "actions": {
+        "A": 69,
+        "B": 1,
+        "L": 7,
+        "T": 43
+      },
+      "coverage": 0.575,
+      "false_sign": 13,
+      "lost": 0,
+      "mse": 9.186043673144487,
+      "n": 120
+    },
+    "hidden:P:4:mc": {
+      "abstention": 89,
+      "actions": {
+        "A": 16,
+        "B": 0,
+        "L": 0,
+        "T": 104
+      },
+      "coverage": 0.8833333333333333,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 2.845615610021943,
+      "n": 120
+    },
+    "hidden:P:4:oracle": {
+      "abstention": 67,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.8833333333333333,
+      "false_sign": 4,
+      "lost": 0,
+      "mse": 1.880792933904144,
+      "n": 120
+    },
+    "hidden:S:0:A": {
+      "abstention": 211,
+      "actions": {
+        "A": 360,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.6305555555555555,
+      "false_sign": 39,
+      "lost": 0,
+      "mse": 16.442544855513773,
+      "n": 360
+    },
+    "hidden:S:0:B": {
+      "abstention": 154,
+      "actions": {
+        "A": 0,
+        "B": 360,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.45,
+      "false_sign": 62,
+      "lost": 0,
+      "mse": 13.637661235568219,
+      "n": 360
+    },
+    "hidden:S:0:L": {
+      "abstention": 222,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 360,
+        "T": 0
+      },
+      "coverage": 0.675,
+      "false_sign": 31,
+      "lost": 0,
+      "mse": 15.590842980100307,
+      "n": 360
+    },
+    "hidden:S:0:T": {
+      "abstention": 306,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 360
+      },
+      "coverage": 0.9527777777777777,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 4.409445111052122,
+      "n": 360
+    },
+    "hidden:S:0:fixed": {
+      "abstention": 195,
+      "actions": {
+        "A": 0,
+        "B": 240,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.6111111111111112,
+      "false_sign": 49,
+      "lost": 0,
+      "mse": 11.918557360090022,
+      "n": 360
+    },
+    "hidden:S:0:gate": {
+      "abstention": 240,
+      "actions": {
+        "A": 1,
+        "B": 142,
+        "L": 0,
+        "T": 217
+      },
+      "coverage": 0.75,
+      "false_sign": 33,
+      "lost": 0,
+      "mse": 9.447691714353187,
+      "n": 360
+    },
+    "hidden:S:0:local": {
+      "abstention": 187,
+      "actions": {
+        "A": 11,
+        "B": 242,
+        "L": 6,
+        "T": 101
+      },
+      "coverage": 0.5861111111111111,
+      "false_sign": 52,
+      "lost": 0,
+      "mse": 12.084113877505377,
+      "n": 360
+    },
+    "hidden:S:0:mc": {
+      "abstention": 245,
+      "actions": {
+        "A": 0,
+        "B": 130,
+        "L": 0,
+        "T": 230
+      },
+      "coverage": 0.75,
+      "false_sign": 31,
+      "lost": 0,
+      "mse": 10.079879610878058,
+      "n": 360
+    },
+    "hidden:S:0:oracle": {
+      "abstention": 227,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 360
+      },
+      "coverage": 0.8055555555555556,
+      "false_sign": 17,
+      "lost": 0,
+      "mse": 4.409445111052122,
+      "n": 360
+    },
+    "hidden:S:16:A": {
+      "abstention": 81,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.7166666666666667,
+      "false_sign": 12,
+      "lost": 0,
+      "mse": 29.221327178196738,
+      "n": 120
+    },
+    "hidden:S:16:B": {
+      "abstention": 58,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.43333333333333335,
+      "false_sign": 24,
+      "lost": 0,
+      "mse": 23.028224881084423,
+      "n": 120
+    },
+    "hidden:S:16:L": {
+      "abstention": 96,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.8083333333333333,
+      "false_sign": 9,
+      "lost": 0,
+      "mse": 29.05472358524701,
+      "n": 120
+    },
+    "hidden:S:16:T": {
+      "abstention": 114,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 9.280347417451395,
+      "n": 120
+    },
+    "hidden:S:16:fixed": {
+      "abstention": 58,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.43333333333333335,
+      "false_sign": 24,
+      "lost": 0,
+      "mse": 23.028224881084423,
+      "n": 120
+    },
+    "hidden:S:16:gate": {
+      "abstention": 67,
+      "actions": {
+        "A": 0,
+        "B": 95,
+        "L": 0,
+        "T": 25
+      },
+      "coverage": 0.5333333333333333,
+      "false_sign": 19,
+      "lost": 0,
+      "mse": 20.677270501313924,
+      "n": 120
+    },
+    "hidden:S:16:local": {
+      "abstention": 58,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.43333333333333335,
+      "false_sign": 24,
+      "lost": 0,
+      "mse": 23.028224881084423,
+      "n": 120
+    },
+    "hidden:S:16:mc": {
+      "abstention": 66,
+      "actions": {
+        "A": 0,
+        "B": 89,
+        "L": 0,
+        "T": 31
+      },
+      "coverage": 0.5,
+      "false_sign": 21,
+      "lost": 0,
+      "mse": 22.019071298409067,
+      "n": 120
+    },
+    "hidden:S:16:oracle": {
+      "abstention": 72,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.6416666666666667,
+      "false_sign": 9,
+      "lost": 0,
+      "mse": 9.280347417451395,
+      "n": 120
+    },
+    "hidden:S:1:A": {
+      "abstention": 75,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.625,
+      "false_sign": 9,
+      "lost": 0,
+      "mse": 6.81680013990738,
+      "n": 120
+    },
+    "hidden:S:1:B": {
+      "abstention": 52,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.49166666666666664,
+      "false_sign": 13,
+      "lost": 0,
+      "mse": 6.035609025972542,
+      "n": 120
+    },
+    "hidden:S:1:L": {
+      "abstention": 60,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.5666666666666667,
+      "false_sign": 8,
+      "lost": 0,
+      "mse": 6.154693213147577,
+      "n": 120
+    },
+    "hidden:S:1:T": {
+      "abstention": 93,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.8782973995379528,
+      "n": 120
+    },
+    "hidden:S:1:fixed": {
+      "abstention": 93,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.8782973995379528,
+      "n": 120
+    },
+    "hidden:S:1:gate": {
+      "abstention": 93,
+      "actions": {
+        "A": 0,
+        "B": 1,
+        "L": 0,
+        "T": 119
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.9089997525075341,
+      "n": 120
+    },
+    "hidden:S:1:local": {
+      "abstention": 71,
+      "actions": {
+        "A": 8,
+        "B": 32,
+        "L": 6,
+        "T": 74
+      },
+      "coverage": 0.775,
+      "false_sign": 7,
+      "lost": 0,
+      "mse": 3.189265023026301,
+      "n": 120
+    },
+    "hidden:S:1:mc": {
+      "abstention": 92,
+      "actions": {
+        "A": 0,
+        "B": 1,
+        "L": 0,
+        "T": 119
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.899194533589931,
+      "n": 120
+    },
+    "hidden:S:1:oracle": {
+      "abstention": 85,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.975,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 0.8782973995379528,
+      "n": 120
+    },
+    "hidden:S:4:A": {
+      "abstention": 55,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.55,
+      "false_sign": 18,
+      "lost": 0,
+      "mse": 13.2895072484372,
+      "n": 120
+    },
+    "hidden:S:4:B": {
+      "abstention": 44,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.425,
+      "false_sign": 25,
+      "lost": 0,
+      "mse": 11.849149799647696,
+      "n": 120
+    },
+    "hidden:S:4:L": {
+      "abstention": 66,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.65,
+      "false_sign": 14,
+      "lost": 0,
+      "mse": 11.563112141906334,
+      "n": 120
+    },
+    "hidden:S:4:T": {
+      "abstention": 99,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9166666666666666,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 3.0696905161670185,
+      "n": 120
+    },
+    "hidden:S:4:fixed": {
+      "abstention": 44,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.425,
+      "false_sign": 25,
+      "lost": 0,
+      "mse": 11.849149799647696,
+      "n": 120
+    },
+    "hidden:S:4:gate": {
+      "abstention": 80,
+      "actions": {
+        "A": 1,
+        "B": 46,
+        "L": 0,
+        "T": 73
+      },
+      "coverage": 0.7416666666666667,
+      "false_sign": 14,
+      "lost": 0,
+      "mse": 6.756804889238102,
+      "n": 120
+    },
+    "hidden:S:4:local": {
+      "abstention": 58,
+      "actions": {
+        "A": 3,
+        "B": 90,
+        "L": 0,
+        "T": 27
+      },
+      "coverage": 0.55,
+      "false_sign": 21,
+      "lost": 0,
+      "mse": 10.034851728405412,
+      "n": 120
+    },
+    "hidden:S:4:mc": {
+      "abstention": 87,
+      "actions": {
+        "A": 0,
+        "B": 40,
+        "L": 0,
+        "T": 80
+      },
+      "coverage": 0.775,
+      "false_sign": 10,
+      "lost": 0,
+      "mse": 7.321373000635175,
+      "n": 120
+    },
+    "hidden:S:4:oracle": {
+      "abstention": 70,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.8,
+      "false_sign": 7,
+      "lost": 0,
+      "mse": 3.0696905161670185,
+      "n": 120
+    },
+    "nominal:P:0:A": {
+      "abstention": 258,
+      "actions": {
+        "A": 360,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9722222222222222,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 1.2118025537169923,
+      "n": 360
+    },
+    "nominal:P:0:B": {
+      "abstention": 321,
+      "actions": {
+        "A": 0,
+        "B": 360,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9388888888888889,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 2.7847502304965306,
+      "n": 360
+    },
+    "nominal:P:0:L": {
+      "abstention": 283,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 360,
+        "T": 0
+      },
+      "coverage": 0.9416666666666667,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 3.9258352229803903,
+      "n": 360
+    },
+    "nominal:P:0:T": {
+      "abstention": 295,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 360
+      },
+      "coverage": 0.95,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 3.088130201487934,
+      "n": 360
+    },
+    "nominal:P:0:fixed": {
+      "abstention": 263,
+      "actions": {
+        "A": 240,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9638888888888889,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.0572665188517079,
+      "n": 360
+    },
+    "nominal:P:0:gate": {
+      "abstention": 267,
+      "actions": {
+        "A": 99,
+        "B": 1,
+        "L": 0,
+        "T": 260
+      },
+      "coverage": 0.9555555555555556,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.2425514522688692,
+      "n": 360
+    },
+    "nominal:P:0:local": {
+      "abstention": 242,
+      "actions": {
+        "A": 176,
+        "B": 2,
+        "L": 25,
+        "T": 157
+      },
+      "coverage": 0.9527777777777777,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.050485508828829,
+      "n": 360
+    },
+    "nominal:P:0:mc": {
+      "abstention": 264,
+      "actions": {
+        "A": 88,
+        "B": 0,
+        "L": 0,
+        "T": 272
+      },
+      "coverage": 0.9555555555555556,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.276313995152261,
+      "n": 360
+    },
+    "nominal:P:0:oracle": {
+      "abstention": 246,
+      "actions": {
+        "A": 196,
+        "B": 0,
+        "L": 0,
+        "T": 164
+      },
+      "coverage": 0.9527777777777777,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.0142299064181437,
+      "n": 360
+    },
+    "nominal:P:16:A": {
+      "abstention": 80,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.1812619573322547,
+      "n": 120
+    },
+    "nominal:P:16:B": {
+      "abstention": 120,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9583333333333334,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 4.7271595954543155,
+      "n": 120
+    },
+    "nominal:P:16:L": {
+      "abstention": 100,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 8.321340516608073,
+      "n": 120
+    },
+    "nominal:P:16:T": {
+      "abstention": 109,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9583333333333334,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 6.684853743945357,
+      "n": 120
+    },
+    "nominal:P:16:fixed": {
+      "abstention": 80,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.1812619573322547,
+      "n": 120
+    },
+    "nominal:P:16:gate": {
+      "abstention": 80,
+      "actions": {
+        "A": 76,
+        "B": 0,
+        "L": 0,
+        "T": 44
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.3680571024239725,
+      "n": 120
+    },
+    "nominal:P:16:local": {
+      "abstention": 78,
+      "actions": {
+        "A": 96,
+        "B": 0,
+        "L": 16,
+        "T": 8
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.2064166463075099,
+      "n": 120
+    },
+    "nominal:P:16:mc": {
+      "abstention": 80,
+      "actions": {
+        "A": 74,
+        "B": 0,
+        "L": 0,
+        "T": 46
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.417472096675818,
+      "n": 120
+    },
+    "nominal:P:16:oracle": {
+      "abstention": 80,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.1812619573322547,
+      "n": 120
+    },
+    "nominal:P:1:A": {
+      "abstention": 88,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9583333333333334,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.3591722560731745,
+      "n": 120
+    },
+    "nominal:P:1:B": {
+      "abstention": 95,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9083333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.6002174000873528,
+      "n": 120
+    },
+    "nominal:P:1:L": {
+      "abstention": 93,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.9416666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.457281880867247,
+      "n": 120
+    },
+    "nominal:P:1:T": {
+      "abstention": 93,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.8955641514773212,
+      "n": 120
+    },
+    "nominal:P:1:fixed": {
+      "abstention": 93,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.8955641514773212,
+      "n": 120
+    },
+    "nominal:P:1:gate": {
+      "abstention": 93,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.8955641514773212,
+      "n": 120
+    },
+    "nominal:P:1:local": {
+      "abstention": 90,
+      "actions": {
+        "A": 6,
+        "B": 1,
+        "L": 5,
+        "T": 108
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.9171269833883998,
+      "n": 120
+    },
+    "nominal:P:1:mc": {
+      "abstention": 93,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.8955641514773212,
+      "n": 120
+    },
+    "nominal:P:1:oracle": {
+      "abstention": 93,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.8955641514773212,
+      "n": 120
+    },
+    "nominal:P:4:A": {
+      "abstention": 90,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9833333333333333,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.0949734477455477,
+      "n": 120
+    },
+    "nominal:P:4:B": {
+      "abstention": 106,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.95,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 2.026873695947925,
+      "n": 120
+    },
+    "nominal:P:4:L": {
+      "abstention": 90,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.95,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.9988832714658504,
+      "n": 120
+    },
+    "nominal:P:4:T": {
+      "abstention": 93,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9583333333333334,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.6839727090411225,
+      "n": 120
+    },
+    "nominal:P:4:fixed": {
+      "abstention": 90,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9833333333333333,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.0949734477455477,
+      "n": 120
+    },
+    "nominal:P:4:gate": {
+      "abstention": 94,
+      "actions": {
+        "A": 23,
+        "B": 1,
+        "L": 0,
+        "T": 96
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.464033102905314,
+      "n": 120
+    },
+    "nominal:P:4:local": {
+      "abstention": 74,
+      "actions": {
+        "A": 74,
+        "B": 1,
+        "L": 4,
+        "T": 41
+      },
+      "coverage": 0.95,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.0279128967905768,
+      "n": 120
+    },
+    "nominal:P:4:mc": {
+      "abstention": 91,
+      "actions": {
+        "A": 14,
+        "B": 0,
+        "L": 0,
+        "T": 106
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.5159057373036442,
+      "n": 120
+    },
+    "nominal:P:4:oracle": {
+      "abstention": 73,
+      "actions": {
+        "A": 76,
+        "B": 0,
+        "L": 0,
+        "T": 44
+      },
+      "coverage": 0.95,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 0.9658636104448555,
+      "n": 120
+    },
+    "nominal:S:0:A": {
+      "abstention": 310,
+      "actions": {
+        "A": 360,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9694444444444444,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 2.5950484333661894,
+      "n": 360
+    },
+    "nominal:S:0:B": {
+      "abstention": 283,
+      "actions": {
+        "A": 0,
+        "B": 360,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9638888888888889,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.2497583226865805,
+      "n": 360
+    },
+    "nominal:S:0:L": {
+      "abstention": 296,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 360,
+        "T": 0
+      },
+      "coverage": 0.9305555555555556,
+      "false_sign": 6,
+      "lost": 0,
+      "mse": 5.328798719681796,
+      "n": 360
+    },
+    "nominal:S:0:T": {
+      "abstention": 317,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 360
+      },
+      "coverage": 0.9527777777777777,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 4.816879774599969,
+      "n": 360
+    },
+    "nominal:S:0:fixed": {
+      "abstention": 290,
+      "actions": {
+        "A": 0,
+        "B": 240,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9583333333333334,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.1611911520095048,
+      "n": 360
+    },
+    "nominal:S:0:gate": {
+      "abstention": 304,
+      "actions": {
+        "A": 1,
+        "B": 151,
+        "L": 0,
+        "T": 208
+      },
+      "coverage": 0.9583333333333334,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 1.3264179671172767,
+      "n": 360
+    },
+    "nominal:S:0:local": {
+      "abstention": 288,
+      "actions": {
+        "A": 4,
+        "B": 234,
+        "L": 6,
+        "T": 116
+      },
+      "coverage": 0.9722222222222222,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.0877766357173029,
+      "n": 360
+    },
+    "nominal:S:0:mc": {
+      "abstention": 304,
+      "actions": {
+        "A": 0,
+        "B": 139,
+        "L": 0,
+        "T": 221
+      },
+      "coverage": 0.9527777777777777,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 1.5120358890922716,
+      "n": 360
+    },
+    "nominal:S:0:oracle": {
+      "abstention": 273,
+      "actions": {
+        "A": 0,
+        "B": 233,
+        "L": 0,
+        "T": 127
+      },
+      "coverage": 0.9555555555555556,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 1.1914631563986406,
+      "n": 360
+    },
+    "nominal:S:16:A": {
+      "abstention": 112,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9833333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 4.157654697808932,
+      "n": 120
+    },
+    "nominal:S:16:B": {
+      "abstention": 103,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.975,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.3407882595677247,
+      "n": 120
+    },
+    "nominal:S:16:L": {
+      "abstention": 107,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.9166666666666666,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 11.431969919215476,
+      "n": 120
+    },
+    "nominal:S:16:T": {
+      "abstention": 115,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.975,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 10.725380286381911,
+      "n": 120
+    },
+    "nominal:S:16:fixed": {
+      "abstention": 103,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.975,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.3407882595677247,
+      "n": 120
+    },
+    "nominal:S:16:gate": {
+      "abstention": 105,
+      "actions": {
+        "A": 0,
+        "B": 97,
+        "L": 0,
+        "T": 23
+      },
+      "coverage": 0.9583333333333334,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 1.6034988075296934,
+      "n": 120
+    },
+    "nominal:S:16:local": {
+      "abstention": 103,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.975,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.3407882595677247,
+      "n": 120
+    },
+    "nominal:S:16:mc": {
+      "abstention": 103,
+      "actions": {
+        "A": 0,
+        "B": 95,
+        "L": 0,
+        "T": 25
+      },
+      "coverage": 0.95,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 1.742980045989608,
+      "n": 120
+    },
+    "nominal:S:16:oracle": {
+      "abstention": 103,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.975,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.3407882595677247,
+      "n": 120
+    },
+    "nominal:S:1:A": {
+      "abstention": 99,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.440980748301719,
+      "n": 120
+    },
+    "nominal:S:1:B": {
+      "abstention": 88,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.95,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.300261543036489,
+      "n": 120
+    },
+    "nominal:S:1:L": {
+      "abstention": 95,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.925,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.552497103487787,
+      "n": 120
+    },
+    "nominal:S:1:T": {
+      "abstention": 95,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.034560031005262,
+      "n": 120
+    },
+    "nominal:S:1:fixed": {
+      "abstention": 95,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.034560031005262,
+      "n": 120
+    },
+    "nominal:S:1:gate": {
+      "abstention": 95,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.034560031005262,
+      "n": 120
+    },
+    "nominal:S:1:local": {
+      "abstention": 94,
+      "actions": {
+        "A": 3,
+        "B": 30,
+        "L": 4,
+        "T": 83
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 0.870356802019029,
+      "n": 120
+    },
+    "nominal:S:1:mc": {
+      "abstention": 95,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.034560031005262,
+      "n": 120
+    },
+    "nominal:S:1:oracle": {
+      "abstention": 92,
+      "actions": {
+        "A": 0,
+        "B": 37,
+        "L": 0,
+        "T": 83
+      },
+      "coverage": 0.95,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.160892165344655,
+      "n": 120
+    },
+    "nominal:S:4:A": {
+      "abstention": 99,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9583333333333334,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 2.186509853987915,
+      "n": 120
+    },
+    "nominal:S:4:B": {
+      "abstention": 92,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.1082251654555277,
+      "n": 120
+    },
+    "nominal:S:4:L": {
+      "abstention": 94,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.95,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 3.0019291363421274,
+      "n": 120
+    },
+    "nominal:S:4:T": {
+      "abstention": 107,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.95,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 2.690699006412735,
+      "n": 120
+    },
+    "nominal:S:4:fixed": {
+      "abstention": 92,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.1082251654555277,
+      "n": 120
+    },
+    "nominal:S:4:gate": {
+      "abstention": 104,
+      "actions": {
+        "A": 1,
+        "B": 54,
+        "L": 0,
+        "T": 65
+      },
+      "coverage": 0.9833333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.3411950628168745,
+      "n": 120
+    },
+    "nominal:S:4:local": {
+      "abstention": 91,
+      "actions": {
+        "A": 1,
+        "B": 84,
+        "L": 2,
+        "T": 33
+      },
+      "coverage": 0.975,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.0521848455651548,
+      "n": 120
+    },
+    "nominal:S:4:mc": {
+      "abstention": 106,
+      "actions": {
+        "A": 0,
+        "B": 44,
+        "L": 0,
+        "T": 76
+      },
+      "coverage": 0.975,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.7585675902819433,
+      "n": 120
+    },
+    "nominal:S:4:oracle": {
+      "abstention": 78,
+      "actions": {
+        "A": 0,
+        "B": 76,
+        "L": 0,
+        "T": 44
+      },
+      "coverage": 0.9416666666666667,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.0727090442835423,
+      "n": 120
+    },
+    "transfer:P:0:A": {
+      "abstention": 222,
+      "actions": {
+        "A": 360,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.7916666666666666,
+      "false_sign": 12,
+      "lost": 0,
+      "mse": 3.2574643480818604,
+      "n": 360
+    },
+    "transfer:P:0:B": {
+      "abstention": 303,
+      "actions": {
+        "A": 0,
+        "B": 360,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9083333333333333,
+      "false_sign": 4,
+      "lost": 0,
+      "mse": 3.1206257611439177,
+      "n": 360
+    },
+    "transfer:P:0:L": {
+      "abstention": 257,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 360,
+        "T": 0
+      },
+      "coverage": 0.8611111111111112,
+      "false_sign": 11,
+      "lost": 0,
+      "mse": 6.395578390983087,
+      "n": 360
+    },
+    "transfer:P:0:T": {
+      "abstention": 291,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 360
+      },
+      "coverage": 0.9583333333333334,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 3.4966232232384478,
+      "n": 360
+    },
+    "transfer:P:0:fixed": {
+      "abstention": 241,
+      "actions": {
+        "A": 240,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.8638888888888889,
+      "false_sign": 7,
+      "lost": 0,
+      "mse": 2.4919321563905283,
+      "n": 360
+    },
+    "transfer:P:0:gate": {
+      "abstention": 250,
+      "actions": {
+        "A": 111,
+        "B": 0,
+        "L": 1,
+        "T": 248
+      },
+      "coverage": 0.9055555555555556,
+      "false_sign": 7,
+      "lost": 0,
+      "mse": 2.2513537152190555,
+      "n": 360
+    },
+    "transfer:P:0:local": {
+      "abstention": 217,
+      "actions": {
+        "A": 195,
+        "B": 4,
+        "L": 22,
+        "T": 139
+      },
+      "coverage": 0.8083333333333333,
+      "false_sign": 9,
+      "lost": 0,
+      "mse": 2.510015800222711,
+      "n": 360
+    },
+    "transfer:P:0:mc": {
+      "abstention": 252,
+      "actions": {
+        "A": 99,
+        "B": 0,
+        "L": 1,
+        "T": 260
+      },
+      "coverage": 0.9111111111111111,
+      "false_sign": 6,
+      "lost": 0,
+      "mse": 2.176846371079477,
+      "n": 360
+    },
+    "transfer:P:0:oracle": {
+      "abstention": 229,
+      "actions": {
+        "A": 87,
+        "B": 43,
+        "L": 0,
+        "T": 230
+      },
+      "coverage": 0.8444444444444444,
+      "false_sign": 7,
+      "lost": 0,
+      "mse": 2.2123358425542676,
+      "n": 360
+    },
+    "transfer:P:16:A": {
+      "abstention": 68,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.8,
+      "false_sign": 5,
+      "lost": 0,
+      "mse": 3.133682013581939,
+      "n": 120
+    },
+    "transfer:P:16:B": {
+      "abstention": 118,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 3.923782072371326,
+      "n": 120
+    },
+    "transfer:P:16:L": {
+      "abstention": 96,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.8583333333333333,
+      "false_sign": 6,
+      "lost": 0,
+      "mse": 13.255875269558482,
+      "n": 120
+    },
+    "transfer:P:16:T": {
+      "abstention": 112,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9833333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 7.214254309691109,
+      "n": 120
+    },
+    "transfer:P:16:fixed": {
+      "abstention": 68,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.8,
+      "false_sign": 5,
+      "lost": 0,
+      "mse": 3.133682013581939,
+      "n": 120
+    },
+    "transfer:P:16:gate": {
+      "abstention": 76,
+      "actions": {
+        "A": 87,
+        "B": 0,
+        "L": 1,
+        "T": 32
+      },
+      "coverage": 0.875,
+      "false_sign": 4,
+      "lost": 0,
+      "mse": 3.069483281622715,
+      "n": 120
+    },
+    "transfer:P:16:local": {
+      "abstention": 63,
+      "actions": {
+        "A": 104,
+        "B": 0,
+        "L": 12,
+        "T": 4
+      },
+      "coverage": 0.8,
+      "false_sign": 6,
+      "lost": 0,
+      "mse": 3.345473812647818,
+      "n": 120
+    },
+    "transfer:P:16:mc": {
+      "abstention": 76,
+      "actions": {
+        "A": 85,
+        "B": 0,
+        "L": 0,
+        "T": 35
+      },
+      "coverage": 0.8916666666666667,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 2.8224159912539752,
+      "n": 120
+    },
+    "transfer:P:16:oracle": {
+      "abstention": 65,
+      "actions": {
+        "A": 87,
+        "B": 0,
+        "L": 0,
+        "T": 33
+      },
+      "coverage": 0.8083333333333333,
+      "false_sign": 5,
+      "lost": 0,
+      "mse": 3.033354506322728,
+      "n": 120
+    },
+    "transfer:P:1:A": {
+      "abstention": 64,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.725,
+      "false_sign": 5,
+      "lost": 0,
+      "mse": 3.4370463237552173,
+      "n": 120
+    },
+    "transfer:P:1:B": {
+      "abstention": 86,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.875,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.8196967878969408,
+      "n": 120
+    },
+    "transfer:P:1:L": {
+      "abstention": 75,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.875,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 2.1913406458316316,
+      "n": 120
+    },
+    "transfer:P:1:T": {
+      "abstention": 83,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9416666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.1404497486812213,
+      "n": 120
+    },
+    "transfer:P:1:fixed": {
+      "abstention": 83,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9416666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.1404497486812213,
+      "n": 120
+    },
+    "transfer:P:1:gate": {
+      "abstention": 83,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9416666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.1404497486812213,
+      "n": 120
+    },
+    "transfer:P:1:local": {
+      "abstention": 79,
+      "actions": {
+        "A": 10,
+        "B": 4,
+        "L": 3,
+        "T": 103
+      },
+      "coverage": 0.9166666666666666,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.3030816125175755,
+      "n": 120
+    },
+    "transfer:P:1:mc": {
+      "abstention": 83,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 1,
+        "T": 119
+      },
+      "coverage": 0.9416666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.130832719509416,
+      "n": 120
+    },
+    "transfer:P:1:oracle": {
+      "abstention": 83,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9416666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.1404497486812213,
+      "n": 120
+    },
+    "transfer:P:4:A": {
+      "abstention": 90,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.85,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 3.2016647069084248,
+      "n": 120
+    },
+    "transfer:P:4:B": {
+      "abstention": 99,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.8833333333333333,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 3.6183984231634887,
+      "n": 120
+    },
+    "transfer:P:4:L": {
+      "abstention": 86,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.85,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 3.739519257559148,
+      "n": 120
+    },
+    "transfer:P:4:T": {
+      "abstention": 96,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.95,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 2.1351656113430146,
+      "n": 120
+    },
+    "transfer:P:4:fixed": {
+      "abstention": 90,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.85,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 3.2016647069084248,
+      "n": 120
+    },
+    "transfer:P:4:gate": {
+      "abstention": 91,
+      "actions": {
+        "A": 24,
+        "B": 0,
+        "L": 0,
+        "T": 96
+      },
+      "coverage": 0.9,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 2.54412811535323,
+      "n": 120
+    },
+    "transfer:P:4:local": {
+      "abstention": 75,
+      "actions": {
+        "A": 81,
+        "B": 0,
+        "L": 7,
+        "T": 32
+      },
+      "coverage": 0.7083333333333334,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 2.8814919755027395,
+      "n": 120
+    },
+    "transfer:P:4:mc": {
+      "abstention": 93,
+      "actions": {
+        "A": 14,
+        "B": 0,
+        "L": 0,
+        "T": 106
+      },
+      "coverage": 0.9,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 2.57729040247504,
+      "n": 120
+    },
+    "transfer:P:4:oracle": {
+      "abstention": 81,
+      "actions": {
+        "A": 0,
+        "B": 43,
+        "L": 0,
+        "T": 77
+      },
+      "coverage": 0.7833333333333333,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 2.4632032726588537,
+      "n": 120
+    },
+    "transfer:S:0:A": {
+      "abstention": 283,
+      "actions": {
+        "A": 360,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.8694444444444445,
+      "false_sign": 5,
+      "lost": 0,
+      "mse": 4.470395241518351,
+      "n": 360
+    },
+    "transfer:S:0:B": {
+      "abstention": 252,
+      "actions": {
+        "A": 0,
+        "B": 360,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.8916666666666667,
+      "false_sign": 5,
+      "lost": 0,
+      "mse": 1.9788979816135535,
+      "n": 360
+    },
+    "transfer:S:0:L": {
+      "abstention": 273,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 360,
+        "T": 0
+      },
+      "coverage": 0.8583333333333333,
+      "false_sign": 9,
+      "lost": 0,
+      "mse": 7.809252373710729,
+      "n": 360
+    },
+    "transfer:S:0:T": {
+      "abstention": 307,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 360
+      },
+      "coverage": 0.9527777777777777,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 4.7955918541935985,
+      "n": 360
+    },
+    "transfer:S:0:fixed": {
+      "abstention": 264,
+      "actions": {
+        "A": 0,
+        "B": 240,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.925,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 1.875474638451763,
+      "n": 360
+    },
+    "transfer:S:0:gate": {
+      "abstention": 291,
+      "actions": {
+        "A": 2,
+        "B": 163,
+        "L": 0,
+        "T": 195
+      },
+      "coverage": 0.9444444444444444,
+      "false_sign": 4,
+      "lost": 0,
+      "mse": 1.8886651865386155,
+      "n": 360
+    },
+    "transfer:S:0:local": {
+      "abstention": 263,
+      "actions": {
+        "A": 16,
+        "B": 252,
+        "L": 5,
+        "T": 87
+      },
+      "coverage": 0.9222222222222223,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 1.9216111980092039,
+      "n": 360
+    },
+    "transfer:S:0:mc": {
+      "abstention": 287,
+      "actions": {
+        "A": 0,
+        "B": 159,
+        "L": 0,
+        "T": 201
+      },
+      "coverage": 0.95,
+      "false_sign": 5,
+      "lost": 0,
+      "mse": 2.0618859278791666,
+      "n": 360
+    },
+    "transfer:S:0:oracle": {
+      "abstention": 253,
+      "actions": {
+        "A": 0,
+        "B": 207,
+        "L": 0,
+        "T": 153
+      },
+      "coverage": 0.8944444444444445,
+      "false_sign": 6,
+      "lost": 0,
+      "mse": 1.7265559003412145,
+      "n": 360
+    },
+    "transfer:S:16:A": {
+      "abstention": 110,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9583333333333334,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 5.546018694417123,
+      "n": 120
+    },
+    "transfer:S:16:B": {
+      "abstention": 90,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.658831379939023,
+      "n": 120
+    },
+    "transfer:S:16:L": {
+      "abstention": 104,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.8833333333333333,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 16.347375067775133,
+      "n": 120
+    },
+    "transfer:S:16:T": {
+      "abstention": 116,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9833333333333333,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 9.7867158081791,
+      "n": 120
+    },
+    "transfer:S:16:fixed": {
+      "abstention": 90,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.658831379939023,
+      "n": 120
+    },
+    "transfer:S:16:gate": {
+      "abstention": 103,
+      "actions": {
+        "A": 0,
+        "B": 102,
+        "L": 0,
+        "T": 18
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.914550805087342,
+      "n": 120
+    },
+    "transfer:S:16:local": {
+      "abstention": 90,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.658831379939023,
+      "n": 120
+    },
+    "transfer:S:16:mc": {
+      "abstention": 95,
+      "actions": {
+        "A": 0,
+        "B": 99,
+        "L": 0,
+        "T": 21
+      },
+      "coverage": 0.95,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 2.5455882581363936,
+      "n": 120
+    },
+    "transfer:S:16:oracle": {
+      "abstention": 90,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.9666666666666667,
+      "false_sign": 0,
+      "lost": 0,
+      "mse": 1.658831379939023,
+      "n": 120
+    },
+    "transfer:S:1:A": {
+      "abstention": 75,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.8166666666666667,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 3.8369869342967537,
+      "n": 120
+    },
+    "transfer:S:1:B": {
+      "abstention": 74,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.8333333333333334,
+      "false_sign": 3,
+      "lost": 0,
+      "mse": 1.648827004130308,
+      "n": 120
+    },
+    "transfer:S:1:L": {
+      "abstention": 75,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.8416666666666667,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 2.356119100407651,
+      "n": 120
+    },
+    "transfer:S:1:T": {
+      "abstention": 86,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.3385569746449373,
+      "n": 120
+    },
+    "transfer:S:1:fixed": {
+      "abstention": 86,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9333333333333333,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.3385569746449373,
+      "n": 120
+    },
+    "transfer:S:1:gate": {
+      "abstention": 87,
+      "actions": {
+        "A": 0,
+        "B": 1,
+        "L": 0,
+        "T": 119
+      },
+      "coverage": 0.9416666666666667,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.2995065106447392,
+      "n": 120
+    },
+    "transfer:S:1:local": {
+      "abstention": 83,
+      "actions": {
+        "A": 11,
+        "B": 37,
+        "L": 3,
+        "T": 69
+      },
+      "coverage": 0.8833333333333333,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.674021789481599,
+      "n": 120
+    },
+    "transfer:S:1:mc": {
+      "abstention": 86,
+      "actions": {
+        "A": 0,
+        "B": 2,
+        "L": 0,
+        "T": 118
+      },
+      "coverage": 0.9416666666666667,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.3082613393102762,
+      "n": 120
+    },
+    "transfer:S:1:oracle": {
+      "abstention": 78,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.8916666666666667,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 1.3385569746449373,
+      "n": 120
+    },
+    "transfer:S:4:A": {
+      "abstention": 98,
+      "actions": {
+        "A": 120,
+        "B": 0,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.8333333333333334,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 4.028180095841175,
+      "n": 120
+    },
+    "transfer:S:4:B": {
+      "abstention": 88,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.875,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 2.629035560771329,
+      "n": 120
+    },
+    "transfer:S:4:L": {
+      "abstention": 94,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 120,
+        "T": 0
+      },
+      "coverage": 0.85,
+      "false_sign": 5,
+      "lost": 0,
+      "mse": 4.7242629529494025,
+      "n": 120
+    },
+    "transfer:S:4:T": {
+      "abstention": 105,
+      "actions": {
+        "A": 0,
+        "B": 0,
+        "L": 0,
+        "T": 120
+      },
+      "coverage": 0.9416666666666667,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 3.2615027797567615,
+      "n": 120
+    },
+    "transfer:S:4:fixed": {
+      "abstention": 88,
+      "actions": {
+        "A": 0,
+        "B": 120,
+        "L": 0,
+        "T": 0
+      },
+      "coverage": 0.875,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 2.629035560771329,
+      "n": 120
+    },
+    "transfer:S:4:gate": {
+      "abstention": 101,
+      "actions": {
+        "A": 2,
+        "B": 60,
+        "L": 0,
+        "T": 58
+      },
+      "coverage": 0.925,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 2.451938243883765,
+      "n": 120
+    },
+    "transfer:S:4:local": {
+      "abstention": 90,
+      "actions": {
+        "A": 5,
+        "B": 95,
+        "L": 2,
+        "T": 18
+      },
+      "coverage": 0.9166666666666666,
+      "false_sign": 2,
+      "lost": 0,
+      "mse": 2.4319804246069903,
+      "n": 120
+    },
+    "transfer:S:4:mc": {
+      "abstention": 106,
+      "actions": {
+        "A": 0,
+        "B": 58,
+        "L": 0,
+        "T": 62
+      },
+      "coverage": 0.9583333333333334,
+      "false_sign": 1,
+      "lost": 0,
+      "mse": 2.331808186190831,
+      "n": 120
+    },
+    "transfer:S:4:oracle": {
+      "abstention": 85,
+      "actions": {
+        "A": 0,
+        "B": 87,
+        "L": 0,
+        "T": 33
+      },
+      "coverage": 0.825,
+      "false_sign": 5,
+      "lost": 0,
+      "mse": 2.182279346439683,
+      "n": 120
+    }
+  }
+}

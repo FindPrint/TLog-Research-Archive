@@ -1,0 +1,1995 @@
+{
+  "assessments": [
+    {
+      "groups": {
+        "6": {
+          "mae": 0.45158152302736876,
+          "n": 9,
+          "rmse": 0.568943768341118
+        },
+        "7": {
+          "mae": 0.5223492843385735,
+          "n": 9,
+          "rmse": 0.6447696664144236
+        },
+        "8": {
+          "mae": 0.8596293551328955,
+          "n": 9,
+          "rmse": 1.0115561844614251
+        },
+        "9": {
+          "mae": 0.6889023420545788,
+          "n": 9,
+          "rmse": 0.8730567918048323
+        }
+      },
+      "h": 48,
+      "macro_mae": 0.6306156261383542,
+      "macro_rmse": 0.7745816027554497,
+      "model": "ExtraTrees",
+      "variant": "BASE_ALL"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 0.7643286434404547,
+          "n": 9,
+          "rmse": 1.1479113463659678
+        },
+        "7": {
+          "mae": 0.7353053414085329,
+          "n": 9,
+          "rmse": 0.9350232961297857
+        },
+        "8": {
+          "mae": 0.774958375494144,
+          "n": 9,
+          "rmse": 0.9430686253899493
+        },
+        "9": {
+          "mae": 0.7517193744053479,
+          "n": 9,
+          "rmse": 0.8167838324669277
+        }
+      },
+      "h": 48,
+      "macro_mae": 0.7565779336871199,
+      "macro_rmse": 0.9606967750881577,
+      "model": "Ridge",
+      "variant": "BASE_ALL"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 0.47054604007243245,
+          "n": 9,
+          "rmse": 0.5375323698002009
+        },
+        "7": {
+          "mae": 0.6047419396994188,
+          "n": 9,
+          "rmse": 0.6617128219515632
+        },
+        "8": {
+          "mae": 0.8412089574904662,
+          "n": 9,
+          "rmse": 1.017178918513469
+        },
+        "9": {
+          "mae": 0.6128569902692524,
+          "n": 9,
+          "rmse": 0.7171017546905548
+        }
+      },
+      "h": 48,
+      "macro_mae": 0.6323384818828925,
+      "macro_rmse": 0.7333814662389471,
+      "model": "ExtraTrees",
+      "variant": "BASE_EXTERNAL"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 0.593742336178638,
+          "n": 9,
+          "rmse": 0.7317232042202275
+        },
+        "7": {
+          "mae": 0.5291950320310789,
+          "n": 9,
+          "rmse": 0.6292897832982609
+        },
+        "8": {
+          "mae": 0.673854442009001,
+          "n": 9,
+          "rmse": 0.8108897534665033
+        },
+        "9": {
+          "mae": 0.5756080129472235,
+          "n": 9,
+          "rmse": 0.6171194856303279
+        }
+      },
+      "h": 48,
+      "macro_mae": 0.5930999557914853,
+      "macro_rmse": 0.6972555566538299,
+      "model": "Ridge",
+      "variant": "BASE_EXTERNAL"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 0.5730625657177474,
+          "n": 9,
+          "rmse": 0.6946121041119089
+        },
+        "7": {
+          "mae": 0.7099256259171418,
+          "n": 9,
+          "rmse": 0.7995105405429724
+        },
+        "8": {
+          "mae": 0.8019913478629305,
+          "n": 9,
+          "rmse": 1.0271977861680701
+        },
+        "9": {
+          "mae": 0.9718759970690201,
+          "n": 9,
+          "rmse": 1.1494383773867323
+        }
+      },
+      "h": 48,
+      "macro_mae": 0.76421388414171,
+      "macro_rmse": 0.9176897020524211,
+      "model": "ExtraTrees",
+      "variant": "F3_ALL"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 1.3478549327046,
+          "n": 9,
+          "rmse": 1.6787157659508298
+        },
+        "7": {
+          "mae": 0.9279921289243956,
+          "n": 9,
+          "rmse": 1.1111516891363897
+        },
+        "8": {
+          "mae": 0.7589883437815415,
+          "n": 9,
+          "rmse": 0.9545333907416117
+        },
+        "9": {
+          "mae": 0.7454032821080363,
+          "n": 9,
+          "rmse": 0.9879740373391414
+        }
+      },
+      "h": 48,
+      "macro_mae": 0.9450596718796433,
+      "macro_rmse": 1.1830937207919932,
+      "model": "Ridge",
+      "variant": "F3_ALL"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 0.6875988672650057,
+          "n": 9,
+          "rmse": 0.7404167267273767
+        },
+        "7": {
+          "mae": 0.7274659309185364,
+          "n": 9,
+          "rmse": 0.8214610742150614
+        },
+        "8": {
+          "mae": 0.820043613494389,
+          "n": 9,
+          "rmse": 1.0082534380716177
+        },
+        "9": {
+          "mae": 0.789464341420975,
+          "n": 9,
+          "rmse": 0.9556529514204409
+        }
+      },
+      "h": 48,
+      "macro_mae": 0.7561431882747265,
+      "macro_rmse": 0.8814460476086241,
+      "model": "ExtraTrees",
+      "variant": "F3_EXTERNAL"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 1.412912485737937,
+          "n": 9,
+          "rmse": 1.7471311137278047
+        },
+        "7": {
+          "mae": 0.8158686206643826,
+          "n": 9,
+          "rmse": 1.0113829606104714
+        },
+        "8": {
+          "mae": 1.0385549269766794,
+          "n": 9,
+          "rmse": 1.204449730424096
+        },
+        "9": {
+          "mae": 0.7926559153720238,
+          "n": 9,
+          "rmse": 1.0139177422271652
+        }
+      },
+      "h": 48,
+      "macro_mae": 1.0149979871877557,
+      "macro_rmse": 1.2442203867473842,
+      "model": "Ridge",
+      "variant": "F3_EXTERNAL"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 0.7429696542245371,
+          "n": 9,
+          "rmse": 1.1804585335606212
+        },
+        "7": {
+          "mae": 1.2280779803240742,
+          "n": 9,
+          "rmse": 1.5703738125697175
+        },
+        "8": {
+          "mae": 0.9540581597222223,
+          "n": 9,
+          "rmse": 1.1621762571206735
+        },
+        "9": {
+          "mae": 1.2854365596064818,
+          "n": 9,
+          "rmse": 1.5407871780377276
+        }
+      },
+      "h": 48,
+      "macro_mae": 1.0526355884693288,
+      "macro_rmse": 1.363448945322185,
+      "model": "direct",
+      "variant": "LOAD_DEV_MEAN"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 0.2693142361111111,
+          "n": 9,
+          "rmse": 0.3121064144710792
+        },
+        "7": {
+          "mae": 0.2690972222222222,
+          "n": 9,
+          "rmse": 0.36064270810542354
+        },
+        "8": {
+          "mae": 0.4396701388888889,
+          "n": 9,
+          "rmse": 0.5805791595544035
+        },
+        "9": {
+          "mae": 0.5745442708333334,
+          "n": 9,
+          "rmse": 0.7478028362220271
+        }
+      },
+      "h": 48,
+      "macro_mae": 0.38815646701388884,
+      "macro_rmse": 0.5002827795882334,
+      "model": "direct",
+      "variant": "PERSIST"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 0.42673810201977946,
+          "n": 9,
+          "rmse": 0.47725817029067363
+        },
+        "7": {
+          "mae": 0.2538072131928943,
+          "n": 9,
+          "rmse": 0.32154268502575784
+        },
+        "8": {
+          "mae": 0.7606287702933808,
+          "n": 9,
+          "rmse": 0.9119352991086541
+        },
+        "9": {
+          "mae": 0.4585382443382627,
+          "n": 9,
+          "rmse": 0.5667459277718768
+        }
+      },
+      "h": 80,
+      "macro_mae": 0.47492808246107926,
+      "macro_rmse": 0.5693705205492405,
+      "model": "ExtraTrees",
+      "variant": "BASE_ALL"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 0.3860564861526672,
+          "n": 9,
+          "rmse": 0.5186408939466468
+        },
+        "7": {
+          "mae": 0.3695444069041129,
+          "n": 9,
+          "rmse": 0.4308795462094668
+        },
+        "8": {
+          "mae": 0.3866950455282621,
+          "n": 9,
+          "rmse": 0.4497223428128434
+        },
+        "9": {
+          "mae": 0.39795007400030663,
+          "n": 9,
+          "rmse": 0.49919775802171745
+        }
+      },
+      "h": 80,
+      "macro_mae": 0.3850615031463372,
+      "macro_rmse": 0.4746101352476686,
+      "model": "Ridge",
+      "variant": "BASE_ALL"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 0.41947626749674516,
+          "n": 9,
+          "rmse": 0.5024831942382354
+        },
+        "7": {
+          "mae": 0.31382700360010585,
+          "n": 9,
+          "rmse": 0.38339092047568163
+        },
+        "8": {
+          "mae": 0.8128601530367736,
+          "n": 9,
+          "rmse": 0.9354413916919165
+        },
+        "9": {
+          "mae": 0.465834906441825,
+          "n": 9,
+          "rmse": 0.5439159568352685
+        }
+      },
+      "h": 80,
+      "macro_mae": 0.5029995826438625,
+      "macro_rmse": 0.5913078658102755,
+      "model": "ExtraTrees",
+      "variant": "BASE_EXTERNAL"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 0.4468969646254176,
+          "n": 9,
+          "rmse": 0.5631663168088211
+        },
+        "7": {
+          "mae": 0.48077261875194804,
+          "n": 9,
+          "rmse": 0.5535438099933517
+        },
+        "8": {
+          "mae": 0.4586913549726892,
+          "n": 9,
+          "rmse": 0.5264286213842413
+        },
+        "9": {
+          "mae": 0.37025671092024026,
+          "n": 9,
+          "rmse": 0.4388742708131135
+        }
+      },
+      "h": 80,
+      "macro_mae": 0.4391544123175738,
+      "macro_rmse": 0.5205032547498819,
+      "model": "Ridge",
+      "variant": "BASE_EXTERNAL"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 0.36357704122230505,
+          "n": 9,
+          "rmse": 0.4451190956246396
+        },
+        "7": {
+          "mae": 0.20091069862325373,
+          "n": 9,
+          "rmse": 0.2729976527259869
+        },
+        "8": {
+          "mae": 0.6790461173890122,
+          "n": 9,
+          "rmse": 0.828428677429721
+        },
+        "9": {
+          "mae": 0.42747813794978584,
+          "n": 9,
+          "rmse": 0.48854683423319567
+        }
+      },
+      "h": 80,
+      "macro_mae": 0.41775299879608924,
+      "macro_rmse": 0.5087730650033858,
+      "model": "ExtraTrees",
+      "variant": "F3_ALL"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 0.5418113484718087,
+          "n": 9,
+          "rmse": 0.6411090810858786
+        },
+        "7": {
+          "mae": 0.46334918962735927,
+          "n": 9,
+          "rmse": 0.708305708876881
+        },
+        "8": {
+          "mae": 0.5702312201630169,
+          "n": 9,
+          "rmse": 0.8753150168736009
+        },
+        "9": {
+          "mae": 0.6813075368883923,
+          "n": 9,
+          "rmse": 0.9565642856374136
+        }
+      },
+      "h": 80,
+      "macro_mae": 0.5641748237876443,
+      "macro_rmse": 0.7953235231184435,
+      "model": "Ridge",
+      "variant": "F3_ALL"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 0.4074618417245367,
+          "n": 9,
+          "rmse": 0.5283194073342418
+        },
+        "7": {
+          "mae": 0.33729052589053243,
+          "n": 9,
+          "rmse": 0.380471701327994
+        },
+        "8": {
+          "mae": 0.6824468574322076,
+          "n": 9,
+          "rmse": 0.9302313860544933
+        },
+        "9": {
+          "mae": 0.4539242230773609,
+          "n": 9,
+          "rmse": 0.6058328825890832
+        }
+      },
+      "h": 80,
+      "macro_mae": 0.4702808620311594,
+      "macro_rmse": 0.6112138443264531,
+      "model": "ExtraTrees",
+      "variant": "F3_EXTERNAL"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 0.5397845310393186,
+          "n": 9,
+          "rmse": 0.6380153254555742
+        },
+        "7": {
+          "mae": 0.6726476412013371,
+          "n": 9,
+          "rmse": 0.9401893886017217
+        },
+        "8": {
+          "mae": 0.8272440651240811,
+          "n": 9,
+          "rmse": 0.9890971405639297
+        },
+        "9": {
+          "mae": 0.5205314039006609,
+          "n": 9,
+          "rmse": 0.6861147708162775
+        }
+      },
+      "h": 80,
+      "macro_mae": 0.6400519103163494,
+      "macro_rmse": 0.8133541563593758,
+      "model": "Ridge",
+      "variant": "F3_EXTERNAL"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 0.7429696542245371,
+          "n": 9,
+          "rmse": 1.1804585335606212
+        },
+        "7": {
+          "mae": 1.2280779803240742,
+          "n": 9,
+          "rmse": 1.5703738125697175
+        },
+        "8": {
+          "mae": 0.9540581597222223,
+          "n": 9,
+          "rmse": 1.1621762571206735
+        },
+        "9": {
+          "mae": 1.2854365596064818,
+          "n": 9,
+          "rmse": 1.5407871780377276
+        }
+      },
+      "h": 80,
+      "macro_mae": 1.0526355884693288,
+      "macro_rmse": 1.363448945322185,
+      "model": "direct",
+      "variant": "LOAD_DEV_MEAN"
+    },
+    {
+      "groups": {
+        "6": {
+          "mae": 0.2615017361111111,
+          "n": 9,
+          "rmse": 0.2954047308529573
+        },
+        "7": {
+          "mae": 0.10405815972222222,
+          "n": 9,
+          "rmse": 0.11677580678502276
+        },
+        "8": {
+          "mae": 0.2280815972222222,
+          "n": 9,
+          "rmse": 0.3177953715518777
+        },
+        "9": {
+          "mae": 0.3333333333333333,
+          "n": 9,
+          "rmse": 0.3811191466299632
+        }
+      },
+      "h": 80,
+      "macro_mae": 0.2317437065972222,
+      "macro_rmse": 0.27777376395495523,
+      "model": "direct",
+      "variant": "PERSIST"
+    }
+  ],
+  "design": [
+    {
+      "categorical": 0,
+      "columns": 50,
+      "constant_or_unresolved_numeric": 0,
+      "dev": 53,
+      "h": 48,
+      "held": 36,
+      "numeric": 25,
+      "variant": "BASE_EXTERNAL"
+    },
+    {
+      "categorical": 72,
+      "columns": 286,
+      "constant_or_unresolved_numeric": 8,
+      "dev": 53,
+      "h": 48,
+      "held": 36,
+      "numeric": 73,
+      "variant": "F3_EXTERNAL"
+    },
+    {
+      "categorical": 0,
+      "columns": 72,
+      "constant_or_unresolved_numeric": 0,
+      "dev": 53,
+      "h": 48,
+      "held": 36,
+      "numeric": 36,
+      "variant": "BASE_ALL"
+    },
+    {
+      "categorical": 108,
+      "columns": 426,
+      "constant_or_unresolved_numeric": 12,
+      "dev": 53,
+      "h": 48,
+      "held": 36,
+      "numeric": 108,
+      "variant": "F3_ALL"
+    },
+    {
+      "categorical": 0,
+      "columns": 50,
+      "constant_or_unresolved_numeric": 0,
+      "dev": 53,
+      "h": 80,
+      "held": 36,
+      "numeric": 25,
+      "variant": "BASE_EXTERNAL"
+    },
+    {
+      "categorical": 74,
+      "columns": 296,
+      "constant_or_unresolved_numeric": 0,
+      "dev": 53,
+      "h": 80,
+      "held": 36,
+      "numeric": 81,
+      "variant": "F3_EXTERNAL"
+    },
+    {
+      "categorical": 0,
+      "columns": 72,
+      "constant_or_unresolved_numeric": 0,
+      "dev": 53,
+      "h": 80,
+      "held": 36,
+      "numeric": 36,
+      "variant": "BASE_ALL"
+    },
+    {
+      "categorical": 111,
+      "columns": 440,
+      "constant_or_unresolved_numeric": 1,
+      "dev": 53,
+      "h": 80,
+      "held": 36,
+      "numeric": 119,
+      "variant": "F3_ALL"
+    }
+  ],
+  "field_availability": {
+    "DEV/48/pressure_downwind": {
+      "BoxCounting": {
+        "AVAILABLE_POINT": 53
+      },
+      "CorrelationD2": {
+        "AVAILABLE_POINT": 53
+      },
+      "DFA_Dim": {
+        "AVAILABLE_POINT": 48,
+        "NON_ESTIMABLE": 5
+      },
+      "FisherInfo": {
+        "AVAILABLE_POINT": 53
+      },
+      "GraphDimension": {
+        "AVAILABLE_POINT": 26,
+        "NON_ESTIMABLE": 27
+      },
+      "Higuchi": {
+        "AVAILABLE_POINT": 53
+      },
+      "Hurst": {
+        "AVAILABLE_POINT": 48,
+        "NON_ESTIMABLE": 5
+      },
+      "HurstRS_Raw": {
+        "AVAILABLE_POINT": 53
+      },
+      "InformationD1": {
+        "AVAILABLE_POINT": 53
+      },
+      "Katz": {
+        "AVAILABLE_POINT": 53
+      },
+      "LZ76_Witness": {
+        "AVAILABLE_POINT": 53
+      },
+      "LevinaBickel": {
+        "AVAILABLE_POINT": 53
+      },
+      "LocalPCA": {
+        "AVAILABLE_POINT": 14,
+        "NON_ESTIMABLE": 39
+      },
+      "MFA_Dim": {
+        "NON_ESTIMABLE": 53
+      },
+      "MaxLyapunov": {
+        "NON_ESTIMABLE": 53
+      },
+      "MultifractalDeltaAlpha": {
+        "NON_ESTIMABLE": 53
+      },
+      "PCAIntrinsic95": {
+        "AVAILABLE_POINT": 53
+      },
+      "PermutationEntropy": {
+        "AVAILABLE_POINT": 53
+      },
+      "Petrosian": {
+        "AVAILABLE_POINT": 53
+      },
+      "SampleEn": {
+        "AVAILABLE_POINT": 53
+      },
+      "Sevcik": {
+        "AVAILABLE_POINT": 53
+      },
+      "SingularityFmax": {
+        "NON_ESTIMABLE": 53
+      },
+      "SpectralBeta": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralDimension": {
+        "AVAILABLE_POINT": 7,
+        "NON_ESTIMABLE": 46
+      },
+      "SpectralDimensionBruteInfo": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralR2": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralRegime": {
+        "AVAILABLE_CATEGORY": 53
+      },
+      "TwoNN": {
+        "AVAILABLE_POINT": 53
+      },
+      "VisibilityGraph": {
+        "AVAILABLE_POINT": 53
+      }
+    },
+    "DEV/48/pressure_upwind": {
+      "BoxCounting": {
+        "AVAILABLE_POINT": 53
+      },
+      "CorrelationD2": {
+        "AVAILABLE_POINT": 53
+      },
+      "DFA_Dim": {
+        "AVAILABLE_POINT": 46,
+        "NON_ESTIMABLE": 7
+      },
+      "FisherInfo": {
+        "AVAILABLE_POINT": 53
+      },
+      "GraphDimension": {
+        "AVAILABLE_POINT": 26,
+        "NON_ESTIMABLE": 27
+      },
+      "Higuchi": {
+        "AVAILABLE_POINT": 53
+      },
+      "Hurst": {
+        "AVAILABLE_POINT": 46,
+        "NON_ESTIMABLE": 7
+      },
+      "HurstRS_Raw": {
+        "AVAILABLE_POINT": 53
+      },
+      "InformationD1": {
+        "AVAILABLE_POINT": 53
+      },
+      "Katz": {
+        "AVAILABLE_POINT": 53
+      },
+      "LZ76_Witness": {
+        "AVAILABLE_POINT": 53
+      },
+      "LevinaBickel": {
+        "AVAILABLE_POINT": 53
+      },
+      "LocalPCA": {
+        "AVAILABLE_POINT": 12,
+        "NON_ESTIMABLE": 41
+      },
+      "MFA_Dim": {
+        "NON_ESTIMABLE": 53
+      },
+      "MaxLyapunov": {
+        "NON_ESTIMABLE": 53
+      },
+      "MultifractalDeltaAlpha": {
+        "NON_ESTIMABLE": 53
+      },
+      "PCAIntrinsic95": {
+        "AVAILABLE_POINT": 53
+      },
+      "PermutationEntropy": {
+        "AVAILABLE_POINT": 53
+      },
+      "Petrosian": {
+        "AVAILABLE_POINT": 53
+      },
+      "SampleEn": {
+        "AVAILABLE_POINT": 53
+      },
+      "Sevcik": {
+        "AVAILABLE_POINT": 53
+      },
+      "SingularityFmax": {
+        "NON_ESTIMABLE": 53
+      },
+      "SpectralBeta": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralDimension": {
+        "AVAILABLE_POINT": 4,
+        "NON_ESTIMABLE": 49
+      },
+      "SpectralDimensionBruteInfo": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralR2": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralRegime": {
+        "AVAILABLE_CATEGORY": 53
+      },
+      "TwoNN": {
+        "AVAILABLE_POINT": 53
+      },
+      "VisibilityGraph": {
+        "AVAILABLE_POINT": 53
+      }
+    },
+    "DEV/48/rpm_in": {
+      "BoxCounting": {
+        "AVAILABLE_POINT": 53
+      },
+      "CorrelationD2": {
+        "AVAILABLE_POINT": 53
+      },
+      "DFA_Dim": {
+        "AVAILABLE_POINT": 11,
+        "NON_ESTIMABLE": 42
+      },
+      "FisherInfo": {
+        "AVAILABLE_POINT": 53
+      },
+      "GraphDimension": {
+        "AVAILABLE_POINT": 22,
+        "NON_ESTIMABLE": 31
+      },
+      "Higuchi": {
+        "AVAILABLE_POINT": 53
+      },
+      "Hurst": {
+        "AVAILABLE_POINT": 11,
+        "NON_ESTIMABLE": 42
+      },
+      "HurstRS_Raw": {
+        "AVAILABLE_POINT": 53
+      },
+      "InformationD1": {
+        "AVAILABLE_POINT": 53
+      },
+      "Katz": {
+        "AVAILABLE_POINT": 53
+      },
+      "LZ76_Witness": {
+        "AVAILABLE_POINT": 53
+      },
+      "LevinaBickel": {
+        "AVAILABLE_POINT": 53
+      },
+      "LocalPCA": {
+        "AVAILABLE_POINT": 13,
+        "NON_ESTIMABLE": 40
+      },
+      "MFA_Dim": {
+        "NON_ESTIMABLE": 53
+      },
+      "MaxLyapunov": {
+        "NON_ESTIMABLE": 53
+      },
+      "MultifractalDeltaAlpha": {
+        "NON_ESTIMABLE": 53
+      },
+      "PCAIntrinsic95": {
+        "AVAILABLE_POINT": 53
+      },
+      "PermutationEntropy": {
+        "AVAILABLE_POINT": 53
+      },
+      "Petrosian": {
+        "AVAILABLE_POINT": 53
+      },
+      "SampleEn": {
+        "AVAILABLE_POINT": 53
+      },
+      "Sevcik": {
+        "AVAILABLE_POINT": 53
+      },
+      "SingularityFmax": {
+        "NON_ESTIMABLE": 53
+      },
+      "SpectralBeta": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralDimension": {
+        "AVAILABLE_POINT": 6,
+        "NON_ESTIMABLE": 47
+      },
+      "SpectralDimensionBruteInfo": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralR2": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralRegime": {
+        "AVAILABLE_CATEGORY": 53
+      },
+      "TwoNN": {
+        "AVAILABLE_POINT": 53
+      },
+      "VisibilityGraph": {
+        "AVAILABLE_POINT": 53
+      }
+    },
+    "DEV/80/pressure_downwind": {
+      "BoxCounting": {
+        "AVAILABLE_POINT": 53
+      },
+      "CorrelationD2": {
+        "AVAILABLE_POINT": 53
+      },
+      "DFA_Dim": {
+        "AVAILABLE_POINT": 52,
+        "NON_ESTIMABLE": 1
+      },
+      "FisherInfo": {
+        "AVAILABLE_POINT": 53
+      },
+      "GraphDimension": {
+        "AVAILABLE_POINT": 53
+      },
+      "Higuchi": {
+        "AVAILABLE_POINT": 53
+      },
+      "Hurst": {
+        "AVAILABLE_POINT": 52,
+        "NON_ESTIMABLE": 1
+      },
+      "HurstRS_Raw": {
+        "AVAILABLE_POINT": 53
+      },
+      "InformationD1": {
+        "AVAILABLE_POINT": 53
+      },
+      "Katz": {
+        "AVAILABLE_POINT": 53
+      },
+      "LZ76_Witness": {
+        "AVAILABLE_POINT": 53
+      },
+      "LevinaBickel": {
+        "AVAILABLE_POINT": 53
+      },
+      "LocalPCA": {
+        "AVAILABLE_POINT": 35,
+        "NON_ESTIMABLE": 18
+      },
+      "MFA_Dim": {
+        "AVAILABLE_POINT": 17,
+        "NON_ESTIMABLE": 36
+      },
+      "MaxLyapunov": {
+        "AVAILABLE_POINT": 27,
+        "NON_ESTIMABLE": 26
+      },
+      "MultifractalDeltaAlpha": {
+        "AVAILABLE_POINT": 53
+      },
+      "PCAIntrinsic95": {
+        "AVAILABLE_POINT": 53
+      },
+      "PermutationEntropy": {
+        "AVAILABLE_POINT": 53
+      },
+      "Petrosian": {
+        "AVAILABLE_POINT": 53
+      },
+      "SampleEn": {
+        "AVAILABLE_POINT": 53
+      },
+      "Sevcik": {
+        "AVAILABLE_POINT": 53
+      },
+      "SingularityFmax": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralBeta": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralDimension": {
+        "AVAILABLE_POINT": 1,
+        "NON_ESTIMABLE": 52
+      },
+      "SpectralDimensionBruteInfo": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralR2": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralRegime": {
+        "AVAILABLE_CATEGORY": 53
+      },
+      "TwoNN": {
+        "AVAILABLE_POINT": 53
+      },
+      "VisibilityGraph": {
+        "AVAILABLE_POINT": 53
+      }
+    },
+    "DEV/80/pressure_upwind": {
+      "BoxCounting": {
+        "AVAILABLE_POINT": 53
+      },
+      "CorrelationD2": {
+        "AVAILABLE_POINT": 53
+      },
+      "DFA_Dim": {
+        "AVAILABLE_POINT": 52,
+        "NON_ESTIMABLE": 1
+      },
+      "FisherInfo": {
+        "AVAILABLE_POINT": 53
+      },
+      "GraphDimension": {
+        "AVAILABLE_POINT": 53
+      },
+      "Higuchi": {
+        "AVAILABLE_POINT": 53
+      },
+      "Hurst": {
+        "AVAILABLE_POINT": 52,
+        "NON_ESTIMABLE": 1
+      },
+      "HurstRS_Raw": {
+        "AVAILABLE_POINT": 53
+      },
+      "InformationD1": {
+        "AVAILABLE_POINT": 53
+      },
+      "Katz": {
+        "AVAILABLE_POINT": 53
+      },
+      "LZ76_Witness": {
+        "AVAILABLE_POINT": 53
+      },
+      "LevinaBickel": {
+        "AVAILABLE_POINT": 53
+      },
+      "LocalPCA": {
+        "AVAILABLE_POINT": 31,
+        "NON_ESTIMABLE": 22
+      },
+      "MFA_Dim": {
+        "AVAILABLE_POINT": 14,
+        "NON_ESTIMABLE": 39
+      },
+      "MaxLyapunov": {
+        "AVAILABLE_POINT": 23,
+        "NON_ESTIMABLE": 30
+      },
+      "MultifractalDeltaAlpha": {
+        "AVAILABLE_POINT": 53
+      },
+      "PCAIntrinsic95": {
+        "AVAILABLE_POINT": 53
+      },
+      "PermutationEntropy": {
+        "AVAILABLE_POINT": 53
+      },
+      "Petrosian": {
+        "AVAILABLE_POINT": 53
+      },
+      "SampleEn": {
+        "AVAILABLE_POINT": 53
+      },
+      "Sevcik": {
+        "AVAILABLE_POINT": 53
+      },
+      "SingularityFmax": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralBeta": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralDimension": {
+        "AVAILABLE_POINT": 2,
+        "NON_ESTIMABLE": 51
+      },
+      "SpectralDimensionBruteInfo": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralR2": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralRegime": {
+        "AVAILABLE_CATEGORY": 53
+      },
+      "TwoNN": {
+        "AVAILABLE_POINT": 53
+      },
+      "VisibilityGraph": {
+        "AVAILABLE_POINT": 53
+      }
+    },
+    "DEV/80/rpm_in": {
+      "BoxCounting": {
+        "AVAILABLE_POINT": 53
+      },
+      "CorrelationD2": {
+        "AVAILABLE_POINT": 53
+      },
+      "DFA_Dim": {
+        "AVAILABLE_POINT": 11,
+        "NON_ESTIMABLE": 42
+      },
+      "FisherInfo": {
+        "AVAILABLE_POINT": 53
+      },
+      "GraphDimension": {
+        "AVAILABLE_POINT": 53
+      },
+      "Higuchi": {
+        "AVAILABLE_POINT": 53
+      },
+      "Hurst": {
+        "AVAILABLE_POINT": 11,
+        "NON_ESTIMABLE": 42
+      },
+      "HurstRS_Raw": {
+        "AVAILABLE_POINT": 53
+      },
+      "InformationD1": {
+        "AVAILABLE_POINT": 53
+      },
+      "Katz": {
+        "AVAILABLE_POINT": 53
+      },
+      "LZ76_Witness": {
+        "AVAILABLE_POINT": 53
+      },
+      "LevinaBickel": {
+        "AVAILABLE_POINT": 53
+      },
+      "LocalPCA": {
+        "AVAILABLE_POINT": 38,
+        "NON_ESTIMABLE": 15
+      },
+      "MFA_Dim": {
+        "AVAILABLE_POINT": 9,
+        "NON_ESTIMABLE": 44
+      },
+      "MaxLyapunov": {
+        "AVAILABLE_POINT": 18,
+        "NON_ESTIMABLE": 35
+      },
+      "MultifractalDeltaAlpha": {
+        "AVAILABLE_POINT": 53
+      },
+      "PCAIntrinsic95": {
+        "AVAILABLE_POINT": 53
+      },
+      "PermutationEntropy": {
+        "AVAILABLE_POINT": 53
+      },
+      "Petrosian": {
+        "AVAILABLE_POINT": 53
+      },
+      "SampleEn": {
+        "AVAILABLE_POINT": 53
+      },
+      "Sevcik": {
+        "AVAILABLE_POINT": 53
+      },
+      "SingularityFmax": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralBeta": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralDimension": {
+        "AVAILABLE_POINT": 14,
+        "NON_ESTIMABLE": 39
+      },
+      "SpectralDimensionBruteInfo": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralR2": {
+        "AVAILABLE_POINT": 53
+      },
+      "SpectralRegime": {
+        "AVAILABLE_CATEGORY": 53
+      },
+      "TwoNN": {
+        "AVAILABLE_POINT": 53
+      },
+      "VisibilityGraph": {
+        "AVAILABLE_POINT": 53
+      }
+    },
+    "HELD/48/pressure_downwind": {
+      "BoxCounting": {
+        "AVAILABLE_POINT": 36
+      },
+      "CorrelationD2": {
+        "AVAILABLE_POINT": 36
+      },
+      "DFA_Dim": {
+        "AVAILABLE_POINT": 34,
+        "NON_ESTIMABLE": 2
+      },
+      "FisherInfo": {
+        "AVAILABLE_POINT": 36
+      },
+      "GraphDimension": {
+        "AVAILABLE_POINT": 23,
+        "NON_ESTIMABLE": 13
+      },
+      "Higuchi": {
+        "AVAILABLE_POINT": 36
+      },
+      "Hurst": {
+        "AVAILABLE_POINT": 34,
+        "NON_ESTIMABLE": 2
+      },
+      "HurstRS_Raw": {
+        "AVAILABLE_POINT": 36
+      },
+      "InformationD1": {
+        "AVAILABLE_POINT": 36
+      },
+      "Katz": {
+        "AVAILABLE_POINT": 36
+      },
+      "LZ76_Witness": {
+        "AVAILABLE_POINT": 36
+      },
+      "LevinaBickel": {
+        "AVAILABLE_POINT": 36
+      },
+      "LocalPCA": {
+        "AVAILABLE_POINT": 16,
+        "NON_ESTIMABLE": 20
+      },
+      "MFA_Dim": {
+        "NON_ESTIMABLE": 36
+      },
+      "MaxLyapunov": {
+        "NON_ESTIMABLE": 36
+      },
+      "MultifractalDeltaAlpha": {
+        "NON_ESTIMABLE": 36
+      },
+      "PCAIntrinsic95": {
+        "AVAILABLE_POINT": 36
+      },
+      "PermutationEntropy": {
+        "AVAILABLE_POINT": 36
+      },
+      "Petrosian": {
+        "AVAILABLE_POINT": 36
+      },
+      "SampleEn": {
+        "AVAILABLE_POINT": 36
+      },
+      "Sevcik": {
+        "AVAILABLE_POINT": 36
+      },
+      "SingularityFmax": {
+        "NON_ESTIMABLE": 36
+      },
+      "SpectralBeta": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralDimension": {
+        "AVAILABLE_POINT": 2,
+        "NON_ESTIMABLE": 34
+      },
+      "SpectralDimensionBruteInfo": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralR2": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralRegime": {
+        "AVAILABLE_CATEGORY": 36
+      },
+      "TwoNN": {
+        "AVAILABLE_POINT": 36
+      },
+      "VisibilityGraph": {
+        "AVAILABLE_POINT": 36
+      }
+    },
+    "HELD/48/pressure_upwind": {
+      "BoxCounting": {
+        "AVAILABLE_POINT": 36
+      },
+      "CorrelationD2": {
+        "AVAILABLE_POINT": 36
+      },
+      "DFA_Dim": {
+        "AVAILABLE_POINT": 31,
+        "NON_ESTIMABLE": 5
+      },
+      "FisherInfo": {
+        "AVAILABLE_POINT": 36
+      },
+      "GraphDimension": {
+        "AVAILABLE_POINT": 18,
+        "NON_ESTIMABLE": 18
+      },
+      "Higuchi": {
+        "AVAILABLE_POINT": 36
+      },
+      "Hurst": {
+        "AVAILABLE_POINT": 31,
+        "NON_ESTIMABLE": 5
+      },
+      "HurstRS_Raw": {
+        "AVAILABLE_POINT": 36
+      },
+      "InformationD1": {
+        "AVAILABLE_POINT": 36
+      },
+      "Katz": {
+        "AVAILABLE_POINT": 36
+      },
+      "LZ76_Witness": {
+        "AVAILABLE_POINT": 36
+      },
+      "LevinaBickel": {
+        "AVAILABLE_POINT": 36
+      },
+      "LocalPCA": {
+        "AVAILABLE_POINT": 13,
+        "NON_ESTIMABLE": 23
+      },
+      "MFA_Dim": {
+        "NON_ESTIMABLE": 36
+      },
+      "MaxLyapunov": {
+        "NON_ESTIMABLE": 36
+      },
+      "MultifractalDeltaAlpha": {
+        "NON_ESTIMABLE": 36
+      },
+      "PCAIntrinsic95": {
+        "AVAILABLE_POINT": 36
+      },
+      "PermutationEntropy": {
+        "AVAILABLE_POINT": 36
+      },
+      "Petrosian": {
+        "AVAILABLE_POINT": 36
+      },
+      "SampleEn": {
+        "AVAILABLE_POINT": 36
+      },
+      "Sevcik": {
+        "AVAILABLE_POINT": 36
+      },
+      "SingularityFmax": {
+        "NON_ESTIMABLE": 36
+      },
+      "SpectralBeta": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralDimension": {
+        "AVAILABLE_POINT": 2,
+        "NON_ESTIMABLE": 34
+      },
+      "SpectralDimensionBruteInfo": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralR2": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralRegime": {
+        "AVAILABLE_CATEGORY": 36
+      },
+      "TwoNN": {
+        "AVAILABLE_POINT": 36
+      },
+      "VisibilityGraph": {
+        "AVAILABLE_POINT": 36
+      }
+    },
+    "HELD/48/rpm_in": {
+      "BoxCounting": {
+        "AVAILABLE_POINT": 36
+      },
+      "CorrelationD2": {
+        "AVAILABLE_POINT": 36
+      },
+      "DFA_Dim": {
+        "AVAILABLE_POINT": 7,
+        "NON_ESTIMABLE": 29
+      },
+      "FisherInfo": {
+        "AVAILABLE_POINT": 36
+      },
+      "GraphDimension": {
+        "AVAILABLE_POINT": 15,
+        "NON_ESTIMABLE": 21
+      },
+      "Higuchi": {
+        "AVAILABLE_POINT": 36
+      },
+      "Hurst": {
+        "AVAILABLE_POINT": 7,
+        "NON_ESTIMABLE": 29
+      },
+      "HurstRS_Raw": {
+        "AVAILABLE_POINT": 36
+      },
+      "InformationD1": {
+        "AVAILABLE_POINT": 36
+      },
+      "Katz": {
+        "AVAILABLE_POINT": 36
+      },
+      "LZ76_Witness": {
+        "AVAILABLE_POINT": 36
+      },
+      "LevinaBickel": {
+        "AVAILABLE_POINT": 36
+      },
+      "LocalPCA": {
+        "AVAILABLE_POINT": 9,
+        "NON_ESTIMABLE": 27
+      },
+      "MFA_Dim": {
+        "NON_ESTIMABLE": 36
+      },
+      "MaxLyapunov": {
+        "NON_ESTIMABLE": 36
+      },
+      "MultifractalDeltaAlpha": {
+        "NON_ESTIMABLE": 36
+      },
+      "PCAIntrinsic95": {
+        "AVAILABLE_POINT": 36
+      },
+      "PermutationEntropy": {
+        "AVAILABLE_POINT": 35,
+        "AVAILABLE_ZERO": 1
+      },
+      "Petrosian": {
+        "AVAILABLE_POINT": 36
+      },
+      "SampleEn": {
+        "AVAILABLE_POINT": 36
+      },
+      "Sevcik": {
+        "AVAILABLE_POINT": 36
+      },
+      "SingularityFmax": {
+        "NON_ESTIMABLE": 36
+      },
+      "SpectralBeta": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralDimension": {
+        "AVAILABLE_POINT": 3,
+        "NON_ESTIMABLE": 33
+      },
+      "SpectralDimensionBruteInfo": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralR2": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralRegime": {
+        "AVAILABLE_CATEGORY": 36
+      },
+      "TwoNN": {
+        "AVAILABLE_POINT": 36
+      },
+      "VisibilityGraph": {
+        "AVAILABLE_POINT": 36
+      }
+    },
+    "HELD/80/pressure_downwind": {
+      "BoxCounting": {
+        "AVAILABLE_POINT": 36
+      },
+      "CorrelationD2": {
+        "AVAILABLE_POINT": 36
+      },
+      "DFA_Dim": {
+        "AVAILABLE_POINT": 35,
+        "NON_ESTIMABLE": 1
+      },
+      "FisherInfo": {
+        "AVAILABLE_POINT": 36
+      },
+      "GraphDimension": {
+        "AVAILABLE_POINT": 36
+      },
+      "Higuchi": {
+        "AVAILABLE_POINT": 36
+      },
+      "Hurst": {
+        "AVAILABLE_POINT": 35,
+        "NON_ESTIMABLE": 1
+      },
+      "HurstRS_Raw": {
+        "AVAILABLE_POINT": 36
+      },
+      "InformationD1": {
+        "AVAILABLE_POINT": 36
+      },
+      "Katz": {
+        "AVAILABLE_POINT": 36
+      },
+      "LZ76_Witness": {
+        "AVAILABLE_POINT": 36
+      },
+      "LevinaBickel": {
+        "AVAILABLE_POINT": 36
+      },
+      "LocalPCA": {
+        "AVAILABLE_POINT": 22,
+        "NON_ESTIMABLE": 14
+      },
+      "MFA_Dim": {
+        "AVAILABLE_POINT": 13,
+        "NON_ESTIMABLE": 23
+      },
+      "MaxLyapunov": {
+        "AVAILABLE_POINT": 17,
+        "NON_ESTIMABLE": 19
+      },
+      "MultifractalDeltaAlpha": {
+        "AVAILABLE_POINT": 36
+      },
+      "PCAIntrinsic95": {
+        "AVAILABLE_POINT": 36
+      },
+      "PermutationEntropy": {
+        "AVAILABLE_POINT": 36
+      },
+      "Petrosian": {
+        "AVAILABLE_POINT": 36
+      },
+      "SampleEn": {
+        "AVAILABLE_POINT": 36
+      },
+      "Sevcik": {
+        "AVAILABLE_POINT": 36
+      },
+      "SingularityFmax": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralBeta": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralDimension": {
+        "NON_ESTIMABLE": 36
+      },
+      "SpectralDimensionBruteInfo": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralR2": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralRegime": {
+        "AVAILABLE_CATEGORY": 36
+      },
+      "TwoNN": {
+        "AVAILABLE_POINT": 36
+      },
+      "VisibilityGraph": {
+        "AVAILABLE_POINT": 36
+      }
+    },
+    "HELD/80/pressure_upwind": {
+      "BoxCounting": {
+        "AVAILABLE_POINT": 36
+      },
+      "CorrelationD2": {
+        "AVAILABLE_POINT": 36
+      },
+      "DFA_Dim": {
+        "AVAILABLE_POINT": 36
+      },
+      "FisherInfo": {
+        "AVAILABLE_POINT": 36
+      },
+      "GraphDimension": {
+        "AVAILABLE_POINT": 36
+      },
+      "Higuchi": {
+        "AVAILABLE_POINT": 36
+      },
+      "Hurst": {
+        "AVAILABLE_POINT": 36
+      },
+      "HurstRS_Raw": {
+        "AVAILABLE_POINT": 36
+      },
+      "InformationD1": {
+        "AVAILABLE_POINT": 36
+      },
+      "Katz": {
+        "AVAILABLE_POINT": 36
+      },
+      "LZ76_Witness": {
+        "AVAILABLE_POINT": 36
+      },
+      "LevinaBickel": {
+        "AVAILABLE_POINT": 36
+      },
+      "LocalPCA": {
+        "AVAILABLE_POINT": 21,
+        "NON_ESTIMABLE": 15
+      },
+      "MFA_Dim": {
+        "AVAILABLE_POINT": 12,
+        "NON_ESTIMABLE": 24
+      },
+      "MaxLyapunov": {
+        "AVAILABLE_POINT": 16,
+        "NON_ESTIMABLE": 20
+      },
+      "MultifractalDeltaAlpha": {
+        "AVAILABLE_POINT": 36
+      },
+      "PCAIntrinsic95": {
+        "AVAILABLE_POINT": 36
+      },
+      "PermutationEntropy": {
+        "AVAILABLE_POINT": 36
+      },
+      "Petrosian": {
+        "AVAILABLE_POINT": 36
+      },
+      "SampleEn": {
+        "AVAILABLE_POINT": 36
+      },
+      "Sevcik": {
+        "AVAILABLE_POINT": 36
+      },
+      "SingularityFmax": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralBeta": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralDimension": {
+        "NON_ESTIMABLE": 36
+      },
+      "SpectralDimensionBruteInfo": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralR2": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralRegime": {
+        "AVAILABLE_CATEGORY": 36
+      },
+      "TwoNN": {
+        "AVAILABLE_POINT": 36
+      },
+      "VisibilityGraph": {
+        "AVAILABLE_POINT": 36
+      }
+    },
+    "HELD/80/rpm_in": {
+      "BoxCounting": {
+        "AVAILABLE_POINT": 36
+      },
+      "CorrelationD2": {
+        "AVAILABLE_POINT": 36
+      },
+      "DFA_Dim": {
+        "AVAILABLE_POINT": 9,
+        "NON_ESTIMABLE": 27
+      },
+      "FisherInfo": {
+        "AVAILABLE_POINT": 36
+      },
+      "GraphDimension": {
+        "AVAILABLE_POINT": 36
+      },
+      "Higuchi": {
+        "AVAILABLE_POINT": 36
+      },
+      "Hurst": {
+        "AVAILABLE_POINT": 9,
+        "NON_ESTIMABLE": 27
+      },
+      "HurstRS_Raw": {
+        "AVAILABLE_POINT": 36
+      },
+      "InformationD1": {
+        "AVAILABLE_POINT": 36
+      },
+      "Katz": {
+        "AVAILABLE_POINT": 36
+      },
+      "LZ76_Witness": {
+        "AVAILABLE_POINT": 36
+      },
+      "LevinaBickel": {
+        "AVAILABLE_POINT": 36
+      },
+      "LocalPCA": {
+        "AVAILABLE_POINT": 24,
+        "NON_ESTIMABLE": 12
+      },
+      "MFA_Dim": {
+        "AVAILABLE_POINT": 5,
+        "NON_ESTIMABLE": 31
+      },
+      "MaxLyapunov": {
+        "AVAILABLE_POINT": 10,
+        "NON_ESTIMABLE": 26
+      },
+      "MultifractalDeltaAlpha": {
+        "AVAILABLE_POINT": 36
+      },
+      "PCAIntrinsic95": {
+        "AVAILABLE_POINT": 36
+      },
+      "PermutationEntropy": {
+        "AVAILABLE_POINT": 36
+      },
+      "Petrosian": {
+        "AVAILABLE_POINT": 36
+      },
+      "SampleEn": {
+        "AVAILABLE_POINT": 36
+      },
+      "Sevcik": {
+        "AVAILABLE_POINT": 36
+      },
+      "SingularityFmax": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralBeta": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralDimension": {
+        "AVAILABLE_POINT": 12,
+        "NON_ESTIMABLE": 24
+      },
+      "SpectralDimensionBruteInfo": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralR2": {
+        "AVAILABLE_POINT": 36
+      },
+      "SpectralRegime": {
+        "AVAILABLE_CATEGORY": 36
+      },
+      "TwoNN": {
+        "AVAILABLE_POINT": 36
+      },
+      "VisibilityGraph": {
+        "AVAILABLE_POINT": 36
+      }
+    }
+  },
+  "gates": [
+    {
+      "gate": false,
+      "h": 48,
+      "model": "Ridge",
+      "relative_gain": -0.24912402252332866,
+      "wins": 2
+    },
+    {
+      "gate": false,
+      "h": 48,
+      "model": "ExtraTrees",
+      "relative_gain": -0.21185370686333882,
+      "wins": 1
+    },
+    {
+      "gate": false,
+      "h": 80,
+      "model": "Ridge",
+      "relative_gain": -0.4651550964658173,
+      "wins": 0
+    },
+    {
+      "gate": true,
+      "h": 80,
+      "model": "ExtraTrees",
+      "relative_gain": 0.12038682439814574,
+      "wins": 4
+    }
+  ],
+  "groups": {
+    "DEV": {
+      "48": {
+        "median_dt_s": 0.15154780600278173,
+        "median_prefix_span_s": 7.122975475998828,
+        "n_events": 53,
+        "n_recordings": 6,
+        "per_recording": {
+          "0": 9,
+          "1": 9,
+          "2": 9,
+          "3": 9,
+          "4": 9,
+          "5": 8
+        }
+      },
+      "80": {
+        "median_dt_s": 0.15154780600278173,
+        "median_prefix_span_s": 11.980171227998653,
+        "n_events": 53,
+        "n_recordings": 6,
+        "per_recording": {
+          "0": 9,
+          "1": 9,
+          "2": 9,
+          "3": 9,
+          "4": 9,
+          "5": 8
+        }
+      }
+    },
+    "HELD": {
+      "48": {
+        "median_dt_s": 0.1515504275012063,
+        "median_prefix_span_s": 7.122810561499136,
+        "n_events": 36,
+        "n_recordings": 4,
+        "per_recording": {
+          "6": 9,
+          "7": 9,
+          "8": 9,
+          "9": 9
+        }
+      },
+      "80": {
+        "median_dt_s": 0.1515504275012063,
+        "median_prefix_span_s": 11.97435285749998,
+        "n_events": 36,
+        "n_recordings": 4,
+        "per_recording": {
+          "6": 9,
+          "7": 9,
+          "8": 9,
+          "9": 9
+        }
+      }
+    }
+  },
+  "joint_gate": false,
+  "qualified_events": 89,
+  "refused_events": [
+    {
+      "index": 1123,
+      "reasons": [
+        "clock_gap"
+      ],
+      "seed": 5
+    }
+  ],
+  "response_error_descriptive": {
+    "DEV": {
+      "16": 2.379459021226415,
+      "4": 4.775501179245283,
+      "48": 1.2558962264150944,
+      "80": 0.5619840801886793
+    },
+    "HELD": {
+      "16": 1.5524359809027777,
+      "4": 4.000406901041667,
+      "48": 0.3934190538194444,
+      "80": 0.22132703993055555
+    }
+  },
+  "source_files": [
+    {
+      "bytes": 605390,
+      "constant_controls": 20,
+      "file": "wt_changepoints_v1/load_in_seed_0.csv",
+      "rows": 2143,
+      "sha256": "e3dcd01d9bd69a9dd9ab31cb1ca902acaaf2a1b0c243fe8aa04e3044cbc75b96",
+      "source_timestamp_origin": "not verified; use elapsed intervals only"
+    },
+    {
+      "bytes": 512443,
+      "constant_controls": 20,
+      "file": "wt_changepoints_v1/load_in_seed_1.csv",
+      "rows": 1819,
+      "sha256": "cc00af188420d70dd1cc085d0157365096c03439d388cb4b72a1c3332dd57137",
+      "source_timestamp_origin": "not verified; use elapsed intervals only"
+    },
+    {
+      "bytes": 538137,
+      "constant_controls": 20,
+      "file": "wt_changepoints_v1/load_in_seed_2.csv",
+      "rows": 1939,
+      "sha256": "83bd66c7ee06cc12585ae23b98dc7d27d1f445aa06911dcd6df0d05a98952a43",
+      "source_timestamp_origin": "not verified; use elapsed intervals only"
+    },
+    {
+      "bytes": 645569,
+      "constant_controls": 20,
+      "file": "wt_changepoints_v1/load_in_seed_3.csv",
+      "rows": 2266,
+      "sha256": "c5e61841cca86f8079048f886938090944f0bdbac3c5cd2e2248173dd9fd4395",
+      "source_timestamp_origin": "not verified; use elapsed intervals only"
+    },
+    {
+      "bytes": 649354,
+      "constant_controls": 20,
+      "file": "wt_changepoints_v1/load_in_seed_4.csv",
+      "rows": 2294,
+      "sha256": "2c7fe52505a17f17efca9cc905233e3d4e112e0df784049a3a27f232678e0b6f",
+      "source_timestamp_origin": "not verified; use elapsed intervals only"
+    },
+    {
+      "bytes": 574900,
+      "constant_controls": 20,
+      "file": "wt_changepoints_v1/load_in_seed_5.csv",
+      "rows": 2023,
+      "sha256": "833203eaeecb7bbf5bf017e56582905eca0b796f21e8cda8aac4aecda8eaacc9",
+      "source_timestamp_origin": "not verified; use elapsed intervals only"
+    },
+    {
+      "bytes": 540025,
+      "constant_controls": 20,
+      "file": "wt_changepoints_v1/load_in_seed_6.csv",
+      "rows": 1929,
+      "sha256": "467c2a60a1d9e707d96b44a071898e82069a0ebc34b63577d73ddae476b4d32a",
+      "source_timestamp_origin": "not verified; use elapsed intervals only"
+    },
+    {
+      "bytes": 528088,
+      "constant_controls": 20,
+      "file": "wt_changepoints_v1/load_in_seed_7.csv",
+      "rows": 1865,
+      "sha256": "c5bb840281eb4773965a62c91555457a60e89f440c842c4561709c49f4353d7f",
+      "source_timestamp_origin": "not verified; use elapsed intervals only"
+    },
+    {
+      "bytes": 553146,
+      "constant_controls": 20,
+      "file": "wt_changepoints_v1/load_in_seed_8.csv",
+      "rows": 1966,
+      "sha256": "d65e8dcf8d2465b87ac7671cfc15c0086a9a8a30901c27a9a0df907de0e5919d",
+      "source_timestamp_origin": "not verified; use elapsed intervals only"
+    },
+    {
+      "bytes": 575369,
+      "constant_controls": 20,
+      "file": "wt_changepoints_v1/load_in_seed_9.csv",
+      "rows": 2053,
+      "sha256": "b8fbbeb00eec960850d51f23425b64b3447a99edcb01a595f166443c7f019923",
+      "source_timestamp_origin": "not verified; use elapsed intervals only"
+    }
+  ],
+  "source_sha256": "a247ecd867aadb99f524f4cfcb22ded28e550b069ffd10f4df477c036e8a3979"
+}

@@ -1,0 +1,2105 @@
+{
+  "direct_comparison": {
+    "MIX|CSD_FIXED_INNOV": {
+      "ar1_rate": {
+        "increase": 1,
+        "median_change": -0.20253464501597887,
+        "n": 16
+      },
+      "ar2_rate": {
+        "increase": 0,
+        "median_change": -0.25579268103778185,
+        "n": 16
+      },
+      "lag1": {
+        "increase": 15,
+        "median_change": 0.2257623289612529,
+        "n": 16
+      },
+      "spectral_peak_freq": {
+        "increase": 0,
+        "median_change": -0.01171875,
+        "n": 16
+      },
+      "variance": {
+        "increase": 16,
+        "median_change": 0.10019252666128078,
+        "n": 16
+      }
+    },
+    "MIX|CSD_FIXED_VAR": {
+      "ar1_rate": {
+        "increase": 2,
+        "median_change": -0.10476921415584459,
+        "n": 16
+      },
+      "ar2_rate": {
+        "increase": 2,
+        "median_change": -0.16427375900442057,
+        "n": 16
+      },
+      "lag1": {
+        "increase": 14,
+        "median_change": 0.09097541610872978,
+        "n": 16
+      },
+      "spectral_peak_freq": {
+        "increase": 2,
+        "median_change": -0.01171875,
+        "n": 16
+      },
+      "variance": {
+        "increase": 8,
+        "median_change": -0.0002580291827248872,
+        "n": 16
+      }
+    },
+    "MIX|MEAN_OR_FREQ": {
+      "ar1_rate": {
+        "increase": 3,
+        "median_change": -0.2771561246584414,
+        "n": 16
+      },
+      "ar2_rate": {
+        "increase": 3,
+        "median_change": -0.2351267250822529,
+        "n": 16
+      },
+      "lag1": {
+        "increase": 12,
+        "median_change": 0.302812606741548,
+        "n": 16
+      },
+      "spectral_peak_freq": {
+        "increase": 5,
+        "median_change": -0.015625,
+        "n": 16
+      },
+      "variance": {
+        "increase": 14,
+        "median_change": 0.2257800950291669,
+        "n": 16
+      }
+    },
+    "MIX|NOISE_ONLY": {
+      "ar1_rate": {
+        "increase": 5,
+        "median_change": -0.042212214993454206,
+        "n": 16
+      },
+      "ar2_rate": {
+        "increase": 6,
+        "median_change": -0.13754166755212502,
+        "n": 16
+      },
+      "lag1": {
+        "increase": 11,
+        "median_change": 0.025635429749797323,
+        "n": 16
+      },
+      "spectral_peak_freq": {
+        "increase": 6,
+        "median_change": 0.0,
+        "n": 16
+      },
+      "variance": {
+        "increase": 16,
+        "median_change": 0.11505366087193691,
+        "n": 16
+      }
+    },
+    "OSC|CSD_FIXED_INNOV": {
+      "ar1_rate": {
+        "increase": 0,
+        "median_change": -0.1905258152821384,
+        "n": 12
+      },
+      "ar2_rate": {
+        "increase": 0,
+        "median_change": -0.24656391972296646,
+        "n": 12
+      },
+      "lag1": {
+        "increase": 12,
+        "median_change": 0.19640925343465115,
+        "n": 12
+      },
+      "spectral_peak_freq": {
+        "increase": 4,
+        "median_change": -0.00390625,
+        "n": 12
+      },
+      "variance": {
+        "increase": 12,
+        "median_change": 0.2423945417606293,
+        "n": 12
+      }
+    },
+    "OSC|CSD_FIXED_VAR": {
+      "ar1_rate": {
+        "increase": 0,
+        "median_change": -0.19052581528213824,
+        "n": 12
+      },
+      "ar2_rate": {
+        "increase": 0,
+        "median_change": -0.2465639197229657,
+        "n": 12
+      },
+      "lag1": {
+        "increase": 12,
+        "median_change": 0.1964092534346512,
+        "n": 12
+      },
+      "spectral_peak_freq": {
+        "increase": 4,
+        "median_change": -0.00390625,
+        "n": 12
+      },
+      "variance": {
+        "increase": 6,
+        "median_change": 0.003170910140321566,
+        "n": 12
+      }
+    },
+    "OSC|MEAN_OR_FREQ": {
+      "ar1_rate": {
+        "increase": 9,
+        "median_change": 0.5673444708329841,
+        "n": 12
+      },
+      "ar2_rate": {
+        "increase": 3,
+        "median_change": -0.13961736174988182,
+        "n": 12
+      },
+      "lag1": {
+        "increase": 2,
+        "median_change": -0.45901714880639,
+        "n": 12
+      },
+      "spectral_peak_freq": {
+        "increase": 12,
+        "median_change": 0.078125,
+        "n": 12
+      },
+      "variance": {
+        "increase": 7,
+        "median_change": 0.003218290518621318,
+        "n": 12
+      }
+    },
+    "OSC|NOISE_ONLY": {
+      "ar1_rate": {
+        "increase": 5,
+        "median_change": -0.01120985641331454,
+        "n": 12
+      },
+      "ar2_rate": {
+        "increase": 6,
+        "median_change": -0.009450305513810986,
+        "n": 12
+      },
+      "lag1": {
+        "increase": 7,
+        "median_change": 0.008970251346178099,
+        "n": 12
+      },
+      "spectral_peak_freq": {
+        "increase": 5,
+        "median_change": -0.005859375,
+        "n": 12
+      },
+      "variance": {
+        "increase": 12,
+        "median_change": 0.2229529436870219,
+        "n": 12
+      }
+    },
+    "OU|CSD_FIXED_INNOV": {
+      "ar1_rate": {
+        "increase": 0,
+        "median_change": -0.20728650884437572,
+        "n": 12
+      },
+      "ar2_rate": {
+        "increase": 0,
+        "median_change": -0.18194591099248714,
+        "n": 12
+      },
+      "lag1": {
+        "increase": 12,
+        "median_change": 0.2226910822236926,
+        "n": 12
+      },
+      "spectral_peak_freq": {
+        "increase": 3,
+        "median_change": -0.0078125,
+        "n": 12
+      },
+      "variance": {
+        "increase": 12,
+        "median_change": 0.1730298141518407,
+        "n": 12
+      }
+    },
+    "OU|CSD_FIXED_VAR": {
+      "ar1_rate": {
+        "increase": 0,
+        "median_change": -0.20728650884437533,
+        "n": 12
+      },
+      "ar2_rate": {
+        "increase": 0,
+        "median_change": -0.1819459109924872,
+        "n": 12
+      },
+      "lag1": {
+        "increase": 12,
+        "median_change": 0.22269108222369288,
+        "n": 12
+      },
+      "spectral_peak_freq": {
+        "increase": 3,
+        "median_change": -0.0078125,
+        "n": 12
+      },
+      "variance": {
+        "increase": 5,
+        "median_change": -0.0043288845141121746,
+        "n": 12
+      }
+    },
+    "OU|MEAN_OR_FREQ": {
+      "ar1_rate": {
+        "increase": 2,
+        "median_change": -0.16534149571540763,
+        "n": 12
+      },
+      "ar2_rate": {
+        "increase": 2,
+        "median_change": -0.16547339097073532,
+        "n": 12
+      },
+      "lag1": {
+        "increase": 10,
+        "median_change": 0.18732547284228185,
+        "n": 12
+      },
+      "spectral_peak_freq": {
+        "increase": 5,
+        "median_change": 0.0,
+        "n": 12
+      },
+      "variance": {
+        "increase": 11,
+        "median_change": 0.24783974530802944,
+        "n": 12
+      }
+    },
+    "OU|NOISE_ONLY": {
+      "ar1_rate": {
+        "increase": 6,
+        "median_change": 0.005151966596011193,
+        "n": 12
+      },
+      "ar2_rate": {
+        "increase": 7,
+        "median_change": 0.047614873793892454,
+        "n": 12
+      },
+      "lag1": {
+        "increase": 6,
+        "median_change": 0.0029511003255419666,
+        "n": 12
+      },
+      "spectral_peak_freq": {
+        "increase": 9,
+        "median_change": 0.025390625,
+        "n": 12
+      },
+      "variance": {
+        "increase": 12,
+        "median_change": 0.2501565431356883,
+        "n": 12
+      }
+    }
+  },
+  "responses": {
+    "HELD|OSC|CSD_FIXED_INNOV": {
+      "BoxCounting": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "CorrelationD2": {
+        "down": 12,
+        "paired_numeric": 12,
+        "sign4_flip": 8
+      },
+      "DFA_Dim": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "FisherInfo": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "GraphDimension": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      },
+      "Higuchi": {
+        "down": 10,
+        "paired_numeric": 12,
+        "up": 2
+      },
+      "Hurst": {
+        "down": 5,
+        "paired_numeric": 12,
+        "up": 7
+      },
+      "HurstRS_Raw": {
+        "down": 10,
+        "paired_numeric": 12,
+        "up": 2
+      },
+      "InformationD1": {
+        "down": 12,
+        "paired_numeric": 12,
+        "sign4_flip": 9
+      },
+      "Katz": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "LZ76_Witness": {
+        "down": 10,
+        "paired_numeric": 12,
+        "unresolved_change": 1,
+        "up": 1
+      },
+      "LevinaBickel": {
+        "down": 9,
+        "paired_numeric": 12,
+        "sign4_flip": 0,
+        "up": 3
+      },
+      "LocalPCA": {
+        "down": 9,
+        "paired_numeric": 12,
+        "unresolved_change": 3
+      },
+      "MFA_Dim": {
+        "down": 7,
+        "paired_numeric": 12,
+        "unresolved_change": 5
+      },
+      "MaxLyapunov": {
+        "down": 4,
+        "paired_numeric": 12,
+        "up": 8
+      },
+      "MultifractalDeltaAlpha": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      },
+      "PCAIntrinsic95": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "PermutationEntropy": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "Petrosian": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "SampleEn": {
+        "down": 11,
+        "paired_numeric": 12,
+        "up": 1
+      },
+      "Sevcik": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "SingularityFmax": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "SpectralBeta": {
+        "paired_numeric": 12,
+        "up": 12
+      },
+      "SpectralDimension": {
+        "unpaired": 12
+      },
+      "SpectralDimensionBruteInfo": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "SpectralR2": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      },
+      "SpectralRegime": {
+        "category_changed": 4,
+        "paired_category": 12
+      },
+      "TwoNN": {
+        "down": 4,
+        "paired_numeric": 12,
+        "sign4_flip": 0,
+        "up": 8
+      },
+      "VisibilityGraph": {
+        "down": 5,
+        "paired_numeric": 12,
+        "up": 7
+      }
+    },
+    "HELD|OSC|CSD_FIXED_VAR": {
+      "BoxCounting": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "CorrelationD2": {
+        "down": 12,
+        "paired_numeric": 12,
+        "sign4_flip": 8
+      },
+      "DFA_Dim": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "FisherInfo": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "GraphDimension": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      },
+      "Higuchi": {
+        "down": 10,
+        "paired_numeric": 12,
+        "up": 2
+      },
+      "Hurst": {
+        "down": 5,
+        "paired_numeric": 12,
+        "up": 7
+      },
+      "HurstRS_Raw": {
+        "down": 10,
+        "paired_numeric": 12,
+        "up": 2
+      },
+      "InformationD1": {
+        "down": 12,
+        "paired_numeric": 12,
+        "sign4_flip": 9
+      },
+      "Katz": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "LZ76_Witness": {
+        "down": 10,
+        "paired_numeric": 12,
+        "unresolved_change": 1,
+        "up": 1
+      },
+      "LevinaBickel": {
+        "down": 9,
+        "paired_numeric": 12,
+        "sign4_flip": 0,
+        "up": 3
+      },
+      "LocalPCA": {
+        "down": 9,
+        "paired_numeric": 12,
+        "unresolved_change": 3
+      },
+      "MFA_Dim": {
+        "down": 7,
+        "paired_numeric": 12,
+        "unresolved_change": 5
+      },
+      "MaxLyapunov": {
+        "down": 4,
+        "paired_numeric": 12,
+        "up": 8
+      },
+      "MultifractalDeltaAlpha": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      },
+      "PCAIntrinsic95": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "PermutationEntropy": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "Petrosian": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "SampleEn": {
+        "down": 11,
+        "paired_numeric": 12,
+        "up": 1
+      },
+      "Sevcik": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "SingularityFmax": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "SpectralBeta": {
+        "paired_numeric": 12,
+        "up": 12
+      },
+      "SpectralDimension": {
+        "unpaired": 12
+      },
+      "SpectralDimensionBruteInfo": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "SpectralR2": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      },
+      "SpectralRegime": {
+        "category_changed": 4,
+        "paired_category": 12
+      },
+      "TwoNN": {
+        "down": 4,
+        "paired_numeric": 12,
+        "sign4_flip": 0,
+        "up": 8
+      },
+      "VisibilityGraph": {
+        "down": 5,
+        "paired_numeric": 12,
+        "up": 7
+      }
+    },
+    "HELD|OSC|MEAN_OR_FREQ": {
+      "BoxCounting": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      },
+      "CorrelationD2": {
+        "down": 6,
+        "paired_numeric": 12,
+        "sign4_flip": 4,
+        "up": 6
+      },
+      "DFA_Dim": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      },
+      "FisherInfo": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "GraphDimension": {
+        "down": 9,
+        "paired_numeric": 12,
+        "up": 3
+      },
+      "Higuchi": {
+        "down": 1,
+        "paired_numeric": 12,
+        "up": 11
+      },
+      "Hurst": {
+        "down": 9,
+        "paired_numeric": 12,
+        "up": 3
+      },
+      "HurstRS_Raw": {
+        "down": 10,
+        "paired_numeric": 12,
+        "up": 2
+      },
+      "InformationD1": {
+        "down": 5,
+        "paired_numeric": 12,
+        "sign4_flip": 7,
+        "up": 7
+      },
+      "Katz": {
+        "down": 2,
+        "paired_numeric": 12,
+        "up": 10
+      },
+      "LZ76_Witness": {
+        "down": 6,
+        "paired_numeric": 12,
+        "unresolved_change": 1,
+        "up": 5
+      },
+      "LevinaBickel": {
+        "down": 8,
+        "paired_numeric": 12,
+        "sign4_flip": 0,
+        "up": 4
+      },
+      "LocalPCA": {
+        "down": 5,
+        "paired_numeric": 12,
+        "unresolved_change": 5,
+        "up": 2
+      },
+      "MFA_Dim": {
+        "paired_numeric": 12,
+        "unresolved_change": 8,
+        "up": 4
+      },
+      "MaxLyapunov": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      },
+      "MultifractalDeltaAlpha": {
+        "down": 8,
+        "paired_numeric": 12,
+        "up": 4
+      },
+      "PCAIntrinsic95": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "PermutationEntropy": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      },
+      "Petrosian": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      },
+      "SampleEn": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "Sevcik": {
+        "down": 2,
+        "paired_numeric": 12,
+        "up": 10
+      },
+      "SingularityFmax": {
+        "down": 5,
+        "paired_numeric": 12,
+        "up": 7
+      },
+      "SpectralBeta": {
+        "down": 10,
+        "paired_numeric": 12,
+        "up": 2
+      },
+      "SpectralDimension": {
+        "unpaired": 12
+      },
+      "SpectralDimensionBruteInfo": {
+        "down": 2,
+        "paired_numeric": 12,
+        "up": 10
+      },
+      "SpectralR2": {
+        "down": 8,
+        "paired_numeric": 12,
+        "up": 4
+      },
+      "SpectralRegime": {
+        "category_changed": 1,
+        "paired_category": 12
+      },
+      "TwoNN": {
+        "down": 9,
+        "paired_numeric": 12,
+        "sign4_flip": 0,
+        "up": 3
+      },
+      "VisibilityGraph": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      }
+    },
+    "HELD|OSC|NOISE_ONLY": {
+      "BoxCounting": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "CorrelationD2": {
+        "down": 6,
+        "paired_numeric": 12,
+        "sign4_flip": 5,
+        "up": 6
+      },
+      "DFA_Dim": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "FisherInfo": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "GraphDimension": {
+        "down": 4,
+        "paired_numeric": 12,
+        "up": 8
+      },
+      "Higuchi": {
+        "down": 8,
+        "paired_numeric": 12,
+        "up": 4
+      },
+      "Hurst": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "HurstRS_Raw": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "InformationD1": {
+        "down": 7,
+        "paired_numeric": 12,
+        "sign4_flip": 5,
+        "up": 5
+      },
+      "Katz": {
+        "down": 8,
+        "paired_numeric": 12,
+        "up": 4
+      },
+      "LZ76_Witness": {
+        "down": 6,
+        "paired_numeric": 12,
+        "unresolved_change": 1,
+        "up": 5
+      },
+      "LevinaBickel": {
+        "down": 5,
+        "paired_numeric": 12,
+        "sign4_flip": 0,
+        "up": 7
+      },
+      "LocalPCA": {
+        "down": 7,
+        "paired_numeric": 12,
+        "unresolved_change": 3,
+        "up": 2
+      },
+      "MFA_Dim": {
+        "down": 1,
+        "paired_numeric": 12,
+        "unresolved_change": 10,
+        "up": 1
+      },
+      "MaxLyapunov": {
+        "down": 8,
+        "paired_numeric": 12,
+        "up": 4
+      },
+      "MultifractalDeltaAlpha": {
+        "down": 4,
+        "paired_numeric": 12,
+        "up": 8
+      },
+      "PCAIntrinsic95": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "PermutationEntropy": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "Petrosian": {
+        "down": 6,
+        "paired_numeric": 12,
+        "unresolved_change": 1,
+        "up": 5
+      },
+      "SampleEn": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "Sevcik": {
+        "down": 4,
+        "paired_numeric": 12,
+        "up": 8
+      },
+      "SingularityFmax": {
+        "down": 8,
+        "paired_numeric": 12,
+        "up": 4
+      },
+      "SpectralBeta": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "SpectralDimension": {
+        "unpaired": 12
+      },
+      "SpectralDimensionBruteInfo": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "SpectralR2": {
+        "down": 4,
+        "paired_numeric": 12,
+        "up": 8
+      },
+      "SpectralRegime": {
+        "category_changed": 4,
+        "paired_category": 12
+      },
+      "TwoNN": {
+        "down": 6,
+        "paired_numeric": 12,
+        "sign4_flip": 0,
+        "up": 6
+      },
+      "VisibilityGraph": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      }
+    },
+    "HELD|OU|CSD_FIXED_INNOV": {
+      "BoxCounting": {
+        "down": 2,
+        "paired_numeric": 12,
+        "up": 10
+      },
+      "CorrelationD2": {
+        "down": 7,
+        "paired_numeric": 12,
+        "sign4_flip": 4,
+        "up": 5
+      },
+      "DFA_Dim": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "FisherInfo": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "GraphDimension": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      },
+      "Higuchi": {
+        "down": 11,
+        "paired_numeric": 12,
+        "up": 1
+      },
+      "Hurst": {
+        "down": 5,
+        "paired_numeric": 12,
+        "up": 7
+      },
+      "HurstRS_Raw": {
+        "paired_numeric": 12,
+        "up": 12
+      },
+      "InformationD1": {
+        "down": 7,
+        "paired_numeric": 12,
+        "sign4_flip": 8,
+        "up": 5
+      },
+      "Katz": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "LZ76_Witness": {
+        "down": 10,
+        "paired_numeric": 12,
+        "unresolved_change": 2
+      },
+      "LevinaBickel": {
+        "down": 2,
+        "paired_numeric": 12,
+        "sign4_flip": 0,
+        "up": 10
+      },
+      "LocalPCA": {
+        "down": 8,
+        "paired_numeric": 12,
+        "unresolved_change": 4
+      },
+      "MFA_Dim": {
+        "down": 7,
+        "paired_numeric": 12,
+        "unresolved_change": 5
+      },
+      "MaxLyapunov": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "MultifractalDeltaAlpha": {
+        "down": 5,
+        "paired_numeric": 12,
+        "up": 7
+      },
+      "PCAIntrinsic95": {
+        "down": 11,
+        "paired_numeric": 12,
+        "up": 1
+      },
+      "PermutationEntropy": {
+        "down": 10,
+        "paired_numeric": 12,
+        "up": 2
+      },
+      "Petrosian": {
+        "down": 9,
+        "paired_numeric": 12,
+        "up": 3
+      },
+      "SampleEn": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "Sevcik": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "SingularityFmax": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "SpectralBeta": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      },
+      "SpectralDimension": {
+        "unpaired": 12
+      },
+      "SpectralDimensionBruteInfo": {
+        "down": 9,
+        "paired_numeric": 12,
+        "up": 3
+      },
+      "SpectralR2": {
+        "down": 2,
+        "paired_numeric": 12,
+        "up": 10
+      },
+      "SpectralRegime": {
+        "category_changed": 7,
+        "paired_category": 12
+      },
+      "TwoNN": {
+        "paired_numeric": 12,
+        "sign4_flip": 0,
+        "up": 12
+      },
+      "VisibilityGraph": {
+        "down": 9,
+        "paired_numeric": 12,
+        "up": 3
+      }
+    },
+    "HELD|OU|CSD_FIXED_VAR": {
+      "BoxCounting": {
+        "down": 2,
+        "paired_numeric": 12,
+        "up": 10
+      },
+      "CorrelationD2": {
+        "down": 7,
+        "paired_numeric": 12,
+        "sign4_flip": 4,
+        "up": 5
+      },
+      "DFA_Dim": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "FisherInfo": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "GraphDimension": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      },
+      "Higuchi": {
+        "down": 11,
+        "paired_numeric": 12,
+        "up": 1
+      },
+      "Hurst": {
+        "down": 5,
+        "paired_numeric": 12,
+        "up": 7
+      },
+      "HurstRS_Raw": {
+        "paired_numeric": 12,
+        "up": 12
+      },
+      "InformationD1": {
+        "down": 7,
+        "paired_numeric": 12,
+        "sign4_flip": 8,
+        "up": 5
+      },
+      "Katz": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "LZ76_Witness": {
+        "down": 10,
+        "paired_numeric": 12,
+        "unresolved_change": 2
+      },
+      "LevinaBickel": {
+        "down": 2,
+        "paired_numeric": 12,
+        "sign4_flip": 0,
+        "up": 10
+      },
+      "LocalPCA": {
+        "down": 8,
+        "paired_numeric": 12,
+        "unresolved_change": 4
+      },
+      "MFA_Dim": {
+        "down": 7,
+        "paired_numeric": 12,
+        "unresolved_change": 5
+      },
+      "MaxLyapunov": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "MultifractalDeltaAlpha": {
+        "down": 5,
+        "paired_numeric": 12,
+        "up": 7
+      },
+      "PCAIntrinsic95": {
+        "down": 11,
+        "paired_numeric": 12,
+        "up": 1
+      },
+      "PermutationEntropy": {
+        "down": 10,
+        "paired_numeric": 12,
+        "up": 2
+      },
+      "Petrosian": {
+        "down": 9,
+        "paired_numeric": 12,
+        "up": 3
+      },
+      "SampleEn": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "Sevcik": {
+        "down": 12,
+        "paired_numeric": 12
+      },
+      "SingularityFmax": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "SpectralBeta": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      },
+      "SpectralDimension": {
+        "unpaired": 12
+      },
+      "SpectralDimensionBruteInfo": {
+        "down": 9,
+        "paired_numeric": 12,
+        "up": 3
+      },
+      "SpectralR2": {
+        "down": 2,
+        "paired_numeric": 12,
+        "up": 10
+      },
+      "SpectralRegime": {
+        "category_changed": 7,
+        "paired_category": 12
+      },
+      "TwoNN": {
+        "paired_numeric": 12,
+        "sign4_flip": 0,
+        "up": 12
+      },
+      "VisibilityGraph": {
+        "down": 9,
+        "paired_numeric": 12,
+        "up": 3
+      }
+    },
+    "HELD|OU|MEAN_OR_FREQ": {
+      "BoxCounting": {
+        "down": 2,
+        "paired_numeric": 12,
+        "up": 10
+      },
+      "CorrelationD2": {
+        "down": 10,
+        "paired_numeric": 12,
+        "sign4_flip": 8,
+        "up": 2
+      },
+      "DFA_Dim": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "FisherInfo": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "GraphDimension": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "Higuchi": {
+        "down": 10,
+        "paired_numeric": 12,
+        "up": 2
+      },
+      "Hurst": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "HurstRS_Raw": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "InformationD1": {
+        "down": 10,
+        "paired_numeric": 12,
+        "sign4_flip": 11,
+        "up": 2
+      },
+      "Katz": {
+        "down": 10,
+        "paired_numeric": 12,
+        "up": 2
+      },
+      "LZ76_Witness": {
+        "down": 8,
+        "paired_numeric": 12,
+        "unresolved_change": 1,
+        "up": 3
+      },
+      "LevinaBickel": {
+        "down": 5,
+        "paired_numeric": 12,
+        "sign4_flip": 0,
+        "up": 7
+      },
+      "LocalPCA": {
+        "down": 6,
+        "paired_numeric": 12,
+        "unresolved_change": 5,
+        "up": 1
+      },
+      "MFA_Dim": {
+        "down": 3,
+        "paired_numeric": 12,
+        "unresolved_change": 6,
+        "up": 3
+      },
+      "MaxLyapunov": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "MultifractalDeltaAlpha": {
+        "down": 8,
+        "paired_numeric": 12,
+        "up": 4
+      },
+      "PCAIntrinsic95": {
+        "down": 9,
+        "paired_numeric": 12,
+        "up": 3
+      },
+      "PermutationEntropy": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "Petrosian": {
+        "down": 9,
+        "paired_numeric": 12,
+        "unresolved_change": 1,
+        "up": 2
+      },
+      "SampleEn": {
+        "down": 8,
+        "paired_numeric": 12,
+        "up": 4
+      },
+      "Sevcik": {
+        "down": 10,
+        "paired_numeric": 12,
+        "up": 2
+      },
+      "SingularityFmax": {
+        "down": 4,
+        "paired_numeric": 12,
+        "up": 8
+      },
+      "SpectralBeta": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      },
+      "SpectralDimension": {
+        "unpaired": 12
+      },
+      "SpectralDimensionBruteInfo": {
+        "down": 9,
+        "paired_numeric": 12,
+        "up": 3
+      },
+      "SpectralR2": {
+        "down": 2,
+        "paired_numeric": 12,
+        "up": 10
+      },
+      "SpectralRegime": {
+        "category_changed": 6,
+        "paired_category": 12
+      },
+      "TwoNN": {
+        "down": 3,
+        "paired_numeric": 12,
+        "sign4_flip": 0,
+        "up": 9
+      },
+      "VisibilityGraph": {
+        "down": 8,
+        "paired_numeric": 12,
+        "up": 4
+      }
+    },
+    "HELD|OU|NOISE_ONLY": {
+      "BoxCounting": {
+        "down": 4,
+        "paired_numeric": 12,
+        "up": 8
+      },
+      "CorrelationD2": {
+        "down": 8,
+        "paired_numeric": 12,
+        "sign4_flip": 4,
+        "up": 4
+      },
+      "DFA_Dim": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "FisherInfo": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "GraphDimension": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "Higuchi": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "Hurst": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "HurstRS_Raw": {
+        "down": 8,
+        "paired_numeric": 12,
+        "up": 4
+      },
+      "InformationD1": {
+        "down": 9,
+        "paired_numeric": 12,
+        "sign4_flip": 12,
+        "up": 3
+      },
+      "Katz": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "LZ76_Witness": {
+        "down": 3,
+        "paired_numeric": 12,
+        "unresolved_change": 2,
+        "up": 7
+      },
+      "LevinaBickel": {
+        "down": 5,
+        "paired_numeric": 12,
+        "sign4_flip": 0,
+        "up": 7
+      },
+      "LocalPCA": {
+        "down": 8,
+        "paired_numeric": 12,
+        "unresolved_change": 3,
+        "up": 1
+      },
+      "MFA_Dim": {
+        "down": 3,
+        "paired_numeric": 12,
+        "unresolved_change": 8,
+        "up": 1
+      },
+      "MaxLyapunov": {
+        "down": 3,
+        "paired_numeric": 12,
+        "up": 9
+      },
+      "MultifractalDeltaAlpha": {
+        "down": 8,
+        "paired_numeric": 12,
+        "up": 4
+      },
+      "PCAIntrinsic95": {
+        "down": 8,
+        "paired_numeric": 12,
+        "up": 4
+      },
+      "PermutationEntropy": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "Petrosian": {
+        "down": 9,
+        "paired_numeric": 12,
+        "unresolved_change": 1,
+        "up": 2
+      },
+      "SampleEn": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "Sevcik": {
+        "down": 9,
+        "paired_numeric": 12,
+        "up": 3
+      },
+      "SingularityFmax": {
+        "down": 6,
+        "paired_numeric": 12,
+        "up": 6
+      },
+      "SpectralBeta": {
+        "down": 5,
+        "paired_numeric": 12,
+        "up": 7
+      },
+      "SpectralDimension": {
+        "unpaired": 12
+      },
+      "SpectralDimensionBruteInfo": {
+        "down": 7,
+        "paired_numeric": 12,
+        "up": 5
+      },
+      "SpectralR2": {
+        "down": 5,
+        "paired_numeric": 12,
+        "up": 7
+      },
+      "SpectralRegime": {
+        "category_changed": 2,
+        "paired_category": 12
+      },
+      "TwoNN": {
+        "down": 3,
+        "paired_numeric": 12,
+        "sign4_flip": 0,
+        "up": 9
+      },
+      "VisibilityGraph": {
+        "down": 8,
+        "paired_numeric": 12,
+        "up": 4
+      }
+    },
+    "TRANSFER|MIX|CSD_FIXED_INNOV": {
+      "BoxCounting": {
+        "down": 9,
+        "paired_numeric": 16,
+        "up": 7
+      },
+      "CorrelationD2": {
+        "down": 10,
+        "paired_numeric": 16,
+        "sign4_flip": 2,
+        "up": 6
+      },
+      "DFA_Dim": {
+        "down": 2,
+        "paired_numeric": 16,
+        "up": 14
+      },
+      "FisherInfo": {
+        "down": 11,
+        "paired_numeric": 16,
+        "up": 5
+      },
+      "GraphDimension": {
+        "down": 3,
+        "paired_numeric": 16,
+        "up": 13
+      },
+      "Higuchi": {
+        "down": 16,
+        "paired_numeric": 16
+      },
+      "Hurst": {
+        "down": 14,
+        "paired_numeric": 16,
+        "up": 2
+      },
+      "HurstRS_Raw": {
+        "down": 2,
+        "paired_numeric": 16,
+        "up": 14
+      },
+      "InformationD1": {
+        "down": 8,
+        "paired_numeric": 16,
+        "sign4_flip": 7,
+        "up": 8
+      },
+      "Katz": {
+        "down": 15,
+        "paired_numeric": 16,
+        "up": 1
+      },
+      "LZ76_Witness": {
+        "down": 15,
+        "paired_numeric": 16,
+        "unresolved_change": 1
+      },
+      "LevinaBickel": {
+        "down": 4,
+        "paired_numeric": 16,
+        "sign4_flip": 0,
+        "up": 12
+      },
+      "LocalPCA": {
+        "down": 4,
+        "paired_numeric": 16,
+        "unresolved_change": 11,
+        "up": 1
+      },
+      "MFA_Dim": {
+        "down": 5,
+        "paired_numeric": 16,
+        "unresolved_change": 9,
+        "up": 2
+      },
+      "MaxLyapunov": {
+        "down": 16,
+        "paired_numeric": 16
+      },
+      "MultifractalDeltaAlpha": {
+        "down": 9,
+        "paired_numeric": 16,
+        "up": 7
+      },
+      "PCAIntrinsic95": {
+        "down": 15,
+        "paired_numeric": 16,
+        "up": 1
+      },
+      "PermutationEntropy": {
+        "down": 11,
+        "paired_numeric": 16,
+        "up": 5
+      },
+      "Petrosian": {
+        "down": 12,
+        "paired_numeric": 16,
+        "up": 4
+      },
+      "SampleEn": {
+        "down": 15,
+        "paired_numeric": 16,
+        "up": 1
+      },
+      "Sevcik": {
+        "down": 14,
+        "paired_numeric": 16,
+        "up": 2
+      },
+      "SingularityFmax": {
+        "down": 5,
+        "paired_numeric": 16,
+        "up": 11
+      },
+      "SpectralBeta": {
+        "down": 5,
+        "paired_numeric": 16,
+        "up": 11
+      },
+      "SpectralDimension": {
+        "unpaired": 16
+      },
+      "SpectralDimensionBruteInfo": {
+        "down": 11,
+        "paired_numeric": 16,
+        "up": 5
+      },
+      "SpectralR2": {
+        "down": 4,
+        "paired_numeric": 16,
+        "up": 12
+      },
+      "SpectralRegime": {
+        "category_changed": 2,
+        "paired_category": 16
+      },
+      "TwoNN": {
+        "down": 4,
+        "paired_numeric": 16,
+        "sign4_flip": 0,
+        "up": 12
+      },
+      "VisibilityGraph": {
+        "down": 10,
+        "paired_numeric": 16,
+        "up": 6
+      }
+    },
+    "TRANSFER|MIX|CSD_FIXED_VAR": {
+      "BoxCounting": {
+        "down": 10,
+        "paired_numeric": 16,
+        "up": 6
+      },
+      "CorrelationD2": {
+        "down": 7,
+        "paired_numeric": 16,
+        "sign4_flip": 2,
+        "up": 9
+      },
+      "DFA_Dim": {
+        "down": 3,
+        "paired_numeric": 16,
+        "up": 13
+      },
+      "FisherInfo": {
+        "down": 11,
+        "paired_numeric": 16,
+        "up": 5
+      },
+      "GraphDimension": {
+        "down": 9,
+        "paired_numeric": 16,
+        "up": 7
+      },
+      "Higuchi": {
+        "down": 11,
+        "paired_numeric": 16,
+        "up": 5
+      },
+      "Hurst": {
+        "down": 13,
+        "paired_numeric": 16,
+        "up": 3
+      },
+      "HurstRS_Raw": {
+        "down": 1,
+        "paired_numeric": 16,
+        "up": 15
+      },
+      "InformationD1": {
+        "down": 8,
+        "paired_numeric": 16,
+        "sign4_flip": 9,
+        "up": 8
+      },
+      "Katz": {
+        "down": 14,
+        "paired_numeric": 16,
+        "up": 2
+      },
+      "LZ76_Witness": {
+        "down": 11,
+        "paired_numeric": 16,
+        "unresolved_change": 2,
+        "up": 3
+      },
+      "LevinaBickel": {
+        "down": 5,
+        "paired_numeric": 16,
+        "sign4_flip": 0,
+        "up": 11
+      },
+      "LocalPCA": {
+        "down": 3,
+        "paired_numeric": 16,
+        "unresolved_change": 10,
+        "up": 3
+      },
+      "MFA_Dim": {
+        "down": 3,
+        "paired_numeric": 16,
+        "unresolved_change": 10,
+        "up": 3
+      },
+      "MaxLyapunov": {
+        "down": 13,
+        "paired_numeric": 16,
+        "up": 3
+      },
+      "MultifractalDeltaAlpha": {
+        "down": 9,
+        "paired_numeric": 16,
+        "up": 7
+      },
+      "PCAIntrinsic95": {
+        "down": 11,
+        "paired_numeric": 16,
+        "up": 5
+      },
+      "PermutationEntropy": {
+        "down": 9,
+        "paired_numeric": 16,
+        "up": 7
+      },
+      "Petrosian": {
+        "down": 11,
+        "paired_numeric": 16,
+        "unresolved_change": 1,
+        "up": 4
+      },
+      "SampleEn": {
+        "down": 11,
+        "paired_numeric": 16,
+        "up": 5
+      },
+      "Sevcik": {
+        "down": 8,
+        "paired_numeric": 16,
+        "up": 8
+      },
+      "SingularityFmax": {
+        "down": 6,
+        "paired_numeric": 16,
+        "up": 10
+      },
+      "SpectralBeta": {
+        "down": 8,
+        "paired_numeric": 16,
+        "up": 8
+      },
+      "SpectralDimension": {
+        "unpaired": 16
+      },
+      "SpectralDimensionBruteInfo": {
+        "down": 8,
+        "paired_numeric": 16,
+        "up": 8
+      },
+      "SpectralR2": {
+        "down": 9,
+        "paired_numeric": 16,
+        "up": 7
+      },
+      "SpectralRegime": {
+        "category_changed": 1,
+        "paired_category": 16
+      },
+      "TwoNN": {
+        "down": 5,
+        "paired_numeric": 16,
+        "sign4_flip": 0,
+        "up": 11
+      },
+      "VisibilityGraph": {
+        "down": 10,
+        "paired_numeric": 16,
+        "up": 6
+      }
+    },
+    "TRANSFER|MIX|MEAN_OR_FREQ": {
+      "BoxCounting": {
+        "down": 5,
+        "paired_numeric": 16,
+        "up": 11
+      },
+      "CorrelationD2": {
+        "down": 14,
+        "paired_numeric": 16,
+        "sign4_flip": 11,
+        "up": 2
+      },
+      "DFA_Dim": {
+        "down": 4,
+        "paired_numeric": 16,
+        "up": 12
+      },
+      "FisherInfo": {
+        "down": 7,
+        "paired_numeric": 16,
+        "up": 9
+      },
+      "GraphDimension": {
+        "down": 10,
+        "paired_numeric": 16,
+        "up": 6
+      },
+      "Higuchi": {
+        "down": 12,
+        "paired_numeric": 16,
+        "up": 4
+      },
+      "Hurst": {
+        "down": 12,
+        "paired_numeric": 16,
+        "up": 4
+      },
+      "HurstRS_Raw": {
+        "down": 3,
+        "paired_numeric": 16,
+        "up": 13
+      },
+      "InformationD1": {
+        "down": 14,
+        "paired_numeric": 16,
+        "sign4_flip": 10,
+        "up": 2
+      },
+      "Katz": {
+        "down": 13,
+        "paired_numeric": 16,
+        "up": 3
+      },
+      "LZ76_Witness": {
+        "down": 14,
+        "paired_numeric": 16,
+        "up": 2
+      },
+      "LevinaBickel": {
+        "down": 7,
+        "paired_numeric": 16,
+        "sign4_flip": 0,
+        "up": 9
+      },
+      "LocalPCA": {
+        "down": 3,
+        "paired_numeric": 16,
+        "unresolved_change": 9,
+        "up": 4
+      },
+      "MFA_Dim": {
+        "down": 3,
+        "paired_numeric": 16,
+        "unresolved_change": 11,
+        "up": 2
+      },
+      "MaxLyapunov": {
+        "down": 11,
+        "paired_numeric": 16,
+        "up": 5
+      },
+      "MultifractalDeltaAlpha": {
+        "down": 7,
+        "paired_numeric": 16,
+        "up": 9
+      },
+      "PCAIntrinsic95": {
+        "down": 12,
+        "paired_numeric": 16,
+        "up": 4
+      },
+      "PermutationEntropy": {
+        "down": 8,
+        "paired_numeric": 16,
+        "up": 8
+      },
+      "Petrosian": {
+        "down": 10,
+        "paired_numeric": 16,
+        "unresolved_change": 1,
+        "up": 5
+      },
+      "SampleEn": {
+        "down": 13,
+        "paired_numeric": 16,
+        "up": 3
+      },
+      "Sevcik": {
+        "down": 11,
+        "paired_numeric": 16,
+        "up": 5
+      },
+      "SingularityFmax": {
+        "down": 5,
+        "paired_numeric": 16,
+        "up": 11
+      },
+      "SpectralBeta": {
+        "down": 3,
+        "paired_numeric": 16,
+        "up": 13
+      },
+      "SpectralDimension": {
+        "unpaired": 16
+      },
+      "SpectralDimensionBruteInfo": {
+        "down": 13,
+        "paired_numeric": 16,
+        "up": 3
+      },
+      "SpectralR2": {
+        "down": 4,
+        "paired_numeric": 16,
+        "up": 12
+      },
+      "SpectralRegime": {
+        "category_changed": 3,
+        "paired_category": 16
+      },
+      "TwoNN": {
+        "down": 8,
+        "paired_numeric": 16,
+        "sign4_flip": 0,
+        "up": 8
+      },
+      "VisibilityGraph": {
+        "down": 8,
+        "paired_numeric": 16,
+        "up": 8
+      }
+    },
+    "TRANSFER|MIX|NOISE_ONLY": {
+      "BoxCounting": {
+        "down": 13,
+        "paired_numeric": 16,
+        "up": 3
+      },
+      "CorrelationD2": {
+        "down": 10,
+        "paired_numeric": 16,
+        "sign4_flip": 6,
+        "up": 6
+      },
+      "DFA_Dim": {
+        "down": 3,
+        "paired_numeric": 16,
+        "up": 13
+      },
+      "FisherInfo": {
+        "down": 13,
+        "paired_numeric": 16,
+        "up": 3
+      },
+      "GraphDimension": {
+        "down": 8,
+        "paired_numeric": 16,
+        "up": 8
+      },
+      "Higuchi": {
+        "down": 11,
+        "paired_numeric": 16,
+        "up": 5
+      },
+      "Hurst": {
+        "down": 13,
+        "paired_numeric": 16,
+        "up": 3
+      },
+      "HurstRS_Raw": {
+        "down": 4,
+        "paired_numeric": 16,
+        "up": 12
+      },
+      "InformationD1": {
+        "down": 8,
+        "paired_numeric": 16,
+        "sign4_flip": 9,
+        "up": 8
+      },
+      "Katz": {
+        "down": 11,
+        "paired_numeric": 16,
+        "up": 5
+      },
+      "LZ76_Witness": {
+        "down": 10,
+        "paired_numeric": 16,
+        "unresolved_change": 1,
+        "up": 5
+      },
+      "LevinaBickel": {
+        "down": 13,
+        "paired_numeric": 16,
+        "sign4_flip": 0,
+        "up": 3
+      },
+      "LocalPCA": {
+        "down": 4,
+        "paired_numeric": 16,
+        "unresolved_change": 11,
+        "up": 1
+      },
+      "MFA_Dim": {
+        "down": 3,
+        "paired_numeric": 16,
+        "unresolved_change": 11,
+        "up": 2
+      },
+      "MaxLyapunov": {
+        "down": 11,
+        "paired_numeric": 16,
+        "up": 5
+      },
+      "MultifractalDeltaAlpha": {
+        "down": 7,
+        "paired_numeric": 16,
+        "up": 9
+      },
+      "PCAIntrinsic95": {
+        "down": 10,
+        "paired_numeric": 16,
+        "up": 6
+      },
+      "PermutationEntropy": {
+        "down": 11,
+        "paired_numeric": 16,
+        "up": 5
+      },
+      "Petrosian": {
+        "down": 9,
+        "paired_numeric": 16,
+        "up": 7
+      },
+      "SampleEn": {
+        "down": 13,
+        "paired_numeric": 16,
+        "up": 3
+      },
+      "Sevcik": {
+        "down": 4,
+        "paired_numeric": 16,
+        "up": 12
+      },
+      "SingularityFmax": {
+        "down": 6,
+        "paired_numeric": 16,
+        "up": 10
+      },
+      "SpectralBeta": {
+        "down": 7,
+        "paired_numeric": 16,
+        "up": 9
+      },
+      "SpectralDimension": {
+        "unpaired": 16
+      },
+      "SpectralDimensionBruteInfo": {
+        "down": 9,
+        "paired_numeric": 16,
+        "up": 7
+      },
+      "SpectralR2": {
+        "down": 4,
+        "paired_numeric": 16,
+        "up": 12
+      },
+      "SpectralRegime": {
+        "category_changed": 2,
+        "paired_category": 16
+      },
+      "TwoNN": {
+        "down": 9,
+        "paired_numeric": 16,
+        "sign4_flip": 0,
+        "up": 7
+      },
+      "VisibilityGraph": {
+        "down": 6,
+        "paired_numeric": 16,
+        "up": 10
+      }
+    }
+  },
+  "scope": "descriptive only, no tests or adoption; no averaging across anchors"
+}
