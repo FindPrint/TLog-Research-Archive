@@ -1,0 +1,186 @@
+{
+  "catalog": {
+    "available_at_exclusive": 4,
+    "frozen_before_observation_declared": true,
+    "hypotheses": [
+      {
+        "id": "a",
+        "labels": {
+          "acquisition": "a",
+          "mechanism": "direct",
+          "sign": "+",
+          "transport": "one"
+        },
+        "predictions": {
+          "x": {
+            "bounds": [
+              "0.1",
+              "0.1"
+            ],
+            "fidelity": "robust_exact",
+            "outer_envelope": {
+              "bounds": [
+                "0",
+                "1"
+              ],
+              "provenance": "independently stated analytic bound"
+            },
+            "provenance": "synthetic bound",
+            "status": "declared_bound"
+          },
+          "y": {
+            "bounds": [
+              "0",
+              "1"
+            ],
+            "fidelity": "robust_exact",
+            "provenance": "synthetic bound",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "b",
+        "labels": {
+          "acquisition": "a",
+          "mechanism": "alias",
+          "sign": "+",
+          "transport": "one"
+        },
+        "predictions": {
+          "x": {
+            "bounds": [
+              "0",
+              "1"
+            ],
+            "fidelity": "fast_outer_envelope",
+            "provenance": "synthetic bound",
+            "status": "declared_bound"
+          },
+          "y": {
+            "bounds": [
+              0,
+              1
+            ],
+            "fidelity": "fast_outer_envelope",
+            "provenance": "synthetic bound",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "c",
+        "labels": {
+          "acquisition": "b",
+          "mechanism": "other",
+          "sign": "-",
+          "transport": "two"
+        },
+        "predictions": {
+          "x": {
+            "bounds": [
+              0.1,
+              0.1
+            ],
+            "fidelity": "robust_exact",
+            "provenance": "synthetic bound",
+            "status": "declared_bound"
+          }
+        }
+      }
+    ],
+    "id": "s120fixture",
+    "provenance": "explicit finite hypotheses"
+  },
+  "certificate_contract": {
+    "exact_rectangular_predictions_declared": true,
+    "finite_catalog_scope_complete_declared": true,
+    "joint_cartesian_feasibility_declared": true,
+    "observation_bounds_valid_declared": true,
+    "outer_envelopes_valid_declared": true,
+    "provenance": "synthetic finite fixture",
+    "schema": "tlog-finite-inverse-certificate-v1",
+    "scope": "DECLARED_FINITE_RECTANGULAR_CATALOG_ONLY",
+    "scope_description": "model exact Cartesian point support"
+  },
+  "coordinates": [
+    {
+      "backend": "external",
+      "field": null,
+      "id": "x",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "synthetic",
+      "role": "probe",
+      "scale": "micro",
+      "support": "exact synthetic Cartesian point",
+      "unit": "arb"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "y",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "synthetic",
+      "role": "probe",
+      "scale": "macro",
+      "support": "exact synthetic Cartesian point",
+      "unit": "arb"
+    }
+  ],
+  "cutoff_exclusive": 128,
+  "mc": {
+    "draws": 1,
+    "seed": 120
+  },
+  "observations": {
+    "x": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        "0.1",
+        "0.1"
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic known bound",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "y": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        1,
+        1
+      ],
+      "independence_declared": false,
+      "provenance": "synthetic known bound",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    }
+  },
+  "questions": [
+    "mechanism",
+    "transport",
+    "acquisition",
+    "sign"
+  ],
+  "schema": "tlog-finite-inverse-v1",
+  "views": [
+    {
+      "coordinates": [
+        "x"
+      ],
+      "extends": [],
+      "id": "micro"
+    },
+    {
+      "coordinates": [
+        "y"
+      ],
+      "extends": [
+        "micro"
+      ],
+      "id": "all"
+    }
+  ]
+}

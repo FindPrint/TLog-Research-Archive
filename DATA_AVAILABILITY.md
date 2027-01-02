@@ -1,3 +1,7 @@
+# S120 — disponibilité
+
+S120 utilise exclusivement des simulations et des cas mathématiques. Les données synthétiques individuelles des modèles et les registres de décisions générés sont distribués dans la release ; aucun enregistrement humain ou tiers non redistribuable. [Rapport S120](research/S120/README_S120.md) · [Archives](research/S120/ASSETS.md).
+
 # S119 — disponibilité
 
 Simulations externes et dérivés synthétiques dans le ZIP. Ottawa, IMS, XJTU-SY et MIMII audités sans réserve réelle qualifiée/consommée ; aucune donnée brute tierce ni personnelle redistribuée. Paderborn reste intacte pour le suivi séparé. [Rapport S119](research/S119/README_S119.md) · [Archives](research/S119/ASSETS.md).

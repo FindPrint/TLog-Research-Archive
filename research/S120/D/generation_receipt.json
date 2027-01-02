@@ -1,0 +1,351 @@
+{
+  "conditions": {
+    "D1_z1.25": [
+      1,
+      1.25
+    ],
+    "D1_z1.5": [
+      1,
+      1.5
+    ],
+    "D1_z2": [
+      1,
+      2.0
+    ],
+    "D2_z1.25": [
+      2,
+      1.25
+    ],
+    "D2_z1.5": [
+      2,
+      1.5
+    ],
+    "D2_z2": [
+      2,
+      2.0
+    ],
+    "D3_z1.25": [
+      3,
+      1.25
+    ],
+    "D3_z1.5": [
+      3,
+      1.5
+    ],
+    "D3_z2": [
+      3,
+      2.0
+    ],
+    "D4_z1.25": [
+      4,
+      1.25
+    ],
+    "D4_z1.5": [
+      4,
+      1.5
+    ],
+    "D4_z2": [
+      4,
+      2.0
+    ],
+    "D5_z1.25": [
+      5,
+      1.25
+    ],
+    "D5_z1.5": [
+      5,
+      1.5
+    ],
+    "D5_z2": [
+      5,
+      2.0
+    ]
+  },
+  "endpoint_cohort_per_condition": 2048,
+  "exact_row_checks": 180,
+  "pair_axes": [
+    "independent_block",
+    "pair",
+    "physical_endpoint",
+    "sync_or_async"
+  ],
+  "pair_sha256": "46239097d973498bd7b7da296d72c81adb57dce791f795fbac185810bffafff4",
+  "pair_shapes": {
+    "D1_z1.25_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D1_z1.25_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D1_z1.5_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D1_z1.5_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D1_z2_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D1_z2_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D2_z1.25_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D2_z1.25_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D2_z1.5_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D2_z1.5_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D2_z2_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D2_z2_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D3_z1.25_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D3_z1.25_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D3_z1.5_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D3_z1.5_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D3_z2_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D3_z2_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D4_z1.25_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D4_z1.25_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D4_z1.5_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D4_z1.5_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D4_z1.5_bins2_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D4_z1.5_bins2_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D4_z1.5_cadence4_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D4_z1.5_cadence4_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D4_z1.5_projection2_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D4_z1.5_projection2_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D4_z1.5_wrap8_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D4_z1.5_wrap8_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D4_z2_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D4_z2_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D5_z1.25_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D5_z1.25_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D5_z1.5_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D5_z1.5_HELD": [
+      16,
+      16,
+      5,
+      2
+    ],
+    "D5_z2_DEV": [
+      16,
+      8,
+      5,
+      2
+    ],
+    "D5_z2_HELD": [
+      16,
+      16,
+      5,
+      2
+    ]
+  },
+  "pair_simulations": 5760,
+  "paired_controls": [
+    "D4_z1.5_wrap8",
+    "D4_z1.5_projection2",
+    "D4_z1.5_cadence4",
+    "D4_z1.5_bins2"
+  ],
+  "physical_time_modelled_not_real_measured": true,
+  "protocol_sha256": "741822685bb01d47ae12e200916f4d667cdfff8140d13336d0db62d7f1e33e94",
+  "refused_pair_blocks": {},
+  "refused_transport_endpoints": {
+    "D1_z1.25": 0,
+    "D1_z1.5": 0,
+    "D1_z2": 0,
+    "D2_z1.25": 0,
+    "D2_z1.5": 0,
+    "D2_z2": 0,
+    "D3_z1.25": 0,
+    "D3_z1.5": 0,
+    "D3_z2": 0,
+    "D4_z1.25": 0,
+    "D4_z1.5": 0,
+    "D4_z1.5_bins2": 0,
+    "D4_z1.5_cadence4": 0,
+    "D4_z1.5_projection2": 0,
+    "D4_z1.5_wrap8": 0,
+    "D4_z2": 0,
+    "D5_z1.25": 0,
+    "D5_z1.5": 0,
+    "D5_z2": 0,
+    "trajectory_D1_z1.25": 0,
+    "trajectory_D1_z1.5": 0,
+    "trajectory_D1_z2": 0,
+    "trajectory_D2_z1.25": 0,
+    "trajectory_D2_z1.5": 0,
+    "trajectory_D2_z2": 0,
+    "trajectory_D3_z1.25": 0,
+    "trajectory_D3_z1.5": 0,
+    "trajectory_D3_z2": 0,
+    "trajectory_D4_z1.25": 0,
+    "trajectory_D4_z1.5": 0,
+    "trajectory_D4_z1.5_projection2": 0,
+    "trajectory_D4_z2": 0,
+    "trajectory_D5_z1.25": 0,
+    "trajectory_D5_z1.5": 0,
+    "trajectory_D5_z2": 0
+  },
+  "transport_sha256": "3238e003f4b0d18713c48da3caef4f2624c9cea4896ce6456ae4e6e03be5ece1"
+}

@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/264ea55f65f0/s120/A/certificate_regression.py", line 254, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/264ea55f65f0/s120/A/certificate_regression.py", line 250, in main
+    r=structural();out=run_cli(r,True);(H/'example_certificate_catalog.json').write_text(json.dumps(r,sort_keys=True,indent=2)+'\n')
+                       ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/264ea55f65f0/s120/A/certificate_regression.py", line 159, in run_cli
+    j=d/'joint.json';j.write_text(json.dumps(joint));baselinej=json.loads(run(['--h8','--input',j]).stdout)
+                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/264ea55f65f0/s120/A/certificate_regression.py", line 132, in run
+    ck((z.returncode==0)==ok,'CLI return code: '+z.stderr.decode(errors='replace') if (z.returncode==0)!=ok else 'CLI return code')
+  File "/workspace/scratch/264ea55f65f0/s120/A/certificate_regression.py", line 13, in ck
+    if not bool(cond):raise AssertionError(tag)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: CLI return code: usage: TLog_V3_6_1_Universel_Candidate.py [-h] --input INPUT [--output OUTPUT]
+                                          [--figures-dir FIGURES_DIR]
+TLog_V3_6_1_Universel_Candidate.py: error: joint windows: increasing named scale lengths, common end at cutoff, max 4096
+

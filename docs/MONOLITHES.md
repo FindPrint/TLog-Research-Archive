@@ -1,3 +1,7 @@
+# État S120 — V3.6.1 candidate technique
+
+[V3.6.1 candidate logicielle autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s120-partial-inverse-certificates-evidence/TLog_V3_6_1_Universel_Candidate.py), SHA-256 `b965636e249a198dde78e9c6182f468d920836d666207fdd7279ecf3dda13732`. V3.6.0 et théorie préservées. [Rapport](../research/S120/README_S120.md).
+
 # État S110 — V3.5.0 candidate technique
 
 [Monolithe unique .py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s110-conditional-observability-evidence/TLog_V3_5_0_Universel_Candidate.py), SHA-256 `8c5293e6cbb758c1d6ed498fdcf310a94547f7009aaaf76e4727dd33066673be`. Contrats C8 et référence conditionnels, atlas signé et visualisations opt-in ; V3.4.6 préservée. Pas de promotion scientifique. [Rapport S110](../research/S110/README_S110.md).

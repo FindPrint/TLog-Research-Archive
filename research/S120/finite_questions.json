@@ -1,0 +1,124 @@
+{
+  "conditions": "finite exact catalogue; L subset E subset U; declared joint support, not guarantee of its physical validity",
+  "counts": {
+    "AMBIGUOUS": 32380,
+    "REFUTED": 768,
+    "UNIQUE": 28036,
+    "UNRESOLVED": 135424,
+    "early_unique": 22400,
+    "joint_separable": 50,
+    "joint_separable_marginals_overlap": 18,
+    "joint_support_pairs": 225,
+    "persistent_certificate": 72544,
+    "query_checks": 196608,
+    "refinement_checks": 393216,
+    "singleton_without_witness": 19520,
+    "spurious_cartesian_E": 18112,
+    "spurious_cartesian_L": 5356,
+    "spurious_cartesian_U": 32940,
+    "worlds": 65536
+  },
+  "witnesses": {
+    "invalid_upper_bound": {
+      "L": [
+        0
+      ],
+      "U": [
+        0,
+        1
+      ],
+      "mapping": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "true_E": [
+        0,
+        2
+      ]
+    },
+    "joint_beats_marginals": {
+      "a": [
+        [
+          0,
+          0
+        ]
+      ],
+      "b": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "marginals_not_joint": {
+      "cartesian": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "joint": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "mapping": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "support": [
+        2,
+        3
+      ]
+    }
+  }
+}

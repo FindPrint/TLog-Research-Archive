@@ -1,0 +1,25 @@
+{
+  "assertions": 436842,
+  "counts": {
+    "bounded_budget": 50798,
+    "certificate": 36864,
+    "correct_false": 36864,
+    "cost_conservation": 9216,
+    "decision_count": 2,
+    "exact_replay": 4,
+    "initial_L_U": 9216,
+    "logical_rotation": 48,
+    "lower_exact": 50798,
+    "lower_subset": 50798,
+    "no_false_given_envelope": 32256,
+    "observation": 40414,
+    "permission": 13934,
+    "projection": 36864,
+    "restricted_access": 688,
+    "terminal_L_U": 9216,
+    "true_upper": 8064,
+    "upper_exact": 50798
+  },
+  "rotation_witness_groups": 48,
+  "scope": "independent interval oracle, not independent physical data or timing"
+}

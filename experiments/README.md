@@ -1,3 +1,7 @@
+# S120 — Certificats et acquisition
+
+Certificats inverses partiels et joints, réseaux signés des 29, acquisition à coûts complets et références spectrales 2/4 sous hypothèses de transport. Aucun transfert physique universel démontré. V3.6.1 candidate logicielle optionnelle (certificats conditionnels), V3.6.0 préservée. [Rapport](../research/S120/README_S120.md) · [Archives](../research/S120/ASSETS.md).
+
 # S119 — Généralisation et acquisition
 
 Deux nouveaux catalogues multifidélité sûrs sous hypothèses, chronométrages LIVE, dépendances et cascades des 29, acquisition à coûts complets, qualification vibration, références marginales 2 et 4 selon l'observable et théorème de projection partielle. Aucune loi universelle confirmée. V3.6.0 reste gelée. [Rapport](../research/S119/README_S119.md) · [Archives](../research/S119/ASSETS.md).

@@ -1,0 +1,674 @@
+{
+  "acquisition_diagnostic": null,
+  "automatic_regime": null,
+  "candidate_meta_roles": {
+    "C10_candidate": "DECLARED_ACQUISITION_DISCRIMINATION_NOT_HISTORICAL_CLASS",
+    "C10_candidate_certificate": "DECLARED_PAIRWISE_SEPARATION_NO_ACQUISITION_OR_COST_OPTIMIZATION",
+    "C8_candidate": "CONDITIONAL_FINITE_REFERENCE_OBSERVABILITY_AND_SEPARABILITY",
+    "C8_candidate_certificate": "CONDITIONAL_LOWER_UPPER_PROJECTION_ONLY",
+    "C9_candidate": "DECLARED_MEASUREMENT_METROLOGY_RESOLUTION_QUALIFICATION_NOT_HISTORICAL_CLASS",
+    "C9_candidate_certificate": "DECLARED_BOUNDS_FIDELITY_AND_JOINT_FEASIBILITY_NOT_VERIFIED",
+    "historical_C8_scope": "OBSERVABILITY_AND_METROLOGICAL_QUALIFICATION_RETAINED"
+  },
+  "catalog": {
+    "available_at_exclusive": 4,
+    "complete_physical_catalog_verified": false,
+    "freeze_independently_verified": false,
+    "frozen_before_observation_declared": true,
+    "hypotheses": [
+      {
+        "id": "a",
+        "labels": {
+          "acquisition": "a",
+          "mechanism": "direct",
+          "sign": "+",
+          "transport": "one"
+        },
+        "qualified_prediction_count": 2
+      },
+      {
+        "id": "b",
+        "labels": {
+          "acquisition": "a",
+          "mechanism": "alias",
+          "sign": "+",
+          "transport": "one"
+        },
+        "qualified_prediction_count": 2
+      },
+      {
+        "id": "c",
+        "labels": {
+          "acquisition": "b",
+          "mechanism": "other",
+          "sign": "-",
+          "transport": "two"
+        },
+        "qualified_prediction_count": 1
+      }
+    ],
+    "id": "s120fixture",
+    "prediction_packets": "DECLARED_INPUT_AUTHORITATIVE_NOT_DUPLICATED",
+    "provenance": "explicit finite hypotheses"
+  },
+  "causal_inference": "NOT_ESTABLISHED",
+  "certificate_contract": {
+    "blocking_declarations": [],
+    "causal_inference": "NOT_ESTABLISHED",
+    "declarations": {
+      "exact_rectangular_predictions_declared": true,
+      "finite_catalog_scope_complete_declared": true,
+      "joint_cartesian_feasibility_declared": true,
+      "observation_bounds_valid_declared": true,
+      "outer_envelopes_valid_declared": true
+    },
+    "declarations_independently_verified": false,
+    "joint_labels": "Each catalog.hypotheses entry has the joint declared label tuple; view id sets and question label_members refer to those same hypothesis ids. Marginal labels are not a Cartesian product.",
+    "joint_physical_feasibility_verified": false,
+    "logical_scope": "Image of a finite exact rectangular compatibility set E with declared L subset E subset U; no undocumented joint nuisance constraints; conditional on all caller declarations",
+    "physical_catalog_complete_verified": false,
+    "physical_certification": false,
+    "provenance": "synthetic finite fixture",
+    "schema": "tlog-finite-inverse-certificate-v1",
+    "scope": "DECLARED_FINITE_RECTANGULAR_CATALOG_ONLY",
+    "scope_description": "model exact Cartesian point support",
+    "support_policy": "Legacy operational support abstention remains; logical projection can be unique before full refinement"
+  },
+  "coordinates": [
+    {
+      "definition": {
+        "backend": "external",
+        "field": null,
+        "id": "x",
+        "kind": "numeric",
+        "level": "micro",
+        "quantity_type": "synthetic",
+        "role": "probe",
+        "scale": "micro",
+        "support": "exact synthetic Cartesian point",
+        "unit": "arb"
+      },
+      "id": "x",
+      "observation": {
+        "available_at_exclusive": 128,
+        "bound": [
+          {
+            "denominator": "10",
+            "numerator": "1"
+          },
+          {
+            "denominator": "10",
+            "numerator": "1"
+          }
+        ],
+        "declared_status": "declared_bound",
+        "independence_declared": false,
+        "provenance": "synthetic known bound",
+        "resolution_declared": true,
+        "status": "DECLARED_BOUND_CONDITIONAL"
+      }
+    },
+    {
+      "definition": {
+        "backend": "external",
+        "field": null,
+        "id": "y",
+        "kind": "numeric",
+        "level": "macro",
+        "quantity_type": "synthetic",
+        "role": "probe",
+        "scale": "macro",
+        "support": "exact synthetic Cartesian point",
+        "unit": "arb"
+      },
+      "id": "y",
+      "observation": {
+        "available_at_exclusive": 128,
+        "bound": [
+          {
+            "denominator": "1",
+            "numerator": "1"
+          },
+          {
+            "denominator": "1",
+            "numerator": "1"
+          }
+        ],
+        "declared_status": "declared_bound",
+        "independence_declared": false,
+        "provenance": "synthetic known bound",
+        "resolution_declared": true,
+        "status": "DECLARED_BOUND_CONDITIONAL"
+      }
+    }
+  ],
+  "cutoff_exclusive": 128,
+  "historical_29_fields_unchanged": true,
+  "historical_classes_unchanged": true,
+  "historical_reference4_unchanged": true,
+  "independence_verified": false,
+  "joint_prediction_dependencies_verified": false,
+  "mc_diagnostic": {
+    "certificate_uses_mc": false,
+    "draws": 1,
+    "exact_catalog_enumerated": true,
+    "exact_catalog_enumerated_meaning": "ALL_IDENTITIES_CHECKED_FOR_DECLARED_UPPER_BOUND_NOT_ALL_ROBUST_REFINED",
+    "method": "DETERMINISTIC_SHA256_PSEUDORANDOM_RANK_WITHOUT_REPLACEMENT",
+    "probability_estimated": false,
+    "sampled_catalog_ids": [
+      "a"
+    ],
+    "seed": 120,
+    "used_to_prune": false,
+    "views": {
+      "all": {
+        "certificate_uses_mc": false,
+        "complete_not_excluded_coverage": false,
+        "computational_scope": "SUBSET_DIAGNOSTIC_NOT_PROBABILITY",
+        "exact_coverage_ratio": {
+          "denominator": 2,
+          "numerator": 1
+        },
+        "exact_not_excluded_count": 2,
+        "exact_not_excluded_ids_scope": "U_UPPER_NOT_NECESSARILY_EXACT_E",
+        "lower_robust_witness_count": 1,
+        "missed_count": 1,
+        "missed_exact_not_excluded_ids": [
+          "b"
+        ],
+        "missed_labels": {
+          "acquisition": [],
+          "mechanism": [
+            "alias"
+          ],
+          "sign": [],
+          "transport": []
+        },
+        "missed_lower_robust_witness_ids": [],
+        "sample_count": 1,
+        "sample_lower_robust_witness_ids": [
+          "a"
+        ],
+        "sample_not_excluded_ids": [
+          "a"
+        ],
+        "sampled_labels": {
+          "acquisition": [
+            "a"
+          ],
+          "mechanism": [
+            "direct"
+          ],
+          "sign": [
+            "+"
+          ],
+          "transport": [
+            "one"
+          ]
+        },
+        "upper_not_excluded_count": 2
+      },
+      "micro": {
+        "certificate_uses_mc": false,
+        "complete_not_excluded_coverage": false,
+        "computational_scope": "SUBSET_DIAGNOSTIC_NOT_PROBABILITY",
+        "exact_coverage_ratio": {
+          "denominator": 2,
+          "numerator": 1
+        },
+        "exact_not_excluded_count": 2,
+        "exact_not_excluded_ids_scope": "U_UPPER_NOT_NECESSARILY_EXACT_E",
+        "lower_robust_witness_count": 1,
+        "missed_count": 1,
+        "missed_exact_not_excluded_ids": [
+          "b"
+        ],
+        "missed_labels": {
+          "acquisition": [],
+          "mechanism": [
+            "alias"
+          ],
+          "sign": [],
+          "transport": []
+        },
+        "missed_lower_robust_witness_ids": [],
+        "sample_count": 1,
+        "sample_lower_robust_witness_ids": [
+          "a"
+        ],
+        "sample_not_excluded_ids": [
+          "a"
+        ],
+        "sampled_labels": {
+          "acquisition": [
+            "a"
+          ],
+          "mechanism": [
+            "direct"
+          ],
+          "sign": [
+            "+"
+          ],
+          "transport": [
+            "one"
+          ]
+        },
+        "upper_not_excluded_count": 2
+      }
+    }
+  },
+  "physical_qualification": "NOT_ESTABLISHED",
+  "posterior_probability": null,
+  "prediction_validated": false,
+  "questions": [
+    "acquisition",
+    "mechanism",
+    "sign",
+    "transport"
+  ],
+  "schema": "tlog-finite-inverse-result-v1",
+  "scope": "CONDITIONAL_LOWER_UPPER_COMPATIBILITY_IN_DECLARED_FINITE_CATALOG",
+  "uncertainty_calibrated": false,
+  "views": {
+    "all": {
+      "all_hypotheses": [
+        {
+          "disjoint_coordinates": [],
+          "id": "a",
+          "outer_disjoint_coordinates": [],
+          "overlap_count": 2,
+          "robust_disjoint_coordinates": [],
+          "status": "COMPATIBLE_ALL_DECLARED_COORDINATES_TESTED",
+          "unresolved_coordinates": []
+        },
+        {
+          "disjoint_coordinates": [],
+          "id": "b",
+          "outer_disjoint_coordinates": [],
+          "overlap_count": 0,
+          "robust_disjoint_coordinates": [],
+          "status": "NOT_EXCLUDED_UNRESOLVED_SUPPORT",
+          "unresolved_coordinates": [
+            {
+              "id": "x",
+              "reason": "OUTER_ENVELOPE_OVERLAP_UNRESOLVED"
+            },
+            {
+              "id": "y",
+              "reason": "OUTER_ENVELOPE_OVERLAP_UNRESOLVED"
+            }
+          ]
+        },
+        {
+          "disjoint_coordinates": [
+            "x"
+          ],
+          "id": "c",
+          "outer_disjoint_coordinates": [],
+          "overlap_count": 0,
+          "robust_disjoint_coordinates": [
+            "x"
+          ],
+          "status": "EXCLUDED_BY_QUALIFIED_DISJOINT_BOUND",
+          "unresolved_coordinates": [
+            {
+              "id": "y",
+              "reason": "PREDICTION_UNRESOLVED"
+            }
+          ]
+        }
+      ],
+      "coordinates": [
+        "y"
+      ],
+      "excluded_ids": [
+        "c"
+      ],
+      "extends": [
+        "micro"
+      ],
+      "finite_set_certificate": {
+        "all_retained_robustly_tested": false,
+        "inclusion_under_declared_guarantees": true,
+        "lower_count": 1,
+        "lower_witness_ids_field": "fully_tested_compatible_ids",
+        "physical_qualification": "NOT_ESTABLISHED",
+        "upper_count": 2,
+        "upper_non_excluded_ids_field": "not_excluded_ids"
+      },
+      "fully_tested_compatible_ids": [
+        "a"
+      ],
+      "id": "all",
+      "included_coordinates": [
+        "x",
+        "y"
+      ],
+      "not_excluded_ids": [
+        "a",
+        "b"
+      ],
+      "physical_qualification": "NOT_ESTABLISHED",
+      "questions": {
+        "acquisition": {
+          "conditional_certificate": {
+            "answer": "a",
+            "causal_certification": false,
+            "conditional_on_declared_finite_rectangular_scope": true,
+            "has_robust_compatible_witness": true,
+            "logical_certificate_enabled": true,
+            "lower_labels": [
+              "a"
+            ],
+            "physical_certification": false,
+            "posterior_probability": null,
+            "status": "CONDITIONAL_UNIQUE_LABEL",
+            "upper_labels": [
+              "a"
+            ]
+          },
+          "label_members": {
+            "a": [
+              "a",
+              "b"
+            ]
+          },
+          "labels": [
+            "a"
+          ],
+          "physical_certification": false,
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        },
+        "mechanism": {
+          "conditional_certificate": {
+            "answer": null,
+            "causal_certification": false,
+            "conditional_on_declared_finite_rectangular_scope": true,
+            "has_robust_compatible_witness": true,
+            "logical_certificate_enabled": true,
+            "lower_labels": [
+              "direct"
+            ],
+            "physical_certification": false,
+            "posterior_probability": null,
+            "status": "CONDITIONAL_LABEL_UNDETERMINED",
+            "upper_labels": [
+              "alias",
+              "direct"
+            ]
+          },
+          "label_members": {
+            "alias": [
+              "b"
+            ],
+            "direct": [
+              "a"
+            ]
+          },
+          "labels": [
+            "alias",
+            "direct"
+          ],
+          "physical_certification": false,
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        },
+        "sign": {
+          "conditional_certificate": {
+            "answer": "+",
+            "causal_certification": false,
+            "conditional_on_declared_finite_rectangular_scope": true,
+            "has_robust_compatible_witness": true,
+            "logical_certificate_enabled": true,
+            "lower_labels": [
+              "+"
+            ],
+            "physical_certification": false,
+            "posterior_probability": null,
+            "status": "CONDITIONAL_UNIQUE_LABEL",
+            "upper_labels": [
+              "+"
+            ]
+          },
+          "label_members": {
+            "+": [
+              "a",
+              "b"
+            ]
+          },
+          "labels": [
+            "+"
+          ],
+          "physical_certification": false,
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        },
+        "transport": {
+          "conditional_certificate": {
+            "answer": "one",
+            "causal_certification": false,
+            "conditional_on_declared_finite_rectangular_scope": true,
+            "has_robust_compatible_witness": true,
+            "logical_certificate_enabled": true,
+            "lower_labels": [
+              "one"
+            ],
+            "physical_certification": false,
+            "posterior_probability": null,
+            "status": "CONDITIONAL_UNIQUE_LABEL",
+            "upper_labels": [
+              "one"
+            ]
+          },
+          "label_members": {
+            "one": [
+              "a",
+              "b"
+            ]
+          },
+          "labels": [
+            "one"
+          ],
+          "physical_certification": false,
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        }
+      },
+      "status": "ABSTAIN_INCOMPLETE_SUPPORT",
+      "unresolved_not_excluded_ids": [
+        "b"
+      ]
+    },
+    "micro": {
+      "all_hypotheses": [
+        {
+          "disjoint_coordinates": [],
+          "id": "a",
+          "outer_disjoint_coordinates": [],
+          "overlap_count": 1,
+          "robust_disjoint_coordinates": [],
+          "status": "COMPATIBLE_ALL_DECLARED_COORDINATES_TESTED",
+          "unresolved_coordinates": []
+        },
+        {
+          "disjoint_coordinates": [],
+          "id": "b",
+          "outer_disjoint_coordinates": [],
+          "overlap_count": 0,
+          "robust_disjoint_coordinates": [],
+          "status": "NOT_EXCLUDED_UNRESOLVED_SUPPORT",
+          "unresolved_coordinates": [
+            {
+              "id": "x",
+              "reason": "OUTER_ENVELOPE_OVERLAP_UNRESOLVED"
+            }
+          ]
+        },
+        {
+          "disjoint_coordinates": [
+            "x"
+          ],
+          "id": "c",
+          "outer_disjoint_coordinates": [],
+          "overlap_count": 0,
+          "robust_disjoint_coordinates": [
+            "x"
+          ],
+          "status": "EXCLUDED_BY_QUALIFIED_DISJOINT_BOUND",
+          "unresolved_coordinates": []
+        }
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "excluded_ids": [
+        "c"
+      ],
+      "extends": [],
+      "finite_set_certificate": {
+        "all_retained_robustly_tested": false,
+        "inclusion_under_declared_guarantees": true,
+        "lower_count": 1,
+        "lower_witness_ids_field": "fully_tested_compatible_ids",
+        "physical_qualification": "NOT_ESTABLISHED",
+        "upper_count": 2,
+        "upper_non_excluded_ids_field": "not_excluded_ids"
+      },
+      "fully_tested_compatible_ids": [
+        "a"
+      ],
+      "id": "micro",
+      "included_coordinates": [
+        "x"
+      ],
+      "not_excluded_ids": [
+        "a",
+        "b"
+      ],
+      "physical_qualification": "NOT_ESTABLISHED",
+      "questions": {
+        "acquisition": {
+          "conditional_certificate": {
+            "answer": "a",
+            "causal_certification": false,
+            "conditional_on_declared_finite_rectangular_scope": true,
+            "has_robust_compatible_witness": true,
+            "logical_certificate_enabled": true,
+            "lower_labels": [
+              "a"
+            ],
+            "physical_certification": false,
+            "posterior_probability": null,
+            "status": "CONDITIONAL_UNIQUE_LABEL",
+            "upper_labels": [
+              "a"
+            ]
+          },
+          "label_members": {
+            "a": [
+              "a",
+              "b"
+            ]
+          },
+          "labels": [
+            "a"
+          ],
+          "physical_certification": false,
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        },
+        "mechanism": {
+          "conditional_certificate": {
+            "answer": null,
+            "causal_certification": false,
+            "conditional_on_declared_finite_rectangular_scope": true,
+            "has_robust_compatible_witness": true,
+            "logical_certificate_enabled": true,
+            "lower_labels": [
+              "direct"
+            ],
+            "physical_certification": false,
+            "posterior_probability": null,
+            "status": "CONDITIONAL_LABEL_UNDETERMINED",
+            "upper_labels": [
+              "alias",
+              "direct"
+            ]
+          },
+          "label_members": {
+            "alias": [
+              "b"
+            ],
+            "direct": [
+              "a"
+            ]
+          },
+          "labels": [
+            "alias",
+            "direct"
+          ],
+          "physical_certification": false,
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        },
+        "sign": {
+          "conditional_certificate": {
+            "answer": "+",
+            "causal_certification": false,
+            "conditional_on_declared_finite_rectangular_scope": true,
+            "has_robust_compatible_witness": true,
+            "logical_certificate_enabled": true,
+            "lower_labels": [
+              "+"
+            ],
+            "physical_certification": false,
+            "posterior_probability": null,
+            "status": "CONDITIONAL_UNIQUE_LABEL",
+            "upper_labels": [
+              "+"
+            ]
+          },
+          "label_members": {
+            "+": [
+              "a",
+              "b"
+            ]
+          },
+          "labels": [
+            "+"
+          ],
+          "physical_certification": false,
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        },
+        "transport": {
+          "conditional_certificate": {
+            "answer": "one",
+            "causal_certification": false,
+            "conditional_on_declared_finite_rectangular_scope": true,
+            "has_robust_compatible_witness": true,
+            "logical_certificate_enabled": true,
+            "lower_labels": [
+              "one"
+            ],
+            "physical_certification": false,
+            "posterior_probability": null,
+            "status": "CONDITIONAL_UNIQUE_LABEL",
+            "upper_labels": [
+              "one"
+            ]
+          },
+          "label_members": {
+            "one": [
+              "a",
+              "b"
+            ]
+          },
+          "labels": [
+            "one"
+          ],
+          "physical_certification": false,
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        }
+      },
+      "status": "ABSTAIN_INCOMPLETE_SUPPORT",
+      "unresolved_not_excluded_ids": [
+        "b"
+      ]
+    }
+  }
+}
