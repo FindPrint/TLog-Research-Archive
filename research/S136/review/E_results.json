@@ -1,0 +1,90 @@
+{
+  "candidate_sha256": "0189a2c4f93efe2ed1ce68ec3e2c4509587d29de407d9815fea5dcf1e51c3001",
+  "cases": {
+    "candidate_legacy": {
+      "raw_sha256": "76125489da99a55680eb5851d6fdfa5f798a71cf2174b72206d66446c1d59485",
+      "returncode": 0
+    },
+    "different_ids": {
+      "raw_sha256": "0ef8ff10d34db0944439b2649e1750505eb2dfca9ef46a654ac8a6fb448bae1e",
+      "returncode": 0
+    },
+    "direct_scale_1e+180": {
+      "actual": 2.110752845340235e+180,
+      "expected": 2.110752845340235e+180,
+      "scope": "direct projection; not a physical proof"
+    },
+    "direct_scale_1e-180": {
+      "actual": 2.110752845340235e-180,
+      "expected": 2.110752845340235e-180,
+      "scope": "direct projection; not a physical proof"
+    },
+    "duplicate_id": {
+      "raw_sha256": "3bae5a521f75e5b468381ff62f3f774b251aa62930cf1c4483825951188ae3c1",
+      "returncode": 0
+    },
+    "future_declaration": {
+      "raw_sha256": "f6ef063d0894c8f8f430aa36f3da646d9a6a88850a8e6dadbb4947c6210c17e2",
+      "returncode": 0
+    },
+    "future_id_suffix": {
+      "raw_sha256": "dc9d265856644dab4567380a6a725eea6d3a825f73e97d952252e6c37518a81f",
+      "returncode": 0
+    },
+    "future_value": {
+      "raw_sha256": "a593fcb0b12ed8aac9aaf96f0fb1cea71fa8265bb59efd1f414aca2ba2e7483c",
+      "returncode": 0
+    },
+    "illconditioned": {
+      "raw_sha256": "5b14e99ab59e791a3e45c5ab0b5aa4cbca2ec3474123722c1bd5c8cb7aafeedd",
+      "returncode": 0
+    },
+    "indefinite": {
+      "raw_sha256": "a068b6ac3fc0dae9f17a5d2802fb8cd01dfc7c94da538b25cb8eb0d8746d349c",
+      "returncode": 0
+    },
+    "main": {
+      "raw_sha256": "dc9d265856644dab4567380a6a725eea6d3a825f73e97d952252e6c37518a81f",
+      "returncode": 0
+    },
+    "malformed_prefix_id": {
+      "returncode": 2
+    },
+    "mixed_units": {
+      "raw_sha256": "a2fdb361d5f45280447bd04fe82bdcef66bb807c949fc5bc1e8bea056e501a5f",
+      "returncode": 0
+    },
+    "negative_D": {
+      "returncode": 2
+    },
+    "negative_r": {
+      "returncode": 2
+    },
+    "parent_legacy": {
+      "raw_sha256": "789d230741bca9df8e99d3d3551371a761cd8798e7f9e4350e01c03e773c276b",
+      "returncode": 0
+    },
+    "row_permutation": {
+      "raw_sha256": "b0cf68bf33ac6d66f582086bdf8ab674252171a0968fce6b81c654d2b8381710",
+      "returncode": 0
+    },
+    "singular": {
+      "raw_sha256": "38842c4b9435a1a1dd5c80fefc4f4f184d71c4a047f89c04f07091d708019eea",
+      "returncode": 0
+    },
+    "unknown_id": {
+      "raw_sha256": "637c1d0e87a2d31f8946107fe47198fbb13b76869d8bfc5265833ad6e4372611",
+      "returncode": 0
+    },
+    "unknown_radius": {
+      "raw_sha256": "a0fa16ee42f08744c16eea44e153e40fd789aefad202886328bd7b45311b80f6",
+      "returncode": 0
+    },
+    "window_mismatch": {
+      "raw_sha256": "0489ff4ca08dd597748264f3f79cc9f7697dbc6f97092fa6e4b5f92c879c1768",
+      "returncode": 0
+    }
+  },
+  "checks": 80,
+  "scope": "Actual --h8 CLI tests plus direct projection for extreme represented scales; legacy numeric output compared excluding only version label and opt-in additions. No physical judgment."
+}

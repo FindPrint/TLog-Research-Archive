@@ -1,7 +1,9 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.7 (S134, alignement métrologique optionnel, non promue physiquement). Dernière campagne calculée : S135 (géométrie intrinsèque et cadre d’observation). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.8 (S136, métrologie orientée par la question, non promue physiquement). Dernière campagne calculée : S136 (métrologie orientée par la question et acquisition). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
-**V3.6.7 candidate logicielle actuelle (S134) :** [Télécharger le .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s134-metrology-alignment-evidence/TLog_V3_6_7_Universel_Candidate.py) · [Rapport S134](research/S134/README_S134.md).
+**V3.6.8 candidate logicielle actuelle (S136) :** [Télécharger le .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s136-question-driven-metrology-evidence/TLog_V3_6_8_Universel_Candidate.py) · [Rapport S136](research/S136/README_S136.md).
+
+**V3.6.7 candidate historique (S134) :** [Télécharger le .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s134-metrology-alignment-evidence/TLog_V3_6_7_Universel_Candidate.py) · [Rapport S134](research/S134/README_S134.md).
 
 **V3.6.6 candidate historique (S132) :** [Télécharger le .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s132-conditional-reference-atlas-evidence/TLog_V3_6_6_Universel_Candidate.py) · [Rapport S132](research/S132/README_S132.md).
 
@@ -20,6 +22,10 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S136 — Métrologie orientée par la question et acquisition
+
+S136 démontre conditionnellement que plusieurs profils D peuvent partager une même tension intégrée et qu'une courte courbe n'identifie pas toutes les questions. Les acquisitions complémentaires et le retrait des flux redondants dépendent de l'objectif et du contrat ; le MC ne gagne pas globalement. Les gains des familles ne se confirment pas sur un nouveau banc thermique. V3.6.8 candidate ajoute appariement stable des points, métriques déclarées, diagnostics de résolution et références conditionnelles par question ; 408/408 complets, 359/359 unifiés. Théorie et 29 champs intacts. [Rapport S136](research/S136/README_S136.md) · [Archives](research/S136/ASSETS.md).
 
 ## S135 — Géométrie intrinsèque et cadre d’observation
 

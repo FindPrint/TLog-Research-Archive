@@ -1,0 +1,278 @@
+{
+  "checks": 7576,
+  "decimal_disagreements": [],
+  "scope": "Independent Python integer arithmetic and Decimal distances/interval tests; native values counted by exported availability, not recomputed. No universal floating or physical inference.",
+  "source_sha256": "e16ab34d71b191780ee1b275ad5860e567f97cc6f397680ba6b1b5c56dd3270a",
+  "summary": {
+    "48|12": {
+      "grid_exact_ties": 5,
+      "hidden": {
+        "id_false": 8,
+        "radii_cover": 367,
+        "ratio_cover": 925,
+        "ratio_eligible": 1514,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 1514,
+        "strict_certified": 1503,
+        "strict_false": 1,
+        "true_exact_ties": 1
+      },
+      "n": 1536,
+      "native_available": 32,
+      "nominal": {
+        "id_false": 0,
+        "radii_cover": 1536,
+        "ratio_cover": 1514,
+        "ratio_eligible": 1514,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 1514,
+        "strict_certified": 1503,
+        "strict_false": 0,
+        "true_exact_ties": 0
+      }
+    },
+    "48|16": {
+      "grid_exact_ties": 0,
+      "hidden": {
+        "id_false": 1,
+        "radii_cover": 380,
+        "ratio_cover": 910,
+        "ratio_eligible": 1536,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 1536,
+        "strict_certified": 1536,
+        "strict_false": 0,
+        "true_exact_ties": 0
+      },
+      "n": 1536,
+      "native_available": 32,
+      "nominal": {
+        "id_false": 0,
+        "radii_cover": 1536,
+        "ratio_cover": 1536,
+        "ratio_eligible": 1536,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 1536,
+        "strict_certified": 1536,
+        "strict_false": 0,
+        "true_exact_ties": 0
+      }
+    },
+    "48|3": {
+      "grid_exact_ties": 655,
+      "hidden": {
+        "id_false": 0,
+        "radii_cover": 1235,
+        "ratio_cover": 577,
+        "ratio_eligible": 577,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 577,
+        "strict_certified": 0,
+        "strict_false": 0,
+        "true_exact_ties": 1
+      },
+      "n": 1536,
+      "native_available": 16,
+      "nominal": {
+        "id_false": 0,
+        "radii_cover": 1536,
+        "ratio_cover": 577,
+        "ratio_eligible": 577,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 577,
+        "strict_certified": 0,
+        "strict_false": 0,
+        "true_exact_ties": 0
+      }
+    },
+    "48|6": {
+      "grid_exact_ties": 189,
+      "hidden": {
+        "id_false": 52,
+        "radii_cover": 643,
+        "ratio_cover": 941,
+        "ratio_eligible": 1177,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 1177,
+        "strict_certified": 494,
+        "strict_false": 0,
+        "true_exact_ties": 1
+      },
+      "n": 1536,
+      "native_available": 24,
+      "nominal": {
+        "id_false": 0,
+        "radii_cover": 1536,
+        "ratio_cover": 1177,
+        "ratio_eligible": 1177,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 1177,
+        "strict_certified": 494,
+        "strict_false": 0,
+        "true_exact_ties": 0
+      }
+    },
+    "48|9": {
+      "grid_exact_ties": 33,
+      "hidden": {
+        "id_false": 37,
+        "radii_cover": 385,
+        "ratio_cover": 938,
+        "ratio_eligible": 1461,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 1461,
+        "strict_certified": 1294,
+        "strict_false": 0,
+        "true_exact_ties": 0
+      },
+      "n": 1536,
+      "native_available": 32,
+      "nominal": {
+        "id_false": 0,
+        "radii_cover": 1536,
+        "ratio_cover": 1461,
+        "ratio_eligible": 1461,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 1461,
+        "strict_certified": 1294,
+        "strict_false": 0,
+        "true_exact_ties": 0
+      }
+    },
+    "96|12": {
+      "grid_exact_ties": 19,
+      "hidden": {
+        "id_false": 31,
+        "radii_cover": 722,
+        "ratio_cover": 1821,
+        "ratio_eligible": 3008,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 3008,
+        "strict_certified": 2951,
+        "strict_false": 0,
+        "true_exact_ties": 0
+      },
+      "n": 3072,
+      "native_available": 32,
+      "nominal": {
+        "id_false": 0,
+        "radii_cover": 3072,
+        "ratio_cover": 3008,
+        "ratio_eligible": 3008,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 3008,
+        "strict_certified": 2951,
+        "strict_false": 0,
+        "true_exact_ties": 2
+      }
+    },
+    "96|16": {
+      "grid_exact_ties": 2,
+      "hidden": {
+        "id_false": 0,
+        "radii_cover": 815,
+        "ratio_cover": 1817,
+        "ratio_eligible": 3064,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 3064,
+        "strict_certified": 3060,
+        "strict_false": 2,
+        "true_exact_ties": 2
+      },
+      "n": 3072,
+      "native_available": 32,
+      "nominal": {
+        "id_false": 0,
+        "radii_cover": 3072,
+        "ratio_cover": 3064,
+        "ratio_eligible": 3064,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 3064,
+        "strict_certified": 3060,
+        "strict_false": 0,
+        "true_exact_ties": 2
+      }
+    },
+    "96|3": {
+      "grid_exact_ties": 1467,
+      "hidden": {
+        "id_false": 0,
+        "radii_cover": 2724,
+        "ratio_cover": 952,
+        "ratio_eligible": 952,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 952,
+        "strict_certified": 0,
+        "strict_false": 0,
+        "true_exact_ties": 3
+      },
+      "n": 3072,
+      "native_available": 16,
+      "nominal": {
+        "id_false": 0,
+        "radii_cover": 3072,
+        "ratio_cover": 952,
+        "ratio_eligible": 952,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 952,
+        "strict_certified": 0,
+        "strict_false": 0,
+        "true_exact_ties": 2
+      }
+    },
+    "96|6": {
+      "grid_exact_ties": 524,
+      "hidden": {
+        "id_false": 92,
+        "radii_cover": 1646,
+        "ratio_cover": 1893,
+        "ratio_eligible": 2190,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 2190,
+        "strict_certified": 777,
+        "strict_false": 0,
+        "true_exact_ties": 3
+      },
+      "n": 3072,
+      "native_available": 24,
+      "nominal": {
+        "id_false": 0,
+        "radii_cover": 3072,
+        "ratio_cover": 2190,
+        "ratio_eligible": 2190,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 2190,
+        "strict_certified": 777,
+        "strict_false": 0,
+        "true_exact_ties": 2
+      }
+    },
+    "96|9": {
+      "grid_exact_ties": 121,
+      "hidden": {
+        "id_false": 91,
+        "radii_cover": 889,
+        "ratio_cover": 1825,
+        "ratio_eligible": 2745,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 2745,
+        "strict_certified": 2378,
+        "strict_false": 0,
+        "true_exact_ties": 2
+      },
+      "n": 3072,
+      "native_available": 32,
+      "nominal": {
+        "id_false": 0,
+        "radii_cover": 3072,
+        "ratio_cover": 2745,
+        "ratio_eligible": 2745,
+        "ratio_false_undefined": 0,
+        "ratio_joint": 2745,
+        "strict_certified": 2378,
+        "strict_false": 0,
+        "true_exact_ties": 2
+      }
+    }
+  }
+}

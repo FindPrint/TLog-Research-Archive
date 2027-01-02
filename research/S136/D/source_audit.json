@@ -1,0 +1,19 @@
+{
+  "assertions": 420,
+  "counts": {
+    "CAL_qualified": 28,
+    "CAL_requested": 28,
+    "DEV_qualified": 83,
+    "DEV_requested": 83,
+    "HELD_qualified": 28,
+    "HELD_requested": 28,
+    "ambient_equal_target_rows": 2,
+    "identical_predictor_prefix_pairs": 0,
+    "identical_raw_file_pairs": 0,
+    "pilot": 1,
+    "qualified_rows": 34901,
+    "records": 140,
+    "rows": 35149
+  },
+  "scope": "all numeric records read after frozen protocol; raw target only used for outcome/identity diagnostics; no derived target quantities parsed"
+}

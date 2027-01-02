@@ -1,0 +1,151 @@
+{
+  "archives": [
+    {
+      "archive": "S136_A_Variable_D_Acquisition_Private.zip",
+      "bytes": 659664,
+      "manifests": [
+        {
+          "covered": 15,
+          "member": "ARCHIVE_SHA256SUMS.txt"
+        },
+        {
+          "covered": 10,
+          "member": "public/SHA256SUMS.txt"
+        }
+      ],
+      "members": 16,
+      "scope": "synthetic and software evidence",
+      "sha256": "f6a30ea09fe0d23199072ae432fb166f56658ad102949c6cc02e7af604538ac5"
+    },
+    {
+      "archive": "S136_A_Variable_D_Acquisition_Public.zip",
+      "bytes": 339496,
+      "manifests": [
+        {
+          "covered": 11,
+          "member": "ARCHIVE_SHA256SUMS.txt"
+        },
+        {
+          "covered": 10,
+          "member": "public/SHA256SUMS.txt"
+        }
+      ],
+      "members": 12,
+      "scope": "synthetic and software evidence",
+      "sha256": "d0261963c86314ba61f86ca1be36a989b08caddee4ee7ccb5954ca80d9fea14c"
+    },
+    {
+      "archive": "S136_B_Conditional_Family_Selection_Private.zip",
+      "bytes": 2043371,
+      "manifests": [
+        {
+          "covered": 16,
+          "member": "SHA256SUMS"
+        }
+      ],
+      "members": 17,
+      "scope": "synthetic and software evidence",
+      "sha256": "c9058953ec8e7aa08657ff0142ea1e4adfafc4aa1010afb018df04f532aac0ea"
+    },
+    {
+      "archive": "S136_B_Conditional_Family_Selection_Public.zip",
+      "bytes": 58590,
+      "manifests": [
+        {
+          "covered": 13,
+          "member": "SHA256SUMS"
+        }
+      ],
+      "members": 14,
+      "scope": "synthetic and software evidence",
+      "sha256": "fe72776d3e757b39d55ad30de160b2967d0e83d5bd87213c091dd3073a1e7404"
+    },
+    {
+      "archive": "S136_C_Question_Driven_Acquisition_Private.zip",
+      "bytes": 7649924,
+      "manifests": [
+        {
+          "covered": 22,
+          "member": "public/SHA256SUMS.txt"
+        },
+        {
+          "covered": 9,
+          "member": "private/SHA256SUMS.txt"
+        }
+      ],
+      "members": 33,
+      "scope": "synthetic and software evidence",
+      "sha256": "b3be347886fb29466c296f7bf30affa3819ab23c84169de9516307432490eb0d"
+    },
+    {
+      "archive": "S136_C_Question_Driven_Acquisition_Public.zip",
+      "bytes": 3677097,
+      "manifests": [
+        {
+          "covered": 22,
+          "member": "public/SHA256SUMS.txt"
+        }
+      ],
+      "members": 23,
+      "scope": "synthetic and software evidence",
+      "sha256": "aa2d5384cc22c76e400ce6fb10729c561cfa2b4708e35056136efad38ab732f9"
+    },
+    {
+      "archive": "S136_D_private.zip",
+      "bytes": 28771,
+      "manifests": [
+        {
+          "covered": 14,
+          "member": "SHA256SUMS"
+        }
+      ],
+      "members": 15,
+      "scope": "third-party source not included; aggregate/code/provenance only",
+      "sha256": "09e3f6167e3efd024075182ab171ce966b25eaab88967992598dc461e8820143"
+    },
+    {
+      "archive": "S136_D_public.zip",
+      "bytes": 28771,
+      "manifests": [
+        {
+          "covered": 14,
+          "member": "SHA256SUMS"
+        }
+      ],
+      "members": 15,
+      "scope": "third-party source not included; aggregate/code/provenance only",
+      "sha256": "09e3f6167e3efd024075182ab171ce966b25eaab88967992598dc461e8820143"
+    },
+    {
+      "archive": "S136_E_Paired_Geometry_Private.zip",
+      "bytes": 1756503,
+      "manifests": [
+        {
+          "covered": 64,
+          "member": "SHA256SUMS.txt"
+        },
+        {
+          "covered": 18,
+          "member": "public/SHA256SUMS.txt"
+        }
+      ],
+      "members": 65,
+      "scope": "synthetic and software evidence",
+      "sha256": "8600afae4c2b3749c82235a959dd56883552dd1a4c265096a2ed8eb35fb53b46"
+    },
+    {
+      "archive": "S136_E_Paired_Geometry_Public.zip",
+      "bytes": 475220,
+      "manifests": [
+        {
+          "covered": 18,
+          "member": "SHA256SUMS.txt"
+        }
+      ],
+      "members": 19,
+      "scope": "synthetic and software evidence",
+      "sha256": "c6b82b08dd9e6cafc8e01637b3e5c70cca70dcd556767ce02fc39989478e9890"
+    }
+  ],
+  "checks": 1226
+}
