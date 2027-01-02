@@ -1,0 +1,33 @@
+{
+  "archives": {
+    "S120_B_Conditional_Prefix_Network_Public.zip": {
+      "members": 7,
+      "sha256": "f2d630e7d352598cf8f5a600dcd66ed136dc203a3fb51e32a8c432cae152e202"
+    },
+    "S120_C_Acquisition_Public.zip": {
+      "members": 21,
+      "sha256": "9d4728322f527ab98790c178bbe5efd0c93c81390bdedfb24def559a03477a1f"
+    },
+    "S120_D_Fractional_Diffusion_Public.zip": {
+      "members": 28,
+      "sha256": "2528da9b2bff635ebea73dccc04f5885963f598e1c806b611890c43fe4d487f0"
+    }
+  },
+  "checks": {
+    "B_identity_families": 3,
+    "B_raw_alias": 60,
+    "B_view_alias": 240,
+    "C_projection_counts": 3072,
+    "C_row": 9216,
+    "C_summary_groups": 384,
+    "D_fixed_reference_averages": 18,
+    "D_held_direct_scores": 60,
+    "D_mean_values": 300
+  },
+  "claims": {
+    "new_real_data": false,
+    "physical_causal_certification": false,
+    "universal_reference4": false
+  },
+  "core_sha256": "4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a"
+}

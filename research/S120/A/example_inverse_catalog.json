@@ -1,0 +1,301 @@
+{
+  "acquisition_candidates": [
+    "p"
+  ],
+  "catalog": {
+    "available_at_exclusive": 4,
+    "frozen_before_observation_declared": true,
+    "hypotheses": [
+      {
+        "id": "alias-A",
+        "labels": {
+          "acquisition": "A1",
+          "mechanism": "M1",
+          "transport": "T1"
+        },
+        "predictions": {
+          "d": {
+            "bounds": [
+              1,
+              1
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          },
+          "p": {
+            "bounds": [
+              0,
+              1
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          },
+          "q": {
+            "bounds": [
+              2,
+              2
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          },
+          "r": {
+            "bounds": [
+              0,
+              0
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "alias-B",
+        "labels": {
+          "acquisition": "A2",
+          "mechanism": "M2",
+          "transport": "T1"
+        },
+        "predictions": {
+          "d": {
+            "bounds": [
+              1,
+              1
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          },
+          "p": {
+            "bounds": [
+              2,
+              3
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          },
+          "q": {
+            "bounds": [
+              2,
+              2
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          },
+          "r": {
+            "bounds": [
+              0,
+              0
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "other",
+        "labels": {
+          "acquisition": "A3",
+          "mechanism": "M3",
+          "transport": "T2"
+        },
+        "predictions": {
+          "d": {
+            "bounds": [
+              3,
+              4
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          },
+          "q": {
+            "bounds": [
+              2,
+              2
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          },
+          "r": {
+            "bounds": [
+              0,
+              0
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          }
+        }
+      },
+      {
+        "id": "unresolved",
+        "labels": {
+          "acquisition": "A3",
+          "mechanism": "M4",
+          "transport": "T2"
+        },
+        "predictions": {
+          "d": {
+            "bounds": [
+              1,
+              1
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          },
+          "q": {
+            "bounds": [
+              2,
+              2
+            ],
+            "provenance": "fixture",
+            "status": "declared_bound"
+          },
+          "r": {
+            "provenance": "fixture no bound",
+            "status": "not_established"
+          }
+        }
+      }
+    ],
+    "id": "fixture",
+    "provenance": "explicit finite synthetic grid"
+  },
+  "coordinates": [
+    {
+      "backend": "external",
+      "field": null,
+      "id": "d",
+      "kind": "numeric",
+      "level": "micro",
+      "quantity_type": "declared fixture",
+      "role": "probe",
+      "scale": "declared micro",
+      "support": "synthetic reference support",
+      "unit": "arb"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "q",
+      "kind": "numeric",
+      "level": "meso",
+      "quantity_type": "declared fixture",
+      "role": "probe",
+      "scale": "declared meso",
+      "support": "synthetic reference support",
+      "unit": "arb"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "r",
+      "kind": "numeric",
+      "level": "macro",
+      "quantity_type": "declared fixture",
+      "role": "probe",
+      "scale": "declared macro",
+      "support": "synthetic reference support",
+      "unit": "arb"
+    },
+    {
+      "backend": "external",
+      "field": null,
+      "id": "p",
+      "kind": "numeric",
+      "level": "future",
+      "quantity_type": "declared fixture",
+      "role": "probe",
+      "scale": "declared future",
+      "support": "synthetic reference support",
+      "unit": "arb"
+    }
+  ],
+  "cutoff_exclusive": 128,
+  "mc": {
+    "draws": 1,
+    "seed": 17
+  },
+  "observations": {
+    "d": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        "1",
+        "1"
+      ],
+      "independence_declared": false,
+      "provenance": "fixture",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "p": {
+      "available_at_exclusive": 129,
+      "bounds": {
+        "not": "decoded"
+      },
+      "independence_declared": false,
+      "provenance": "fixture",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "q": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        2,
+        2
+      ],
+      "independence_declared": false,
+      "provenance": "fixture",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    },
+    "r": {
+      "available_at_exclusive": 128,
+      "bounds": [
+        0,
+        0
+      ],
+      "independence_declared": false,
+      "provenance": "fixture",
+      "resolution_declared": true,
+      "status": "declared_bound"
+    }
+  },
+  "questions": [
+    "mechanism",
+    "transport",
+    "acquisition"
+  ],
+  "schema": "tlog-finite-inverse-v1",
+  "views": [
+    {
+      "coordinates": [
+        "d"
+      ],
+      "extends": [],
+      "id": "micro"
+    },
+    {
+      "coordinates": [
+        "q"
+      ],
+      "extends": [
+        "micro"
+      ],
+      "id": "meso"
+    },
+    {
+      "coordinates": [
+        "r"
+      ],
+      "extends": [
+        "meso"
+      ],
+      "id": "macro"
+    },
+    {
+      "coordinates": [
+        "r"
+      ],
+      "extends": [],
+      "id": "macro_only"
+    }
+  ]
+}

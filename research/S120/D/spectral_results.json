@@ -1,0 +1,2282 @@
+{
+  "checks": 13,
+  "conditional_spectral_identity": "d_s=2D/z implies reference2(sync) and4(async) for the declared return law; finite-scale estimate may differ",
+  "conditions": {
+    "D1_z1.25": {
+      "declared_asymptotic_spectral_d": 1.6,
+      "empirical_d_s_DEV": null,
+      "empirical_d_s_qualified": false,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        88,
+        33,
+        8,
+        4,
+        1
+      ],
+      "finite_scale_d_s_from_independent_kernel": 1.602299282717477,
+      "held_kernel_logMAE": [
+        0.005907631721686957,
+        0.06948466514244078
+      ],
+      "independent_geometry_transport_spectral_plugin": 1.6728874184208653,
+      "kernel_expected_counts": [
+        [
+          2.07533284607832,
+          17.985441281099376
+        ],
+        [
+          2.736708668458094,
+          81.26477609087188
+        ],
+        [
+          3.617665445958824,
+          409.84585257884663
+        ],
+        [
+          4.782906436649793,
+          2137.035712879405
+        ],
+        [
+          6.321389372174953,
+          11243.918241652871
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        0.04577183870033036,
+        0.015055646488284431,
+        0.004964986438186523,
+        0.001637780114513451,
+        0.0005402639946118517
+      ],
+      "median_transport_z_DEV": 1.1955377140010504,
+      "original_quadrature_qualified": false,
+      "secondary_spectral_fits": {
+        "O_async": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.0291842889849101,
+            "exponent": 1.1988503586412615,
+            "spectral_dimension": 1.602299282717477,
+            "spectral_reference": 4
+          }
+        },
+        "S_sync": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.16592606100379348,
+            "exponent": 0.19885035864126155,
+            "spectral_dimension": 1.602299282717477,
+            "spectral_reference": 2
+          }
+        }
+      },
+      "standardized_deviations": {
+        "DEV": [
+          [
+            2.6853262779252467,
+            4.081076883877443
+          ],
+          [
+            2.0206508069526734,
+            1.595316098401766
+          ],
+          [
+            2.306877650428868,
+            1.3874547965531963
+          ],
+          [
+            1.7907373466987788,
+            0.6529312609626007
+          ],
+          [
+            1.6465030421163798,
+            3.627864555299043
+          ]
+        ],
+        "HELD": [
+          [
+            1.2736214423986723,
+            -1.119618107579838
+          ],
+          [
+            0.5657007229243121,
+            -0.1959233661948286
+          ],
+          [
+            0.1132703807666554,
+            1.147063129387555
+          ],
+          [
+            -0.18814622126469688,
+            1.6311995858556103
+          ],
+          [
+            -0.062034768423953196,
+            0.6492038662597448
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 2.8625822524231666e-14
+    },
+    "D1_z1.5": {
+      "accepted_original_vs_transformed_relative_difference": 6.160497103051618e-10,
+      "declared_asymptotic_spectral_d": 1.3333333333333333,
+      "empirical_d_s_DEV": 1.1551700603060755,
+      "empirical_d_s_qualified": true,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        124,
+        56,
+        25,
+        8,
+        2
+      ],
+      "finite_scale_d_s_from_independent_kernel": 1.3366370997034025,
+      "held_kernel_logMAE": [
+        0.03919909976626057,
+        0.03588664518706608
+      ],
+      "independent_geometry_transport_spectral_plugin": 1.3502198590705463,
+      "kernel_expected_counts": [
+        [
+          2.3677519282343518,
+          23.361787920092887
+        ],
+        [
+          3.493340453799257,
+          128.2431946771009
+        ],
+        [
+          5.293257110328395,
+          782.897693562669
+        ],
+        [
+          8.15588177080639,
+          4921.986965359677
+        ],
+        [
+          12.702219804756576,
+          31175.741441509497
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        0.06430165095848592,
+        0.02541702706920742,
+        0.0100806004830715,
+        0.0040001059004803365,
+        0.001587419152806556
+      ],
+      "median_transport_z_DEV": 1.4812402488115854,
+      "original_quadrature_qualified": true,
+      "secondary_spectral_fits": {
+        "O_async": {
+          "empirical_return_d_s": {
+            "HELD_log_MAE": 0.26363458847827115,
+            "exponent": 1.4224149698469621,
+            "spectral_dimension": 1.1551700603060755,
+            "spectral_reference": 4
+          },
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.08553363656911817,
+            "exponent": 1.3316814501482988,
+            "spectral_dimension": 1.3366370997034025,
+            "spectral_reference": 4
+          }
+        },
+        "S_sync": {
+          "empirical_return_d_s": {
+            "HELD_log_MAE": 0.1949357035496655,
+            "exponent": 0.42241496984696225,
+            "spectral_dimension": 1.1551700603060755,
+            "spectral_reference": 2
+          },
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.08174394500567872,
+            "exponent": 0.33168145014829875,
+            "spectral_dimension": 1.3366370997034025,
+            "spectral_reference": 2
+          }
+        }
+      },
+      "standardized_deviations": {
+        "DEV": [
+          [
+            0.04188313453125312,
+            0.08843913524970766
+          ],
+          [
+            -1.067599780427247,
+            -0.2235006359262049
+          ],
+          [
+            0.6884413588118948,
+            0.7037647614545811
+          ],
+          [
+            2.357351326737626,
+            2.220439648889538
+          ],
+          [
+            1.419592421459458,
+            2.9031717249749334
+          ]
+        ],
+        "HELD": [
+          [
+            -0.46773160567771693,
+            -1.9098565197136954
+          ],
+          [
+            -2.8085890813604806,
+            -4.418953219346863
+          ],
+          [
+            -1.2982045205948916,
+            -0.9438591469700722
+          ],
+          [
+            -0.7172076104473991,
+            -1.356118472981845
+          ],
+          [
+            -0.8294479004799643,
+            0.10417457847447743
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 1.755532756896909e-14
+    },
+    "D1_z2": {
+      "accepted_original_vs_transformed_relative_difference": 1.2547787178168751e-12,
+      "declared_asymptotic_spectral_d": 1.0,
+      "empirical_d_s_DEV": 1.0995356735509145,
+      "empirical_d_s_qualified": true,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        225,
+        117,
+        49,
+        24,
+        15
+      ],
+      "finite_scale_d_s_from_independent_kernel": 1.005471482883002,
+      "held_kernel_logMAE": [
+        0.01571599880704322,
+        0.010097378068345542
+      ],
+      "independent_geometry_transport_spectral_plugin": 1.2297158093186484,
+      "kernel_expected_counts": [
+        [
+          2.9282347192220115,
+          33.70161094377603
+        ],
+        [
+          5.17185592155595,
+          236.08995873403614
+        ],
+        [
+          9.678771686836392,
+          1825.3712754028911
+        ],
+        [
+          18.702500559881223,
+          14479.881336830837
+        ],
+        [
+          36.75491450100143,
+          115596.43532273412
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        0.10054412736125401,
+        0.04996605338235836,
+        0.024946094137971095,
+        0.01246846894339675,
+        0.006233663387906586
+      ],
+      "median_transport_z_DEV": 1.6263920369602671,
+      "original_quadrature_qualified": true,
+      "secondary_spectral_fits": {
+        "O_async": {
+          "empirical_return_d_s": {
+            "HELD_log_MAE": 0.0716258837595749,
+            "exponent": 1.4502321632245427,
+            "spectral_dimension": 1.0995356735509145,
+            "spectral_reference": 4
+          },
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.021493345203825953,
+            "exponent": 1.497264258558499,
+            "spectral_dimension": 1.005471482883002,
+            "spectral_reference": 4
+          }
+        },
+        "S_sync": {
+          "empirical_return_d_s": {
+            "HELD_log_MAE": 0.03165912860759623,
+            "exponent": 0.45023216322454274,
+            "spectral_dimension": 1.0995356735509145,
+            "spectral_reference": 2
+          },
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.03590543334688223,
+            "exponent": 0.497264258558499,
+            "spectral_dimension": 1.005471482883002,
+            "spectral_reference": 2
+          }
+        }
+      },
+      "standardized_deviations": {
+        "DEV": [
+          [
+            0.01260802749588138,
+            0.807234762599198
+          ],
+          [
+            0.29535648531843,
+            0.6611236715025828
+          ],
+          [
+            0.7033771088702383,
+            0.5217337009925992
+          ],
+          [
+            0.33429412039918777,
+            0.1406572111562952
+          ],
+          [
+            -1.1358053153737095,
+            -0.973289866616276
+          ]
+        ],
+        "HELD": [
+          [
+            -1.3142973380884324,
+            -1.9625908592772172
+          ],
+          [
+            -1.2469081279470147,
+            -1.7244486688699967
+          ],
+          [
+            -0.48752015258608056,
+            -0.5048953504481691
+          ],
+          [
+            0.1594457543002993,
+            -0.16154544506942578
+          ],
+          [
+            0.5252877837120922,
+            0.36127350666997843
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 1.765144176123541e-14
+    },
+    "D2_z1.25": {
+      "declared_asymptotic_spectral_d": 3.2,
+      "empirical_d_s_DEV": null,
+      "empirical_d_s_qualified": false,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        13,
+        1,
+        0,
+        0,
+        0
+      ],
+      "finite_scale_d_s_from_independent_kernel": 3.2094150930050236,
+      "held_kernel_logMAE": [
+        0.04436016575083952,
+        0.06550603437887159
+      ],
+      "independent_geometry_transport_spectral_plugin": 3.253733307219545,
+      "kernel_expected_counts": [
+        [
+          1.2667526261456787,
+          4.278621927986637
+        ],
+        [
+          1.2868706113640387,
+          6.565031598355472
+        ],
+        [
+          1.2958083385669543,
+          10.483374983759207
+        ],
+        [
+          1.2997196105235027,
+          17.280385073781922
+        ],
+        [
+          1.3014244184457102,
+          29.104094569363905
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        0.004218509796878647,
+        0.0004536587792121852,
+        4.930587143676814e-05,
+        5.364691079537807e-06,
+        5.83770884856898e-07
+      ],
+      "median_transport_z_DEV": 1.229357056131368,
+      "original_quadrature_qualified": false,
+      "secondary_spectral_fits": {
+        "O_async": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.12290772651300563,
+            "exponent": 0.3952924534974882,
+            "spectral_dimension": 3.2094150930050236,
+            "spectral_reference": 4
+          }
+        },
+        "S_sync": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.029632913156048518,
+            "exponent": -0.6047075465025118,
+            "spectral_dimension": 3.2094150930050236,
+            "spectral_reference": 2
+          }
+        }
+      },
+      "standardized_deviations": {
+        "DEV": [
+          [
+            -0.7356938522336642,
+            -1.3223067143279559
+          ],
+          [
+            -0.5924903628668788,
+            -0.3679659916539796
+          ],
+          [
+            -0.6132873216371956,
+            -0.8393891556539343
+          ],
+          [
+            -0.7205132307262536,
+            -2.6860935738395098
+          ],
+          [
+            -0.5000651946217946,
+            -0.8529327441463253
+          ]
+        ],
+        "HELD": [
+          [
+            -3.283812377006974,
+            -1.0870987801215382
+          ],
+          [
+            -4.263490808147302,
+            0.017070252753651878
+          ],
+          [
+            -3.752770447325671,
+            -0.23032761191808254
+          ],
+          [
+            -3.5933178148332394,
+            0.822913851042273
+          ],
+          [
+            -3.3324747412351265,
+            0.7983397513329498
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 5.258402935810317e-14
+    },
+    "D2_z1.5": {
+      "accepted_original_vs_transformed_relative_difference": 5.15028277719781e-10,
+      "declared_asymptotic_spectral_d": 2.6666666666666665,
+      "empirical_d_s_DEV": null,
+      "empirical_d_s_qualified": false,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        23,
+        4,
+        0,
+        0,
+        0
+      ],
+      "finite_scale_d_s_from_independent_kernel": 2.6802603084529015,
+      "held_kernel_logMAE": [
+        0.0037597506590306973,
+        0.0348093153552429
+      ],
+      "independent_geometry_transport_spectral_plugin": 2.6885414545418005,
+      "kernel_expected_counts": [
+        [
+          1.3715086836674204,
+          5.887900426388333
+        ],
+        [
+          1.4281014602142001,
+          11.948703404156799
+        ],
+        [
+          1.4642836467479605,
+          26.944988630384476
+        ],
+        [
+          1.4871677817325248,
+          64.57235752194843
+        ],
+        [
+          1.501598848902827,
+          159.2913354198563
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        0.008351781550721088,
+        0.0012939366780422951,
+        0.00020328326541475063,
+        3.200283962891341e-05,
+        5.039827530031204e-06
+      ],
+      "median_transport_z_DEV": 1.487795545515108,
+      "original_quadrature_qualified": true,
+      "secondary_spectral_fits": {
+        "O_async": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.15840425135177583,
+            "exponent": 0.6598698457735492,
+            "spectral_dimension": 2.6802603084529015,
+            "spectral_reference": 4
+          }
+        },
+        "S_sync": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.019070973532888863,
+            "exponent": -0.34013015422645076,
+            "spectral_dimension": 2.6802603084529015,
+            "spectral_reference": 2
+          }
+        }
+      },
+      "standardized_deviations": {
+        "DEV": [
+          [
+            0.6154250656499857,
+            -0.1867156982801133
+          ],
+          [
+            0.3563305297422784,
+            0.6205383739306946
+          ],
+          [
+            0.5479323301776078,
+            0.8750490230603213
+          ],
+          [
+            0.5605279148781562,
+            0.8444145659391152
+          ],
+          [
+            0.7909092732305621,
+            0.6435319033770626
+          ]
+        ],
+        "HELD": [
+          [
+            -0.17994677650220328,
+            -0.16694959953778668
+          ],
+          [
+            -0.32977144119107904,
+            -0.15264963629961045
+          ],
+          [
+            -0.4791204385102472,
+            -0.6493665064452269
+          ],
+          [
+            0.1334332156665355,
+            -1.0055174230033534
+          ],
+          [
+            0.03376408953540696,
+            -0.07352755133033766
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 3.41103487951676e-14
+    },
+    "D2_z2": {
+      "accepted_original_vs_transformed_relative_difference": 1.7107649943169446e-12,
+      "declared_asymptotic_spectral_d": 2.0,
+      "empirical_d_s_DEV": null,
+      "empirical_d_s_qualified": false,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        39,
+        6,
+        1,
+        1,
+        1
+      ],
+      "finite_scale_d_s_from_independent_kernel": 2.022770273455819,
+      "held_kernel_logMAE": [
+        0.11265389052751901,
+        0.047871363798141164
+      ],
+      "independent_geometry_transport_spectral_plugin": 2.0849625007211565,
+      "kernel_expected_counts": [
+        [
+          1.6275827593380505,
+          10.098962101249455
+        ],
+        [
+          1.8463752386257113,
+          31.947470949314155
+        ],
+        [
+          2.06654590362117,
+          117.33475639649915
+        ],
+        [
+          2.2870650183883865,
+          456.8932671827127
+        ],
+        [
+          2.507671481591109,
+          1813.1403815607289
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        0.020572676046631908,
+        0.005013233224022907,
+        0.001245838461014945,
+        0.00031100146586975893,
+        7.772186382693632e-05
+      ],
+      "median_transport_z_DEV": 1.9184997325450512,
+      "original_quadrature_qualified": true,
+      "secondary_spectral_fits": {
+        "O_async": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.17119410884251351,
+            "exponent": 0.9886148632720906,
+            "spectral_dimension": 2.022770273455819,
+            "spectral_reference": 4
+          }
+        },
+        "S_sync": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.19980613720511275,
+            "exponent": -0.011385136727909417,
+            "spectral_dimension": 2.022770273455819,
+            "spectral_reference": 2
+          }
+        }
+      },
+      "standardized_deviations": {
+        "DEV": [
+          [
+            0.3754656379114503,
+            0.7276222364471491
+          ],
+          [
+            1.228056195733599,
+            -0.11149651029071313
+          ],
+          [
+            0.7981678984576769,
+            1.6834218587384533
+          ],
+          [
+            0.3870888581595065,
+            -1.338145604940535
+          ],
+          [
+            0.12681331613576985,
+            -0.6716375119835101
+          ]
+        ],
+        "HELD": [
+          [
+            -0.19436285290929414,
+            0.37209976011430834
+          ],
+          [
+            -0.9020841078384108,
+            2.2197557263485126
+          ],
+          [
+            -1.8738107372947854,
+            -0.2820646845573524
+          ],
+          [
+            -3.5336514132840584,
+            -1.672907394080577
+          ],
+          [
+            -2.5121501807168833,
+            -0.2323845061310952
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 3.304657454461398e-14
+    },
+    "D3_z1.25": {
+      "declared_asymptotic_spectral_d": 4.8,
+      "empirical_d_s_DEV": null,
+      "empirical_d_s_qualified": false,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "finite_scale_d_s_from_independent_kernel": 4.821766702364107,
+      "held_kernel_logMAE": [
+        0.03136041184145541,
+        0.144448800893746
+      ],
+      "independent_geometry_transport_spectral_plugin": 4.8648954106671995,
+      "kernel_expected_counts": [
+        [
+          1.127098012536153,
+          2.392164111290158
+        ],
+        [
+          1.1279734704129427,
+          2.5141757993630462
+        ],
+        [
+          1.1281033329579018,
+          2.583002008784899
+        ],
+        [
+          1.1281221434181252,
+          2.6223897295791483
+        ],
+        [
+          1.1281248504601595,
+          2.6449938955911487
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        0.0005087758099413269,
+        1.7769844699217676e-05,
+        6.361120686589751e-07,
+        2.2827548280715916e-08,
+        8.194097217293585e-10
+      ],
+      "median_transport_z_DEV": 1.2333255894554012,
+      "original_quadrature_qualified": false,
+      "secondary_spectral_fits": {
+        "O_async": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.24467464028093033,
+            "exponent": -0.4108833511820533,
+            "spectral_dimension": 4.821766702364107,
+            "spectral_reference": 4
+          }
+        },
+        "S_sync": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.027212563524884728,
+            "exponent": -1.4108833511820533,
+            "spectral_dimension": 4.821766702364107,
+            "spectral_reference": 2
+          }
+        }
+      },
+      "standardized_deviations": {
+        "DEV": [
+          [
+            0.1969009043247055,
+            -1.2684413850001248
+          ],
+          [
+            0.16673574100452102,
+            -1.6564383355131296
+          ],
+          [
+            0.162261139791006,
+            -1.6385592553631805
+          ],
+          [
+            0.1616129982643698,
+            -1.917418793191965
+          ],
+          [
+            0.16151972322824923,
+            -2.0185429574953413
+          ]
+        ],
+        "HELD": [
+          [
+            1.2990137550622323,
+            1.6706786312330886
+          ],
+          [
+            1.2682482311241619,
+            1.757591790202385
+          ],
+          [
+            1.263684574389189,
+            2.0068647553850067
+          ],
+          [
+            1.2630235332590174,
+            2.2515458462382454
+          ],
+          [
+            1.262928401821268,
+            2.2573887534337733
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 7.289713993328454e-14
+    },
+    "D3_z1.5": {
+      "accepted_original_vs_transformed_relative_difference": 4.631260968342876e-10,
+      "declared_asymptotic_spectral_d": 4.0,
+      "empirical_d_s_DEV": null,
+      "empirical_d_s_qualified": false,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "finite_scale_d_s_from_independent_kernel": 4.0316116095908,
+      "held_kernel_logMAE": [
+        0.034459637812473076,
+        0.060804861379263775
+      ],
+      "independent_geometry_transport_spectral_plugin": 4.111588281103482,
+      "kernel_expected_counts": [
+        [
+          1.18748009896265,
+          3.0909977930923014
+        ],
+        [
+          1.1914453291731464,
+          3.588819412531469
+        ],
+        [
+          1.1924584612373401,
+          4.075256796203968
+        ],
+        [
+          1.1927133030391022,
+          4.5593455057430425
+        ],
+        [
+          1.1927771182827185,
+          5.042921733540645
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        0.0014246552933670537,
+        8.569669421806441e-05,
+        5.326448660130033e-06,
+        3.3261587823065057e-07,
+        2.0785672058390196e-08
+      ],
+      "median_transport_z_DEV": 1.4592900820287629,
+      "original_quadrature_qualified": true,
+      "secondary_spectral_fits": {
+        "O_async": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.11423224973021173,
+            "exponent": -0.015805804795399947,
+            "spectral_dimension": 4.0316116095908,
+            "spectral_reference": 4
+          }
+        },
+        "S_sync": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.010118130165584632,
+            "exponent": -1.0158058047954,
+            "spectral_dimension": 4.0316116095908,
+            "spectral_reference": 2
+          }
+        }
+      },
+      "standardized_deviations": {
+        "DEV": [
+          [
+            -0.5540713616187364,
+            1.5029177158206175
+          ],
+          [
+            -0.6478905659430424,
+            1.4561088455506532
+          ],
+          [
+            -0.671861745191724,
+            0.8241571441704302
+          ],
+          [
+            -0.6778914216041044,
+            0.4189365329926121
+          ],
+          [
+            -0.6794013201628302,
+            0.8475664635280176
+          ]
+        ],
+        "HELD": [
+          [
+            -1.175735613991945,
+            -1.3752395577758587
+          ],
+          [
+            -1.1758857303947958,
+            -1.369584455640131
+          ],
+          [
+            -1.206353234840473,
+            -1.4280659076515276
+          ],
+          [
+            -1.2140169876744222,
+            -1.228939328382397
+          ],
+          [
+            -1.2159360772850443,
+            -0.4049340224571813
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 5.151401531232267e-14
+    },
+    "D3_z2": {
+      "accepted_original_vs_transformed_relative_difference": 2.0459241797742864e-12,
+      "declared_asymptotic_spectral_d": 3.0,
+      "empirical_d_s_DEV": null,
+      "empirical_d_s_qualified": false,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        12,
+        3,
+        1,
+        0,
+        0
+      ],
+      "finite_scale_d_s_from_independent_kernel": 3.0537201163203176,
+      "held_kernel_logMAE": [
+        0.038819725191257315,
+        0.043653952549936426
+      ],
+      "independent_geometry_transport_spectral_plugin": 2.8963520295599867,
+      "kernel_expected_counts": [
+        [
+          1.3526755023624524,
+          5.266897574661881
+        ],
+        [
+          1.3816465623697303,
+          8.502362082042042
+        ],
+        [
+          1.3962025679667607,
+          14.756528738380998
+        ],
+        [
+          1.4034897900002967,
+          27.16008114914573
+        ],
+        [
+          1.4071345652060325,
+          51.915193798229566
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        0.0055782076996163795,
+        0.0006560917411729173,
+        8.090436881795716e-05,
+        1.0079522898500223e-05,
+        1.2589007255624033e-06
+      ],
+      "median_transport_z_DEV": 2.07157139006736,
+      "original_quadrature_qualified": true,
+      "secondary_spectral_fits": {
+        "O_async": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.03239208200135346,
+            "exponent": 0.4731399418398412,
+            "spectral_dimension": 3.0537201163203176,
+            "spectral_reference": 4
+          }
+        },
+        "S_sync": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.04977325759196885,
+            "exponent": -0.5268600581601588,
+            "spectral_dimension": 3.0537201163203176,
+            "spectral_reference": 2
+          }
+        }
+      },
+      "standardized_deviations": {
+        "DEV": [
+          [
+            -0.015777509735363494,
+            0.15086996964094332
+          ],
+          [
+            -0.09327073323514022,
+            0.17581010362832092
+          ],
+          [
+            -0.18678272425070144,
+            -0.22344582604683494
+          ],
+          [
+            -0.28843472385387314,
+            0.43342744295661306
+          ],
+          [
+            -0.3392769633330682,
+            0.5377292013706814
+          ]
+        ],
+        "HELD": [
+          [
+            1.1472873229308855,
+            0.7028368114550382
+          ],
+          [
+            1.7810468934653887,
+            0.735739616041212
+          ],
+          [
+            1.5126882184455228,
+            0.3495696082355857
+          ],
+          [
+            1.5377341544074041,
+            -0.27552075217565664
+          ],
+          [
+            1.440172470590483,
+            -0.9091912421038796
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 4.7550677896724307e-14
+    },
+    "D4_z1.25": {
+      "declared_asymptotic_spectral_d": 6.4,
+      "empirical_d_s_DEV": null,
+      "empirical_d_s_qualified": false,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "finite_scale_d_s_from_independent_kernel": 6.439923244388888,
+      "held_kernel_logMAE": [
+        0.019970503446433217,
+        0.046731919446077685
+      ],
+      "independent_geometry_transport_spectral_plugin": 6.393496895309511,
+      "kernel_expected_counts": [
+        [
+          1.0797302516554417,
+          1.890492980733777
+        ],
+        [
+          1.0797793962842182,
+          1.899271858616647
+        ],
+        [
+          1.0797818309077223,
+          1.9008952394402423
+        ],
+        [
+          1.0797819476667108,
+          1.9012016018288531
+        ],
+        [
+          1.0797819532150663,
+          1.901259602669612
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        7.33174809105345e-05,
+        8.255221340256013e-07,
+        9.727190070044653e-09,
+        1.1512339051536862e-10,
+        1.3631586140482176e-12
+      ],
+      "median_transport_z_DEV": 1.2512714295472755,
+      "original_quadrature_qualified": false,
+      "secondary_spectral_fits": {
+        "O_async": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.015564516541111573,
+            "exponent": -1.219961622194444,
+            "spectral_dimension": 6.439923244388888,
+            "spectral_reference": 4
+          }
+        },
+        "S_sync": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.014285957247476527,
+            "exponent": -2.219961622194444,
+            "spectral_dimension": 6.439923244388888,
+            "spectral_reference": 2
+          }
+        }
+      },
+      "standardized_deviations": {
+        "DEV": [
+          [
+            0.2274726440170632,
+            0.9505806641948504
+          ],
+          [
+            0.22567167553207865,
+            0.8878098812032392
+          ],
+          [
+            0.2255824556048372,
+            0.87620237432705
+          ],
+          [
+            0.2255781768206888,
+            0.8740118202187845
+          ],
+          [
+            0.22557797349402336,
+            0.8735971022745115
+          ]
+        ],
+        "HELD": [
+          [
+            0.8687720297038944,
+            0.6180268418048263
+          ],
+          [
+            1.456109427564732,
+            0.9565199973420342
+          ],
+          [
+            1.455946683160482,
+            0.9398081047268405
+          ],
+          [
+            1.4559388783101679,
+            0.9366542573575835
+          ],
+          [
+            1.455938507425792,
+            0.9360571677478842
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 8.939886137372927e-14
+    },
+    "D4_z1.5": {
+      "accepted_original_vs_transformed_relative_difference": 4.2909210181229437e-10,
+      "declared_asymptotic_spectral_d": 5.333333333333333,
+      "empirical_d_s_DEV": null,
+      "empirical_d_s_qualified": false,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "finite_scale_d_s_from_independent_kernel": 5.391760583174173,
+      "held_kernel_logMAE": [
+        0.025233366635763345,
+        0.0768405643536374
+      ],
+      "independent_geometry_transport_spectral_plugin": 5.3452604955769765,
+      "kernel_expected_counts": [
+        [
+          1.1270476681511623,
+          2.347483225182585
+        ],
+        [
+          1.127399319464828,
+          2.400748905241252
+        ],
+        [
+          1.1274351825564575,
+          2.421189572417165
+        ],
+        [
+          1.1274387700769393,
+          2.4292512497595653
+        ],
+        [
+          1.1274391268146668,
+          2.4324465977280085
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        0.0002916235434917853,
+        6.73674101891359e-06,
+        1.6544713567577998e-07,
+        4.097313585595715e-09,
+        1.0160173608809574e-10
+      ],
+      "median_transport_z_DEV": 1.4966529707242016,
+      "original_quadrature_qualified": true,
+      "secondary_spectral_fits": {
+        "O_async": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.070907969423051,
+            "exponent": -0.6958802915870863,
+            "spectral_dimension": 5.391760583174173,
+            "spectral_reference": 4
+          }
+        },
+        "S_sync": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.02047853134354065,
+            "exponent": -1.6958802915870863,
+            "spectral_dimension": 5.391760583174173,
+            "spectral_reference": 2
+          }
+        }
+      },
+      "standardized_deviations": {
+        "DEV": [
+          [
+            0.14307237795077232,
+            0.44274320719849647
+          ],
+          [
+            0.13434504799997724,
+            0.20168021182418097
+          ],
+          [
+            0.13345499293251947,
+            0.10917245727288462
+          ],
+          [
+            0.13336595736309848,
+            0.18105906525346002
+          ],
+          [
+            0.13335710379783794,
+            0.166411849511084
+          ]
+        ],
+        "HELD": [
+          [
+            1.1169107995202479,
+            1.3022945834930002
+          ],
+          [
+            1.103461080780945,
+            1.1130564969557577
+          ],
+          [
+            1.1020894138006325,
+            1.189048785250628
+          ],
+          [
+            1.1019522007729072,
+            1.1559036881883278
+          ],
+          [
+            1.1019385565124902,
+            1.1370350389773778
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 6.948301953765902e-14
+    },
+    "D4_z1.5_bins2": {
+      "declared_asymptotic_spectral_d": null,
+      "empirical_d_s_DEV": null,
+      "empirical_d_s_qualified": false,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "independent_geometry_transport_spectral_plugin": null,
+      "median_transport_z_DEV": 1.5079256451789445,
+      "original_quadrature_qualified": null
+    },
+    "D4_z1.5_cadence4": {
+      "accepted_original_vs_transformed_relative_difference": 4.2909210181229437e-10,
+      "declared_asymptotic_spectral_d": 5.333333333333333,
+      "empirical_d_s_DEV": null,
+      "empirical_d_s_qualified": false,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "finite_scale_d_s_from_independent_kernel": 5.391760583174173,
+      "held_kernel_logMAE": [
+        0.0050785679630225705,
+        0.016418462239584944
+      ],
+      "independent_geometry_transport_spectral_plugin": 5.3452604955769765,
+      "kernel_expected_counts": [
+        [
+          1.0026234889632923,
+          1.047577948098315
+        ],
+        [
+          1.0026977043707106,
+          1.0509882392007923
+        ],
+        [
+          1.0027062985064517,
+          1.0522780020117954
+        ],
+        [
+          1.0027071859523675,
+          1.0527831718381626
+        ],
+        [
+          1.002707274901381,
+          1.052983014110934
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        0.0002916235434917853,
+        6.73674101891359e-06,
+        1.6544713567577998e-07,
+        4.097313585595715e-09,
+        1.0160173608809574e-10
+      ],
+      "median_transport_z_DEV": 1.4966529707242016,
+      "original_quadrature_qualified": true,
+      "secondary_spectral_fits": {
+        "O_async": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.0,
+            "exponent": -0.6958802915870863,
+            "spectral_dimension": 5.391760583174173,
+            "spectral_reference": 4
+          }
+        },
+        "S_sync": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.0,
+            "exponent": -1.6958802915870863,
+            "spectral_dimension": 5.391760583174173,
+            "spectral_reference": 2
+          }
+        }
+      },
+      "standardized_deviations": {
+        "DEV": [
+          [
+            0.6641934126985802,
+            0.8938063498632414
+          ],
+          [
+            0.6546938405490437,
+            0.7597311389042577
+          ],
+          [
+            0.6535937911741883,
+            0.7090242591171697
+          ],
+          [
+            0.6534801980969576,
+            0.6891635642365804
+          ],
+          [
+            0.6534688126232311,
+            0.6813067877693517
+          ]
+        ],
+        "HELD": [
+          [
+            0.9722795998567195,
+            0.8675734493857028
+          ],
+          [
+            0.9583736501261507,
+            0.7795967421835374
+          ],
+          [
+            0.9567633427283981,
+            0.7275639686614193
+          ],
+          [
+            0.9565970594898643,
+            0.7071839523194015
+          ],
+          [
+            0.956580392862904,
+            0.6991217352741057
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 6.948301953765902e-14
+    },
+    "D4_z1.5_projection2": {
+      "accepted_original_vs_transformed_relative_difference": 2.1454610108435246e-10,
+      "declared_asymptotic_spectral_d": 2.6666666666666665,
+      "empirical_d_s_DEV": null,
+      "empirical_d_s_qualified": false,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        30,
+        9,
+        0,
+        0,
+        0
+      ],
+      "finite_scale_d_s_from_independent_kernel": 2.6958802915870863,
+      "held_kernel_logMAE": [
+        0.04430981730199646,
+        0.03119879744427445
+      ],
+      "independent_geometry_transport_spectral_plugin": 2.6432423467942914,
+      "kernel_expected_counts": [
+        [
+          1.7421822703178196,
+          10.67660425191169
+        ],
+        [
+          1.8557704169827844,
+          22.860244138397857
+        ],
+        [
+          1.9281750289579567,
+          52.8757953493423
+        ],
+        [
+          1.9739473118876292,
+          128.13955356814887
+        ],
+        [
+          2.0028098450794016,
+          317.5810820969379
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        0.01707698871264443,
+        0.0025955232649532522,
+        0.0004067519338316414,
+        6.401026156481253e-05,
+        1.0079768652508635e-05
+      ],
+      "median_transport_z_DEV": 1.513292946767131,
+      "original_quadrature_qualified": true,
+      "secondary_spectral_fits": {
+        "O_async": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.09637612135002982,
+            "exponent": 0.6520598542064568,
+            "spectral_dimension": 2.6958802915870863,
+            "spectral_reference": 4
+          }
+        },
+        "S_sync": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.01332033163763574,
+            "exponent": -0.34794014579354315,
+            "spectral_dimension": 2.6958802915870863,
+            "spectral_reference": 2
+          }
+        }
+      },
+      "standardized_deviations": {
+        "DEV": [
+          [
+            -0.5993340254104,
+            -0.8988204285167984
+          ],
+          [
+            -0.20668069639567851,
+            -1.6307029547504988
+          ],
+          [
+            -0.726504694777115,
+            -0.47159688401301797
+          ],
+          [
+            -0.684871192155637,
+            -1.1060357490360009
+          ],
+          [
+            -0.70579147830992,
+            0.059821766355781326
+          ]
+        ],
+        "HELD": [
+          [
+            -1.2197690229165605,
+            -2.3484122021346336
+          ],
+          [
+            -1.1856362289304978,
+            -0.8310893573064863
+          ],
+          [
+            -1.2053808361460534,
+            -1.9740969901379524
+          ],
+          [
+            -1.384091430181699,
+            0.3563733864616561
+          ],
+          [
+            -0.8743146830116131,
+            0.5189185693515892
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 3.486083269799795e-14
+    },
+    "D4_z1.5_wrap8": {
+      "accepted_original_vs_transformed_relative_difference": 0.0,
+      "declared_asymptotic_spectral_d": null,
+      "empirical_d_s_DEV": null,
+      "empirical_d_s_qualified": false,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "finite_scale_d_s_from_independent_kernel": 0.5686125119357132,
+      "held_kernel_logMAE": [
+        0.016635433957646523,
+        0.002160598035804817
+      ],
+      "independent_geometry_transport_spectral_plugin": null,
+      "kernel_expected_counts": [
+        [
+          1.1331181304883902,
+          2.439450433681915
+        ],
+        [
+          1.144904297852397,
+          3.4219907355112937
+        ],
+        [
+          1.191779297942285,
+          18.51576481312237
+        ],
+        [
+          1.379279297942285,
+          258.8907648131224
+        ],
+        [
+          2.129279297942285,
+          4100.390764813123
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        0.000537005700658346,
+        0.0002443796358475779,
+        0.00024414062500000043,
+        0.000244140625,
+        0.000244140625
+      ],
+      "median_transport_z_DEV": 27.633219846618896,
+      "original_quadrature_qualified": true,
+      "standardized_deviations": {
+        "DEV": [
+          [
+            0.17661312739474413,
+            0.20361102505066675
+          ],
+          [
+            0.39885847196605057,
+            0.48169895255378187
+          ],
+          [
+            0.21258761214290697,
+            1.1003090047838993
+          ],
+          [
+            -0.0883927982076236,
+            0.4102733196670179
+          ],
+          [
+            -0.7885227123368963,
+            1.5808456556254358
+          ]
+        ],
+        "HELD": [
+          [
+            1.0662328650016775,
+            1.4260667053119065
+          ],
+          [
+            1.4635238572174063,
+            1.2141993662244623
+          ],
+          [
+            1.0054955461737212,
+            0.6260980674692451
+          ],
+          [
+            -0.45961766073034604,
+            0.2131260029582161
+          ],
+          [
+            1.1068965640732817,
+            1.494779716184328
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 0.0
+    },
+    "D4_z2": {
+      "accepted_original_vs_transformed_relative_difference": 2.336358955119363e-12,
+      "declared_asymptotic_spectral_d": 4.0,
+      "empirical_d_s_DEV": null,
+      "empirical_d_s_qualified": false,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "finite_scale_d_s_from_independent_kernel": 4.101247965411924,
+      "held_kernel_logMAE": [
+        0.04516073171237525,
+        0.036712007900646326
+      ],
+      "independent_geometry_transport_spectral_plugin": 3.9408379275318572,
+      "kernel_expected_counts": [
+        [
+          1.2669384235585617,
+          3.8641803556502117
+        ],
+        [
+          1.271692490646835,
+          4.46711115110884
+        ],
+        [
+          1.2728799136357298,
+          5.038620659272931
+        ],
+        [
+          1.2731767540391554,
+          5.602849435797967
+        ],
+        [
+          1.273250963905966,
+          6.165287684811006
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        0.0018361049650011375,
+        0.00010219433844870524,
+        6.2330439689494135e-06,
+        3.872667648747998e-07,
+        2.416865662341472e-08
+      ],
+      "median_transport_z_DEV": 2.0300251233651703,
+      "original_quadrature_qualified": true,
+      "secondary_spectral_fits": {
+        "O_async": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.07660115962515268,
+            "exponent": -0.0506239827059618,
+            "spectral_dimension": 4.101247965411924,
+            "spectral_reference": 4
+          }
+        },
+        "S_sync": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.0573309317391085,
+            "exponent": -1.0506239827059618,
+            "spectral_dimension": 4.101247965411924,
+            "spectral_reference": 2
+          }
+        }
+      },
+      "standardized_deviations": {
+        "DEV": [
+          [
+            -0.23615622271606485,
+            -0.8305342740227174
+          ],
+          [
+            -0.3591796645519432,
+            -1.290813339803635
+          ],
+          [
+            -0.3899072206205614,
+            -0.43038513098727704
+          ],
+          [
+            -0.3975887125783517,
+            -0.371466280290251
+          ],
+          [
+            -0.3995090795112732,
+            -0.5087607013967931
+          ]
+        ],
+        "HELD": [
+          [
+            0.7063575256012319,
+            -1.0648945284195335
+          ],
+          [
+            1.125695373205477,
+            -0.007402771200043414
+          ],
+          [
+            1.4416211877008247,
+            0.5573631974153992
+          ],
+          [
+            1.4343866695775371,
+            0.29058620377371946
+          ],
+          [
+            1.4325780457508217,
+            0.6293168963625707
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 6.129103296229623e-14
+    },
+    "D5_z1.25": {
+      "declared_asymptotic_spectral_d": 8.0,
+      "empirical_d_s_DEV": null,
+      "empirical_d_s_qualified": false,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "finite_scale_d_s_from_independent_kernel": 8.064505647697393,
+      "held_kernel_logMAE": [
+        0.027806686212089083,
+        0.03627225676594087
+      ],
+      "independent_geometry_transport_spectral_plugin": 7.871533617417036,
+      "kernel_expected_counts": [
+        [
+          1.0563082508227204,
+          1.6720143719604803
+        ],
+        [
+          1.056311603250781,
+          1.6728210787099402
+        ],
+        [
+          1.0563116586834695,
+          1.6728697095757188
+        ],
+        [
+          1.0563116595637192,
+          1.6728727343482606
+        ],
+        [
+          1.056311659577532,
+          1.6728729232491648
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        1.2096420519385473e-05,
+        4.354591353274749e-08,
+        1.687876536048683e-10,
+        6.58776861856799e-13,
+        2.5731137447271534e-15
+      ],
+      "median_transport_z_DEV": 1.270400469086912,
+      "original_quadrature_qualified": false,
+      "secondary_spectral_fits": {
+        "O_async": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.030991753308337866,
+            "exponent": -2.0322528238486965,
+            "spectral_dimension": 8.064505647697393,
+            "spectral_reference": 4
+          }
+        },
+        "S_sync": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.0038095284166676964,
+            "exponent": -3.0322528238486965,
+            "spectral_dimension": 8.064505647697393,
+            "spectral_reference": 2
+          }
+        }
+      },
+      "standardized_deviations": {
+        "DEV": [
+          [
+            -2.609353506588243,
+            -0.09690049122065972
+          ],
+          [
+            -2.6096196298040764,
+            -0.1067309161422611
+          ],
+          [
+            -2.609624030174507,
+            -0.10732352563168039
+          ],
+          [
+            -2.6096241000506875,
+            -0.10736038512169545
+          ],
+          [
+            -2.6096241011471726,
+            -0.1073626870438724
+          ]
+        ],
+        "HELD": [
+          [
+            -2.5482954722549693,
+            -0.85600253191902
+          ],
+          [
+            -2.548590418724113,
+            -0.8193466102067947
+          ],
+          [
+            -2.548595295689535,
+            -0.8200158350918912
+          ],
+          [
+            -2.548595373133859,
+            -0.8200574599534746
+          ],
+          [
+            -2.548595374349102,
+            -0.8200600594791857
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 1.0535682469984485e-13
+    },
+    "D5_z1.5": {
+      "accepted_original_vs_transformed_relative_difference": 4.041419450810537e-10,
+      "declared_asymptotic_spectral_d": 6.666666666666667,
+      "empirical_d_s_DEV": null,
+      "empirical_d_s_qualified": false,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "finite_scale_d_s_from_independent_kernel": 6.761918676674033,
+      "held_kernel_logMAE": [
+        0.01458444804002118,
+        0.027494295274264446
+      ],
+      "independent_geometry_transport_spectral_plugin": 6.598574101245305,
+      "kernel_expected_counts": [
+        [
+          1.0978886479845489,
+          2.0474119277492657
+        ],
+        [
+          1.097926132696505,
+          2.054510878639762
+        ],
+        [
+          1.097927655603975,
+          2.055572676232764
+        ],
+        [
+          1.0979277161766008,
+          2.0557384677875614
+        ],
+        [
+          1.0979277185684246,
+          2.055764537660191
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        6.869541320386569e-05,
+        6.018094917160934e-07,
+        5.83239649534436e-09,
+        5.727141477671048e-11,
+        5.635176999737155e-13
+      ],
+      "median_transport_z_DEV": 1.5154789271992515,
+      "original_quadrature_qualified": true,
+      "secondary_spectral_fits": {
+        "O_async": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.010048046568618907,
+            "exponent": -1.3809593383370165,
+            "spectral_dimension": 6.761918676674033,
+            "spectral_reference": 4
+          }
+        },
+        "S_sync": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.04586341679318122,
+            "exponent": -2.3809593383370165,
+            "spectral_dimension": 6.761918676674033,
+            "spectral_reference": 2
+          }
+        }
+      },
+      "standardized_deviations": {
+        "DEV": [
+          [
+            1.1198988224536244,
+            -0.19703797086990654
+          ],
+          [
+            1.1186968048536992,
+            -0.24104231409558344
+          ],
+          [
+            1.1186479699691194,
+            -0.19952448136361403
+          ],
+          [
+            1.1186460275942554,
+            -0.20055386653784743
+          ],
+          [
+            1.1186459508959372,
+            -0.2007157320828797
+          ]
+        ],
+        "HELD": [
+          [
+            -0.9412726055659796,
+            -0.5174702351139576
+          ],
+          [
+            -0.9434976447890776,
+            -0.5166313246068006
+          ],
+          [
+            -0.943588042411918,
+            -0.526694598408756
+          ],
+          [
+            -0.9435916379168912,
+            -0.5282659014715732
+          ],
+          [
+            -0.9435917798921554,
+            -0.5285129808283001
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 8.546497496077359e-14
+    },
+    "D5_z2": {
+      "accepted_original_vs_transformed_relative_difference": 2.598732988806502e-12,
+      "declared_asymptotic_spectral_d": 5.0,
+      "empirical_d_s_DEV": null,
+      "empirical_d_s_qualified": false,
+      "empirical_n_valid": [
+        2048,
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "empirical_return_counts": [
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "finite_scale_d_s_from_independent_kernel": 5.168659056398701,
+      "held_kernel_logMAE": [
+        0.011151026672672107,
+        0.012852809115822872
+      ],
+      "independent_geometry_transport_spectral_plugin": 5.023991956541638,
+      "kernel_expected_counts": [
+        [
+          1.2312219971795488,
+          3.334303126897005
+        ],
+        [
+          1.2321464280658039,
+          3.4702930296155317
+        ],
+        [
+          1.232260588609267,
+          3.532754879011864
+        ],
+        [
+          1.2322748221522979,
+          3.5633820218638657
+        ],
+        [
+          1.2322766002494177,
+          3.578622185924159
+        ]
+      ],
+      "kernel_return_at_endpoints": [
+        0.0007056227238352513,
+        1.8139981813469274e-05,
+        5.454183329963821e-07,
+        1.6887060614983292e-08,
+        5.265104713076606e-10
+      ],
+      "median_transport_z_DEV": 1.9904490465951485,
+      "original_quadrature_qualified": true,
+      "secondary_spectral_fits": {
+        "O_async": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.053181002157791535,
+            "exponent": -0.5843295281993504,
+            "spectral_dimension": 5.168659056398701,
+            "spectral_reference": 4
+          }
+        },
+        "S_sync": {
+          "empirical_return_d_s": null,
+          "finite_kernel_d_s": {
+            "HELD_log_MAE": 0.05476408540997493,
+            "exponent": -1.5843295281993504,
+            "spectral_dimension": 5.168659056398701,
+            "spectral_reference": 2
+          }
+        }
+      },
+      "standardized_deviations": {
+        "DEV": [
+          [
+            -1.0963613763099984,
+            -0.19726651329417574
+          ],
+          [
+            -1.1160280146634673,
+            -0.37109241409471244
+          ],
+          [
+            -1.1184567025793595,
+            -0.31594863245199567
+          ],
+          [
+            -1.118759511526398,
+            -0.4032196863730275
+          ],
+          [
+            -1.1187973393332482,
+            -0.33896981983168456
+          ]
+        ],
+        "HELD": [
+          [
+            0.4646575712939109,
+            0.2487636908631107
+          ],
+          [
+            0.4357743713360921,
+            0.25043688065001796
+          ],
+          [
+            0.4322075045717233,
+            0.02571120435754991
+          ],
+          [
+            0.4317627874213322,
+            0.21215700095083015
+          ],
+          [
+            0.43170723201376393,
+            0.15206446738296947
+          ]
+        ]
+      },
+      "transformed_quadrature_qualified": true,
+      "transformed_quadrature_relative_error": 7.426682999819905e-14
+    }
+  },
+  "empirical_d_s_physical_conditions_qualified": 2,
+  "independent_transport_sha256": "3238e003f4b0d18713c48da3caef4f2624c9cea4896ce6456ae4e6e03be5ece1",
+  "primary_refits_or_threshold_changes": false,
+  "source_results_sha256": "5f4b0bd00563878e45ced61e895491dbfe2506502a95e1468e40828804ce72eb",
+  "supplementary_analytic_equal_condition_HELD_logMAE_S_O": [
+    0.031342871653128,
+    0.049964457973962935
+  ],
+  "supplementary_analytic_physical_conditions_qualified": 15
+}

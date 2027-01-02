@@ -1,5 +1,7 @@
 # TLog / UNIVERSAL_LOG — research laboratory
 
+**S120 — Partial certificates, dependencies and conditional acquisition.** Partial and joint conditional finite-set certificates, signed estimator network, fully charged synthetic acquisition, and observable-specific spectral references 2/4 under transport hypotheses. No universal physical transfer established. V3.6.1 is an optional software candidate; V3.6.0 preserved. [Report (FR)](research/S120/README_S120.md) · [Evidence](research/S120/ASSETS.md).
+
 **S119 — Generalized bounds, dependencies and acquisition.** Two new conditional safe multifidelity catalogs with live timing, dependency/cascade study across 29 estimators, acquisition with planning charges, vibration-source qualification, observable-specific marginal references 2 and 4, and a conditional early projection theorem. No universal law confirmed; V3.6.0 unchanged. [Report (FR)](research/S119/README_S119.md) · [Evidence](research/S119/ASSETS.md).
 
 **S118 — Multifidelity inverse inquiry and signed profiles.** Conditional safe multifidelity screening, four signed questions, classical/transverse Ising and simulated vibration experiments. Complementary acquisition and computational screening useful under declared assumptions, no universal superiority of the 29 estimators or reference 4. V3.6.0 and theory unchanged. [Report (FR)](research/S118/README_S118.md) · [Evidence](research/S118/ASSETS.md).

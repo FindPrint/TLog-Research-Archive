@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "AMP_exact": 10,
+    "AR_recomputed": 10,
+    "Holm_recalculated": 174,
+    "ORDER_exact_marginals": 40,
+    "alias_exact_all_fields": 60,
+    "causal_prefix_SD_recomputed": 3600,
+    "direct_battery_field_match": 522,
+    "pre_event_alias": 30,
+    "sign_p_recalculated": 174
+  },
+  "raw_synthetic_sha256": "09504e9eb3306800fd015034c7a6497fbec1c02afd803dea095d6424fee638f7",
+  "scope": "independent recurrence reconstruction, prefix SD, alias, actual F3 representative, sign and Holm; no model refit"
+}

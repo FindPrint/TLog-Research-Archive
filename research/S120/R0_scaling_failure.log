@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/264ea55f65f0/s120/root/scale_crossings_R0.py", line 42, in <module>
+    Path(sys.argv[1]).write_text(json.dumps(main(),sort_keys=True,indent=2,allow_nan=False)+"\n")
+                                            ^^^^^^
+  File "/workspace/scratch/264ea55f65f0/s120/root/scale_crossings_R0.py", line 29, in main
+    assert err<1e-7
+           ^^^^^^^^
+AssertionError
