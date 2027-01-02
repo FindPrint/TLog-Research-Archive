@@ -1,0 +1,26 @@
+{
+  "cost": "scalar samples only (3 per 3-vector), excluding common one optical initialization and independent evaluation; dense=3H, fusion=3H; sparse=1.5H; no claim cost in money/power",
+  "development": "odd trials 1..39",
+  "group_unit": "separate recorded trials, shared apparatus; no independence of day/hardware guaranteed",
+  "held": "even trials 2..38",
+  "horizon_samples": [
+    280,
+    1120,
+    4480
+  ],
+  "methods": {
+    "dense_acc": "last measured acc direction (all acc acquisition counted) equal budget direct comparator",
+    "dense_gyro": "gyro each step",
+    "fusion": "gyro even step and acc odd step, after integration normalized convex blend alpha=1-exp(-2dt/2s)",
+    "gated_fusion": "same with correction only when |norm(acc)-9.80665| <= .1*9.80665; alpha otherwise zero",
+    "sparse_gyro": "gyro at even step, propagate 2dt; half budget"
+  },
+  "no_estimator_battery": "Tilt inference from physical units and coordinate transforms is a targeted metrology task, no dimension-ground-truth label and no use of 29 fields or engineered targets.",
+  "no_raw_redistribution": true,
+  "sampling_hz": 285.7142857142857,
+  "scores": "per trial RMSE, median by condition and macro mean across trial units. Primary gate per horizon: all 19 held trials qualify, gated fusion macro RMSE <=0.9*dense_gyro, >half held trials improve, also <=0.9*dense_acc. No p-values; exploratory transport within same apparatus, not universal. Other methods secondary.",
+  "source_sha256": "33549b455a0a6bfe370c42a06d9f3ed9e7390099e8e48915704e399adfb22bce",
+  "start": "common true optical gravity direction at start for all predictors; not autonomous orientation",
+  "target": "gravity direction of aligned OMC at chunk end, angular error degrees",
+  "window": "nonoverlapping chunks anchored at first sample index 0; require >=80% movement inside chunk, finite complete vectors, quaternion unit deviation max 1e-4; >=2 chunks per trial/horizon; missing explicit; no interpolation"
+}

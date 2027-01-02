@@ -1,0 +1,17 @@
+{
+  "checks": 18228,
+  "entrypoints": {
+    "constant": "NON_ESTIMABLE_CONSTANT_CLOUD",
+    "nonfinite": "NON_ESTIMABLE_NONFINITE_OR_GAP",
+    "short": "NON_ESTIMABLE_INSUFFICIENT_ROWS",
+    "wrong_order": "ValueError",
+    "wrong_theiler": "ValueError"
+  },
+  "input_sha256": "51545eb2efac5683cd4bd1ab19ab3406c493e7dd1aed5400baa77f4518ecc45a",
+  "post_hoc_challenge": {
+    "delta_full256": 0.29622129950842774,
+    "delta_sample32": 0.0,
+    "interpretation": "POST_HOC: false declaration/local change can evade sampled metric check; full comparison or transform certificate needed",
+    "status_sample32": "COMPARABLE_PROTOCOL_ONLY"
+  }
+}

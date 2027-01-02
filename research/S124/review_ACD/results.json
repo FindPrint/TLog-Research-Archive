@@ -1,0 +1,378 @@
+{
+  "A": {
+    "full_256_point_metric_held": {
+      "euclidean_pass": 80,
+      "standardized_pass": 4
+    },
+    "limitations": [
+      "finite-sample dimensions not physical labels; latent rank only model known",
+      "32-point partial metric check not proof; full rotation verified in this generated bank only",
+      "positive-noise support in R20 mathematical, not finite-scale measured dimension"
+    ],
+    "recalculated_summaries": {
+      "cap128": {
+        "direct_rank": {
+          "flips": null,
+          "mae": 2.75,
+          "stable": 80
+        },
+        "f3_lb": {
+          "flips": 1,
+          "mae": 0.6533521210458906,
+          "stable": 50
+        },
+        "f3_twonn": {
+          "flips": 3,
+          "mae": 0.7365315045070415,
+          "stable": 17
+        },
+        "native_lb": {
+          "flips": 5,
+          "mae": 1.7638347706235282,
+          "stable": 25
+        },
+        "native_twonn": {
+          "flips": 2,
+          "mae": 1.3807351673422488,
+          "stable": 20
+        },
+        "pca95": {
+          "flips": null,
+          "mae": 1.1375,
+          "stable": 74
+        }
+      },
+      "noise_low": {
+        "direct_rank": {
+          "flips": null,
+          "mae": 14.5,
+          "stable": 4
+        },
+        "f3_lb": {
+          "flips": 28,
+          "mae": 7.2556131949317315,
+          "stable": 4
+        },
+        "f3_twonn": {
+          "flips": 29,
+          "mae": 8.293051741954178,
+          "stable": 3
+        },
+        "native_lb": {
+          "flips": 0,
+          "mae": 1.5136206244876915,
+          "stable": 71
+        },
+        "native_twonn": {
+          "flips": 5,
+          "mae": 1.458909757203855,
+          "stable": 62
+        },
+        "pca95": {
+          "flips": null,
+          "mae": 1.0875,
+          "stable": 80
+        }
+      },
+      "projection": {
+        "direct_rank": {
+          "flips": null,
+          "mae": 2.9,
+          "stable": 4
+        },
+        "f3_lb": {
+          "flips": 44,
+          "mae": 3.1238197460908195,
+          "stable": 8
+        },
+        "f3_twonn": {
+          "flips": 41,
+          "mae": 3.048358238446977,
+          "stable": 8
+        },
+        "native_lb": {
+          "flips": 35,
+          "mae": 3.039957114006576,
+          "stable": 8
+        },
+        "native_twonn": {
+          "flips": 38,
+          "mae": 3.069301552715474,
+          "stable": 8
+        },
+        "pca95": {
+          "flips": null,
+          "mae": 2.9,
+          "stable": 8
+        }
+      },
+      "raw": {
+        "direct_rank": {
+          "flips": null,
+          "mae": 2.75,
+          "stable": 80
+        },
+        "f3_lb": {
+          "flips": 0,
+          "mae": 0.6141089163410683,
+          "stable": 80
+        },
+        "f3_twonn": {
+          "flips": 0,
+          "mae": 0.5328328896435467,
+          "stable": 80
+        },
+        "native_lb": {
+          "flips": 0,
+          "mae": 1.469990005247674,
+          "stable": 80
+        },
+        "native_twonn": {
+          "flips": 0,
+          "mae": 1.1000280654982044,
+          "stable": 80
+        },
+        "pca95": {
+          "flips": null,
+          "mae": 1.0875,
+          "stable": 80
+        }
+      },
+      "rotate": {
+        "direct_rank": {
+          "flips": null,
+          "mae": 2.75,
+          "stable": 80
+        },
+        "f3_lb": {
+          "flips": 8,
+          "mae": 1.4469556187515813,
+          "stable": 23
+        },
+        "f3_twonn": {
+          "flips": 4,
+          "mae": 1.0228217926841379,
+          "stable": 28
+        },
+        "native_lb": {
+          "flips": 0,
+          "mae": 1.4699900052476738,
+          "stable": 80
+        },
+        "native_twonn": {
+          "flips": 0,
+          "mae": 1.1000280654982044,
+          "stable": 80
+        },
+        "pca95": {
+          "flips": null,
+          "mae": 1.0875,
+          "stable": 80
+        }
+      },
+      "standardize": {
+        "direct_rank": {
+          "flips": null,
+          "mae": 2.75,
+          "stable": 80
+        },
+        "f3_lb": {
+          "flips": 0,
+          "mae": 0.6141089163410679,
+          "stable": 80
+        },
+        "f3_twonn": {
+          "flips": 0,
+          "mae": 0.5328328896435466,
+          "stable": 80
+        },
+        "native_lb": {
+          "flips": 8,
+          "mae": 0.6648135814575096,
+          "stable": 15
+        },
+        "native_twonn": {
+          "flips": 6,
+          "mae": 0.5366723951981608,
+          "stable": 24
+        },
+        "pca95": {
+          "flips": null,
+          "mae": 2.5375,
+          "stable": 8
+        }
+      },
+      "units": {
+        "direct_rank": {
+          "flips": null,
+          "mae": 2.75,
+          "stable": 80
+        },
+        "f3_lb": {
+          "flips": 0,
+          "mae": 0.6141089163410677,
+          "stable": 80
+        },
+        "f3_twonn": {
+          "flips": 0,
+          "mae": 0.5328328896435466,
+          "stable": 80
+        },
+        "native_lb": {
+          "flips": 4,
+          "mae": 0.9360247053250559,
+          "stable": 26
+        },
+        "native_twonn": {
+          "flips": 2,
+          "mae": 0.724751899872445,
+          "stable": 36
+        },
+        "pca95": {
+          "flips": null,
+          "mae": 0.9875,
+          "stable": 27
+        }
+      }
+    }
+  },
+  "C": {
+    "counterfactual_runs": 1440,
+    "example_P_comobile": "5",
+    "example_P_repeat": "9/2",
+    "example_P_stationary": "2",
+    "example_S_comobile": "2",
+    "gates": {
+      "G1_adaptive_both": false,
+      "G2_MC_both": false
+    },
+    "limitations": [
+      "P=S+C and X=P+I+e; B=C+I+b subtraction targets S not P. do(I=0) known only from generator.",
+      "Causal means future-free access, not observed causal proof. F calibration covariance exists but values never acquired online.",
+      "Catalogue plans minimize linear moment risk, not unrestricted Bayes adaptive policy; interval \u00b11.96 sigma not guaranteed mixture coverage.",
+      "Equal attempted scalar packets but not energy, latency or optimization cost."
+    ]
+  },
+  "E": {
+    "candidate_sha256": "c30565f7d5cb82f1a817515dc27622dd445f26491299b9ece0d95ccf084ac259",
+    "declared_example_source": "fixture sensor A",
+    "scope": "review of identity, public perimeter and author replay artifacts; not scientific adoption"
+  },
+  "archives": [
+    {
+      "manifest_entries": 32,
+      "members": 21,
+      "name": "A/S124_A_Geometry_Metric_Private.zip",
+      "no_raw_third_party": true,
+      "sha256": "00f8b52ad61fe180f5f41ccf9d36af6fa55a3e327bedc669d21012efa38c11fe"
+    },
+    {
+      "manifest_entries": 12,
+      "members": 13,
+      "name": "A/S124_A_Geometry_Metric_Public.zip",
+      "no_raw_third_party": true,
+      "sha256": "00daedf2a6aaee1b94b32d77a371d5617491c1f154ccd560de45fbef4e6ebb00"
+    },
+    {
+      "manifest_entries": 42,
+      "members": 27,
+      "name": "B/S124_B_Intervention_Orientation_Private.zip",
+      "no_raw_third_party": true,
+      "sha256": "ed23a0c801279170e73e50d7a26ab233a631cb946709cb4dcd166a06758b3e33"
+    },
+    {
+      "manifest_entries": 42,
+      "members": 27,
+      "name": "B/S124_B_Intervention_Orientation_Public.zip",
+      "no_raw_third_party": true,
+      "sha256": "ed23a0c801279170e73e50d7a26ab233a631cb946709cb4dcd166a06758b3e33"
+    },
+    {
+      "manifest_entries": 31,
+      "members": 20,
+      "name": "C/S124_C_Acquisition_Risk_Private.zip",
+      "no_raw_third_party": true,
+      "sha256": "a8878711e80d99bf980c421e59ef61cc1c9f032b006b37768dbf1d6f66f45537"
+    },
+    {
+      "manifest_entries": 12,
+      "members": 13,
+      "name": "C/S124_C_Acquisition_Risk_Public.zip",
+      "no_raw_third_party": true,
+      "sha256": "a3697b62ba71b6dcad630dd3eabfbd3aed034f810425f698141c4b465093bc84"
+    },
+    {
+      "manifest_entries": 24,
+      "members": 16,
+      "name": "D/S124_D_BROAD_EqualBudget_Backup.zip",
+      "no_raw_third_party": true,
+      "sha256": "cae8cf777994addfbe72003dd0f4a379651912798bb24d2ae3fee2ee8efcc419"
+    },
+    {
+      "manifest_entries": 9,
+      "members": 10,
+      "name": "D/S124_D_BROAD_EqualBudget_Public.zip",
+      "no_raw_third_party": true,
+      "sha256": "5e15787344fb31d970d07852483f5c8fcfc83cd08e6bc080659a6d95a71bb5b0"
+    },
+    {
+      "manifest_entries": 43,
+      "members": 34,
+      "name": "E/S124_E_Reference_Frame_Candidate_Private.zip",
+      "no_raw_third_party": true,
+      "sha256": "07d0067cd83bb6551ee2e45902be62c85fa607feaca9f3622911f569e9599e31"
+    },
+    {
+      "manifest_entries": 10,
+      "members": 11,
+      "name": "E/S124_E_Reference_Frame_Candidate_Public.zip",
+      "no_raw_third_party": true,
+      "sha256": "1ece7a9a7e8bd963f1910a36622a56bf1ef7d3a40705d6d8d30da1556130a1cc"
+    }
+  ],
+  "assertions": {
+    "A.available": 42,
+    "A.full_raw_rotation": 120,
+    "A.full_std_rotation_match": 120,
+    "A.groups": 1,
+    "A.mae": 42,
+    "A.noisy_axis_normalization": 114,
+    "A.noisy_rank": 120,
+    "A.observed_mae": 42,
+    "A.rank": 120,
+    "A.sign": 28,
+    "A.stability": 42,
+    "A.views": 1,
+    "B.synthetic_keys": 2,
+    "B.synthetic_regeneration": 42,
+    "B.synthetic_replay": 2,
+    "C.MSE": 320,
+    "C.acquired_only": 14400,
+    "C.attempt_cost": 14400,
+    "C.dynamic_cost": 1440,
+    "C.dynamic_future_free": 3888,
+    "C.future_free_ledger": 12960,
+    "C.lag_identity": 80,
+    "C.no_targets_read": 4320,
+    "C.risk_witness": 1,
+    "C.row_count": 1,
+    "C.summary_n": 320,
+    "C.unpurchased_counterfactual_invariance": 720,
+    "E.audit_replay": 1,
+    "E.candidate_identity": 1,
+    "E.example_synthetic_declaration": 1,
+    "E.seals": 1,
+    "E.unified_replay": 1,
+    "E.unified_status": 1,
+    "E.verification_sha": 1,
+    "E.zip_candidate_identity": 2,
+    "E.zip_candidate_present": 2,
+    "zip.crc": 10,
+    "zip.manifest_entry": 257,
+    "zip.no_raw_third_party": 10,
+    "zip.safe_paths": 10,
+    "zip.unique": 10
+  },
+  "scope": "independent targeted review; not re-running all estimators nor verifying unprovided archives",
+  "total_assertions": 53996
+}

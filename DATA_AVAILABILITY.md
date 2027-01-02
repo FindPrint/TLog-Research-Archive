@@ -1,3 +1,7 @@
+# S124 — disponibilité
+
+A, B et C sont des expériences synthétiques ; D traite une source tierce BROAD publiquement documentée, dont le code source de récupération et les agrégats sont inclus, mais pas les signaux bruts. Le moteur et les tests E n'incorporent aucune donnée empirique. [Rapport S124](research/S124/README_S124.md) · [Archives](research/S124/ASSETS.md).
+
 # S123 — disponibilité
 
 A–C et inverse sont entièrement synthétiques, régénérables. D utilise les localisations publiques d'un film de microscopie E. coli RNA polymérase et marqueurs de Martens et al. DOI 10.3389/fbinf.2021.817254. Aucun fichier source ou trajectoire brute tierce redistribué ; code, provenance et résultats dérivés. Une seule acquisition et des blocs dépendant du même film, pas une cohorte externe ni une attribution causale. Les sept blocs refusés et les résultats négatifs restent archivés. [Rapport S123](research/S123/README_S123.md) · [Archives](research/S123/ASSETS.md).

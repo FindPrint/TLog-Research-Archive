@@ -1,0 +1,5 @@
+# Reproduction et audit S124
+Les archives imbriquées contiennent leurs modes de rejeu et manifestes indépendants. Extraire le ZIP complet, puis utiliser les sous-archives A–E. Pour les expériences historiques fondées sur la V3.6.1, récupérer exactement la version gelée (SHA-256 b965636e249a198dde78e9c6182f468d920836d666207fdd7279ecf3dda13732) depuis la release S120. Les expériences A/B/C n'exigent aucune donnée personnelle.
+D : le script fetch_source.py récupère les objets BROAD publics épinglés ; respecter la licence et les métadonnées de source. Aucun contenu brut fourni dans le ZIP. Références et commandes dans D/README_S124_D_FR.md.
+E : depuis la seule source V3.6.2, exécuter `--verify`, `--selftest-unified`, `--selftest-all`, puis l'exemple H8 optionnel du guide. S124 ajoute un contrat de déclaration et non un estimateur supplémentaire.
+Root : `python reference_loss_exact.py > sortie.json`, comparer au JSON fourni ; `python visualize.py` pour la figure comparative. Les audits de coordination contiennent des chemins relatifs au workspace de campagne, avec sources et fichiers d'entrée fournis dans les archives imbriquées.

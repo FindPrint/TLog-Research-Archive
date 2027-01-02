@@ -1,3 +1,7 @@
+# S124 — Référentiels, cascades et acquisition
+
+S124 départage métriques déclarées, perturbation intrinsèque et acquisition de repères à coût égal. La rotation et le bruit peuvent modifier artificiellement les estimateurs F3 ; l'acquisition complémentaire aide conditionnellement, pas les 29 systématiquement. La nouvelle candidate logicielle V3.6.2 ajoute un contrat C8 déclaratif, sans changer la théorie ni les valeurs antérieures. [Rapport](../research/S124/README_S124.md) · [Archives](../research/S124/ASSETS.md).
+
 # S123 — Dynamique intrinsèque et référentiel
 
 S123 formalise les conditions d'identifiabilité des contributions intrinsèque, collective et instrumentale, compare les 29 champs sur lectures appariées, examine les invariances 1D–10D et les références conditionnelles 2/4/6, et teste les marqueurs fluorescents co-observés à coût égal. Les résultats négatifs, les erreurs de repère cachées et la limite de résolution sont conservés. L'apport du repère dépend de l'échelle ; aucune attribution physique universelle ni adoption automatique dans V3.6.1. [Rapport](../research/S123/README_S123.md) · [Archives](../research/S123/ASSETS.md).
