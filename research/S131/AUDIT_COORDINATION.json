@@ -1,0 +1,20 @@
+{
+  "campaign": "S131",
+  "monolith_sha256": "a5dcc2ec8caac7b99e383d6e70b168e8bbde14208114178bf6bfe500ca612ce4",
+  "monolith_unchanged": true,
+  "author_a_assertions": 16620,
+  "author_b_assertions": 99265,
+  "author_b_structural_assertions": 182,
+  "author_c_r0_assertions": 670898,
+  "author_c_r1_assertions": 612678,
+  "author_d_assertions": 1230,
+  "author_e_assertions": 23473,
+  "author_e_holm_comparisons": 112,
+  "root_f_assertions": 9180,
+  "cross_review_a_assertions": 8465,
+  "cross_review_b_assertions": 9451,
+  "cross_review_c_assertions": 102133,
+  "cross_review_d_assertions": 327,
+  "cross_review_f_and_c_assertions": 142540,
+  "scope": "Checks overlap and are not independent samples. R0 C has documented boundary score flaw; R1 separate prospective reserve. D is real retrospective and aggregate only. No physical universality or causal certification. C8–C10 roles distinct but not newly validated physical classes."
+}

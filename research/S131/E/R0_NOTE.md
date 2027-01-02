@@ -1,0 +1,1 @@
+R0 exécuté jusqu'au premier contrôle de parité CLI ; arrêt sur comparaison Python stricte (tuples/listes) d'une représentation JSON avec valeurs Python. Aucun résultat scientifique/agrégat écrit ni consulté. R1 compare les représentations strict JSON canoniques après sérialisation (même schéma JSON), sans modifier protocole, données, seuils ou moteur. Code R0 conservé privé.

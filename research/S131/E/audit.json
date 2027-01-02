@@ -1,0 +1,475 @@
+{
+  "assertions": 23473,
+  "conditions": {
+    "DECLARED_TRANSFER": {
+      "all": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 14,
+        "legacy_total": 14,
+        "legacy_vs_C9_difference": 16,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 0,
+        "truth_retained": 16,
+        "unresolved": 16
+      },
+      "complement": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 14,
+        "legacy_total": 16,
+        "legacy_vs_C9_difference": 14,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 0,
+        "truth_retained": 16,
+        "unresolved": 16
+      },
+      "redundant": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 2,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 16,
+        "truth_retained": 16,
+        "unresolved": 0
+      },
+      "target": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 2,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 16,
+        "truth_retained": 16,
+        "unresolved": 0
+      }
+    },
+    "FUTURE": {
+      "all": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 0,
+        "truth_retained": 16,
+        "unresolved": 16
+      },
+      "complement": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 0,
+        "truth_retained": 16,
+        "unresolved": 16
+      },
+      "redundant": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 2,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 16,
+        "truth_retained": 16,
+        "unresolved": 0
+      },
+      "target": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 2,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 16,
+        "truth_retained": 16,
+        "unresolved": 0
+      }
+    },
+    "HIDDEN_TRANSFER": {
+      "all": {
+        "conditional_singleton_false": 14,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 14,
+        "legacy_total": 14,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 14,
+        "robust_contains_true": 0,
+        "truth_retained": 0,
+        "unresolved": 0
+      },
+      "complement": {
+        "conditional_singleton_false": 14,
+        "conditional_singleton_true": 2,
+        "legacy_false_singleton": 14,
+        "legacy_total": 16,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 16,
+        "robust_contains_true": 2,
+        "truth_retained": 2,
+        "unresolved": 0
+      },
+      "redundant": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 2,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 16,
+        "truth_retained": 16,
+        "unresolved": 0
+      },
+      "target": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 2,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 16,
+        "truth_retained": 16,
+        "unresolved": 0
+      }
+    },
+    "INCOMPLETE": {
+      "all": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 0,
+        "legacy_total": 0,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 0,
+        "robust_contains_true": 0,
+        "truth_retained": 0,
+        "unresolved": 0
+      },
+      "complement": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 0,
+        "legacy_total": 0,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 0,
+        "robust_contains_true": 0,
+        "truth_retained": 0,
+        "unresolved": 0
+      },
+      "redundant": {
+        "conditional_singleton_false": 4,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 4,
+        "legacy_total": 28,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 28,
+        "robust_contains_true": 0,
+        "truth_retained": 0,
+        "unresolved": 0
+      },
+      "target": {
+        "conditional_singleton_false": 4,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 4,
+        "legacy_total": 28,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 28,
+        "robust_contains_true": 0,
+        "truth_retained": 0,
+        "unresolved": 0
+      }
+    },
+    "LARGE": {
+      "all": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 0,
+        "legacy_total": 82,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 82,
+        "robust_contains_true": 0,
+        "truth_retained": 16,
+        "unresolved": 0
+      },
+      "complement": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 0,
+        "legacy_total": 82,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 82,
+        "robust_contains_true": 0,
+        "truth_retained": 16,
+        "unresolved": 0
+      },
+      "redundant": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 0,
+        "legacy_total": 124,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 124,
+        "robust_contains_true": 0,
+        "truth_retained": 16,
+        "unresolved": 0
+      },
+      "target": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 0,
+        "legacy_total": 186,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 186,
+        "robust_contains_true": 0,
+        "truth_retained": 16,
+        "unresolved": 0
+      }
+    },
+    "MISSING_META": {
+      "all": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 0,
+        "legacy_total": 16,
+        "legacy_vs_C9_difference": 14,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 0,
+        "truth_retained": 16,
+        "unresolved": 16
+      },
+      "complement": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 0,
+        "legacy_total": 16,
+        "legacy_vs_C9_difference": 14,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 0,
+        "truth_retained": 16,
+        "unresolved": 16
+      },
+      "redundant": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 2,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 16,
+        "truth_retained": 16,
+        "unresolved": 0
+      },
+      "target": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 2,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 16,
+        "truth_retained": 16,
+        "unresolved": 0
+      }
+    },
+    "NOMINAL": {
+      "all": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 16,
+        "legacy_false_singleton": 0,
+        "legacy_total": 16,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 16,
+        "robust_contains_true": 16,
+        "truth_retained": 16,
+        "unresolved": 0
+      },
+      "complement": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 16,
+        "legacy_false_singleton": 0,
+        "legacy_total": 16,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 16,
+        "robust_contains_true": 16,
+        "truth_retained": 16,
+        "unresolved": 0
+      },
+      "redundant": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 2,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 16,
+        "truth_retained": 16,
+        "unresolved": 0
+      },
+      "target": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 2,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 16,
+        "truth_retained": 16,
+        "unresolved": 0
+      }
+    },
+    "PLAN": {
+      "all": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 0,
+        "truth_retained": 16,
+        "unresolved": 16
+      },
+      "complement": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 0,
+        "truth_retained": 16,
+        "unresolved": 16
+      },
+      "redundant": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 2,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 16,
+        "truth_retained": 16,
+        "unresolved": 0
+      },
+      "target": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 2,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 16,
+        "truth_retained": 16,
+        "unresolved": 0
+      }
+    },
+    "UNRESOLVED": {
+      "all": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 0,
+        "truth_retained": 16,
+        "unresolved": 16
+      },
+      "complement": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 0,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 0,
+        "truth_retained": 16,
+        "unresolved": 16
+      },
+      "redundant": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 2,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 16,
+        "truth_retained": 16,
+        "unresolved": 0
+      },
+      "target": {
+        "conditional_singleton_false": 0,
+        "conditional_singleton_true": 2,
+        "legacy_false_singleton": 0,
+        "legacy_total": 44,
+        "legacy_vs_C9_difference": 0,
+        "n": 16,
+        "possible_total": 44,
+        "robust_contains_true": 16,
+        "truth_retained": 16,
+        "unresolved": 0
+      }
+    }
+  },
+  "notes": [
+    "Rectangular conditional oracle with exact fractions; class MC and acquisition reflect legacy view, not expanded C9 uncertainty possible sets.",
+    "No null validity/causal independence/physical support claimed."
+  ],
+  "nulls": {
+    "AR_PERM": {
+      "DESCRIPTIVE_RANK_CONDITIONAL": 8,
+      "p_ranks": 187
+    },
+    "IID_DECLARED": {
+      "DESCRIPTIVE_RANK_CONDITIONAL": 8,
+      "p_ranks": 196
+    },
+    "IID_NONEXCHANGEABLE": {
+      "DECLARED_REFERENCE_DESCRIPTIVE_NO_RANK": 8
+    },
+    "WRONG_AXIS": {
+      "REFUSED_NULL_FAMILY": 8
+    }
+  }
+}
