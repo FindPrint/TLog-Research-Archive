@@ -1,0 +1,21 @@
+{
+  "held_r0_r1_exact": true,
+  "immutable_monolith_not_run": true,
+  "numpy": "2.3.5",
+  "padding_source_code_evidence": {
+    "function_names": [
+      "remove_end_zeros",
+      "remove_ending_zeros"
+    ],
+    "meaning": "author identifies zeros at the end through first x=0; R1 deliberately stricter, checks only exact XYZ=0 contiguous suffix; source replay diagnostics not new confirmatory reserve",
+    "relative_path": "ComputeObservables.py",
+    "sha256": "43c0f341935fda6810c5e8d83766054709a5b73954d5173847751c12f7c55c7d"
+  },
+  "r0_assertions": 22,
+  "r0_exact_replay": true,
+  "r1_assertions": 42,
+  "r1_exact_replay": true,
+  "refusal_exact_replay": true,
+  "scipy": "1.17.0",
+  "source_mat_gz_blobs": 8
+}

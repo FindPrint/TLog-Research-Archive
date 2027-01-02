@@ -1,7 +1,9 @@
 # TLog / UNIVERSAL_LOG — laboratoire de recherche
-**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.5 (S130, contrat de réponse/fluctuation déclaré, non promue physiquement). Dernière campagne calculée : S131 (identifiabilité des mécanismes). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
+**Référence technique historique : V3.2.5 (S68, correctif technique R3); candidate de recherche actuelle : V3.6.6 (S132, portée métrologique déclarative, non promue physiquement). Dernière campagne calculée : S132 (atlas des références conditionnelles). S85 et S86 sont publiées et fusionnées. [Consolidation documentaire : S67](docs/s67/README.md).**
 
-**V3.6.5 candidate logicielle actuelle (S130) :** [Téléchargement .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s130-conditional-response-instrument-evidence/TLog_V3_6_5_Universel_Candidate.py) · [Guide](research/S130/E/README_S130_E_FR.md) · [Rapport S130](research/S130/README_S130.md).
+**V3.6.6 candidate logicielle actuelle (S132) :** [Télécharger le .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s132-conditional-reference-atlas-evidence/TLog_V3_6_6_Universel_Candidate.py) · [Rapport S132](research/S132/README_S132.md).
+
+**V3.6.5 candidate historique (S130) :** [Téléchargement .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s130-conditional-response-instrument-evidence/TLog_V3_6_5_Universel_Candidate.py) · [Guide](research/S130/E/README_S130_E_FR.md) · [Rapport S130](research/S130/README_S130.md).
 
 **V3.4.2 candidate technique (S95, non promue) :** [Fichier .py autonome](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s95-joint-h8-observability-evidence/TLog_V3_4_2_Universel_Candidate.py) · [Guide](research/S95/D/GUIDE_V342_FR.md) · [Rapport S95](research/S95/README_S95.md).
 
@@ -16,6 +18,10 @@
 **Monolithe de recherche V3.3.0 gelé :** [TLog_V3_3_0_Universel_Candidate.py](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s83-controlled-detrending-v33-evidence/TLog_V3_3_0_Universel_Candidate.py) · [Guide](docs/s83/PRISE_EN_MAIN.md).
 
 [English](README.en.md) · [Versions et lignées](docs/MONOLITHES.md) · [Index scientifique](experiments/README.md) · [Archives historiques S01–S69](HISTORIQUE.md) · [Releases](https://github.com/FindPrint/TLog-Research-Archive/releases) · [Citation](CITATION.cff)
+
+## S132 — Atlas des références conditionnelles
+
+S132 dérive les références critiques canoniques R=pa/(p−2) et leur coïncidence conditionnelle avec les moments de retour. Les bancs 29 estimateurs et MC mettent en évidence les alias, la criticité rare et la dépendance à la qualification de l’acquisition. Les mesures colloïdales réelles ne satisfont pas la garde asymptotique requise ; D2 rétrospectif mesure l'influence de la taille de boîte sans confirmer la marginalité ; cinq sources primaires de tricriticité documentées, pas de validation universelle. V3.6.6 candidate logicielle clarifie les portées C9–MC–C10, 393/393 tests complets, sans nouvelle loi ni changement des décisions historiques. [Rapport S132](research/S132/README_S132.md) · [Archives](research/S132/ASSETS.md).
 
 ## S131 — Identifiabilité des mécanismes
 

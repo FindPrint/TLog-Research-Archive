@@ -1,0 +1,170 @@
+{
+  "assertions": 42,
+  "counts": {
+    "DEV_points": 789391,
+    "DEV_small_box_XY": 1,
+    "DEV_small_box_XYZ": 0,
+    "DEV_small_box_Z": 0,
+    "DEV_tracks": 4,
+    "DEV_trimmed_terminal_rows": 315802,
+    "DEV_valid_log_XY": 4,
+    "DEV_valid_log_XYZ": 4,
+    "DEV_valid_log_Z": 4,
+    "HELD_points": 1014566,
+    "HELD_small_box_XY": 0,
+    "HELD_small_box_XYZ": 0,
+    "HELD_small_box_Z": 0,
+    "HELD_tracks": 3,
+    "HELD_valid_log_XY": 3,
+    "HELD_valid_log_XYZ": 3,
+    "HELD_valid_log_Z": 3
+  },
+  "notes": "R1 exploratory after R0 reserve, terminal exact XYZ zero suffix removed only; no raw or track/date-specific statistics exported; no external cohort or R calibration.",
+  "protocol_sha256": "0992b21460a74ee3b23b0db0caecde839a01387034f3f12edf5c0f358634fe20",
+  "summary": {
+    "DEV_XY": {
+      "group_mean": {
+        "Gaussian_logmae": 0.19155278892187866,
+        "Gaussian_mae": 0.015904896579846364,
+        "R4_power_logmae": 3.638882400666653,
+        "R4_power_mae": 0.07507920946738328,
+        "fit_slope": 0.6889554430739141,
+        "free_power_logmae": 0.45047837133135266,
+        "free_power_mae": 0.0314782982127337,
+        "log_valid": 1.0,
+        "msd_slope": 1.021442698495005,
+        "observed_prob": [
+          0.16688402140849626,
+          0.08528860636997511,
+          0.043311116057558996,
+          0.02149857247429848
+        ],
+        "observed_slope": 0.9826481083777524,
+        "q_power_logmae": 0.5197200881468994,
+        "q_power_mae": 0.032190110538864836,
+        "small_box": 0.3333333333333333
+      },
+      "groups": 3
+    },
+    "DEV_XYZ": {
+      "group_mean": {
+        "Gaussian_logmae": 0.11651734047188173,
+        "Gaussian_mae": 0.0037696264540942746,
+        "R4_power_logmae": 2.967738482200962,
+        "R4_power_mae": 0.04443435966437514,
+        "fit_slope": 0.8206407520775619,
+        "free_power_logmae": 0.710874436840348,
+        "free_power_mae": 0.030518132880924972,
+        "log_valid": 1.0,
+        "msd_slope": 1.0073796498441139,
+        "observed_prob": [
+          0.11634083936577257,
+          0.04870263128268713,
+          0.020600898140196583,
+          0.008262554570944313
+        ],
+        "observed_slope": 1.2810493379045476,
+        "q_power_logmae": 1.408157325941085,
+        "q_power_mae": 0.03536771332366026,
+        "small_box": 0.0
+      },
+      "groups": 3
+    },
+    "DEV_Z": {
+      "group_mean": {
+        "Gaussian_logmae": 0.23309852207451429,
+        "Gaussian_mae": 0.08969369965444633,
+        "R4_power_logmae": 5.523902313775065,
+        "R4_power_mae": 0.4886658520655162,
+        "fit_slope": 0.14602091578335397,
+        "free_power_logmae": 0.25895937391338414,
+        "free_power_mae": 0.13215829055211895,
+        "log_valid": 1.0,
+        "msd_slope": 0.9142821356149259,
+        "observed_prob": [
+          0.6632970015147298,
+          0.5350511983055098,
+          0.43215885462613884,
+          0.3441668704102901
+        ],
+        "observed_slope": 0.3218818208945777,
+        "q_power_logmae": 0.8451588449954341,
+        "q_power_mae": 0.275422485305113,
+        "small_box": 0.0
+      },
+      "groups": 3
+    },
+    "HELD_XY": {
+      "group_mean": {
+        "Gaussian_logmae": 0.2562599228864309,
+        "Gaussian_mae": 0.06549400909817586,
+        "R4_power_logmae": 4.557414169485125,
+        "R4_power_mae": 0.23137697999857165,
+        "fit_slope": 0.24710823155911096,
+        "free_power_logmae": 0.9101397725617991,
+        "free_power_mae": 0.25643957925258587,
+        "log_valid": 1.0,
+        "msd_slope": 1.0161465055970327,
+        "observed_prob": [
+          0.4622366916709339,
+          0.2655333490337311,
+          0.14263597091187616,
+          0.07554625029358054
+        ],
+        "observed_slope": 0.8814285403244381,
+        "q_power_logmae": 1.4382518569653715,
+        "q_power_mae": 0.17876286477399597,
+        "small_box": 0.0
+      },
+      "groups": 3
+    },
+    "HELD_XYZ": {
+      "group_mean": {
+        "Gaussian_logmae": 0.16593378980896864,
+        "Gaussian_mae": 0.021246537572561064,
+        "R4_power_logmae": 4.31406492373783,
+        "R4_power_mae": 0.19428854496708348,
+        "fit_slope": 0.26571020497193903,
+        "free_power_logmae": 1.0954664439013067,
+        "free_power_mae": 0.25969229846141534,
+        "log_valid": 1.0,
+        "msd_slope": 0.9853517377327613,
+        "observed_prob": [
+          0.42311201148150923,
+          0.2227120160026447,
+          0.10466254224118506,
+          0.04689299278908066
+        ],
+        "observed_slope": 1.0629391930343446,
+        "q_power_logmae": 2.754483767477953,
+        "q_power_mae": 0.18294765223387988,
+        "small_box": 0.0
+      },
+      "groups": 3
+    },
+    "HELD_Z": {
+      "group_mean": {
+        "Gaussian_logmae": 0.3462773669710395,
+        "Gaussian_mae": 0.19213732158458338,
+        "R4_power_logmae": 5.973877356608647,
+        "R4_power_mae": 0.7646990354748042,
+        "fit_slope": 0.02026396611530588,
+        "free_power_logmae": 0.20124066902182078,
+        "free_power_mae": 0.16009775715963764,
+        "log_valid": 1.0,
+        "msd_slope": 0.7737904882238471,
+        "observed_prob": [
+          0.9139269813608655,
+          0.8319225792271462,
+          0.7221598820284149,
+          0.6113181100928625
+        ],
+        "observed_slope": 0.19647928319998673,
+        "q_power_logmae": 1.2951338878290166,
+        "q_power_mae": 0.5459047257536153,
+        "small_box": 0.0
+      },
+      "groups": 3
+    }
+  }
+}

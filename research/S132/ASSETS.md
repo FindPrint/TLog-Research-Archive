@@ -1,0 +1,3 @@
+# S132 — archives publiques
+
+[ZIP scientifique](https://github.com/FindPrint/TLog-Research-Archive/releases/download/s132-conditional-reference-atlas-evidence/S132_Conditional_Reference_Atlas_Public.zip) — 4,276,788 octets, 134 entrées, SHA-256 `44fb301e1590ce58c476b7bd936d886744123381305d78b9ebedd4b68674a6c5`. V3.6.6 candidate logicielle, V3.6.5 préservée. A/B/C/E/F : simulations et constructions mathématiques originales. D/D2 : trajectoires colloïdales de Fares et al. PNAS 2024, DOI10.1073/pnas.2411956121, dépôt auteur MIT ; uniquement provenance, scripts et agrégats, aucune trajectoire brute ni sortie individuelle dans les deux archives. G : métadonnées de littérature primaire uniquement.

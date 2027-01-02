@@ -1,0 +1,19 @@
+{
+  "CI_local": {
+    "all_tests": null,
+    "mode": "CHECKOUT_EXACT_BYTES",
+    "physical_validation": false,
+    "sha256": "6f022d1f9b4152a7476b99f6595702e4814e49656b646dfe536c37bd0e2827ca",
+    "source": "TLog_V3_6_6_Universel_Candidate.py",
+    "unified_tests": 344,
+    "verified": true
+  },
+  "Python": "3.12.16",
+  "S130_regression_replay_exact": true,
+  "audit_replay_exact": true,
+  "examples_exact": true,
+  "full_tests": 393,
+  "source_sha256": "6f022d1f9b4152a7476b99f6595702e4814e49656b646dfe536c37bd0e2827ca",
+  "unified_matches_full_shared": true,
+  "unified_tests": 344
+}
