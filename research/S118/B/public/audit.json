@@ -1,0 +1,24 @@
+{
+  "R1_R2_field_slots_compared": 29232,
+  "assertions": 43624,
+  "distinct_generated_chains": 288,
+  "field_status": {
+    "AVAILABLE_CATEGORY": 1008,
+    "AVAILABLE_POINT": 26778,
+    "NON_ESTIMABLE": 1446
+  },
+  "measurement_bytes_equal": true,
+  "results_sha256": "87ab4c79049ec238500bc2aaaabf6dfacb3410884ffed6c3ae576c17eec38c14",
+  "signed_counts": {
+    "category_or_unavailable": 1726,
+    "down": 8546,
+    "equal_at_resolution": 843,
+    "up": 8373
+  },
+  "spectral_algebraic_pair": {
+    "adjacent_comparisons": 672,
+    "identity": "SpectralDimensionBruteInfo=(5-SpectralBeta)/2",
+    "max_pointwise_identity_error": 0.0,
+    "opposite_sign_changes": 672
+  }
+}

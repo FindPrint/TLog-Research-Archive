@@ -1,3 +1,7 @@
+# S118 — 1er janvier 2027
+
+Criblage Fast/Robust conditionnel du catalogue fini, quatre questions signées, Ising classique/transverse et vibrations simulées : calcul et acquisition complémentaires utiles dans certaines conditions, sans preuve universelle des 29 ni de la référence 4. V3.6.0 et théorie intactes. [Rapport S118](research/S118/README_S118.md) · [Archives](research/S118/ASSETS.md).
+
 # S117 — 1er janvier 2027
 
 Monte-Carlo inverse exact conditionnel multi-niveau/question, validation locale de K8 sans transfert universel, étude des dépassements de support, MC causal et non causal déclarés. Source FRAP indépendante non-confirmation C6. V3.6.0 candidate logicielle (324/324), catalogue fini optionnel et audit MC; aucune causalité ni référence universelle certifiée. V3.5.1 et théorie intactes. [Rapport S117](research/S117/README_S117.md) · [Archives](research/S117/ASSETS.md).

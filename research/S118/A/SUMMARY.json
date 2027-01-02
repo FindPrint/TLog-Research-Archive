@@ -1,0 +1,2543 @@
+{
+  "N": 11520,
+  "all_75_costs_and_exact": {
+    "alpha_off": {
+      "empty": 4,
+      "exact_count": 1692,
+      "spend": 7602335,
+      "worlds": 12
+    },
+    "hidden_common": {
+      "empty": 9,
+      "exact_count": 724,
+      "spend": 6797974,
+      "worlds": 12
+    },
+    "nominal": {
+      "empty": 0,
+      "exact_count": 15930,
+      "spend": 61638215,
+      "worlds": 96
+    },
+    "support_off": {
+      "empty": 11,
+      "exact_count": 1,
+      "spend": 8554187,
+      "worlds": 12
+    }
+  },
+  "audit": {
+    "aggregates": {
+      "alpha_off": {
+        "empty": 4,
+        "exact_count": 1692,
+        "spend": 7602335,
+        "worlds": 12
+      },
+      "hidden_common": {
+        "empty": 9,
+        "exact_count": 724,
+        "spend": 6797974,
+        "worlds": 12
+      },
+      "nominal": {
+        "empty": 0,
+        "exact_count": 15930,
+        "spend": 61638215,
+        "worlds": 96
+      },
+      "support_off": {
+        "empty": 11,
+        "exact_count": 1,
+        "spend": 8554187,
+        "worlds": 12
+      }
+    },
+    "all_high_budget_endpoint_costs_and_sets_match": true,
+    "checked_states": 11520,
+    "held_worlds": 132,
+    "independent_assertions": 11806,
+    "method": "Full ring cosine spectrum; independent partial-index tail, fresh reserve replay, full-view budget proof; no reliance on Fast scheduler order once every surviving state is refined"
+  },
+  "budgets": {
+    "0.25": 266400,
+    "0.5": 532800,
+    "0.75": 799200
+  },
+  "checks": 68969,
+  "cli": {
+    "checks": 12,
+    "monolith_sha256": "4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+    "notes": "Same observation deliberately supplied in coarse/robust coordinates as logical completeness gate. No double likelihood, no claims of independence, not integrated Fast scheduler.",
+    "status": "CLI_ACTUAL_ENTRYPOINT_COMPLETE",
+    "views": {
+      "full": {
+        "complete": [
+          "h0"
+        ],
+        "mc_missed": [
+          "h0"
+        ],
+        "retained": [
+          "h0"
+        ],
+        "status": "CONDITIONAL_SINGLETON_NOT_CERTIFIED"
+      },
+      "partial": {
+        "complete": [],
+        "mc_missed": [
+          "h0"
+        ],
+        "retained": [
+          "h0",
+          "h3"
+        ],
+        "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+      }
+    }
+  },
+  "monolith_sha256": "4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+  "nominal_all": {
+    "0.25": {
+      "EXACT": {
+        "incomplete_nonempty": 0,
+        "naive_empty_despite_oracle_nonempty": 0,
+        "questions": {
+          "A": {
+            "decided_complete": 96,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 96
+          },
+          "D": {
+            "decided_complete": 39,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 573
+          },
+          "L": {
+            "decided_complete": 44,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 200
+          },
+          "M": {
+            "decided_complete": 96,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 96
+          },
+          "P0": {
+            "decided_complete": 44,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 200
+          },
+          "P1": {
+            "decided_complete": 44,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 200
+          },
+          "P2": {
+            "decided_complete": 44,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 200
+          },
+          "R2": {
+            "decided_complete": 41,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 204
+          },
+          "R4": {
+            "decided_complete": 42,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 203
+          },
+          "R6": {
+            "decided_complete": 41,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 204
+          },
+          "alpha": {
+            "decided_complete": 39,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 261
+          },
+          "c": {
+            "decided_complete": 77,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 115
+          },
+          "d": {
+            "decided_complete": 96,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 96
+          },
+          "kappa": {
+            "decided_complete": 32,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 160
+          },
+          "lambda": {
+            "decided_complete": 77,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 115
+          }
+        },
+        "spent": 102297600,
+        "sum_extra_states": 0,
+        "sum_set": 15930,
+        "worlds": 96
+      },
+      "FAST_ROBUST": {
+        "incomplete_nonempty": 96,
+        "naive_empty_despite_oracle_nonempty": 0,
+        "questions": {
+          "A": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 148
+          },
+          "D": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 960
+          },
+          "L": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 256
+          },
+          "M": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "P0": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P1": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R4": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R6": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "alpha": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 384
+          },
+          "c": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "d": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "kappa": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "lambda": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          }
+        },
+        "spent": 25568640,
+        "sum_extra_states": 321097,
+        "sum_set": 337027,
+        "worlds": 96
+      },
+      "MC_UNIFORM": {
+        "incomplete_nonempty": 96,
+        "naive_empty_despite_oracle_nonempty": 23,
+        "questions": {
+          "A": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "D": {
+            "decided_complete": 0,
+            "naive_false_singleton": 4,
+            "naive_wrong_singleton_vs_truth": 2,
+            "sum_cardinality": 960
+          },
+          "L": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "M": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "P0": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P1": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 3,
+            "naive_wrong_singleton_vs_truth": 1,
+            "sum_cardinality": 288
+          },
+          "R4": {
+            "decided_complete": 0,
+            "naive_false_singleton": 2,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R6": {
+            "decided_complete": 0,
+            "naive_false_singleton": 2,
+            "naive_wrong_singleton_vs_truth": 1,
+            "sum_cardinality": 288
+          },
+          "alpha": {
+            "decided_complete": 0,
+            "naive_false_singleton": 4,
+            "naive_wrong_singleton_vs_truth": 2,
+            "sum_cardinality": 384
+          },
+          "c": {
+            "decided_complete": 0,
+            "naive_false_singleton": 1,
+            "naive_wrong_singleton_vs_truth": 1,
+            "sum_cardinality": 192
+          },
+          "d": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "kappa": {
+            "decided_complete": 0,
+            "naive_false_singleton": 6,
+            "naive_wrong_singleton_vs_truth": 4,
+            "sum_cardinality": 192
+          },
+          "lambda": {
+            "decided_complete": 0,
+            "naive_false_singleton": 1,
+            "naive_wrong_singleton_vs_truth": 1,
+            "sum_cardinality": 288
+          }
+        },
+        "spent": 25563180,
+        "sum_extra_states": 817477,
+        "sum_set": 833407,
+        "worlds": 96
+      },
+      "ROBUST_CHEAP_FIRST": {
+        "incomplete_nonempty": 96,
+        "naive_empty_despite_oracle_nonempty": 25,
+        "questions": {
+          "A": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 148
+          },
+          "D": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 960
+          },
+          "L": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 256
+          },
+          "M": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "P0": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P1": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R4": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R6": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "alpha": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 384
+          },
+          "c": {
+            "decided_complete": 0,
+            "naive_false_singleton": 2,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "d": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "kappa": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "lambda": {
+            "decided_complete": 0,
+            "naive_false_singleton": 2,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          }
+        },
+        "spent": 25565760,
+        "sum_extra_states": 332613,
+        "sum_set": 348543,
+        "worlds": 96
+      },
+      "ROBUST_STRATIFIED": {
+        "incomplete_nonempty": 96,
+        "naive_empty_despite_oracle_nonempty": 28,
+        "questions": {
+          "A": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "D": {
+            "decided_complete": 0,
+            "naive_false_singleton": 2,
+            "naive_wrong_singleton_vs_truth": 1,
+            "sum_cardinality": 960
+          },
+          "L": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "M": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "P0": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P1": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 1,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R4": {
+            "decided_complete": 0,
+            "naive_false_singleton": 1,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R6": {
+            "decided_complete": 0,
+            "naive_false_singleton": 1,
+            "naive_wrong_singleton_vs_truth": 1,
+            "sum_cardinality": 288
+          },
+          "alpha": {
+            "decided_complete": 0,
+            "naive_false_singleton": 2,
+            "naive_wrong_singleton_vs_truth": 1,
+            "sum_cardinality": 384
+          },
+          "c": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "d": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "kappa": {
+            "decided_complete": 0,
+            "naive_false_singleton": 7,
+            "naive_wrong_singleton_vs_truth": 4,
+            "sum_cardinality": 192
+          },
+          "lambda": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          }
+        },
+        "spent": 25574400,
+        "sum_extra_states": 817486,
+        "sum_set": 833416,
+        "worlds": 96
+      }
+    },
+    "0.5": {
+      "EXACT": {
+        "incomplete_nonempty": 0,
+        "naive_empty_despite_oracle_nonempty": 0,
+        "questions": {
+          "A": {
+            "decided_complete": 96,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 96
+          },
+          "D": {
+            "decided_complete": 39,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 573
+          },
+          "L": {
+            "decided_complete": 44,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 200
+          },
+          "M": {
+            "decided_complete": 96,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 96
+          },
+          "P0": {
+            "decided_complete": 44,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 200
+          },
+          "P1": {
+            "decided_complete": 44,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 200
+          },
+          "P2": {
+            "decided_complete": 44,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 200
+          },
+          "R2": {
+            "decided_complete": 41,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 204
+          },
+          "R4": {
+            "decided_complete": 42,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 203
+          },
+          "R6": {
+            "decided_complete": 41,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 204
+          },
+          "alpha": {
+            "decided_complete": 39,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 261
+          },
+          "c": {
+            "decided_complete": 77,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 115
+          },
+          "d": {
+            "decided_complete": 96,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 96
+          },
+          "kappa": {
+            "decided_complete": 32,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 160
+          },
+          "lambda": {
+            "decided_complete": 77,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 115
+          }
+        },
+        "spent": 102297600,
+        "sum_extra_states": 0,
+        "sum_set": 15930,
+        "worlds": 96
+      },
+      "FAST_ROBUST": {
+        "incomplete_nonempty": 94,
+        "naive_empty_despite_oracle_nonempty": 0,
+        "questions": {
+          "A": {
+            "decided_complete": 2,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 148
+          },
+          "D": {
+            "decided_complete": 1,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 876
+          },
+          "L": {
+            "decided_complete": 2,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 251
+          },
+          "M": {
+            "decided_complete": 2,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 190
+          },
+          "P0": {
+            "decided_complete": 2,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 235
+          },
+          "P1": {
+            "decided_complete": 2,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 267
+          },
+          "P2": {
+            "decided_complete": 2,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 274
+          },
+          "R2": {
+            "decided_complete": 2,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 238
+          },
+          "R4": {
+            "decided_complete": 2,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 267
+          },
+          "R6": {
+            "decided_complete": 1,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 281
+          },
+          "alpha": {
+            "decided_complete": 1,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 378
+          },
+          "c": {
+            "decided_complete": 2,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 190
+          },
+          "d": {
+            "decided_complete": 2,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 190
+          },
+          "kappa": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "lambda": {
+            "decided_complete": 2,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 235
+          }
+        },
+        "spent": 51085711,
+        "sum_extra_states": 49402,
+        "sum_set": 65332,
+        "worlds": 96
+      },
+      "MC_UNIFORM": {
+        "incomplete_nonempty": 96,
+        "naive_empty_despite_oracle_nonempty": 12,
+        "questions": {
+          "A": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "D": {
+            "decided_complete": 0,
+            "naive_false_singleton": 1,
+            "naive_wrong_singleton_vs_truth": 1,
+            "sum_cardinality": 960
+          },
+          "L": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "M": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "P0": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P1": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R4": {
+            "decided_complete": 0,
+            "naive_false_singleton": 1,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R6": {
+            "decided_complete": 0,
+            "naive_false_singleton": 1,
+            "naive_wrong_singleton_vs_truth": 1,
+            "sum_cardinality": 288
+          },
+          "alpha": {
+            "decided_complete": 0,
+            "naive_false_singleton": 1,
+            "naive_wrong_singleton_vs_truth": 1,
+            "sum_cardinality": 384
+          },
+          "c": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "d": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "kappa": {
+            "decided_complete": 0,
+            "naive_false_singleton": 4,
+            "naive_wrong_singleton_vs_truth": 2,
+            "sum_cardinality": 192
+          },
+          "lambda": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          }
+        },
+        "spent": 51136855,
+        "sum_extra_states": 545931,
+        "sum_set": 561861,
+        "worlds": 96
+      },
+      "ROBUST_CHEAP_FIRST": {
+        "incomplete_nonempty": 96,
+        "naive_empty_despite_oracle_nonempty": 11,
+        "questions": {
+          "A": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 148
+          },
+          "D": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 960
+          },
+          "L": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 232
+          },
+          "M": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "P0": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P1": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R4": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R6": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "alpha": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 384
+          },
+          "c": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "d": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "kappa": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "lambda": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          }
+        },
+        "spent": 51143424,
+        "sum_extra_states": 156277,
+        "sum_set": 172207,
+        "worlds": 96
+      },
+      "ROBUST_STRATIFIED": {
+        "incomplete_nonempty": 96,
+        "naive_empty_despite_oracle_nonempty": 13,
+        "questions": {
+          "A": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "D": {
+            "decided_complete": 0,
+            "naive_false_singleton": 1,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 960
+          },
+          "L": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "M": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "P0": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P1": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 1,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R4": {
+            "decided_complete": 0,
+            "naive_false_singleton": 1,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R6": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "alpha": {
+            "decided_complete": 0,
+            "naive_false_singleton": 1,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 384
+          },
+          "c": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "d": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "kappa": {
+            "decided_complete": 0,
+            "naive_false_singleton": 6,
+            "naive_wrong_singleton_vs_truth": 3,
+            "sum_cardinality": 192
+          },
+          "lambda": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          }
+        },
+        "spent": 51148800,
+        "sum_extra_states": 544970,
+        "sum_set": 560900,
+        "worlds": 96
+      }
+    },
+    "0.75": {
+      "EXACT": {
+        "incomplete_nonempty": 0,
+        "naive_empty_despite_oracle_nonempty": 0,
+        "questions": {
+          "A": {
+            "decided_complete": 96,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 96
+          },
+          "D": {
+            "decided_complete": 39,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 573
+          },
+          "L": {
+            "decided_complete": 44,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 200
+          },
+          "M": {
+            "decided_complete": 96,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 96
+          },
+          "P0": {
+            "decided_complete": 44,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 200
+          },
+          "P1": {
+            "decided_complete": 44,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 200
+          },
+          "P2": {
+            "decided_complete": 44,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 200
+          },
+          "R2": {
+            "decided_complete": 41,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 204
+          },
+          "R4": {
+            "decided_complete": 42,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 203
+          },
+          "R6": {
+            "decided_complete": 41,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 204
+          },
+          "alpha": {
+            "decided_complete": 39,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 261
+          },
+          "c": {
+            "decided_complete": 77,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 115
+          },
+          "d": {
+            "decided_complete": 96,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 96
+          },
+          "kappa": {
+            "decided_complete": 32,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 160
+          },
+          "lambda": {
+            "decided_complete": 77,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 115
+          }
+        },
+        "spent": 102297600,
+        "sum_extra_states": 0,
+        "sum_set": 15930,
+        "worlds": 96
+      },
+      "FAST_ROBUST": {
+        "incomplete_nonempty": 0,
+        "naive_empty_despite_oracle_nonempty": 0,
+        "questions": {
+          "A": {
+            "decided_complete": 96,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 96
+          },
+          "D": {
+            "decided_complete": 39,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 573
+          },
+          "L": {
+            "decided_complete": 44,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 200
+          },
+          "M": {
+            "decided_complete": 96,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 96
+          },
+          "P0": {
+            "decided_complete": 44,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 200
+          },
+          "P1": {
+            "decided_complete": 44,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 200
+          },
+          "P2": {
+            "decided_complete": 44,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 200
+          },
+          "R2": {
+            "decided_complete": 41,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 204
+          },
+          "R4": {
+            "decided_complete": 42,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 203
+          },
+          "R6": {
+            "decided_complete": 41,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 204
+          },
+          "alpha": {
+            "decided_complete": 39,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 261
+          },
+          "c": {
+            "decided_complete": 77,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 115
+          },
+          "d": {
+            "decided_complete": 96,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 96
+          },
+          "kappa": {
+            "decided_complete": 32,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 160
+          },
+          "lambda": {
+            "decided_complete": 77,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 115
+          }
+        },
+        "spent": 61638215,
+        "sum_extra_states": 0,
+        "sum_set": 15930,
+        "worlds": 96
+      },
+      "MC_UNIFORM": {
+        "incomplete_nonempty": 96,
+        "naive_empty_despite_oracle_nonempty": 8,
+        "questions": {
+          "A": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "D": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 960
+          },
+          "L": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "M": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "P0": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P1": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R4": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R6": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "alpha": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 384
+          },
+          "c": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "d": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "kappa": {
+            "decided_complete": 0,
+            "naive_false_singleton": 2,
+            "naive_wrong_singleton_vs_truth": 1,
+            "sum_cardinality": 192
+          },
+          "lambda": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          }
+        },
+        "spent": 76711911,
+        "sum_extra_states": 272795,
+        "sum_set": 288725,
+        "worlds": 96
+      },
+      "ROBUST_CHEAP_FIRST": {
+        "incomplete_nonempty": 96,
+        "naive_empty_despite_oracle_nonempty": 4,
+        "questions": {
+          "A": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 148
+          },
+          "D": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 960
+          },
+          "L": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 232
+          },
+          "M": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 149
+          },
+          "P0": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P1": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R4": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R6": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "alpha": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 384
+          },
+          "c": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "d": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "kappa": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "lambda": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          }
+        },
+        "spent": 76717920,
+        "sum_extra_states": 77276,
+        "sum_set": 93206,
+        "worlds": 96
+      },
+      "ROBUST_STRATIFIED": {
+        "incomplete_nonempty": 96,
+        "naive_empty_despite_oracle_nonempty": 8,
+        "questions": {
+          "A": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "D": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 960
+          },
+          "L": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "M": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "P0": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P1": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "P2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R2": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R4": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "R6": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          },
+          "alpha": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 384
+          },
+          "c": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "d": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 192
+          },
+          "kappa": {
+            "decided_complete": 0,
+            "naive_false_singleton": 4,
+            "naive_wrong_singleton_vs_truth": 2,
+            "sum_cardinality": 192
+          },
+          "lambda": {
+            "decided_complete": 0,
+            "naive_false_singleton": 0,
+            "naive_wrong_singleton_vs_truth": 0,
+            "sum_cardinality": 288
+          }
+        },
+        "spent": 76723200,
+        "sum_extra_states": 272572,
+        "sum_set": 288502,
+        "worlds": 96
+      }
+    }
+  },
+  "nominal_fast75_views": {
+    "all": {
+      "incomplete_nonempty": 0,
+      "sum_extra_states": 0
+    },
+    "macro": {
+      "incomplete_nonempty": 83,
+      "sum_extra_states": 4520
+    },
+    "meso": {
+      "incomplete_nonempty": 96,
+      "sum_extra_states": 65697
+    },
+    "micro": {
+      "incomplete_nonempty": 96,
+      "sum_extra_states": 245185
+    },
+    "micro_meso": {
+      "incomplete_nonempty": 96,
+      "sum_extra_states": 65658
+    }
+  },
+  "nominal_worlds": 96,
+  "plan_nominal": {
+    "A": {
+      "EXACT": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 38,
+          "Fourier_.5": 5,
+          "Fourier_2": 15,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 27,
+          "log_kappa": 6,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 5
+        },
+        "worlds": 96
+      },
+      "FAST_ROBUST": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 8,
+          "Fourier_2": 35,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 52,
+          "reaction": 1,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "MC_NAIVE": {
+        "decided": 85,
+        "no_choice": 11,
+        "selection": {
+          "D_geom": 39,
+          "Fourier_.5": 3,
+          "Fourier_2": 14,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 23,
+          "log_kappa": 3,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 3
+        },
+        "worlds": 96
+      },
+      "MC_UNIFORM": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 96,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "ROBUST_CHEAP_FIRST": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 44,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 52,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "ROBUST_STRATIFIED": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 96,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "fixed_lambda": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 96,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      }
+    },
+    "D": {
+      "EXACT": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 52,
+          "Fourier_.5": 5,
+          "Fourier_2": 1,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 27,
+          "log_kappa": 6,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 5
+        },
+        "worlds": 96
+      },
+      "FAST_ROBUST": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 95,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 1,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "MC_NAIVE": {
+        "decided": 84,
+        "no_choice": 11,
+        "selection": {
+          "D_geom": 53,
+          "Fourier_.5": 3,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 23,
+          "log_kappa": 3,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 3
+        },
+        "worlds": 96
+      },
+      "MC_UNIFORM": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 96,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "ROBUST_CHEAP_FIRST": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 96,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "ROBUST_STRATIFIED": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 96,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "fixed_lambda": {
+        "decided": 39,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 96,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      }
+    },
+    "M": {
+      "EXACT": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 38,
+          "Fourier_.5": 5,
+          "Fourier_2": 15,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 27,
+          "log_kappa": 6,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 5
+        },
+        "worlds": 96
+      },
+      "FAST_ROBUST": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 96,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "MC_NAIVE": {
+        "decided": 85,
+        "no_choice": 11,
+        "selection": {
+          "D_geom": 39,
+          "Fourier_.5": 3,
+          "Fourier_2": 14,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 23,
+          "log_kappa": 3,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 3
+        },
+        "worlds": 96
+      },
+      "MC_UNIFORM": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 96,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "ROBUST_CHEAP_FIRST": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 96,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "ROBUST_STRATIFIED": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 96,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "fixed_lambda": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 96,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      }
+    },
+    "R4": {
+      "EXACT": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 52,
+          "Fourier_.5": 5,
+          "Fourier_2": 1,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 27,
+          "log_kappa": 6,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 5
+        },
+        "worlds": 96
+      },
+      "FAST_ROBUST": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 89,
+          "Fourier_.5": 4,
+          "Fourier_2": 2,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 1,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "MC_NAIVE": {
+        "decided": 85,
+        "no_choice": 11,
+        "selection": {
+          "D_geom": 53,
+          "Fourier_.5": 3,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 23,
+          "log_kappa": 3,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 3
+        },
+        "worlds": 96
+      },
+      "MC_UNIFORM": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 96,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "ROBUST_CHEAP_FIRST": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 96,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "ROBUST_STRATIFIED": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 96,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "fixed_lambda": {
+        "decided": 42,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 96,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      }
+    },
+    "alpha": {
+      "EXACT": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 43,
+          "Fourier_2": 15,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 27,
+          "log_kappa": 6,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 5
+        },
+        "worlds": 96
+      },
+      "FAST_ROBUST": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 1,
+          "Fourier_2": 43,
+          "alpha": 52,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "MC_NAIVE": {
+        "decided": 84,
+        "no_choice": 11,
+        "selection": {
+          "D_geom": 1,
+          "Fourier_.5": 41,
+          "Fourier_2": 14,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 23,
+          "log_kappa": 3,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 3
+        },
+        "worlds": 96
+      },
+      "MC_UNIFORM": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 96,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "ROBUST_CHEAP_FIRST": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 96,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "ROBUST_STRATIFIED": {
+        "decided": 96,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 96,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 0,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      },
+      "fixed_lambda": {
+        "decided": 39,
+        "no_choice": 0,
+        "selection": {
+          "D_geom": 0,
+          "Fourier_.5": 0,
+          "Fourier_2": 0,
+          "alpha": 0,
+          "c_cal": 0,
+          "d_cal": 0,
+          "lambda": 96,
+          "log_kappa": 0,
+          "protocol": 0,
+          "reaction": 0,
+          "support": 0
+        },
+        "worlds": 96
+      }
+    }
+  },
+  "replays_exact_sha256": {
+    "DEV_SELECTION.json": "7d937beab7428bdc01fe4a68c5c5a0bc2f62c8e64648abd2463112dc2795985a",
+    "results.json": "8b78dd938b9aaa185fa8ba1452ff42796af9bfabd118bff0e382afa3cd496ad7"
+  },
+  "selected": {
+    "0.25": {
+      "K": 1,
+      "escalate": "distance",
+      "score": [
+        817,
+        160541,
+        12784320
+      ],
+      "screen": "cost"
+    },
+    "0.5": {
+      "K": 1,
+      "escalate": "distance",
+      "score": [
+        594,
+        24630,
+        25505476
+      ],
+      "screen": "strat"
+    },
+    "0.75": {
+      "K": 2,
+      "escalate": "distance",
+      "score": [
+        0,
+        0,
+        31137131
+      ],
+      "screen": "strat"
+    }
+  },
+  "signed50": {
+    "MC_UNIFORM": {
+      "A": [
+        44,
+        52,
+        0
+      ],
+      "D": [
+        32,
+        64,
+        0
+      ],
+      "L": [
+        35,
+        61,
+        0
+      ],
+      "M": [
+        2,
+        94,
+        0
+      ],
+      "P0": [
+        33,
+        63,
+        0
+      ],
+      "P1": [
+        11,
+        85,
+        0
+      ],
+      "P2": [
+        8,
+        88,
+        0
+      ],
+      "R2": [
+        32,
+        64,
+        0
+      ],
+      "R4": [
+        11,
+        85,
+        0
+      ],
+      "R6": [
+        6,
+        90,
+        0
+      ],
+      "alpha": [
+        3,
+        93,
+        0
+      ],
+      "c": [
+        2,
+        94,
+        0
+      ],
+      "d": [
+        2,
+        94,
+        0
+      ],
+      "kappa": [
+        0,
+        96,
+        0
+      ],
+      "lambda": [
+        51,
+        45,
+        0
+      ]
+    },
+    "ROBUST_CHEAP_FIRST": {
+      "A": [
+        0,
+        96,
+        0
+      ],
+      "D": [
+        32,
+        64,
+        0
+      ],
+      "L": [
+        2,
+        73,
+        21
+      ],
+      "M": [
+        2,
+        94,
+        0
+      ],
+      "P0": [
+        33,
+        63,
+        0
+      ],
+      "P1": [
+        11,
+        85,
+        0
+      ],
+      "P2": [
+        8,
+        88,
+        0
+      ],
+      "R2": [
+        32,
+        64,
+        0
+      ],
+      "R4": [
+        11,
+        85,
+        0
+      ],
+      "R6": [
+        6,
+        90,
+        0
+      ],
+      "alpha": [
+        3,
+        93,
+        0
+      ],
+      "c": [
+        2,
+        94,
+        0
+      ],
+      "d": [
+        2,
+        94,
+        0
+      ],
+      "kappa": [
+        0,
+        96,
+        0
+      ],
+      "lambda": [
+        51,
+        45,
+        0
+      ]
+    },
+    "ROBUST_STRATIFIED": {
+      "A": [
+        44,
+        52,
+        0
+      ],
+      "D": [
+        32,
+        64,
+        0
+      ],
+      "L": [
+        35,
+        61,
+        0
+      ],
+      "M": [
+        2,
+        94,
+        0
+      ],
+      "P0": [
+        33,
+        63,
+        0
+      ],
+      "P1": [
+        11,
+        85,
+        0
+      ],
+      "P2": [
+        8,
+        88,
+        0
+      ],
+      "R2": [
+        32,
+        64,
+        0
+      ],
+      "R4": [
+        11,
+        85,
+        0
+      ],
+      "R6": [
+        6,
+        90,
+        0
+      ],
+      "alpha": [
+        3,
+        93,
+        0
+      ],
+      "c": [
+        2,
+        94,
+        0
+      ],
+      "d": [
+        2,
+        94,
+        0
+      ],
+      "kappa": [
+        0,
+        96,
+        0
+      ],
+      "lambda": [
+        51,
+        45,
+        0
+      ]
+    }
+  },
+  "worlds": 132
+}

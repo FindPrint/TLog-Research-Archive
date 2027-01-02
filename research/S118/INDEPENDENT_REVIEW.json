@@ -1,0 +1,179 @@
+{
+  "A": {
+    "cli_audit": {
+      "checks": 12,
+      "monolith_sha256": "4aa04a6f4fcc9ae2c433c0d68db228ac2fa7b4ccd1dba9ff667782db6373598a",
+      "notes": "Same observation deliberately supplied in coarse/robust coordinates as logical completeness gate. No double likelihood, no claims of independence, not integrated Fast scheduler.",
+      "status": "CLI_ACTUAL_ENTRYPOINT_COMPLETE",
+      "views": {
+        "full": {
+          "complete": [
+            "h0"
+          ],
+          "mc_missed": [
+            "h0"
+          ],
+          "retained": [
+            "h0"
+          ],
+          "status": "CONDITIONAL_SINGLETON_NOT_CERTIFIED"
+        },
+        "partial": {
+          "complete": [],
+          "mc_missed": [
+            "h0"
+          ],
+          "retained": [
+            "h0",
+            "h3"
+          ],
+          "status": "ABSTAIN_INCOMPLETE_SUPPORT"
+        }
+      }
+    },
+    "held_worlds": 132,
+    "max_independent_kernel_roundoff": 2.220446049250313e-16,
+    "nominal_fast_spent": {
+      "0.25": 25568640,
+      "0.5": 51085711,
+      "0.75": 61638215
+    },
+    "nominal_oracle_spent": 102297600,
+    "nominal_worlds": 96,
+    "same_assertion_repeated": 9900
+  },
+  "B": {
+    "fits": 1968,
+    "independent_Q4_metadata_partition": {
+      "categorical_changed": 84,
+      "categorical_unchanged": 588,
+      "numeric_comparable": 17762,
+      "status_pair:AVAILABLE_POINT->NON_ESTIMABLE": 90,
+      "status_pair:NON_ESTIMABLE->AVAILABLE_POINT": 88,
+      "status_pair:NON_ESTIMABLE->NON_ESTIMABLE": 876,
+      "unavailable_or_mixed_status": 1054
+    },
+    "measurement_sha256": "c7776404eaff371db5b25af54be6eddf76dc11a53b41dd556d042ce344f2bf70",
+    "no_available_zero_slots_counter": 0,
+    "raw_configurations": 73728,
+    "slots": {
+      "AVAILABLE_CATEGORY": 1008,
+      "AVAILABLE_POINT": 26778,
+      "NON_ESTIMABLE": 1446
+    }
+  },
+  "C": {
+    "batteries": 768,
+    "groups": 64,
+    "prediction_records": 5376,
+    "source_not_used": true
+  },
+  "D": {
+    "Q4_fields_flux_pairs": 58,
+    "aliases": 144,
+    "groups": 48,
+    "physical_Brier_lower_bound": 0.07142857142857142
+  },
+  "archive": {
+    "Q4_raw_absolute_sources": 24,
+    "VAERS_drug_endpoint": [
+      "ModeFast_pharmacovigilance_VAERS_Tlog.ipynb",
+      "ModeRobust_pharmacovigilance_VAERS_Tlog.ipynb"
+    ],
+    "backfill_pairs": [
+      "Climat_Tlog.ipynb",
+      "Cosmo_Tlog.ipynb",
+      "Tlog_Finance.ipynb"
+    ],
+    "files": 50,
+    "scanned_pairs": [
+      "BioCancer_Tlog.ipynb",
+      "Climat_Tlog.ipynb",
+      "Cosmo_Tlog.ipynb",
+      "MOLECULE_PERSIST_LOG.ipynb",
+      "Printing_Tlog.ipynb",
+      "SOUND_LOG v2.0.ipynb",
+      "Tlog_Finance.ipynb",
+      "pharmacovigilance_OWID_Tlog.ipynb",
+      "pharmacovigilance_VAERS_Tlog.ipynb"
+    ],
+    "selector_only_pairs": 11,
+    "source_pairs": 12
+  },
+  "assertion_count": 21503,
+  "checks": {
+    "A DEV choice hash": 1,
+    "A DEV selected by score only": 3,
+    "A actual frozen monolith bytes": 1,
+    "A actual independent CLI replay exact": 2,
+    "A aggregate conditional superset size": 300,
+    "A complete singleton no larger than projection count": 4500,
+    "A core frozen declaration": 1,
+    "A equal budget cap": 240,
+    "A frozen choice retained": 3,
+    "A independent DEV index digest": 1,
+    "A independent finite spectral envelope": 64,
+    "A no smaller projected set": 4500,
+    "A nominal true state retained": 75,
+    "A normalized independent ratio envelope": 128,
+    "A prior seed catalog size": 1,
+    "A reconstructed world indices disjoint": 1,
+    "A separate DEV phase checked": 1,
+    "B Brier by independent block": 1968,
+    "B Q4 separate classification count": 1,
+    "B R1-R2 measurements exactly same bytes": 1,
+    "B count 29x7 views": 1,
+    "B exact inventory": 1008,
+    "B fit inventory": 1,
+    "B group array shape": 1,
+    "B group unique legal": 144,
+    "B independent Binder proxy": 288,
+    "B independent abs M mean": 288,
+    "B output raw hashes": 1,
+    "B protocol R2 only core changed": 1,
+    "B registered 29": 1,
+    "B signed vs absolute raw M": 1,
+    "B unique 144 rows": 1,
+    "C 29 fields retained": 768,
+    "C both held groups and pairs": 1,
+    "C comparable declared samples": 256,
+    "C final hash": 1,
+    "C group profile and actuator pairing": 64,
+    "C group split independent": 64,
+    "C independent matched group gain": 24,
+    "C independent recomputed Brier": 84,
+    "C independent signed field counts": 174,
+    "C joint gate conjunction": 12,
+    "C paired 99% bootstrap R2": 24,
+    "C positive gate consistent": 24,
+    "C prediction unique and held": 5376,
+    "C replay verification": 1,
+    "D byte replay result": 1,
+    "D exact alias count": 1,
+    "D full derived replay": 1,
+    "D group cardinality": 1,
+    "D independent DEV per field threshold": 58,
+    "D independent exact alias fields": 720,
+    "D independent per-field signed counts": 58,
+    "D matched alias probability equality": 22,
+    "D physical target Brier lower bound": 22,
+    "D selected only min DEV Brier": 12,
+    "all Q4 raw absolute": 1,
+    "archive CRC": 1,
+    "archive exact pin": 1,
+    "archive pinned tree": 50,
+    "drug endpoint in VAERS notes": 1,
+    "eleven source pairs stable after selector normalization": 1,
+    "historical raw-flow split witness": 24,
+    "historical signed-loss witness": 24,
+    "inventory cardinality": 1,
+    "inventory replay exact": 1,
+    "nine threshold pipelines": 1,
+    "one selector line": 24,
+    "per-file SHA inventory": 50,
+    "single code cell": 24,
+    "three backfill pipeline pairs": 1,
+    "twelve paired sources": 1
+  },
+  "scope": "independent selected static and raw-output checks; not physical reproduction or peer review"
+}
